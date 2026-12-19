@@ -1,0 +1,2487 @@
+{
+  "question_id": "cinema-rajinikanth",
+  "person_id": "Q60068",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "candidate_count": 160,
+  "candidates": [
+    {
+      "wikidata_id": "Q283490",
+      "source_url": "https://www.wikidata.org/wiki/Q283490",
+      "titles": [
+        "Enthiran"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2010-enthiran"
+      ]
+    },
+    {
+      "wikidata_id": "Q763144",
+      "source_url": "https://www.wikidata.org/wiki/Q763144",
+      "titles": [
+        "Sivaji"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2007-sivaji-the-boss"
+      ]
+    },
+    {
+      "wikidata_id": "Q1193810",
+      "source_url": "https://www.wikidata.org/wiki/Q1193810",
+      "titles": [
+        "Chandramukhi"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2005-chandramukhi"
+      ]
+    },
+    {
+      "wikidata_id": "Q2002475",
+      "source_url": "https://www.wikidata.org/wiki/Q2002475",
+      "titles": [
+        "Un Kannil Neer Vazhindal"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q2903422",
+      "source_url": "https://www.wikidata.org/wiki/Q2903422",
+      "titles": [
+        "Billa"
+      ],
+      "release_years": [
+        1980
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3142604",
+      "source_url": "https://www.wikidata.org/wiki/Q3142604",
+      "titles": [
+        "Sri Raghavendra"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3411599",
+      "source_url": "https://www.wikidata.org/wiki/Q3411599",
+      "titles": [
+        "Padayappa"
+      ],
+      "release_years": [
+        1999
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1999-padayappa"
+      ]
+    },
+    {
+      "wikidata_id": "Q3418065",
+      "source_url": "https://www.wikidata.org/wiki/Q3418065",
+      "titles": [
+        "Arunachalam"
+      ],
+      "release_years": [
+        1997
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1997-arunachalam"
+      ]
+    },
+    {
+      "wikidata_id": "Q3424327",
+      "source_url": "https://www.wikidata.org/wiki/Q3424327",
+      "titles": [
+        "Baashha"
+      ],
+      "release_years": [
+        1995
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1995-baashha"
+      ]
+    },
+    {
+      "wikidata_id": "Q3429938",
+      "source_url": "https://www.wikidata.org/wiki/Q3429938",
+      "titles": [
+        "Hum"
+      ],
+      "release_years": [
+        1991
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-1991-hum"
+      ]
+    },
+    {
+      "wikidata_id": "Q3523217",
+      "source_url": "https://www.wikidata.org/wiki/Q3523217",
+      "titles": [
+        "Yejaman"
+      ],
+      "release_years": [
+        1993
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3523295",
+      "source_url": "https://www.wikidata.org/wiki/Q3523295",
+      "titles": [
+        "Muthu"
+      ],
+      "release_years": [
+        1998
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1995-muthu"
+      ]
+    },
+    {
+      "wikidata_id": "Q3523843",
+      "source_url": "https://www.wikidata.org/wiki/Q3523843",
+      "titles": [
+        "Kuselan"
+      ],
+      "release_years": [
+        2008
+      ],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2008-kuselan"
+      ]
+    },
+    {
+      "wikidata_id": "Q3532119",
+      "source_url": "https://www.wikidata.org/wiki/Q3532119",
+      "titles": [
+        "Adutha Varisu"
+      ],
+      "release_years": [
+        1983
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3536854",
+      "source_url": "https://www.wikidata.org/wiki/Q3536854",
+      "titles": [
+        "Thalapathi"
+      ],
+      "release_years": [
+        1991
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1991-thalapathi"
+      ]
+    },
+    {
+      "wikidata_id": "Q3569096",
+      "source_url": "https://www.wikidata.org/wiki/Q3569096",
+      "titles": [
+        "Moondru Mudichu"
+      ],
+      "release_years": [
+        1976
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4552081",
+      "source_url": "https://www.wikidata.org/wiki/Q4552081",
+      "titles": [
+        "16 Vayathinile"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4661450",
+      "source_url": "https://www.wikidata.org/wiki/Q4661450",
+      "titles": [
+        "Aame Katha"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4661729",
+      "source_url": "https://www.wikidata.org/wiki/Q4661729",
+      "titles": [
+        "Aarilirunthu Arubathu Varai"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4662659",
+      "source_url": "https://www.wikidata.org/wiki/Q4662659",
+      "titles": [
+        "Aarupushpangal"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4662761",
+      "source_url": "https://www.wikidata.org/wiki/Q4662761",
+      "titles": [
+        "Aatank Hi Aatank"
+      ],
+      "release_years": [
+        1995
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-1995-aatank-hi-aatank"
+      ]
+    },
+    {
+      "wikidata_id": "Q4662822",
+      "source_url": "https://www.wikidata.org/wiki/Q4662822",
+      "titles": [
+        "Aayiram Jenmangal"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4731182",
+      "source_url": "https://www.wikidata.org/wiki/Q4731182",
+      "titles": [
+        "Allauddinum Albhutha Vilakkum"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4731184",
+      "source_url": "https://www.wikidata.org/wiki/Q4731184",
+      "titles": [
+        "Allauddin Adhbhuta Deepam"
+      ],
+      "release_years": [
+        1957
+      ],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4747089",
+      "source_url": "https://www.wikidata.org/wiki/Q4747089",
+      "titles": [
+        "Amma Evarikaina Amma"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4752521",
+      "source_url": "https://www.wikidata.org/wiki/Q4752521",
+      "titles": [
+        "Anbukku Naan Adimai"
+      ],
+      "release_years": [
+        1980
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4752522",
+      "source_url": "https://www.wikidata.org/wiki/Q4752522",
+      "titles": [
+        "Anbulla Rajinikanth"
+      ],
+      "release_years": [
+        1984
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4753550",
+      "source_url": "https://www.wikidata.org/wiki/Q4753550",
+      "titles": [
+        "Andamaina Anubhavam"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4754318",
+      "source_url": "https://www.wikidata.org/wiki/Q4754318",
+      "titles": [
+        "Andhaa Kaanoon"
+      ],
+      "release_years": [
+        1983
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4762196",
+      "source_url": "https://www.wikidata.org/wiki/Q4762196",
+      "titles": [
+        "Angel John"
+      ],
+      "release_years": [
+        2009
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4767764",
+      "source_url": "https://www.wikidata.org/wiki/Q4767764",
+      "titles": [
+        "Annadammula Savaal"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4767791",
+      "source_url": "https://www.wikidata.org/wiki/Q4767791",
+      "titles": [
+        "Annai Oru Aalayam"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4767887",
+      "source_url": "https://www.wikidata.org/wiki/Q4767887",
+      "titles": [
+        "Annamalai"
+      ],
+      "release_years": [
+        1992
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1992-annaamalai"
+      ]
+    },
+    {
+      "wikidata_id": "Q4773931",
+      "source_url": "https://www.wikidata.org/wiki/Q4773931",
+      "titles": [
+        "Anthuleni Katha"
+      ],
+      "release_years": [
+        1976
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4780488",
+      "source_url": "https://www.wikidata.org/wiki/Q4780488",
+      "titles": [
+        "Apoorva Raagangal"
+      ],
+      "release_years": [
+        1975
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4807364",
+      "source_url": "https://www.wikidata.org/wiki/Q4807364",
+      "titles": [
+        "Asli Naqli"
+      ],
+      "release_years": [
+        1986
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4813683",
+      "source_url": "https://www.wikidata.org/wiki/Q4813683",
+      "titles": [
+        "Athisaya Piravi"
+      ],
+      "release_years": [
+        1990
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1990-athisaya-piravi"
+      ]
+    },
+    {
+      "wikidata_id": "Q4827453",
+      "source_url": "https://www.wikidata.org/wiki/Q4827453",
+      "titles": [
+        "Aval Appadithan"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4827749",
+      "source_url": "https://www.wikidata.org/wiki/Q4827749",
+      "titles": [
+        "Avargal"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4837147",
+      "source_url": "https://www.wikidata.org/wiki/Q4837147",
+      "titles": [
+        "Baalu Jenu"
+      ],
+      "release_years": [
+        1976
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4848601",
+      "source_url": "https://www.wikidata.org/wiki/Q4848601",
+      "titles": [
+        "Bairavi"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4899705",
+      "source_url": "https://www.wikidata.org/wiki/Q4899705",
+      "titles": [
+        "Bewafai"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4902293",
+      "source_url": "https://www.wikidata.org/wiki/Q4902293",
+      "titles": [
+        "Bhuvana Oru Kelvi Kuri"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4928017",
+      "source_url": "https://www.wikidata.org/wiki/Q4928017",
+      "titles": [
+        "Bloodstone"
+      ],
+      "release_years": [
+        1988
+      ],
+      "languages": [
+        "English"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4987214",
+      "source_url": "https://www.wikidata.org/wiki/Q4987214",
+      "titles": [
+        "Bulandi"
+      ],
+      "release_years": [
+        2000
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-2000-bulandi"
+      ]
+    },
+    {
+      "wikidata_id": "Q5065965",
+      "source_url": "https://www.wikidata.org/wiki/Q5065965",
+      "titles": [
+        "ChaalBaaz"
+      ],
+      "release_years": [
+        1989
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5097581",
+      "source_url": "https://www.wikidata.org/wiki/Q5097581",
+      "titles": [
+        "Chilakamma Cheppindi"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5210106",
+      "source_url": "https://www.wikidata.org/wiki/Q5210106",
+      "titles": [
+        "Daku Hasina"
+      ],
+      "release_years": [
+        1987
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5269225",
+      "source_url": "https://www.wikidata.org/wiki/Q5269225",
+      "titles": [
+        "Dharma Dorai"
+      ],
+      "release_years": [
+        1991
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5269255",
+      "source_url": "https://www.wikidata.org/wiki/Q5269255",
+      "titles": [
+        "Dharma Yuddham"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5269339",
+      "source_url": "https://www.wikidata.org/wiki/Q5269339",
+      "titles": [
+        "Dharmathin Thalaivan"
+      ],
+      "release_years": [
+        1988
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5299344",
+      "source_url": "https://www.wikidata.org/wiki/Q5299344",
+      "titles": [
+        "Dosti Dushmani"
+      ],
+      "release_years": [
+        1986
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5364622",
+      "source_url": "https://www.wikidata.org/wiki/Q5364622",
+      "titles": [
+        "Ellam Un Kairasi"
+      ],
+      "release_years": [
+        1980
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5374986",
+      "source_url": "https://www.wikidata.org/wiki/Q5374986",
+      "titles": [
+        "En Kelvikku Enna Bathil"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5379026",
+      "source_url": "https://www.wikidata.org/wiki/Q5379026",
+      "titles": [
+        "Enkeyo Ketta Kural"
+      ],
+      "release_years": [
+        1982
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5435349",
+      "source_url": "https://www.wikidata.org/wiki/Q5435349",
+      "titles": [
+        "Farishtay"
+      ],
+      "release_years": [
+        1991
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-1991-farishtay"
+      ]
+    },
+    {
+      "wikidata_id": "Q5515230",
+      "source_url": "https://www.wikidata.org/wiki/Q5515230",
+      "titles": [
+        "Gaayathri"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5517319",
+      "source_url": "https://www.wikidata.org/wiki/Q5517319",
+      "titles": [
+        "Gair Kanooni"
+      ],
+      "release_years": [
+        1989
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5521274",
+      "source_url": "https://www.wikidata.org/wiki/Q5521274",
+      "titles": [
+        "Gangvaa"
+      ],
+      "release_years": [
+        1984
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5523376",
+      "source_url": "https://www.wikidata.org/wiki/Q5523376",
+      "titles": [
+        "Garjanai"
+      ],
+      "release_years": [
+        1981
+      ],
+      "languages": [
+        "Kannada",
+        "Malayalam",
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5548792",
+      "source_url": "https://www.wikidata.org/wiki/Q5548792",
+      "titles": [
+        "Geraftaar"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5620434",
+      "source_url": "https://www.wikidata.org/wiki/Q5620434",
+      "titles": [
+        "Guru Sishyan"
+      ],
+      "release_years": [
+        1988
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5987786",
+      "source_url": "https://www.wikidata.org/wiki/Q5987786",
+      "titles": [
+        "Iddaru Asadhyule"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5996996",
+      "source_url": "https://www.wikidata.org/wiki/Q5996996",
+      "titles": [
+        "Ilamai Oonjal Aadukirathu"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6066406",
+      "source_url": "https://www.wikidata.org/wiki/Q6066406",
+      "titles": [
+        "Iraivan Kodutha Varam"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6172987",
+      "source_url": "https://www.wikidata.org/wiki/Q6172987",
+      "titles": [
+        "Jeet Hamaari"
+      ],
+      "release_years": [
+        1983
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6241629",
+      "source_url": "https://www.wikidata.org/wiki/Q6241629",
+      "titles": [
+        "John Jani Janardhan"
+      ],
+      "release_years": [
+        1984
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6266181",
+      "source_url": "https://www.wikidata.org/wiki/Q6266181",
+      "titles": [
+        "Johnny"
+      ],
+      "release_years": [
+        1980
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6316925",
+      "source_url": "https://www.wikidata.org/wiki/Q6316925",
+      "titles": [
+        "Justice Gopinath"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6343361",
+      "source_url": "https://www.wikidata.org/wiki/Q6343361",
+      "titles": [
+        "Kaali"
+      ],
+      "release_years": [
+        1980
+      ],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6343581",
+      "source_url": "https://www.wikidata.org/wiki/Q6343581",
+      "titles": [
+        "Kaaryasthan"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6347418",
+      "source_url": "https://www.wikidata.org/wiki/Q6347418",
+      "titles": [
+        "Kai Kodukkum Kai"
+      ],
+      "release_years": [
+        1984
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6376081",
+      "source_url": "https://www.wikidata.org/wiki/Q6376081",
+      "titles": [
+        "Katha Sangama"
+      ],
+      "release_years": [
+        1975
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6379229",
+      "source_url": "https://www.wikidata.org/wiki/Q6379229",
+      "titles": [
+        "Kavikkuyil"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6381072",
+      "source_url": "https://www.wikidata.org/wiki/Q6381072",
+      "titles": [
+        "Kazhugu"
+      ],
+      "release_years": [
+        1981
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6424778",
+      "source_url": "https://www.wikidata.org/wiki/Q6424778",
+      "titles": [
+        "Kochadaiyaan"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2014-kochadaiiyaan"
+      ]
+    },
+    {
+      "wikidata_id": "Q6425281",
+      "source_url": "https://www.wikidata.org/wiki/Q6425281",
+      "titles": [
+        "Kodi Parakuthu"
+      ],
+      "release_years": [
+        1988
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6443932",
+      "source_url": "https://www.wikidata.org/wiki/Q6443932",
+      "titles": [
+        "Kumkuma Rakshe"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6445424",
+      "source_url": "https://www.wikidata.org/wiki/Q6445424",
+      "titles": [
+        "Kuppathu Raja"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6721300",
+      "source_url": "https://www.wikidata.org/wiki/Q6721300",
+      "titles": [
+        "Maaveeran"
+      ],
+      "release_years": [
+        1986
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6732813",
+      "source_url": "https://www.wikidata.org/wiki/Q6732813",
+      "titles": [
+        "Mahaguru"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6749170",
+      "source_url": "https://www.wikidata.org/wiki/Q6749170",
+      "titles": [
+        "Mangudi Minor"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6749940",
+      "source_url": "https://www.wikidata.org/wiki/Q6749940",
+      "titles": [
+        "Manithan"
+      ],
+      "release_years": [
+        1987
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6754166",
+      "source_url": "https://www.wikidata.org/wiki/Q6754166",
+      "titles": [
+        "Mappillai"
+      ],
+      "release_years": [
+        1989
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6796777",
+      "source_url": "https://www.wikidata.org/wiki/Q6796777",
+      "titles": [
+        "Mayadari Krishnudu"
+      ],
+      "release_years": [
+        1980
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6819134",
+      "source_url": "https://www.wikidata.org/wiki/Q6819134",
+      "titles": [
+        "Meri Adalat"
+      ],
+      "release_years": [
+        1984
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6928427",
+      "source_url": "https://www.wikidata.org/wiki/Q6928427",
+      "titles": [
+        "Mr. Bharath"
+      ],
+      "release_years": [
+        1986
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6934298",
+      "source_url": "https://www.wikidata.org/wiki/Q6934298",
+      "titles": [
+        "Mullum Malarum"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6937467",
+      "source_url": "https://www.wikidata.org/wiki/Q6937467",
+      "titles": [
+        "Murattu Kaalai"
+      ],
+      "release_years": [
+        1980
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6956565",
+      "source_url": "https://www.wikidata.org/wiki/Q6956565",
+      "titles": [
+        "Naan Adimai Illai"
+      ],
+      "release_years": [
+        1986
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6956579",
+      "source_url": "https://www.wikidata.org/wiki/Q6956579",
+      "titles": [
+        "Naan Potta Savaal"
+      ],
+      "release_years": [
+        1980
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6956582",
+      "source_url": "https://www.wikidata.org/wiki/Q6956582",
+      "titles": [
+        "Naan Sigappu Manithan"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6956583",
+      "source_url": "https://www.wikidata.org/wiki/Q6956583",
+      "titles": [
+        "Naan Vazhavaippen"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6960965",
+      "source_url": "https://www.wikidata.org/wiki/Q6960965",
+      "titles": [
+        "Nallavanuku Nallavan"
+      ],
+      "release_years": [
+        1984
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6980377",
+      "source_url": "https://www.wikidata.org/wiki/Q6980377",
+      "titles": [
+        "Nattukku Oru Nallavan"
+      ],
+      "release_years": [
+        1991
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1991-nattukku-oru-nallavan"
+      ]
+    },
+    {
+      "wikidata_id": "Q7070958",
+      "source_url": "https://www.wikidata.org/wiki/Q7070958",
+      "titles": [
+        "Nyayam Mere Cheppalli"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7092235",
+      "source_url": "https://www.wikidata.org/wiki/Q7092235",
+      "titles": [
+        "Ondu Premada Kathe"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7095409",
+      "source_url": "https://www.wikidata.org/wiki/Q7095409",
+      "titles": [
+        "Oorkavalan"
+      ],
+      "release_years": [
+        1987
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7121496",
+      "source_url": "https://www.wikidata.org/wiki/Q7121496",
+      "titles": [
+        "Paavathin Sambalam"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7121511",
+      "source_url": "https://www.wikidata.org/wiki/Q7121511",
+      "titles": [
+        "Paayum Puli"
+      ],
+      "release_years": [
+        1983
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7123747",
+      "source_url": "https://www.wikidata.org/wiki/Q7123747",
+      "titles": [
+        "Padikkadavan"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7129899",
+      "source_url": "https://www.wikidata.org/wiki/Q7129899",
+      "titles": [
+        "Panakkaran"
+      ],
+      "release_years": [
+        1990
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1990-panakkaran"
+      ]
+    },
+    {
+      "wikidata_id": "Q7130680",
+      "source_url": "https://www.wikidata.org/wiki/Q7130680",
+      "titles": [
+        "Pandiyan"
+      ],
+      "release_years": [
+        1992
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1992-pandian"
+      ]
+    },
+    {
+      "wikidata_id": "Q7159057",
+      "source_url": "https://www.wikidata.org/wiki/Q7159057",
+      "titles": [
+        "Pedarayudu"
+      ],
+      "release_years": [
+        1995
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-1995-pedarayudu"
+      ]
+    },
+    {
+      "wikidata_id": "Q7187337",
+      "source_url": "https://www.wikidata.org/wiki/Q7187337",
+      "titles": [
+        "Phool Bane Angaray"
+      ],
+      "release_years": [
+        1991
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-1991-phool-bane-angaray"
+      ]
+    },
+    {
+      "wikidata_id": "Q7208670",
+      "source_url": "https://www.wikidata.org/wiki/Q7208670",
+      "titles": [
+        "Pokkiri Raja"
+      ],
+      "release_years": [
+        1982
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7225546",
+      "source_url": "https://www.wikidata.org/wiki/Q7225546",
+      "titles": [
+        "Polladhavan"
+      ],
+      "release_years": [
+        1980
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7246451",
+      "source_url": "https://www.wikidata.org/wiki/Q7246451",
+      "titles": [
+        "Priya"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7262251",
+      "source_url": "https://www.wikidata.org/wiki/Q7262251",
+      "titles": [
+        "Puthukavithai"
+      ],
+      "release_years": [
+        1982
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7285422",
+      "source_url": "https://www.wikidata.org/wiki/Q7285422",
+      "titles": [
+        "Raja Chinna Roja"
+      ],
+      "release_years": [
+        1989
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7285602",
+      "source_url": "https://www.wikidata.org/wiki/Q7285602",
+      "titles": [
+        "Rajadhi Raja"
+      ],
+      "release_years": [
+        1989
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7288570",
+      "source_url": "https://www.wikidata.org/wiki/Q7288570",
+      "titles": [
+        "Ram Robert Rahim"
+      ],
+      "release_years": [
+        1980
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7292588",
+      "source_url": "https://www.wikidata.org/wiki/Q7292588",
+      "titles": [
+        "Ranga"
+      ],
+      "release_years": [
+        1982
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7293623",
+      "source_url": "https://www.wikidata.org/wiki/Q7293623",
+      "titles": [
+        "Ranuva Veeran"
+      ],
+      "release_years": [
+        1981
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7397888",
+      "source_url": "https://www.wikidata.org/wiki/Q7397888",
+      "titles": [
+        "Sadhurangam"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7399711",
+      "source_url": "https://www.wikidata.org/wiki/Q7399711",
+      "titles": [
+        "Sahodarara Savaal"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7488709",
+      "source_url": "https://www.wikidata.org/wiki/Q7488709",
+      "titles": [
+        "Shankar Salim Simon"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7532264",
+      "source_url": "https://www.wikidata.org/wiki/Q7532264",
+      "titles": [
+        "Siva"
+      ],
+      "release_years": [
+        1989
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7532405",
+      "source_url": "https://www.wikidata.org/wiki/Q7532405",
+      "titles": [
+        "Sivappu Sooriyan"
+      ],
+      "release_years": [
+        1983
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7680521",
+      "source_url": "https://www.wikidata.org/wiki/Q7680521",
+      "titles": [
+        "Tamacha"
+      ],
+      "release_years": [
+        1988
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7708817",
+      "source_url": "https://www.wikidata.org/wiki/Q7708817",
+      "titles": [
+        "Thaayillamal Naan Illai"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7709128",
+      "source_url": "https://www.wikidata.org/wiki/Q7709128",
+      "titles": [
+        "Thai Meethu Sathiyam"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7709168",
+      "source_url": "https://www.wikidata.org/wiki/Q7709168",
+      "titles": [
+        "Thai Veedu"
+      ],
+      "release_years": [
+        1983
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7709826",
+      "source_url": "https://www.wikidata.org/wiki/Q7709826",
+      "titles": [
+        "Thambikku Entha Ooru"
+      ],
+      "release_years": [
+        1984
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7710276",
+      "source_url": "https://www.wikidata.org/wiki/Q7710276",
+      "titles": [
+        "Thanga Magan"
+      ],
+      "release_years": [
+        1983
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7710397",
+      "source_url": "https://www.wikidata.org/wiki/Q7710397",
+      "titles": [
+        "Thanikattu Raja"
+      ],
+      "release_years": [
+        1982
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7710698",
+      "source_url": "https://www.wikidata.org/wiki/Q7710698",
+      "titles": [
+        "Thappida Thala"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Kannada",
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7777694",
+      "source_url": "https://www.wikidata.org/wiki/Q7777694",
+      "titles": [
+        "Thee"
+      ],
+      "release_years": [
+        1981
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7784189",
+      "source_url": "https://www.wikidata.org/wiki/Q7784189",
+      "titles": [
+        "Thillu Mullu"
+      ],
+      "release_years": [
+        1981
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7786688",
+      "source_url": "https://www.wikidata.org/wiki/Q7786688",
+      "titles": [
+        "Tholireyi Gadichindi"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7798679",
+      "source_url": "https://www.wikidata.org/wiki/Q7798679",
+      "titles": [
+        "Thudikkum Karangal"
+      ],
+      "release_years": [
+        1983
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7801355",
+      "source_url": "https://www.wikidata.org/wiki/Q7801355",
+      "titles": [
+        "Tiger"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7903322",
+      "source_url": "https://www.wikidata.org/wiki/Q7903322",
+      "titles": [
+        "Uttar Dakshin"
+      ],
+      "release_years": [
+        1987
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7904929",
+      "source_url": "https://www.wikidata.org/wiki/Q7904929",
+      "titles": [
+        "Uzhaippali"
+      ],
+      "release_years": [
+        1993
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1993-uzhaippali"
+      ]
+    },
+    {
+      "wikidata_id": "Q7912402",
+      "source_url": "https://www.wikidata.org/wiki/Q7912402",
+      "titles": [
+        "Valli"
+      ],
+      "release_years": [
+        1993
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1993-valli"
+      ]
+    },
+    {
+      "wikidata_id": "Q7913946",
+      "source_url": "https://www.wikidata.org/wiki/Q7913946",
+      "titles": [
+        "Vanakkatukuriya Kathaliye"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7917562",
+      "source_url": "https://www.wikidata.org/wiki/Q7917562",
+      "titles": [
+        "Vayasu Pilichindi"
+      ],
+      "release_years": [
+        1978
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7918121",
+      "source_url": "https://www.wikidata.org/wiki/Q7918121",
+      "titles": [
+        "Veera"
+      ],
+      "release_years": [
+        1994
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1994-veera"
+      ]
+    },
+    {
+      "wikidata_id": "Q7918784",
+      "source_url": "https://www.wikidata.org/wiki/Q7918784",
+      "titles": [
+        "Velaikaran"
+      ],
+      "release_years": [
+        1987
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7959412",
+      "source_url": "https://www.wikidata.org/wiki/Q7959412",
+      "titles": [
+        "Wafadaar"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q10998844",
+      "source_url": "https://www.wikidata.org/wiki/Q10998844",
+      "titles": [
+        "Mannan"
+      ],
+      "release_years": [
+        1992
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1992-mannan"
+      ]
+    },
+    {
+      "wikidata_id": "Q11051242",
+      "source_url": "https://www.wikidata.org/wiki/Q11051242",
+      "titles": [
+        "Tyagi"
+      ],
+      "release_years": [
+        1992
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-1992-tyagi"
+      ]
+    },
+    {
+      "wikidata_id": "Q12982249",
+      "source_url": "https://www.wikidata.org/wiki/Q12982249",
+      "titles": [
+        "உறங்காத கண்கள்"
+      ],
+      "release_years": [
+        1979
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q12985351",
+      "source_url": "https://www.wikidata.org/wiki/Q12985351",
+      "titles": [
+        "Netrikkann"
+      ],
+      "release_years": [
+        1981
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q15301755",
+      "source_url": "https://www.wikidata.org/wiki/Q15301755",
+      "titles": [
+        "Raghupathi Raghavan Rajaram"
+      ],
+      "release_years": [
+        1977
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q15301971",
+      "source_url": "https://www.wikidata.org/wiki/Q15301971",
+      "titles": [
+        "Moondru Mugam"
+      ],
+      "release_years": [
+        1982
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q15301989",
+      "source_url": "https://www.wikidata.org/wiki/Q15301989",
+      "titles": [
+        "Naan Mahaan Alla"
+      ],
+      "release_years": [
+        1984
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q16250236",
+      "source_url": "https://www.wikidata.org/wiki/Q16250236",
+      "titles": [
+        "Kathanayakudu"
+      ],
+      "release_years": [
+        2008
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2008-kathanayakudu"
+      ]
+    },
+    {
+      "wikidata_id": "Q17068890",
+      "source_url": "https://www.wikidata.org/wiki/Q17068890",
+      "titles": [
+        "Lingaa"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2014-lingaa"
+      ]
+    },
+    {
+      "wikidata_id": "Q20900127",
+      "source_url": "https://www.wikidata.org/wiki/Q20900127",
+      "titles": [
+        "Kabali"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2016-kabali"
+      ]
+    },
+    {
+      "wikidata_id": "Q21095433",
+      "source_url": "https://www.wikidata.org/wiki/Q21095433",
+      "titles": [
+        "2.0"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2018-2-0"
+      ]
+    },
+    {
+      "wikidata_id": "Q30048306",
+      "source_url": "https://www.wikidata.org/wiki/Q30048306",
+      "titles": [
+        "Kaala"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2018-kaala"
+      ]
+    },
+    {
+      "wikidata_id": "Q56523863",
+      "source_url": "https://www.wikidata.org/wiki/Q56523863",
+      "titles": [
+        "Petta"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2019-petta"
+      ]
+    },
+    {
+      "wikidata_id": "Q63064236",
+      "source_url": "https://www.wikidata.org/wiki/Q63064236",
+      "titles": [
+        "Darbar"
+      ],
+      "release_years": [
+        2020
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2020-darbar"
+      ]
+    },
+    {
+      "wikidata_id": "Q77895705",
+      "source_url": "https://www.wikidata.org/wiki/Q77895705",
+      "titles": [
+        "Jack & Daniel"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q86753703",
+      "source_url": "https://www.wikidata.org/wiki/Q86753703",
+      "titles": [
+        "Annaatthe"
+      ],
+      "release_years": [],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2021-annaatthe"
+      ]
+    },
+    {
+      "wikidata_id": "Q113625011",
+      "source_url": "https://www.wikidata.org/wiki/Q113625011",
+      "titles": [
+        "Jailer"
+      ],
+      "release_years": [
+        2023
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2023-jailer"
+      ]
+    },
+    {
+      "wikidata_id": "Q122931574",
+      "source_url": "https://www.wikidata.org/wiki/Q122931574",
+      "titles": [
+        "Vettiyan"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q127118132",
+      "source_url": "https://www.wikidata.org/wiki/Q127118132",
+      "titles": [
+        "Coolie"
+      ],
+      "release_years": [
+        2025
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2025-coolie"
+      ]
+    },
+    {
+      "wikidata_id": "Q133255153",
+      "source_url": "https://www.wikidata.org/wiki/Q133255153",
+      "titles": [
+        "Jailer 3"
+      ],
+      "release_years": [
+        2026
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    }
+  ]
+}

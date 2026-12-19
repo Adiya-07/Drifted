@@ -19,10 +19,12 @@ class CatalogTests(unittest.TestCase):
         cls.strict = AnswerMatcher(cls.catalog)
 
     def test_counts(self):
-        expected = {"district-tn":38,"district-kl":14,"district-ka":31,"district-ap":28,"district-tg":33}
+        expected = {"district-tn":38,"district-kl":14,"district-ka":31,"district-ap":28,"district-tg":33,
+                    "cinema-rajinikanth":47,"cinema-dulquer-salmaan":28,
+                    "cinema-puneeth-rajkumar":34,"cinema-allu-arjun":24}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 144)
+        self.assertEqual(audit(self.catalog)["total_answers"], 277)
 
     def test_every_canonical_name(self):
         for question in self.catalog["questions"]:

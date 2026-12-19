@@ -1,57 +1,76 @@
-# Tea Kadai — Phase 1.1
+# Tea Kadai
 
-Tea Kadai is a daily South Indian rarity trivia game in development. This milestone creates a source-backed and versioned catalog, a local answer checker, and testable data quality rules.
+Tea Kadai is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## What is included
+## Current milestone: Phase 1.2
 
-- Five district questions using a snapshot reviewed on 19 December 2026.
-- 144 canonical district names: Tamil Nadu (38), Kerala (14), Karnataka (31), Andhra Pradesh (28), Telangana (33).
-- 250 proposed aliases, including regional writing systems, older names, and common transliterations. These are curated for playtesting and await independent native-speaker/alias verification before public use.
-- Source URLs and explicit question scope, maintained in the manifest. Canonical lists were manually transcribed from retrieved directory information, then cross-checked for completeness and recent changes. Karnataka and Andhra Pradesh also use secondary transcriptions of the NIC directories as documented in the manifest.
-- A reusable CSV importer with checks for duplicate IDs, duplicate canonical names, missing source references, dangling aliases and missing expected rows.
-- Matching that is Unicode-aware and question-scoped. A matching alias resolves to the same ID. A possible typo requires confirmation; an ambiguous match lists candidates. A missing answer is marked not found and may be reviewed.
+The catalog contains nine date-versioned questions, 277 canonical answers and 603 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. Scoring and the web game are still in development.
 
-## Try it on Windows or Linux
+| Geography | Answers | Cinema | Answers |
+| --- | ---: | --- | ---: |
+| Tamil Nadu districts | 38 | Rajinikanth, 1990–2025, any language | 47 |
+| Kerala districts | 14 | Dulquer Salmaan, Malayalam, 2012–2025 | 28 |
+| Karnataka districts | 31 | Puneeth Rajkumar, Kannada, 2002–2022 | 34 |
+| Andhra Pradesh districts | 28 | Allu Arjun, Telugu, 2001–2024 | 24 |
+| Telangana districts | 33 | | |
+| Total | 144 | Total | 133 |
 
-Requires Python 3.10 or newer. No external packages.
+The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
 
-Open a terminal in the extracted project directory:
+## Quick start
+
+Python 3.10 or newer is sufficient. The local catalog and test suite require no third-party packages or network access.
 
 ```sh
 python -m engine build
 python -m engine audit
+python -m engine questions
 python -m unittest discover -s tests -v
 python -m engine check district-tn Kovai --playtest
-python -m engine check district-tn "கோவை மாவட்டம்" --playtest
-python -m engine check district-ka Bengaluru --playtest
-python -m engine check district-tn Coimbatoree --playtest
+python -m engine check cinema-rajinikanth "Ra.One"
+python -m engine check cinema-rajinikanth "Yejaman"
+python -m engine check cinema-allu-arjun "DJ" --playtest
+python -m engine check cinema-dulquer-salmaan "Kalki 2898 AD"
 ```
 
-Use python3 instead of python if that is the Python command on your machine. The --playtest switch enables provisional aliases; canonical names and reviewed aliases work without it.
+Use python3 if that is the installed command on your machine. On Windows terminals with encoding issues, enable UTF-8 with `$env:PYTHONUTF8 = "1"` in PowerShell.
 
-## Data maintenance
+The matcher recognizes canonical titles and reviewed aliases by default. Add `--playtest` for provisional spelling, transliteration and native-language aliases. Possible typos are suggestions requiring confirmation. Ambiguous titles return candidates including the release year and languages.
 
-The source of truth is in data/:
+## Source discovery and review
 
-- manifest.json — question IDs, versions, date, sources and expected answer counts.
-- answers.csv — stable entity IDs, question membership, canonical names, and references.
-- aliases.csv — alternate written forms and review status.
-- review-template.csv — optional template to report missing or ambiguous input.
+Phase 1.2 adds a reusable film/credit model and live Wikidata cast discovery.
 
-Preserve answer IDs if a district is renamed or an alias changes. Never quietly modify the answer set for a released daily challenge; make a new question version. Expand the sources manifest for new categories. The current importer can ingest new question and answer rows with this same schema.
+```sh
+python -m engine discover-films cinema-rajinikanth --output build/rajinikanth-candidates.json
+python -m engine discover-films cinema-allu-arjun --output build/allu-arjun-candidates.json
+```
 
-All proposed aliases are explicitly marked pending review. The matcher defaults to canonical names and reviewed aliases; playtests can opt in to provisional aliases. After verifying an alias, update its basis to reviewed. Do not accept a town merely because it is the headquarters of a district. For example, Ooty is the headquarters of The Nilgiris. The district question expects The Nilgiris. Bangalore alone can refer to multiple entry names, so playtesting asks for clarification.
+The optional discovery command queries the public Wikidata Query Service. No API key is needed. You can supply previously downloaded SPARQL JSON using `--from-json path/to/results.json` rather than accessing the network. Discovery groups records by Wikidata entity identifier, retains missing dates and languages for investigation, flags possible scope mismatches, and suggests existing catalog matches by normalized title. It never changes approved data or publishes new answers.
 
-The built files in build/ are derived outputs, not the editable records. Rebuild after changes. The supplied build and audit can be regenerated locally.
+The four queries were run successfully during Phase 1.2 on 19 December 2026 and returned 260 candidate entities (160 Rajinikanth, 40 Dulquer Salmaan, 36 Puneeth Rajkumar, 24 Allu Arjun). The snapshots in `data/candidates/` are retained as captured before the follow-up reviews. They include films outside the question windows, incomplete records and potential incorrect credits. Title matches are only hints. For example, Wikidata returned the Japanese release year for Muthu; the question uses the original film's release year. Some actor credits were not corroborated.
 
-## Dataset source and use
+`data/candidate_reviews.csv` records follow-up decisions for the 20 initially unmatched candidates requiring review, including alias additions, confirmed exclusions and unverified credits requiring further investigation. Approved and provisional aliases are stored separately by status. Other title-matched candidate rows have not all been independently researched. The seed datasets use credited filmography reference lists as documented in the manifest; Wikidata supplements those sources and is not assumed complete.
 
-The primary records are factual place names. URLs identify the directories and cross-checks consulted; third-party pages and assets themselves are not redistributed. Before adding new datasets, check the source's reuse terms and record rights/attribution as appropriate. A directory snapshot is not a guarantee against future renaming or reorganization.
+Wikidata structured data is released under CC0. See [Wikidata licensing](https://www.wikidata.org/wiki/Wikidata:Licensing) and [data access](https://www.wikidata.org/wiki/Wikidata:Data_access). Filmographic records contain factual titles, dates, language and credit classifications. Source URLs identify the directories, actor sites, filmographies and cross-checks consulted. Site text, movie artwork and other copyrighted media are not redistributed.
 
-## Phase boundary
+## Data model
 
-This is Phase 1.1. CSV ingestion, canonical coverage, conservative matching, and sample spelling handling are implemented. Live source connectors, alias review UI/workflow, fuzzy matching evaluation on independent player examples, missing-answer verification, database/API deployment, rarity estimation and the game UI remain future work. No popularity values or player statistics are fabricated.
+- `data/manifest.json` — versioned question scope, source references, expected count and (for filmography questions) person ID, release year window, original language and eligible credit types.
+- `data/answers.csv` and `data/aliases.csv` — canonical geography records and optional aliases.
+- `data/films.csv` — reusable stable IDs, title, original release year, languages and format.
+- `data/film_credits.csv` — mappings from film to credited person, credit type and source IDs.
+- `data/film_aliases.csv` — alternate titles and spelling/review status keyed by film ID.
+- `data/candidates/` and `data/candidate_reviews.csv` — review-only cross-checks, never used directly for accepted answers.
+- `data/review-template.csv` — provide a question ID, an answer, intended canonical name and source when available.
+- `build/catalog.json` — deterministic generated catalog. Edit the source data and rebuild. This file is ignored by Git.
 
-## Help wanted
+Film answers are generated automatically by filtering credits within each question's scope. The same film may appear in multiple questions with a shared film ID and distinct question-specific answer IDs. Duplicate titles automatically get year-qualified display names and, when needed, languages. A bare ambiguous title asks the player to choose. Every eligible film accepts its canonical title plus the release year. Numeric punctuation such as `2.0` is preserved.
 
-Try the checker or send us a correct answer that is missing, an accepted but unjustified answer, an alternate spelling, or a native-language correction. Specify the question and intended district. A source link is helpful when an unfamiliar answer is involved. Send the report rows or simply share the examples in chat. This is especially useful for Tamil, Malayalam, Kannada, and Telugu names and ambiguous cases. The user does not need to manually assemble full district lists.
+Preserve established IDs when names or spellings change. When a released challenge needs changes, create a new question version instead of silently changing prior scores. Changes to a dataset should update its expected answer count only after reconciling the source records.
+
+## Testing and what's next
+
+The audit and unit tests check five district counts, four cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. GitHub Actions runs on Windows and Ubuntu.
+
+The current catalog is an initial playtest bank with four filmographies. More actors, directors, films and other categories will require source-backed additions and player feedback. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Rarity calculation, a production answer-review tool, database hosting, APIs and the game interface are future milestones.

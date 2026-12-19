@@ -15,7 +15,12 @@ from urllib.parse import urlparse
 def normalize(value: str) -> str:
     """Ignore casing and separators, retaining script letters and vowel marks."""
     text = unicodedata.normalize("NFKC", value).casefold()
-    return "".join(c for c in text if unicodedata.category(c)[0] in "LMN")
+    # Preserve a decimal point between digits, e.g. 2.0 is a different title
+    # from 20. Other punctuation and separators remain insignificant.
+    return "".join(c for i,c in enumerate(text)
+                   if unicodedata.category(c)[0] in "LMN"
+                   or (c == "." and 0 < i < len(text)-1
+                       and text[i-1].isdecimal() and text[i+1].isdecimal()))
 
 
 def read_csv(path: Path, columns: set[str]) -> list[dict[str, str]]:
@@ -70,6 +75,8 @@ def build_catalog(data_dir: Path) -> dict[str, Any]:
             raise ValueError(f"Duplicate answer ID: {aid}")
         if qid not in questions:
             raise ValueError(f"Unknown question: {qid}")
+        if questions[qid].get("filmography") is not None:
+            raise ValueError(f"Filmography answers must come from film credits: {qid}")
         key = normalize(name)
         if not key:
             raise ValueError(f"Blank canonical answer: {aid}")
@@ -98,6 +105,19 @@ def build_catalog(data_dir: Path) -> dict[str, Any]:
             raise ValueError(f"Exact duplicate alias: {aid}/{alias}")
         seen_aliases.add((aid,alias))
         entities[aid]["aliases"].append({"text": alias, "basis": basis})
+
+    if any(q.get("filmography") is not None for q in questions.values()):
+        from .cinema import filmography_answers
+
+        for qid, projected in filmography_answers(data_dir, questions, set(sources)).items():
+            for entity in projected:
+                aid = entity["id"]
+                key = normalize(entity["name"])
+                if aid in entities or key in canonical_keys[qid]:
+                    raise ValueError(f"Duplicate projected film answer: {aid}")
+                entities[aid] = entity
+                canonical_keys[qid].add(key)
+                questions[qid]["answers"].append(entity)
 
     for qid, question in questions.items():
         if len(question["answers"]) != question["expected_answers"]:
