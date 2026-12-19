@@ -1,6 +1,7 @@
 """Phase 2.1: isolated synthetic frequency, snapshot and locale tests."""
 import copy
 import json
+import os
 import sqlite3
 import subprocess
 import sys
@@ -281,3 +282,16 @@ class FrequencyTests(unittest.TestCase):
         self.assertEqual(result["rarity"]["label_language"],"te")
         self.assertEqual(result["rarity"]["sample_size"],1)
         self.assertEqual(run("rarity-stats",TN)["sample_size"],2)
+
+    def test_cli_native_scripts_with_legacy_windows_encoding(self):
+        # Reproduce the Windows pipe failure on every CI runner, regardless
+        # of its system locale or Python UTF-8 mode.
+        env = {**os.environ, "PYTHONUTF8":"0", "PYTHONIOENCODING":"cp1252"}
+        base = [sys.executable, "-m", "engine", "--rarity-db", str(self.db), "rarity-tiers"]
+        for locale in ("ta", "ml", "te", "kn"):
+            with self.subTest(locale=locale):
+                result = subprocess.run(base+["--locale",locale],cwd=DATA.parent,env=env,
+                                        stdout=subprocess.PIPE,stderr=subprocess.PIPE,check=True)
+                decoded = result.stdout.decode("utf-8")
+                self.assertEqual(json.loads(decoded),tier_guide(locale))
+                self.assertIn(tier_guide(locale)["tiers"][2]["label"],decoded)

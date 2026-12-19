@@ -2,6 +2,7 @@
 import argparse
 import json
 import sqlite3
+import sys
 from pathlib import Path
 
 from .catalog import audit, build_catalog
@@ -9,6 +10,12 @@ from .match import AnswerMatcher
 
 
 def main() -> None:
+    # JSON and native-script output always use UTF-8, including when stdout is
+    # redirected to a subprocess pipe on a legacy Windows ANSI code page.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="strict")
+    if hasattr(sys.stderr, "reconfigure"):
+        sys.stderr.reconfigure(encoding="utf-8", errors="backslashreplace")
     parser = argparse.ArgumentParser(description="South Indian trivia dataset builder")
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent.parent/"data")
     parser.add_argument("--reviews-db", type=Path, default=Path("build/reviews.sqlite3"), help="Private local correction queue.")

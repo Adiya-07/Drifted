@@ -43,7 +43,7 @@ python -m engine check cinema-allu-arjun "DJ" --playtest
 python -m engine check cinema-dulquer-salmaan "Kalki 2898 AD"
 ```
 
-Use python3 if that is the installed command on your machine. On Windows terminals with encoding issues, enable UTF-8 with `$env:PYTHONUTF8 = "1"` in PowerShell.
+Use python3 if that is the installed command on your machine. The CLI emits UTF-8 on both direct terminals and redirected pipes, including on Windows. If your terminal font does not display regional scripts, use a font with the relevant script support. The optional `$env:PYTHONUTF8 = "1"` PowerShell setting also enables UTF-8 for other Python processes.
 
 The matcher recognizes canonical titles and reviewed aliases by default. Add `--playtest` for provisional spelling, transliteration and native-language aliases. Possible typos are suggestions requiring confirmation. Ambiguous titles return candidates including the release year and languages.
 
@@ -170,6 +170,6 @@ Preserve established IDs when names or spellings change. When a released challen
 
 ## Testing and what's next
 
-The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. Correction tests cover persistence, concurrent duplicate submissions, scope checks, approval, rejection, evidence validation, stale versions, staged aliases and new answers, privacy and the CLI. Rarity tests check the Wilson calculation, multilingual labels, cold-start behavior, vote deduplication, concurrency, exact question isolation and frozen scoring receipts. GitHub Actions runs on Windows and Ubuntu.
+The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. Correction tests cover persistence, concurrent duplicate submissions, scope checks, approval, rejection, evidence validation, stale versions, staged aliases and new answers, privacy and the CLI. Rarity tests check the Wilson calculation, multilingual labels, cold-start behavior, vote deduplication, concurrency, exact question isolation and frozen scoring receipts. GitHub Actions runs on Ubuntu and Windows with Python 3.12, plus Windows with Python 3.13. The CLI regression suite explicitly checks native script output with UTF-8 mode disabled and a legacy Windows cp1252 output encoding.
 
 The current catalog is an initial playtest bank with twelve filmographies. More actors, directors, composers and other categories will require source-backed additions and player feedback. Filmography reference lists can be incomplete or incorrect, and the year windows are intentional. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Daily rounds, calibration recruitment, authenticated online moderation, database hosting, APIs and the game interface are future milestones.
