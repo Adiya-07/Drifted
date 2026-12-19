@@ -75,6 +75,72 @@
       "url": "https://www.telangana.gov.in/about/districts/",
       "publisher": "Government of Telangana",
       "kind": "official_directory"
+    },
+    "rajini-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Rajinikanth_filmography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Only factual titles, dates and credits are recorded; source text and assets are not redistributed."
+    },
+    "rajini-ra-one": {
+      "url": "https://indianexpress.com/article/entertainment/entertainment-others/rajnikanth-plays-chitti-in-srks-ra-one/",
+      "publisher": "Indian Express",
+      "kind": "reporting",
+      "note": "Only factual titles, dates and credits are recorded; source text and assets are not redistributed."
+    },
+    "rajini-bhagya": {
+      "url": "https://timesofindia.indiatimes.com/entertainment/bengali/movies/did-you-know/when-rajinikanth-gave-a-surprise-special-appearance-in-a-bengali-film/articleshow/87020654.cms",
+      "publisher": "Times of India",
+      "kind": "reporting",
+      "note": "Only factual titles, dates and credits are recorded; source text and assets are not redistributed."
+    },
+    "rajini-shanti": {
+      "url": "https://en.wikipedia.org/wiki/Shanti_Kranti",
+      "publisher": "Wikipedia",
+      "kind": "film_entry",
+      "note": "Only factual titles, dates and credits are recorded; source text and assets are not redistributed."
+    },
+    "dulquer-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Dulquer_Salmaan_filmography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Only factual titles, dates and credits are recorded; source text and assets are not redistributed."
+    },
+    "dulquer-site": {
+      "url": "https://dulquer.com/malayalam-movies/",
+      "publisher": "Dulquer Salmaan",
+      "kind": "actor_site",
+      "note": "Only factual titles, dates and credits are recorded; source text and assets are not redistributed."
+    },
+    "puneeth-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Puneeth_Rajkumar_filmography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Only factual titles, dates and credits are recorded; source text and assets are not redistributed."
+    },
+    "puneeth-fan-list": {
+      "url": "https://www.drpuneethrajkumar.com/actor",
+      "publisher": "Dr. Puneeth Rajkumar fan site",
+      "kind": "secondary_filmography",
+      "note": "Only factual titles, dates and credits are recorded; source text and assets are not redistributed."
+    },
+    "allu-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Allu_Arjun#Filmography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Only factual titles, dates and credits are recorded; source text and assets are not redistributed."
+    },
+    "wikidata-query": {
+      "url": "https://query.wikidata.org/sparql",
+      "publisher": "Wikidata",
+      "kind": "candidate_discovery_cc0",
+      "note": "Only factual titles, dates and credits are recorded; source text and assets are not redistributed."
+    },
+    "dulquer-margamkali": {
+      "url": "https://en.wikipedia.org/wiki/Margamkali_(film)",
+      "publisher": "Wikipedia",
+      "kind": "film_entry",
+      "note": "Narration credit; not eligible for on-screen appearance prompt."
     }
   },
   "questions": [
@@ -186,6 +252,126 @@
         "ಜಿಲ್ಲೆ",
         "జిల్లా"
       ]
+    },
+    {
+      "id": "cinema-rajinikanth",
+      "prompt": "Name a feature film with an appearance by Rajinikanth, released from 1990 to 2025.",
+      "category": "cinema",
+      "scope": "Rajinikanth",
+      "expected_answers": 47,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original release in the specified years/language(s). Lead and supporting roles, cameos, motion capture and appearances in film songs count. Documentaries, short films, voice-only narration, producing-only credits, and TV series do not count. Separate original language productions with distinct titles and cast credits count separately; dubbed titles are aliases when verified.",
+      "source_ids": [
+        "rajini-filmography",
+        "rajini-ra-one",
+        "rajini-bhagya",
+        "rajini-shanti"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "rajinikanth",
+        "start_year": 1990,
+        "end_year": 2025,
+        "languages": [],
+        "credit_kinds": [
+          "acting",
+          "cameo",
+          "motion_capture",
+          "song_appearance"
+        ],
+        "wikidata_person_id": "Q60068"
+      }
+    },
+    {
+      "id": "cinema-dulquer-salmaan",
+      "prompt": "Name a Malayalam-language feature film with an appearance by Dulquer Salmaan, released from 2012 to 2025.",
+      "category": "cinema",
+      "scope": "Dulquer Salmaan",
+      "expected_answers": 28,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original release in the specified years/language(s). Lead and supporting roles, cameos, motion capture and appearances in film songs count. Documentaries, short films, voice-only narration, producing-only credits, and TV series do not count. Separate original language productions with distinct titles and cast credits count separately; dubbed titles are aliases when verified.",
+      "source_ids": [
+        "dulquer-filmography",
+        "dulquer-site",
+        "dulquer-margamkali"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "dulquer-salmaan",
+        "start_year": 2012,
+        "end_year": 2025,
+        "languages": [
+          "Malayalam"
+        ],
+        "credit_kinds": [
+          "acting",
+          "cameo",
+          "motion_capture",
+          "song_appearance"
+        ],
+        "wikidata_person_id": "Q1105021"
+      }
+    },
+    {
+      "id": "cinema-puneeth-rajkumar",
+      "prompt": "Name a Kannada-language feature film with an appearance by Puneeth Rajkumar, released from 2002 to 2022.",
+      "category": "cinema",
+      "scope": "Puneeth Rajkumar",
+      "expected_answers": 34,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original release in the specified years/language(s). Lead and supporting roles, cameos, motion capture and appearances in film songs count. Documentaries, short films, voice-only narration, producing-only credits, and TV series do not count. Separate original language productions with distinct titles and cast credits count separately; dubbed titles are aliases when verified.",
+      "source_ids": [
+        "puneeth-filmography",
+        "puneeth-fan-list"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "puneeth-rajkumar",
+        "start_year": 2002,
+        "end_year": 2022,
+        "languages": [
+          "Kannada"
+        ],
+        "credit_kinds": [
+          "acting",
+          "cameo",
+          "motion_capture",
+          "song_appearance"
+        ],
+        "wikidata_person_id": "Q3351697"
+      }
+    },
+    {
+      "id": "cinema-allu-arjun",
+      "prompt": "Name a Telugu-language feature film with an appearance by Allu Arjun, released from 2001 to 2024.",
+      "category": "cinema",
+      "scope": "Allu Arjun",
+      "expected_answers": 24,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original release in the specified years/language(s). Lead and supporting roles, cameos, motion capture and appearances in film songs count. Documentaries, short films, voice-only narration, producing-only credits, and TV series do not count. Separate original language productions with distinct titles and cast credits count separately; dubbed titles are aliases when verified.",
+      "source_ids": [
+        "allu-filmography"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "allu-arjun",
+        "start_year": 2001,
+        "end_year": 2024,
+        "languages": [
+          "Telugu"
+        ],
+        "credit_kinds": [
+          "acting",
+          "cameo",
+          "motion_capture",
+          "song_appearance"
+        ],
+        "wikidata_person_id": "Q642827"
+      }
     }
   ]
 }

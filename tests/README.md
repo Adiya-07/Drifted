@@ -1,3 +1,3 @@
-Run `python -m unittest discover -s tests -v`.
+Run `python -m unittest discover -s tests -v` inside the repository.
 
-The tests cover the internal data contract, every seeded canonical answer, every proposed alias (including explicit ambiguity), example typos, native scripts, wrong-scope inputs, malformed input, provenance, and failure on missing or duplicate rows. They establish consistent behavior for the supplied dataset, but are not an independent linguistic or factual audit of every alias.
+The tests cover the catalog contract, every seeded canonical answer and alias, explicit ambiguity, example typos, native-language scripts, missing data and provenance. Film tests cover credit types and language/year/format filters, numeric punctuation, shared film identity, duplicate titles, missing records and duplicate credits. Discovery tests use synthetic SPARQL rows and a mocked HTTP response without requiring the live service; additional checks verify the archived candidate snapshots and review decisions. Passing these tests demonstrates consistent behavior on the supplied dataset, but is not an independent factual or linguistic audit of all titles and aliases.

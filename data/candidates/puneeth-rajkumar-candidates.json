@@ -1,0 +1,607 @@
+{
+  "question_id": "cinema-puneeth-rajkumar",
+  "person_id": "Q3351697",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "candidate_count": 36,
+  "candidates": [
+    {
+      "wikidata_id": "Q4661312",
+      "source_url": "https://www.wikidata.org/wiki/Q4661312",
+      "titles": [
+        "Aakash"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2005-aakash"
+      ]
+    },
+    {
+      "wikidata_id": "Q4667369",
+      "source_url": "https://www.wikidata.org/wiki/Q4667369",
+      "titles": [
+        "Abhi"
+      ],
+      "release_years": [
+        2003
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2003-abhi"
+      ]
+    },
+    {
+      "wikidata_id": "Q4699623",
+      "source_url": "https://www.wikidata.org/wiki/Q4699623",
+      "titles": [
+        "Ajay"
+      ],
+      "release_years": [
+        2006
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2006-ajay"
+      ]
+    },
+    {
+      "wikidata_id": "Q4766866",
+      "source_url": "https://www.wikidata.org/wiki/Q4766866",
+      "titles": [
+        "Anna Bond"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2012-anna-bond"
+      ]
+    },
+    {
+      "wikidata_id": "Q4781780",
+      "source_url": "https://www.wikidata.org/wiki/Q4781780",
+      "titles": [
+        "Appu"
+      ],
+      "release_years": [
+        2002
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2002-appu"
+      ]
+    },
+    {
+      "wikidata_id": "Q4784400",
+      "source_url": "https://www.wikidata.org/wiki/Q4784400",
+      "titles": [
+        "Arasu"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2007-arasu"
+      ]
+    },
+    {
+      "wikidata_id": "Q4898371",
+      "source_url": "https://www.wikidata.org/wiki/Q4898371",
+      "titles": [
+        "Bettada Hoovu"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4900716",
+      "source_url": "https://www.wikidata.org/wiki/Q4900716",
+      "titles": [
+        "Bhagyavantha"
+      ],
+      "release_years": [
+        1981
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4913971",
+      "source_url": "https://www.wikidata.org/wiki/Q4913971",
+      "titles": [
+        "Bindaas"
+      ],
+      "release_years": [
+        2008
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2008-bindaas"
+      ]
+    },
+    {
+      "wikidata_id": "Q5068776",
+      "source_url": "https://www.wikidata.org/wiki/Q5068776",
+      "titles": [
+        "Chalisuva Modagalu"
+      ],
+      "release_years": [
+        1982
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5929106",
+      "source_url": "https://www.wikidata.org/wiki/Q5929106",
+      "titles": [
+        "Hudugaru"
+      ],
+      "release_years": [
+        2011
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2011-hudugaru"
+      ]
+    },
+    {
+      "wikidata_id": "Q6116189",
+      "source_url": "https://www.wikidata.org/wiki/Q6116189",
+      "titles": [
+        "Jackie"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Kannada",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2010-jackie"
+      ]
+    },
+    {
+      "wikidata_id": "Q6850755",
+      "source_url": "https://www.wikidata.org/wiki/Q6850755",
+      "titles": [
+        "Milana"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2007-milana"
+      ]
+    },
+    {
+      "wikidata_id": "Q6961946",
+      "source_url": "https://www.wikidata.org/wiki/Q6961946",
+      "titles": [
+        "Namma Basava"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2005-namma-basava"
+      ]
+    },
+    {
+      "wikidata_id": "Q7135156",
+      "source_url": "https://www.wikidata.org/wiki/Q7135156",
+      "titles": [
+        "Paramathma"
+      ],
+      "release_years": [
+        2011
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2011-paramathma"
+      ]
+    },
+    {
+      "wikidata_id": "Q7245956",
+      "source_url": "https://www.wikidata.org/wiki/Q7245956",
+      "titles": [
+        "Prithvi"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2010-prithvi"
+      ]
+    },
+    {
+      "wikidata_id": "Q7278394",
+      "source_url": "https://www.wikidata.org/wiki/Q7278394",
+      "titles": [
+        "Raaj the Showman"
+      ],
+      "release_years": [
+        2009
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2009-raaj-the-showman"
+      ]
+    },
+    {
+      "wikidata_id": "Q7278403",
+      "source_url": "https://www.wikidata.org/wiki/Q7278403",
+      "titles": [
+        "Raam"
+      ],
+      "release_years": [
+        2009
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2009-raam"
+      ]
+    },
+    {
+      "wikidata_id": "Q7913058",
+      "source_url": "https://www.wikidata.org/wiki/Q7913058",
+      "titles": [
+        "Vamshi"
+      ],
+      "release_years": [
+        2008
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2008-vamshi"
+      ]
+    },
+    {
+      "wikidata_id": "Q8046329",
+      "source_url": "https://www.wikidata.org/wiki/Q8046329",
+      "titles": [
+        "Yaare Koogadali"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2012-yaare-koogadali"
+      ]
+    },
+    {
+      "wikidata_id": "Q13161823",
+      "source_url": "https://www.wikidata.org/wiki/Q13161823",
+      "titles": [
+        "Hosa Belaku"
+      ],
+      "release_years": [
+        1982
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q15515219",
+      "source_url": "https://www.wikidata.org/wiki/Q15515219",
+      "titles": [
+        "Ninnindale"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2014-ninnindale"
+      ]
+    },
+    {
+      "wikidata_id": "Q15721457",
+      "source_url": "https://www.wikidata.org/wiki/Q15721457",
+      "titles": [
+        "Yarivanu"
+      ],
+      "release_years": [
+        1984
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q16251538",
+      "source_url": "https://www.wikidata.org/wiki/Q16251538",
+      "titles": [
+        "Maurya"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2004-maurya"
+      ]
+    },
+    {
+      "wikidata_id": "Q16251985",
+      "source_url": "https://www.wikidata.org/wiki/Q16251985",
+      "titles": [
+        "Mythri"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Kannada",
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2015-mythri"
+      ]
+    },
+    {
+      "wikidata_id": "Q16255125",
+      "source_url": "https://www.wikidata.org/wiki/Q16255125",
+      "titles": [
+        "Veera Kannadiga"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2004-veera-kannadiga"
+      ]
+    },
+    {
+      "wikidata_id": "Q17047831",
+      "source_url": "https://www.wikidata.org/wiki/Q17047831",
+      "titles": [
+        "Dheera Rana Vikrama"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q18170280",
+      "source_url": "https://www.wikidata.org/wiki/Q18170280",
+      "titles": [
+        "Power"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2014-power"
+      ]
+    },
+    {
+      "wikidata_id": "Q19571475",
+      "source_url": "https://www.wikidata.org/wiki/Q19571475",
+      "titles": [
+        "Doddmane Hudga"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2016-doddmane-hudga"
+      ]
+    },
+    {
+      "wikidata_id": "Q20900124",
+      "source_url": "https://www.wikidata.org/wiki/Q20900124",
+      "titles": [
+        "James & Alice"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q22251913",
+      "source_url": "https://www.wikidata.org/wiki/Q22251913",
+      "titles": [
+        "Chakravyuha"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2016-chakravyuha"
+      ]
+    },
+    {
+      "wikidata_id": "Q28127559",
+      "source_url": "https://www.wikidata.org/wiki/Q28127559",
+      "titles": [
+        "Raajakumara"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2017-raajakumara"
+      ]
+    },
+    {
+      "wikidata_id": "Q30647097",
+      "source_url": "https://www.wikidata.org/wiki/Q30647097",
+      "titles": [
+        "Anjani Putra"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2017-anjani-putra"
+      ]
+    },
+    {
+      "wikidata_id": "Q53779635",
+      "source_url": "https://www.wikidata.org/wiki/Q53779635",
+      "titles": [
+        "Natasaarvabhowma"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2019-natasaarvabhowma"
+      ]
+    },
+    {
+      "wikidata_id": "Q63364174",
+      "source_url": "https://www.wikidata.org/wiki/Q63364174",
+      "titles": [
+        "Yuvarathnaa"
+      ],
+      "release_years": [
+        2021
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2021-yuvarathnaa"
+      ]
+    },
+    {
+      "wikidata_id": "Q96384107",
+      "source_url": "https://www.wikidata.org/wiki/Q96384107",
+      "titles": [
+        "James"
+      ],
+      "release_years": [],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2022-james"
+      ]
+    }
+  ]
+}

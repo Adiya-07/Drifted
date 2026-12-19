@@ -22,6 +22,9 @@ class AnswerMatcher:
                 ]:
                     key = normalize(label)
                     entity = {"id": answer["id"], "name": answer["name"], "match_basis": basis}
+                    if "film_id" in answer:
+                        for field in ("film_id", "release_year", "languages"):
+                            entity[field] = answer[field]
                     if answer["id"] not in index[key] or basis == "canonical":
                         index[key][answer["id"]] = entity
             self.index[qid] = dict(index)
@@ -63,7 +66,7 @@ class AnswerMatcher:
             if scores:
                 ranked = sorted(scores.values(), key=lambda item: (-item[0], item[1]["id"]))
                 return {"status":"confirm", "candidates":[
-                    {"id":answer["id"], "name":answer["name"], "similarity":round(score,3)}
+                    {**{k:v for k,v in answer.items() if k != "match_basis"}, "similarity":round(score,3)}
                     for score,answer in ranked[:3]
                 ], "message":"Did you mean one of these? Confirm by entering its name."}
         return {"status":"not_found", "message":"Answer not found in this snapshot. It may need review."}

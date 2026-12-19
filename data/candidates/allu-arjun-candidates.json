@@ -1,0 +1,402 @@
+{
+  "question_id": "cinema-allu-arjun",
+  "person_id": "Q642827",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "candidate_count": 24,
+  "candidates": [
+    {
+      "wikidata_id": "Q59495",
+      "source_url": "https://www.wikidata.org/wiki/Q59495",
+      "titles": [
+        "Varudu"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2010-varudu"
+      ]
+    },
+    {
+      "wikidata_id": "Q3764544",
+      "source_url": "https://www.wikidata.org/wiki/Q3764544",
+      "titles": [
+        "Desamuduru"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2007-desamuduru"
+      ]
+    },
+    {
+      "wikidata_id": "Q3765021",
+      "source_url": "https://www.wikidata.org/wiki/Q3765021",
+      "titles": [
+        "Parugu"
+      ],
+      "release_years": [
+        2008
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2008-parugu"
+      ]
+    },
+    {
+      "wikidata_id": "Q4242495",
+      "source_url": "https://www.wikidata.org/wiki/Q4242495",
+      "titles": [
+        "Iddarammayilatho"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2013-iddarammayilatho"
+      ]
+    },
+    {
+      "wikidata_id": "Q4802580",
+      "source_url": "https://www.wikidata.org/wiki/Q4802580",
+      "titles": [
+        "Arya"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2004-arya"
+      ]
+    },
+    {
+      "wikidata_id": "Q4802586",
+      "source_url": "https://www.wikidata.org/wiki/Q4802586",
+      "titles": [
+        "Arya 2"
+      ],
+      "release_years": [
+        2009
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2009-arya-2"
+      ]
+    },
+    {
+      "wikidata_id": "Q4841135",
+      "source_url": "https://www.wikidata.org/wiki/Q4841135",
+      "titles": [
+        "Badrinadh"
+      ],
+      "release_years": [
+        2011
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4997836",
+      "source_url": "https://www.wikidata.org/wiki/Q4997836",
+      "titles": [
+        "Bunny"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2005-bunny"
+      ]
+    },
+    {
+      "wikidata_id": "Q5489917",
+      "source_url": "https://www.wikidata.org/wiki/Q5489917",
+      "titles": [
+        "Vedam"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2010-vedam"
+      ]
+    },
+    {
+      "wikidata_id": "Q5521175",
+      "source_url": "https://www.wikidata.org/wiki/Q5521175",
+      "titles": [
+        "Gangotri"
+      ],
+      "release_years": [
+        2003
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2003-gangotri"
+      ]
+    },
+    {
+      "wikidata_id": "Q6305601",
+      "source_url": "https://www.wikidata.org/wiki/Q6305601",
+      "titles": [
+        "Julai"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2012-julayi"
+      ]
+    },
+    {
+      "wikidata_id": "Q7278904",
+      "source_url": "https://www.wikidata.org/wiki/Q7278904",
+      "titles": [
+        "Race Gurram"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2014-race-gurram"
+      ]
+    },
+    {
+      "wikidata_id": "Q8053079",
+      "source_url": "https://www.wikidata.org/wiki/Q8053079",
+      "titles": [
+        "Yevadu"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2014-yevadu"
+      ]
+    },
+    {
+      "wikidata_id": "Q13522749",
+      "source_url": "https://www.wikidata.org/wiki/Q13522749",
+      "titles": [
+        "Happy"
+      ],
+      "release_years": [
+        2006
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2006-happy"
+      ]
+    },
+    {
+      "wikidata_id": "Q16254994",
+      "source_url": "https://www.wikidata.org/wiki/Q16254994",
+      "titles": [
+        "S/O Satyamurthy"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2015-s-o-satyamurthy"
+      ]
+    },
+    {
+      "wikidata_id": "Q18125831",
+      "source_url": "https://www.wikidata.org/wiki/Q18125831",
+      "titles": [
+        "I Am That Change"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q21095448",
+      "source_url": "https://www.wikidata.org/wiki/Q21095448",
+      "titles": [
+        "Sarainodu"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2016-sarrainodu"
+      ]
+    },
+    {
+      "wikidata_id": "Q27356397",
+      "source_url": "https://www.wikidata.org/wiki/Q27356397",
+      "titles": [
+        "Duvvada Jagannadham"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2017-dj-duvvada-jagannadham"
+      ]
+    },
+    {
+      "wikidata_id": "Q30645209",
+      "source_url": "https://www.wikidata.org/wiki/Q30645209",
+      "titles": [
+        "Naa Peru Surya"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2018-naa-peru-surya"
+      ]
+    },
+    {
+      "wikidata_id": "Q65057760",
+      "source_url": "https://www.wikidata.org/wiki/Q65057760",
+      "titles": [
+        "Ala Vaikunthapurramloo"
+      ],
+      "release_years": [
+        2020
+      ],
+      "languages": [
+        "Malayalam",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q86751411",
+      "source_url": "https://www.wikidata.org/wiki/Q86751411",
+      "titles": [
+        "Pushpa: The Rise"
+      ],
+      "release_years": [
+        2021
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2021-pushpa-the-rise"
+      ]
+    },
+    {
+      "wikidata_id": "Q112083510",
+      "source_url": "https://www.wikidata.org/wiki/Q112083510",
+      "titles": [
+        "Pushpa 2: The Rule"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2024-pushpa-2-the-rule"
+      ]
+    },
+    {
+      "wikidata_id": "Q124669109",
+      "source_url": "https://www.wikidata.org/wiki/Q124669109",
+      "titles": [
+        "The Immortal Ashwatthama"
+      ],
+      "release_years": [],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q124884276",
+      "source_url": "https://www.wikidata.org/wiki/Q124884276",
+      "titles": [
+        "AA22"
+      ],
+      "release_years": [],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    }
+  ]
+}

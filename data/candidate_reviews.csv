@@ -1,0 +1,21 @@
+person_id,wikidata_id,candidate_title,film_id,decision,evidence_url,notes
+rajinikanth,Q3523217,Yejaman,film-tamil-1993-yajaman,reviewed_alias,https://tv.apple.com/in/movie/yejaman/umc.cmc.xf3vyh58a0vy2ct7oh5jd92y,Streaming title with matching actor and film.
+rajinikanth,Q5269225,Dharma Dorai,film-tamil-1991-dharma-durai,reviewed_alias,https://www.youtube.com/watch?v=7QHu6IA-VYQ,Alternate romanization of the same 1991 title.
+rajinikanth,Q122931574,Vettiyan,film-tamil-2024-vettaiyan,proposed_alias,https://www.youtube.com/watch?v=AdHLDvPH8BU,Production teaser confirms the canonical Vettaiyan spelling; variant remains provisional.
+rajinikanth,Q4762196,Angel John,,unverified_credit,https://en.wikipedia.org/wiki/Angel_John,Published cast does not corroborate this acting credit; keep for further review.
+rajinikanth,Q6343581,Kaaryasthan,,unverified_credit,https://en.wikipedia.org/wiki/Kaaryasthan,Published cast does not corroborate this acting credit; keep for further review.
+rajinikanth,Q77895705,Jack & Daniel,,unverified_credit,https://rmdb.in/titles/6008/jack-daniel,Published cast does not corroborate this acting credit; keep for further review.
+dulquer-salmaan,Q16253831,Salala Mobiles,film-malayalam-2014-salalah-mobiles,reviewed_alias,https://www.youtube.com/watch?v=CZIQ177og8I,Official trailer uses this spelling.
+dulquer-salmaan,Q23762919,Kammatti Paadam,film-malayalam-2016-kammatipaadam,reviewed_alias,https://www.onmanorama.com/entertainment/entertainment-news/rajeev-ravi-dulquer-salmaan-titled-kammatti-paadam.html,News announcement identifies the alternate title.
+dulquer-salmaan,Q25999953,Annmaria Kalippilanu,film-malayalam-2016-annmariya-kalippilaanu,proposed_alias,https://en.wikipedia.org/wiki/Annmariya_Kalippilaanu,Likely transliteration variant; pending review.
+dulquer-salmaan,Q16255056,Vaayai Moodi Pesavum,film-tamil-2014-vaayai-moodi-pesavum,language_exclusion,https://dulquer.com/malayalam-movies/,Malayalam original version is already included under Samsaaram Arogyathinu Haanikaram; Tamil version excluded by scope.
+dulquer-salmaan,Q48672560,Karwaan,film-hindi-2018-karwaan,language_exclusion,https://en.wikipedia.org/wiki/Dulquer_Salmaan_filmography,"Hindi original, so not eligible for the Malayalam question."
+dulquer-salmaan,Q68532273,Margamkali,film-malayalam-2019-margamkali,narration_exclusion,https://en.wikipedia.org/wiki/Margamkali_(film),Narration credit; excluded.
+dulquer-salmaan,Q135901971,Kaantha,film-tamil-2025-kaantha,language_exclusion,https://en.wikipedia.org/wiki/Dulquer_Salmaan_filmography,Tamil original; excluded.
+dulquer-salmaan,Q140921099,I'm Game,,date_exclusion,https://en.wikipedia.org/wiki/Dulquer_Salmaan_filmography,Outside the fixed 2012–2025 release window; no date guessed from missing metadata.
+puneeth-rajkumar,Q17047831,Dheera Rana Vikrama,film-kannada-2015-rana-vikrama,reviewed_alias,https://www.imdb.com/title/tt4597454,Alternate expanded title corroborated in film listing.
+allu-arjun,Q4841135,Badrinadh,film-telugu-2011-badrinath,proposed_alias,https://www.justwatch.com/in/movie/badrinath,Likely alternative transliteration; pending review.
+allu-arjun,Q65057760,Ala Vaikunthapurramloo,film-telugu-2020-ala-vaikunthapurramuloo,reviewed_alias,https://www.galatta.com/kannada/movie/news/ala-vaikunthapurramloo-title-song-full-video-allu-arjun/,Alternate spelling used in coverage of title song.
+allu-arjun,Q18125831,I Am That Change,film-telugu-2014-i-am-that-change,format_exclusion,https://en.wikipedia.org/wiki/Allu_Arjun#Filmography,Short film excluded by feature-film scope.
+allu-arjun,Q124669109,The Immortal Ashwatthama,,unverified_release,https://www.wikidata.org/wiki/Q124669109,No corroborated release in scope; pending review.
+allu-arjun,Q124884276,AA22,,unverified_release,https://www.wikidata.org/wiki/Q124884276,No corroborated release in scope; pending review.

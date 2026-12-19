@@ -1,0 +1,654 @@
+{
+  "question_id": "cinema-dulquer-salmaan",
+  "person_id": "Q1105021",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "candidate_count": 40,
+  "candidates": [
+    {
+      "wikidata_id": "Q4650082",
+      "source_url": "https://www.wikidata.org/wiki/Q4650082",
+      "titles": [
+        "ABCD: American-Born Confused Desi"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2013-abcd-american-born-confused-desi"
+      ]
+    },
+    {
+      "wikidata_id": "Q6986753",
+      "source_url": "https://www.wikidata.org/wiki/Q6986753",
+      "titles": [
+        "Neelakasham Pachakadal Chuvanna Bhoomi"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2013-neelakasham-pachakadal-chuvanna-bhoomi"
+      ]
+    },
+    {
+      "wikidata_id": "Q7148306",
+      "source_url": "https://www.wikidata.org/wiki/Q7148306",
+      "titles": [
+        "Pattam Pole"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2013-pattam-pole"
+      ]
+    },
+    {
+      "wikidata_id": "Q7443528",
+      "source_url": "https://www.wikidata.org/wiki/Q7443528",
+      "titles": [
+        "Second Show"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2012-second-show"
+      ]
+    },
+    {
+      "wikidata_id": "Q7777740",
+      "source_url": "https://www.wikidata.org/wiki/Q7777740",
+      "titles": [
+        "Theevram"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2012-theevram"
+      ]
+    },
+    {
+      "wikidata_id": "Q7902166",
+      "source_url": "https://www.wikidata.org/wiki/Q7902166",
+      "titles": [
+        "Ustad Hotel"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2012-ustad-hotel"
+      ]
+    },
+    {
+      "wikidata_id": "Q13422356",
+      "source_url": "https://www.wikidata.org/wiki/Q13422356",
+      "titles": [
+        "5 Sundarikal"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2013-5-sundarikal"
+      ]
+    },
+    {
+      "wikidata_id": "Q16252509",
+      "source_url": "https://www.wikidata.org/wiki/Q16252509",
+      "titles": [
+        "Njan"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2014-njaan"
+      ]
+    },
+    {
+      "wikidata_id": "Q16253831",
+      "source_url": "https://www.wikidata.org/wiki/Q16253831",
+      "titles": [
+        "Salala Mobiles"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q16253859",
+      "source_url": "https://www.wikidata.org/wiki/Q16253859",
+      "titles": [
+        "Samsaaram Aarogyathinu Haanikaram"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2014-samsaaram-arogyathinu-haanikaram"
+      ]
+    },
+    {
+      "wikidata_id": "Q16255056",
+      "source_url": "https://www.wikidata.org/wiki/Q16255056",
+      "titles": [
+        "Vaayai Moodi Pesavum"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q16255218",
+      "source_url": "https://www.wikidata.org/wiki/Q16255218",
+      "titles": [
+        "Vikramadithyan"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2014-vikramadithyan"
+      ]
+    },
+    {
+      "wikidata_id": "Q16837651",
+      "source_url": "https://www.wikidata.org/wiki/Q16837651",
+      "titles": [
+        "Bengaluru Days"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2014-bangalore-days"
+      ]
+    },
+    {
+      "wikidata_id": "Q18210077",
+      "source_url": "https://www.wikidata.org/wiki/Q18210077",
+      "titles": [
+        "O Kadhal Kanmani"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q18343393",
+      "source_url": "https://www.wikidata.org/wiki/Q18343393",
+      "titles": [
+        "100 Days of Love"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2015-100-days-of-love"
+      ]
+    },
+    {
+      "wikidata_id": "Q21034397",
+      "source_url": "https://www.wikidata.org/wiki/Q21034397",
+      "titles": [
+        "Charlie"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2015-charlie"
+      ]
+    },
+    {
+      "wikidata_id": "Q23013663",
+      "source_url": "https://www.wikidata.org/wiki/Q23013663",
+      "titles": [
+        "Kali"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2016-kali"
+      ]
+    },
+    {
+      "wikidata_id": "Q23762919",
+      "source_url": "https://www.wikidata.org/wiki/Q23762919",
+      "titles": [
+        "Kammatti Paadam"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q25218790",
+      "source_url": "https://www.wikidata.org/wiki/Q25218790",
+      "titles": [
+        "Parava"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2017-parava"
+      ]
+    },
+    {
+      "wikidata_id": "Q25999953",
+      "source_url": "https://www.wikidata.org/wiki/Q25999953",
+      "titles": [
+        "Annmaria Kalippilanu"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q27037196",
+      "source_url": "https://www.wikidata.org/wiki/Q27037196",
+      "titles": [
+        "Jomonte Suvisheshangal"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2017-jomonte-suvisheshangal"
+      ]
+    },
+    {
+      "wikidata_id": "Q27964498",
+      "source_url": "https://www.wikidata.org/wiki/Q27964498",
+      "titles": [
+        "Solo"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2017-solo"
+      ]
+    },
+    {
+      "wikidata_id": "Q28974067",
+      "source_url": "https://www.wikidata.org/wiki/Q28974067",
+      "titles": [
+        "Comrade in America"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2017-comrade-in-america"
+      ]
+    },
+    {
+      "wikidata_id": "Q39048745",
+      "source_url": "https://www.wikidata.org/wiki/Q39048745",
+      "titles": [
+        "Mahanati"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q48671740",
+      "source_url": "https://www.wikidata.org/wiki/Q48671740",
+      "titles": [
+        "Kannum Kannum Kollaiyadaithaal"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q48672560",
+      "source_url": "https://www.wikidata.org/wiki/Q48672560",
+      "titles": [
+        "Karwaan"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Hindi",
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q55641347",
+      "source_url": "https://www.wikidata.org/wiki/Q55641347",
+      "titles": [
+        "Oru Yamandan Premakadha"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2019-oru-yamandan-premakadha"
+      ]
+    },
+    {
+      "wikidata_id": "Q68532273",
+      "source_url": "https://www.wikidata.org/wiki/Q68532273",
+      "titles": [
+        "Margamkali"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q97258346",
+      "source_url": "https://www.wikidata.org/wiki/Q97258346",
+      "titles": [
+        "Varane Avashyamund"
+      ],
+      "release_years": [
+        2020
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2020-varane-avashyamund"
+      ]
+    },
+    {
+      "wikidata_id": "Q98447905",
+      "source_url": "https://www.wikidata.org/wiki/Q98447905",
+      "titles": [
+        "Maniyarayile Ashokan"
+      ],
+      "release_years": [
+        2020
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2020-maniyarayile-ashokan"
+      ]
+    },
+    {
+      "wikidata_id": "Q104821625",
+      "source_url": "https://www.wikidata.org/wiki/Q104821625",
+      "titles": [
+        "Hey Sinamika"
+      ],
+      "release_years": [
+        2022
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q105102350",
+      "source_url": "https://www.wikidata.org/wiki/Q105102350",
+      "titles": [
+        "Kurup"
+      ],
+      "release_years": [
+        2021
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2021-kurup"
+      ]
+    },
+    {
+      "wikidata_id": "Q106609948",
+      "source_url": "https://www.wikidata.org/wiki/Q106609948",
+      "titles": [
+        "Salute"
+      ],
+      "release_years": [],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2022-salute"
+      ]
+    },
+    {
+      "wikidata_id": "Q112430183",
+      "source_url": "https://www.wikidata.org/wiki/Q112430183",
+      "titles": [
+        "Kalki 2898 AD"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Hindi",
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q113455828",
+      "source_url": "https://www.wikidata.org/wiki/Q113455828",
+      "titles": [
+        "Sita Ramam"
+      ],
+      "release_years": [
+        2022
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q115518140",
+      "source_url": "https://www.wikidata.org/wiki/Q115518140",
+      "titles": [
+        "King of Kotha"
+      ],
+      "release_years": [
+        2023
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2023-king-of-kotha"
+      ]
+    },
+    {
+      "wikidata_id": "Q125453590",
+      "source_url": "https://www.wikidata.org/wiki/Q125453590",
+      "titles": [
+        "Lucky Baskhar"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q134972728",
+      "source_url": "https://www.wikidata.org/wiki/Q134972728",
+      "titles": [
+        "Lokah Chapter 1: Chandra"
+      ],
+      "release_years": [
+        2025
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2025-lokah-chapter-1-chandra"
+      ]
+    },
+    {
+      "wikidata_id": "Q135901971",
+      "source_url": "https://www.wikidata.org/wiki/Q135901971",
+      "titles": [
+        "Kaantha"
+      ],
+      "release_years": [],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q140921099",
+      "source_url": "https://www.wikidata.org/wiki/Q140921099",
+      "titles": [
+        "I'm Game"
+      ],
+      "release_years": [],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    }
+  ]
+}
