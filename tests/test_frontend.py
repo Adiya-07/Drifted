@@ -23,7 +23,7 @@ class FrontendTests(unittest.TestCase):
         self.assertIn("text/html", response.headers["content-type"])
         self.assertIn("Niche", response.text)
         self.assertIn("/static/app.mjs", response.text)
-        for name in ("style.css", "app.mjs", "result.mjs", "preview.mjs", "preview.html"):
+        for name in ("style.css", "app.mjs", "result.mjs", "drop.mjs", "preview.mjs", "preview.html"):
             with self.subTest(name=name):
                 asset = self.client.get("/static/" + name)
                 self.assertEqual(asset.status_code, 200)
@@ -35,7 +35,7 @@ class FrontendTests(unittest.TestCase):
             self.assertEqual(self.client.get("/static/assets/" + name + ".webp").status_code, 404)
         self.assertNotIn("tea-stage", self.client.get("/").text)
         self.assertIn('id="last-result"', self.client.get("/").text)
-        self.assertIn('id="score-meter"', self.client.get("/").text)
+        self.assertIn('id="result-drop"', self.client.get("/").text)
 
     def test_private_files_not_served(self):
         for url in ("/static/../data", "/static/%2e%2e/engine/api.py",

@@ -8,7 +8,7 @@ class Element {
   constructor(){
     this.hidden=false;this.disabled=false;this.value="";this.textContent="";this.children=[];
     this.attributes={};this.listeners={};const classes=new Set();
-    this.classList={add:(...items)=>items.forEach(x=>classes.add(x)),toggle:(x,on)=>on?classes.add(x):classes.delete(x),contains:x=>classes.has(x)};
+    this.classList={add:(...items)=>items.forEach(x=>classes.add(x)),remove:(...items)=>items.forEach(x=>classes.delete(x)),toggle:(x,on)=>on?classes.add(x):classes.delete(x),contains:x=>classes.has(x)};
     this.style={setProperty:(k,v)=>this.style[k]=v};
   }
   replaceChildren(...items){this.children=items}
@@ -81,13 +81,13 @@ test("game controller: start, correction, report, valid answer, skip, share",asy
     $("suggestions").children[0].listeners.click();
     assert.equal($("answer").value,"Coimbatore");
     $("answer-form").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("score").textContent,"75");assert.equal($("position").textContent,"Question 2 of 2");
+    assert.equal($("score").textContent,"75");assert.equal($("game-drop").attributes["aria-valuenow"],"75");assert.equal($("position").textContent,"Question 2 of 2");
     assert.equal($("last-result").hidden,false);assert.ok($("last-result").classList.contains("deep_cut"));
     assert.equal($("feedback").hidden,true);
     await $("pass-button").listeners.click();await tick();
     assert.equal($("results").hidden,false);assert.equal($("game").hidden,true);
     assert.equal($("final-score").textContent,"75");assert.equal($("score-max").textContent,"/ 200");
-    assert.equal($("result-tiles").children.length,2);
+    assert.equal($("result-tiles").children.length,2);assert.equal($("result-drop").attributes["aria-valuenow"],"75");
     await $("share-button").listeners.click();
     assert.ok(shared.includes("75/200 points"));assert.ok(!shared.includes("Coimbatore"));
     assert.equal($("global-message").hidden,true);
@@ -95,5 +95,37 @@ test("game controller: start, correction, report, valid answer, skip, share",asy
     Object.assign(globalThis,old);
     if(navDescriptor)Object.defineProperty(globalThis,"navigator",navDescriptor);
     else delete globalThis.navigator;
+  }
+});
+
+test("drop animation starts at zero, descends to earned position, and replays",async()=>{
+  const oldDocument=globalThis.document;
+  const oldFrame=globalThis.requestAnimationFrame;
+  const oldMedia=globalThis.matchMedia;
+  const frames=[];
+  globalThis.document={createElement:()=>new Element()};
+  globalThis.requestAnimationFrame=fn=>{frames.push(fn);return frames.length};
+  globalThis.matchMedia=()=>({matches:false});
+  try{
+    const {renderDrop}=await import("../frontend/drop.mjs");
+    const board=new Element();
+    const card={total_points:6000,question_count:8,ranked_questions:8};
+    renderDrop(board,card,{replay:true});
+    const lane=board.children[1].children[0],fill=lane.children[0],token=lane.children[1];
+    assert.equal(token.style.top,"0%");
+    frames.shift()();frames.shift()();
+    assert.equal(token.style.top,"75%");assert.equal(fill.style.height,"75%");
+    renderDrop(board,{...card,total_points:7000});
+    assert.equal(token.style.top,"87.5%");
+    renderDrop(board,{...card,total_points:8000},{replay:true});
+    assert.equal(token.style.top,"0%");
+    frames.shift()();frames.shift()();
+    assert.equal(token.style.top,"100%");
+    renderDrop(board,{...card,total_points:null,ranked_questions:0});
+    assert.equal(token.style.top,"0%");assert.equal(board.attributes["aria-valuetext"],"Practice, no ranked score");
+  }finally{
+    globalThis.document=oldDocument;
+    globalThis.requestAnimationFrame=oldFrame;
+    globalThis.matchMedia=oldMedia;
   }
 });

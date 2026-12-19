@@ -116,9 +116,6 @@ export function renderScoreSummary(card,lookup){
   lookup("final-score").textContent=String(s.score);
   lookup("score-max").textContent="/ "+s.max+(s.practice?" correct":"");
   lookup("result-description").textContent=s.practice?"Practice round":s.description;
-  lookup("score-meter").hidden=s.practice;
-  lookup("score-meter").setAttribute("aria-valuenow",String(s.percentage??0));
-  lookup("score-meter-fill").style.width=(s.percentage??0)+"%";
   lookup("result-coverage").textContent=s.practice?"Rarity scoring is waiting for more player responses.":card.ranked_questions+"/"+card.question_count+" questions ranked.";
   lookup("final-summary").textContent=s.description+(card.timed_out?" · "+card.timed_out+" timed out":"");
   renderAnswerList(lookup("result-tiles"),card);

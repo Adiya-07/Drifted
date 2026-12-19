@@ -2,7 +2,7 @@
 
 Niche is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.2 — Focused daily game
+## Current milestone: Phase 3.2 — Daily drop
 
 The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
@@ -38,15 +38,20 @@ Open **http://127.0.0.1:8000/**. The browser uses the existing guest-session
 API and server deadline. It stores the guest token and reaction language on
 this device. No account or deployment is required for local play.
 
-The compact dark interface shows one question at a time, a server-controlled
-timer, a rarity-coloured progress strip and the most recent accepted answer.
+The dark interface shows one question at a time, a server-controlled timer,
+a rarity-coloured progress strip and a vertical score-driven drop. The token
+moves continuously down the score scale as ranked points are earned; the final
+result replays the descent. The marker reaches the bottom at the full round
+maximum (800 for eight questions). Practice rounds remain at the top without
+a fictitious rank. The labels on the depth scale are cumulative score
+milestones, not answer rarity probabilities.
 The results list displays the earned tier, points and actual prior-response
 counts when ranked. Scores are the accumulated rarity points divided by ten
 (800 maximum for a fully ranked eight-question daily). Partially ranked rounds
 display their actual ranked maximum; practice rounds display correctness only.
 The retired tea-glass artwork remains available in Git history.
 
-To inspect the three screens with illustrative data, open
+To inspect the three screens and try sample depths (0, 200, 400, 600, 700, 800), open
 **http://127.0.0.1:8000/static/preview.html**. The preview does not contact
 the scoring API or record observations.
 

@@ -43,4 +43,5 @@ jobs:
         run: |
           node --check frontend/app.mjs
           node --check frontend/preview.mjs
+          node --check frontend/drop.mjs
           node --test tests/test_frontend.mjs tests/test_browser_flow.mjs

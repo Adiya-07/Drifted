@@ -1,6 +1,7 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
 import {scoreSummary,scaled,receiptTier,receiptPoints,observedFrequency,shareMessage,remainingMilliseconds} from "../frontend/result.mjs";
+import {dropPosition} from "../frontend/drop.mjs";
 
 const makeCard=overrides=>({
   date:"2026-12-19",total_points:3850,ranked_questions:8,question_count:8,
@@ -48,4 +49,14 @@ test("clock follows server deadline and monotonic elapsed time",()=>{
   assert.equal(remainingMilliseconds(null,server,1000,2000),null);
   assert.equal(remainingMilliseconds(deadline,server,1000,500),300000);
   assert.equal(remainingMilliseconds(deadline,"invalid",1000,2000),0);
+});
+
+test("vertical score follows absolute earned points and never invents practice depth",()=>{
+  for(const [score,percent] of [[0,0],[200,25],[400,50],[600,75],[700,87.5],[800,100]]){
+    assert.equal(dropPosition(score*10,8,8).percent,percent);
+  }
+  assert.equal(dropPosition(3000,8,3).percent,37.5);
+  assert.deepEqual(dropPosition(null,8,0),{score:null,max:800,attainable:0,percent:0,practice:true});
+  assert.throws(()=>dropPosition(4000,8,3),TypeError);
+  assert.throws(()=>dropPosition(-1,8,8),TypeError);
 });

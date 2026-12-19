@@ -1,4 +1,5 @@
 import {scaled,remainingMilliseconds,renderTrail,renderLastReceipt,renderScoreSummary,shareMessage} from "./result.mjs";
+import {renderDrop} from "./drop.mjs";
 
 const $=id=>document.getElementById(id);
 const locales=["mixed","ta","ml","te","kn","en"];
@@ -47,6 +48,7 @@ function renderLanding(){
   $("today-date").textContent=dateLabel(state.daily?.date);
   $("question-count").textContent=(state.daily?.question_count??8)+" questions";
   $("duration").textContent=Math.round((state.daily?.duration_seconds??300)/60)+" minutes";
+  renderDrop($("landing-drop"),{total_points:0,question_count:state.daily?.question_count??8,ranked_questions:state.daily?.question_count??8});
   $("start-button").replaceChildren(document.createTextNode("Play daily"),Object.assign(document.createElement("span"),{textContent:"→"}));
 }
 function updateClock(){
@@ -74,7 +76,7 @@ function renderGame(card){
   const latest=card.results.at(-1);
   renderLastReceipt($("last-result"),latest);
   $("progress-summary").textContent=card.accepted+" correct · "+card.resolved+"/"+card.question_count+" answered";
-  renderTrail($("tiles"),card);updateClock();
+  renderTrail($("tiles"),card);renderDrop($("game-drop"),card);updateClock();
 }
 function renderResult(card){
   view("results");
@@ -83,6 +85,8 @@ function renderResult(card){
   state.completedKey=key;
   $("result-date").textContent=dateLabel(card.date);
   renderScoreSummary(card,$);
+  const drop=renderDrop($("result-drop"),card,{replay:changed});
+  $("replay-button").hidden=drop.practice;
   if(changed){
     $("share-status").textContent="";$("share-status").hidden=true;
     $("result-title").focus({preventScroll:true});void updateStreak();
@@ -186,6 +190,7 @@ $("daily-nav").addEventListener("click",()=>{if(state.card?.status==="completed"
 $("retry-button").addEventListener("click",()=>state.retry?.());
 $("help-button").addEventListener("click",()=>$("help").showModal());
 $("share-button").addEventListener("click",share);
+$("replay-button").addEventListener("click",()=>{if(state.card?.status==="completed")renderDrop($("result-drop"),state.card,{replay:true})});
 $("locale").addEventListener("change",()=>{
   state.locale=$("locale").value;storage.set("niche-locale",state.locale);void refresh(false);
 });

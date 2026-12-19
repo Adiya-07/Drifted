@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101116">
+  <meta name="theme-color" content="#0c1118">
   <title>Niche — Daily rarity trivia</title>
   <link rel="stylesheet" href="/static/style.css">
   <script type="module" src="/static/app.mjs"></script>
@@ -19,18 +19,19 @@
       <span class="streak" id="streak" hidden></span>
     </header>
     <main>
-      <section id="landing" class="landing">
+      <section id="landing" class="landing"><div class="landing-copy">
         <p class="date-label" id="today-date">Daily challenge</p>
-        <h1>Think <em>rarer.</em></h1>
-        <p class="intro-copy">Everyone has a right answer. Can you find one nobody else thinks of?</p>
+        <h1>Daily drop.</h1>
+        <p class="intro-copy">Find a rare answer and drop deeper.</p>
         <div class="start-panel">
           <div class="round-facts"><span id="question-count">8 questions</span><span id="duration">5 minutes</span></div>
           <button id="start-button" class="primary start" disabled><span>Loading today's game…</span></button>
           <p class="session-note">A new round every day. No account needed.</p>
         </div>
+        </div><aside class="drop-board" id="landing-drop" aria-label="Daily drop preview"></aside>
       </section>
 
-      <section id="game" hidden>
+      <section id="game" hidden> 
         <p class="date-label" id="game-date"></p>
         <div class="status-line">
           <div class="status-cell"><span class="status-label">Score</span><span class="score" id="score">—</span></div>
@@ -38,7 +39,7 @@
         </div>
         <div class="timer-track" aria-hidden="true"><div id="timer-fill"></div></div>
         <div id="tiles" class="trail" aria-label="Question progress"></div>
-        <div class="question-panel">
+        <div class="game-grid"><div class="game-body"><div class="question-panel">
           <div class="question-meta"><span id="position"></span><span id="question-category"></span></div>
           <h1 id="prompt" tabindex="-1"></h1>
           <p id="scope" class="scope"></p>
@@ -55,20 +56,21 @@
           </div>
         </div>
         <div id="last-result" class="last-result" aria-live="polite" hidden></div>
-        <div class="game-foot"><span id="progress-summary"></span><span id="coverage"></span></div>
+        <div class="game-foot"><span id="progress-summary"></span><span id="coverage"></span></div></div><aside class="drop-board" id="game-drop" aria-label="Daily drop"></aside></div>
       </section>
 
       <section id="results" hidden>
         <p class="date-label" id="result-date"></p>
-        <div class="result-panel">
+        <div class="result-grid"><div class="result-panel">
           <h1 id="result-title" tabindex="-1">Daily complete.</h1>
           <div class="result-score"><span id="final-score"></span><span id="score-max"></span></div>
           <p id="result-description" class="result-description"></p>
-          <div id="score-meter" class="score-meter" role="progressbar" aria-label="Score progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="score-meter-fill"></div></div>
+
           <p id="result-coverage" class="muted"></p>
           <button class="primary share" id="share-button">Share result <span aria-hidden="true">↗</span></button>
           <p class="muted" id="share-status" role="status" hidden></p>
-        </div>
+          <button class="text-button replay" id="replay-button">Replay drop ↘</button>
+        </div><aside class="drop-board result-drop" id="result-drop" aria-label="Final drop"></aside></div>
         <div class="run-heading"><h2>Your answers</h2><span id="final-summary" class="muted"></span></div>
         <div id="result-tiles" class="answer-list"></div>
       </section>
@@ -80,7 +82,7 @@
   <dialog id="help">
     <form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form>
     <h2>How to play</h2>
-    <p>Give one correct answer to each question before time runs out. The less popular your answer, the more points you earn. You can try again or skip.</p>
+    <p>Give one correct answer to each question before time runs out. Every rarity point moves your token lower. You can try again or skip.</p>
     <div class="tier-guide">
       <div><i class="tier-dot common"></i><span>Meh, da!</span><b>10</b></div>
       <div><i class="tier-dot familiar"></i><span>Parledu!</span><b>25</b></div>
@@ -88,7 +90,7 @@
       <div><i class="tier-dot deep_cut"></i><span>Sakkath, guru!</span><b>75</b></div>
       <div><i class="tier-dot kodi"></i><span>Oru kodi!</span><b>100</b></div>
     </div>
-    <p class="muted">Scores are calculated from real previous answers. New questions remain in practice mode until enough player responses are collected. Unranked answers do not earn rarity points.</p>
+    <p class="muted">The drop labels are score milestones, not player rankings. Scores are calculated from real previous answers. New questions remain in practice mode until enough player responses are collected. Unranked answers do not earn rarity points.</p>
   </dialog>
 </body>
 </html>
