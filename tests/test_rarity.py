@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import closing
 from pathlib import Path
 
 from engine.catalog import build_catalog, question_fingerprint
@@ -253,7 +254,7 @@ class FrequencyTests(unittest.TestCase):
 
     def test_participant_key_is_not_stored_as_raw_value(self):
         self.vote("opaque_test_identity")
-        with sqlite3.connect(self.db) as connection:
+        with closing(sqlite3.connect(self.db)) as connection, connection:
             key=connection.execute("SELECT participant_key FROM rarity_votes").fetchone()[0]
         self.assertNotEqual(key,"opaque_test_identity")
         self.assertEqual(len(key),64)
@@ -263,7 +264,7 @@ class FrequencyTests(unittest.TestCase):
         sid=self.freeze()["snapshot_id"]
         with self.assertRaisesRegex(ValueError,"Unknown"):
             self.play("unknown")
-        with sqlite3.connect(self.db) as connection:
+        with closing(sqlite3.connect(self.db)) as connection, connection:
             connection.execute("UPDATE rarity_snapshots SET payload=? WHERE id=?",("{}",sid))
         with self.assertRaisesRegex(ValueError,"integrity"):
             self.play(sid)
