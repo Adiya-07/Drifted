@@ -2,9 +2,9 @@
 
 Tea Kadai is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 2.2 — Timed daily rounds
+## Current milestone: Phase 2.3 — Local web API
 
-The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The local rarity engine and daily round loop are implemented; the online game is still in development.
+The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -174,7 +174,55 @@ On expiry, the engine finalizes the round at its deadline and displays unattempt
 
 Use `daily-report CHALLENGE_ID PLAYER POSITION ANSWER --source URL --note NOTE` to submit an unresolved answer against the exact frozen question to the private review queue. An unresolved answer at the last displayed position can still be reported after the countdown on the same day. Reports never alter the active challenge or grant points automatically. Approved corrections affect future releases, subject to review and a new question fingerprint.
 
-The shared rarity SQLite store also holds daily challenge, round and pick records. The CLI is for local trusted playtesting; it is not yet a secure public service, nor does it render a live ticking timer. The forthcoming web API will enforce the engine deadline using server time and the frontend will display the countdown. A public API needs server-managed identities, rate limiting, moderation access control and deployment. Do not expose operator commands or private databases to players.
+The shared rarity SQLite store also holds daily challenge, round and pick records. The CLI is for local trusted playtesting; it is not yet a secure public service, nor does it render a live ticking timer. The web API enforces the engine deadline using server time; the forthcoming frontend will display the countdown. A public API needs server-managed identities, rate limiting, moderation access control and deployment. Do not expose operator commands or private databases to players.
+
+## Phase 2.3 — Web API (local playtest)
+
+Install the API/test dependencies once, then run the development server:
+
+```sh
+python -m pip install -r requirements.txt
+python -m uvicorn engine.api:create_app --factory --host 127.0.0.1 --port 8000 --no-proxy-headers
+```
+
+Open [interactive API docs](http://127.0.0.1:8000/docs). The CLI still works without HTTP dependencies; the complete unit suite now requires the listed packages. APIs use JSON, UTF-8 and the `/api/v1` prefix.
+
+### Play flow
+
+1. `POST /api/v1/session` creates an anonymous guest and returns a random bearer token once. In the docs use **Authorize** with that token. Store it privately for later requests; no real name, email, or password is needed.
+2. `POST /api/v1/daily/start` with `{"locale":"mixed"}` starts/resumes today's timer and returns the current prompt, challenge ID, position and server-issued deadline. The same token resumes the same round across app restarts.
+3. `POST /api/v1/daily/answer` with the returned `challenge_id`, integer `position`, answer text, and optional `locale`. Check `submission_status`: accepted, unresolved, duplicate, already_resolved or time_expired. The nested `scorecard` has the authoritative game state; unresolved answers include a `match` result with a suggestion only when appropriate.
+4. `POST /api/v1/daily/pass` uses the same challenge ID and position, without answer text.
+5. `GET /api/v1/daily/scorecard` reads the current or historical result, finalizing a timeout if needed.
+
+The client should render remaining time from `deadline_at` and `server_time` (UTC ISO timestamps), and refresh state when the countdown reaches zero. It must never send a player ID, clock, answer ID, score, snapshot ID or rarity count. A client changing its own clock cannot extend the server deadline.
+
+| Method | Path (after /api/v1) | Guest token | Purpose |
+| --- | --- | --- | --- |
+| POST | /session | No | Create guest session |
+| DELETE | /session | Yes | Permanently revoke that token; old guest progress is not recoverable with a new token |
+| GET | /daily | No | Current challenge publication status or planned length; does not reveal prompts |
+| GET | /tiers?locale=ml | No | Localized rarity policy and reactions |
+| POST | /daily/start | Yes | Start or resume; optional locale |
+| POST | /daily/answer | Yes | Submit answer with challenge ID and position |
+| POST | /daily/pass | Yes | Pass the current prompt |
+| POST | /daily/report | Yes | Report an unresolved answer, optional source and note |
+| GET | /daily/scorecard?date=YYYY-MM-DD&locale=ml | Yes | Scorecard; date/locale optional |
+| GET | /streak | Yes | Current and longest streak |
+
+`GET /health` verifies the HTTP process is responding. Guest requests use the `Authorization: Bearer TOKEN` header. Do not put tokens in URLs or logs. Validation errors are 422, missing/invalid tokens 401, stale/out-of-order submissions 409, invalid report/date requests 400, oversized bodies 413, non-JSON request bodies 415, and exhausted request budgets 429 with `Retry-After`. The API never exposes the private correction queue, answer catalog, publishing controls, session identifiers or full rarity snapshot counts. A successful report returns an acknowledgment, not other players' report details. The matcher and review rules are unchanged: aliases marked pending native-speaker review remain unresolved in strict play.
+
+### Server configuration and limits
+
+Default private files are under `build/`; use environment variables `TEAKADAI_DATA`, `TEAKADAI_RARITY_DB`, `TEAKADAI_REVIEWS_DB` and `TEAKADAI_SESSIONS_DB` to configure them on the server. Restart the app to load an updated catalog. Use separate demo SQLite files to avoid contaminating real calibration data. For a separate local frontend origin, e.g. in PowerShell:
+
+```powershell
+$env:TEAKADAI_ORIGINS = "http://localhost:5173"
+```
+
+No cross-origin access is enabled by default; configure only exact origins, with no wildcard. Requests have an 8 KiB JSON body limit and bounded field lengths. Guest creation is budgeted at 20 per socket peer per hour and 120 globally per minute, reads 120 and writes 60 per guest per minute, reports five per guest per minute within the write budget. These are initial fixed-window playtest choices. Session secrets are stored only as hashes; peer budgets use a keyed digest rather than storing raw peer addresses. The local launch disables forwarded-header trust. Session tokens remain valid until revoked; losing the token loses access to the anonymous progress.
+
+This is a **local playtest API**, not a production security or scalability guarantee. Deploy behind HTTPS with trusted proxy configuration, production traffic/availability limits, account recovery, moderation controls, abuse prevention and data backups. Anonymous guest tokens and budgets do not prevent determined multi-device or IP-rotation abuse, so do not treat the resulting calibration as representative until recruiting and validating a real cohort. The timer is server-enforced; the visual game interface is not yet implemented.
 
 ## Data model
 
@@ -187,6 +235,7 @@ The shared rarity SQLite store also holds daily challenge, round and pick record
 - `data/corrections.csv` — public, question-scoped approved correction ledger; initially empty.
 - `build/rarity.sqlite3` — ignored, private calibration observations, immutable snapshots, scoring receipts, daily challenges, rounds and picks.
 - `build/reviews.sqlite3` — ignored, private local reports and moderation decisions.
+- `build/sessions.sqlite3` — ignored, hashed guest credentials and request budgets.
 - `data/review-template.csv` — provide a question ID, an answer, intended canonical name and source when available.
 - `build/catalog.json` — deterministic generated catalog. Edit the source data and rebuild. This file is ignored by Git.
 
@@ -196,6 +245,6 @@ Preserve established IDs when names or spellings change. When a released challen
 
 ## Testing and what's next
 
-The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. Correction tests cover persistence, concurrent duplicate submissions, scope checks, approval, rejection, evidence validation, stale versions, staged aliases and new answers, privacy and the CLI. Rarity tests check the Wilson calculation, multilingual labels, cold-start behavior, vote deduplication, concurrency, exact question isolation and frozen scoring receipts. Daily round tests cover IST date boundaries, scheduling, immutability, retries, transaction rollback, concurrency, scorecards, streaks, expired rounds, frozen correction reports and Unicode CLI output. Timed-round coverage includes legacy compatibility, per-player deadlines, resume, microsecond deadline boundaries, timeout completion, midnight cutoff, and streak accounting. GitHub Actions runs on Ubuntu and Windows with Python 3.12, plus Windows with Python 3.13. The CLI regression suite explicitly checks native script output with UTF-8 mode disabled and a legacy Windows cp1252 output encoding.
+The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. Correction tests cover persistence, concurrent duplicate submissions, scope checks, approval, rejection, evidence validation, stale versions, staged aliases and new answers, privacy and the CLI. Rarity tests check the Wilson calculation, multilingual labels, cold-start behavior, vote deduplication, concurrency, exact question isolation and frozen scoring receipts. Daily round tests cover IST date boundaries, scheduling, immutability, retries, transaction rollback, concurrency, scorecards, streaks, expired rounds, frozen correction reports and Unicode CLI output. Timed-round coverage includes legacy compatibility, per-player deadlines, resume, microsecond deadline boundaries, timeout completion, midnight cutoff, and streak accounting. HTTP integration tests cover guest isolation, persistence, token revocation, request validation and rate limits, no operator endpoints, CORS, timer enforcement and private error responses. GitHub Actions runs on Ubuntu and Windows with Python 3.12, plus Windows with Python 3.13. The CLI regression suite explicitly checks native script output with UTF-8 mode disabled and a legacy Windows cp1252 output encoding.
 
-The current catalog is an initial playtest bank with twelve filmographies. More actors, directors, composers and other categories will require source-backed additions and player feedback. Filmography reference lists can be incomplete or incorrect, and the year windows are intentional. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Calibration recruitment, authenticated online moderation, database hosting, APIs and the game interface are future milestones.
+The current catalog is an initial playtest bank with twelve filmographies. More actors, directors, composers and other categories will require source-backed additions and player feedback. Filmography reference lists can be incomplete or incorrect, and the year windows are intentional. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Calibration recruitment, authenticated online moderation, database hosting and the game interface are future milestones.
