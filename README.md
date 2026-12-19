@@ -2,9 +2,9 @@
 
 Tea Kadai is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 2.1
+## Current milestone: Phase 2.2
 
-The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The local rarity engine is implemented; the online game is still in development.
+The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The local rarity engine and daily round loop are implemented; the online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -150,6 +150,32 @@ Freezing creates a content-addressed snapshot containing the exact question, eli
 
 The private store is `build/rarity.sqlite3` (override via global `--rarity-db PATH`). The `rarity-stats` and `rarity-snapshot` commands reveal counts for operator auditing, not for players before choosing. Keep the database outside source control. No synthetic counts are seeded, no report counts are used, and no live player database has been collected. Public authentication, anti-Sybil controls, submission limits, server-enforced daily rounds, aggregation privacy, calibration recruitment and deployment are future work. The local CLI assumes a trusted operator.
 
+## Phase 2.2 — Daily rounds
+
+Default challenges rotate through three distinct questions (one geography and two cinema) and reset at midnight India Standard Time (UTC+05:30). The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to five distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated.
+
+Try a curated local round using an isolated demo database (do this before starting that day's demo challenge):
+
+```sh
+python -m engine --rarity-db build/demo.sqlite3 daily-publish --questions district-tn cinema-mani-ratnam cinema-ss-rajamouli
+python -m engine --rarity-db build/demo.sqlite3 daily-start player001
+python -m engine --rarity-db build/demo.sqlite3 daily-answer CHALLENGE_ID player001 1 Coimbatore
+python -m engine --rarity-db build/demo.sqlite3 daily-answer CHALLENGE_ID player001 2 Thalapathi
+python -m engine --rarity-db build/demo.sqlite3 daily-pass CHALLENGE_ID player001 3
+python -m engine --rarity-db build/demo.sqlite3 daily-scorecard player001
+python -m engine --rarity-db build/demo.sqlite3 daily-streak player001
+```
+
+Replace `CHALLENGE_ID` with the returned ID, and use an opaque stable participant identifier rather than personal info. For a normal automatic challenge, omit the publish command and read the current prompt from `daily-start`. Use `daily-today` to inspect publication status, `daily-scorecard PLAYER --date YYYY-MM-DD` to view a historical round, and `--locale ml` (or any supported locale) to change reaction labels.
+
+Only the current prompt and the player's own resolved results are returned. A wrong, ambiguous or typo-confirmation response does not consume a question: the player can enter an answer again or explicitly pass. A valid accepted or passed pick is final. Identical retries are idempotent; a challenge ID prevents a stale submission crossing into a new day. An unfinished round can resume the same day and expires at midnight. Daily picks are independent of standalone snapshot plays, but at most one calibration observation per participant and exact question fingerprint still counts.
+
+A completed scorecard includes correctness, passes, ranked question coverage, points from ranked answers only, and a spoiler-free emoji share string. If every question is unranked, total points are null, not zero. A streak requires a completed daily round with at least one accepted answer; a player who has not finished today retains yesterday's streak until the day ends. A cold-start correct answer still qualifies.
+
+Use `daily-report CHALLENGE_ID PLAYER POSITION ANSWER --source URL --note NOTE` to submit an unresolved answer against the exact frozen question to the private review queue. Reports never alter the active challenge or grant points automatically. Approved corrections affect future releases, subject to review and a new question fingerprint.
+
+The shared rarity SQLite store also holds daily challenge, round and pick records. The CLI is for local trusted playtesting; it is not yet a secure public service. A public API needs server-managed identities, rate limiting, moderation access control and deployment. Do not expose operator commands or private databases to players.
+
 ## Data model
 
 - `data/manifest.json` — versioned question scope, source references, expected count and (for filmography questions) person ID, release year window, original language and eligible credit types.
@@ -159,7 +185,7 @@ The private store is `build/rarity.sqlite3` (override via global `--rarity-db PA
 - `data/film_aliases.csv` — alternate titles and spelling/review status keyed by film ID.
 - `data/candidates/`, `data/candidate_reviews.csv` and `data/creator_candidate_reviews.csv` — review-only cross-checks, never used directly for accepted answers.
 - `data/corrections.csv` — public, question-scoped approved correction ledger; initially empty.
-- `build/rarity.sqlite3` — ignored, private calibration observations, immutable snapshots and scoring receipts.
+- `build/rarity.sqlite3` — ignored, private calibration observations, immutable snapshots, scoring receipts, daily challenges, rounds and picks.
 - `build/reviews.sqlite3` — ignored, private local reports and moderation decisions.
 - `data/review-template.csv` — provide a question ID, an answer, intended canonical name and source when available.
 - `build/catalog.json` — deterministic generated catalog. Edit the source data and rebuild. This file is ignored by Git.
@@ -170,6 +196,6 @@ Preserve established IDs when names or spellings change. When a released challen
 
 ## Testing and what's next
 
-The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. Correction tests cover persistence, concurrent duplicate submissions, scope checks, approval, rejection, evidence validation, stale versions, staged aliases and new answers, privacy and the CLI. Rarity tests check the Wilson calculation, multilingual labels, cold-start behavior, vote deduplication, concurrency, exact question isolation and frozen scoring receipts. GitHub Actions runs on Ubuntu and Windows with Python 3.12, plus Windows with Python 3.13. The CLI regression suite explicitly checks native script output with UTF-8 mode disabled and a legacy Windows cp1252 output encoding.
+The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. Correction tests cover persistence, concurrent duplicate submissions, scope checks, approval, rejection, evidence validation, stale versions, staged aliases and new answers, privacy and the CLI. Rarity tests check the Wilson calculation, multilingual labels, cold-start behavior, vote deduplication, concurrency, exact question isolation and frozen scoring receipts. Daily round tests cover IST date boundaries, scheduling, immutability, retries, transaction rollback, concurrency, scorecards, streaks, expired rounds, frozen correction reports and Unicode CLI output. GitHub Actions runs on Ubuntu and Windows with Python 3.12, plus Windows with Python 3.13. The CLI regression suite explicitly checks native script output with UTF-8 mode disabled and a legacy Windows cp1252 output encoding.
 
-The current catalog is an initial playtest bank with twelve filmographies. More actors, directors, composers and other categories will require source-backed additions and player feedback. Filmography reference lists can be incomplete or incorrect, and the year windows are intentional. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Daily rounds, calibration recruitment, authenticated online moderation, database hosting, APIs and the game interface are future milestones.
+The current catalog is an initial playtest bank with twelve filmographies. More actors, directors, composers and other categories will require source-backed additions and player feedback. Filmography reference lists can be incomplete or incorrect, and the year windows are intentional. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Calibration recruitment, authenticated online moderation, database hosting, APIs and the game interface are future milestones.
