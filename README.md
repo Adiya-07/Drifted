@@ -2,7 +2,7 @@
 
 Tea Kadai is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 1.3
+## Current milestone: Phase 1.4
 
 The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. Scoring and the web game are still in development.
 
@@ -68,6 +68,52 @@ Phase 1.3 captured eight more queries (255 candidate entities) on 19 December 20
 
 Wikidata structured data is released under CC0. See [Wikidata licensing](https://www.wikidata.org/wiki/Wikidata:Licensing) and [data access](https://www.wikidata.org/wiki/Wikidata:Data_access). Filmographic records contain factual titles, dates, language and credit classifications. Source URLs identify the directories, actor sites, filmographies and cross-checks consulted. Site text, movie artwork and other copyrighted media are not redistributed.
 
+## Player correction and moderator review (Phase 1.4)
+
+Strict matching never treats an unknown answer, spelling suggestion or ambiguous match as correct automatically. A player can file a report against the exact question snapshot. Normalized repeats are grouped by question fingerprint, with the submitted variants, optional HTTPS references, notes, timestamps and occurrence count stored locally in SQLite. The count is **not** unique players, a popularity measurement, or a vote for acceptance.
+
+### Example: an alternate spelling
+
+Run these from the project root. Replace REPORT_ID with the returned ID and provide a real, independently checked source URL instead of the illustrative example.test address.
+
+```sh
+python -m engine check district-tn Kovai
+python -m engine report district-tn Kovai --note "Alternate spelling of Coimbatore"
+python -m engine reports
+python -m engine review-show REPORT_ID
+python -m engine review-decide REPORT_ID alias --target tn-coimbatore --source https://example.test/verified-reference --reason "Explain the evidence after reviewing it"
+python -m engine review-stage REPORT_ID --output build/staged-data
+python -m engine --data build/staged-data check district-tn Kovai
+python -m engine --data build/staged-data audit
+```
+
+The example link is a placeholder, not evidence; the command validates only HTTPS URL syntax. A local moderator must verify factual eligibility against the exact question scope and its date. Approval is a decision, not publication. An approved report must be staged into a new directory; staging checks provenance, collisions, version freshness, unchanged unrelated questions and existing accepted answers. It increments only the affected question's version and never edits the original data directory. The correction ledger and source reference are included in the staged source data; the private database, notes, duplicates and unapproved submissions are not.
+
+Review a rejected report with `python -m engine review-decide REPORT_ID reject --reason "Why the answer is outside scope"`. Evidence is required for approvals; a reason is always required. Repeated reports do not reopen a rejected decision. Ambiguous labels cannot be forced to one entity via an alias. Correcting an already published ambiguity or an overlapping shared-credit scope requires manual source review.
+
+### Genuine missing answers
+
+A moderator can verify and add a new canonical answer rather than forcing it to be an alias. Supply a JSON proposal and the verified reference:
+
+```sh
+python -m engine review-decide REPORT_ID missing --proposal build/proposal.json --source https://example.test/verified-reference --reason "Explain verified eligibility"
+python -m engine review-stage REPORT_ID --output build/staged-missing
+```
+
+Proposal shapes (fictional examples, not dataset entries):
+
+- Geography: `{"answer_id":"tn-example","canonical_name":"Example district"}`. Eligibility for the dated district list must be checked by the moderator.
+- Existing film: `{"film_id":"film-tamil-2019-petta","credit_kind":"composer"}`. Reuse the stable film ID without changing its metadata. The proposed credit is illustrative only; verify the actual person and credit.
+- New film: `{"film_id":"film-tamil-2020-example","title":"Example film","release_year":2020,"languages":["Tamil"],"format":"feature","credit_kind":"composer"}`. Year, original language, format and role are validated against the question; possible duplicate identities are refused for manual reconciliation.
+
+Missing-answer staging increments expected count by exactly one; alias staging does not. New cinema answers are generated from the film-credit model. A previously accepted label must keep its identity in both strict and playtest modes. An already stale report must be resubmitted against the current snapshot; if multiple approvals target one question version, publishing one requires the remaining reports to be re-reviewed against the new version.
+
+### Publishing and privacy
+
+The default private queue is `build/reviews.sqlite3`; set `--reviews-db PATH` before the command to choose another database. Keep it outside source control, never put passwords or personal data in reports, and keep backups as appropriate. Only the accepted label/answer ID, evidence source, correction ID and version belong in the public correction ledger. No evidence link is opened by this tool. Use a trusted source without private query tokens. No live authentication, moderation permissions, HTTP API, anti-spam quotas or player-facing UI are implemented yet; the CLI assumes a trusted local operator.
+
+To publish, review the staged diff and copy only the intended source changes into a feature branch, update the expected-count tests when applicable, run the full test suite, and merge after review. Do not overwrite a released snapshot or historical scores. The report shows `catalog_status: applied` only if the supplied catalog contains the approved correction and resolves it to the expected answer in a newer question version. This does not prove a server deployment; `current` means the submitted snapshot is unchanged, and `stale` means the snapshot no longer matches.
+
 ## Data model
 
 - `data/manifest.json` — versioned question scope, source references, expected count and (for filmography questions) person ID, release year window, original language and eligible credit types.
@@ -76,6 +122,8 @@ Wikidata structured data is released under CC0. See [Wikidata licensing](https:/
 - `data/film_credits.csv` — mappings from film to credited person, credit type and source IDs.
 - `data/film_aliases.csv` — alternate titles and spelling/review status keyed by film ID.
 - `data/candidates/`, `data/candidate_reviews.csv` and `data/creator_candidate_reviews.csv` — review-only cross-checks, never used directly for accepted answers.
+- `data/corrections.csv` — public, question-scoped approved correction ledger; initially empty.
+- `build/reviews.sqlite3` — ignored, private local reports and moderation decisions.
 - `data/review-template.csv` — provide a question ID, an answer, intended canonical name and source when available.
 - `build/catalog.json` — deterministic generated catalog. Edit the source data and rebuild. This file is ignored by Git.
 
@@ -85,6 +133,6 @@ Preserve established IDs when names or spellings change. When a released challen
 
 ## Testing and what's next
 
-The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. GitHub Actions runs on Windows and Ubuntu.
+The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. Correction tests cover persistence, concurrent duplicate submissions, scope checks, approval, rejection, evidence validation, stale versions, staged aliases and new answers, privacy and the CLI. GitHub Actions runs on Windows and Ubuntu.
 
-The current catalog is an initial playtest bank with twelve filmographies. More actors, directors, composers and other categories will require source-backed additions and player feedback. Filmography reference lists can be incomplete or incorrect, and the year windows are intentional. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Rarity calculation, a production answer-review tool, database hosting, APIs and the game interface are future milestones.
+The current catalog is an initial playtest bank with twelve filmographies. More actors, directors, composers and other categories will require source-backed additions and player feedback. Filmography reference lists can be incomplete or incorrect, and the year windows are intentional. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Rarity calculation, authenticated online moderation, database hosting, APIs and the game interface are future milestones.

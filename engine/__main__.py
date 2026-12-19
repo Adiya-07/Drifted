@@ -1,6 +1,7 @@
 """Catalog CLI; only optional live candidate discovery uses the network."""
 import argparse
 import json
+import sqlite3
 from pathlib import Path
 
 from .catalog import audit, build_catalog
@@ -10,6 +11,7 @@ from .match import AnswerMatcher
 def main() -> None:
     parser = argparse.ArgumentParser(description="South Indian trivia dataset builder")
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent.parent/"data")
+    parser.add_argument("--reviews-db", type=Path, default=Path("build/reviews.sqlite3"), help="Private local correction queue.")
     sub = parser.add_subparsers(dest="command", required=True)
     build = sub.add_parser("build")
     build.add_argument("--output", type=Path, default=Path("build/catalog.json"))
@@ -23,6 +25,25 @@ def main() -> None:
     check.add_argument("question")
     check.add_argument("answer")
     check.add_argument("--playtest", action="store_true", help="Enable provisional curated/native aliases.")
+    report = sub.add_parser("report", help="Report a rejected or unresolved answer.")
+    report.add_argument("question")
+    report.add_argument("answer")
+    report.add_argument("--source", default="", help="Optional evidence URL.")
+    report.add_argument("--note", default="")
+    reports = sub.add_parser("reports", help="List local moderation queue.")
+    reports.add_argument("--state", default="pending", choices=["pending","approved_alias","approved_missing","rejected","all"])
+    show = sub.add_parser("review-show", help="Inspect a correction report.")
+    show.add_argument("report_id")
+    decide = sub.add_parser("review-decide", help="Moderator-only local decision; does not publish.")
+    decide.add_argument("report_id")
+    decide.add_argument("decision", choices=["alias","missing","reject"])
+    decide.add_argument("--target", default="", help="Existing canonical answer ID for alias.")
+    decide.add_argument("--proposal", type=Path, help="Structured JSON proposal for missing answers.")
+    decide.add_argument("--source", default="", help="Verified evidence URL (required for approval).")
+    decide.add_argument("--reason", required=True)
+    stage = sub.add_parser("review-stage", help="Stage an approved correction in a new data directory.")
+    stage.add_argument("report_id")
+    stage.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     catalog = build_catalog(args.data)
     if args.command == "build":
@@ -34,6 +55,25 @@ def main() -> None:
     elif args.command == "questions":
         for question in catalog["questions"]:
             print(f"{question['id']} ({len(question['answers'])} answers): {question['prompt']}")
+    elif args.command in {"report","reports","review-show","review-decide","review-stage"}:
+        from . import reviews
+        try:
+            if args.command == "report":
+                result = reviews.submit(args.reviews_db,catalog,args.question,args.answer,
+                                        source=args.source,note=args.note)
+            elif args.command == "reports":
+                result = reviews.list_reports(args.reviews_db,args.state,catalog)
+            elif args.command == "review-show":
+                result = reviews.get_report(args.reviews_db,args.report_id,catalog)
+            elif args.command == "review-decide":
+                proposal = json.loads(args.proposal.read_text(encoding="utf-8")) if args.proposal else None
+                result = reviews.decide(args.reviews_db,args.data,args.report_id,args.decision,
+                                        target=args.target,proposal=proposal,source=args.source,reason=args.reason)
+            else:
+                result = reviews.stage(args.reviews_db,args.data,args.report_id,args.output)
+        except (OSError,ValueError,sqlite3.Error) as exc:
+            parser.error(f"Correction workflow failed: {exc}")
+        print(json.dumps(result,ensure_ascii=False,indent=2))
     elif args.command == "discover-films":
         from .wikidata import discover, candidate_report
         question = next((q for q in catalog["questions"] if q["id"] == args.question),None)

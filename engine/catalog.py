@@ -119,6 +119,9 @@ def build_catalog(data_dir: Path) -> dict[str, Any]:
                 canonical_keys[qid].add(key)
                 questions[qid]["answers"].append(entity)
 
+    from .corrections import apply_corrections
+    apply_corrections(data_dir, questions, entities, sources)
+
     for qid, question in questions.items():
         if len(question["answers"]) != question["expected_answers"]:
             raise ValueError(f"{qid}: expected {question['expected_answers']} answers, got {len(question['answers'])}")
