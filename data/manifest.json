@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-19",
+  "sources": {
+    "tn-government": {
+      "url": "https://www.tn.gov.in/district_list.php",
+      "publisher": "Government of Tamil Nadu",
+      "kind": "official_directory"
+    },
+    "tn-lokbhavan": {
+      "url": "https://lokbhavan.tn.gov.in/districts-of-tamil-nadu/",
+      "publisher": "Lok Bhavan, Tamil Nadu",
+      "kind": "official_directory"
+    },
+    "kl-nic": {
+      "url": "https://kerala.s3waas.gov.in/",
+      "publisher": "Government of Kerala / NIC",
+      "kind": "official_directory"
+    },
+    "kl-tourism": {
+      "url": "https://www.keralatourism.org/districts/",
+      "publisher": "Kerala Tourism",
+      "kind": "official_directory"
+    },
+    "ka-nic": {
+      "url": "https://igod.gov.in/sg/KA/E042/organizations",
+      "publisher": "National Informatics Centre",
+      "kind": "official_directory",
+      "note": "Count checked via indexed listing; full names cross-checked with KA state portal and dated secondary NIC directory transcription."
+    },
+    "ka-portal": {
+      "url": "https://karnataka.s3waas.gov.in/",
+      "publisher": "Government of Karnataka / NIC",
+      "kind": "official_directory",
+      "note": "Portal omits Mandya in retrieved list and has some mismatched regional-script labels. Do not import labels blindly."
+    },
+    "ka-directory-crosscheck": {
+      "url": "https://anantamias.com/districts-in-karnataka/",
+      "publisher": "Anantam IAS",
+      "kind": "secondary_directory_transcription"
+    },
+    "ap-nic": {
+      "url": "https://igod.gov.in/sg/AP/E042/organizations",
+      "publisher": "National Informatics Centre",
+      "kind": "official_directory",
+      "note": "Count and indexed names checked; full list cross-checked with dated secondary transcription."
+    },
+    "ap-directory-crosscheck": {
+      "url": "https://anantamias.com/districts-in-andhra-pradesh/",
+      "publisher": "Anantam IAS",
+      "kind": "secondary_directory_transcription"
+    },
+    "ap-portal": {
+      "url": "https://andhrapradesh.s3waas.gov.in/",
+      "publisher": "Government of Andhra Pradesh / NIC",
+      "kind": "official_directory",
+      "note": "Older list used for corroboration and Telugu names; missing two newer districts."
+    },
+    "ap-markapuram": {
+      "url": "https://markapuram.ap.gov.in/",
+      "publisher": "Government of Andhra Pradesh",
+      "kind": "official_district_portal"
+    },
+    "ap-polavaram": {
+      "url": "https://polavaram.ap.gov.in/",
+      "publisher": "Government of Andhra Pradesh",
+      "kind": "official_district_portal"
+    },
+    "ap-reorganization": {
+      "url": "https://allurisitharamaraju.ap.gov.in/history/",
+      "publisher": "Government of Andhra Pradesh",
+      "kind": "official_district_history"
+    },
+    "tg-government": {
+      "url": "https://www.telangana.gov.in/about/districts/",
+      "publisher": "Government of Telangana",
+      "kind": "official_directory"
+    }
+  },
+  "questions": [
+    {
+      "id": "district-tn",
+      "prompt": "Name a district in Tamil Nadu.",
+      "category": "geography",
+      "scope": "Tamil Nadu",
+      "expected_answers": 38,
+      "as_of": "2026-12-19",
+      "version": 1,
+      "accepted_scope": "District names in this snapshot, including established alternate names. Headquarters and towns do not count unless they are also the district name.",
+      "source_ids": [
+        "tn-government",
+        "tn-lokbhavan"
+      ],
+      "suffixes": [
+        "district",
+        "மாவட்டம்",
+        "ജില്ല",
+        "ಜಿಲ್ಲೆ",
+        "జిల్లా"
+      ]
+    },
+    {
+      "id": "district-kl",
+      "prompt": "Name a district in Kerala.",
+      "category": "geography",
+      "scope": "Kerala",
+      "expected_answers": 14,
+      "as_of": "2026-12-19",
+      "version": 1,
+      "accepted_scope": "District names in this snapshot, including established alternate names. Headquarters and towns do not count unless they are also the district name.",
+      "source_ids": [
+        "kl-nic",
+        "kl-tourism"
+      ],
+      "suffixes": [
+        "district",
+        "மாவட்டம்",
+        "ജില്ല",
+        "ಜಿಲ್ಲೆ",
+        "జిల్లా"
+      ]
+    },
+    {
+      "id": "district-ka",
+      "prompt": "Name a district in Karnataka.",
+      "category": "geography",
+      "scope": "Karnataka",
+      "expected_answers": 31,
+      "as_of": "2026-12-19",
+      "version": 1,
+      "accepted_scope": "District names in this snapshot, including established alternate names. Headquarters and towns do not count unless they are also the district name.",
+      "source_ids": [
+        "ka-nic",
+        "ka-portal",
+        "ka-directory-crosscheck"
+      ],
+      "suffixes": [
+        "district",
+        "மாவட்டம்",
+        "ജില്ല",
+        "ಜಿಲ್ಲೆ",
+        "జిల్లా"
+      ]
+    },
+    {
+      "id": "district-ap",
+      "prompt": "Name a district in Andhra Pradesh.",
+      "category": "geography",
+      "scope": "Andhra Pradesh",
+      "expected_answers": 28,
+      "as_of": "2026-12-19",
+      "version": 1,
+      "accepted_scope": "District names in this snapshot, including established alternate names. Headquarters and towns do not count unless they are also the district name.",
+      "source_ids": [
+        "ap-nic",
+        "ap-directory-crosscheck",
+        "ap-portal",
+        "ap-markapuram",
+        "ap-polavaram",
+        "ap-reorganization"
+      ],
+      "suffixes": [
+        "district",
+        "மாவட்டம்",
+        "ജില്ല",
+        "ಜಿಲ್ಲೆ",
+        "జిల్లా"
+      ]
+    },
+    {
+      "id": "district-tg",
+      "prompt": "Name a district in Telangana.",
+      "category": "geography",
+      "scope": "Telangana",
+      "expected_answers": 33,
+      "as_of": "2026-12-19",
+      "version": 1,
+      "accepted_scope": "District names in this snapshot, including established alternate names. Headquarters and towns do not count unless they are also the district name.",
+      "source_ids": [
+        "tg-government"
+      ],
+      "suffixes": [
+        "district",
+        "மாவட்டம்",
+        "ജില്ല",
+        "ಜಿಲ್ಲೆ",
+        "జిల్లా"
+      ]
+    }
+  ]
+}
