@@ -1,8 +1,8 @@
-# Tea Kadai
+# Niche (Tea Kadai engine)
 
-Tea Kadai is a daily rarity trivia game built around South Indian knowledge and culture.
+Niche is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 2.3 — Local web API
+## Current milestone: Phase 3.1 — Playable Niche interface
 
 The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
@@ -27,9 +27,43 @@ These new questions use the lead feature director credit, or original music comp
 
 The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
 
+## Play the local build
+
+```sh
+python -m pip install -r requirements.txt
+python -m uvicorn engine.api:create_app --factory --host 127.0.0.1 --port 8000 --no-proxy-headers
+```
+
+Open **http://127.0.0.1:8000/**. The browser uses the existing guest-session
+API and server deadline. It stores the guest token and reaction language on
+this device. No account or deployment is required for local play.
+
+To preview all tea outcomes independently of real player statistics, open
+**http://127.0.0.1:8000/static/preview.html**. The preview does not contact
+the scoring API or record observations.
+
+The displayed score is the server's accumulated rarity points divided by ten
+(800 maximum for a fully ranked eight-question daily). Below 600, the spoon
+does not dissolve the sugar; at 600 it dissolves 25%, at 700 half, and at 800
+all. A practice round has no rarity score and does not simulate earned points.
+Real answer frequency observations are needed before any question is ranked.
+
+The tea and steel spoon are original procedural Blender models. The browser
+animates rendered WebP layers rather than running a live 3D liquid/particle
+simulation. Animation respects reduced-motion preferences. To regenerate the
+artwork (optional; ordinary players do not need Blender or Pillow):
+
+```sh
+blender -b --python tools/render_tea.py -- --output build/tea-renders --size 550 --samples 80
+python -m pip install Pillow
+python tools/prepare_tea.py build/tea-renders
+```
+
+Browser score/clock unit tests: `node --test tests/test_frontend.mjs`.
+
 ## Quick start
 
-Python 3.10 or newer is sufficient. The local catalog and test suite require no third-party packages or network access.
+Python 3.10 or newer is sufficient. Install the API and Python test dependencies with `python -m pip install -r requirements.txt`. The core catalog itself needs no external data downloads.
 
 ```sh
 python -m engine build
