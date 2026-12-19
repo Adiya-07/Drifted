@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import re
 import unicodedata
@@ -22,6 +23,14 @@ def normalize(value: str) -> str:
                    or (c == "." and 0 < i < len(text)-1
                        and text[i-1].isdecimal() and text[i+1].isdecimal()))
 
+
+
+def question_fingerprint(catalog: dict, question: dict) -> str:
+    """Hash a question's exact answers, scope, version and registered sources."""
+    sources = {sid: catalog["sources"][sid] for sid in question["source_ids"]}
+    serialized = json.dumps({"question":question,"sources":sources}, ensure_ascii=False,
+                            sort_keys=True,separators=(",", ":"))
+    return hashlib.sha256(serialized.encode("utf-8")).hexdigest()
 
 def read_csv(path: Path, columns: set[str]) -> list[dict[str, str]]:
     with path.open(encoding="utf-8-sig", newline="") as f:

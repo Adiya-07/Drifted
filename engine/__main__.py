@@ -12,6 +12,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="South Indian trivia dataset builder")
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent.parent/"data")
     parser.add_argument("--reviews-db", type=Path, default=Path("build/reviews.sqlite3"), help="Private local correction queue.")
+    parser.add_argument("--rarity-db", type=Path, default=Path("build/rarity.sqlite3"), help="Private local frequency and play store.")
     sub = parser.add_subparsers(dest="command", required=True)
     build = sub.add_parser("build")
     build.add_argument("--output", type=Path, default=Path("build/catalog.json"))
@@ -44,6 +45,24 @@ def main() -> None:
     stage = sub.add_parser("review-stage", help="Stage an approved correction in a new data directory.")
     stage.add_argument("report_id")
     stage.add_argument("--output", type=Path, required=True)
+    from .rarity import LABELS
+    tiers = sub.add_parser("rarity-tiers", help="Show tier labels and scoring policy.")
+    tiers.add_argument("--locale", choices=LABELS, default="mixed")
+    vote = sub.add_parser("rarity-record", help="Record a strict calibration answer.")
+    vote.add_argument("question")
+    vote.add_argument("participant")
+    vote.add_argument("answer")
+    stats = sub.add_parser("rarity-stats", help="Operator: inspect live answer frequencies.")
+    stats.add_argument("question")
+    freeze = sub.add_parser("rarity-freeze", help="Operator: freeze a reference sample for a question.")
+    freeze.add_argument("question")
+    snap = sub.add_parser("rarity-snapshot", help="Operator: inspect a frozen reference sample.")
+    snap.add_argument("snapshot_id")
+    play = sub.add_parser("rarity-play", help="Score one accepted answer against a frozen sample.")
+    play.add_argument("snapshot_id")
+    play.add_argument("participant")
+    play.add_argument("answer")
+    play.add_argument("--locale", choices=LABELS, default="mixed")
     args = parser.parse_args()
     catalog = build_catalog(args.data)
     if args.command == "build":
@@ -55,6 +74,24 @@ def main() -> None:
     elif args.command == "questions":
         for question in catalog["questions"]:
             print(f"{question['id']} ({len(question['answers'])} answers): {question['prompt']}")
+    elif args.command.startswith("rarity-"):
+        from . import rarity
+        try:
+            if args.command == "rarity-tiers":
+                result = rarity.tier_guide(args.locale)
+            elif args.command == "rarity-record":
+                result = rarity.record(args.rarity_db,catalog,args.question,args.participant,args.answer)
+            elif args.command == "rarity-stats":
+                result = rarity.stats(args.rarity_db,catalog,args.question)
+            elif args.command == "rarity-freeze":
+                result = rarity.freeze(args.rarity_db,catalog,args.question)
+            elif args.command == "rarity-snapshot":
+                result = rarity.snapshot_info(args.rarity_db,args.snapshot_id)
+            else:
+                result = rarity.play(args.rarity_db,args.snapshot_id,args.participant,args.answer,locale=args.locale)
+        except (OSError,ValueError,sqlite3.Error) as exc:
+            parser.error(f"Rarity workflow failed: {exc}")
+        print(json.dumps(result,ensure_ascii=False,indent=2))
     elif args.command in {"report","reports","review-show","review-decide","review-stage"}:
         from . import reviews
         try:

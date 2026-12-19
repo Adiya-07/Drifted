@@ -2,9 +2,9 @@
 
 Tea Kadai is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 1.4
+## Current milestone: Phase 2.1
 
-The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. Scoring and the web game are still in development.
+The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The local rarity engine is implemented; the online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -114,6 +114,42 @@ The default private queue is `build/reviews.sqlite3`; set `--reviews-db PATH` be
 
 To publish, review the staged diff and copy only the intended source changes into a feature branch, update the expected-count tests when applicable, run the full test suite, and merge after review. Do not overwrite a released snapshot or historical scores. The report shows `catalog_status: applied` only if the supplied catalog contains the approved correction and resolves it to the expected answer in a newer question version. This does not prove a server deployment; `current` means the submitted snapshot is unchanged, and `stale` means the snapshot no longer matches.
 
+## Phase 2.1: frequency-based rarity
+
+The scoring engine uses actual **accepted answer observations**, not guessed popularity, Wikipedia visits or answer-correction report counts. An observation is the first strict canonical match by an opaque participant ID for an exact question fingerprint. Spelling variants and confirmed canonical answers share the same answer ID. Unconfirmed typos, ambiguous answers, invalid answers and provisional aliases do not count. A participant ID is not proof of a unique person; trusted local operators must supply stable IDs.
+
+The default mixed-language reactions are deliberately playful:
+
+| Stable tier ID | Reaction | Language | Points | Conservative frequency bound |
+| --- | --- | --- | ---: | --- |
+| common | Meh, da! | Tamil colloquial | 100 | 20% or higher |
+| familiar | Parledu! | Telugu colloquial | 250 | 8% to below 20% |
+| rare | Adipoli, chetta! | Malayalam colloquial | 500 | 3% to below 8% |
+| deep_cut | Sakkath, guru! | Kannada colloquial | 750 | 1% to below 3% |
+| kodi | Oru kodi! | Tamil colloquial | 1,000 | Below 1% |
+
+These reactions are draft product copy, pending native-speaker feedback. Select `--locale mixed/ta/ml/te/kn/en` (one value) for mixed romanized slang, Tamil, Malayalam, Telugu, Kannada or English. Changing the language never changes the numeric score. "Oru kodi" is a playful reaction, not a cash prize.
+
+The policy `frequency-wilson-v1` requires at least **100 accepted observations for that exact question snapshot**. Before that, correct answers are accepted but unranked with no numeric score; they can still contribute data. After that, observed share is the answer's count divided by total observations. A tier uses the upper bound of the 95% Wilson binomial interval (z = 1.96) to avoid treating a small sample as overwhelming evidence of rarity. Zero observations of a specific answer are not certainty of zero popularity. For example, after 100 observations, an unseen answer's upper bound is about 3.7%, so it receives rare rather than the jackpot. After 1,000 observations, an unseen answer's upper bound is about 0.38%. These are illustrative mathematical examples, not collected player statistics. Sampling uncertainty is not the same as population representativeness; a self-selected playtest cohort can be biased. The threshold and points are initial balancing choices.
+
+### Local calibration and play
+
+```sh
+python -m engine rarity-tiers
+python -m engine rarity-tiers --locale ml
+python -m engine rarity-record district-tn player001 Coimbatore
+python -m engine rarity-record district-tn player002 Ariyalur
+python -m engine rarity-stats district-tn
+python -m engine rarity-freeze district-tn
+python -m engine rarity-play SNAPSHOT_ID player003 Tiruppur --locale kn
+```
+
+The commands demonstrate a small local exercise; the example participant IDs are not real player statistics. Use a separate database for demos and synthetic fixtures. Supply a stable random opaque identifier (8–128 allowed ASCII characters) per real participant and substitute the returned snapshot ID. Do not use personal names, phone numbers, emails or account secrets. The local store hashes identifiers, but hashing is pseudonymization, not guaranteed anonymity.
+
+Freezing creates a content-addressed snapshot containing the exact question, eligible answer forms, source metadata and canonical answer counts. Future observations cannot change the snapshot's reference frequencies. Playing accepts only one canonical pick per participant per frozen snapshot, stores the scoring receipt, and records a calibration vote if that participant has not already contributed one to the exact question fingerprint. Identical accepted retries return the same score with the selected language; a different accepted pick cannot replace the previous one. Unresolved inputs do not consume the accepted pick. Correction releases with a changed version or fingerprint start a fresh reference population; old snapshots retain their matching rules and scores. Future scoring revisions must preserve the semantics of policy v1 and introduce new policy IDs rather than changing historical rules.
+
+The private store is `build/rarity.sqlite3` (override via global `--rarity-db PATH`). The `rarity-stats` and `rarity-snapshot` commands reveal counts for operator auditing, not for players before choosing. Keep the database outside source control. No synthetic counts are seeded, no report counts are used, and no live player database has been collected. Public authentication, anti-Sybil controls, submission limits, server-enforced daily rounds, aggregation privacy, calibration recruitment and deployment are future work. The local CLI assumes a trusted operator.
+
 ## Data model
 
 - `data/manifest.json` — versioned question scope, source references, expected count and (for filmography questions) person ID, release year window, original language and eligible credit types.
@@ -123,6 +159,7 @@ To publish, review the staged diff and copy only the intended source changes int
 - `data/film_aliases.csv` — alternate titles and spelling/review status keyed by film ID.
 - `data/candidates/`, `data/candidate_reviews.csv` and `data/creator_candidate_reviews.csv` — review-only cross-checks, never used directly for accepted answers.
 - `data/corrections.csv` — public, question-scoped approved correction ledger; initially empty.
+- `build/rarity.sqlite3` — ignored, private calibration observations, immutable snapshots and scoring receipts.
 - `build/reviews.sqlite3` — ignored, private local reports and moderation decisions.
 - `data/review-template.csv` — provide a question ID, an answer, intended canonical name and source when available.
 - `build/catalog.json` — deterministic generated catalog. Edit the source data and rebuild. This file is ignored by Git.
@@ -133,6 +170,6 @@ Preserve established IDs when names or spellings change. When a released challen
 
 ## Testing and what's next
 
-The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. Correction tests cover persistence, concurrent duplicate submissions, scope checks, approval, rejection, evidence validation, stale versions, staged aliases and new answers, privacy and the CLI. GitHub Actions runs on Windows and Ubuntu.
+The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. Correction tests cover persistence, concurrent duplicate submissions, scope checks, approval, rejection, evidence validation, stale versions, staged aliases and new answers, privacy and the CLI. Rarity tests check the Wilson calculation, multilingual labels, cold-start behavior, vote deduplication, concurrency, exact question isolation and frozen scoring receipts. GitHub Actions runs on Windows and Ubuntu.
 
-The current catalog is an initial playtest bank with twelve filmographies. More actors, directors, composers and other categories will require source-backed additions and player feedback. Filmography reference lists can be incomplete or incorrect, and the year windows are intentional. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Rarity calculation, authenticated online moderation, database hosting, APIs and the game interface are future milestones.
+The current catalog is an initial playtest bank with twelve filmographies. More actors, directors, composers and other categories will require source-backed additions and player feedback. Filmography reference lists can be incomplete or incorrect, and the year windows are intentional. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Daily rounds, calibration recruitment, authenticated online moderation, database hosting, APIs and the game interface are future milestones.
