@@ -36,6 +36,9 @@ class FrontendTests(unittest.TestCase):
         self.assertNotIn("tea-stage", self.client.get("/").text)
         self.assertIn('id="last-result"', self.client.get("/").text)
         self.assertIn('id="result-drop"', self.client.get("/").text)
+        self.assertNotIn('id="game-drop"', self.client.get("/").text)
+        self.assertNotIn('id="landing-drop"', self.client.get("/").text)
+        self.assertNotIn('id="tiles"', self.client.get("/").text)
 
     def test_private_files_not_served(self):
         for url in ("/static/../data", "/static/%2e%2e/engine/api.py",

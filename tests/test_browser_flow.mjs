@@ -72,7 +72,9 @@ test("game controller: start, correction, report, valid answer, skip, share",asy
     await $("start-button").listeners.click();await tick();
     assert.equal($("game").hidden,false);
     assert.equal($("prompt").textContent,base.current_question.prompt);
-    assert.equal($("score").textContent,"0");assert.equal($("tiles").children.length,2);
+    assert.equal($("position").textContent,"Question 1 of 2");
+    assert.equal($("site-header").hidden,true);assert.equal($("site-footer").hidden,true);
+    assert.equal($("game-drop"),undefined);assert.equal($("tiles"),undefined);
     assert.equal(calls.find(c=>c.path==="/daily/start").headers.Authorization,"Bearer guest-test-token");
     $("answer").value="Coimbatoree";
     $("answer-form").listeners.submit({preventDefault(){}});await tick();
@@ -81,11 +83,13 @@ test("game controller: start, correction, report, valid answer, skip, share",asy
     $("suggestions").children[0].listeners.click();
     assert.equal($("answer").value,"Coimbatore");
     $("answer-form").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("score").textContent,"75");assert.equal($("game-drop").attributes["aria-valuenow"],"75");assert.equal($("position").textContent,"Question 2 of 2");
+    assert.equal($("position").textContent,"Question 2 of 2");
+    assert.equal($("last-result").children.at(-1).textContent,"+75");
     assert.equal($("last-result").hidden,false);assert.ok($("last-result").classList.contains("deep_cut"));
     assert.equal($("feedback").hidden,true);
     await $("pass-button").listeners.click();await tick();
     assert.equal($("results").hidden,false);assert.equal($("game").hidden,true);
+    assert.equal($("site-header").hidden,false);assert.equal($("site-footer").hidden,false);
     assert.equal($("final-score").textContent,"75");assert.equal($("score-max").textContent,"/ 200");
     assert.equal($("result-tiles").children.length,2);assert.equal($("result-drop").attributes["aria-valuenow"],"75");
     await $("share-button").listeners.click();

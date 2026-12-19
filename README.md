@@ -38,22 +38,24 @@ Open **http://127.0.0.1:8000/**. The browser uses the existing guest-session
 API and server deadline. It stores the guest token and reaction language on
 this device. No account or deployment is required for local play.
 
-The dark interface shows one question at a time, a server-controlled timer,
-a rarity-coloured progress strip and a vertical score-driven drop. The token
-moves continuously down the score scale as ranked points are earned; the final
-result replays the descent. The marker reaches the bottom at the full round
-maximum (800 for eight questions). Practice rounds remain at the top without
-a fictitious rank. The labels on the depth scale are cumulative score
-milestones, not answer rarity probabilities.
+The dark interface shows only the current question, time remaining, question
+number, answer input, submit/skip and relevant answer feedback during the daily.
+The total score and animated vertical drop are revealed only on completion.
+The marker reaches the bottom at the full round maximum (800 for eight
+questions). Practice rounds remain at the top without a fictitious rank.
+The labels on the depth scale are cumulative score milestones, not answer
+rarity probabilities.
 The results list displays the earned tier, points and actual prior-response
 counts when ranked. Scores are the accumulated rarity points divided by ten
 (800 maximum for a fully ranked eight-question daily). Partially ranked rounds
 display their actual ranked maximum; practice rounds display correctness only.
 The retired tea-glass artwork remains available in Git history.
 
-To inspect the three screens and try sample depths (0, 200, 400, 600, 700, 800), open
-**http://127.0.0.1:8000/static/preview.html**. The preview does not contact
-the scoring API or record observations.
+To inspect the minimal question screen immediately, open
+**http://127.0.0.1:8000/static/preview.html**. Its layout-only demonstration
+uses illustrative scores, accepts any non-empty submission and does not
+contact the scoring API or record observations. Actual play uses the real
+answer matcher and server scoring.
 
 Browser score/clock and presentation unit tests:
 `node --test tests/test_frontend.mjs tests/test_browser_flow.mjs`.

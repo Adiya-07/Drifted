@@ -60,21 +60,6 @@ function element(tag,className,content){
   if(content!==undefined)item.textContent=content;
   return item;
 }
-export function renderTrail(target,card){
-  target.replaceChildren();
-  target.style.setProperty("--slots",card.question_count);
-  const results=new Map(card.results.map(r=>[r.position,r]));
-  for(let pos=1;pos<=card.question_count;pos++){
-    const receipt=results.get(pos);
-    const tier=receiptTier(receipt);
-    const current=card.current_question?.position===pos;
-    const slot=element("div","trail-slot",receiptPoints(receipt));
-    if(tier)slot.classList.add("resolved",tier);
-    if(current)slot.classList.add("active");
-    slot.setAttribute("aria-label","Question "+pos+": "+(tier?TIERS[tier]+", "+receiptPoints(receipt):current?"current":"not answered"));
-    target.append(slot);
-  }
-}
 function receiptDetails(receipt){
   const tier=receiptTier(receipt);
   const accepted=receipt.outcome==="accepted";
@@ -92,9 +77,13 @@ export function renderLastReceipt(target,receipt){
   target.className="last-result";
   const tier=receiptTier(receipt);
   if(tier)target.classList.add(tier);
-  target.append(element("span","receipt-label","Last answer"),receiptDetails(receipt));
-  const points=receiptPoints(receipt);
-  target.append(element("span","receipt-points",points==="—"?points:"+"+points));
+  const accepted=receipt.outcome==="accepted";
+  target.append(element("span","receipt-name",accepted?receipt.answer?.name||"Correct":"Skipped"));
+  if(accepted){
+    target.append(element("span","receipt-rarity",tier==="unranked"?"Correct · practice":receipt.rarity?.label||TIERS[tier]));
+    const points=receiptPoints(receipt);
+    if(points!=="—")target.append(element("span","receipt-points","+"+points));
+  }
 }
 export function renderAnswerList(target,card){
   target.replaceChildren();

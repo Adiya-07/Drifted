@@ -1,4 +1,4 @@
-import {scaled,remainingMilliseconds,renderTrail,renderLastReceipt,renderScoreSummary,shareMessage} from "./result.mjs";
+import {remainingMilliseconds,renderLastReceipt,renderScoreSummary,shareMessage} from "./result.mjs";
 import {renderDrop} from "./drop.mjs";
 
 const $=id=>document.getElementById(id);
@@ -25,11 +25,12 @@ async function api(path,{method="GET",body,auth=true}={}){
 }
 function view(name){
   for(const id of ["landing","game","results"])$(id).hidden=id!==name;
+  $("site-header").hidden=$("site-footer").hidden=name==="game";
 }
 function globalMessage(message="",retry=null){
   state.retry=retry;$("global-message").hidden=!message;$("global-text").textContent=message;$("retry-button").hidden=!retry;
 }
-function feedback(message="",error=false){$("feedback").textContent=message;$("feedback").hidden=!message;$("feedback").classList.toggle("error",error)}
+function feedback(message="",error=false){$("feedback").textContent=message;$("feedback").hidden=!message;$("feedback").classList.toggle("error",error);if(message)$("last-result").hidden=true}
 function setBusy(busy){
   state.busy=busy;
   $("start-button").disabled=busy||!state.daily;
@@ -48,8 +49,7 @@ function renderLanding(){
   $("today-date").textContent=dateLabel(state.daily?.date);
   $("question-count").textContent=(state.daily?.question_count??8)+" questions";
   $("duration").textContent=Math.round((state.daily?.duration_seconds??300)/60)+" minutes";
-  renderDrop($("landing-drop"),{total_points:0,question_count:state.daily?.question_count??8,ranked_questions:state.daily?.question_count??8});
-  $("start-button").replaceChildren(document.createTextNode("Play daily"),Object.assign(document.createElement("span"),{textContent:"→"}));
+  $("start-button").textContent="Play daily";
 }
 function updateClock(){
   if(state.card?.status!=="in_progress")return;
@@ -57,7 +57,6 @@ function updateClock(){
   const seconds=ms===null?null:Math.ceil(ms/1000);
   $("timer").textContent=seconds===null?"—":String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0");
   $("timer").classList.toggle("urgent",seconds!==null&&seconds<=30);
-  $("timer-fill").style.width=(seconds===null?100:Math.min(100,100*seconds/(state.card.duration_seconds||300)))+"%";
   if(ms===0&&!state.busy&&!state.expiryAttempted){
     state.expiryAttempted=true;
     void refresh(false);
@@ -66,17 +65,11 @@ function updateClock(){
 function renderGame(card){
   view("game");
   const question=card.current_question;
-  $("game-date").textContent=dateLabel(card.date);
   $("position").textContent="Question "+question.position+" of "+card.question_count;
-  $("question-category").textContent=question.question_id.startsWith("district-")?"Geography":question.question_id.startsWith("cinema-")?"Cinema":"General knowledge";
   $("prompt").textContent=question.prompt;
-  $("scope").textContent=question.accepted_scope;
-  $("score").textContent=scaled(card.total_points);
-  $("coverage").textContent=card.ranked_questions?card.ranked_questions+"/"+card.question_count+" questions ranked":"Practice · collecting answers";
-  const latest=card.results.at(-1);
-  renderLastReceipt($("last-result"),latest);
-  $("progress-summary").textContent=card.accepted+" correct · "+card.resolved+"/"+card.question_count+" answered";
-  renderTrail($("tiles"),card);renderDrop($("game-drop"),card);updateClock();
+  $("scope").textContent=question.accepted_scope||"";
+  renderLastReceipt($("last-result"),card.results.at(-1));
+  updateClock();
 }
 function renderResult(card){
   view("results");
