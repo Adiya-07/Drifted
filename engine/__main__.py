@@ -41,7 +41,8 @@ def main() -> None:
             parser.error("Choose a cinema question (see python -m engine questions).")
         try:
             payload = (json.loads(args.from_json.read_text(encoding="utf-8"))
-                       if args.from_json else discover(question["filmography"]["wikidata_person_id"]))
+                       if args.from_json else discover(question["filmography"]["wikidata_person_id"],
+                                                             credit_kinds=question["filmography"]["credit_kinds"]))
             result = candidate_report(payload, question)
         except (OSError, ValueError) as exc:
             parser.error(f"Candidate discovery failed: {exc}")

@@ -1,0 +1,1662 @@
+{
+  "question_id": "cinema-devi-sri-prasad",
+  "person_id": "Q3523638",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "credit_kinds": [
+    "composer",
+    "score_composer",
+    "song_composer"
+  ],
+  "candidate_count": 108,
+  "candidates": [
+    {
+      "wikidata_id": "Q1008801",
+      "source_url": "https://www.wikidata.org/wiki/Q1008801",
+      "titles": [
+        "Adhurs"
+      ],
+      "release_years": [
+        2009,
+        2010
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3072954",
+      "source_url": "https://www.wikidata.org/wiki/Q3072954",
+      "titles": [
+        "Singam"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3192753",
+      "source_url": "https://www.wikidata.org/wiki/Q3192753",
+      "titles": [
+        "Kanthaswamy"
+      ],
+      "release_years": [
+        2009
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3200708",
+      "source_url": "https://www.wikidata.org/wiki/Q3200708",
+      "titles": [
+        "Kutty"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3286029",
+      "source_url": "https://www.wikidata.org/wiki/Q3286029",
+      "titles": [
+        "Manmadan Ambu"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3411563",
+      "source_url": "https://www.wikidata.org/wiki/Q3411563",
+      "titles": [
+        "Unakkum Enakkum"
+      ],
+      "release_years": [
+        2006
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3424087",
+      "source_url": "https://www.wikidata.org/wiki/Q3424087",
+      "titles": [
+        "Jalsa"
+      ],
+      "release_years": [
+        2008
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3473354",
+      "source_url": "https://www.wikidata.org/wiki/Q3473354",
+      "titles": [
+        "Santosh Subramaniam"
+      ],
+      "release_years": [
+        2008
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3473383",
+      "source_url": "https://www.wikidata.org/wiki/Q3473383",
+      "titles": [
+        "Sachein"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3534938",
+      "source_url": "https://www.wikidata.org/wiki/Q3534938",
+      "titles": [
+        "Aaru"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3536183",
+      "source_url": "https://www.wikidata.org/wiki/Q3536183",
+      "titles": [
+        "Bommarillu"
+      ],
+      "release_years": [
+        2006
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3536188",
+      "source_url": "https://www.wikidata.org/wiki/Q3536188",
+      "titles": [
+        "Nuvvostanante Nenoddantana"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3536789",
+      "source_url": "https://www.wikidata.org/wiki/Q3536789",
+      "titles": [
+        "Mass"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3764194",
+      "source_url": "https://www.wikidata.org/wiki/Q3764194",
+      "titles": [
+        "Oosaravelli"
+      ],
+      "release_years": [
+        2011
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q3986296",
+      "source_url": "https://www.wikidata.org/wiki/Q3986296",
+      "titles": [
+        "Mirchi"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4242495",
+      "source_url": "https://www.wikidata.org/wiki/Q4242495",
+      "titles": [
+        "Iddarammayilatho"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4545957",
+      "source_url": "https://www.wikidata.org/wiki/Q4545957",
+      "titles": [
+        "100% Love"
+      ],
+      "release_years": [
+        2011
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4662755",
+      "source_url": "https://www.wikidata.org/wiki/Q4662755",
+      "titles": [
+        "Aata"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4717598",
+      "source_url": "https://www.wikidata.org/wiki/Q4717598",
+      "titles": [
+        "Alex Pandian"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4751336",
+      "source_url": "https://www.wikidata.org/wiki/Q4751336",
+      "titles": [
+        "Anandam"
+      ],
+      "release_years": [
+        2001
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4753618",
+      "source_url": "https://www.wikidata.org/wiki/Q4753618",
+      "titles": [
+        "Andarivaadu"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4784507",
+      "source_url": "https://www.wikidata.org/wiki/Q4784507",
+      "titles": [
+        "Aravind 2"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4802580",
+      "source_url": "https://www.wikidata.org/wiki/Q4802580",
+      "titles": [
+        "Arya"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4802586",
+      "source_url": "https://www.wikidata.org/wiki/Q4802586",
+      "titles": [
+        "Arya 2"
+      ],
+      "release_years": [
+        2009
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4900534",
+      "source_url": "https://www.wikidata.org/wiki/Q4900534",
+      "titles": [
+        "Bhadra"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4900725",
+      "source_url": "https://www.wikidata.org/wiki/Q4900725",
+      "titles": [
+        "Bhai"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q4997836",
+      "source_url": "https://www.wikidata.org/wiki/Q4997836",
+      "titles": [
+        "Bunny"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5195026",
+      "source_url": "https://www.wikidata.org/wiki/Q5195026",
+      "titles": [
+        "Current"
+      ],
+      "release_years": [
+        2009
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5268671",
+      "source_url": "https://www.wikidata.org/wiki/Q5268671",
+      "titles": [
+        "Dhada"
+      ],
+      "release_years": [
+        2011
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5268822",
+      "source_url": "https://www.wikidata.org/wiki/Q5268822",
+      "titles": [
+        "Dhamarukam"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5515292",
+      "source_url": "https://www.wikidata.org/wiki/Q5515292",
+      "titles": [
+        "Gabbar Singh"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q5985161",
+      "source_url": "https://www.wikidata.org/wiki/Q5985161",
+      "titles": [
+        "Ice"
+      ],
+      "release_years": [
+        2003
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6122063",
+      "source_url": "https://www.wikidata.org/wiki/Q6122063",
+      "titles": [
+        "Jagadam"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6305601",
+      "source_url": "https://www.wikidata.org/wiki/Q6305601",
+      "titles": [
+        "Julai"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6354639",
+      "source_url": "https://www.wikidata.org/wiki/Q6354639",
+      "titles": [
+        "Kalusukovalani"
+      ],
+      "release_years": [
+        2002
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6398880",
+      "source_url": "https://www.wikidata.org/wiki/Q6398880",
+      "titles": [
+        "Khadgam"
+      ],
+      "release_years": [
+        2002
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6491585",
+      "source_url": "https://www.wikidata.org/wiki/Q6491585",
+      "titles": [
+        "Singam II"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6721313",
+      "source_url": "https://www.wikidata.org/wiki/Q6721313",
+      "titles": [
+        "Maayavi"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6750638",
+      "source_url": "https://www.wikidata.org/wiki/Q6750638",
+      "titles": [
+        "Manmadhudu"
+      ],
+      "release_years": [
+        2002
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6798475",
+      "source_url": "https://www.wikidata.org/wiki/Q6798475",
+      "titles": [
+        "Mazhai"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6929084",
+      "source_url": "https://www.wikidata.org/wiki/Q6929084",
+      "titles": [
+        "Mr. Perfect"
+      ],
+      "release_years": [
+        2011
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6956488",
+      "source_url": "https://www.wikidata.org/wiki/Q6956488",
+      "titles": [
+        "Naa Alludu"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q6961976",
+      "source_url": "https://www.wikidata.org/wiki/Q6961976",
+      "titles": [
+        "Namo Venkatesa"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7081692",
+      "source_url": "https://www.wikidata.org/wiki/Q7081692",
+      "titles": [
+        "Oka Oorilo"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7235723",
+      "source_url": "https://www.wikidata.org/wiki/Q7235723",
+      "titles": [
+        "Pournami"
+      ],
+      "release_years": [
+        2006
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7300646",
+      "source_url": "https://www.wikidata.org/wiki/Q7300646",
+      "titles": [
+        "Ready"
+      ],
+      "release_years": [
+        2008
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7417799",
+      "source_url": "https://www.wikidata.org/wiki/Q7417799",
+      "titles": [
+        "Sangama"
+      ],
+      "release_years": [
+        2008
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7424425",
+      "source_url": "https://www.wikidata.org/wiki/Q7424425",
+      "titles": [
+        "Sarocharu"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7488679",
+      "source_url": "https://www.wikidata.org/wiki/Q7488679",
+      "titles": [
+        "Shankar Dada MBBS"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7488680",
+      "source_url": "https://www.wikidata.org/wiki/Q7488680",
+      "titles": [
+        "Shankar Dada Zindabad"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7635909",
+      "source_url": "https://www.wikidata.org/wiki/Q7635909",
+      "titles": [
+        "1: Nenokkadine"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7785407",
+      "source_url": "https://www.wikidata.org/wiki/Q7785407",
+      "titles": [
+        "Thirupaachi"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7796936",
+      "source_url": "https://www.wikidata.org/wiki/Q7796936",
+      "titles": [
+        "Thotti Gang"
+      ],
+      "release_years": [
+        2002
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7851970",
+      "source_url": "https://www.wikidata.org/wiki/Q7851970",
+      "titles": [
+        "Tulasi"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7916121",
+      "source_url": "https://www.wikidata.org/wiki/Q7916121",
+      "titles": [
+        "Varsham"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7920110",
+      "source_url": "https://www.wikidata.org/wiki/Q7920110",
+      "titles": [
+        "Venky"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7931129",
+      "source_url": "https://www.wikidata.org/wiki/Q7931129",
+      "titles": [
+        "Villu"
+      ],
+      "release_years": [
+        2009
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q8053079",
+      "source_url": "https://www.wikidata.org/wiki/Q8053079",
+      "titles": [
+        "Yevadu"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q9206626",
+      "source_url": "https://www.wikidata.org/wiki/Q9206626",
+      "titles": [
+        "Devi"
+      ],
+      "release_years": [
+        1999
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q11003376",
+      "source_url": "https://www.wikidata.org/wiki/Q11003376",
+      "titles": [
+        "Venghai"
+      ],
+      "release_years": [
+        2011
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q12989335",
+      "source_url": "https://www.wikidata.org/wiki/Q12989335",
+      "titles": [
+        "Veeram"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q12993439",
+      "source_url": "https://www.wikidata.org/wiki/Q12993439",
+      "titles": [
+        "King"
+      ],
+      "release_years": [
+        2008
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q13007654",
+      "source_url": "https://www.wikidata.org/wiki/Q13007654",
+      "titles": [
+        "Rakhi"
+      ],
+      "release_years": [
+        2006
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q15286542",
+      "source_url": "https://www.wikidata.org/wiki/Q15286542",
+      "titles": [
+        "Attarintiki Daredi"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q15627707",
+      "source_url": "https://www.wikidata.org/wiki/Q15627707",
+      "titles": [
+        "Brahman"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q15987830",
+      "source_url": "https://www.wikidata.org/wiki/Q15987830",
+      "titles": [
+        "Legend"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q16249204",
+      "source_url": "https://www.wikidata.org/wiki/Q16249204",
+      "titles": [
+        "Inidhu Inidhu Kadhal Inidhu"
+      ],
+      "release_years": [
+        2003
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q16252214",
+      "source_url": "https://www.wikidata.org/wiki/Q16252214",
+      "titles": [
+        "Navvuthu Bathakalira"
+      ],
+      "release_years": [
+        2001
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q16254994",
+      "source_url": "https://www.wikidata.org/wiki/Q16254994",
+      "titles": [
+        "S/O Satyamurthy"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q16841214",
+      "source_url": "https://www.wikidata.org/wiki/Q16841214",
+      "titles": [
+        "Bhaag Johnny"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q16962204",
+      "source_url": "https://www.wikidata.org/wiki/Q16962204",
+      "titles": [
+        "Sontham"
+      ],
+      "release_years": [
+        2002
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q16974667",
+      "source_url": "https://www.wikidata.org/wiki/Q16974667",
+      "titles": [
+        "Alludu Seenu"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q18395078",
+      "source_url": "https://www.wikidata.org/wiki/Q18395078",
+      "titles": [
+        "Srimanthudu"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q18703181",
+      "source_url": "https://www.wikidata.org/wiki/Q18703181",
+      "titles": [
+        "Puli"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q19892994",
+      "source_url": "https://www.wikidata.org/wiki/Q19892994",
+      "titles": [
+        "Kumari 21F"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q20647935",
+      "source_url": "https://www.wikidata.org/wiki/Q20647935",
+      "titles": [
+        "Shivam"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q20814736",
+      "source_url": "https://www.wikidata.org/wiki/Q20814736",
+      "titles": [
+        "Sardar Gabbar Singh"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q21010871",
+      "source_url": "https://www.wikidata.org/wiki/Q21010871",
+      "titles": [
+        "Nannaku Prematho"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q21647252",
+      "source_url": "https://www.wikidata.org/wiki/Q21647252",
+      "titles": [
+        "Janatha Garage"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q21869666",
+      "source_url": "https://www.wikidata.org/wiki/Q21869666",
+      "titles": [
+        "Nenu Sailaja"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q25210973",
+      "source_url": "https://www.wikidata.org/wiki/Q25210973",
+      "titles": [
+        "Gautamiputra Satakarni"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q25302993",
+      "source_url": "https://www.wikidata.org/wiki/Q25302993",
+      "titles": [
+        "Khaidi No. 150"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q27356397",
+      "source_url": "https://www.wikidata.org/wiki/Q27356397",
+      "titles": [
+        "Duvvada Jagannadham"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q27890311",
+      "source_url": "https://www.wikidata.org/wiki/Q27890311",
+      "titles": [
+        "Nenu Local"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q29344775",
+      "source_url": "https://www.wikidata.org/wiki/Q29344775",
+      "titles": [
+        "Jai Lava Kusa"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q29831847",
+      "source_url": "https://www.wikidata.org/wiki/Q29831847",
+      "titles": [
+        "Rarandoi Veduka Chudham"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q29832413",
+      "source_url": "https://www.wikidata.org/wiki/Q29832413",
+      "titles": [
+        "Rangasthalam"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2018-rangasthalam"
+      ]
+    },
+    {
+      "wikidata_id": "Q30645676",
+      "source_url": "https://www.wikidata.org/wiki/Q30645676",
+      "titles": [
+        "Jaya Janaki Nayaka"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q38805191",
+      "source_url": "https://www.wikidata.org/wiki/Q38805191",
+      "titles": [
+        "Bharat Ane Nenu"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2018-bharat-ane-nenu"
+      ]
+    },
+    {
+      "wikidata_id": "Q39057414",
+      "source_url": "https://www.wikidata.org/wiki/Q39057414",
+      "titles": [
+        "Vunnadhi Okate Zindagi"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q39071910",
+      "source_url": "https://www.wikidata.org/wiki/Q39071910",
+      "titles": [
+        "MCA"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q42317865",
+      "source_url": "https://www.wikidata.org/wiki/Q42317865",
+      "titles": [
+        "Saamy 2"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q55611328",
+      "source_url": "https://www.wikidata.org/wiki/Q55611328",
+      "titles": [
+        "F2 – Fun and Frustration"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2019-f2-fun-and-frustration"
+      ]
+    },
+    {
+      "wikidata_id": "Q56278247",
+      "source_url": "https://www.wikidata.org/wiki/Q56278247",
+      "titles": [
+        "Maharshi"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2019-maharshi"
+      ]
+    },
+    {
+      "wikidata_id": "Q58411508",
+      "source_url": "https://www.wikidata.org/wiki/Q58411508",
+      "titles": [
+        "Hello Guru Prema Kosame"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2018-hello-guru-prema-kosame"
+      ]
+    },
+    {
+      "wikidata_id": "Q58461436",
+      "source_url": "https://www.wikidata.org/wiki/Q58461436",
+      "titles": [
+        "Vinaya Vidheya Rama"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2019-vinaya-vidheya-rama"
+      ]
+    },
+    {
+      "wikidata_id": "Q60738435",
+      "source_url": "https://www.wikidata.org/wiki/Q60738435",
+      "titles": [
+        "Venky Mama"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q63981881",
+      "source_url": "https://www.wikidata.org/wiki/Q63981881",
+      "titles": [
+        "Chitralahari"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2019-chitralahari"
+      ]
+    },
+    {
+      "wikidata_id": "Q65052126",
+      "source_url": "https://www.wikidata.org/wiki/Q65052126",
+      "titles": [
+        "Sarileru Neekevvaru"
+      ],
+      "release_years": [
+        2020
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2020-sarileru-neekevvaru"
+      ]
+    },
+    {
+      "wikidata_id": "Q85812404",
+      "source_url": "https://www.wikidata.org/wiki/Q85812404",
+      "titles": [
+        "Uppena"
+      ],
+      "release_years": [
+        2020
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2021-uppena"
+      ]
+    },
+    {
+      "wikidata_id": "Q86751411",
+      "source_url": "https://www.wikidata.org/wiki/Q86751411",
+      "titles": [
+        "Pushpa: The Rise"
+      ],
+      "release_years": [
+        2021
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2021-pushpa-the-rise"
+      ]
+    },
+    {
+      "wikidata_id": "Q105145336",
+      "source_url": "https://www.wikidata.org/wiki/Q105145336",
+      "titles": [
+        "F3"
+      ],
+      "release_years": [
+        2022
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2022-f3-fun-and-frustration"
+      ]
+    },
+    {
+      "wikidata_id": "Q110625349",
+      "source_url": "https://www.wikidata.org/wiki/Q110625349",
+      "titles": [
+        "The Warrior"
+      ],
+      "release_years": [
+        2022
+      ],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2022-the-warriorr"
+      ]
+    },
+    {
+      "wikidata_id": "Q113364967",
+      "source_url": "https://www.wikidata.org/wiki/Q113364967",
+      "titles": [
+        "Waltair Veerayya"
+      ],
+      "release_years": [
+        2023
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2023-waltair-veerayya"
+      ]
+    },
+    {
+      "wikidata_id": "Q118485602",
+      "source_url": "https://www.wikidata.org/wiki/Q118485602",
+      "titles": [
+        "Kanguva"
+      ],
+      "release_years": [],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q131583972",
+      "source_url": "https://www.wikidata.org/wiki/Q131583972",
+      "titles": [
+        "Thandel"
+      ],
+      "release_years": [
+        2025
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2025-thandel"
+      ]
+    },
+    {
+      "wikidata_id": "Q134540624",
+      "source_url": "https://www.wikidata.org/wiki/Q134540624",
+      "titles": [
+        "Vrusshabha"
+      ],
+      "release_years": [
+        2025
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q135333846",
+      "source_url": "https://www.wikidata.org/wiki/Q135333846",
+      "titles": [
+        "Junior (2025 film)"
+      ],
+      "release_years": [
+        2025
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    }
+  ]
+}

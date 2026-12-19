@@ -1,0 +1,553 @@
+{
+  "question_id": "cinema-mani-ratnam",
+  "person_id": "Q174648",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "credit_kinds": [
+    "director"
+  ],
+  "candidate_count": 33,
+  "candidates": [
+    {
+      "wikidata_id": "Q544359",
+      "source_url": "https://www.wikidata.org/wiki/Q544359",
+      "titles": [
+        "Iruvar"
+      ],
+      "release_years": [
+        1997
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1997-iruvar"
+      ]
+    },
+    {
+      "wikidata_id": "Q891821",
+      "source_url": "https://www.wikidata.org/wiki/Q891821",
+      "titles": [
+        "Bombay"
+      ],
+      "release_years": [
+        1995
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1995-bombay"
+      ]
+    },
+    {
+      "wikidata_id": "Q944356",
+      "source_url": "https://www.wikidata.org/wiki/Q944356",
+      "titles": [
+        "Dil Se.."
+      ],
+      "release_years": [
+        1998
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-1998-dil-se"
+      ]
+    },
+    {
+      "wikidata_id": "Q1094828",
+      "source_url": "https://www.wikidata.org/wiki/Q1094828",
+      "titles": [
+        "Yuva"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-2004-yuva"
+      ]
+    },
+    {
+      "wikidata_id": "Q1187127",
+      "source_url": "https://www.wikidata.org/wiki/Q1187127",
+      "titles": [
+        "Kadal"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2013-kadal"
+      ]
+    },
+    {
+      "wikidata_id": "Q1393668",
+      "source_url": "https://www.wikidata.org/wiki/Q1393668",
+      "titles": [
+        "Guru"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-2007-guru"
+      ]
+    },
+    {
+      "wikidata_id": "Q2739153",
+      "source_url": "https://www.wikidata.org/wiki/Q2739153",
+      "titles": [
+        "Roja"
+      ],
+      "release_years": [
+        1992
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1992-roja"
+      ]
+    },
+    {
+      "wikidata_id": "Q2820123",
+      "source_url": "https://www.wikidata.org/wiki/Q2820123",
+      "titles": [
+        "Aayutha Ezhuthu"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2004-aayutha-ezhuthu"
+      ]
+    },
+    {
+      "wikidata_id": "Q2829497",
+      "source_url": "https://www.wikidata.org/wiki/Q2829497",
+      "titles": [
+        "Alaipayuthey"
+      ],
+      "release_years": [
+        2000
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2000-alaipayuthey"
+      ]
+    },
+    {
+      "wikidata_id": "Q3073772",
+      "source_url": "https://www.wikidata.org/wiki/Q3073772",
+      "titles": [
+        "Pallavi Anu Pallavi"
+      ],
+      "release_years": [
+        1983
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-1983-pallavi-anu-pallavi"
+      ]
+    },
+    {
+      "wikidata_id": "Q3135932",
+      "source_url": "https://www.wikidata.org/wiki/Q3135932",
+      "titles": [
+        "Raavan"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-2010-raavan"
+      ]
+    },
+    {
+      "wikidata_id": "Q3181879",
+      "source_url": "https://www.wikidata.org/wiki/Q3181879",
+      "titles": [
+        "Nayagan"
+      ],
+      "release_years": [
+        1987
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1987-nayakan"
+      ]
+    },
+    {
+      "wikidata_id": "Q3182895",
+      "source_url": "https://www.wikidata.org/wiki/Q3182895",
+      "titles": [
+        "Kannathil Muthamittal"
+      ],
+      "release_years": [
+        2002
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2002-kannathil-muthamittal"
+      ]
+    },
+    {
+      "wikidata_id": "Q3424202",
+      "source_url": "https://www.wikidata.org/wiki/Q3424202",
+      "titles": [
+        "Agni Natchathiram"
+      ],
+      "release_years": [
+        1988
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1988-agni-natchathiram"
+      ]
+    },
+    {
+      "wikidata_id": "Q3521744",
+      "source_url": "https://www.wikidata.org/wiki/Q3521744",
+      "titles": [
+        "Raavanan"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2010-raavanan"
+      ]
+    },
+    {
+      "wikidata_id": "Q3534607",
+      "source_url": "https://www.wikidata.org/wiki/Q3534607",
+      "titles": [
+        "Mouna Ragam"
+      ],
+      "release_years": [
+        1986
+      ],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1986-mouna-ragam"
+      ]
+    },
+    {
+      "wikidata_id": "Q3536750",
+      "source_url": "https://www.wikidata.org/wiki/Q3536750",
+      "titles": [
+        "Anjali"
+      ],
+      "release_years": [
+        1990
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1990-anjali"
+      ]
+    },
+    {
+      "wikidata_id": "Q3536854",
+      "source_url": "https://www.wikidata.org/wiki/Q3536854",
+      "titles": [
+        "Thalapathi"
+      ],
+      "release_years": [
+        1991
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1991-thalapathi"
+      ]
+    },
+    {
+      "wikidata_id": "Q3537622",
+      "source_url": "https://www.wikidata.org/wiki/Q3537622",
+      "titles": [
+        "Thiruda Thiruda"
+      ],
+      "release_years": [
+        1993
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1993-thiruda-thiruda"
+      ]
+    },
+    {
+      "wikidata_id": "Q5529987",
+      "source_url": "https://www.wikidata.org/wiki/Q5529987",
+      "titles": [
+        "Geetanjali"
+      ],
+      "release_years": [
+        1989
+      ],
+      "languages": [
+        "Malayalam",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-1989-geethanjali"
+      ]
+    },
+    {
+      "wikidata_id": "Q5987762",
+      "source_url": "https://www.wikidata.org/wiki/Q5987762",
+      "titles": [
+        "Idaya Kovil"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1985-idaya-kovil"
+      ]
+    },
+    {
+      "wikidata_id": "Q7124146",
+      "source_url": "https://www.wikidata.org/wiki/Q7124146",
+      "titles": [
+        "Pagal Nilavu"
+      ],
+      "release_years": [
+        1985
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-1985-pagal-nilavu"
+      ]
+    },
+    {
+      "wikidata_id": "Q7882308",
+      "source_url": "https://www.wikidata.org/wiki/Q7882308",
+      "titles": [
+        "Unaru"
+      ],
+      "release_years": [
+        1984
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-1984-unaroo"
+      ]
+    },
+    {
+      "wikidata_id": "Q12433406",
+      "source_url": "https://www.wikidata.org/wiki/Q12433406",
+      "titles": [],
+      "release_years": [
+        1991
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q18210077",
+      "source_url": "https://www.wikidata.org/wiki/Q18210077",
+      "titles": [
+        "O Kadhal Kanmani"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2015-o-kadhal-kanmani"
+      ]
+    },
+    {
+      "wikidata_id": "Q27957965",
+      "source_url": "https://www.wikidata.org/wiki/Q27957965",
+      "titles": [
+        "Kaatru Veliyidai"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2017-kaatru-veliyidai"
+      ]
+    },
+    {
+      "wikidata_id": "Q48671868",
+      "source_url": "https://www.wikidata.org/wiki/Q48671868",
+      "titles": [
+        "Chekka Chivantha Vaanam"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2018-chekka-chivantha-vaanam"
+      ]
+    },
+    {
+      "wikidata_id": "Q61374954",
+      "source_url": "https://www.wikidata.org/wiki/Q61374954",
+      "titles": [
+        "ബോംബെ"
+      ],
+      "release_years": [],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q65322710",
+      "source_url": "https://www.wikidata.org/wiki/Q65322710",
+      "titles": [
+        "ആയിത എഴുതു"
+      ],
+      "release_years": [],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q108940413",
+      "source_url": "https://www.wikidata.org/wiki/Q108940413",
+      "titles": [
+        "Ponniyin Selvan: I"
+      ],
+      "release_years": [
+        2022
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2022-ponniyin-selvan-i"
+      ]
+    },
+    {
+      "wikidata_id": "Q117810920",
+      "source_url": "https://www.wikidata.org/wiki/Q117810920",
+      "titles": [
+        "Ponniyin Selvan: II"
+      ],
+      "release_years": [
+        2023
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2023-ponniyin-selvan-ii"
+      ]
+    },
+    {
+      "wikidata_id": "Q124040771",
+      "source_url": "https://www.wikidata.org/wiki/Q124040771",
+      "titles": [
+        "Thug Life"
+      ],
+      "release_years": [],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2025-thug-life"
+      ]
+    },
+    {
+      "wikidata_id": "Q141360106",
+      "source_url": "https://www.wikidata.org/wiki/Q141360106",
+      "titles": [
+        "Inji Vellam"
+      ],
+      "release_years": [],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    }
+  ]
+}

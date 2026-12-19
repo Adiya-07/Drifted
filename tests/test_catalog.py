@@ -21,10 +21,14 @@ class CatalogTests(unittest.TestCase):
     def test_counts(self):
         expected = {"district-tn":38,"district-kl":14,"district-ka":31,"district-ap":28,"district-tg":33,
                     "cinema-rajinikanth":47,"cinema-dulquer-salmaan":28,
-                    "cinema-puneeth-rajkumar":34,"cinema-allu-arjun":24}
+                    "cinema-puneeth-rajkumar":34,"cinema-allu-arjun":24,
+                    "cinema-mani-ratnam":29,"cinema-ss-rajamouli":12,
+                    "cinema-jeethu-joseph":19,"cinema-upendra":11,
+                    "cinema-anirudh-ravichander":39,"cinema-sushin-shyam":27,
+                    "cinema-ravi-basrur":27,"cinema-devi-sri-prasad":24}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 277)
+        self.assertEqual(audit(self.catalog)["total_answers"], 465)
 
     def test_every_canonical_name(self):
         for question in self.catalog["questions"]:

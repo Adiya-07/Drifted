@@ -1,0 +1,176 @@
+{
+  "question_id": "cinema-ravi-basrur",
+  "person_id": "Q28967586",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "credit_kinds": [
+    "composer",
+    "score_composer",
+    "song_composer"
+  ],
+  "candidate_count": 10,
+  "candidates": [
+    {
+      "wikidata_id": "Q16254925",
+      "source_url": "https://www.wikidata.org/wiki/Q16254925",
+      "titles": [
+        "Ugramm"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2014-ugramm"
+      ]
+    },
+    {
+      "wikidata_id": "Q21646605",
+      "source_url": "https://www.wikidata.org/wiki/Q21646605",
+      "titles": [
+        "K.G.F: Chapter 1"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2018-k-g-f-chapter-1"
+      ]
+    },
+    {
+      "wikidata_id": "Q28419656",
+      "source_url": "https://www.wikidata.org/wiki/Q28419656",
+      "titles": [
+        "Mufti"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2017-mufti"
+      ]
+    },
+    {
+      "wikidata_id": "Q30647097",
+      "source_url": "https://www.wikidata.org/wiki/Q30647097",
+      "titles": [
+        "Anjani Putra"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2017-anjani-putra"
+      ]
+    },
+    {
+      "wikidata_id": "Q48671533",
+      "source_url": "https://www.wikidata.org/wiki/Q48671533",
+      "titles": [
+        "Samhaara"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2018-samhaara"
+      ]
+    },
+    {
+      "wikidata_id": "Q55389668",
+      "source_url": "https://www.wikidata.org/wiki/Q55389668",
+      "titles": [
+        "Appe Teacher"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q55390948",
+      "source_url": "https://www.wikidata.org/wiki/Q55390948",
+      "titles": [
+        "Bhootayyana Mommaga Ayyu"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2018-bhootayyana-mommaga-ayyu"
+      ]
+    },
+    {
+      "wikidata_id": "Q106298596",
+      "source_url": "https://www.wikidata.org/wiki/Q106298596",
+      "titles": [
+        "Salaar"
+      ],
+      "release_years": [
+        2023
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q112939301",
+      "source_url": "https://www.wikidata.org/wiki/Q112939301",
+      "titles": [
+        "Mrugashira"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2015-mrugashira"
+      ]
+    },
+    {
+      "wikidata_id": "Q126734383",
+      "source_url": "https://www.wikidata.org/wiki/Q126734383",
+      "titles": [
+        "Marco"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    }
+  ]
+}

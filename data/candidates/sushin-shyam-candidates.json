@@ -1,0 +1,289 @@
+{
+  "question_id": "cinema-sushin-shyam",
+  "person_id": "Q29453931",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "credit_kinds": [
+    "composer",
+    "score_composer",
+    "song_composer"
+  ],
+  "candidate_count": 17,
+  "candidates": [
+    {
+      "wikidata_id": "Q20649430",
+      "source_url": "https://www.wikidata.org/wiki/Q20649430",
+      "titles": [
+        "Lord Livingstone 7000 Kandi"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2015-lord-livingstone-7000-kandi"
+      ]
+    },
+    {
+      "wikidata_id": "Q25999979",
+      "source_url": "https://www.wikidata.org/wiki/Q25999979",
+      "titles": [
+        "Kismath"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2016-kismath"
+      ]
+    },
+    {
+      "wikidata_id": "Q29018078",
+      "source_url": "https://www.wikidata.org/wiki/Q29018078",
+      "titles": [
+        "Villain"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2017-villain"
+      ]
+    },
+    {
+      "wikidata_id": "Q55616870",
+      "source_url": "https://www.wikidata.org/wiki/Q55616870",
+      "titles": [
+        "Lilli"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2018-lilli"
+      ]
+    },
+    {
+      "wikidata_id": "Q55622123",
+      "source_url": "https://www.wikidata.org/wiki/Q55622123",
+      "titles": [
+        "Maradona"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2018-maradona"
+      ]
+    },
+    {
+      "wikidata_id": "Q56277805",
+      "source_url": "https://www.wikidata.org/wiki/Q56277805",
+      "titles": [
+        "Varathan"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2018-varathan"
+      ]
+    },
+    {
+      "wikidata_id": "Q60737728",
+      "source_url": "https://www.wikidata.org/wiki/Q60737728",
+      "titles": [
+        "Kumbalangi Nights"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2019-kumbalangi-nights"
+      ]
+    },
+    {
+      "wikidata_id": "Q60738253",
+      "source_url": "https://www.wikidata.org/wiki/Q60738253",
+      "titles": [
+        "Virus"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2019-virus"
+      ]
+    },
+    {
+      "wikidata_id": "Q82204068",
+      "source_url": "https://www.wikidata.org/wiki/Q82204068",
+      "titles": [
+        "Ancham Pathira"
+      ],
+      "release_years": [
+        2020
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q96385947",
+      "source_url": "https://www.wikidata.org/wiki/Q96385947",
+      "titles": [
+        "Kilometers and Kilometers"
+      ],
+      "release_years": [
+        2020
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2020-kilometers-and-kilometers"
+      ]
+    },
+    {
+      "wikidata_id": "Q105102350",
+      "source_url": "https://www.wikidata.org/wiki/Q105102350",
+      "titles": [
+        "Kurup"
+      ],
+      "release_years": [
+        2021
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2021-kurup"
+      ]
+    },
+    {
+      "wikidata_id": "Q113501928",
+      "source_url": "https://www.wikidata.org/wiki/Q113501928",
+      "titles": [
+        "Ariyippu"
+      ],
+      "release_years": [],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2022-ariyippu"
+      ]
+    },
+    {
+      "wikidata_id": "Q122308612",
+      "source_url": "https://www.wikidata.org/wiki/Q122308612",
+      "titles": [
+        "Kannur Squad"
+      ],
+      "release_years": [
+        2023
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2023-kannur-squad"
+      ]
+    },
+    {
+      "wikidata_id": "Q124636001",
+      "source_url": "https://www.wikidata.org/wiki/Q124636001",
+      "titles": [
+        "Manjummel Boys"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2024-manjummel-boys"
+      ]
+    },
+    {
+      "wikidata_id": "Q125372922",
+      "source_url": "https://www.wikidata.org/wiki/Q125372922",
+      "titles": [
+        "Aavesham"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2024-aavesham"
+      ]
+    },
+    {
+      "wikidata_id": "Q126478657",
+      "source_url": "https://www.wikidata.org/wiki/Q126478657",
+      "titles": [
+        "Bougainvillea"
+      ],
+      "release_years": [],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2024-bougainvillea"
+      ]
+    },
+    {
+      "wikidata_id": "Q141438727",
+      "source_url": "https://www.wikidata.org/wiki/Q141438727",
+      "titles": [
+        "Scene"
+      ],
+      "release_years": [
+        2026
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    }
+  ]
+}

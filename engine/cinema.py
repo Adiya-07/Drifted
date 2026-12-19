@@ -9,7 +9,9 @@ from .catalog import normalize, read_csv, require_id
 
 FORMATS = {"feature", "short", "documentary", "series"}
 CREDITS = {"acting", "cameo", "motion_capture", "song_appearance", "narration",
-           "producer", "director", "voice_actor", "archive_footage"}
+           "producer", "director", "voice_actor", "archive_footage",
+           "composer", "score_composer", "song_composer", "playback_singer",
+           "writer", "lyricist", "reused_music"}
 ALIAS_BASES = {"curated_pending_native_speaker_review", "reviewed"}
 
 

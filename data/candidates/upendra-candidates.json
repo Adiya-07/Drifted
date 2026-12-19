@@ -1,0 +1,198 @@
+{
+  "question_id": "cinema-upendra",
+  "person_id": "Q7377106",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "credit_kinds": [
+    "director"
+  ],
+  "candidate_count": 11,
+  "candidates": [
+    {
+      "wikidata_id": "Q4655274",
+      "source_url": "https://www.wikidata.org/wiki/Q4655274",
+      "titles": [
+        "A"
+      ],
+      "release_years": [
+        1998
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-1998-a"
+      ]
+    },
+    {
+      "wikidata_id": "Q7089327",
+      "source_url": "https://www.wikidata.org/wiki/Q7089327",
+      "titles": [
+        "Om"
+      ],
+      "release_years": [
+        1995
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-1995-om"
+      ]
+    },
+    {
+      "wikidata_id": "Q7096751",
+      "source_url": "https://www.wikidata.org/wiki/Q7096751",
+      "titles": [
+        "Operation Antha"
+      ],
+      "release_years": [
+        1995
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-1995-operation-antha"
+      ]
+    },
+    {
+      "wikidata_id": "Q7495873",
+      "source_url": "https://www.wikidata.org/wiki/Q7495873",
+      "titles": [
+        "Shhh!"
+      ],
+      "release_years": [
+        1993
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-1993-shhh"
+      ]
+    },
+    {
+      "wikidata_id": "Q7642094",
+      "source_url": "https://www.wikidata.org/wiki/Q7642094",
+      "titles": [
+        "Super"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2010-super"
+      ]
+    },
+    {
+      "wikidata_id": "Q7653988",
+      "source_url": "https://www.wikidata.org/wiki/Q7653988",
+      "titles": [
+        "Swasthik"
+      ],
+      "release_years": [
+        1998,
+        1999
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-1998-swasthik"
+      ]
+    },
+    {
+      "wikidata_id": "Q7710792",
+      "source_url": "https://www.wikidata.org/wiki/Q7710792",
+      "titles": [
+        "Tharle Nan Maga"
+      ],
+      "release_years": [
+        1992
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-1992-tharle-nan-maga"
+      ]
+    },
+    {
+      "wikidata_id": "Q7898238",
+      "source_url": "https://www.wikidata.org/wiki/Q7898238",
+      "titles": [
+        "Upendra"
+      ],
+      "release_years": [
+        1999
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-1999-upendra"
+      ]
+    },
+    {
+      "wikidata_id": "Q19893764",
+      "source_url": "https://www.wikidata.org/wiki/Q19893764",
+      "titles": [
+        "Omkaram"
+      ],
+      "release_years": [
+        1997
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-1997-omkaram"
+      ]
+    },
+    {
+      "wikidata_id": "Q20720857",
+      "source_url": "https://www.wikidata.org/wiki/Q20720857",
+      "titles": [
+        "Uppi 2"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2015-uppi-2"
+      ]
+    },
+    {
+      "wikidata_id": "Q122731839",
+      "source_url": "https://www.wikidata.org/wiki/Q122731839",
+      "titles": [
+        "UI"
+      ],
+      "release_years": [],
+      "languages": [
+        "Kannada"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-kannada-2024-ui"
+      ]
+    }
+  ]
+}
