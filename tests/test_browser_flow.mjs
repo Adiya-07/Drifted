@@ -1,0 +1,99 @@
+// Exercise the real app controller against a deliberately small DOM and mocked API.
+// The separate Python API tests exercise the real server, not this fixture.
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+
+class Element {
+  constructor(){
+    this.hidden=false;this.disabled=false;this.value="";this.textContent="";this.children=[];
+    this.attributes={};this.listeners={};const classes=new Set();
+    this.classList={add:(...items)=>items.forEach(x=>classes.add(x)),toggle:(x,on)=>on?classes.add(x):classes.delete(x),contains:x=>classes.has(x)};
+    this.style={setProperty:(k,v)=>this.style[k]=v};
+  }
+  replaceChildren(...items){this.children=items}
+  append(...items){this.children.push(...items)}
+  addEventListener(name,fn){this.listeners[name]=fn}
+  setAttribute(key,value){this.attributes[key]=value}
+  focus(){}
+  showModal(){}
+}
+const tick=()=>new Promise(resolve=>setImmediate(resolve));
+
+test("game controller: start, correction, report, valid answer, skip, share",async()=>{
+  const ids=[...readFileSync(new URL("../frontend/index.html",import.meta.url),"utf8").matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+  const elements=new Map(ids.map(id=>[id,new Element()]));
+  const $=id=>elements.get(id);
+  const data=new Map();let shared="";
+  const old={document:globalThis.document,localStorage:globalThis.localStorage,fetch:globalThis.fetch,setInterval:globalThis.setInterval};
+  const navDescriptor=Object.getOwnPropertyDescriptor(globalThis,"navigator");
+  globalThis.document={getElementById:$,createElement:()=>new Element(),createTextNode:s=>s,addEventListener(){}};
+  globalThis.localStorage={getItem:k=>data.get(k)||null,setItem:(k,v)=>data.set(k,v),removeItem:k=>data.delete(k)};
+  globalThis.setInterval=()=>1;
+  Object.defineProperty(globalThis,"navigator",{configurable:true,value:{clipboard:{writeText:async s=>{shared=s}}}});
+  const date="2026-12-19",server_time=date+"T12:00:00Z",deadline_at=date+"T12:05:00Z";
+  const challenge_id="a".repeat(64);
+  const base={date,server_time,deadline_at,challenge_id,question_count:2,ranked_questions:2,duration_seconds:300,accepted:0,resolved:0,total_points:0,results:[],status:"in_progress",
+    current_question:{position:1,question_id:"district-tn",prompt:"Name a district in Tamil Nadu.",accepted_scope:"Current districts."}};
+  const receipt={position:1,outcome:"accepted",answer:{name:"Coimbatore"},rarity:{tier_id:"deep_cut",points:750,label:"Sakkath, guru!",count:1,sample_size:500}};
+  const second={...base,accepted:1,resolved:1,total_points:750,results:[receipt],current_question:{position:2,question_id:"district-kl",prompt:"Name a district in Kerala.",accepted_scope:"Current districts."}};
+  const completed={...second,status:"completed",resolved:2,completed_at:server_time,completion_reason:"all_resolved",timed_out:0,results:[receipt,{position:2,outcome:"passed",points:0}]};
+  let attempts=0;
+  const calls=[];
+  globalThis.fetch=async(url,options)=>{
+    assert.ok(url.startsWith("/api/v1/"));
+    const path=url.slice("/api/v1".length),body=options.body?JSON.parse(options.body):undefined;
+    calls.push({path,body,headers:options.headers});
+    let payload;
+    switch(path){
+      case "/daily": payload={...base,status:"published"};break;
+      case "/session": payload={token:"guest-test-token"};break;
+      case "/daily/start": payload=base;break;
+      case "/streak": payload={current_streak:1};break;
+      case "/daily/answer":
+        attempts++;
+        assert.equal(body.position,1);assert.equal(body.challenge_id,challenge_id);
+        assert.ok(!("points" in body));
+        if(attempts===1)payload={server_time,submission_status:"unresolved",scorecard:base,match:{status:"confirm",message:"Did you mean Coimbatore?",candidates:[{name:"Coimbatore"}]}};
+        else {assert.equal(body.answer,"Coimbatore");payload={server_time,submission_status:"accepted",scorecard:second}}
+        break;
+      case "/daily/report":
+        assert.equal(body.answer,"Coimbatoree");payload={status:"submitted"};break;
+      case "/daily/pass":
+        assert.equal(body.position,2);payload={server_time,submission_status:"passed",scorecard:completed};break;
+      default: throw new Error("Unexpected request "+path);
+    }
+    return {ok:true,json:async()=>payload};
+  };
+  try{
+    await import("../frontend/app.mjs");
+    await tick();
+    assert.equal($("landing").hidden,false);assert.equal($("start-button").disabled,false);
+    await $("start-button").listeners.click();await tick();
+    assert.equal($("game").hidden,false);
+    assert.equal($("prompt").textContent,base.current_question.prompt);
+    assert.equal($("score").textContent,"0");assert.equal($("tiles").children.length,2);
+    assert.equal(calls.find(c=>c.path==="/daily/start").headers.Authorization,"Bearer guest-test-token");
+    $("answer").value="Coimbatoree";
+    $("answer-form").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("suggestions").children.length,1);assert.equal($("report-button").hidden,false);
+    await $("report-button").listeners.click();assert.equal($("report-button").hidden,true);
+    $("suggestions").children[0].listeners.click();
+    assert.equal($("answer").value,"Coimbatore");
+    $("answer-form").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("score").textContent,"75");assert.equal($("position").textContent,"Question 2 of 2");
+    assert.equal($("last-result").hidden,false);assert.ok($("last-result").classList.contains("deep_cut"));
+    assert.equal($("feedback").hidden,true);
+    await $("pass-button").listeners.click();await tick();
+    assert.equal($("results").hidden,false);assert.equal($("game").hidden,true);
+    assert.equal($("final-score").textContent,"75");assert.equal($("score-max").textContent,"/ 200");
+    assert.equal($("result-tiles").children.length,2);
+    await $("share-button").listeners.click();
+    assert.ok(shared.includes("75/200 points"));assert.ok(!shared.includes("Coimbatore"));
+    assert.equal($("global-message").hidden,true);
+  }finally{
+    Object.assign(globalThis,old);
+    if(navDescriptor)Object.defineProperty(globalThis,"navigator",navDescriptor);
+    else delete globalThis.navigator;
+  }
+});

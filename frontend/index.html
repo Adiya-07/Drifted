@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141514">
-  <title>Niche — The daily</title>
+  <meta name="theme-color" content="#101116">
+  <title>Niche — Daily rarity trivia</title>
   <link rel="stylesheet" href="/static/style.css">
   <script type="module" src="/static/app.mjs"></script>
 </head>
@@ -13,81 +13,82 @@
     <header class="topbar">
       <a class="wordmark" href="/" aria-label="Niche home">niche<span>.</span></a>
       <nav aria-label="Main navigation">
-        <button class="nav-link selected" id="daily-nav">The daily</button>
-        <button class="nav-link" id="help-button">How to play</button>
+        <button class="nav-link" id="daily-nav">Daily</button>
+        <button class="nav-link" id="help-button">Rules <span aria-hidden="true">?</span></button>
       </nav>
       <span class="streak" id="streak" hidden></span>
     </header>
     <main>
       <section id="landing" class="landing">
-        <div class="intro">
-          <p class="overline" id="today-date">Daily challenge</p>
-          <h1>How niche<br>are you<span class="accent">?</span></h1>
-          <p class="intro-copy">Name something everyone knows. Or something almost nobody thinks of.</p>
+        <p class="date-label" id="today-date">Daily challenge</p>
+        <h1>Think <em>rarer.</em></h1>
+        <p class="intro-copy">Everyone has a right answer. Can you find one nobody else thinks of?</p>
+        <div class="start-panel">
           <div class="round-facts"><span id="question-count">8 questions</span><span id="duration">5 minutes</span></div>
-          <button id="start-button" class="primary" disabled>Loading today's challenge…</button>
-          <p class="muted session-note">One round a day. No sign-up needed.</p>
+          <button id="start-button" class="primary start" disabled><span>Loading today's game…</span></button>
+          <p class="session-note">A new round every day. No account needed.</p>
         </div>
-        <div class="hero-image"><img src="/static/assets/tea-full-sugar.webp" alt="A three-dimensional glass of tea with sugar crystals at the bottom"><span>Make it sweet.</span></div>
       </section>
+
       <section id="game" hidden>
-        <div class="section-heading"><span id="game-date"></span><span class="muted">Today's challenge</span></div>
-        <div class="play-layout">
-          <div class="question-panel">
-            <div class="question-meta"><span id="position"></span><span id="question-category"></span></div>
-            <h1 id="prompt" tabindex="-1"></h1>
-            <p id="scope" class="scope"></p>
-            <form id="answer-form" autocomplete="off">
-              <label class="sr-only" for="answer">Your answer</label>
-              <input id="answer" maxlength="120" required placeholder="Type your answer" autocomplete="off" spellcheck="false">
-              <button class="primary submit" id="submit-button" type="submit">Submit <span aria-hidden="true">↵</span></button>
-            </form>
-            <div class="answer-actions"><span class="muted keyboard-hint">Enter to submit</span><button class="text-button" id="pass-button">Skip question →</button></div>
-            <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+        <p class="date-label" id="game-date"></p>
+        <div class="status-line">
+          <div class="status-cell"><span class="status-label">Score</span><span class="score" id="score">—</span></div>
+          <div class="status-cell timing"><span class="status-label">Time left</span><span class="timer" id="timer" aria-live="off">05:00</span></div>
+        </div>
+        <div class="timer-track" aria-hidden="true"><div id="timer-fill"></div></div>
+        <div id="tiles" class="trail" aria-label="Question progress"></div>
+        <div class="question-panel">
+          <div class="question-meta"><span id="position"></span><span id="question-category"></span></div>
+          <h1 id="prompt" tabindex="-1"></h1>
+          <p id="scope" class="scope"></p>
+          <form id="answer-form" autocomplete="off">
+            <label class="sr-only" for="answer">Your answer</label>
+            <input id="answer" maxlength="120" required placeholder="Your answer" autocomplete="off" spellcheck="false">
+            <button class="primary submit" id="submit-button" type="submit">Submit <span aria-hidden="true">↵</span></button>
+          </form>
+          <div class="answer-actions"><button class="text-button" id="pass-button">Skip question <span aria-hidden="true">→</span></button><span class="muted keyboard-hint">Enter to submit</span></div>
+          <div id="feedback-area">
+            <p id="feedback" class="feedback" role="status" aria-live="polite" hidden></p>
             <div id="suggestions" class="suggestions"></div>
             <button id="report-button" class="text-button report" hidden>My answer is correct — report it</button>
           </div>
-          <aside class="game-stats">
-            <div><p class="overline">Time left</p><p class="timer" id="timer" aria-live="off">05:00</p><div class="timer-track"><div id="timer-fill"></div></div></div>
-            <div class="score-stat"><p class="overline">Your score</p><p class="score" id="score">—</p><p class="muted" id="coverage"></p><p class="last-reaction" id="last-reaction"></p></div>
-          </aside>
         </div>
-        <section class="run-section"><div class="run-heading"><h2>Your run</h2><span id="progress-summary" class="muted"></span></div><div id="tiles" class="tiles"></div></section>
+        <div id="last-result" class="last-result" aria-live="polite" hidden></div>
+        <div class="game-foot"><span id="progress-summary"></span><span id="coverage"></span></div>
       </section>
+
       <section id="results" hidden>
-        <div class="section-heading"><span id="result-date"></span><span class="muted">Daily result</span></div>
-        <div class="results-layout">
-          <div class="result-copy">
-            <p class="overline" id="result-heading">Your tea</p>
-            <h1 id="result-title" tabindex="-1"></h1>
-            <div class="result-score"><span id="final-score"></span><span id="score-max"></span></div>
-            <p id="result-description" class="intro-copy"></p>
-            <p id="result-coverage" class="muted"></p>
-            <div class="result-actions"><button class="primary" id="share-button">Share result</button><button class="secondary" id="replay-button">Replay animation</button></div>
-            <p class="muted" id="share-status" role="status"></p>
-          </div>
-          <div class="tea-stage" id="tea-stage" aria-label="Tea glass result illustration">
-            <img class="tea-layer" id="base-tea" src="/static/assets/tea-full-sugar.webp" alt="">
-            <img class="tea-layer after-tea" id="after-tea" src="/static/assets/tea-full-sugar.webp" alt="">
-            <div class="surface-ripple" aria-hidden="true"></div>
-            <div class="spoon-window"><div class="spoon" id="spoon"><img src="/static/assets/spoon-layer.webp" alt=""></div></div>
-            <span class="tea-status" id="tea-status"></span>
-          </div>
+        <p class="date-label" id="result-date"></p>
+        <div class="result-panel">
+          <h1 id="result-title" tabindex="-1">Daily complete.</h1>
+          <div class="result-score"><span id="final-score"></span><span id="score-max"></span></div>
+          <p id="result-description" class="result-description"></p>
+          <div id="score-meter" class="score-meter" role="progressbar" aria-label="Score progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="score-meter-fill"></div></div>
+          <p id="result-coverage" class="muted"></p>
+          <button class="primary share" id="share-button">Share result <span aria-hidden="true">↗</span></button>
+          <p class="muted" id="share-status" role="status" hidden></p>
         </div>
-        <section class="run-section"><div class="run-heading"><h2>Your answers</h2><span id="final-summary" class="muted"></span></div><div id="result-tiles" class="tiles"></div></section>
+        <div class="run-heading"><h2>Your answers</h2><span id="final-summary" class="muted"></span></div>
+        <div id="result-tiles" class="answer-list"></div>
       </section>
+
       <div id="global-message" role="status" class="global-message" hidden><span id="global-text"></span><button id="retry-button" class="text-button" hidden>Retry</button></div>
     </main>
-    <footer><span>New challenge at midnight IST</span><label>Reactions <select id="locale" aria-label="Reaction language"><option value="mixed">Mixed</option><option value="ta">தமிழ்</option><option value="ml">മലയാളം</option><option value="te">తెలుగు</option><option value="kn">ಕನ್ನಡ</option><option value="en">English</option></select></label></footer>
+    <footer><span>Resets at midnight IST</span><label>Reactions <select id="locale" aria-label="Reaction language"><option value="mixed">Mixed</option><option value="ta">தமிழ்</option><option value="ml">മലയാളം</option><option value="te">తెలుగు</option><option value="kn">ಕನ್ನಡ</option><option value="en">English</option></select></label></footer>
   </div>
   <dialog id="help">
     <form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form>
-    <h2>Think rarer.</h2>
-    <p>Answer one prompt at a time. Rarer correct answers score higher. Skip any prompt or try another answer before the timer expires.</p>
-    <p>At the end, your raw score is divided by ten. How far can your teaspoon reach?</p>
-    <dl class="thresholds"><div><dt>0–599</dt><dd>Sugar remains</dd></div><div><dt>600–699</dt><dd>Partially dissolved</dd></div><div><dt>700–799</dt><dd>Half dissolved</dd></div><div><dt>800+</dt><dd>Fully dissolved</dd></div></dl>
-    <p class="muted">New questions need real player observations before rarity scores become available. Practice answers still count towards correctness and streaks.</p>
-    <a class="text-button" href="/static/preview.html">Preview the tea animation</a>
+    <h2>How to play</h2>
+    <p>Give one correct answer to each question before time runs out. The less popular your answer, the more points you earn. You can try again or skip.</p>
+    <div class="tier-guide">
+      <div><i class="tier-dot common"></i><span>Meh, da!</span><b>10</b></div>
+      <div><i class="tier-dot familiar"></i><span>Parledu!</span><b>25</b></div>
+      <div><i class="tier-dot rare"></i><span>Adipoli, chetta!</span><b>50</b></div>
+      <div><i class="tier-dot deep_cut"></i><span>Sakkath, guru!</span><b>75</b></div>
+      <div><i class="tier-dot kodi"></i><span>Oru kodi!</span><b>100</b></div>
+    </div>
+    <p class="muted">Scores are calculated from real previous answers. New questions remain in practice mode until enough player responses are collected. Unranked answers do not earn rarity points.</p>
   </dialog>
 </body>
 </html>

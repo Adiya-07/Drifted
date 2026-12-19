@@ -1,32 +1,45 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {teaOutcome,remainingMilliseconds} from "../frontend/result.mjs";
+import {scoreSummary,scaled,receiptTier,receiptPoints,observedFrequency,shareMessage,remainingMilliseconds} from "../frontend/result.mjs";
 
-test("score conversion and exact sugar thresholds",()=>{
-  for(const [raw,score,stage,sugar] of [
-    [0,0,"low",0],[5999,599.9,"low",0],[6000,600,"partial",25],
-    [6999,699.9,"partial",25],[7000,700,"half",50],
-    [7999,799.9,"half",50],[8000,800,"full",100],[9000,900,"full",100]
-  ]){
-    const outcome=teaOutcome(raw);
-    assert.deepEqual([outcome.score,outcome.stage,outcome.sugar],[score,stage,sugar]);
-  }
+const makeCard=overrides=>({
+  date:"2026-12-19",total_points:3850,ranked_questions:8,question_count:8,
+  accepted:6,results:[],...overrides
 });
-test("practice never claims a scored result",()=>{
-  const outcome=teaOutcome(null);
-  assert.equal(outcome.stage,"practice");assert.equal(outcome.score,null);
-  assert.equal(outcome.sugar,0);
+test("display score conversion uses actual ranked maximum",()=>{
+  assert.deepEqual(scoreSummary(makeCard()),{practice:false,score:385,max:800,percentage:48.125,description:"6/8 correct"});
+  const mixed=scoreSummary(makeCard({total_points:1100,ranked_questions:3}));
+  assert.equal(mixed.max,300);assert.equal(mixed.score,110);
+  assert.equal(scaled(750),"75");
+  assert.equal(scaled(null),"—");
 });
-test("depth increases continuously, with a hard stop at 800",()=>{
-  let previous=-Infinity;
-  for(let raw=0;raw<=9000;raw+=10){
-    const depth=teaOutcome(raw).depth;
-    assert.ok(depth>=previous&&depth<=0);previous=depth;
-  }
-  assert.equal(teaOutcome(8000).depth,teaOutcome(9000).depth);
+test("practice rounds never present an invented rarity score",()=>{
+  const summary=scoreSummary(makeCard({total_points:null,ranked_questions:0}));
+  assert.equal(summary.practice,true);assert.equal(summary.score,6);
+  assert.equal(summary.max,8);assert.equal(summary.percentage,null);
 });
-test("invalid scores do not produce a visual result",()=>{
-  for(const score of [-1,NaN,Infinity,"8000"])assert.throws(()=>teaOutcome(score),TypeError);
+test("ranked maximum and zero are valid; inconsistent scorecards fail",()=>{
+  assert.equal(scoreSummary(makeCard({total_points:8000})).percentage,100);
+  assert.equal(scoreSummary(makeCard({total_points:0})).percentage,0);
+  for(const total_points of [-1,NaN,Infinity,"8000",8001,null])
+    assert.throws(()=>scoreSummary(makeCard({total_points})),TypeError);
+  assert.throws(()=>scoreSummary(makeCard({ranked_questions:0})),TypeError);
+});
+test("receipt presentation only uses known tier IDs and server points",()=>{
+  const receipt={outcome:"accepted",rarity:{tier_id:"rare",points:500,count:4,sample_size:100}};
+  assert.equal(receiptTier(receipt),"rare");
+  assert.equal(receiptPoints(receipt),"50");
+  assert.equal(observedFrequency(receipt),"4 of 100 previous answers");
+  assert.equal(observedFrequency({rarity:{points:null,count:0,sample_size:4}}),"");
+  assert.equal(receiptTier({outcome:"accepted",rarity:{tier_id:"__proto__"}}),null);
+  assert.equal(receiptPoints({outcome:"timed_out",points:0}),"0");
+  assert.equal(receiptPoints(null),"·");
+});
+test("spoiler-free share preserves ranked score and practice status",()=>{
+  const result=makeCard({results:[{outcome:"accepted",answer:{name:"SECRET"},rarity:{tier_id:"rare",points:500}}]});
+  const ranked=shareMessage(result);
+  assert.ok(ranked.includes("385/800 points"));assert.ok(!ranked.includes("SECRET"));
+  assert.ok(shareMessage(makeCard({ranked_questions:0,total_points:null})).includes("Practice round"));
 });
 test("clock follows server deadline and monotonic elapsed time",()=>{
   const deadline="2026-12-19T12:05:00Z",server="2026-12-19T12:00:00Z";

@@ -30,14 +30,12 @@ class FrontendTests(unittest.TestCase):
                 if name.endswith(".mjs"):
                     self.assertIn("javascript", asset.headers["content-type"])
 
-    def test_original_tea_layers(self):
-        for name in ("tea-full-sugar", "tea-partial", "tea-half", "tea-dissolved", "spoon-layer"):
-            with self.subTest(name=name):
-                response = self.client.get("/static/assets/" + name + ".webp")
-                self.assertEqual(response.status_code, 200)
-                self.assertEqual(response.headers["content-type"], "image/webp")
-                self.assertEqual(response.content[:4], b"RIFF")
-                self.assertEqual(response.content[8:12], b"WEBP")
+    def test_retired_tea_art_is_not_exposed(self):
+        for name in ("tea-full-sugar", "spoon-layer"):
+            self.assertEqual(self.client.get("/static/assets/" + name + ".webp").status_code, 404)
+        self.assertNotIn("tea-stage", self.client.get("/").text)
+        self.assertIn('id="last-result"', self.client.get("/").text)
+        self.assertIn('id="score-meter"', self.client.get("/").text)
 
     def test_private_files_not_served(self):
         for url in ("/static/../data", "/static/%2e%2e/engine/api.py",

@@ -2,7 +2,7 @@
 
 Niche is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.1 — Playable Niche interface
+## Current milestone: Phase 3.2 — Focused daily game
 
 The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
@@ -38,28 +38,20 @@ Open **http://127.0.0.1:8000/**. The browser uses the existing guest-session
 API and server deadline. It stores the guest token and reaction language on
 this device. No account or deployment is required for local play.
 
-To preview all tea outcomes independently of real player statistics, open
+The compact dark interface shows one question at a time, a server-controlled
+timer, a rarity-coloured progress strip and the most recent accepted answer.
+The results list displays the earned tier, points and actual prior-response
+counts when ranked. Scores are the accumulated rarity points divided by ten
+(800 maximum for a fully ranked eight-question daily). Partially ranked rounds
+display their actual ranked maximum; practice rounds display correctness only.
+The retired tea-glass artwork remains available in Git history.
+
+To inspect the three screens with illustrative data, open
 **http://127.0.0.1:8000/static/preview.html**. The preview does not contact
 the scoring API or record observations.
 
-The displayed score is the server's accumulated rarity points divided by ten
-(800 maximum for a fully ranked eight-question daily). Below 600, the spoon
-does not dissolve the sugar; at 600 it dissolves 25%, at 700 half, and at 800
-all. A practice round has no rarity score and does not simulate earned points.
-Real answer frequency observations are needed before any question is ranked.
-
-The tea and steel spoon are original procedural Blender models. The browser
-animates rendered WebP layers rather than running a live 3D liquid/particle
-simulation. Animation respects reduced-motion preferences. To regenerate the
-artwork (optional; ordinary players do not need Blender or Pillow):
-
-```sh
-blender -b --python tools/render_tea.py -- --output build/tea-renders --size 550 --samples 80
-python -m pip install Pillow
-python tools/prepare_tea.py build/tea-renders
-```
-
-Browser score/clock unit tests: `node --test tests/test_frontend.mjs`.
+Browser score/clock and presentation unit tests:
+`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs`.
 
 ## Quick start
 
