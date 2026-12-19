@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  --bg: #101113;
+  --bg: #0c121b;
   --surface: #191b1e;
   --line: #34373d;
   --ink: #f0f0f0;
@@ -13,12 +13,14 @@
   --deep-cut: #caabf4;
   --kodi: #e8ca86;
   --unranked: #a3a6ad;
-  background: var(--bg);
+  /* A quiet depth fade, not a picture or animated effect. */
+  min-height: 100%;
+  background: var(--bg) linear-gradient(180deg, #1b2836 0%, #111b28 38%, #0c121b 100%) fixed;
   color: var(--ink);
   font-family: system-ui, "Segoe UI", sans-serif;
 }
 * { box-sizing: border-box; }
-body { margin: 0; min-width: 280px; }
+body { margin: 0; min-width: 280px; min-height: 100vh; }
 button, input, select { font: inherit; }
 button { cursor: pointer; }
 button:disabled { opacity: .5; cursor: default; }
