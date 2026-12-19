@@ -1,0 +1,145 @@
+answer_id,question_id,canonical_name,source_ids
+tn-ariyalur,district-tn,Ariyalur,tn-government|tn-lokbhavan
+tn-chengalpattu,district-tn,Chengalpattu,tn-government|tn-lokbhavan
+tn-chennai,district-tn,Chennai,tn-government|tn-lokbhavan
+tn-coimbatore,district-tn,Coimbatore,tn-government|tn-lokbhavan
+tn-cuddalore,district-tn,Cuddalore,tn-government|tn-lokbhavan
+tn-dharmapuri,district-tn,Dharmapuri,tn-government|tn-lokbhavan
+tn-dindigul,district-tn,Dindigul,tn-government|tn-lokbhavan
+tn-erode,district-tn,Erode,tn-government|tn-lokbhavan
+tn-kallakurichi,district-tn,Kallakurichi,tn-government|tn-lokbhavan
+tn-kancheepuram,district-tn,Kancheepuram,tn-government|tn-lokbhavan
+tn-kanniyakumari,district-tn,Kanniyakumari,tn-government|tn-lokbhavan
+tn-karur,district-tn,Karur,tn-government|tn-lokbhavan
+tn-krishnagiri,district-tn,Krishnagiri,tn-government|tn-lokbhavan
+tn-madurai,district-tn,Madurai,tn-government|tn-lokbhavan
+tn-mayiladuthurai,district-tn,Mayiladuthurai,tn-government|tn-lokbhavan
+tn-nagapattinam,district-tn,Nagapattinam,tn-government|tn-lokbhavan
+tn-namakkal,district-tn,Namakkal,tn-government|tn-lokbhavan
+tn-perambalur,district-tn,Perambalur,tn-government|tn-lokbhavan
+tn-pudukkottai,district-tn,Pudukkottai,tn-government|tn-lokbhavan
+tn-ramanathapuram,district-tn,Ramanathapuram,tn-government|tn-lokbhavan
+tn-ranipet,district-tn,Ranipet,tn-government|tn-lokbhavan
+tn-salem,district-tn,Salem,tn-government|tn-lokbhavan
+tn-sivaganga,district-tn,Sivaganga,tn-government|tn-lokbhavan
+tn-tenkasi,district-tn,Tenkasi,tn-government|tn-lokbhavan
+tn-thanjavur,district-tn,Thanjavur,tn-government|tn-lokbhavan
+tn-theni,district-tn,Theni,tn-government|tn-lokbhavan
+tn-the-nilgiris,district-tn,The Nilgiris,tn-government|tn-lokbhavan
+tn-thoothukudi,district-tn,Thoothukudi,tn-government|tn-lokbhavan
+tn-tiruchirappalli,district-tn,Tiruchirappalli,tn-government|tn-lokbhavan
+tn-tirunelveli,district-tn,Tirunelveli,tn-government|tn-lokbhavan
+tn-tirupathur,district-tn,Tirupathur,tn-government|tn-lokbhavan
+tn-tiruppur,district-tn,Tiruppur,tn-government|tn-lokbhavan
+tn-tiruvallur,district-tn,Tiruvallur,tn-government|tn-lokbhavan
+tn-tiruvannamalai,district-tn,Tiruvannamalai,tn-government|tn-lokbhavan
+tn-tiruvarur,district-tn,Tiruvarur,tn-government|tn-lokbhavan
+tn-vellore,district-tn,Vellore,tn-government|tn-lokbhavan
+tn-viluppuram,district-tn,Viluppuram,tn-government|tn-lokbhavan
+tn-virudhunagar,district-tn,Virudhunagar,tn-government|tn-lokbhavan
+kl-alappuzha,district-kl,Alappuzha,kl-nic|kl-tourism
+kl-ernakulam,district-kl,Ernakulam,kl-nic|kl-tourism
+kl-idukki,district-kl,Idukki,kl-nic|kl-tourism
+kl-kannur,district-kl,Kannur,kl-nic|kl-tourism
+kl-kasaragod,district-kl,Kasaragod,kl-nic|kl-tourism
+kl-kollam,district-kl,Kollam,kl-nic|kl-tourism
+kl-kottayam,district-kl,Kottayam,kl-nic|kl-tourism
+kl-kozhikode,district-kl,Kozhikode,kl-nic|kl-tourism
+kl-malappuram,district-kl,Malappuram,kl-nic|kl-tourism
+kl-palakkad,district-kl,Palakkad,kl-nic|kl-tourism
+kl-pathanamthitta,district-kl,Pathanamthitta,kl-nic|kl-tourism
+kl-thrissur,district-kl,Thrissur,kl-nic|kl-tourism
+kl-thiruvananthapuram,district-kl,Thiruvananthapuram,kl-nic|kl-tourism
+kl-wayanad,district-kl,Wayanad,kl-nic|kl-tourism
+ka-bagalkote,district-ka,Bagalkote,ka-nic|ka-portal|ka-directory-crosscheck
+ka-ballari,district-ka,Ballari,ka-nic|ka-portal|ka-directory-crosscheck
+ka-belagavi,district-ka,Belagavi,ka-nic|ka-portal|ka-directory-crosscheck
+ka-bengaluru-rural,district-ka,Bengaluru Rural,ka-nic|ka-portal|ka-directory-crosscheck
+ka-bengaluru-south,district-ka,Bengaluru South,ka-nic|ka-portal|ka-directory-crosscheck
+ka-bengaluru-urban,district-ka,Bengaluru Urban,ka-nic|ka-portal|ka-directory-crosscheck
+ka-bidar,district-ka,Bidar,ka-nic|ka-portal|ka-directory-crosscheck
+ka-chamarajanagar,district-ka,Chamarajanagar,ka-nic|ka-portal|ka-directory-crosscheck
+ka-chikkaballapura,district-ka,Chikkaballapura,ka-nic|ka-portal|ka-directory-crosscheck
+ka-chikkamagaluru,district-ka,Chikkamagaluru,ka-nic|ka-portal|ka-directory-crosscheck
+ka-chitradurga,district-ka,Chitradurga,ka-nic|ka-portal|ka-directory-crosscheck
+ka-dakshina-kannada,district-ka,Dakshina Kannada,ka-nic|ka-portal|ka-directory-crosscheck
+ka-davanagere,district-ka,Davanagere,ka-nic|ka-portal|ka-directory-crosscheck
+ka-dharwad,district-ka,Dharwad,ka-nic|ka-portal|ka-directory-crosscheck
+ka-gadag,district-ka,Gadag,ka-nic|ka-portal|ka-directory-crosscheck
+ka-hassan,district-ka,Hassan,ka-nic|ka-portal|ka-directory-crosscheck
+ka-haveri,district-ka,Haveri,ka-nic|ka-portal|ka-directory-crosscheck
+ka-kalaburagi,district-ka,Kalaburagi,ka-nic|ka-portal|ka-directory-crosscheck
+ka-kodagu,district-ka,Kodagu,ka-nic|ka-portal|ka-directory-crosscheck
+ka-kolar,district-ka,Kolar,ka-nic|ka-portal|ka-directory-crosscheck
+ka-koppal,district-ka,Koppal,ka-nic|ka-portal|ka-directory-crosscheck
+ka-mandya,district-ka,Mandya,ka-nic|ka-directory-crosscheck
+ka-mysuru,district-ka,Mysuru,ka-nic|ka-portal|ka-directory-crosscheck
+ka-raichur,district-ka,Raichur,ka-nic|ka-portal|ka-directory-crosscheck
+ka-shivamogga,district-ka,Shivamogga,ka-nic|ka-portal|ka-directory-crosscheck
+ka-tumakuru,district-ka,Tumakuru,ka-nic|ka-portal|ka-directory-crosscheck
+ka-udupi,district-ka,Udupi,ka-nic|ka-portal|ka-directory-crosscheck
+ka-uttara-kannada,district-ka,Uttara Kannada,ka-nic|ka-portal|ka-directory-crosscheck
+ka-vijayanagara,district-ka,Vijayanagara,ka-nic|ka-portal|ka-directory-crosscheck
+ka-vijayapura,district-ka,Vijayapura,ka-nic|ka-portal|ka-directory-crosscheck
+ka-yadgir,district-ka,Yadgir,ka-nic|ka-portal|ka-directory-crosscheck
+ap-alluri-sitharama-raju,district-ap,Alluri Sitharama Raju,ap-nic|ap-directory-crosscheck|ap-portal
+ap-anakapalli,district-ap,Anakapalli,ap-nic|ap-directory-crosscheck|ap-portal
+ap-ananthapuramu,district-ap,Ananthapuramu,ap-nic|ap-directory-crosscheck|ap-portal
+ap-annamayya,district-ap,Annamayya,ap-nic|ap-directory-crosscheck|ap-portal
+ap-bapatla,district-ap,Bapatla,ap-nic|ap-directory-crosscheck|ap-portal
+ap-chittoor,district-ap,Chittoor,ap-nic|ap-directory-crosscheck|ap-portal
+ap-dr-b-r-ambedkar-konaseema,district-ap,Dr. B.R. Ambedkar Konaseema,ap-nic|ap-directory-crosscheck|ap-portal
+ap-east-godavari,district-ap,East Godavari,ap-nic|ap-directory-crosscheck|ap-portal
+ap-eluru,district-ap,Eluru,ap-nic|ap-directory-crosscheck|ap-portal
+ap-guntur,district-ap,Guntur,ap-nic|ap-directory-crosscheck|ap-portal
+ap-kakinada,district-ap,Kakinada,ap-nic|ap-directory-crosscheck|ap-portal
+ap-krishna,district-ap,Krishna,ap-nic|ap-directory-crosscheck|ap-portal
+ap-kurnool,district-ap,Kurnool,ap-nic|ap-directory-crosscheck|ap-portal
+ap-markapuram,district-ap,Markapuram,ap-nic|ap-directory-crosscheck|ap-reorganization|ap-markapuram
+ap-nandyal,district-ap,Nandyal,ap-nic|ap-directory-crosscheck|ap-portal
+ap-ntr,district-ap,NTR,ap-nic|ap-directory-crosscheck|ap-portal
+ap-palnadu,district-ap,Palnadu,ap-nic|ap-directory-crosscheck|ap-portal
+ap-parvathipuram-manyam,district-ap,Parvathipuram Manyam,ap-nic|ap-directory-crosscheck|ap-portal
+ap-polavaram,district-ap,Polavaram,ap-nic|ap-directory-crosscheck|ap-reorganization|ap-polavaram
+ap-prakasam,district-ap,Prakasam,ap-nic|ap-directory-crosscheck|ap-portal
+ap-sri-potti-sriramulu-nellore,district-ap,Sri Potti Sriramulu Nellore,ap-nic|ap-directory-crosscheck|ap-portal
+ap-sri-sathya-sai,district-ap,Sri Sathya Sai,ap-nic|ap-directory-crosscheck|ap-portal
+ap-srikakulam,district-ap,Srikakulam,ap-nic|ap-directory-crosscheck|ap-portal
+ap-tirupati,district-ap,Tirupati,ap-nic|ap-directory-crosscheck|ap-portal
+ap-visakhapatnam,district-ap,Visakhapatnam,ap-nic|ap-directory-crosscheck|ap-portal
+ap-vizianagaram,district-ap,Vizianagaram,ap-nic|ap-directory-crosscheck|ap-portal
+ap-west-godavari,district-ap,West Godavari,ap-nic|ap-directory-crosscheck|ap-portal
+ap-y-s-r-kadapa,district-ap,Y.S.R. Kadapa,ap-nic|ap-directory-crosscheck|ap-portal
+tg-adilabad,district-tg,Adilabad,tg-government
+tg-bhadradri-kothagudem,district-tg,Bhadradri Kothagudem,tg-government
+tg-hanumakonda,district-tg,Hanumakonda,tg-government
+tg-hyderabad,district-tg,Hyderabad,tg-government
+tg-jagtial,district-tg,Jagtial,tg-government
+tg-jangaon,district-tg,Jangaon,tg-government
+tg-jayashankar-bhupalpally,district-tg,Jayashankar Bhupalpally,tg-government
+tg-jogulamba-gadwal,district-tg,Jogulamba Gadwal,tg-government
+tg-kamareddy,district-tg,Kamareddy,tg-government
+tg-karimnagar,district-tg,Karimnagar,tg-government
+tg-khammam,district-tg,Khammam,tg-government
+tg-kumuram-bheem,district-tg,Kumuram Bheem,tg-government
+tg-mahabubabad,district-tg,Mahabubabad,tg-government
+tg-mahabubnagar,district-tg,Mahabubnagar,tg-government
+tg-mancherial,district-tg,Mancherial,tg-government
+tg-medak,district-tg,Medak,tg-government
+tg-medchal-malkajgiri,district-tg,Medchal-Malkajgiri,tg-government
+tg-mulugu,district-tg,Mulugu,tg-government
+tg-nagarkurnool,district-tg,Nagarkurnool,tg-government
+tg-nalgonda,district-tg,Nalgonda,tg-government
+tg-narayanpet,district-tg,Narayanpet,tg-government
+tg-nirmal,district-tg,Nirmal,tg-government
+tg-nizamabad,district-tg,Nizamabad,tg-government
+tg-peddapalli,district-tg,Peddapalli,tg-government
+tg-rajanna-sircilla,district-tg,Rajanna Sircilla,tg-government
+tg-rangareddy,district-tg,Rangareddy,tg-government
+tg-sangareddy,district-tg,Sangareddy,tg-government
+tg-siddipet,district-tg,Siddipet,tg-government
+tg-suryapet,district-tg,Suryapet,tg-government
+tg-vikarabad,district-tg,Vikarabad,tg-government
+tg-wanaparthy,district-tg,Wanaparthy,tg-government
+tg-warangal,district-tg,Warangal,tg-government
+tg-yadadri-bhuvanagiri,district-tg,Yadadri Bhuvanagiri,tg-government

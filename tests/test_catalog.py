@@ -1,0 +1,134 @@
+import csv
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+from engine.catalog import audit, build_catalog, normalize
+from engine.match import AnswerMatcher
+
+DATA = Path(__file__).resolve().parents[1]/"data"
+
+
+class CatalogTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.catalog = build_catalog(DATA)
+        cls.matcher = AnswerMatcher(cls.catalog, allow_unreviewed_aliases=True)
+        cls.strict = AnswerMatcher(cls.catalog)
+
+    def test_counts(self):
+        expected = {"district-tn":38,"district-kl":14,"district-ka":31,"district-ap":28,"district-tg":33}
+        actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
+        self.assertEqual(actual, expected)
+        self.assertEqual(audit(self.catalog)["total_answers"], 144)
+
+    def test_every_canonical_name(self):
+        for question in self.catalog["questions"]:
+            for answer in question["answers"]:
+                with self.subTest(answer=answer["id"]):
+                    result = self.strict.validate(question["id"], answer["name"])
+                    self.assertEqual(result["status"], "accepted")
+                    self.assertEqual(result["answer"]["id"], answer["id"])
+
+    def test_aliases_resolve_to_correct_entity_or_explicit_ambiguity(self):
+        for question in self.catalog["questions"]:
+            for answer in question["answers"]:
+                for alias in answer["aliases"]:
+                    with self.subTest(alias=alias):
+                        result = self.matcher.validate(question["id"], alias["text"])
+                        if result["status"] == "accepted":
+                            self.assertEqual(result["answer"]["id"], answer["id"])
+                        else:
+                            self.assertEqual(result["status"],"ambiguous")
+                            self.assertIn(answer["id"], [a["id"] for a in result["candidates"]])
+
+    def test_script_marks_preserved(self):
+        self.assertEqual(normalize("கோவை"), "கோவை")
+        self.assertNotEqual(normalize("கோவை"), normalize("கவை"))
+        self.assertEqual(normalize("കണ്ണൂര്‍"), "കണ്ണൂര്")
+
+    def test_spelling_aliases(self):
+        for qid, answer, canonical in [
+            ("district-tn","Kovai","Coimbatore"),
+            ("district-tn","  TRICHY  ","Tiruchirappalli"),
+            ("district-kl","Calicut","Kozhikode"),
+            ("district-ka","Mysore","Mysuru"),
+            ("district-ka","Ramanagara","Bengaluru South"),
+            ("district-ap","Vizag","Visakhapatnam"),
+            ("district-tg","Ranga Reddy","Rangareddy"),
+        ]:
+            with self.subTest(answer=answer):
+                self.assertEqual(self.matcher.validate(qid,answer)["answer"]["name"],canonical)
+
+    def test_native_scripts_and_suffixes(self):
+        for qid,answer,name in [
+            ("district-tn","கோவை மாவட்டம்","Coimbatore"),
+            ("district-kl","മലപ്പുറം ജില്ല","Malappuram"),
+            ("district-ka","ಮೈಸೂರು ಜಿಲ್ಲೆ","Mysuru"),
+            ("district-ap","గుంటూరు జిల్లా","Guntur"),
+            ("district-tg","హైదరాబాద్ జిల్లా","Hyderabad"),
+            ("district-ap","Markapuram district","Markapuram"),
+        ]:
+            with self.subTest(answer=answer):
+                self.assertEqual(self.matcher.validate(qid,answer)["answer"]["name"],name)
+
+    def test_ambiguity(self):
+        result=self.matcher.validate("district-ka","Bangalore")
+        self.assertEqual(result["status"],"ambiguous")
+        self.assertEqual(len(result["candidates"]),3)
+
+    def test_typo_requires_confirmation(self):
+        result=self.matcher.validate("district-tn","Coimbatoree")
+        self.assertEqual(result["status"],"confirm")
+        self.assertEqual(result["candidates"][0]["name"],"Coimbatore")
+
+    def test_no_automatic_acceptance_of_unknown_answers(self):
+        for answer in ["Pollachi", "Ooty", "Mars", "xyz", "Hyderabad"]:
+            with self.subTest(answer=answer):
+                self.assertNotEqual(self.matcher.validate("district-tn",answer)["status"],"accepted")
+
+    def test_unreviewed_aliases_disabled_by_default(self):
+        self.assertNotEqual(self.strict.validate("district-tn","Kovai")["status"],"accepted")
+
+    def test_invalid_input(self):
+        for answer in ["", "!?","a"*121,None]:
+            self.assertEqual(self.matcher.validate("district-tn",answer)["status"],"invalid_input")
+
+    def test_source_provenance(self):
+        for question in self.catalog["questions"]:
+            for answer in question["answers"]:
+                self.assertTrue(answer["source_ids"])
+                for sid in answer["source_ids"]:
+                    self.assertTrue(self.catalog["sources"][sid]["url"].startswith("https://"))
+
+    def test_missing_answer_detected_by_count(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)/"data"
+            shutil.copytree(DATA,path)
+            rows = (path/"answers.csv").read_text(encoding="utf-8").splitlines()
+            removed_id = rows.pop().split(",")[0]
+            (path/"answers.csv").write_text("\n".join(rows)+"\n",encoding="utf-8")
+            aliases = (path/"aliases.csv").read_text(encoding="utf-8").splitlines()
+            (path/"aliases.csv").write_text("\n".join(row for row in aliases if not row.startswith(removed_id+","))+"\n",encoding="utf-8")
+            with self.assertRaisesRegex(ValueError,"expected"):
+                build_catalog(path)
+
+    def test_duplicate_answer_detected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)/"data"
+            shutil.copytree(DATA,path)
+            file=path/"answers.csv"
+            rows=file.read_text(encoding="utf-8").splitlines()
+            with file.open("a",encoding="utf-8") as f:
+                f.write(rows[1]+"\n")
+            with self.assertRaisesRegex(ValueError,"Duplicate answer"):
+                build_catalog(path)
+
+    def test_repeatable(self):
+        self.assertEqual(build_catalog(DATA),self.catalog)
+
+
+if __name__=="__main__":
+    unittest.main()
