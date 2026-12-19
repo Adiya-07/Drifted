@@ -78,7 +78,7 @@ export function renderLastReceipt(target,receipt){
   const tier=receiptTier(receipt);
   if(tier)target.classList.add(tier);
   const accepted=receipt.outcome==="accepted";
-  target.append(element("span","receipt-name",accepted?receipt.answer?.name||"Correct":"Skipped"));
+  target.append(element("span","receipt-name",accepted?receipt.answer?.name||"Correct":receipt.outcome==="timed_out"?"Time’s up":"Skipped"));
   if(accepted){
     target.append(element("span","receipt-rarity",tier==="unranked"?"Correct · practice":receipt.rarity?.label||TIERS[tier]));
     const points=receiptPoints(receipt);

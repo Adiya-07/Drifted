@@ -22,14 +22,14 @@
       <section id="landing" class="landing">
         <p class="muted" id="today-date">Daily challenge</p>
         <h1>Layout demo</h1>
-        <p class="round-facts"><span id="question-count">8 questions</span> · <span id="duration">5 minutes</span></p>
+        <p class="round-facts"><span id="question-count">8 questions</span> · <span id="duration">25 seconds per question</span></p>
         <button id="start-button" class="primary start" disabled>Play demo</button>
       </section>
 
       <section id="game" hidden>
         <div class="question-top">
           <span id="position" class="muted"></span>
-          <span class="timer" id="timer" aria-label="Time remaining" aria-live="off">05:00</span>
+          <span class="timer" id="timer" aria-label="Time remaining" aria-live="off">00:25</span>
         </div>
         <h1 id="prompt" tabindex="-1"></h1>
         <p id="scope" class="scope"></p>
@@ -70,7 +70,7 @@
   <dialog id="help">
     <form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form>
     <h2>How to play</h2>
-    <p>Find one correct answer to each question. Rarer answers earn more points. At the end, your points determine how far you drop.</p>
+    <p>Find one correct answer to each question. You have 25 seconds per question; skip or let the timer run out to move on. Rarer answers earn more points. At the end, your points determine how far you drop.</p>
     <div class="tier-guide">
       <div><i class="tier-dot common"></i><span>Meh, da!</span><b>10</b></div>
       <div><i class="tier-dot familiar"></i><span>Parledu!</span><b>25</b></div>

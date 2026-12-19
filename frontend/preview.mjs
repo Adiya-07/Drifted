@@ -24,9 +24,10 @@ function view(screen){
   for(const id of ["landing","game","results"])$(id).hidden=id!==screen;
   $("site-header").hidden=$("site-footer").hidden=screen==="game";
 }
-function finish(timedOut=false){
+const QUESTION_MS=25000;
+function finish(){
   running=false;
-  if(timedOut)while(results.length<questions.length)results.push({position:results.length+1,outcome:"timed_out",points:0});
+  const timedOut=results.at(-1)?.outcome==="timed_out";
   const card={date:"2026-12-19",question_count:questions.length,ranked_questions:questions.length,
     accepted:results.filter(r=>r.outcome==="accepted").length,
     total_points:results.reduce((sum,r)=>sum+(r.rarity?.points||0),0),results,
@@ -50,14 +51,21 @@ function question(){
 }
 function tick(){
   if(!running)return;
-  const seconds=Math.max(0,Math.ceil((deadline-performance.now())/1000));
+  const now=performance.now();
+  let expired=false;
+  while(running&&now>=deadline&&results.length<questions.length){
+    results.push({position:results.length+1,outcome:"timed_out",points:0});
+    deadline+=QUESTION_MS;expired=true;
+  }
+  if(expired){question();if(!running)return}
+  const seconds=Math.max(0,Math.ceil((deadline-now)/1000));
   $("timer").textContent=String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0");
-  $("timer").classList.toggle("urgent",seconds<=30);
-  if(seconds===0)finish(true);
+  $("timer").classList.toggle("urgent",seconds<=5);
 }
-function start(){results=[];deadline=performance.now()+300000;running=true;question();tick()}
+function start(){results=[];deadline=performance.now()+QUESTION_MS;running=true;question();tick()}
 function submit(skip=false){
   if(!running)return;
+  if(performance.now()>=deadline){tick();return}
   const name=$("answer").value.trim();
   if(!skip&&!name)return;
   const position=results.length+1;
@@ -66,7 +74,7 @@ function submit(skip=false){
     const [tier_id,points,label]=tiers[position-1];
     results.push({position,outcome:"accepted",answer:{name},rarity:{tier_id,points:points*10,label:"Demo · "+label}});
   }
-  question();
+  deadline=performance.now()+QUESTION_MS;question();tick();
 }
 $("start-button").disabled=false;$("start-button").textContent="Play demo";
 $("start-button").addEventListener("click",start);

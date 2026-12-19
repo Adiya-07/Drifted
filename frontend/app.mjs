@@ -48,7 +48,7 @@ function renderLanding(){
   state.card=null;state.clock=null;resetAnswer();view("landing");
   $("today-date").textContent=dateLabel(state.daily?.date);
   $("question-count").textContent=(state.daily?.question_count??8)+" questions";
-  $("duration").textContent=Math.round((state.daily?.duration_seconds??300)/60)+" minutes";
+  $("duration").textContent=state.daily?.timer_mode==="untimed"?"Untimed":state.daily?.timer_mode==="round"?Math.round(state.daily.duration_seconds/60)+" minutes":(state.daily?.question_duration_seconds??25)+" seconds per question";
   $("start-button").textContent="Play daily";
 }
 function updateClock(){
@@ -56,7 +56,7 @@ function updateClock(){
   const ms=remaining();
   const seconds=ms===null?null:Math.ceil(ms/1000);
   $("timer").textContent=seconds===null?"—":String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0");
-  $("timer").classList.toggle("urgent",seconds!==null&&seconds<=30);
+  $("timer").classList.toggle("urgent",seconds!==null&&seconds<=(state.card.timer_mode==="round"?30:5));
   if(ms===0&&!state.busy&&!state.expiryAttempted){
     state.expiryAttempted=true;
     void refresh(false);
@@ -111,14 +111,17 @@ async function run(task,retry){
   }finally{setBusy(false)}
 }
 async function refresh(clear=false){
+  let advanced=false;
   await run(async()=>{
     state.daily=await api("/daily",{auth:false});
     if(!state.token){renderLanding();return}
     // Preserve a completed old date if the active round expired at midnight.
     let data=await api("/daily/scorecard?locale="+state.locale+(state.card?.status==="in_progress"&&state.card.date!==state.daily.date?"&date="+state.card.date:""));
+    advanced=state.card?.status==="in_progress"&&data.status==="in_progress"&&data.current_question?.position!==state.card.current_question?.position;
     applyCard(data,data.server_time,{clear:clear||data.current_question?.position!==state.card?.current_question?.position,focus:false});
     void updateStreak();
   },()=>refresh(true));
+  if(advanced&&!$("answer").disabled)$("answer").focus({preventScroll:true});
 }
 async function start(){
   await run(async()=>{
@@ -159,7 +162,7 @@ async function submit(pass=false){
   if(state.card?.status==="in_progress"&&!$("answer").disabled)$("answer").focus({preventScroll:true});
 }
 async function report(){
-  if(!state.report||state.busy)return;
+  if(!state.report||state.busy||remaining()===0)return;
   const body=state.report;
   await run(async()=>{
     await api("/daily/report",{method:"POST",body});
