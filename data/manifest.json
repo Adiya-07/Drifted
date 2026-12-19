@@ -141,6 +141,66 @@
       "publisher": "Wikipedia",
       "kind": "film_entry",
       "note": "Narration credit; not eligible for on-screen appearance prompt."
+    },
+    "mani-ratnam-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Mani_Ratnam_filmography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Filmographic facts; no source prose or media reproduced."
+    },
+    "ss-rajamouli-filmography": {
+      "url": "https://en.wikipedia.org/wiki/S._S._Rajamouli_filmography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Filmographic facts; no source prose or media reproduced."
+    },
+    "jeethu-joseph-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Jeethu_Joseph#Filmography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Filmographic facts; no source prose or media reproduced."
+    },
+    "upendra-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Upendra_filmography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Filmographic facts; no source prose or media reproduced."
+    },
+    "anirudh-ravichander-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Anirudh_Ravichander_discography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Filmographic facts; no source prose or media reproduced."
+    },
+    "sushin-shyam-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Sushin_Shyam#Discography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Filmographic facts; no source prose or media reproduced."
+    },
+    "ravi-official": {
+      "url": "https://www.ravibasrurmusic.com/movies",
+      "publisher": "Ravi Basrur Music",
+      "kind": "filmography",
+      "note": "Filmographic facts; no source prose or media reproduced."
+    },
+    "ravi-bilindar": {
+      "url": "https://timesofindia.indiatimes.com/entertainment/kannada/music/Did-you-know-what-else-Sriimurali-can-do/articleshow/51613191.cms",
+      "publisher": "Times of India",
+      "kind": "filmography",
+      "note": "Corroborates Kundapura Kannada production and the spelling Bilinder."
+    },
+    "ravi-basrur-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Ravi_Basrur#Discography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Filmographic facts; no source prose or media reproduced."
+    },
+    "devi-sri-prasad-filmography": {
+      "url": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography",
+      "publisher": "Wikipedia",
+      "kind": "filmography",
+      "note": "Filmographic facts; no source prose or media reproduced."
     }
   },
   "questions": [
@@ -371,6 +431,216 @@
           "song_appearance"
         ],
         "wikidata_person_id": "Q642827"
+      }
+    },
+    {
+      "id": "cinema-mani-ratnam",
+      "prompt": "Name a feature film directed by Mani Ratnam, released from 1983 to 2025.",
+      "category": "cinema",
+      "scope": "Mani Ratnam",
+      "expected_answers": 29,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original feature-film releases only; principal feature-director credits count. Writing, producing, acting and assistant-directing or directing only action sequences alone do not count. Original-language productions only. Re-releases, short films, series and documentaries do not count. Separately filmed versions with distinct casts and titles count separately; a bilingual film with a shared identity counts once.",
+      "source_ids": [
+        "mani-ratnam-filmography"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "mani-ratnam",
+        "start_year": 1983,
+        "end_year": 2025,
+        "languages": [],
+        "credit_kinds": [
+          "director"
+        ],
+        "wikidata_person_id": "Q174648"
+      }
+    },
+    {
+      "id": "cinema-ss-rajamouli",
+      "prompt": "Name a feature film directed by S. S. Rajamouli, released from 2001 to 2022.",
+      "category": "cinema",
+      "scope": "S. S. Rajamouli",
+      "expected_answers": 12,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original feature-film releases only; principal feature-director credits count. Writing, producing, acting and assistant-directing or directing only action sequences alone do not count. Original-language productions only. Re-releases, short films, series and documentaries do not count. Separately filmed versions with distinct casts and titles count separately; a bilingual film with a shared identity counts once.",
+      "source_ids": [
+        "ss-rajamouli-filmography"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "ss-rajamouli",
+        "start_year": 2001,
+        "end_year": 2022,
+        "languages": [],
+        "credit_kinds": [
+          "director"
+        ],
+        "wikidata_person_id": "Q3521531"
+      }
+    },
+    {
+      "id": "cinema-jeethu-joseph",
+      "prompt": "Name a feature film directed by Jeethu Joseph, released from 2007 to 2025.",
+      "category": "cinema",
+      "scope": "Jeethu Joseph",
+      "expected_answers": 19,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original feature-film releases only; principal feature-director credits count. Writing, producing, acting and assistant-directing or directing only action sequences alone do not count. Original-language productions only. Re-releases, short films, series and documentaries do not count. Separately filmed versions with distinct casts and titles count separately; a bilingual film with a shared identity counts once.",
+      "source_ids": [
+        "jeethu-joseph-filmography"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "jeethu-joseph",
+        "start_year": 2007,
+        "end_year": 2025,
+        "languages": [],
+        "credit_kinds": [
+          "director"
+        ],
+        "wikidata_person_id": "Q14566057"
+      }
+    },
+    {
+      "id": "cinema-upendra",
+      "prompt": "Name a feature film directed by Upendra, released from 1992 to 2024.",
+      "category": "cinema",
+      "scope": "Upendra",
+      "expected_answers": 11,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original feature-film releases only; principal feature-director credits count. Writing, producing, acting and assistant-directing or directing only action sequences alone do not count. Original-language productions only. Re-releases, short films, series and documentaries do not count. Separately filmed versions with distinct casts and titles count separately; a bilingual film with a shared identity counts once.",
+      "source_ids": [
+        "upendra-filmography"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "upendra",
+        "start_year": 1992,
+        "end_year": 2024,
+        "languages": [],
+        "credit_kinds": [
+          "director"
+        ],
+        "wikidata_person_id": "Q7377106"
+      }
+    },
+    {
+      "id": "cinema-anirudh-ravichander",
+      "prompt": "Name a Tamil-language feature film with original music or background score composed by Anirudh Ravichander, released from 2012 to 2025.",
+      "category": "cinema",
+      "scope": "Anirudh Ravichander",
+      "expected_answers": 39,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original feature-film releases only; original song composition (including guest credits) or original background score counts. Playback singing, lyrics, reused tracks alone, and arrangement alone do not count. Original-language productions only. Re-releases, short films, series and documentaries do not count. Separately filmed versions with distinct casts and titles count separately; a bilingual film with a shared identity counts once. Feature-length anthologies count, including a credited segment.",
+      "source_ids": [
+        "anirudh-ravichander-filmography"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "anirudh-ravichander",
+        "start_year": 2012,
+        "end_year": 2025,
+        "languages": [
+          "Tamil"
+        ],
+        "credit_kinds": [
+          "composer",
+          "score_composer",
+          "song_composer"
+        ],
+        "wikidata_person_id": "Q4765271"
+      }
+    },
+    {
+      "id": "cinema-sushin-shyam",
+      "prompt": "Name a Malayalam-language feature film with original music or background score composed by Sushin Shyam, released from 2014 to 2024.",
+      "category": "cinema",
+      "scope": "Sushin Shyam",
+      "expected_answers": 27,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original feature-film releases only; original song composition (including guest credits) or original background score counts. Playback singing, lyrics, reused tracks alone, and arrangement alone do not count. Original-language productions only. Re-releases, short films, series and documentaries do not count. Separately filmed versions with distinct casts and titles count separately; a bilingual film with a shared identity counts once.",
+      "source_ids": [
+        "sushin-shyam-filmography"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "sushin-shyam",
+        "start_year": 2014,
+        "end_year": 2024,
+        "languages": [
+          "Malayalam"
+        ],
+        "credit_kinds": [
+          "composer",
+          "score_composer",
+          "song_composer"
+        ],
+        "wikidata_person_id": "Q29453931"
+      }
+    },
+    {
+      "id": "cinema-ravi-basrur",
+      "prompt": "Name a Kannada-language feature film with original music or background score composed by Ravi Basrur, released from 2014 to 2022.",
+      "category": "cinema",
+      "scope": "Ravi Basrur",
+      "expected_answers": 27,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original feature-film releases only; original song composition (including guest credits) or original background score counts. Playback singing, lyrics, reused tracks alone, and arrangement alone do not count. Original-language productions only. Re-releases, short films, series and documentaries do not count. Separately filmed versions with distinct casts and titles count separately; a bilingual film with a shared identity counts once. Kundapura Kannada (Kundagannada) is included in Kannada.",
+      "source_ids": [
+        "ravi-basrur-filmography",
+        "ravi-official",
+        "ravi-bilindar"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "ravi-basrur",
+        "start_year": 2014,
+        "end_year": 2022,
+        "languages": [
+          "Kannada"
+        ],
+        "credit_kinds": [
+          "composer",
+          "score_composer",
+          "song_composer"
+        ],
+        "wikidata_person_id": "Q28967586"
+      }
+    },
+    {
+      "id": "cinema-devi-sri-prasad",
+      "prompt": "Name a Telugu-language feature film with original music or background score composed by Devi Sri Prasad, released from 2018 to 2025.",
+      "category": "cinema",
+      "scope": "Devi Sri Prasad",
+      "expected_answers": 24,
+      "version": 1,
+      "as_of": "2026-12-19",
+      "accepted_scope": "Original feature-film releases only; original song composition (including guest credits) or original background score counts. Playback singing, lyrics, reused tracks alone, and arrangement alone do not count. Original-language productions only. Re-releases, short films, series and documentaries do not count. Separately filmed versions with distinct casts and titles count separately; a bilingual film with a shared identity counts once.",
+      "source_ids": [
+        "devi-sri-prasad-filmography"
+      ],
+      "suffixes": [],
+      "filmography": {
+        "person_id": "devi-sri-prasad",
+        "start_year": 2018,
+        "end_year": 2025,
+        "languages": [
+          "Telugu"
+        ],
+        "credit_kinds": [
+          "composer",
+          "score_composer",
+          "song_composer"
+        ],
+        "wikidata_person_id": "Q3523638"
       }
     }
   ]

@@ -1,0 +1,254 @@
+{
+  "question_id": "cinema-ss-rajamouli",
+  "person_id": "Q3521531",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "credit_kinds": [
+    "director"
+  ],
+  "candidate_count": 14,
+  "candidates": [
+    {
+      "wikidata_id": "Q251908",
+      "source_url": "https://www.wikidata.org/wiki/Q251908",
+      "titles": [
+        "Chhatrapati"
+      ],
+      "release_years": [
+        2005
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2005-chatrapathi"
+      ]
+    },
+    {
+      "wikidata_id": "Q1134677",
+      "source_url": "https://www.wikidata.org/wiki/Q1134677",
+      "titles": [
+        "Magadheera"
+      ],
+      "release_years": [
+        2009
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2009-magadheera"
+      ]
+    },
+    {
+      "wikidata_id": "Q3234794",
+      "source_url": "https://www.wikidata.org/wiki/Q3234794",
+      "titles": [
+        "Eega"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2012-eega"
+      ]
+    },
+    {
+      "wikidata_id": "Q3765015",
+      "source_url": "https://www.wikidata.org/wiki/Q3765015",
+      "titles": [
+        "Yamadonga"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2007-yamadonga"
+      ]
+    },
+    {
+      "wikidata_id": "Q6781058",
+      "source_url": "https://www.wikidata.org/wiki/Q6781058",
+      "titles": [
+        "Maryada Ramanna"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2010-maryada-ramanna"
+      ]
+    },
+    {
+      "wikidata_id": "Q7285741",
+      "source_url": "https://www.wikidata.org/wiki/Q7285741",
+      "titles": [
+        "Rajanna"
+      ],
+      "release_years": [
+        2011
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q7517709",
+      "source_url": "https://www.wikidata.org/wiki/Q7517709",
+      "titles": [
+        "Simhadri"
+      ],
+      "release_years": [
+        2003,
+        2004,
+        2005,
+        2006
+      ],
+      "languages": [
+        "German",
+        "Italian",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2003-simhadri"
+      ]
+    },
+    {
+      "wikidata_id": "Q7627724",
+      "source_url": "https://www.wikidata.org/wiki/Q7627724",
+      "titles": [
+        "Student No.1"
+      ],
+      "release_years": [
+        2001
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2001-student-no-1"
+      ]
+    },
+    {
+      "wikidata_id": "Q7660264",
+      "source_url": "https://www.wikidata.org/wiki/Q7660264",
+      "titles": [
+        "Sye"
+      ],
+      "release_years": [
+        2004
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2004-sye"
+      ]
+    },
+    {
+      "wikidata_id": "Q7929598",
+      "source_url": "https://www.wikidata.org/wiki/Q7929598",
+      "titles": [
+        "Vikramarkudu"
+      ],
+      "release_years": [
+        2006
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2006-vikramarkudu"
+      ]
+    },
+    {
+      "wikidata_id": "Q13897247",
+      "source_url": "https://www.wikidata.org/wiki/Q13897247",
+      "titles": [
+        "Baahubali: The Beginning"
+      ],
+      "release_years": [
+        2015,
+        2016,
+        2017
+      ],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2015-baahubali-the-beginning"
+      ]
+    },
+    {
+      "wikidata_id": "Q21001674",
+      "source_url": "https://www.wikidata.org/wiki/Q21001674",
+      "titles": [
+        "Baahubali 2: The Conclusion"
+      ],
+      "release_years": [
+        2017,
+        2018
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2017-baahubali-2-the-conclusion"
+      ]
+    },
+    {
+      "wikidata_id": "Q60424165",
+      "source_url": "https://www.wikidata.org/wiki/Q60424165",
+      "titles": [
+        "RRR"
+      ],
+      "release_years": [
+        2022
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2022-rrr"
+      ]
+    },
+    {
+      "wikidata_id": "Q133231406",
+      "source_url": "https://www.wikidata.org/wiki/Q133231406",
+      "titles": [
+        "Varanasi"
+      ],
+      "release_years": [],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    }
+  ]
+}

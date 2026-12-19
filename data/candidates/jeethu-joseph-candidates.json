@@ -1,0 +1,343 @@
+{
+  "question_id": "cinema-jeethu-joseph",
+  "person_id": "Q14566057",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "credit_kinds": [
+    "director"
+  ],
+  "candidate_count": 21,
+  "candidates": [
+    {
+      "wikidata_id": "Q32780",
+      "source_url": "https://www.wikidata.org/wiki/Q32780",
+      "titles": [
+        "My Boss"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2012-my-boss"
+      ]
+    },
+    {
+      "wikidata_id": "Q6935448",
+      "source_url": "https://www.wikidata.org/wiki/Q6935448",
+      "titles": [
+        "Mummy & Me"
+      ],
+      "release_years": [
+        2010
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2010-mummy-me"
+      ]
+    },
+    {
+      "wikidata_id": "Q13634022",
+      "source_url": "https://www.wikidata.org/wiki/Q13634022",
+      "titles": [
+        "Detective"
+      ],
+      "release_years": [
+        2007
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2007-detective"
+      ]
+    },
+    {
+      "wikidata_id": "Q14563975",
+      "source_url": "https://www.wikidata.org/wiki/Q14563975",
+      "titles": [
+        "Memories"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2013-memories"
+      ]
+    },
+    {
+      "wikidata_id": "Q15401703",
+      "source_url": "https://www.wikidata.org/wiki/Q15401703",
+      "titles": [
+        "Drishyam"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2013-drishyam"
+      ]
+    },
+    {
+      "wikidata_id": "Q18129183",
+      "source_url": "https://www.wikidata.org/wiki/Q18129183",
+      "titles": [
+        "Papanasam"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2015-papanasam"
+      ]
+    },
+    {
+      "wikidata_id": "Q20814612",
+      "source_url": "https://www.wikidata.org/wiki/Q20814612",
+      "titles": [
+        "Life of Josutty"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2015-life-of-josutty"
+      ]
+    },
+    {
+      "wikidata_id": "Q25223404",
+      "source_url": "https://www.wikidata.org/wiki/Q25223404",
+      "titles": [
+        "Oozham"
+      ],
+      "release_years": [
+        2016
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2016-oozham"
+      ]
+    },
+    {
+      "wikidata_id": "Q48672484",
+      "source_url": "https://www.wikidata.org/wiki/Q48672484",
+      "titles": [
+        "Aadhi"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2018-aadhi"
+      ]
+    },
+    {
+      "wikidata_id": "Q64768292",
+      "source_url": "https://www.wikidata.org/wiki/Q64768292",
+      "titles": [
+        "Mr. & Ms. Rowdy"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2019-mr-ms-rowdy"
+      ]
+    },
+    {
+      "wikidata_id": "Q85532356",
+      "source_url": "https://www.wikidata.org/wiki/Q85532356",
+      "titles": [
+        "The Body"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-hindi-2019-the-body"
+      ]
+    },
+    {
+      "wikidata_id": "Q85795786",
+      "source_url": "https://www.wikidata.org/wiki/Q85795786",
+      "titles": [
+        "Ram"
+      ],
+      "release_years": [],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q85806217",
+      "source_url": "https://www.wikidata.org/wiki/Q85806217",
+      "titles": [
+        "Thambi"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2019-thambi"
+      ]
+    },
+    {
+      "wikidata_id": "Q102036246",
+      "source_url": "https://www.wikidata.org/wiki/Q102036246",
+      "titles": [
+        "Drishyam 2"
+      ],
+      "release_years": [
+        2021
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2021-drishyam-2"
+      ]
+    },
+    {
+      "wikidata_id": "Q105984608",
+      "source_url": "https://www.wikidata.org/wiki/Q105984608",
+      "titles": [
+        "Drushyam 2"
+      ],
+      "release_years": [],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-telugu-2021-drushyam-2"
+      ]
+    },
+    {
+      "wikidata_id": "Q108970067",
+      "source_url": "https://www.wikidata.org/wiki/Q108970067",
+      "titles": [
+        "12th Man"
+      ],
+      "release_years": [],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2022-12th-man"
+      ]
+    },
+    {
+      "wikidata_id": "Q115815638",
+      "source_url": "https://www.wikidata.org/wiki/Q115815638",
+      "titles": [
+        "Kooman"
+      ],
+      "release_years": [],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2022-kooman"
+      ]
+    },
+    {
+      "wikidata_id": "Q123550521",
+      "source_url": "https://www.wikidata.org/wiki/Q123550521",
+      "titles": [
+        "Neru"
+      ],
+      "release_years": [
+        2023
+      ],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2023-neru"
+      ]
+    },
+    {
+      "wikidata_id": "Q128304703",
+      "source_url": "https://www.wikidata.org/wiki/Q128304703",
+      "titles": [
+        "Nunakuzhi"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q135025214",
+      "source_url": "https://www.wikidata.org/wiki/Q135025214",
+      "titles": [
+        "Drishyam 3"
+      ],
+      "release_years": [
+        2026
+      ],
+      "languages": [
+        "Malayalam"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q135901969",
+      "source_url": "https://www.wikidata.org/wiki/Q135901969",
+      "titles": [
+        "Mirage"
+      ],
+      "release_years": [],
+      "languages": [],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-malayalam-2025-mirage"
+      ]
+    }
+  ]
+}

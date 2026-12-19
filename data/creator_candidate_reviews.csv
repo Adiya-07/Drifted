@@ -1,0 +1,20 @@
+person_id,wikidata_id,candidate_title,decision,film_id,evidence_url,notes
+anirudh-ravichander,Q118502010,Devara: Part 1,language_exclusion,,https://www.netflix.com/in/title/81728598,Telugu original; Tamil is a dub.
+anirudh-ravichander,Q124343111,Love Insurance Corporation,date_exclusion,,https://www.primevideo.com/detail/0M2CBKJJ5UK17HCBJU5H84HTOV,Love Insurance Kompany released in 2026.
+anirudh-ravichander,Q130301977,Jana Nayagan,date_exclusion,,https://in.bookmyshow.com/movies/knpm/jana-nayagan/ET00430817,"Release listing is 2026, outside window."
+anirudh-ravichander,Q15616421,Aakko,unverified_release,,https://indianexpress.com/article/entertainment/tamil/anirudh-ravichander-enakenna-yaarum-illaye-love-insurance-kompany-song-history-10634207/lite/,Soundtrack released but feature remained unreleased.
+anirudh-ravichander,Q21010886,Vedhalam,reviewed_alias,film-tamil-2015-vedalam,https://www.wikidata.org/wiki/Q21010886,Entity links to the matching 2015 film.
+anirudh-ravichander,Q27701437,Thaana Serndha Kootam,reviewed_alias,film-tamil-2018-thaanaa-serndha-koottam,https://www.wikidata.org/wiki/Q27701437,Entity links to the matching 2018 film.
+anirudh-ravichander,Q48671166,Kolamavu Kokila,reviewed_alias,film-tamil-2018-kolamaavu-kokila,https://www.wikidata.org/wiki/Q48671166,Entity links to the matching 2018 film.
+anirudh-ravichander,Q77893195,Thalapathy 64,reviewed_alias,film-tamil-2021-master,https://www.moviecrow.com/News/25450/thalapathy-64-master-first-look,Working title identified as Master; original release was 2021.
+devi-sri-prasad,Q60738435,Venky Mama,unverified_credit,,https://www.youtube.com/watch?v=b8gI3ijht8E,Official trailer identifies Thaman as composer; DSP credit not corroborated.
+jeethu-joseph,Q128304703,Nunakuzhi,reviewed_alias,film-malayalam-2024-nunakkuzhi,https://www.wikidata.org/wiki/Q128304703,Entity links to the matching 2024 film.
+jeethu-joseph,Q85795786,Ram,unverified_release,,https://www.cinemaexpress.com/malayalam/news/2026/Sep/24/mohanlal-jeethu-josephs-long-delayed-action-thriller-ram-resumes-shoot-priyamani-joins-cast,"Production resumed in 2026, after the question window."
+mani-ratnam,Q12433406,,duplicate_entity,film-tamil-1991-thalapathi,https://www.wikidata.org/wiki/Q12433406,Hindi Wikipedia sitelink identifies the 1991 Thalapathi; no separate original Hindi production.
+mani-ratnam,Q141360106,Inji Vellam,date_exclusion,,https://www.telegraphindia.com/entertainment/mani-ratnams-inji-vellam-with-vijay-sethupathi-sai-pallavi-to-release-in-january-2027/cid/2188954,Announced for 2027.
+mani-ratnam,Q61374954,ബോംബെ,reviewed_alias,film-tamil-1995-bombay,https://www.wikidata.org/wiki/Q61374954,Malayalam Wikipedia sitelink identifies Bombay.
+mani-ratnam,Q65322710,ആയിത എഴുതു,reviewed_alias,film-tamil-2004-aayutha-ezhuthu,https://www.wikidata.org/wiki/Q65322710,Malayalam Wikipedia sitelink identifies Aayutha Ezhuthu.
+ravi-basrur,Q55389668,Appe Teacher,language_exclusion,,https://www.daijiworld.com/news/newsDisplay?newsID=501279,Original Tulu film; score credit confirmed.
+ss-rajamouli,Q133231406,Varanasi,date_exclusion,,https://en.wikipedia.org/wiki/S._S._Rajamouli_filmography,Listed as a future 2027 film.
+ss-rajamouli,Q7285741,Rajanna,partial_direction_exclusion,,https://www.rediff.com/movies/report/first-look-nagarjunas-rajanna/20110907.htm,Vijayendra Prasad directed the feature; Rajamouli handled action sequences only.
+sushin-shyam,Q82204068,Ancham Pathira,reviewed_alias,film-malayalam-2020-anjaam-pathiraa,https://www.wikidata.org/wiki/Q82204068,Entity links to the matching 2020 film.

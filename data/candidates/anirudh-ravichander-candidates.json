@@ -1,0 +1,679 @@
+{
+  "question_id": "cinema-anirudh-ravichander",
+  "person_id": "Q4765271",
+  "source_endpoint": "https://query.wikidata.org/sparql",
+  "license": "CC0",
+  "credit_kinds": [
+    "composer",
+    "score_composer",
+    "song_composer"
+  ],
+  "candidate_count": 41,
+  "candidates": [
+    {
+      "wikidata_id": "Q2793256",
+      "source_url": "https://www.wikidata.org/wiki/Q2793256",
+      "titles": [
+        "Ethir Neechal"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2013-ethir-neechal"
+      ]
+    },
+    {
+      "wikidata_id": "Q3524094",
+      "source_url": "https://www.wikidata.org/wiki/Q3524094",
+      "titles": [
+        "3"
+      ],
+      "release_years": [
+        2012
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2012-3"
+      ]
+    },
+    {
+      "wikidata_id": "Q6416292",
+      "source_url": "https://www.wikidata.org/wiki/Q6416292",
+      "titles": [
+        "Vanakkam Chennai"
+      ],
+      "release_years": [
+        2013
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2013-vanakkam-chennai"
+      ]
+    },
+    {
+      "wikidata_id": "Q15410723",
+      "source_url": "https://www.wikidata.org/wiki/Q15410723",
+      "titles": [
+        "Maan Karate"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2014-maan-karate"
+      ]
+    },
+    {
+      "wikidata_id": "Q15616421",
+      "source_url": "https://www.wikidata.org/wiki/Q15616421",
+      "titles": [
+        "Aakko"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q15912574",
+      "source_url": "https://www.wikidata.org/wiki/Q15912574",
+      "titles": [
+        "Kaththi"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2014-kaththi"
+      ]
+    },
+    {
+      "wikidata_id": "Q16252043",
+      "source_url": "https://www.wikidata.org/wiki/Q16252043",
+      "titles": [
+        "Naanum Rowdydhaan"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2015-naanum-rowdy-dhaan"
+      ]
+    },
+    {
+      "wikidata_id": "Q16255153",
+      "source_url": "https://www.wikidata.org/wiki/Q16255153",
+      "titles": [
+        "Velaiyilla Pattathari"
+      ],
+      "release_years": [
+        2014
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2014-velaiyilla-pattathari"
+      ]
+    },
+    {
+      "wikidata_id": "Q18811613",
+      "source_url": "https://www.wikidata.org/wiki/Q18811613",
+      "titles": [
+        "Maari"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2015-maari"
+      ]
+    },
+    {
+      "wikidata_id": "Q19359373",
+      "source_url": "https://www.wikidata.org/wiki/Q19359373",
+      "titles": [
+        "Kaaki Sattai"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2015-kaaki-sattai"
+      ]
+    },
+    {
+      "wikidata_id": "Q19899085",
+      "source_url": "https://www.wikidata.org/wiki/Q19899085",
+      "titles": [
+        "Thanga Magan"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2015-thanga-magan"
+      ]
+    },
+    {
+      "wikidata_id": "Q21010886",
+      "source_url": "https://www.wikidata.org/wiki/Q21010886",
+      "titles": [
+        "Vedhalam"
+      ],
+      "release_years": [
+        2015
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q21869688",
+      "source_url": "https://www.wikidata.org/wiki/Q21869688",
+      "titles": [
+        "Remo"
+      ],
+      "release_years": [
+        2005,
+        2016
+      ],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2016-remo"
+      ]
+    },
+    {
+      "wikidata_id": "Q25204596",
+      "source_url": "https://www.wikidata.org/wiki/Q25204596",
+      "titles": [
+        "Rum"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2017-rum"
+      ]
+    },
+    {
+      "wikidata_id": "Q26234693",
+      "source_url": "https://www.wikidata.org/wiki/Q26234693",
+      "titles": [
+        "Vivegam"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2017-vivegam"
+      ]
+    },
+    {
+      "wikidata_id": "Q27701437",
+      "source_url": "https://www.wikidata.org/wiki/Q27701437",
+      "titles": [
+        "Thaana Serndha Kootam"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q28419406",
+      "source_url": "https://www.wikidata.org/wiki/Q28419406",
+      "titles": [
+        "Velaikkaran"
+      ],
+      "release_years": [
+        2017
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2017-velaikkaran"
+      ]
+    },
+    {
+      "wikidata_id": "Q43302292",
+      "source_url": "https://www.wikidata.org/wiki/Q43302292",
+      "titles": [
+        "Agnyaathavaasi"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q48671166",
+      "source_url": "https://www.wikidata.org/wiki/Q48671166",
+      "titles": [
+        "Kolamavu Kokila"
+      ],
+      "release_years": [
+        2018
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q56523863",
+      "source_url": "https://www.wikidata.org/wiki/Q56523863",
+      "titles": [
+        "Petta"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2019-petta"
+      ]
+    },
+    {
+      "wikidata_id": "Q60737510",
+      "source_url": "https://www.wikidata.org/wiki/Q60737510",
+      "titles": [
+        "Indian 2"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2024-indian-2"
+      ]
+    },
+    {
+      "wikidata_id": "Q60738016",
+      "source_url": "https://www.wikidata.org/wiki/Q60738016",
+      "titles": [
+        "Jersey"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q63064236",
+      "source_url": "https://www.wikidata.org/wiki/Q63064236",
+      "titles": [
+        "Darbar"
+      ],
+      "release_years": [
+        2020
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2020-darbar"
+      ]
+    },
+    {
+      "wikidata_id": "Q65076604",
+      "source_url": "https://www.wikidata.org/wiki/Q65076604",
+      "titles": [
+        "Thumbaa"
+      ],
+      "release_years": [
+        2019
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2019-thumbaa"
+      ]
+    },
+    {
+      "wikidata_id": "Q77893195",
+      "source_url": "https://www.wikidata.org/wiki/Q77893195",
+      "titles": [
+        "Thalapathy 64"
+      ],
+      "release_years": [
+        2020
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q83490910",
+      "source_url": "https://www.wikidata.org/wiki/Q83490910",
+      "titles": [
+        "Master"
+      ],
+      "release_years": [
+        2021
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2021-master"
+      ]
+    },
+    {
+      "wikidata_id": "Q102147287",
+      "source_url": "https://www.wikidata.org/wiki/Q102147287",
+      "titles": [
+        "Vikram"
+      ],
+      "release_years": [
+        2022
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2022-vikram"
+      ]
+    },
+    {
+      "wikidata_id": "Q105424653",
+      "source_url": "https://www.wikidata.org/wiki/Q105424653",
+      "titles": [
+        "Doctor"
+      ],
+      "release_years": [],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2021-doctor"
+      ]
+    },
+    {
+      "wikidata_id": "Q107304843",
+      "source_url": "https://www.wikidata.org/wiki/Q107304843",
+      "titles": [
+        "Beast"
+      ],
+      "release_years": [
+        2022
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2022-beast"
+      ]
+    },
+    {
+      "wikidata_id": "Q110413161",
+      "source_url": "https://www.wikidata.org/wiki/Q110413161",
+      "titles": [
+        "Thiruchitrambalam"
+      ],
+      "release_years": [],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2022-thiruchitrambalam"
+      ]
+    },
+    {
+      "wikidata_id": "Q113493289",
+      "source_url": "https://www.wikidata.org/wiki/Q113493289",
+      "titles": [
+        "Jawan"
+      ],
+      "release_years": [
+        2023
+      ],
+      "languages": [
+        "Hindi"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q116536092",
+      "source_url": "https://www.wikidata.org/wiki/Q116536092",
+      "titles": [
+        "Leo"
+      ],
+      "release_years": [
+        2023
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2023-leo"
+      ]
+    },
+    {
+      "wikidata_id": "Q118502010",
+      "source_url": "https://www.wikidata.org/wiki/Q118502010",
+      "titles": [
+        "Devara: Part 1"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q122931571",
+      "source_url": "https://www.wikidata.org/wiki/Q122931571",
+      "titles": [
+        "Vidaa Muyarchi"
+      ],
+      "release_years": [
+        2025
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2025-vidaamuyarchi"
+      ]
+    },
+    {
+      "wikidata_id": "Q122931574",
+      "source_url": "https://www.wikidata.org/wiki/Q122931574",
+      "titles": [
+        "Vettiyan"
+      ],
+      "release_years": [
+        2024
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2024-vettaiyan"
+      ]
+    },
+    {
+      "wikidata_id": "Q124343111",
+      "source_url": "https://www.wikidata.org/wiki/Q124343111",
+      "titles": [
+        "Love Insurance Corporation"
+      ],
+      "release_years": [
+        2025
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q127118132",
+      "source_url": "https://www.wikidata.org/wiki/Q127118132",
+      "titles": [
+        "Coolie"
+      ],
+      "release_years": [
+        2025
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": [
+        "film-tamil-2025-coolie"
+      ]
+    },
+    {
+      "wikidata_id": "Q130301977",
+      "source_url": "https://www.wikidata.org/wiki/Q130301977",
+      "titles": [
+        "Jana Nayagan"
+      ],
+      "release_years": [],
+      "languages": [
+        "Tamil"
+      ],
+      "review_status": "needs_review",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q132240259",
+      "source_url": "https://www.wikidata.org/wiki/Q132240259",
+      "titles": [
+        "Kingdom"
+      ],
+      "release_years": [
+        2025
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q133172723",
+      "source_url": "https://www.wikidata.org/wiki/Q133172723",
+      "titles": [
+        "The Paradise"
+      ],
+      "release_years": [
+        2026
+      ],
+      "languages": [],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    },
+    {
+      "wikidata_id": "Q135336675",
+      "source_url": "https://www.wikidata.org/wiki/Q135336675",
+      "titles": [
+        "Andhra King Taluka"
+      ],
+      "release_years": [
+        2025
+      ],
+      "languages": [
+        "Telugu"
+      ],
+      "review_status": "possibly_out_of_scope",
+      "possible_existing_film_ids": []
+    }
+  ]
+}

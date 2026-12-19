@@ -7,7 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from engine.catalog import build_catalog
-from engine.wikidata import cast_query, candidate_report, discover
+from engine.wikidata import cast_query, credit_query, candidate_report, discover
 
 DATA=Path(__file__).resolve().parents[1]/"data"
 
@@ -102,3 +102,33 @@ class CandidateDiscoveryTests(unittest.TestCase):
                 elif row["decision"] in {"unverified_credit","narration_exclusion","format_exclusion","unverified_release","language_exclusion","date_exclusion"}:
                     result=matcher.validate("cinema-"+row["person_id"],row["candidate_title"])
                     self.assertNotEqual(result["status"],"accepted",row)
+
+    def test_director_and_composer_properties(self):
+        self.assertIn("wdt:P57 wd:Q174648", credit_query("Q174648", ["director"]))
+        q = credit_query("Q4765271", ["composer", "score_composer", "song_composer"])
+        self.assertIn("wdt:P86 wd:Q4765271", q)
+        self.assertNotIn("wdt:P161", q)
+        q = credit_query("Q174648", ["director", "acting"])
+        self.assertIn("(wdt:P161|wdt:P57)", q)
+
+    def test_unsupported_roles_rejected(self):
+        for bad in ([], ["playback_singer"], ["director) DROP ALL"], "director", [None]):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                credit_query("Q174648", bad)
+
+    def test_composer_transport_uses_correct_predicate(self):
+        from urllib.parse import urlparse, parse_qs
+        class Response(io.BytesIO):
+            status = 200
+        with patch("engine.wikidata.urlopen", return_value=Response(json.dumps(payload()).encode())) as client:
+            discover("Q4765271", credit_kinds=["composer", "song_composer"])
+            query = parse_qs(urlparse(client.call_args.args[0].full_url).query)["query"][0]
+            self.assertIn("wdt:P86 wd:Q4765271", query)
+
+    def test_creator_candidates_do_not_modify_catalog(self):
+        q = next(q for q in build_catalog(DATA)["questions"] if q["id"] == "cinema-mani-ratnam")
+        report = candidate_report(payload(row("Q900000001", "Unverified film", 2000, "Tamil")), q)
+        self.assertEqual(report["credit_kinds"], ["director"])
+        self.assertEqual(report["candidates"][0]["review_status"], "needs_review")
+        self.assertEqual(len(q["answers"]), 29)
+        self.assertNotIn("Unverified film", {a["name"] for a in q["answers"]})

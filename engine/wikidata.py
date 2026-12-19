@@ -12,9 +12,26 @@ ENTITY_URL = re.compile(r"https?://www\.wikidata\.org/entity/(Q[1-9][0-9]*)\Z")
 QID = re.compile(r"Q[1-9][0-9]*\Z")
 
 
-def cast_query(person_qid: str) -> str:
-    if not QID.fullmatch(person_qid):
+# Wikidata uses a broad composer credit; score/song distinctions still require
+# individual evidence. Cast subtypes likewise share P161.
+ROLE_PROPERTIES = {
+    "acting": "P161", "cameo": "P161", "motion_capture": "P161",
+    "song_appearance": "P161", "director": "P57",
+    "composer": "P86", "score_composer": "P86", "song_composer": "P86",
+}
+
+
+def credit_query(person_qid: str, credit_kinds: list[str] | None = None) -> str:
+    if not isinstance(person_qid, str) or not QID.fullmatch(person_qid):
         raise ValueError("Invalid Wikidata person ID")
+    roles = ["acting"] if credit_kinds is None else credit_kinds
+    if not isinstance(roles, list) or not roles or any(
+        not isinstance(role, str) or role not in ROLE_PROPERTIES for role in roles
+    ):
+        raise ValueError("Unsupported Wikidata discovery credit kind")
+    properties = sorted({ROLE_PROPERTIES[role] for role in roles})
+    # Property values are selected only from the fixed whitelist above.
+    predicate = "(" + "|".join(f"wdt:{prop}" for prop in properties) + ")" if len(properties) > 1 else f"wdt:{properties[0]}"
     # Discover potential cast credits, including missing year or language fields.
     # Wikidata's classification and cast coverage are incomplete, so these are
     # candidates for human/source review, not automatically valid game answers.
@@ -23,7 +40,7 @@ PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
 SELECT DISTINCT ?film ?filmLabel ?release ?languageLabel WHERE {{
-  ?film wdt:P161 wd:{person_qid};
+  ?film {predicate} wd:{person_qid};
         wdt:P31/wdt:P279* wd:Q11424.
   OPTIONAL {{ ?film wdt:P577 ?release. }}
   OPTIONAL {{ ?film wdt:P364 ?language. }}
@@ -33,8 +50,13 @@ ORDER BY ?film
 """
 
 
-def discover(person_qid: str, timeout: float = 30) -> dict:
-    query = cast_query(person_qid)
+def cast_query(person_qid: str) -> str:
+    """Backward-compatible cast discovery."""
+    return credit_query(person_qid)
+
+
+def discover(person_qid: str, timeout: float = 30, *, credit_kinds: list[str] | None = None) -> dict:
+    query = credit_query(person_qid, credit_kinds)
     url = ENDPOINT + "?" + urlencode({"query":query,"format":"json"})
     request = Request(url, headers={
         "Accept":"application/sparql-results+json",
@@ -53,7 +75,7 @@ def candidate_report(payload: dict, question: dict) -> dict:
     """Group result rows by QID without guessing missing dates or merging homonyms."""
     spec = question["filmography"]
     # Validate even when processing a downloaded offline payload.
-    cast_query(spec["wikidata_person_id"])
+    credit_query(spec["wikidata_person_id"], spec["credit_kinds"])
     if not isinstance(payload,dict) or not isinstance(payload.get("results"),dict):
         raise ValueError("Invalid SPARQL JSON result")
     bindings = payload["results"].get("bindings")
@@ -112,4 +134,4 @@ def candidate_report(payload: dict, question: dict) -> dict:
         candidates.append({**film,"titles":sorted(titles),"release_years":sorted(years),"languages":sorted(langs),
                            "review_status":status,"possible_existing_film_ids":sorted(overlaps)})
     return {"question_id":question["id"],"person_id":spec["wikidata_person_id"],
-            "source_endpoint":ENDPOINT,"license":"CC0","candidate_count":len(candidates),"candidates":candidates}
+            "source_endpoint":ENDPOINT,"license":"CC0","credit_kinds":list(spec["credit_kinds"]),"candidate_count":len(candidates),"candidates":candidates}
