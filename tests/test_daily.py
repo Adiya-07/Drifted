@@ -69,9 +69,9 @@ class DailyTests(unittest.TestCase):
 
     def test_default_rotation(self):
         ids = daily.default_questions(self.catalog,DAY)
-        self.assertEqual(len(set(ids)),3)
-        self.assertTrue(ids[0].startswith("district-"))
-        self.assertTrue(all(q.startswith("cinema-") for q in ids[1:]))
+        self.assertEqual(len(set(ids)),8)
+        self.assertEqual(sum(q.startswith("district-") for q in ids),2)
+        self.assertEqual(sum(q.startswith("cinema-") for q in ids),6)
         self.assertEqual(ids,daily.default_questions(self.catalog,DAY))
         self.assertNotEqual(ids,daily.default_questions(self.catalog,DAY+timedelta(days=1)))
 
@@ -211,7 +211,9 @@ class DailyTests(unittest.TestCase):
                 func(*args,now=tomorrow)
         self.assertEqual(self.count("daily_picks"),0)
         card=daily.scorecard(self.db,PLAYER,DAY,now=tomorrow)
-        self.assertEqual(card["status"],"expired")
+        self.assertEqual(card["status"],"completed")
+        self.assertEqual(card["completion_reason"],"timeout")
+        self.assertEqual(card["timed_out"],3)
         self.assertNotIn("current_question",card)
 
     def test_streak_and_grace_day(self):
@@ -290,6 +292,149 @@ class DailyTests(unittest.TestCase):
         self.answer()
         with self.assertRaises(ValueError):
             daily.report(self.db,self.review_db,card["challenge_id"],PLAYER,1,"Other",now=NOW)
+
+    def test_timer_starts_when_player_starts_not_when_published(self):
+        self.publish()
+        later=NOW+timedelta(hours=1)
+        card=self.start(now=later)
+        self.assertEqual(card["duration_seconds"],300)
+        self.assertEqual(card["remaining_seconds"],300)
+        self.assertEqual(datetime.fromisoformat(card["deadline_at"]),later+timedelta(minutes=5))
+
+    def test_resume_never_resets_countdown(self):
+        self.publish()
+        original=self.start()
+        after=NOW+timedelta(seconds=120)
+        resumed=self.start(now=after)
+        self.assertEqual(resumed["deadline_at"],original["deadline_at"])
+        self.assertEqual(resumed["remaining_seconds"],180)
+        other=self.start("player002",now=after)
+        self.assertEqual(other["remaining_seconds"],300)
+
+    def test_wrong_answer_does_not_pause_clock(self):
+        self.publish()
+        self.start()
+        card=self.answer(raw="Paris",now=NOW+timedelta(seconds=60))["scorecard"]
+        self.assertEqual(card["remaining_seconds"],240)
+        self.assertEqual(card["resolved"],0)
+
+    def test_accept_just_before_deadline_reject_at_deadline(self):
+        self.publish()
+        self.start()
+        deadline=NOW+timedelta(minutes=5)
+        first=self.answer(now=deadline-timedelta(microseconds=1))
+        self.assertEqual(first["submission_status"],"accepted")
+        self.assertEqual(first["scorecard"]["remaining_seconds"],1)
+        late=self.answer(2,"Thalapathi",now=deadline)
+        card=late["scorecard"]
+        self.assertEqual(late["submission_status"],"time_expired")
+        self.assertEqual(card["completion_reason"],"timeout")
+        self.assertEqual(card["timed_out"],2)
+        self.assertEqual(card["accepted"],1)
+        self.assertEqual(card["passed"],0)
+        self.assertEqual(card["remaining_seconds"],0)
+        self.assertEqual(len(card["results"]),3)
+        self.assertEqual(card["results"][1]["outcome"],"timed_out")
+        self.assertIn("⌛",card["share_text"])
+        self.assertEqual(datetime.fromisoformat(card["completed_at"]),deadline)
+        self.assertEqual(self.count("rarity_votes"),1)
+        self.assertEqual(self.count("daily_picks"),1)
+
+    def test_pass_cannot_extend_expired_round(self):
+        self.publish()
+        self.start()
+        now=NOW+timedelta(minutes=5)
+        result=self.skip(1,now=now)
+        self.assertEqual(result["submission_status"],"time_expired")
+        self.assertEqual(result["scorecard"]["timed_out"],3)
+        self.assertEqual(self.count("daily_picks"),0)
+        self.assertFalse(result["scorecard"]["qualifies_for_streak"])
+
+    def test_timeout_after_success_is_immutable(self):
+        self.publish()
+        self.start()
+        self.answer()
+        deadline=NOW+timedelta(minutes=5)
+        first=self.start(now=deadline)
+        second=self.start(now=deadline+timedelta(seconds=50))
+        self.assertEqual(first,second)
+        self.assertEqual(self.answer(now=deadline)["submission_status"],"duplicate")
+        self.assertEqual(first["timed_out"],2)
+        self.assertTrue(first["qualifies_for_streak"])
+
+    def test_streak_finalizes_elapsed_round_without_another_start(self):
+        self.publish()
+        self.start()
+        self.answer()
+        self.assertEqual(daily.streak(self.db,PLAYER,now=NOW+timedelta(days=1))["current_streak"],1)
+        card=daily.scorecard(self.db,PLAYER,DAY,now=NOW+timedelta(days=1))
+        self.assertEqual(card["completion_reason"],"timeout")
+
+    def test_timer_capped_at_midnight(self):
+        near_midnight=datetime(2026,12,19,18,29,30,tzinfo=timezone.utc)
+        self.publish(now=near_midnight)
+        card=self.start(now=near_midnight)
+        self.assertEqual(card["remaining_seconds"],30)
+        self.assertEqual(datetime.fromisoformat(card["deadline_at"]),near_midnight+timedelta(seconds=30))
+        archive=daily.scorecard(self.db,PLAYER,DAY,now=near_midnight+timedelta(seconds=30))
+        self.assertEqual(archive["completion_reason"],"timeout")
+
+    def test_completed_early_keeps_actual_completion_time(self):
+        self.publish([TN])
+        self.start()
+        card=self.answer(now=NOW+timedelta(seconds=20))["scorecard"]
+        self.assertEqual(card["completion_reason"],"all_resolved")
+        self.assertEqual(datetime.fromisoformat(card["completed_at"]),NOW+timedelta(seconds=20))
+        self.assertEqual(card["timed_out"],0)
+        self.assertEqual(self.start(now=NOW+timedelta(minutes=6)),card)
+
+    def test_legacy_published_challenge_remains_untimed(self):
+        self.publish()
+        # Build an exact v1 challenge payload to simulate a pre-upgrade DB.
+        with closing(sqlite3.connect(self.db)) as conn,conn:
+            payload=json.loads(conn.execute("SELECT payload FROM daily_challenges").fetchone()[0])
+            payload.pop("duration_seconds")
+            payload["policy"]="daily-v1"
+            encoded=rarity._json(payload)
+            legacy_id=rarity._digest(encoded)
+            conn.execute("UPDATE daily_challenges SET payload=?,digest=?",(encoded,legacy_id))
+        card=self.start()
+        self.assertEqual(card["challenge_id"],legacy_id)
+        self.assertIsNone(card["duration_seconds"])
+        self.assertIsNone(card["deadline_at"])
+        card=self.answer(now=NOW+timedelta(minutes=10))["scorecard"]
+        self.assertEqual(card["accepted"],1)
+        archive=daily.scorecard(self.db,PLAYER,DAY,now=NOW+timedelta(days=1))
+        self.assertEqual(archive["status"],"expired")
+
+    def test_full_default_eight_question_round(self):
+        card=self.start()
+        self.assertEqual(card["question_count"],8)
+        for pos in range(1,9):
+            card=self.skip(pos)["scorecard"]
+        self.assertEqual(card["status"],"completed")
+        self.assertEqual(card["passed"],8)
+        self.assertEqual(card["timed_out"],0)
+        self.assertEqual(self.count("daily_picks"),8)
+
+    def test_custom_question_limit_and_small_catalog(self):
+        ids=[q["id"] for q in self.catalog["questions"]]
+        with self.assertRaises(ValueError):
+            self.publish(ids[:11])
+        card=self.publish(ids[:10])
+        self.assertEqual(card["question_count"],10)
+        small={**self.catalog,"questions":self.catalog["questions"][:2]}
+        self.assertEqual(len(daily.default_questions(small,DAY)),2)
+
+    def test_concurrent_timeout_idempotent(self):
+        self.publish()
+        self.start()
+        deadline=NOW+timedelta(minutes=5)
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            cards=list(pool.map(lambda _:self.start(now=deadline),range(4)))
+        self.assertTrue(all(c==cards[0] for c in cards))
+        self.assertEqual(cards[0]["timed_out"],3)
+        self.assertEqual(self.count("daily_picks"),0)
 
     def test_cli_unicode_and_complete_round(self):
         env={**os.environ,"PYTHONUTF8":"0","PYTHONIOENCODING":"cp1252"}
