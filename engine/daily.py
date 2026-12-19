@@ -1,0 +1,344 @@
+"""Daily, resumable Tea Kadai rounds using the trusted local rarity database."""
+from __future__ import annotations
+
+import json
+import sqlite3
+from contextlib import contextmanager
+from datetime import date, datetime, time, timedelta, timezone
+
+from . import rarity
+from .match import AnswerMatcher
+
+IST = timezone(timedelta(hours=5,minutes=30),"IST")
+TIMEZONE_NAME = "Asia/Kolkata"
+DAILY_POLICY = "daily-v1"
+MAX_QUESTIONS = 5
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS daily_challenges (
+    day TEXT PRIMARY KEY,
+    digest TEXT NOT NULL UNIQUE,
+    payload TEXT NOT NULL,
+    published_at TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS daily_rounds (
+    day TEXT NOT NULL REFERENCES daily_challenges(day),
+    participant_key TEXT NOT NULL,
+    started_at TEXT NOT NULL,
+    completed_at TEXT,
+    PRIMARY KEY(day,participant_key)
+);
+CREATE TABLE IF NOT EXISTS daily_picks (
+    day TEXT NOT NULL,
+    participant_key TEXT NOT NULL,
+    position INTEGER NOT NULL CHECK(position>=1),
+    outcome TEXT NOT NULL CHECK(outcome IN ('accepted','passed')),
+    receipt TEXT NOT NULL,
+    resolved_at TEXT NOT NULL,
+    PRIMARY KEY(day,participant_key,position),
+    FOREIGN KEY(day,participant_key) REFERENCES daily_rounds(day,participant_key)
+);
+"""
+GLYPHS = {"common":"⬜","familiar":"🟩","rare":"🟦","deep_cut":"🟪","kodi":"🟨",
+          "unranked":"☕","passed":"⬛"}
+
+@contextmanager
+def _connect(db):
+    with rarity._connect(db) as connection:
+        connection.executescript(SCHEMA)
+        yield connection
+
+def _clock(now=None):
+    instant = datetime.now(timezone.utc) if now is None else now
+    if not isinstance(instant,datetime) or instant.tzinfo is None or instant.utcoffset() is None:
+        raise ValueError("Supply a timezone-aware instant")
+    return instant.astimezone(IST)
+
+def _parse_day(value):
+    if isinstance(value,date) and not isinstance(value,datetime):
+        return value
+    if not isinstance(value,str):
+        raise ValueError("Use a date in YYYY-MM-DD format")
+    try:
+        parsed = date.fromisoformat(value)
+    except ValueError as exc:
+        raise ValueError("Use a date in YYYY-MM-DD format") from exc
+    if parsed.isoformat()!=value:
+        raise ValueError("Use a date in YYYY-MM-DD format")
+    return parsed
+
+def _stamp(instant):
+    return instant.astimezone(timezone.utc).isoformat(timespec="seconds")
+
+def _window(day):
+    return {"starts_at":datetime.combine(day,time.min,IST).isoformat(),
+            "ends_at":datetime.combine(day+timedelta(days=1),time.min,IST).isoformat(),
+            "timezone":TIMEZONE_NAME}
+
+def default_questions(catalog,day):
+    """Rotate 1 geography + 2 cinema questions; deterministic without RNG."""
+    day = _parse_day(day)
+    q = catalog["questions"]
+    geography = sorted(x["id"] for x in q if x["category"]=="geography")
+    cinema = sorted(x["id"] for x in q if x["category"]=="cinema")
+    n = day.toordinal()
+    if geography and len(cinema)>=2:
+        return [geography[n%len(geography)],cinema[(2*n)%len(cinema)],
+                cinema[(2*n+1)%len(cinema)]]
+    all_ids = sorted(x["id"] for x in q)
+    if not all_ids:
+        raise ValueError("No questions available")
+    return [all_ids[(n+i)%len(all_ids)] for i in range(min(3,len(all_ids)))]
+
+def _load_challenge(connection,day):
+    row = connection.execute("SELECT * FROM daily_challenges WHERE day=?",(day.isoformat(),)).fetchone()
+    if row is None:
+        return None
+    if rarity._digest(row["payload"])!=row["digest"]:
+        raise ValueError("Daily challenge integrity check failed")
+    payload=json.loads(row["payload"])
+    if payload["day"]!=day.isoformat() or payload["policy"]!=DAILY_POLICY or payload["timezone"]!=TIMEZONE_NAME:
+        raise ValueError("Unsupported daily challenge")
+    slots=payload["slots"]
+    if not 1<=len(slots)<=MAX_QUESTIONS or len({s["question_id"] for s in slots})!=len(slots):
+        raise ValueError("Invalid daily challenge slots")
+    return {**payload,"challenge_id":row["digest"],"published_at":row["published_at"]}
+
+def _publish(connection,catalog,day,question_ids,instant):
+    existing = _load_challenge(connection,day)
+    if existing is not None:
+        if question_ids is not None and list(question_ids)!=[s["question_id"] for s in existing["slots"]]:
+            raise ValueError("Daily challenge is already frozen")
+        return existing
+    qids=default_questions(catalog,day) if question_ids is None else list(question_ids)
+    if not 1<=len(qids)<=MAX_QUESTIONS or not all(isinstance(q,str) for q in qids) or len(set(qids))!=len(qids):
+        raise ValueError("Choose 1–5 distinct question IDs")
+    slots=[]
+    for qid in qids:
+        snap=rarity._freeze(connection,catalog,qid)
+        slots.append({"question_id":qid,"question_version":snap["question_version"],
+                      "snapshot_id":snap["snapshot_id"],"ranked":snap["ranked"]})
+    payload={"day":day.isoformat(),"policy":DAILY_POLICY,"timezone":TIMEZONE_NAME,"slots":slots}
+    encoded=rarity._json(payload)
+    digest=rarity._digest(encoded)
+    connection.execute("INSERT INTO daily_challenges(day,digest,payload,published_at) VALUES(?,?,?,?)",
+                       (day.isoformat(),digest,encoded,_stamp(instant)))
+    return {**payload,"challenge_id":digest,"published_at":_stamp(instant)}
+
+def _public(challenge,day):
+    return {"date":day.isoformat(),"challenge_id":challenge["challenge_id"],**_window(day),
+            "question_count":len(challenge["slots"]),"ranked_questions":sum(s["ranked"] for s in challenge["slots"]),
+            "published_at":challenge["published_at"]}
+
+def publish(db,catalog,day=None,question_ids=None,*,now=None):
+    """Operator: freeze today or a future date; never overwrite/backdate."""
+    instant=_clock(now)
+    day=instant.date() if day is None else _parse_day(day)
+    if day==date.max:
+        raise ValueError("Date is outside supported challenge range")
+    if day<instant.date():
+        raise ValueError("Cannot publish a past daily challenge")
+    if question_ids is not None and not isinstance(question_ids,(list,tuple)):
+        raise ValueError("Choose question IDs as a list")
+    with _connect(db) as connection:
+        connection.execute("BEGIN IMMEDIATE")
+        challenge=_publish(connection,catalog,day,question_ids,instant)
+    return _public(challenge,day)
+
+def today(db,*,now=None):
+    day=_clock(now).date()
+    with _connect(db) as connection:
+        challenge=_load_challenge(connection,day)
+    if challenge is None:
+        return {"date":day.isoformat(),"status":"not_published",**_window(day)}
+    return {**_public(challenge,day),"status":"published"}
+
+def _round(connection,day,key):
+    return connection.execute("SELECT * FROM daily_rounds WHERE day=? AND participant_key=?",
+                              (day.isoformat(),key)).fetchone()
+
+def _picks(connection,day,key):
+    return connection.execute("SELECT * FROM daily_picks WHERE day=? AND participant_key=? ORDER BY position",
+                              (day.isoformat(),key)).fetchall()
+
+def _slot(connection,challenge,position):
+    slot=challenge["slots"][position-1]
+    payload,q=rarity._load(connection,slot["snapshot_id"])
+    if q["id"]!=slot["question_id"] or q["version"]!=slot["question_version"]:
+        raise ValueError("Daily slot snapshot mismatch")
+    if (sum(payload["counts"].values())>=rarity.MIN_SAMPLE)!=slot["ranked"]:
+        raise ValueError("Daily slot ranking mismatch")
+    return slot,payload,q
+
+def _active_question(connection,challenge,position):
+    slot,payload,q=_slot(connection,challenge,position)
+    return {"position":position,"question_id":q["id"],"question_version":q["version"],
+            "prompt":q["prompt"],"accepted_scope":q.get("accepted_scope",""),"ranked":slot["ranked"]}
+
+def _localized_receipt(receipt,locale):
+    # Do not expose snapshot IDs or the full frozen catalog to game clients.
+    receipt={k:v for k,v in receipt.items() if k!="snapshot_id"}
+    if "rarity" in receipt:
+        receipt["rarity"]=rarity._with_label(receipt["rarity"],locale)
+    return receipt
+
+def _card(connection,challenge,day,key,locale):
+    round_row=_round(connection,day,key)
+    if round_row is None:
+        return {**_public(challenge,day),"status":"not_started"}
+    picks=_picks(connection,day,key)
+    if [r["position"] for r in picks]!=list(range(1,len(picks)+1)) or len(picks)>len(challenge["slots"]):
+        raise ValueError("Invalid round progress")
+    progress=[]
+    for pick in picks:
+        receipt=_localized_receipt(json.loads(pick["receipt"]),locale)
+        progress.append({"position":pick["position"],"outcome":pick["outcome"],**receipt})
+    n=len(challenge["slots"])
+    complete=len(picks)==n
+    if complete!=bool(round_row["completed_at"]):
+        raise ValueError("Inconsistent round completion")
+    ranked=sum(s["ranked"] for s in challenge["slots"])
+    accepted=sum(p["outcome"]=="accepted" for p in progress)
+    points=sum((p.get("rarity",{}).get("points") or 0) for p in progress)
+    card={**_public(challenge,day),"status":"completed" if complete else "in_progress",
+          "resolved":len(picks),"accepted":accepted,"passed":len(picks)-accepted,
+          "unranked_accepted":sum(p["outcome"]=="accepted" and p["rarity"]["points"] is None for p in progress),
+          "total_points":points if ranked else None,"started_at":round_row["started_at"],
+          "completed_at":round_row["completed_at"],"results":progress}
+    if not complete:
+        card["current_question"]=_active_question(connection,challenge,len(picks)+1)
+    else:
+        glyphs="".join(GLYPHS[p["rarity"]["tier_id"]] if p["outcome"]=="accepted" else GLYPHS["passed"] for p in progress)
+        point_line=f"{points} points · {ranked}/{n} ranked" if ranked else "Unranked · collecting answers"
+        card["qualifies_for_streak"]=accepted>0
+        card["share_text"]=f"Tea Kadai · {day.isoformat()}\n{glyphs}\n{accepted}/{n} correct · {point_line}"
+    return card
+
+def start(db,catalog,participant,*,locale="mixed",now=None):
+    """Start or resume today's challenge, publishing its default only once."""
+    key=rarity._participant(participant)
+    rarity._locale(locale)
+    instant=_clock(now)
+    day=instant.date()
+    with _connect(db) as connection:
+        connection.execute("BEGIN IMMEDIATE")
+        challenge=_publish(connection,catalog,day,None,instant)
+        connection.execute("INSERT OR IGNORE INTO daily_rounds(day,participant_key,started_at) VALUES(?,?,?)",
+                           (day.isoformat(),key,_stamp(instant)))
+        return _card(connection,challenge,day,key,locale)
+
+def scorecard(db,participant,day=None,*,locale="mixed",now=None):
+    key=rarity._participant(participant)
+    rarity._locale(locale)
+    instant=_clock(now)
+    day=instant.date() if day is None else _parse_day(day)
+    if day>instant.date():
+        raise ValueError("Future scorecards are unavailable")
+    with _connect(db) as connection:
+        connection.execute("BEGIN")
+        challenge=_load_challenge(connection,day)
+        if challenge is None:
+            return {"date":day.isoformat(),"status":"not_published",**_window(day)}
+        card=_card(connection,challenge,day,key,locale)
+        if day<instant.date() and card["status"]=="in_progress":
+            card["status"]="expired"
+            card.pop("current_question",None)
+        return card
+
+def _resolve(db,challenge_id,participant,position,raw,skip,locale,now):
+    key=rarity._participant(participant)
+    rarity._locale(locale)
+    if type(position) is not int or not 1<=position<=MAX_QUESTIONS:
+        raise ValueError("Invalid question position")
+    instant=_clock(now)
+    day=instant.date()
+    with _connect(db) as connection:
+        connection.execute("BEGIN IMMEDIATE")
+        challenge=_load_challenge(connection,day)
+        if challenge is None or _round(connection,day,key) is None:
+            raise ValueError("Start today's round first")
+        if challenge["challenge_id"]!=challenge_id:
+            raise ValueError("Challenge is not today's active challenge")
+        picks=_picks(connection,day,key)
+        if position>len(challenge["slots"]):
+            raise ValueError("Question position is outside this challenge")
+        if position<=len(picks):
+            old=picks[position-1]
+            prior=json.loads(old["receipt"])
+            repeat=skip and old["outcome"]=="passed"
+            if not skip and old["outcome"]=="accepted":
+                _,payload,q=_slot(connection,challenge,position)
+                match=AnswerMatcher(payload["catalog"]).validate(q["id"],raw)
+                repeat=match["status"]=="accepted" and match["answer"]["id"]==prior["answer"]["id"]
+            return {"submission_status":"duplicate" if repeat else "already_resolved",
+                    "scorecard":_card(connection,challenge,day,key,locale)}
+        if position!=len(picks)+1:
+            raise ValueError("Resolve the current question first")
+        slot,payload,q=_slot(connection,challenge,position)
+        if skip:
+            outcome="passed"
+            result={"status":"passed","question_id":q["id"],"question_version":q["version"],
+                    "points":0 if slot["ranked"] else None}
+        else:
+            match=AnswerMatcher(payload["catalog"]).validate(q["id"],raw)
+            if match["status"]!="accepted":
+                return {"submission_status":"unresolved","match":match,
+                        "scorecard":_card(connection,challenge,day,key,locale)}
+            outcome="accepted"
+            result=rarity._accepted_receipt(connection,payload,q,slot["snapshot_id"],key,match)
+        connection.execute("INSERT INTO daily_picks(day,participant_key,position,outcome,receipt,resolved_at) VALUES(?,?,?,?,?,?)",
+                           (day.isoformat(),key,position,outcome,rarity._json(result),_stamp(instant)))
+        if position==len(challenge["slots"]):
+            connection.execute("UPDATE daily_rounds SET completed_at=? WHERE day=? AND participant_key=?",
+                               (_stamp(instant),day.isoformat(),key))
+        return {"submission_status":outcome,"scorecard":_card(connection,challenge,day,key,locale)}
+
+def answer(db,challenge_id,participant,position,raw,*,locale="mixed",now=None):
+    return _resolve(db,challenge_id,participant,position,raw,False,locale,now)
+
+def pass_question(db,challenge_id,participant,position,*,locale="mixed",now=None):
+    return _resolve(db,challenge_id,participant,position,None,True,locale,now)
+
+def report(db,reviews_db,challenge_id,participant,position,raw,*,source="",note="",now=None):
+    """Challenge the current frozen question rather than mutable live data."""
+    from . import reviews
+    key=rarity._participant(participant)
+    if type(position) is not int or not 1<=position<=MAX_QUESTIONS:
+        raise ValueError("Invalid question position")
+    day=_clock(now).date()
+    with _connect(db) as connection:
+        connection.execute("BEGIN")
+        challenge=_load_challenge(connection,day)
+        if challenge is None or _round(connection,day,key) is None:
+            raise ValueError("Start today's round first")
+        if challenge["challenge_id"]!=challenge_id:
+            raise ValueError("Challenge is not today's active challenge")
+        if position!=len(_picks(connection,day,key))+1 or position>len(challenge["slots"]):
+            raise ValueError("Reports must target the unresolved current question")
+        _,payload,q=_slot(connection,challenge,position)
+    return reviews.submit(reviews_db,payload["catalog"],q["id"],raw,source=source,note=note)
+
+def streak(db,participant,*,now=None):
+    key=rarity._participant(participant)
+    day=_clock(now).date()
+    with _connect(db) as connection:
+        rows=connection.execute("""SELECT r.day, EXISTS(
+                SELECT 1 FROM daily_picks p WHERE p.day=r.day AND p.participant_key=r.participant_key
+                AND p.outcome='accepted') AS qualifies
+                FROM daily_rounds r WHERE r.participant_key=? AND r.completed_at IS NOT NULL AND r.day<=?
+                ORDER BY r.day""",(key,day.isoformat())).fetchall()
+    qualified=[date.fromisoformat(r["day"]) for r in rows if r["qualifies"]]
+    best=run=0
+    previous=None
+    for d in qualified:
+        run=run+1 if previous is not None and d-previous==timedelta(days=1) else 1
+        best=max(best,run)
+        previous=d
+    days=set(qualified)
+    cursor=day if day in days else day-timedelta(days=1)
+    current=0
+    while cursor in days:
+        current+=1
+        cursor-=timedelta(days=1)
+    return {"date":day.isoformat(),"timezone":TIMEZONE_NAME,"current_streak":current,"best_streak":best,
+            "completed_rounds":len(rows),"qualifying_days":len(qualified),
+            "last_qualifying_day":qualified[-1].isoformat() if qualified else None}

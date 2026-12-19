@@ -70,6 +70,32 @@ def main() -> None:
     play.add_argument("participant")
     play.add_argument("answer")
     play.add_argument("--locale", choices=LABELS, default="mixed")
+    publish = sub.add_parser("daily-publish", help="Operator: freeze a daily challenge.")
+    publish.add_argument("--date")
+    publish.add_argument("--questions", nargs="+")
+    sub.add_parser("daily-today", help="Show today's challenge status.")
+    start = sub.add_parser("daily-start", help="Start or resume today's round.")
+    start.add_argument("participant")
+    start.add_argument("--locale", choices=LABELS, default="mixed")
+    for command, desc in (("daily-answer","Submit an answer"),("daily-pass","Pass the current question"),
+                          ("daily-report","Report an unresolved answer")):
+        action = sub.add_parser(command, help=desc)
+        action.add_argument("challenge_id")
+        action.add_argument("participant")
+        action.add_argument("position", type=int)
+        if command!="daily-pass":
+            action.add_argument("answer")
+        if command=="daily-report":
+            action.add_argument("--source",default="")
+            action.add_argument("--note",default="")
+        else:
+            action.add_argument("--locale",choices=LABELS,default="mixed")
+    card = sub.add_parser("daily-scorecard", help="View progress or a past scorecard.")
+    card.add_argument("participant")
+    card.add_argument("--date")
+    card.add_argument("--locale",choices=LABELS,default="mixed")
+    streak = sub.add_parser("daily-streak", help="View current and longest streak.")
+    streak.add_argument("participant")
     args = parser.parse_args()
     catalog = build_catalog(args.data)
     if args.command == "build":
@@ -81,6 +107,30 @@ def main() -> None:
     elif args.command == "questions":
         for question in catalog["questions"]:
             print(f"{question['id']} ({len(question['answers'])} answers): {question['prompt']}")
+    elif args.command.startswith("daily-"):
+        from . import daily
+        try:
+            db = args.rarity_db
+            if args.command=="daily-publish":
+                result=daily.publish(db,catalog,args.date,args.questions)
+            elif args.command=="daily-today":
+                result=daily.today(db)
+            elif args.command=="daily-start":
+                result=daily.start(db,catalog,args.participant,locale=args.locale)
+            elif args.command=="daily-answer":
+                result=daily.answer(db,args.challenge_id,args.participant,args.position,args.answer,locale=args.locale)
+            elif args.command=="daily-pass":
+                result=daily.pass_question(db,args.challenge_id,args.participant,args.position,locale=args.locale)
+            elif args.command=="daily-report":
+                result=daily.report(db,args.reviews_db,args.challenge_id,args.participant,args.position,args.answer,
+                                    source=args.source,note=args.note)
+            elif args.command=="daily-scorecard":
+                result=daily.scorecard(db,args.participant,args.date,locale=args.locale)
+            else:
+                result=daily.streak(db,args.participant)
+        except (OSError,ValueError,sqlite3.Error) as exc:
+            parser.error(f"Daily round failed: {exc}")
+        print(json.dumps(result,ensure_ascii=False,indent=2))
     elif args.command.startswith("rarity-"):
         from . import rarity
         try:

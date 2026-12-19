@@ -212,21 +212,25 @@ def stats(db, catalog, qid):
     return {"question_id":qid,"question_version":q["version"],"fingerprint":fingerprint,
             "sample_size":sum(counts.values()),"counts":counts}
 
-def freeze(db, catalog, qid):
-    """Freeze counts and the exact matching rules/data used at scoring time."""
+def _freeze(connection, catalog, qid):
+    """Freeze within the caller's transaction (daily publication is atomic)."""
     q = _question(catalog,qid)
     fingerprint = question_fingerprint(catalog,q)
-    with _connect(db) as connection:
-        connection.execute("BEGIN IMMEDIATE")
-        counts = _counts(connection,q,fingerprint)
-        frozen_catalog = {"questions":[q],"sources":{sid:catalog["sources"][sid] for sid in q["source_ids"]}}
-        payload = {"policy_id":POLICY_ID,"fingerprint":fingerprint,"catalog":frozen_catalog,"counts":counts}
-        encoded = _json(payload)
-        sid = _digest(encoded)
-        connection.execute("INSERT OR IGNORE INTO rarity_snapshots(id,payload,created_at) VALUES(?,?,?)",(sid,encoded,_now()))
+    counts = _counts(connection,q,fingerprint)
+    frozen_catalog = {"questions":[q],"sources":{sid:catalog["sources"][sid] for sid in q["source_ids"]}}
+    payload = {"policy_id":POLICY_ID,"fingerprint":fingerprint,"catalog":frozen_catalog,"counts":counts}
+    encoded = _json(payload)
+    sid = _digest(encoded)
+    connection.execute("INSERT OR IGNORE INTO rarity_snapshots(id,payload,created_at) VALUES(?,?,?)",(sid,encoded,_now()))
     return {"snapshot_id":sid,"question_id":qid,"question_version":q["version"],
             "sample_size":sum(counts.values()),"policy_id":POLICY_ID,
             "ranked":sum(counts.values())>=MIN_SAMPLE}
+
+def freeze(db, catalog, qid):
+    """Freeze counts and the exact matching rules/data used at scoring time."""
+    with _connect(db) as connection:
+        connection.execute("BEGIN IMMEDIATE")
+        return _freeze(connection,catalog,qid)
 
 def _load(connection, sid):
     row = connection.execute("SELECT payload FROM rarity_snapshots WHERE id=?",(sid,)).fetchone()
@@ -255,6 +259,17 @@ def snapshot_info(db,sid):
             "policy_id":payload["policy_id"],"sample_size":total,"ranked":total>=MIN_SAMPLE,
             "counts":payload["counts"]}
 
+def _accepted_receipt(connection,payload,q,sid,key,match):
+    """Common scoring/observation primitive for standalone and daily plays."""
+    aid = match["answer"]["id"]
+    counts = payload["counts"]
+    rarity = score(counts[aid],sum(counts.values()),locale="mixed")
+    for field in ("label","label_language","locale"):
+        rarity.pop(field)
+    status = _record(connection,q,payload["fingerprint"],key,aid)
+    return {**match,"snapshot_id":sid,"question_id":q["id"],"question_version":q["version"],
+            "record_status":status,"rarity":rarity}
+
 def play(db, sid, participant, raw, *, locale="mixed"):
     """Award at most one accepted pick per participant per frozen snapshot.
 
@@ -278,14 +293,8 @@ def play(db, sid, participant, raw, *, locale="mixed"):
         if match["status"]!="accepted":
             return {**match,"play_status":"not_recorded","snapshot_id":sid}
         aid = match["answer"]["id"]
-        counts = payload["counts"]
-        rarity = score(counts[aid],sum(counts.values()),locale="mixed")
-        # Do not store presentation language; it can be selected at receipt time.
-        for field in ("label","label_language","locale"):
-            rarity.pop(field)
-        status = _record(connection,q,payload["fingerprint"],key,aid)
-        result = {**match,"snapshot_id":sid,"question_id":q["id"],"question_version":q["version"],
-                  "record_status":status,"rarity":rarity}
+        result = _accepted_receipt(connection,payload,q,sid,key,match)
+        rarity = result["rarity"]
         connection.execute("INSERT INTO rarity_plays(snapshot_id,participant_key,answer_id,result,played_at) VALUES(?,?,?,?,?)",
                            (sid,key,aid,_json(result),_now()))
     return {**result,"rarity":_with_label(rarity,locale),"play_status":"recorded"}
