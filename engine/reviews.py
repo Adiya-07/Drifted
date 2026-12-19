@@ -6,7 +6,6 @@ catalog changes (not player notes, votes, or pending reports) are exported.
 from __future__ import annotations
 
 import csv
-import hashlib
 import json
 import shutil
 import sqlite3
@@ -16,7 +15,7 @@ from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .catalog import build_catalog, normalize, read_csv, require_id
+from .catalog import build_catalog, normalize, read_csv, require_id, question_fingerprint
 from .corrections import COLUMNS, evidence_url
 from .match import AnswerMatcher
 
@@ -67,8 +66,8 @@ def _question(catalog, qid):
 
 
 def fingerprint(catalog, q):
-    sources = {sid: catalog["sources"][sid] for sid in q["source_ids"]}
-    return hashlib.sha256(_json({"question":q,"sources":sources}).encode("utf-8")).hexdigest()
+    # Keep prior review fingerprints compatible with existing local queues.
+    return question_fingerprint(catalog,q)
 
 
 def _text(value, max_length, field, *, required=False):
