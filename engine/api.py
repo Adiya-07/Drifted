@@ -4,6 +4,7 @@ Launch with: python -m uvicorn engine.api:create_app --factory --host 127.0.0.1 
 The engine and SQLite stores remain the sole scoring authority.
 """
 import logging
+import mimetypes
 import os
 import sqlite3
 from datetime import datetime, timezone
@@ -13,7 +14,8 @@ from typing import Annotated, Literal
 from fastapi import Depends, FastAPI, HTTPException, Query, Request, Security
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.exceptions import HTTPException as StarletteHTTPException
@@ -287,5 +289,15 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     def streak(player:Player):
         participant,instant,_=player
         return decorate(daily.streak(game_db,participant,now=instant),instant)
+
+    # Normalize module and image MIME types across Windows and Linux.
+    mimetypes.add_type("text/javascript", ".mjs")
+    mimetypes.add_type("image/webp", ".webp")
+    frontend = Path(__file__).resolve().parent.parent / "frontend"
+    app.mount("/static", StaticFiles(directory=frontend), name="frontend")
+
+    @app.get("/", include_in_schema=False)
+    def game_page():
+        return FileResponse(frontend / "index.html")
 
     return app
