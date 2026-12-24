@@ -1,11 +1,11 @@
 """Read-only practice against live catalog prompts excluded from today's daily.
 
 Practice never creates a rarity snapshot, daily round, streak, or observation.
-Its local timer and correctness count are intentionally not competitive scores.
+Its game points are local to practice, and never count toward daily results.
 """
 from random import SystemRandom
 
-from . import daily
+from . import daily, rarity
 from .match import AnswerMatcher
 
 
@@ -31,3 +31,13 @@ def check(db, catalog, question_id, answer, *, now=None):
     if question_id not in {q["id"] for q in questions}:
         raise ValueError("Practice prompt is unavailable")
     return AnswerMatcher({"questions":questions}).validate(question_id,answer)
+
+
+def check_scored(db, catalog, question_id, answer, *, now=None):
+    """Read only: valid practice answers use measured counts or starter points."""
+    match=check(db,catalog,question_id,answer,now=now)
+    if match["status"]!="accepted":
+        return {"match":match}
+    stats=rarity.stats(db,catalog,question_id)
+    measured=rarity.score(stats["counts"][match["answer"]["id"]],stats["sample_size"],locale="en")
+    return {"match":match,"rarity":measured,**daily.game_reward("accepted",measured)}

@@ -54,7 +54,7 @@ class ApiTests(unittest.TestCase):
         return response.json()
 
     def publish(self,ids=(TN,RAJA)):
-        return daily.publish(self.game,self.catalog,question_ids=list(ids),now=self.instant)
+        return daily.publish(self.game,self.catalog,question_ids=list(ids),now=self.instant,policy=daily.QUESTION_POLICY)
 
     def answer(self,h,card,pos=1,raw="Coimbatore",client=None,**extra):
         return (client or self.client).post(PREFIX+"/daily/answer",headers=h,json={
@@ -75,7 +75,7 @@ class ApiTests(unittest.TestCase):
         paths=spec.json()["paths"]
         self.assertEqual(set(paths),{"/health",*[PREFIX+p for p in (
             "/session","/daily","/tiers","/daily/start","/daily/answer","/daily/pass",
-            "/daily/report","/daily/scorecard","/streak","/practice/prompts","/practice/check")]})
+            "/daily/next","/daily/report","/daily/scorecard","/streak","/practice/prompts","/practice/check")]})
         self.assertIn("security",paths[PREFIX+"/daily/answer"]["post"])
         for path in ("/catalog","/admin","/rarity-stats","/reviews","/daily/publish","/answers"):
             self.assertEqual(self.client.get(PREFIX+path).status_code,404)
@@ -97,10 +97,36 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(result.status_code,200,result.text)
         self.assertEqual(result.json()["match"]["status"],"accepted")
         self.assertNotIn("rarity",result.json()["match"])
+        self.assertEqual(result.json()["game_points"],10)
+        self.assertEqual(result.json()["points_basis"],"starter")
+        self.assertIsNone(result.json()["rarity"]["points"])
         blocked=self.client.post(PREFIX+"/practice/check",headers=h,json={"question_id":TN,"answer":"Coimbatore"})
         self.assertEqual(blocked.status_code,409)
         self.assertEqual(self.records(self.game,"rarity_votes"),0)
         self.assertEqual(self.records(self.game,"daily_rounds"),0)
+
+    def test_new_daily_continue_is_authenticated_and_hides_next_prompt(self):
+        daily.publish(self.game,self.catalog,question_ids=[TN,RAJA],now=self.instant)
+        h=self.new()
+        card=self.start(h)
+        first=self.answer(h,card).json()["scorecard"]
+        self.assertEqual(first["phase"],"reveal")
+        self.assertEqual(first["game_score"],10)
+        self.assertNotIn("current_question",first)
+        self.assertNotIn(RAJA,json.dumps(first))
+        body={"challenge_id":card["challenge_id"],"position":2}
+        endpoint=PREFIX+"/daily/next"
+        self.assertEqual(self.client.post(endpoint,json=body).status_code,401)
+        self.instant+=timedelta(minutes=3)
+        self.assertEqual(self.answer(h,card,pos=2,raw="Eega").status_code,409)
+        opened=self.client.post(endpoint,headers=h,json=body)
+        self.assertEqual(opened.status_code,200,opened.text)
+        self.assertEqual(opened.json()["remaining_seconds"],25)
+        self.assertEqual(opened.json()["current_question"]["question_id"],RAJA)
+        self.instant+=timedelta(seconds=5)
+        retry=self.client.post(endpoint,headers=h,json=body).json()
+        self.assertEqual(retry["remaining_seconds"],20)
+        self.assertEqual(self.records(self.game,"rarity_votes"),1)
 
     def test_scorecard_exposes_only_resolved_prompt_metadata(self):
         self.publish()

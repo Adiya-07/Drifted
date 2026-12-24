@@ -77,13 +77,13 @@ def main() -> None:
     start = sub.add_parser("daily-start", help="Start or resume today's round.")
     start.add_argument("participant")
     start.add_argument("--locale", choices=LABELS, default="mixed")
-    for command, desc in (("daily-answer","Submit an answer"),("daily-pass","Pass the current question"),
+    for command, desc in (("daily-answer","Submit an answer"),("daily-pass","Pass the current question"),("daily-next","Open the next question"),
                           ("daily-report","Report an unresolved answer")):
         action = sub.add_parser(command, help=desc)
         action.add_argument("challenge_id")
         action.add_argument("participant")
         action.add_argument("position", type=int)
-        if command!="daily-pass":
+        if command not in {"daily-pass","daily-next"}:
             action.add_argument("answer")
         if command=="daily-report":
             action.add_argument("--source",default="")
@@ -119,6 +119,8 @@ def main() -> None:
                 result=daily.start(db,catalog,args.participant,locale=args.locale)
             elif args.command=="daily-answer":
                 result=daily.answer(db,args.challenge_id,args.participant,args.position,args.answer,locale=args.locale)
+            elif args.command=="daily-next":
+                result=daily.advance(db,args.challenge_id,args.participant,args.position,locale=args.locale)
             elif args.command=="daily-pass":
                 result=daily.pass_question(db,args.challenge_id,args.participant,args.position,locale=args.locale)
             elif args.command=="daily-report":
