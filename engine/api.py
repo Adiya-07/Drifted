@@ -252,7 +252,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         result=daily.today(game_db,now=instant)
         if result["status"]=="not_published":
             # Preview the planned length without publishing or disclosing IDs.
-            result["question_count"]=len(daily.default_questions(catalog,result["date"]))
+            result["question_count"]=len(daily.planned_questions(game_db,catalog,result["date"]))
             result["duration_seconds"]=None
             result["timer_mode"]="question"
             result["reveal_mode"]=True

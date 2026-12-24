@@ -14,7 +14,7 @@ def _available(db, catalog, now):
     with daily._connect(db) as connection:
         challenge = daily._load_challenge(connection, instant.date())
         excluded = ({slot["question_id"] for slot in challenge["slots"]}
-                    if challenge else set(daily.default_questions(catalog, instant.date())))
+                    if challenge else set(daily._planned_questions(connection,catalog,instant.date())))
     return [q for q in catalog["questions"] if q["id"] not in excluded]
 
 

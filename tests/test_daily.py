@@ -14,7 +14,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
 
-from engine import daily, rarity, reviews
+from engine import daily, rarity, reviews, practice
 from engine.catalog import build_catalog
 
 DATA = Path(__file__).resolve().parents[1]/"data"
@@ -88,6 +88,7 @@ class DailyTests(unittest.TestCase):
             ids=daily.default_questions(self.catalog,day)
             self.assertEqual(ids,daily.default_questions(self.catalog,day))
             self.assert_casual_dive(ids,lookup)
+            self.assertFalse(set(ids).intersection(set().union(*map(set,history[-7:]))))
             seen.update(ids)
             history.append(tuple(ids))
         # Exercise every accessible question; detailed legacy prompts remain
@@ -95,6 +96,40 @@ class DailyTests(unittest.TestCase):
         expected={q["id"] for q in lookup.values() if daily.round_pool(q)}
         self.assertEqual(seen,expected)
         self.assertGreater(len(set(history)),80)
+
+    def test_live_rotation_respects_curated_history_and_preview(self):
+        day = DAY + timedelta(days=1)
+        # Force yesterday's curated round to use today's reference prompts.
+        previous = daily.default_questions(self.catalog,day)
+        daily.publish(self.db,self.catalog,DAY,previous,now=NOW)
+        self.assertEqual(daily.planned_questions(self.db,self.catalog,DAY),previous)
+        lookup={q["id"]:q for q in self.catalog["questions"]}
+        self.assertEqual(self.count("daily_challenges"),1)
+        recent=[set(previous)]
+        for offset in range(1,16):
+            instant=NOW+timedelta(days=offset)
+            day=DAY+timedelta(days=offset)
+            planned=daily.planned_questions(self.db,self.catalog,day)
+            self.assert_casual_dive(planned,lookup)
+            self.assertFalse(set(planned).intersection(set().union(*recent[-7:])))
+            # Preview and practice must not publish; practice excludes the
+            # identical set that the atomic daily publication will choose.
+            self.assertEqual(self.count("daily_challenges"),offset)
+            choices={q["question_id"] for q in practice.prompts(self.db,self.catalog,now=instant)}
+            self.assertFalse(choices.intersection(planned))
+            self.assertEqual(self.count("daily_challenges"),offset)
+            daily.publish(self.db,self.catalog,day,now=instant)
+            with daily._connect(self.db) as connection:
+                challenge=daily._load_challenge(connection,day)
+            self.assertEqual([s["question_id"] for s in challenge["slots"]],planned)
+            recent.append(set(planned))
+
+    def test_cooldown_relaxes_for_small_catalog(self):
+        tiny={"questions":[q for q in self.catalog["questions"] if daily.round_pool(q)][:3]}
+        previous=daily.default_questions(tiny,DAY)
+        result=daily.default_questions(tiny,DAY+timedelta(days=1),recent={DAY:previous})
+        self.assertEqual(len(set(result)),3)
+        self.assertEqual(set(result),set(previous))
 
     def test_practice_balanced_when_daily_is_excluded(self):
         lookup={q["id"]:q for q in self.catalog["questions"]}

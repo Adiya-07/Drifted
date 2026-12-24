@@ -1835,3 +1835,378 @@ casual-vehicles-kick-scooter,Push scooter,reviewed
 casual-vehicles-electric-bicycle,Electric bike,reviewed
 casual-vehicles-tow-truck,Breakdown truck,reviewed
 casual-film-crew-photographer,Unit stills photographer,reviewed
+p4-breads-roti,chapati,reviewed
+p4-breads-roti,chappathi,reviewed
+p4-breads-roti,சப்பாத்தி,reviewed
+p4-breads-puri,poori,reviewed
+p4-breads-puri,பூரி,reviewed
+p4-breads-bread-roll,bun,reviewed
+p4-rice-dishes-biryani,biriyani,reviewed
+p4-rice-dishes-biryani,briyani,reviewed
+p4-rice-dishes-curd-rice,thayir sadam,reviewed
+p4-rice-dishes-curd-rice,தயிர் சாதம்,reviewed
+p4-rice-dishes-lemon-rice,elumichai sadam,reviewed
+p4-rice-dishes-pulao,pilaf,reviewed
+p4-rice-dishes-pulao,pulav,reviewed
+p4-rice-dishes-rice-pudding,rice kheer,reviewed
+p4-rice-dishes-khichdi,kichdi,reviewed
+p4-rice-dishes-tamarind-rice,puliyodharai,reviewed
+p4-rice-dishes-tamarind-rice,pulihora,reviewed
+p4-rice-dishes-ghee-rice,nei choru,reviewed
+p4-rice-dishes-sweet-pongal,sakkarai pongal,reviewed
+p4-rice-dishes-congee,rice porridge,reviewed
+p4-rice-dishes-congee,kanji,reviewed
+p4-nuts-seeds-peanut,groundnut,reviewed
+p4-nuts-seeds-peanut,kadalai,reviewed
+p4-nuts-seeds-peanut,நிலக்கடலை,reviewed
+p4-nuts-seeds-almond,badam,reviewed
+p4-nuts-seeds-almond,பாதாம்,reviewed
+p4-nuts-seeds-cashew,kaju,reviewed
+p4-nuts-seeds-cashew,mundhiri,reviewed
+p4-nuts-seeds-pistachio,pista,reviewed
+p4-nuts-seeds-sesame-seed,til,reviewed
+p4-nuts-seeds-sesame-seed,ellu,reviewed
+p4-nuts-seeds-sesame-seed,எள்ளு,reviewed
+p4-nuts-seeds-flaxseed,linseed,reviewed
+p4-nuts-seeds-poppy-seed,khus khus,reviewed
+p4-nuts-seeds-sabja-seed,basil seed,reviewed
+p4-nuts-seeds-fox-nut,makhana,reviewed
+p4-nuts-seeds-ginkgo-nut-cooked,ginkgo nut,reviewed
+p4-dairy-curd,yogurt,reviewed
+p4-dairy-curd,yoghurt,reviewed
+p4-dairy-curd,thayir,reviewed
+p4-dairy-curd,தயிர்,reviewed
+p4-dairy-butter,வெண்ணெய்,reviewed
+p4-dairy-ghee,nei,reviewed
+p4-dairy-ghee,நெய்,reviewed
+p4-dairy-buttermilk,mor,reviewed
+p4-dairy-buttermilk,மோர்,reviewed
+p4-dairy-khoa,khoya,reviewed
+p4-dairy-khoa,mawa,reviewed
+p4-ice-cream-pistachio,pista,reviewed
+p4-ice-cream-cookies-and-cream,oreo,reviewed
+p4-ice-cream-litchi,lychee,reviewed
+p4-ice-cream-fig,anjeer,reviewed
+p4-ice-cream-sitaphal,custard apple,reviewed
+p4-egg-dishes-omelette,omelet,reviewed
+p4-egg-dishes-egg-curry,muttai kulambu,reviewed
+p4-egg-dishes-egg-benedict,eggs benedict,reviewed
+p4-egg-dishes-onsen-egg,onsen tamago,reviewed
+p4-pulses-chickpea,chana,reviewed
+p4-pulses-chickpea,kondakadalai,reviewed
+p4-pulses-green-gram,moong,reviewed
+p4-pulses-green-gram,mung bean,reviewed
+p4-pulses-green-gram,பாசிப்பயறு,reviewed
+p4-pulses-black-gram,urad,reviewed
+p4-pulses-black-gram,ulundhu,reviewed
+p4-pulses-black-gram,உளுந்து,reviewed
+p4-pulses-pigeon-pea,toor dal,reviewed
+p4-pulses-pigeon-pea,arhar dal,reviewed
+p4-pulses-pigeon-pea,thuvaram paruppu,reviewed
+p4-pulses-red-lentil,masoor dal,reviewed
+p4-pulses-kidney-bean,rajma,reviewed
+p4-pulses-black-chickpea,kala chana,reviewed
+p4-pulses-black-eyed-pea,cowpea,reviewed
+p4-pulses-black-eyed-pea,karamani,reviewed
+p4-pulses-horse-gram,kollu,reviewed
+p4-pulses-horse-gram,கொள்ளு,reviewed
+p4-pulses-lima-bean,butter bean,reviewed
+p4-pulses-field-bean,avarekai,reviewed
+p4-pulses-field-bean,mochai,reviewed
+p4-pulses-broad-bean,fava bean,reviewed
+p4-pulses-moth-bean,matki,reviewed
+p4-pulses-grass-pea-processed,khesari,reviewed
+p4-pulses-velvet-bean-processed,velvet bean,reviewed
+p4-sauces-tomato-ketchup,ketchup,reviewed
+p4-sauces-coconut-chutney,thengai chutney,reviewed
+p4-sauces-coconut-chutney,தேங்காய் சட்னி,reviewed
+p4-sauces-mayonnaise,mayo,reviewed
+p4-sauces-mint-chutney,pudina chutney,reviewed
+p4-sauces-barbecue-sauce,bbq sauce,reviewed
+p4-sauces-bechamel,white sauce,reviewed
+p4-sauces-ginger-chutney,allam pachadi,reviewed
+p4-furniture-chair,chairs,reviewed
+p4-furniture-chair,நாற்காலி,reviewed
+p4-furniture-table,tables,reviewed
+p4-furniture-table,மேசை,reviewed
+p4-furniture-bed,beds,reviewed
+p4-furniture-bed,கட்டில்,reviewed
+p4-furniture-sofa,couch,reviewed
+p4-furniture-wardrobe,almirah,reviewed
+p4-furniture-nightstand,bedside table,reviewed
+p4-jewellery-ring,rings,reviewed
+p4-jewellery-ring,மோதிரம்,reviewed
+p4-jewellery-earring,earrings,reviewed
+p4-jewellery-bangle,bangles,reviewed
+p4-jewellery-bangle,வளையல்,reviewed
+p4-jewellery-anklet,kolusu,reviewed
+p4-jewellery-anklet,கொலுசு,reviewed
+p4-jewellery-nose-ring,mookuthi,reviewed
+p4-jewellery-mangalsutra,thaali,reviewed
+p4-jewellery-mangalsutra,தாலி,reviewed
+p4-jewellery-toe-ring,metti,reviewed
+p4-jewellery-cufflink,cufflinks,reviewed
+p4-jewellery-armlet,vanki,reviewed
+p4-jewellery-waist-chain,oddiyanam,reviewed
+p4-hand-tools-spanner,wrench,reviewed
+p4-hand-tools-allen-key,hex key,reviewed
+p4-cleaning-broom,brooms,reviewed
+p4-cleaning-broom,துடைப்பம்,reviewed
+p4-grooming-comb,seepu,reviewed
+p4-grooming-comb,சீப்பு,reviewed
+p4-grooming-moisturiser,moisturizer,reviewed
+p4-bags-backpack,school bag,reviewed
+p4-bags-backpack,rucksack,reviewed
+p4-bags-duffel-bag,duffle bag,reviewed
+p4-bags-waist-bag,fanny pack,reviewed
+p4-headwear-cap,baseball cap,reviewed
+p4-headwear-chef-hat,toque,reviewed
+p4-birds-crow,காகம்,reviewed
+p4-birds-crow,kakka,reviewed
+p4-birds-parrot,kili,reviewed
+p4-birds-parrot,கிளி,reviewed
+p4-birds-pigeon,pura,reviewed
+p4-birds-pigeon,புறா,reviewed
+p4-birds-peacock,mayil,reviewed
+p4-birds-peacock,மயில்,reviewed
+p4-birds-owl,aanthai,reviewed
+p4-birds-owl,ஆந்தை,reviewed
+p4-birds-hen,chicken,reviewed
+p4-birds-hen,kozhi,reviewed
+p4-birds-myna,mynah,reviewed
+p4-birds-asian-koel,koel,reviewed
+p4-birds-seagull,gull,reviewed
+p4-marine-animals-octopus,octopuses,reviewed
+p4-marine-animals-crab,நண்டு,reviewed
+p4-marine-animals-crab,nandu,reviewed
+p4-marine-animals-starfish,sea star,reviewed
+p4-marine-animals-prawn,shrimp,reviewed
+p4-marine-animals-prawn,eral,reviewed
+p4-insects-ant,ants,reviewed
+p4-insects-ant,எறும்பு,reviewed
+p4-insects-mosquito,kosu,reviewed
+p4-insects-mosquito,கொசு,reviewed
+p4-insects-housefly,fly,reviewed
+p4-insects-ladybug,ladybird,reviewed
+p4-insects-louse,lice,reviewed
+p4-reptiles-snake,பாம்பு,reviewed
+p4-reptiles-snake,paambu,reviewed
+p4-reptiles-lizard,பல்லி,reviewed
+p4-reptiles-lizard,palli,reviewed
+p4-wild-mammals-tiger,புலி,reviewed
+p4-wild-mammals-tiger,puli,reviewed
+p4-wild-mammals-lion,சிங்கம்,reviewed
+p4-wild-mammals-lion,singam,reviewed
+p4-wild-mammals-elephant,யானை,reviewed
+p4-wild-mammals-elephant,yaanai,reviewed
+p4-wild-mammals-deer,மான்,reviewed
+p4-wild-mammals-rhinoceros,rhino,reviewed
+p4-wild-mammals-hippopotamus,hippo,reviewed
+p4-fish-betta,siamese fighting fish,reviewed
+p4-fish-catla,katla,reviewed
+p4-fish-danio,zebrafish,reviewed
+p4-trees-mango-tree,mango,reviewed
+p4-trees-mango-tree,மாமரம்,reviewed
+p4-trees-coconut-tree,coconut,reviewed
+p4-trees-coconut-tree,தென்னை,reviewed
+p4-trees-neem-tree,neem,reviewed
+p4-trees-neem-tree,வேப்பமரம்,reviewed
+p4-trees-banyan-tree,banyan,reviewed
+p4-trees-banyan-tree,ஆலமரம்,reviewed
+p4-trees-palm-tree,palm,reviewed
+p4-trees-peepal-tree,peepal,reviewed
+p4-trees-peepal-tree,arasa maram,reviewed
+p4-trees-jackfruit-tree,jackfruit,reviewed
+p4-trees-tamarind-tree,tamarind,reviewed
+p4-trees-teak-tree,teak,reviewed
+p4-trees-oak-tree,oak,reviewed
+p4-trees-pine-tree,pine,reviewed
+p4-trees-sandalwood-tree,sandalwood,reviewed
+p4-trees-drumstick-tree,moringa,reviewed
+p4-trees-drumstick-tree,murungai,reviewed
+p4-trees-gulmohar,flame tree,reviewed
+p4-gemstones-sphene,titanite,reviewed
+p4-dog-breeds-labrador-retriever,labrador,reviewed
+p4-dog-breeds-german-shepherd,alsatian,reviewed
+p4-dog-breeds-siberian-husky,husky,reviewed
+p4-dog-breeds-dachshund,sausage dog,reviewed
+p4-dog-breeds-dobermann,doberman,reviewed
+p4-dog-breeds-saint-bernard,st bernard,reviewed
+p4-dog-breeds-indian-pariah-dog,indie,reviewed
+p4-africa-ivory-coast,Cote d'Ivoire,reviewed
+p4-africa-democratic-republic-of-the-congo,DR Congo,reviewed
+p4-africa-democratic-republic-of-the-congo,DRC,reviewed
+p4-africa-democratic-republic-of-the-congo,Congo Kinshasa,reviewed
+p4-africa-republic-of-the-congo,Congo Brazzaville,reviewed
+p4-africa-central-african-republic,CAR,reviewed
+p4-africa-gambia,The Gambia,reviewed
+p4-africa-cabo-verde,Cape Verde,reviewed
+p4-africa-eswatini,Swaziland,reviewed
+p4-north-america-united-states,USA,reviewed
+p4-north-america-united-states,US,reviewed
+p4-north-america-united-states,America,reviewed
+p4-north-america-bahamas,The Bahamas,reviewed
+p4-north-america-saint-lucia,St Lucia,reviewed
+p4-north-america-saint-kitts-and-nevis,St Kitts and Nevis,reviewed
+p4-north-america-saint-vincent-and-the-grenadines,St Vincent and the Grenadines,reviewed
+p4-state-capitals-chennai,Madras,reviewed
+p4-state-capitals-chennai,சென்னை,reviewed
+p4-state-capitals-bengaluru,Bangalore,reviewed
+p4-state-capitals-bengaluru,ಬೆಂಗಳೂರು,reviewed
+p4-state-capitals-hyderabad,హైదరాబాద్,reviewed
+p4-state-capitals-mumbai,Bombay,reviewed
+p4-state-capitals-kolkata,Calcutta,reviewed
+p4-state-capitals-thiruvananthapuram,Trivandrum,reviewed
+p4-state-capitals-thiruvananthapuram,തിരുവനന്തപുരം,reviewed
+p4-state-capitals-amaravati,Amaravathi,reviewed
+p4-state-capitals-panaji,Panjim,reviewed
+p4-indian-rivers-ganga,Ganges,reviewed
+p4-indian-rivers-kaveri,Cauvery,reviewed
+p4-indian-rivers-kaveri,காவிரி,reviewed
+p4-indian-rivers-indus,Sindhu,reviewed
+p4-indian-rivers-tapi,Tapti,reviewed
+p4-indian-rivers-thamirabarani,Tamiraparani,reviewed
+p4-indian-rivers-pennar,Penna,reviewed
+p4-indian-rivers-sutlej,Satluj,reviewed
+p4-indian-rivers-son,Sone,reviewed
+p4-indian-rivers-kabini,Kapila,reviewed
+p4-indian-rivers-bharathapuzha,Nila,reviewed
+p4-board-games-chess,chess game,reviewed
+p4-board-games-carrom,carrom board,reviewed
+p4-board-games-checkers,draughts,reviewed
+p4-board-games-othello,Reversi,reviewed
+p4-board-games-cluedo,Clue,reviewed
+p4-board-games-catan,settlers of catan,reviewed
+p4-board-games-xiangqi,Chinese chess,reviewed
+p4-card-games-solitaire,patience,reviewed
+p4-card-games-blackjack,twenty one,reviewed
+p4-card-games-memory,concentration,reviewed
+p4-card-games-cheat,bluff,reviewed
+p4-card-games-twenty-nine,29,reviewed
+p4-card-games-seep,sweep,reviewed
+p4-music-genres-classical-music,classical,reviewed
+p4-music-genres-carnatic-music,carnatic,reviewed
+p4-music-genres-hindustani-classical,hindustani,reviewed
+p4-music-genres-electronic-music,EDM,reviewed
+p4-music-genres-metal,heavy metal,reviewed
+p4-music-genres-rhythm-and-blues,R&B,reviewed
+p4-music-genres-k-pop,korean pop,reviewed
+p4-game-genres-role-playing-game,RPG,reviewed
+p4-game-genres-first-person-shooter,FPS,reviewed
+p4-game-genres-simulation,sim,reviewed
+p4-game-genres-multiplayer-online-battle-arena,MOBA,reviewed
+p4-game-genres-massively-multiplayer-online-role-playing,MMORPG,reviewed
+p4-game-genres-real-time-strategy,RTS,reviewed
+p4-game-genres-third-person-shooter,TPS,reviewed
+p4-game-genres-incremental-game,idle game,reviewed
+p4-tv-genres-cartoon,animated series,reviewed
+p4-tv-genres-science-fiction,sci-fi,reviewed
+p4-dosa-types-plain-dosa,dosai,reviewed
+p4-dosa-types-plain-dosa,dosa,reviewed
+p4-dosa-types-plain-dosa,தோசை,reviewed
+p4-dosa-types-kal-dosa,kaldosai,reviewed
+p4-dosa-types-wheat-dosa,godhuma dosa,reviewed
+p4-dosa-types-pesarattu,moong dosa,reviewed
+p4-breakfast-india-idli,இட்லி,reviewed
+p4-breakfast-india-idli,idly,reviewed
+p4-breakfast-india-dosa,தோசை,reviewed
+p4-breakfast-india-dosa,dosai,reviewed
+p4-breakfast-india-upma,uppuma,reviewed
+p4-breakfast-india-upma,உப்புமா,reviewed
+p4-breakfast-india-poori,puri,reviewed
+p4-breakfast-india-chapati,roti,reviewed
+p4-breakfast-india-idiyappam,string hoppers,reviewed
+p4-breakfast-india-thalipith,thalipeeth,reviewed
+p4-indian-garments-sari,saree,reviewed
+p4-indian-garments-sari,சேலை,reviewed
+p4-indian-garments-sari,sela,reviewed
+p4-indian-garments-dhoti,veshti,reviewed
+p4-indian-garments-dhoti,வேட்டி,reviewed
+p4-indian-garments-dhoti,mundu,reviewed
+p4-indian-garments-pavadai,langa,reviewed
+p4-indian-garments-half-sari,dhavani,reviewed
+p4-indian-garments-kanchipuram-silk-sari,pattu saree,reviewed
+p4-indian-languages-tamil,தமிழ்,reviewed
+p4-indian-languages-malayalam,മലയാളം,reviewed
+p4-indian-languages-telugu,తెలుగు,reviewed
+p4-indian-languages-kannada,ಕನ್ನಡ,reviewed
+p4-indian-languages-hindi,हिन्दी,reviewed
+p4-indian-languages-odia,Oriya,reviewed
+p4-indian-languages-manipuri,Meitei,reviewed
+p4-indian-languages-santali,Santhali,reviewed
+p4-indian-dances-bharatanatyam,பரதநாட்டியம்,reviewed
+p4-indian-dances-dandiya-raas,dandiya,reviewed
+casual-indian-snacks-peanut-chikki,Groundnut chikki,reviewed
+casual-indian-snacks-peanut-chikki,Kadalai mittai,reviewed
+casual-indian-snacks-peanut-chikki,கடலை மிட்டாய்,reviewed
+casual-clothing-shirt,shirts,reviewed
+casual-fruits-mango,மாம்பழம்,reviewed
+casual-fruits-mango,മാമ്പഴം,reviewed
+casual-fruits-mango,మామిడి పండు,reviewed
+casual-fruits-mango,ಮಾವಿನ ಹಣ್ಣು,reviewed
+casual-fruits-banana,வாழைப்பழம்,reviewed
+casual-fruits-banana,വാഴപ്പഴം,reviewed
+casual-fruits-banana,అరటిపండు,reviewed
+casual-fruits-banana,ಬಾಳೆಹಣ್ಣು,reviewed
+casual-fruits-apple,ஆப்பிள்,reviewed
+casual-fruits-apple,ആപ്പിൾ,reviewed
+casual-fruits-apple,ఆపిల్,reviewed
+casual-fruits-apple,ಸೇಬು,reviewed
+casual-fruits-jackfruit,பலாப்பழம்,reviewed
+casual-fruits-jackfruit,ചക്ക,reviewed
+casual-fruits-jackfruit,పనస పండు,reviewed
+casual-fruits-jackfruit,ಹಲಸಿನ ಹಣ್ಣು,reviewed
+casual-vegetables-brinjal,கத்திரிக்காய்,reviewed
+casual-vegetables-brinjal,വഴുതന,reviewed
+casual-vegetables-brinjal,వంకాయ,reviewed
+casual-vegetables-brinjal,ಬದನೆಕಾಯಿ,reviewed
+casual-vegetables-potato,உருளைக்கிழங்கு,reviewed
+casual-vegetables-potato,ഉരുളക്കിഴങ്ങ്,reviewed
+casual-vegetables-potato,బంగాళాదుంప,reviewed
+casual-vegetables-potato,ಆಲೂಗಡ್ಡೆ,reviewed
+casual-vegetables-onion,வெங்காயம்,reviewed
+casual-vegetables-onion,സവാള,reviewed
+casual-vegetables-onion,ఉల్లిపాయ,reviewed
+casual-vegetables-onion,ಈರುಳ್ಳಿ,reviewed
+casual-vegetables-tomato,தக்காளி,reviewed
+casual-vegetables-tomato,തക്കാളി,reviewed
+casual-vegetables-tomato,టమాటా,reviewed
+casual-vegetables-tomato,ಟೊಮೇಟೊ,reviewed
+casual-drinks-tea,தேநீர்,reviewed
+casual-drinks-tea,ചായ,reviewed
+casual-drinks-tea,టీ,reviewed
+casual-drinks-tea,ಚಹಾ,reviewed
+casual-drinks-coffee,காபி,reviewed
+casual-drinks-coffee,കാപ്പി,reviewed
+casual-drinks-coffee,కాఫీ,reviewed
+casual-drinks-coffee,ಕಾಫಿ,reviewed
+casual-drinks-buttermilk,மோர்,reviewed
+casual-drinks-buttermilk,മോര്,reviewed
+casual-drinks-buttermilk,మజ్జిగ,reviewed
+casual-drinks-buttermilk,ಮಜ್ಜಿಗೆ,reviewed
+casual-drinks-water,தண்ணீர்,reviewed
+casual-drinks-water,വെള്ളം,reviewed
+casual-drinks-water,నీరు,reviewed
+casual-drinks-water,ನೀರು,reviewed
+p4-birds-hen,hen,reviewed
+p4-birds-hen,rooster,reviewed
+p4-jewellery-anklet,payal,reviewed
+p4-jewellery-waist-chain,Kamarband,reviewed
+p4-jewellery-armlet,Bajuband,reviewed
+p4-dosa-types-karam-dosa,Erra karam dosa,reviewed
+p4-rice-dishes-rice-vermicelli-upma,Sevai upma,reviewed
+p4-rice-dishes-rice-vermicelli-upma,idiyappam upma,reviewed
+casual-fruits-plantain,Cooking banana,reviewed
+casual-drinks-buttermilk,Mooru,reviewed
+geo-indian-states-odisha,Orrisa,reviewed
+p4-south-districts-coimbatore,Kovai,reviewed
+p4-south-districts-coimbatore,கோவை,reviewed
+p4-south-districts-coimbatore,கோயம்புத்தூர்,reviewed
+p4-fish-sardine,Mathi,reviewed
+p4-fish-mackerel,Ayala,reviewed
+p4-fish-pomfret,Vavval,reviewed
+p4-fish-anchovy,Nethili,reviewed
+p4-fish-clownfish,Clown fish,reviewed
+p4-fish-hilsa,Ilish,reviewed
+p4-fish-pufferfish,Puffer fish,reviewed
+p4-fish-seer-fish,Vanjaram,reviewed

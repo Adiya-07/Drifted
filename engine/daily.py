@@ -6,6 +6,7 @@ import math
 import random
 import sqlite3
 from contextlib import contextmanager
+from functools import lru_cache
 from datetime import date, datetime, time, timedelta, timezone
 
 from . import rarity, estimates
@@ -21,6 +22,7 @@ STARTER_POINTS = 10
 ROUND_DURATION = 300
 QUESTION_DURATION = 25
 DEFAULT_QUESTIONS = 7
+ROTATION_COOLDOWN_DAYS = 7
 MAX_QUESTIONS = 10
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS daily_challenges (
@@ -114,7 +116,7 @@ def round_pool(question):
     return question.get("round_pool", CASUAL_LEGACY.get(question["id"]))
 
 
-def balanced_questions(questions, seed):
+def balanced_questions(questions, seed, *, last_seen=None):
     """Seven quick, open-response prompts; difficulty comes from rarity.
 
     Standard catalog: four everyday, one geography, one broad entertainment,
@@ -124,6 +126,10 @@ def balanced_questions(questions, seed):
     """
     pool = sorted(questions, key=lambda q: q["id"])
     random.Random(seed).shuffle(pool)
+    # Stable sort after shuffling gives unused/least-recently-used prompts
+    # first, with a date-seeded tie breaker. Practice does not supply history.
+    if last_seen:
+        pool.sort(key=lambda q: last_seen.get(q['id'], 0))
     selected = []
 
     def pick(group=None, *, categories=None, limit=True):
@@ -167,12 +173,94 @@ def balanced_questions(questions, seed):
     return [q["id"] for q in ordered]
 
 
-def default_questions(catalog, day):
-    """Deterministic balanced selection for a newly published daily dive."""
-    ids = balanced_questions(catalog["questions"], _parse_day(day).toordinal())
-    if not ids:
+def _rotation_signature(catalog):
+    """The rotation depends only on selection metadata, never on answer text."""
+    return tuple(sorted((q["id"], question_category(q), round_pool(q) or "",
+                         specialist_question(q)) for q in catalog["questions"]))
+
+
+@lru_cache(maxsize=24)
+def _rotation_year(signature, year):
+    # Plans replay deterministically within five-year eras, making a fresh
+    # installation predictable without a database or an unbounded date loop.
+    # Real published history always takes precedence at era boundaries.
+    anchor = year - ((year - 2026) % 5)
+    if year > max(1, anchor):
+        previous = _rotation_year(signature, year-1)
+        recent = previous[-ROTATION_COOLDOWN_DAYS:]
+        start = date(year, 1, 1).toordinal()
+        last_seen = {qid: start-len(recent)+i
+                     for i, ids in enumerate(recent) for qid in ids}
+    else:
+        last_seen = {}
+    pool = [{"id":qid,"category":category,"round_pool":group or None,
+             "specialist":special} for qid,category,group,special in signature]
+    day = date(year,1,1)
+    plans = []
+    while day.year == year:
+        seed = day.toordinal()
+        ids = tuple(balanced_questions(pool,seed,last_seen=last_seen))
+        plans.append(ids)
+        last_seen.update({qid:seed for qid in ids})
+        if day == date.max:
+            break
+        day += timedelta(days=1)
+    return tuple(plans)
+
+
+def _reference_plan(signature, day):
+    return _rotation_year(signature,day.year)[(day-date(day.year,1,1)).days]
+
+
+def default_questions(catalog, day, *, recent=None):
+    """Deterministic rotation; actual published rounds override planned history.
+
+    recent maps earlier dates to question IDs. A seven-day cooldown is a
+    preference, not a reason to violate category balance or shorten a dive.
+    """
+    day = _parse_day(day)
+    sig = _rotation_signature(catalog)
+    planned = _reference_plan(sig,day)
+    if recent:
+        last_seen = {}
+        for lag in range(ROTATION_COOLDOWN_DAYS,0,-1):
+            if day.toordinal() <= lag:
+                continue
+            prior = day-timedelta(days=lag)
+            ids = recent.get(prior)
+            if ids is None:
+                ids = _reference_plan(sig,prior)
+            last_seen.update({qid:prior.toordinal() for qid in ids})
+        # If the reference plan already respects actual history, leave its
+        # stable order intact. Otherwise choose least recently seen prompts.
+        if any(qid in last_seen for qid in planned):
+            planned = balanced_questions(catalog["questions"],day.toordinal(),
+                                         last_seen=last_seen)
+    if not planned:
         raise ValueError("No questions available")
-    return ids
+    return list(planned)
+
+
+def _planned_questions(connection,catalog,day):
+    day = _parse_day(day)
+    recent = {}
+    for lag in range(ROTATION_COOLDOWN_DAYS,0,-1):
+        if day.toordinal() <= lag:
+            continue
+        prior = day-timedelta(days=lag)
+        challenge = _load_challenge(connection,prior)
+        if challenge:
+            recent[prior] = [slot["question_id"] for slot in challenge["slots"]]
+    return default_questions(catalog,day,recent=recent)
+
+
+def planned_questions(db,catalog,day):
+    """Read-only preview using the same history as atomic daily publication."""
+    with _connect(db) as connection:
+        published = _load_challenge(connection,_parse_day(day))
+        if published:
+            return [slot["question_id"] for slot in published["slots"]]
+        return _planned_questions(connection,catalog,day)
 
 
 def _load_challenge(connection,day):
@@ -202,7 +290,7 @@ def _publish(connection,catalog,day,question_ids,instant,policy=DAILY_POLICY):
         if question_ids is not None and list(question_ids)!=[s["question_id"] for s in existing["slots"]]:
             raise ValueError("Daily challenge is already frozen")
         return existing
-    qids=default_questions(catalog,day) if question_ids is None else list(question_ids)
+    qids=_planned_questions(connection,catalog,day) if question_ids is None else list(question_ids)
     if not 1<=len(qids)<=MAX_QUESTIONS or not all(isinstance(q,str) for q in qids) or len(set(qids))!=len(qids):
         raise ValueError("Choose 1–10 distinct question IDs")
     slots=[]

@@ -37,14 +37,56 @@ class CatalogTests(unittest.TestCase):
                     "lifestyle-south-indian-restaurants":35,
                     "casual-asia":50,"casual-clothing":91,"casual-drinks":90,"casual-europe":52,
                     "casual-film-crew":72,"casual-film-genres":57,"casual-flowers":86,
-                    "casual-footwear-types":61,"casual-fruits":82,"casual-indian-festivals":77,
-                    "casual-indian-snacks":100,"casual-indian-sweets":85,"casual-instruments":91,
+                    "casual-footwear-types":61,"casual-fruits":83,"casual-indian-festivals":77,
+                    "casual-indian-snacks":101,"casual-indian-sweets":85,"casual-instruments":91,
                     "casual-kitchen":85,"casual-pets":67,"casual-spices-herbs":69,
                     "casual-sports":101,"casual-stationery-items":81,"casual-vegetables":78,
-                    "casual-vehicles":70}
+                    "casual-vehicles":70,
+                    "p4-africa":54,"p4-bags":35,"p4-birds":52,"p4-board-games":39,
+                    "p4-breads":36,"p4-breakfast-india":45,"p4-card-games":37,"p4-cleaning":36,
+                    "p4-dairy":35,"p4-dog-breeds":43,"p4-dosa-types":35,"p4-egg-dishes":36,
+                    "p4-fish":61,"p4-furniture":36,"p4-game-genres":44,"p4-gemstones":39,
+                    "p4-grooming":37,"p4-hand-tools":37,"p4-headwear":37,"p4-ice-cream":38,
+                    "p4-indian-dances":44,"p4-indian-garments":39,"p4-indian-languages":49,"p4-indian-rivers":58,
+                    "p4-insects":40,"p4-jewellery":31,"p4-marine-animals":48,"p4-music-genres":48,
+                    "p4-north-america":23,"p4-nuts-seeds":30,"p4-pulses":32,"p4-reptiles":38,
+                    "p4-rice-dishes":37,"p4-sauces":37,"p4-south-districts":144,"p4-state-capitals":27,
+                    "p4-trees":41,"p4-tv-genres":41,"p4-wild-mammals":49}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 3197)
+        self.assertEqual(audit(self.catalog)["total_answers"], 4867)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 3000)
+
+    def test_phase4_observed_rejections_and_native_scripts(self):
+        samples=[
+            ("casual-indian-snacks","peanut chikki","Peanut chikki"),
+            ("casual-indian-snacks","கடலை மிட்டாய்","Peanut chikki"),
+            ("casual-clothing","shirts","Shirt"),
+            ("casual-fruits","plantain","Plantain"),
+            ("casual-drinks","mooru","Buttermilk"),
+            ("geo-indian-states","orrisa","Odisha"),
+            ("p4-south-districts","Kovai","Coimbatore"),
+            ("casual-fruits","மாம்பழம்","Mango"),
+            ("casual-fruits","മാമ്പഴം","Mango"),
+            ("casual-fruits","మామిడి పండు","Mango"),
+            ("casual-fruits","ಮಾವಿನ ಹಣ್ಣು","Mango"),
+            ("p4-indian-languages","മലയാളം","Malayalam"),
+            ("p4-indian-languages","ಕನ್ನಡ","Kannada"),
+            ("p4-indian-languages","తెలుగు","Telugu"),
+            ("p4-state-capitals","Bangalore","Bengaluru"),
+            ("p4-birds","rooster","Chicken"),
+            ("p4-south-districts","Coimbatore","Coimbatore"),
+            ("p4-breads","சப்பாத்தி","Roti"),
+        ]
+        for qid,raw,name in samples:
+            with self.subTest(qid=qid,raw=raw):
+                result=self.strict.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],name)
+        for qid,raw in [("p4-insects","spider"),("p4-reptiles","frog"),
+                        ("p4-africa","Canada"),("p4-state-capitals","Delhi"),
+                        ("p4-hand-tools","coffee"),("p4-dosa-types","sambar")]:
+            self.assertNotEqual(self.strict.validate(qid,raw)["status"],"accepted")
 
     def test_every_canonical_name(self):
         for question in self.catalog["questions"]:

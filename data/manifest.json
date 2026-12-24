@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-24",
+  "snapshot_date": "2026-12-25",
   "sources": {
     "tn-government": {
       "url": "https://www.tn.gov.in/district_list.php",
@@ -951,6 +951,240 @@
       "publisher": "University of Minnesota Extension",
       "kind": "reference_directory",
       "note": "Vegetable garden crops and examples."
+    },
+    "phase4-p4-breads": {
+      "url": "https://en.wikipedia.org/wiki/List_of_breads",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-rice-dishes": {
+      "url": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-nuts-seeds": {
+      "url": "https://en.wikipedia.org/wiki/List_of_edible_seeds",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-dairy": {
+      "url": "https://en.wikipedia.org/wiki/List_of_dairy_products",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-ice-cream": {
+      "url": "https://en.wikipedia.org/wiki/List_of_ice_cream_flavors",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-egg-dishes": {
+      "url": "https://en.wikipedia.org/wiki/List_of_egg_dishes",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-pulses": {
+      "url": "https://en.wikipedia.org/wiki/Pulse_(legume)",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-sauces": {
+      "url": "https://en.wikipedia.org/wiki/List_of_sauces",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-furniture": {
+      "url": "https://en.wikipedia.org/wiki/List_of_furniture_types",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-jewellery": {
+      "url": "https://en.wikipedia.org/wiki/List_of_jewellery_types",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-hand-tools": {
+      "url": "https://en.wikipedia.org/wiki/Hand_tool",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-cleaning": {
+      "url": "https://en.wikipedia.org/wiki/Cleaning",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-grooming": {
+      "url": "https://en.wikipedia.org/wiki/Personal_grooming",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-bags": {
+      "url": "https://en.wikipedia.org/wiki/Bag",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-headwear": {
+      "url": "https://en.wikipedia.org/wiki/Headgear",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-birds": {
+      "url": "https://en.wikipedia.org/wiki/List_of_birds",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-marine-animals": {
+      "url": "https://en.wikipedia.org/wiki/Marine_life",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-insects": {
+      "url": "https://en.wikipedia.org/wiki/Insect",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-reptiles": {
+      "url": "https://en.wikipedia.org/wiki/Reptile",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-wild-mammals": {
+      "url": "https://en.wikipedia.org/wiki/Mammal",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-freshwater-fish": {
+      "url": "https://en.wikipedia.org/wiki/List_of_freshwater_fish",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-trees": {
+      "url": "https://en.wikipedia.org/wiki/List_of_trees",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-gemstones": {
+      "url": "https://en.wikipedia.org/wiki/List_of_gemstones_by_species",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-dog-breeds": {
+      "url": "https://en.wikipedia.org/wiki/List_of_dog_breeds",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-africa": {
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "publisher": "UN Statistics Division",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-north-america": {
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "publisher": "UN Statistics Division",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-state-capitals": {
+      "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-indian-rivers": {
+      "url": "https://en.wikipedia.org/wiki/List_of_rivers_of_India",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-board-games": {
+      "url": "https://en.wikipedia.org/wiki/List_of_board_games",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-card-games": {
+      "url": "https://en.wikipedia.org/wiki/List_of_card_games",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-music-genres": {
+      "url": "https://en.wikipedia.org/wiki/List_of_music_genres_and_styles",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-game-genres": {
+      "url": "https://en.wikipedia.org/wiki/List_of_video_game_genres",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-tv-genres": {
+      "url": "https://en.wikipedia.org/wiki/List_of_genres",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-dosa-types": {
+      "url": "https://en.wikipedia.org/wiki/Dosa_(food)",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-breakfast-india": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_dishes",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-indian-garments": {
+      "url": "https://en.wikipedia.org/wiki/Clothing_in_India",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-indian-languages": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+      "publisher": "Census of India",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-indian-dances": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_folk_dances",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-fish": {
+      "url": "https://en.wikipedia.org/wiki/Fish",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "General category reference; curated starter list of freshwater and marine fish."
     }
   },
   "questions": [
@@ -1399,8 +1633,8 @@
       "category": "geography",
       "scope": "India",
       "expected_answers": 28,
-      "as_of": "2026-12-24",
-      "version": 2,
+      "as_of": "2026-12-25",
+      "version": 3,
       "accepted_scope": "The 28 states; union territories do not count.",
       "source_ids": [
         "india-states"
@@ -1679,9 +1913,9 @@
       "prompt": "Name a fruit.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 82,
-      "as_of": "2026-12-24",
-      "version": 4,
+      "expected_answers": 83,
+      "as_of": "2026-12-25",
+      "version": 6,
       "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
       "source_ids": [
         "casual-fruit-guide",
@@ -1702,8 +1936,8 @@
       "category": "food",
       "scope": "General",
       "expected_answers": 78,
-      "as_of": "2026-12-24",
-      "version": 4,
+      "as_of": "2026-12-25",
+      "version": 5,
       "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
       "source_ids": [
         "casual-vegetable-list",
@@ -1742,8 +1976,8 @@
       "category": "lifestyle",
       "scope": "General",
       "expected_answers": 91,
-      "as_of": "2026-12-24",
-      "version": 3,
+      "as_of": "2026-12-25",
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-clothes",
@@ -1846,9 +2080,9 @@
       "prompt": "Name a snack eaten in India.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 100,
-      "as_of": "2026-12-24",
-      "version": 4,
+      "expected_answers": 101,
+      "as_of": "2026-12-25",
+      "version": 5,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-snacks-list",
@@ -1876,8 +2110,8 @@
       "category": "food",
       "scope": "General",
       "expected_answers": 90,
-      "as_of": "2026-12-24",
-      "version": 3,
+      "as_of": "2026-12-25",
+      "version": 5,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-drink-list",
@@ -2048,6 +2282,607 @@
       ],
       "suffixes": [],
       "round_pool": "everyday"
+    },
+    {
+      "id": "p4-breads",
+      "prompt": "Name a type of bread.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 36,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named breads and flatbreads count; dishes simply containing bread do not.",
+      "source_ids": [
+        "phase4-p4-breads"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-rice-dishes",
+      "prompt": "Name a dish made with rice as a main ingredient.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-rice-dishes"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-nuts-seeds",
+      "prompt": "Name an edible nut or seed.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 30,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Culinary nuts and edible seeds count, including peanuts; unprocessed toxic seeds do not.",
+      "source_ids": [
+        "phase4-p4-nuts-seeds"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-dairy",
+      "prompt": "Name a dairy product.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 35,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Products made from animal milk count; plant-based alternatives do not.",
+      "source_ids": [
+        "phase4-p4-dairy"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-ice-cream",
+      "prompt": "Name an ice cream flavour.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 38,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-ice-cream"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-egg-dishes",
+      "prompt": "Name a dish made mainly with eggs.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 36,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-egg-dishes"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-pulses",
+      "prompt": "Name a pulse or legume used in cooking.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 32,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named edible beans, peas and lentils count; common names of split pulses count.",
+      "source_ids": [
+        "phase4-p4-pulses"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-sauces",
+      "prompt": "Name a sauce or chutney.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-sauces"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-furniture",
+      "prompt": "Name a piece of furniture.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 36,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-furniture"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-jewellery",
+      "prompt": "Name an item of jewellery.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 31,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-jewellery"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-hand-tools",
+      "prompt": "Name a hand tool used to repair or build things.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Manually operated tools count; powered machines and consumable materials do not.",
+      "source_ids": [
+        "phase4-p4-hand-tools"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-cleaning",
+      "prompt": "Name a tool or appliance used for cleaning.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 36,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Reusable tools and appliances count; cleaning chemicals and soaps do not.",
+      "source_ids": [
+        "phase4-p4-cleaning"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-grooming",
+      "prompt": "Name a tool or product used for personal grooming.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-grooming"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-bags",
+      "prompt": "Name a type of bag used to carry things.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 35,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-bags"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-headwear",
+      "prompt": "Name something designed to be worn on the head.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-headwear"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-birds",
+      "prompt": "Name a bird.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 52,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-birds"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-marine-animals",
+      "prompt": "Name an animal that lives in the sea.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 48,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-marine-animals"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-insects",
+      "prompt": "Name an insect.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 40,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Insects count; spiders, centipedes, worms and scorpions do not.",
+      "source_ids": [
+        "phase4-p4-insects"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-reptiles",
+      "prompt": "Name a reptile.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 38,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common reptile types and named species count; amphibians do not.",
+      "source_ids": [
+        "phase4-p4-reptiles"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-wild-mammals",
+      "prompt": "Name a wild mammal.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 49,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Wild species and common groups count; birds, reptiles and domesticated animals do not.",
+      "source_ids": [
+        "phase4-p4-wild-mammals"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-fish",
+      "prompt": "Name a fish.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 61,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common fish names and named species count, including freshwater and marine fish; shellfish and marine mammals do not.",
+      "source_ids": [
+        "phase4-p4-freshwater-fish",
+        "phase4-p4-fish"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-trees",
+      "prompt": "Name a type of tree.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 41,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-trees"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-gemstones",
+      "prompt": "Name a gemstone used in jewellery.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 39,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-gemstones"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-dog-breeds",
+      "prompt": "Name a breed of dog.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 43,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named dog breeds and established regional landraces count.",
+      "source_ids": [
+        "phase4-p4-dog-breeds"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-africa",
+      "prompt": "Name a country in Africa.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 54,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "UN member states in Africa; common names and official alternatives count.",
+      "source_ids": [
+        "phase4-p4-africa"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "p4-north-america",
+      "prompt": "Name a country in North America.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 23,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Sovereign countries of North America, including Central America and the Caribbean; territories do not count.",
+      "source_ids": [
+        "phase4-p4-north-america"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "p4-state-capitals",
+      "prompt": "Name the capital of an Indian state.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 27,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Principal capitals of India's 28 states, excluding union territory-only capitals. Shared capitals count once; common former city names count.",
+      "source_ids": [
+        "phase4-p4-state-capitals"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "p4-indian-rivers",
+      "prompt": "Name a river that flows through India.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 58,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named rivers and tributaries that flow through India count; lakes and canals do not.",
+      "source_ids": [
+        "phase4-p4-indian-rivers"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "p4-south-districts",
+      "prompt": "Name a district in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 144,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "District names in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh and Telangana, using the existing district snapshots. A shared district name counts once; districts added after the snapshots require review.",
+      "source_ids": [
+        "ap-directory-crosscheck",
+        "ap-markapuram",
+        "ap-nic",
+        "ap-polavaram",
+        "ap-portal",
+        "ap-reorganization",
+        "ka-directory-crosscheck",
+        "ka-nic",
+        "ka-portal",
+        "kl-nic",
+        "kl-tourism",
+        "tg-government",
+        "tn-government",
+        "tn-lokbhavan"
+      ],
+      "suffixes": [
+        "district"
+      ],
+      "round_pool": "geography"
+    },
+    {
+      "id": "p4-board-games",
+      "prompt": "Name a game played on a board.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 39,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-board-games"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "p4-card-games",
+      "prompt": "Name a card game.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-card-games"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "p4-music-genres",
+      "prompt": "Name a genre or style of music.",
+      "category": "music",
+      "scope": "General",
+      "expected_answers": 48,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Genres and established musical styles count; artists, instruments and song titles do not.",
+      "source_ids": [
+        "phase4-p4-music-genres"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "p4-game-genres",
+      "prompt": "Name a genre of video game.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 44,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Genres and established gameplay subgenres count, not specific titles.",
+      "source_ids": [
+        "phase4-p4-game-genres"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "p4-tv-genres",
+      "prompt": "Name a type of television programme.",
+      "category": "cinema",
+      "scope": "General",
+      "expected_answers": 41,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-tv-genres"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "p4-dosa-types",
+      "prompt": "Name a variety of dosa.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 35,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "An established dosa type, batter or filling variation counts; accompanying side dishes do not.",
+      "source_ids": [
+        "phase4-p4-dosa-types"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "p4-breakfast-india",
+      "prompt": "Name a breakfast dish commonly eaten in India.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 45,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-breakfast-india"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "p4-indian-garments",
+      "prompt": "Name a traditional Indian garment.",
+      "category": "culture",
+      "scope": "General",
+      "expected_answers": 39,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-indian-garments"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "p4-indian-languages",
+      "prompt": "Name a language spoken as a mother tongue in India.",
+      "category": "culture",
+      "scope": "General",
+      "expected_answers": 49,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Indian languages and established mother tongues recorded in the census count, including non-scheduled languages.",
+      "source_ids": [
+        "phase4-p4-indian-languages"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "p4-indian-dances",
+      "prompt": "Name an Indian classical or folk dance.",
+      "category": "culture",
+      "scope": "General",
+      "expected_answers": 44,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named Indian classical and folk dance traditions count.",
+      "source_ids": [
+        "phase4-p4-indian-dances"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
     }
   ]
 }
