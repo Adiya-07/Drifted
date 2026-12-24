@@ -139,6 +139,35 @@ class ApiTests(unittest.TestCase):
             self.assertEqual(receipt["game_points"],100)
             self.assertIsNone(receipt["rarity"]["points"])
 
+    def test_expanded_answer_bank_awards_verified_estimates(self):
+        cases=[
+            ("casual-vehicles","Recumbent bike","Recumbent bicycle","kodi",100),
+            ("casual-indian-snacks","Kati roll","Kathi roll","rare",50),
+            ("casual-drinks","Cortado","Cortado","kodi",100),
+            ("casual-kitchen","Basting brush","Pastry brush","rare",50),
+            ("casual-fruits","Eggfruit","Canistel","kodi",100),
+            ("casual-sports","Gridiron football","American football","familiar",25),
+            ("casual-indian-festivals","Panguni Uththiram","Panguni Uthiram","rare",50),
+        ]
+        daily.publish(self.game,self.catalog,question_ids=[c[0] for c in cases],now=self.instant)
+        h=self.new();card=self.start(h)
+        for i,(qid,raw,name,tier,points) in enumerate(cases,1):
+            self.assertEqual(card["current_question"]["question_id"],qid)
+            r=self.answer(h,card,i,raw)
+            self.assertEqual(r.status_code,200,r.text)
+            data=r.json();self.assertEqual(data["submission_status"],"accepted")
+            card=data["scorecard"];receipt=card["results"][-1]
+            self.assertEqual(receipt["answer"]["name"],name)
+            self.assertEqual(receipt["estimated_rarity"]["tier_id"],tier)
+            self.assertEqual(receipt["game_points"],points)
+            self.assertIsNone(receipt["rarity"]["points"])
+            if i<len(cases):
+                response=self.client.post(PREFIX+"/daily/next",headers=h,json={
+                    "challenge_id":card["challenge_id"],"position":i+1,"locale":"en"})
+                self.assertEqual(response.status_code,200,response.text);card=response.json()
+        self.assertEqual(card["game_score"],sum(c[4] for c in cases))
+        self.assertEqual(card["status"],"completed")
+
     def test_health_openapi_and_endpoint_allowlist(self):
         self.assertEqual(self.client.get("/health").json(),{"status":"ok","api_version":"v1"})
         spec=self.client.get("/openapi.json")

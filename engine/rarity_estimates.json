@@ -553,7 +553,7 @@
       }
     },
     "geo-indian-states": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "geo-indian-states-tamil-nadu": "common",
         "geo-indian-states-kerala": "common",
@@ -1830,7 +1830,7 @@
       }
     },
     "casual-fruits": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-fruits-mango": "common",
         "casual-fruits-apple": "common",
@@ -1901,11 +1901,23 @@
         "casual-fruits-sweet-lime": "familiar",
         "casual-fruits-cashew-apple": "deep_cut",
         "casual-fruits-bilimbi": "kodi",
-        "casual-fruits-manila-tamarind": "deep_cut"
+        "casual-fruits-manila-tamarind": "deep_cut",
+        "casual-fruits-mamey-sapote": "kodi",
+        "casual-fruits-canistel": "kodi",
+        "casual-fruits-star-apple": "deep_cut",
+        "casual-fruits-jaboticaba": "kodi",
+        "casual-fruits-acerola": "deep_cut",
+        "casual-fruits-black-sapote": "deep_cut",
+        "casual-fruits-santol": "kodi",
+        "casual-fruits-langsat": "kodi",
+        "casual-fruits-boysenberry": "deep_cut",
+        "casual-fruits-loganberry": "deep_cut",
+        "casual-fruits-cloudberry": "deep_cut",
+        "casual-fruits-prickly-pear": "deep_cut"
       }
     },
     "casual-vegetables": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-vegetables-potato": "common",
         "casual-vegetables-tomato": "common",
@@ -1969,11 +1981,26 @@
         "casual-vegetables-snow-pea": "kodi",
         "casual-vegetables-water-chestnut": "deep_cut",
         "casual-vegetables-fennel-bulb": "kodi",
-        "casual-vegetables-parsnip": "deep_cut"
+        "casual-vegetables-parsnip": "deep_cut",
+        "casual-vegetables-swiss-chard": "deep_cut",
+        "casual-vegetables-collard-greens": "deep_cut",
+        "casual-vegetables-watercress": "rare",
+        "casual-vegetables-endive": "deep_cut",
+        "casual-vegetables-radicchio": "kodi",
+        "casual-vegetables-celeriac": "kodi",
+        "casual-vegetables-rutabaga": "deep_cut",
+        "casual-vegetables-romanesco": "deep_cut",
+        "casual-vegetables-edamame": "rare",
+        "casual-vegetables-shallot": "rare",
+        "casual-vegetables-moringa-leaves": "rare",
+        "casual-vegetables-pumpkin-leaves": "deep_cut",
+        "casual-vegetables-yardlong-bean": "rare",
+        "casual-vegetables-lima-bean": "rare",
+        "casual-vegetables-winged-bean": "deep_cut"
       }
     },
     "casual-kitchen": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-kitchen-spoon": "common",
         "casual-kitchen-knife": "common",
@@ -2043,11 +2070,27 @@
         "casual-kitchen-egg-beater": "rare",
         "casual-kitchen-pizza-cutter": "deep_cut",
         "casual-kitchen-vegetable-chopper": "rare",
-        "casual-kitchen-kitchen-scale": "deep_cut"
+        "casual-kitchen-kitchen-scale": "deep_cut",
+        "casual-kitchen-wooden-spoon": "familiar",
+        "casual-kitchen-slotted-spoon": "rare",
+        "casual-kitchen-meat-tenderizer": "rare",
+        "casual-kitchen-pastry-brush": "rare",
+        "casual-kitchen-salad-spinner": "deep_cut",
+        "casual-kitchen-ice-cream-scoop": "familiar",
+        "casual-kitchen-melon-baller": "deep_cut",
+        "casual-kitchen-piping-bag": "rare",
+        "casual-kitchen-bench-scraper": "deep_cut",
+        "casual-kitchen-mandoline": "deep_cut",
+        "casual-kitchen-kitchen-timer": "rare",
+        "casual-kitchen-food-thermometer": "rare",
+        "casual-kitchen-egg-slicer": "deep_cut",
+        "casual-kitchen-apple-corer": "deep_cut",
+        "casual-kitchen-muffin-tin": "rare",
+        "casual-kitchen-food-mill": "kodi"
       }
     },
     "casual-clothing": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-clothing-shirt": "common",
         "casual-clothing-t-shirt": "common",
@@ -2124,11 +2167,26 @@
         "casual-clothing-mittens": "deep_cut",
         "casual-clothing-stockings": "rare",
         "casual-clothing-tights": "rare",
-        "casual-clothing-uniform": "familiar"
+        "casual-clothing-uniform": "familiar",
+        "casual-clothing-polo-shirt": "familiar",
+        "casual-clothing-turtleneck": "rare",
+        "casual-clothing-boxer-shorts": "familiar",
+        "casual-clothing-briefs": "familiar",
+        "casual-clothing-camisole": "deep_cut",
+        "casual-clothing-puffer-jacket": "rare",
+        "casual-clothing-parka": "deep_cut",
+        "casual-clothing-windbreaker": "rare",
+        "casual-clothing-bikini": "familiar",
+        "casual-clothing-swim-trunks": "rare",
+        "casual-clothing-sweatshirt": "familiar",
+        "casual-clothing-peacoat": "kodi",
+        "casual-clothing-bolero-jacket": "kodi",
+        "casual-clothing-nightshirt": "deep_cut",
+        "casual-clothing-leg-warmers": "deep_cut"
       }
     },
     "casual-footwear-types": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-footwear-types-shoes": "common",
         "casual-footwear-types-slippers": "common",
@@ -2177,11 +2235,24 @@
         "casual-footwear-types-tabi": "kodi",
         "casual-footwear-types-boat-shoes": "deep_cut",
         "casual-footwear-types-orthopedic-shoes": "rare",
-        "casual-footwear-types-sliders": "familiar"
+        "casual-footwear-types-sliders": "familiar",
+        "casual-footwear-types-monk-strap-shoes": "deep_cut",
+        "casual-footwear-types-chukka-boots": "kodi",
+        "casual-footwear-types-desert-boots": "deep_cut",
+        "casual-footwear-types-wrestling-shoes": "rare",
+        "casual-footwear-types-cycling-shoes": "rare",
+        "casual-footwear-types-climbing-shoes": "rare",
+        "casual-footwear-types-ballet-shoes": "rare",
+        "casual-footwear-types-tap-shoes": "deep_cut",
+        "casual-footwear-types-pointe-shoes": "deep_cut",
+        "casual-footwear-types-huaraches": "kodi",
+        "casual-footwear-types-toe-shoes": "deep_cut",
+        "casual-footwear-types-roller-skates": "familiar",
+        "casual-footwear-types-ice-skates": "familiar"
       }
     },
     "casual-instruments": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-instruments-guitar": "common",
         "casual-instruments-piano": "common",
@@ -2256,11 +2327,28 @@
         "casual-instruments-recorder": "rare",
         "casual-instruments-marimba": "rare",
         "casual-instruments-steelpan": "deep_cut",
-        "casual-instruments-theremin": "kodi"
+        "casual-instruments-theremin": "kodi",
+        "casual-instruments-glockenspiel": "deep_cut",
+        "casual-instruments-vibraphone": "deep_cut",
+        "casual-instruments-celesta": "kodi",
+        "casual-instruments-euphonium": "deep_cut",
+        "casual-instruments-bass-clarinet": "deep_cut",
+        "casual-instruments-dholak": "rare",
+        "casual-instruments-damaru": "rare",
+        "casual-instruments-tumbi": "deep_cut",
+        "casual-instruments-ektara": "rare",
+        "casual-instruments-dotara": "deep_cut",
+        "casual-instruments-ravanahatha": "kodi",
+        "casual-instruments-pakhawaj": "deep_cut",
+        "casual-instruments-nagada": "deep_cut",
+        "casual-instruments-bouzouki": "kodi",
+        "casual-instruments-lute": "rare",
+        "casual-instruments-lyre": "rare",
+        "casual-instruments-zither": "deep_cut"
       }
     },
     "casual-film-genres": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-film-genres-action": "common",
         "casual-film-genres-comedy": "common",
@@ -2305,11 +2393,24 @@
         "casual-film-genres-monster": "rare",
         "casual-film-genres-space-opera": "kodi",
         "casual-film-genres-screwball-comedy": "kodi",
-        "casual-film-genres-found-footage": "deep_cut"
+        "casual-film-genres-found-footage": "deep_cut",
+        "casual-film-genres-gangster-film": "familiar",
+        "casual-film-genres-neo-noir": "deep_cut",
+        "casual-film-genres-supernatural-horror": "rare",
+        "casual-film-genres-body-horror": "deep_cut",
+        "casual-film-genres-gothic-horror": "deep_cut",
+        "casual-film-genres-folk-horror": "deep_cut",
+        "casual-film-genres-parody-film": "rare",
+        "casual-film-genres-legal-thriller": "rare",
+        "casual-film-genres-political-thriller": "rare",
+        "casual-film-genres-revenge-film": "rare",
+        "casual-film-genres-spaghetti-western": "kodi",
+        "casual-film-genres-samurai-film": "deep_cut",
+        "casual-film-genres-social-drama": "rare"
       }
     },
     "casual-film-crew": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-film-crew-actor": "common",
         "casual-film-crew-director": "common",
@@ -2369,11 +2470,24 @@
         "casual-film-crew-animal-wrangler": "rare",
         "casual-film-crew-caterer": "rare",
         "casual-film-crew-publicist": "rare",
-        "casual-film-crew-runner": "rare"
+        "casual-film-crew-runner": "rare",
+        "casual-film-crew-dolly-grip": "deep_cut",
+        "casual-film-crew-set-dresser": "rare",
+        "casual-film-crew-electrician": "familiar",
+        "casual-film-crew-production-accountant": "rare",
+        "casual-film-crew-location-scout": "rare",
+        "casual-film-crew-costume-assistant": "rare",
+        "casual-film-crew-set-painter": "rare",
+        "casual-film-crew-line-producer": "rare",
+        "casual-film-crew-script-editor": "rare",
+        "casual-film-crew-visual-effects-supervisor": "deep_cut",
+        "casual-film-crew-music-supervisor": "rare",
+        "casual-film-crew-foley-mixer": "kodi",
+        "casual-film-crew-props-buyer": "deep_cut"
       }
     },
     "casual-indian-sweets": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-indian-sweets-gulab-jamun": "common",
         "casual-indian-sweets-jalebi": "common",
@@ -2446,11 +2560,24 @@
         "casual-indian-sweets-coconut-laddu": "familiar",
         "casual-indian-sweets-gavvalu": "kodi",
         "casual-indian-sweets-bellam-sunnundalu": "kodi",
-        "casual-indian-sweets-ragi-laddu": "rare"
+        "casual-indian-sweets-ragi-laddu": "rare",
+        "casual-indian-sweets-gujiya": "rare",
+        "casual-indian-sweets-ghevar": "rare",
+        "casual-indian-sweets-tilkut": "deep_cut",
+        "casual-indian-sweets-chenna-gaja": "deep_cut",
+        "casual-indian-sweets-chenna-jhili": "kodi",
+        "casual-indian-sweets-banana-halwa": "rare",
+        "casual-indian-sweets-palada-payasam": "rare",
+        "casual-indian-sweets-ela-ada": "deep_cut",
+        "casual-indian-sweets-muttamala": "kodi",
+        "casual-indian-sweets-pinjanathappam": "kodi",
+        "casual-indian-sweets-vattayappam": "deep_cut",
+        "casual-indian-sweets-seviyan-kheer": "rare",
+        "casual-indian-sweets-khaja": "rare"
       }
     },
     "casual-indian-snacks": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-indian-snacks-samosa": "common",
         "casual-indian-snacks-vada": "common",
@@ -2534,11 +2661,28 @@
         "casual-indian-snacks-sarva-pindi": "deep_cut",
         "casual-indian-snacks-chegodilu": "deep_cut",
         "casual-indian-snacks-osmania-biscuit": "rare",
-        "casual-indian-snacks-girmit": "deep_cut"
+        "casual-indian-snacks-girmit": "deep_cut",
+        "casual-indian-snacks-french-fries": "familiar",
+        "casual-indian-snacks-sandwich": "familiar",
+        "casual-indian-snacks-toast": "familiar",
+        "casual-indian-snacks-biscuit": "familiar",
+        "casual-indian-snacks-burger": "familiar",
+        "casual-indian-snacks-momo": "familiar",
+        "casual-indian-snacks-spring-roll": "familiar",
+        "casual-indian-snacks-kathi-roll": "rare",
+        "casual-indian-snacks-chana-jor-garam": "deep_cut",
+        "casual-indian-snacks-chatti-pathiri": "deep_cut",
+        "casual-indian-snacks-sukhiyan": "deep_cut",
+        "casual-indian-snacks-kalathappam": "kodi",
+        "casual-indian-snacks-lukhmi": "deep_cut",
+        "casual-indian-snacks-mirchi-bada": "deep_cut",
+        "casual-indian-snacks-kara-boondi": "rare",
+        "casual-indian-snacks-samosa-chaat": "rare",
+        "casual-indian-snacks-muttamala": "kodi"
       }
     },
     "casual-drinks": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-drinks-water": "common",
         "casual-drinks-tea": "common",
@@ -2614,11 +2758,26 @@
         "casual-drinks-soda": "familiar",
         "casual-drinks-shirley-temple": "kodi",
         "casual-drinks-mocktail": "familiar",
-        "casual-drinks-virgin-mojito": "rare"
+        "casual-drinks-virgin-mojito": "rare",
+        "casual-drinks-espresso": "familiar",
+        "casual-drinks-cappuccino": "familiar",
+        "casual-drinks-latte": "familiar",
+        "casual-drinks-americano": "rare",
+        "casual-drinks-mocha": "rare",
+        "casual-drinks-flat-white": "deep_cut",
+        "casual-drinks-macchiato": "deep_cut",
+        "casual-drinks-cold-brew-coffee": "rare",
+        "casual-drinks-ristretto": "kodi",
+        "casual-drinks-lungo": "kodi",
+        "casual-drinks-cafe-au-lait": "deep_cut",
+        "casual-drinks-cortado": "kodi",
+        "casual-drinks-thandai": "rare",
+        "casual-drinks-black-coffee": "familiar",
+        "casual-drinks-frappe": "deep_cut"
       }
     },
     "casual-spices-herbs": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-spices-herbs-turmeric": "common",
         "casual-spices-herbs-cumin": "common",
@@ -2675,11 +2834,24 @@
         "casual-spices-herbs-chives": "rare",
         "casual-spices-herbs-galangal": "kodi",
         "casual-spices-herbs-radhuni": "kodi",
-        "casual-spices-herbs-kasuri-methi": "familiar"
+        "casual-spices-herbs-kasuri-methi": "familiar",
+        "casual-spices-herbs-anardana": "deep_cut",
+        "casual-spices-herbs-cubeb": "kodi",
+        "casual-spices-herbs-pink-peppercorn": "deep_cut",
+        "casual-spices-herbs-grains-of-paradise": "kodi",
+        "casual-spices-herbs-lovage": "deep_cut",
+        "casual-spices-herbs-sorrel": "rare",
+        "casual-spices-herbs-lemon-balm": "rare",
+        "casual-spices-herbs-chervil": "deep_cut",
+        "casual-spices-herbs-savory": "deep_cut",
+        "casual-spices-herbs-hyssop": "kodi",
+        "casual-spices-herbs-culantro": "deep_cut",
+        "casual-spices-herbs-horseradish": "rare",
+        "casual-spices-herbs-wasabi": "rare"
       }
     },
     "casual-sports": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-sports-cricket": "common",
         "casual-sports-football": "common",
@@ -2761,11 +2933,31 @@
         "casual-sports-karting": "rare",
         "casual-sports-parkour": "rare",
         "casual-sports-windsurfing": "kodi",
-        "casual-sports-powerlifting": "rare"
+        "casual-sports-powerlifting": "rare",
+        "casual-sports-american-football": "familiar",
+        "casual-sports-australian-rules-football": "rare",
+        "casual-sports-beach-volleyball": "familiar",
+        "casual-sports-rugby-sevens": "rare",
+        "casual-sports-artistic-swimming": "rare",
+        "casual-sports-water-skiing": "rare",
+        "casual-sports-floorball": "deep_cut",
+        "casual-sports-korfball": "kodi",
+        "casual-sports-orienteering": "deep_cut",
+        "casual-sports-futsal": "rare",
+        "casual-sports-arm-wrestling": "familiar",
+        "casual-sports-mixed-martial-arts": "familiar",
+        "casual-sports-sambo": "deep_cut",
+        "casual-sports-sumo-wrestling": "rare",
+        "casual-sports-roller-derby": "deep_cut",
+        "casual-sports-bmx-racing": "rare",
+        "casual-sports-trampolining": "rare",
+        "casual-sports-bobsleigh": "deep_cut",
+        "casual-sports-luge": "deep_cut",
+        "casual-sports-skeleton": "kodi"
       }
     },
     "casual-vehicles": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-vehicles-car": "common",
         "casual-vehicles-bus": "common",
@@ -2817,11 +3009,30 @@
         "casual-vehicles-kick-scooter": "rare",
         "casual-vehicles-skateboard": "rare",
         "casual-vehicles-electric-bicycle": "familiar",
-        "casual-vehicles-unicycle": "kodi"
+        "casual-vehicles-unicycle": "kodi",
+        "casual-vehicles-suv": "familiar",
+        "casual-vehicles-sedan": "familiar",
+        "casual-vehicles-hatchback": "familiar",
+        "casual-vehicles-sports-car": "familiar",
+        "casual-vehicles-convertible": "rare",
+        "casual-vehicles-station-wagon": "deep_cut",
+        "casual-vehicles-coupe": "rare",
+        "casual-vehicles-double-decker-bus": "rare",
+        "casual-vehicles-articulated-bus": "deep_cut",
+        "casual-vehicles-trolleybus": "deep_cut",
+        "casual-vehicles-tandem-bicycle": "deep_cut",
+        "casual-vehicles-cargo-bicycle": "deep_cut",
+        "casual-vehicles-recumbent-bicycle": "kodi",
+        "casual-vehicles-folding-bicycle": "rare",
+        "casual-vehicles-electric-unicycle": "deep_cut",
+        "casual-vehicles-flatbed-truck": "rare",
+        "casual-vehicles-refrigerated-truck": "deep_cut",
+        "casual-vehicles-box-truck": "deep_cut",
+        "casual-vehicles-road-train": "kodi"
       }
     },
     "casual-stationery-items": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-stationery-items-pen": "common",
         "casual-stationery-items-pencil": "common",
@@ -2889,11 +3100,25 @@
         "casual-stationery-items-push-pin": "rare",
         "casual-stationery-items-thumbtack": "deep_cut",
         "casual-stationery-items-masking-tape": "kodi",
-        "casual-stationery-items-washi-tape": "kodi"
+        "casual-stationery-items-washi-tape": "kodi",
+        "casual-stationery-items-diary": "familiar",
+        "casual-stationery-items-planner": "rare",
+        "casual-stationery-items-letter-pad": "rare",
+        "casual-stationery-items-rubber-stamp": "rare",
+        "casual-stationery-items-brown-paper": "rare",
+        "casual-stationery-items-sheet-protector": "deep_cut",
+        "casual-stationery-items-document-wallet": "rare",
+        "casual-stationery-items-page-flags": "deep_cut",
+        "casual-stationery-items-pencil-grip": "rare",
+        "casual-stationery-items-pencil-extender": "deep_cut",
+        "casual-stationery-items-desk-organizer": "rare",
+        "casual-stationery-items-letter-opener": "deep_cut",
+        "casual-stationery-items-paperweight": "rare",
+        "casual-stationery-items-chalk-holder": "deep_cut"
       }
     },
     "casual-asia": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-asia-india": "common",
         "casual-asia-china": "common",
@@ -2948,7 +3173,7 @@
       }
     },
     "casual-europe": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "casual-europe-united-kingdom": "common",
         "casual-europe-france": "common",
@@ -3005,7 +3230,7 @@
       }
     },
     "casual-indian-festivals": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-indian-festivals-diwali": "common",
         "casual-indian-festivals-holi": "common",
@@ -3072,11 +3297,22 @@
         "casual-indian-festivals-tulsi-vivah": "rare",
         "casual-indian-festivals-guru-ravidas-jayanti": "rare",
         "casual-indian-festivals-zoroastrian-navroz": "rare",
-        "casual-indian-festivals-cheti-chand": "deep_cut"
+        "casual-indian-festivals-cheti-chand": "deep_cut",
+        "casual-indian-festivals-kumbh-mela": "familiar",
+        "casual-indian-festivals-panguni-uthiram": "rare",
+        "casual-indian-festivals-vishwakarma-puja": "rare",
+        "casual-indian-festivals-masi-magam": "deep_cut",
+        "casual-indian-festivals-ratha-saptami": "deep_cut",
+        "casual-indian-festivals-hemis-festival": "deep_cut",
+        "casual-indian-festivals-mim-kut": "kodi",
+        "casual-indian-festivals-yaoshang": "deep_cut",
+        "casual-indian-festivals-sangai-festival": "deep_cut",
+        "casual-indian-festivals-ahoi-ashtami": "deep_cut",
+        "casual-indian-festivals-dev-deepawali": "deep_cut"
       }
     },
     "casual-flowers": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-flowers-rose": "common",
         "casual-flowers-jasmine": "common",
@@ -3150,11 +3386,24 @@
         "casual-flowers-freesia": "kodi",
         "casual-flowers-geranium": "rare",
         "casual-flowers-verbena": "rare",
-        "casual-flowers-queen-of-the-night": "rare"
+        "casual-flowers-queen-of-the-night": "rare",
+        "casual-flowers-hellebore": "kodi",
+        "casual-flowers-allium": "deep_cut",
+        "casual-flowers-clematis": "deep_cut",
+        "casual-flowers-lupin": "deep_cut",
+        "casual-flowers-delphinium": "kodi",
+        "casual-flowers-cyclamen": "deep_cut",
+        "casual-flowers-primrose": "rare",
+        "casual-flowers-sweet-william": "deep_cut",
+        "casual-flowers-lisianthus": "kodi",
+        "casual-flowers-amaryllis": "rare",
+        "casual-flowers-goldenrod": "deep_cut",
+        "casual-flowers-heliconia": "deep_cut",
+        "casual-flowers-ageratum": "kodi"
       }
     },
     "casual-pets": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-pets-dog": "common",
         "casual-pets-cat": "common",
@@ -3207,7 +3456,22 @@
         "casual-pets-stick-insect": "deep_cut",
         "casual-pets-ant": "rare",
         "casual-pets-snail": "rare",
-        "casual-pets-quail": "kodi"
+        "casual-pets-quail": "kodi",
+        "casual-pets-conure": "rare",
+        "casual-pets-parrotlet": "deep_cut",
+        "casual-pets-dove": "rare",
+        "casual-pets-degu": "kodi",
+        "casual-pets-chameleon": "rare",
+        "casual-pets-crested-gecko": "deep_cut",
+        "casual-pets-blue-tongued-skink": "kodi",
+        "casual-pets-discus-fish": "deep_cut",
+        "casual-pets-swordtail-fish": "deep_cut",
+        "casual-pets-platy-fish": "deep_cut",
+        "casual-pets-neon-tetra": "rare",
+        "casual-pets-zebra-danio": "deep_cut",
+        "casual-pets-corydoras": "kodi",
+        "casual-pets-pleco": "deep_cut",
+        "casual-pets-aquarium-shrimp": "rare"
       }
     }
   }

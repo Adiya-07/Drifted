@@ -2,9 +2,9 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.7.3 — Living ocean and luminous rarity reveals
+## Current milestone: Phase 3.7.4 — Everyday answer-bank expansion
 
-The catalog contains 55 date-versioned questions, 2,933 canonical answers and 2,225 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 55 date-versioned questions, 3,197 canonical answers and 2,625 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -57,7 +57,7 @@ so 75 points means 750 m and a perfect seven-prompt round is 7,000 m.
 Measured tiers use real frozen answer-frequency data. Before 100 accepted
 observations, the game uses explicitly labelled recognition estimates from
 `engine/rarity_estimates.json` (source-informed editorial game balancing, not
-surveyed popularity). All 2,933 current canonical answers have provisional estimates. The 21 ordinary
+surveyed popularity). All 3,197 current canonical answers have provisional estimates. The 21 ordinary
 question pools now support all five tiers, including Rare and Trench, with explicitly
 labelled estimates. Older specialist estimates are retained. See [balance research and playtest protocol](docs/phase-3.7-playtest.md).
 Uncovered/new-version answers earn 10 starter points. Newly published daily

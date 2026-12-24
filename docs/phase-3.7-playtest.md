@@ -163,3 +163,35 @@ support its eligibility. The provisional Trench tier is an editorial recall
 estimate, not a surveyed frequency. The road-vehicle question is now version 3
 with 51 canonical answers. Previously frozen dives retain their version 2
 catalog; new publications and eligible practice use the corrected catalog.
+
+## Phase 3.7.4: broad everyday answer-bank audit
+
+All 21 ordinary prompts were audited. Added 264 canonical answers across
+18 open-ended prompts, and a net 400 answer aliases across all 21 (401 additions,
+one removed alias). The three finite geography prompts gained alternative
+names only: no extra countries/states were invented. The catalog now has
+3,197 canonical answers and 2,625 aliases, including generated film-title
+variants. Vehicle types increased from 51 to 70, Indian snacks from 83 to
+100, kitchen items from 69 to 85, and sports from 81 to 101.
+
+The expansion is editorial, based on a gap review of the existing lists and
+category references. New reference IDs in the manifest include Film Birmingham,
+Screenwest, the Royal Horticultural Society, University of Florida IFAS,
+Tamil Nadu Agricultural University, Kerala Tourism, Incredible India, Purdue
+Extension, the Spices Board, IGNOU, and specialist vehicle and cycling guides.
+Individual sources are attached for several regional / uncommon additions.
+Category references are not evidence of how often a player will recall a
+particular answer. The source review is not an exhaustive ground-truth check
+of every answer or a complete multilingual dictionary.
+
+Two formerly conflated sweets (Khaja and Kakinada kaja) now resolve to
+separate canonical IDs. All previously existing canonical IDs and estimated
+tiers are preserved. Each revised prompt increments its question version;
+prior daily snapshots remain immutable. Rare and Trench classifications are
+still provisional recall estimates, not Kaggle-derived probabilities.
+A future licensed dataset of real free-text answers per exact prompt (with
+anonymous respondent or aggregate counts) could inform calibration. Random
+catalogs or market/production statistics cannot establish player recall.
+
+Additional regressions exercise all 21 prompt types and an API dive with
+seven newly accepted answers, including aliases and multiple rarity levels.

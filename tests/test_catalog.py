@@ -35,16 +35,16 @@ class CatalogTests(unittest.TestCase):
                     "culture-harvest-festivals":6,"religion-vishnu-avatars":11,
                     "religion-tamil-temples":20,"lifestyle-chennai-malls":23,
                     "lifestyle-south-indian-restaurants":35,
-                    "casual-asia":50,"casual-clothing":76,"casual-drinks":75,"casual-europe":52,
-                    "casual-film-crew":59,"casual-film-genres":44,"casual-flowers":73,
-                    "casual-footwear-types":48,"casual-fruits":70,"casual-indian-festivals":66,
-                    "casual-indian-snacks":83,"casual-indian-sweets":72,"casual-instruments":74,
-                    "casual-kitchen":69,"casual-pets":52,"casual-spices-herbs":56,
-                    "casual-sports":81,"casual-stationery-items":67,"casual-vegetables":63,
-                    "casual-vehicles":51}
+                    "casual-asia":50,"casual-clothing":91,"casual-drinks":90,"casual-europe":52,
+                    "casual-film-crew":72,"casual-film-genres":57,"casual-flowers":86,
+                    "casual-footwear-types":61,"casual-fruits":82,"casual-indian-festivals":77,
+                    "casual-indian-snacks":100,"casual-indian-sweets":85,"casual-instruments":91,
+                    "casual-kitchen":85,"casual-pets":67,"casual-spices-herbs":69,
+                    "casual-sports":101,"casual-stationery-items":81,"casual-vegetables":78,
+                    "casual-vehicles":70}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 2933)
+        self.assertEqual(audit(self.catalog)["total_answers"], 3197)
 
     def test_every_canonical_name(self):
         for question in self.catalog["questions"]:
@@ -160,6 +160,39 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(typo["status"], "confirm")
         self.assertIn("casual-vehicles-unicycle", [a["id"] for a in typo["candidates"]])
         self.assertNotEqual(self.strict.validate("casual-kitchen", "unicycle")["status"], "accepted")
+
+    def test_everyday_expansion_representative_answers_and_aliases(self):
+        cases=[
+          ("casual-asia","Viet Nam","Vietnam"),
+          ("casual-europe","Swiss Confederation","Switzerland"),
+          ("geo-indian-states","Tamizh Nadu","Tamil Nadu"),
+          ("casual-clothing","Polo tshirt","Polo shirt"),
+          ("casual-drinks","Cortado","Cortado"),
+          ("casual-film-crew","1st AC","Focus puller"),
+          ("casual-film-genres","Spoof film","Parody film"),
+          ("casual-flowers","Christmas rose","Hellebore"),
+          ("casual-footwear-types","Monk straps","Monk strap shoes"),
+          ("casual-fruits","Eggfruit","Canistel"),
+          ("casual-indian-festivals","Panguni Uththiram","Panguni Uthiram"),
+          ("casual-indian-snacks","Kati roll","Kathi roll"),
+          ("casual-indian-sweets","Bihari khaja","Khaja"),
+          ("casual-instruments","Damru","Damaru"),
+          ("casual-kitchen","Basting brush","Pastry brush"),
+          ("casual-pets","Cory catfish","Corydoras"),
+          ("casual-spices-herbs","Melegueta pepper","Grains of paradise"),
+          ("casual-sports","Synchronized swimming","Artistic swimming"),
+          ("casual-stationery-items","Sheet protector","Sheet protector"),
+          ("casual-vegetables","Murungai keerai","Moringa leaves"),
+          ("casual-vehicles","Recumbent bike","Recumbent bicycle"),
+        ]
+        for qid,raw,name in cases:
+            with self.subTest(qid=qid,raw=raw):
+                result=self.strict.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],name)
+        self.assertEqual(self.strict.validate("casual-indian-sweets","Khaja")["answer"]["name"],"Khaja")
+        self.assertEqual(self.strict.validate("casual-indian-sweets","Kakinada kaja")["answer"]["name"],"Kakinada kaja")
+        self.assertNotEqual(self.strict.validate("casual-fruits","Cortado")["status"],"accepted")
 
     def test_phase37_reviewed_aliases_accept_without_confirming(self):
         for qid, raw, canonical in [
