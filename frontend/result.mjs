@@ -2,11 +2,11 @@
 export const MAX_DEPTH=6000;
 export const ZONES=[{at:0,name:"Sunlight"},{at:109,name:"Twilight"},{at:547,name:"Midnight"},{at:2187,name:"Abyssal"},{at:3281,name:"Hadal"}];
 export const TIERS=Object.freeze({
-  common:{name:"Obvious",color:"var(--t1)",bar:"▁",points:10},
-  familiar:{name:"Familiar",color:"var(--t2)",bar:"▂",points:25},
-  rare:{name:"Uncommon",color:"var(--t3)",bar:"▄",points:50},
-  deep_cut:{name:"Rare",color:"var(--t4)",bar:"▆",points:75},
-  kodi:{name:"Trench",color:"var(--t5)",bar:"█",points:100}
+  common:{name:"Obvious",color:"var(--t1)",rgb:[170,190,205],bar:"▁",points:10},
+  familiar:{name:"Familiar",color:"var(--t2)",rgb:[87,226,163],bar:"▂",points:25},
+  rare:{name:"Uncommon",color:"var(--t3)",rgb:[94,171,255],bar:"▄",points:50},
+  deep_cut:{name:"Rare",color:"var(--t4)",rgb:[194,145,255],bar:"▆",points:75},
+  kodi:{name:"Trench",color:"var(--t5)",rgb:[255,207,114],bar:"█",points:100}
 });
 export const fmt=n=>Math.round(n).toLocaleString("en-US");
 export function zoneOf(depth){return ZONES.reduce((zone,next)=>depth>=next.at?next:zone,ZONES[0])}
@@ -17,9 +17,9 @@ export function remainingMilliseconds(deadline,serverTime,receivedAt,currentTime
   return Number.isFinite(delta)?Math.max(0,delta-Math.max(0,currentTime-receivedAt)):0;
 }
 export function receiptView(receipt){
-  if(receipt.outcome!=="accepted")return {name:"Drifted",color:"var(--bone)",bar:"·",points:0,answer:receipt.outcome==="timed_out"?"Time ran out.":"Skipped.",frequency:"",ranked:false};
+  if(receipt.outcome!=="accepted")return {name:"Drifted",color:"var(--muted)",rgb:[127,149,168],bar:"·",points:0,answer:receipt.outcome==="timed_out"?"Time ran out.":"Skipped.",frequency:"",ranked:false};
   const rarity=receipt.rarity??{};
-  if(rarity.points===null||rarity.points===undefined)return {name:"Correct",color:"var(--foam)",bar:"○",points:0,answer:receipt.answer?.name??"Correct answer",frequency:"Unranked · no rarity points",ranked:false};
+  if(rarity.points===null||rarity.points===undefined)return {name:"Correct",color:"var(--foam)",rgb:[111,221,218],bar:"○",points:0,answer:receipt.answer?.name??"Correct answer",frequency:"Unranked · no rarity points",ranked:false};
   const tier=Object.hasOwn(TIERS,rarity.tier_id)?TIERS[rarity.tier_id]:null;
   if(!tier||rarity.points!==tier.points*10)throw new TypeError("Invalid rarity receipt");
   return {...tier,ranked:true,answer:receipt.answer?.name??"Correct answer",frequency:Number.isInteger(rarity.count)&&Number.isInteger(rarity.sample_size)?rarity.count+" of "+rarity.sample_size+" previous answers":""};
@@ -50,4 +50,29 @@ export function profileMarkup(card){
   for(let i=0;i<card.results.length;i++){const p=path[i+1],r=receiptView(card.results[i]);svg+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="5" style="fill:'+r.color+';stroke:#02070f;stroke-width:2"/>'}
   for(let i=0;i<=s.count;i++)svg+='<text class="zt" x="'+X(i)+'" y="'+(H-8)+'" text-anchor="middle">'+i+'</text>';
   return svg+'</svg>';
+}
+
+
+// Track slots are derived only from server receipts (or explicit practice outcomes).
+export function promptProgress(count,results,current=null){
+  if(!Number.isInteger(count)||count<1||count>10)throw new TypeError("Invalid prompt count");
+  const byPosition=new Map(results.map(r=>[r.position,r]));
+  return Array.from({length:count},(_,i)=>{
+    const position=i+1,r=byPosition.get(position);
+    if(r){
+      const v=receiptView(r),symbol=r.outcome==="timed_out"?"×":r.outcome==="passed"?"–":v.ranked?v.bar:"○";
+      return {position,state:r.outcome==="accepted"?(v.ranked?"ranked":"correct"):r.outcome,color:v.color,symbol,label:"Prompt "+position+": "+(r.outcome==="accepted"?v.name:r.outcome==="timed_out"?"Time ran out":"Skipped")};
+    }
+    return {position,state:position===current?"current":"pending",color:"var(--foam)",symbol:String(position),label:"Prompt "+position+(position===current?": current":": upcoming")};
+  });
+}
+
+// The overview spaces named zones evenly; depth is interpolated within each labelled interval.
+export function mapPosition(depth){
+  const marks=[...ZONES.map(z=>z.at),MAX_DEPTH];
+  depth=Math.max(0,Math.min(MAX_DEPTH,Number.isFinite(depth)?depth:0));
+  for(let i=1;i<marks.length;i++){
+    if(depth<=marks[i])return ((i-1)+(depth-marks[i-1])/(marks[i]-marks[i-1]))/(marks.length-1)*100;
+  }
+  return 100;
 }

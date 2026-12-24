@@ -1,6 +1,6 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {summary,fathoms,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS} from "../frontend/result.mjs";
+import {summary,fathoms,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS,promptProgress,mapPosition} from "../frontend/result.mjs";
 
 const accepted=(tier,points,position=1)=>({position,outcome:"accepted",answer:{name:"SECRET"},rarity:{tier_id:tier,points,count:1,sample_size:500}});
 const makeCard=overrides=>({date:"2026-12-24",total_points:3850,ranked_questions:7,question_count:7,accepted:5,results:[],...overrides});
@@ -38,4 +38,18 @@ test("server countdown follows monotonic time",()=>{
   assert.equal(remainingMilliseconds(deadline,server,1000,26000),0);
   assert.equal(remainingMilliseconds(null,server,1000,2000),null);
   assert.equal(remainingMilliseconds(deadline,server,1000,500),25000);
+});
+
+
+test("progress slots distinguish rarity, incorrect outcomes, unranked and pending",()=>{
+  const slots=promptProgress(6,[accepted("deep_cut",750),{position:2,outcome:"passed"},{position:3,outcome:"timed_out"},accepted("unranked",null,4)],5);
+  assert.deepEqual(slots.map(s=>s.state),["ranked","passed","timed_out","correct","current","pending"]);
+  assert.equal(slots[0].color,"var(--t4)");assert.match(slots[0].label,/Rare/);
+  assert.equal(slots[1].symbol,"–");assert.equal(slots[2].symbol,"×");
+});
+test("overview marker is piecewise accurate at every named depth",()=>{
+  assert.equal(mapPosition(0),0);assert.equal(mapPosition(109),20);assert.equal(mapPosition(547),40);
+  assert.equal(mapPosition(2187),60);assert.equal(mapPosition(3281),80);assert.equal(mapPosition(6000),100);
+  assert.equal(mapPosition(9000),100);assert.equal(mapPosition(-4),0);
+  assert.ok(mapPosition(1500)>40&&mapPosition(1500)<60);
 });

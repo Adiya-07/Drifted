@@ -1,10 +1,18 @@
-import {fmt,zoneOf,TIERS,MAX_DEPTH,fathoms,summary,receiptView,shareText,profileMarkup,remainingMilliseconds} from "./result.mjs";
+import {fmt,zoneOf,TIERS,MAX_DEPTH,fathoms,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,mapPosition,ZONES} from "./result.mjs";
 import {createOcean} from "./ocean.mjs";
 
 const $=id=>document.getElementById(id);
 const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
-const S={token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null};
-const ocean=createOcean((depth,zone)=>{$("depth").textContent=depth;$("zone").textContent=zone});
+const S={token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null};
+function paintDepth(text,zone,depth){
+  $("depth").textContent=text;$("zone").textContent=zone;
+  $("map-percent").textContent=Math.round(depth/MAX_DEPTH*100)+"%";
+  const fraction=mapPosition(depth)+"%";
+  $("map-marker").style.top=fraction;$("map-fill").style.height=fraction;
+  const active=zoneOf(depth).name.toLowerCase();
+  for(const z of ZONES){$("zone-"+z.name.toLowerCase()).classList.toggle("active",z.name.toLowerCase()===active)}
+}
+const ocean=createOcean(paintDepth);
 const category=q=>({geography:"Geography",cinema:"Cinema"}[q?.category]||"Trivia");
 const words=["zero","one","two","three","four","five","six","seven","eight","nine","ten"];
 const dateText=date=>new Intl.DateTimeFormat("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(date+"T00:00:00Z"));
@@ -19,7 +27,7 @@ async function api(path,{method="GET",body,auth=true}={}){
   return data;
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
-function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}for(const id of ["intro","play","end"])$("s-"+id).hidden=id!==screen}
+function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}for(const id of ["intro","play","end"])$("s-"+id).hidden=id!==screen;$("dive-map").hidden=screen==="end"}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){$("hint").textContent=text;$("hint").classList.toggle("err",err)}
 function clearAnswer(clear=true){S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();hint();if(clear)$("ans").value=""}
@@ -50,7 +58,7 @@ function updateDay(daily){
   if(daily.date)$("eyebrow").textContent="Nº "+diveNumber(daily.date)+" · "+dateText(daily.date);
 }
 function renderIntro(){
-  S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;show("intro");ocean.reset();clearAnswer();
+  S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;show("intro");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
   const n=S.daily?.question_count??7,count=words[n]??String(n);
   const timer=S.daily?.timer_mode==="round"?Math.round(S.daily.duration_seconds/60)+" minutes for the dive.":S.daily?.timer_mode==="untimed"?"Untimed.":"Twenty-five seconds each.";
   $("rules").textContent=count[0].toUpperCase()+count.slice(1)+" prompts a day, the same for everyone. "+timer;
@@ -62,18 +70,46 @@ function renderIntro(){
   $("cta-note").textContent=done?"Today's dive is logged. A new one opens at midnight IST.":S.daily?"About "+Math.ceil(n*25/60)+" minutes. No sign-up.":"Loading today’s dive…";
   controls();
 }
+function renderTrack(target,count,results,current=null){
+  const slots=promptProgress(count,results,current);
+  target.replaceChildren();
+  for(const slot of slots){
+    const item=node("li",slot.state,slot.symbol);
+    item.style.setProperty("--slot",slot.color);
+    item.setAttribute("aria-label",slot.label);item.title=slot.label;
+    if(slot.state==="current")item.setAttribute("aria-current","step");
+    target.append(item);
+  }
+}
+function receiptKey(r){
+  return [S.mode,S.mode==="practice"?"practice":S.card?.challenge_id,r.position,r.outcome,r.rarity?.tier_id].join(":");
+}
+function reactToReceipt(r,view){
+  const key=receiptKey(r);
+  if(key===S.lastReceiptKey)return false;
+  S.lastReceiptKey=key;
+  if(view.ranked)ocean.react(view.rgb);
+  return true;
+}
 function renderReceipt(r,n){
   const el=$("reveal");el.hidden=!r;if(!r)return;
-  const view=receiptView(r);
+  const view=receiptView(r),fresh=reactToReceipt(r,view);
+  el.style.setProperty("--answer-ink",view.color);
   $("stamp").textContent=view.name;$("stamp").style.color=view.color;
   $("rans").textContent=view.answer;
   $("rpts").textContent=view.ranked?"+"+view.points+" points · +"+fmt(fathoms(view.points,n))+" fathoms":r.outcome==="accepted"?"Correct · no rarity points":"+0 points · you hold your depth";
   $("rdeep").textContent=view.frequency;
+  if(fresh){el.classList.toggle("fresh",false);void el.offsetWidth;el.classList.toggle("fresh",true)}
 }
 function question(q,n,ranked,receipt){
   show("play");$("pcount").textContent="Prompt "+q.position+" of "+n;$("ptag").textContent=category(q);
   $("pprac").hidden=ranked;$("pprac").textContent=S.mode==="practice"?"Practice · not counted":"Unranked";
-  $("q").textContent=q.prompt;$("q").classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";
+  const qel=$("q"),key=[S.mode,S.card?.challenge_id,q.position,q.question_id].join(":");
+  qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";
+  if(key!==S.lastPromptKey){S.lastPromptKey=key;qel.classList.toggle("fresh",false);void qel.offsetWidth;qel.classList.toggle("fresh",true)}
+  const results=S.mode==="practice"?S.practice.results:S.card.results;
+  const trackKey=key+":"+results.map(r=>r.outcome+":"+r.rarity?.tier_id).join(",");
+  if(trackKey!==S.trackKey){S.trackKey=trackKey;renderTrack($("prompt-track"),n,results,q.position)}
   renderReceipt(receipt,n);updateClock();controls();
 }
 function applyCard(card,serverTime,{clear=false}={}){
@@ -102,7 +138,7 @@ async function refresh(){
 async function startDaily(){
   await run(async()=>{
     S.mode="daily";await guest();const card=await api("/daily/start",{method:"POST",body:{locale:"en"}});
-    ocean.reset();applyCard(card,card.server_time,{clear:true});
+    ocean.reset();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;applyCard(card,card.server_time,{clear:true});
   },()=>refresh());
 }
 function unresolved(match,raw,body){
@@ -157,7 +193,7 @@ async function startPractice(){
   await run(async()=>{
     await guest();const data=await api("/practice/prompts");
     if(!data.questions.length){notice("No spare practice prompts are available today.");return}
-    S.mode="practice";S.practice={questions:data.questions,results:[],deadline:performance.now()+25000};S.expiry=false;ocean.reset();practiceQuestion();
+    S.mode="practice";S.practice={questions:data.questions,results:[],deadline:performance.now()+25000};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.reset();practiceQuestion();
   },()=>startPractice());
 }
 function practiceQuestion(){
@@ -193,6 +229,8 @@ async function practiceSubmit(skip,raw){
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
 function renderEnd(card,{practice=false}={}){
   const s=summary(card);show("end");ocean.setDepth(s.depth);
+  const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
+  renderTrack($("result-track"),s.count,card.results);
   $("e-kick").textContent=practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
   $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
   $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct. "+(practice?"Practice does not award rarity points.":"Rarity is waiting for more player responses."):fmt(s.depth)+" fathoms from "+s.points+" of "+s.maximum+" points, "+Math.round(s.depth/MAX_DEPTH*100)+"% of the way to the Challenger Deep. "+s.accepted+"/"+s.count+" correct."+(s.ranked<s.count?" "+s.ranked+"/"+s.count+" prompts ranked.":"");

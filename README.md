@@ -2,7 +2,7 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.3 — Drifted
+## Current milestone: Phase 3.4 — Color and depth polish
 
 The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
@@ -45,7 +45,8 @@ Seven prompts are standard for new daily challenges. Each has an independent,
 server-enforced 25-second timer. Correct answers, skips and automatic timeouts
 advance immediately. The previous answer's coloured stamp appears below the
 new prompt, so the reveal never consumes a separate timer window. The ocean
-descends in real time by the scored depth; the completion screen shows the
+descends in real time by the scored depth with an original jellyfish scene,
+a coloured prompt track and a zone overview. The completion screen shows the
 actual descent profile, resolved prompt/answer log and spoiler-free share text.
 
 A maximum 700 points reaches 6,000 fathoms. Custom or historically frozen
@@ -62,7 +63,7 @@ daily game. The previous illustrative chart and retired tea artwork are
 available in Git history, not used by the live game.
 
 Browser-controller and presentation tests:
-`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs`.
+`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs`.
 
 ## Quick start
 

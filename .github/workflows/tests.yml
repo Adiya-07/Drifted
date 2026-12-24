@@ -44,4 +44,4 @@ jobs:
           node --check frontend/app.mjs
           node --check frontend/ocean.mjs
           node --check frontend/result.mjs
-          node --test tests/test_frontend.mjs tests/test_browser_flow.mjs
+          node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs
