@@ -1,38 +1,41 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {teaOutcome,remainingMilliseconds} from "../frontend/result.mjs";
+import {summary,fathoms,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS} from "../frontend/result.mjs";
 
-test("score conversion and exact sugar thresholds",()=>{
-  for(const [raw,score,stage,sugar] of [
-    [0,0,"low",0],[5999,599.9,"low",0],[6000,600,"partial",25],
-    [6999,699.9,"partial",25],[7000,700,"half",50],
-    [7999,799.9,"half",50],[8000,800,"full",100],[9000,900,"full",100]
-  ]){
-    const outcome=teaOutcome(raw);
-    assert.deepEqual([outcome.score,outcome.stage,outcome.sugar],[score,stage,sugar]);
-  }
+const accepted=(tier,points,position=1)=>({position,outcome:"accepted",answer:{name:"SECRET"},rarity:{tier_id:tier,points,count:1,sample_size:500}});
+const makeCard=overrides=>({date:"2026-12-24",total_points:3850,ranked_questions:7,question_count:7,accepted:5,results:[],...overrides});
+test("exact words from Drifted design and scaled server points",()=>{
+  assert.deepEqual(Object.values(TIERS).map(t=>t.name),["Obvious","Familiar","Uncommon","Rare","Trench"]);
+  const s=summary(makeCard());assert.equal(s.points,385);assert.equal(s.maximum,700);assert.equal(s.depth,3300);
+  assert.equal(fathoms(100,7),6000/7);
+  assert.equal(summary(makeCard({total_points:7000})).depth,6000);
+  assert.equal(zoneOf(3300).name,"Hadal");
 });
-test("practice never claims a scored result",()=>{
-  const outcome=teaOutcome(null);
-  assert.equal(outcome.stage,"practice");assert.equal(outcome.score,null);
-  assert.equal(outcome.sugar,0);
+test("partially ranked and unranked rounds never invent depth",()=>{
+  const mixed=summary(makeCard({total_points:1500,ranked_questions:2}));
+  assert.equal(mixed.available,200);assert.equal(mixed.depth,fathoms(150,7));
+  const unranked=summary(makeCard({total_points:null,ranked_questions:0}));
+  assert.equal(unranked.unranked,true);assert.equal(unranked.depth,0);assert.equal(unranked.points,null);
+  assert.throws(()=>summary(makeCard({total_points:3000,ranked_questions:2})),TypeError);
 });
-test("depth increases continuously, with a hard stop at 800",()=>{
-  let previous=-Infinity;
-  for(let raw=0;raw<=9000;raw+=10){
-    const depth=teaOutcome(raw).depth;
-    assert.ok(depth>=previous&&depth<=0);previous=depth;
-  }
-  assert.equal(teaOutcome(8000).depth,teaOutcome(9000).depth);
+test("receipt presentation only uses real tier points, distinguishes skips and timeouts",()=>{
+  const r=receiptView(accepted("deep_cut",750));assert.equal(r.name,"Rare");assert.equal(r.points,75);assert.equal(r.frequency,"1 of 500 previous answers");
+  assert.equal(receiptView({outcome:"timed_out"}).answer,"Time ran out.");
+  assert.equal(receiptView({outcome:"passed"}).answer,"Skipped.");
+  assert.equal(receiptView(accepted("unranked",null)).name,"Correct");
+  assert.throws(()=>receiptView(accepted("common",1000)),TypeError);
+  assert.throws(()=>receiptView(accepted("__proto__",10)),TypeError);
 });
-test("invalid scores do not produce a visual result",()=>{
-  for(const score of [-1,NaN,Infinity,"8000"])assert.throws(()=>teaOutcome(score),TypeError);
+test("share and graph only use real receipts and never reveal answer text",()=>{
+  const card=makeCard({results:[accepted("deep_cut",750),{position:2,outcome:"passed"}],total_points:750});
+  const text=shareText(card);assert.match(text,/Drifted/);assert.match(text,/75\/700 points/);assert.ok(!text.includes("SECRET"));
+  const graph=profileMarkup(card);assert.match(graph,/Depth in fathoms/);assert.ok(!graph.includes("SECRET"));assert.equal((graph.match(/<circle/g)||[]).length,2);
+  assert.match(shareText(makeCard({ranked_questions:0,total_points:null}),{practice:true}),/practice dive/);
 });
-test("clock follows server deadline and monotonic elapsed time",()=>{
-  const deadline="2026-12-19T12:05:00Z",server="2026-12-19T12:00:00Z";
-  assert.equal(remainingMilliseconds(deadline,server,1000,2000),299000);
-  assert.equal(remainingMilliseconds(deadline,server,1000,500000),0);
+test("server countdown follows monotonic time",()=>{
+  const deadline="2026-12-24T12:00:25Z",server="2026-12-24T12:00:00Z";
+  assert.equal(remainingMilliseconds(deadline,server,1000,2000),24000);
+  assert.equal(remainingMilliseconds(deadline,server,1000,26000),0);
   assert.equal(remainingMilliseconds(null,server,1000,2000),null);
-  assert.equal(remainingMilliseconds(deadline,server,1000,500),300000);
-  assert.equal(remainingMilliseconds(deadline,"invalid",1000,2000),0);
+  assert.equal(remainingMilliseconds(deadline,server,1000,500),25000);
 });

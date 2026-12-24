@@ -3,50 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sounding</title>
-<meta name="claude:search" content="Sounding is a daily trivia game played in the browser. Each day has seven 'name a...' prompts with 25 seconds each, and the rarer your correct answer the deeper you sink through an animated ocean column, measured in fathoms down to the Challenger Deep. Dark deep-sea look with a depth ruler, drifting particles and bioluminescence. Similar in spirit to rare-answer daily word games.">
+<title>Drifted — The rarer the answer, the deeper you sink.</title>
+<meta name="description" content="Drifted is a daily South Indian rarity trivia game. Seven prompts, 25 seconds each. The rarer the answer, the deeper you sink.">
+<meta name="theme-color" content="#02070f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
-<style>
-/* Layout idea: a fixed ocean column behind everything, a depth ruler on the left edge, content hangs off the ruler like notes on a sounding line. Single dark world by choice. */
-:root{--abyss:#02070f;--ink:#07121d;--bone:#e9f0e8;--flare:#ff6a3d;--foam:#7fd3cf;
---t1:#9fc2bf;--t2:#7fd3cf;--t3:#6cb8ea;--t4:#f4be63;--t5:#ff7a50;
---display:'Anybody','Arial Narrow',Impact,sans-serif;--serif:'Newsreader',Georgia,serif;--mono:'DM Mono',ui-monospace,Menlo,monospace;color-scheme:dark}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--abyss);color:var(--bone);font-family:var(--serif);font-size:18px;line-height:1.45}
-:focus-visible{outline:2px solid var(--flare);outline-offset:3px}
-[hidden]{display:none!important}
-button{font:inherit;color:inherit}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+
+<link rel="stylesheet" href="frontend/style.css">
+<script type="module" src="frontend/app.mjs"></script>
 </head>
 <body>
 <canvas id="sea" aria-hidden="true"></canvas>
 
 <div class="stage" id="stage">
+<noscript><p>Drifted needs JavaScript to run the dive.</p></noscript>
 
-<style>
-#sea{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
-.stage{position:relative;z-index:1;min-height:100dvh;display:flex;flex-direction:column;padding:22px clamp(16px,3vw,44px) 48px clamp(52px,8vw,116px);text-shadow:0 1px 14px rgba(0,18,28,.5)}
-.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-.brand{font:500 12px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;margin:6px 0 0}
-.brand b{font-weight:500;color:var(--flare)}
-.hud{text-align:right;min-width:0}
-.hud .lab{font:400 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;opacity:.8}
-.hud .num{font-family:var(--display);font-variation-settings:'wdth' 150,'wght' 800;font-size:clamp(2.6rem,9vw,7.2rem);line-height:.9;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:6px 0 4px}
-.hud .unit{font:400 12px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase}
-.hud .unit i{font-style:normal;color:var(--flare)}
-.btn{display:inline-block;border:0;background:var(--flare);color:#1a0a05;font:500 14px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:18px 28px;cursor:pointer;text-shadow:none;transition:transform .15s,background .15s}
-.btn:hover{background:#ff8460;transform:translateY(2px)}
-.btn.ghost{background:transparent;color:var(--bone);border:1px solid rgba(233,240,232,.5)}
-.btn.ghost:hover{background:rgba(233,240,232,.1)}
-.panel{background:rgba(2,10,20,.62);border:1px solid rgba(233,240,232,.16);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);text-shadow:none}
-.mono{font-family:var(--mono)}
-</style>
+
 
 <header class="top">
-  <p class="brand">Sounding <b>/</b> <span id="eyebrow">Nº 24</span></p>
+  <p class="brand"><button type="button" id="home" class="brand-home" disabled>Drifted</button> <b>/</b> <span id="eyebrow">Daily dive</span></p>
   <div class="hud" aria-live="off">
     <div class="lab">Depth</div>
     <div class="num" id="depth">0</div>
@@ -55,615 +31,75 @@ button{font:inherit;color:inherit}
 </header>
 
 <section id="s-intro" class="intro">
-<style>
-.intro{flex:1;display:flex;flex-direction:column;justify-content:center;gap:34px;padding-top:2vh;max-width:1100px}
-.intro h1{font-family:var(--display);font-variation-settings:'wdth' 140,'wght' 760;font-size:clamp(2.5rem,8.4vw,7rem);line-height:.92;letter-spacing:-.025em;margin:0;padding-bottom:.85em;text-wrap:balance}
-.intro h1 .ln{display:block}
-.intro h1 .sink span{display:inline-block;transform:translateY(calc(var(--i) * .05em))}
-.intro h1 .sink .sp{width:.26em}
-.intro .lede{font-size:clamp(1.15rem,2.2vw,1.5rem);max-width:34ch;margin:0;font-weight:400}
-.intro .lede em{font-style:italic}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
-.cta small{font:400 12px/1.4 var(--mono);letter-spacing:.08em;opacity:.85}
-.ladder{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:760px}
-.ladder li{padding:12px 12px 14px;border-left:1px solid rgba(233,240,232,.2);font:400 12px/1.35 var(--mono);letter-spacing:.04em}
-.ladder li:first-child{border-left-color:transparent;padding-left:0}
-.ladder b{display:block;font:500 13px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
-.ladder span{display:block;opacity:.85}
-.ladder .pts{font-family:var(--display);font-variation-settings:'wdth' 130,'wght' 800;font-size:1.7rem;letter-spacing:0;opacity:1;margin-top:2px}
-.fine{font:400 12px/1.5 var(--mono);max-width:62ch;opacity:.8;margin:0}
-@media (max-width:640px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.ladder li:nth-child(odd){border-left-color:transparent;padding-left:0}}
-</style>
+
   <h1 aria-label="The rarer the answer, the deeper you sink.">
     <span class="ln" aria-hidden="true">the rarer</span>
     <span class="ln" aria-hidden="true">the answer,</span>
     <span class="sink" aria-hidden="true" id="sink"><span class="ln">the deeper</span><span class="ln">you sink.</span></span>
   </h1>
-  <p class="lede">Seven prompts a day, the same for everyone. Twenty-five seconds each. Name something that fits, and <em>the less obvious the better</em>.</p>
+  <p class="lede"><span id="rules">Seven prompts a day, the same for everyone. Twenty-five seconds each.</span> Name something that fits, and <em>the less obvious the better</em>.</p>
   <div class="cta">
-    <button class="btn" id="go" type="button">Cast off</button>
-    <button class="btn ghost" id="practice" type="button" hidden>Practice dive</button>
-    <small id="cta-note">About four minutes. No sign-up.</small>
+    <button class="btn" id="go" type="button" disabled>Cast off</button>
+    <button class="btn ghost" id="practice" type="button" disabled>Practice dive</button>
+    <small id="cta-note">Loading today’s dive…</small>
   </div>
-  <ol class="ladder" aria-label="What each answer pays">
+  <ol id="ladder" class="ladder" aria-label="What each answer pays">
     <li style="color:var(--t1)"><b>Obvious</b><span class="pts">10</span><span>+86 fathoms</span></li>
     <li style="color:var(--t2)"><b>Familiar</b><span class="pts">25</span><span>+214 fathoms</span></li>
     <li style="color:var(--t3)"><b>Uncommon</b><span class="pts">50</span><span>+429 fathoms</span></li>
     <li style="color:var(--t4)"><b>Rare</b><span class="pts">75</span><span>+643 fathoms</span></li>
     <li style="color:var(--t5)"><b>Trench</b><span class="pts">100</span><span>+857 fathoms</span></li>
   </ol>
-  <p class="fine">A perfect 700 reaches 6,000 fathoms, about the floor of the Challenger Deep. How rare an answer is comes from hand-assigned tiers on this chart, not from counting other players.</p>
+  <p class="fine" id="intro-fine">A perfect 700 reaches 6,000 fathoms, about the floor of the Challenger Deep. Rarity comes from verified previous player answers. Prompts without enough observations are unranked.</p>
 </section>
 
 <section id="s-play" class="play" hidden>
-<style>
-.play{flex:1;display:flex;flex-direction:column;justify-content:center;max-width:1000px;gap:26px;padding-top:2vh}
-.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font:500 12px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase}
-.meta .tag{color:var(--foam)}
-.meta .prac{color:var(--flare)}
-.sline{position:relative;height:22px;max-width:640px}
-.sline .rail{position:absolute;left:0;right:0;top:10px;height:1px;background:rgba(233,240,232,.28)}
-.sline .fill{position:absolute;left:0;top:9px;height:3px;width:100%;background:var(--bone);transform-origin:left center}
-.sline .bob{position:absolute;top:3px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--flare);box-shadow:0 0 0 4px rgba(255,106,61,.22)}
-.sline.low .fill{background:var(--flare)}
-.sline.low .bob{animation:pulse .8s ease-in-out infinite alternate}
-@keyframes pulse{to{box-shadow:0 0 0 10px rgba(255,106,61,0)}}
-.secs{font:500 12px/1 var(--mono);letter-spacing:.14em;margin-top:6px;min-height:12px}
-.q{font-family:var(--serif);font-style:italic;font-weight:400;font-variation-settings:'opsz' 72;font-size:clamp(2.1rem,6.4vw,4.9rem);line-height:1.02;letter-spacing:-.015em;margin:0;text-wrap:balance;max-width:16ch}
-.ansrow{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:flex-end;max-width:760px}
-.ansrow input{flex:1 1 280px;min-width:0;background:transparent;border:0;border-bottom:2px solid var(--bone);border-radius:0;color:var(--bone);font:400 clamp(1.7rem,4.6vw,2.8rem)/1.2 var(--serif);padding:6px 0 8px;caret-color:var(--flare);text-shadow:inherit}
-.ansrow input::placeholder{color:rgba(233,240,232,.4);font-style:italic}
-.ansrow input:focus-visible{outline:0;border-bottom-color:var(--flare)}
-.ansrow.shake{animation:shake .35s}
-@keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
-.hint{font:400 13px/1.4 var(--mono);min-height:19px;margin:0;letter-spacing:.04em}
-.hint.err{color:#ffb199}
-.reveal{display:grid;gap:10px;max-width:760px}
-.stamp{font-family:var(--display);font-variation-settings:'wdth' 150,'wght' 900;font-size:clamp(2.4rem,8vw,5.6rem);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;animation:land .5s cubic-bezier(.2,.9,.3,1)}
-@keyframes land{from{transform:scale(1.18);opacity:.1}to{transform:none;opacity:1}}
-.reveal .ans{font:italic 400 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--serif);margin:0}
-.reveal .pts{font:500 14px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;margin:0}
-.reveal .deep{font:400 14px/1.45 var(--mono);margin:0;opacity:.9}
-.nextrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:8px}
-.auto{position:relative;width:120px;height:2px;background:rgba(233,240,232,.25)}
-.auto i{position:absolute;inset:0;background:var(--bone);transform-origin:left;animation:auto 4.6s linear forwards}
-@keyframes auto{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-</style>
+
   <div>
-    <div class="meta"><span id="pcount">Prompt 1 of 7</span><span class="tag" id="ptag">Geography</span><span class="prac" id="pprac" hidden>Practice · not counted</span></div>
+    <div class="meta"><span id="pcount"></span><span class="tag" id="ptag"></span><span class="prac" id="pprac" hidden>Practice · not counted</span></div>
   </div>
   <div class="sline-wrap">
     <div class="sline" id="sline" aria-hidden="true"><div class="rail"></div><div class="fill" id="sfill"></div><div class="bob" id="sbob"></div></div>
     <div class="secs" id="secs" role="timer" aria-live="off">25s</div>
   </div>
-  <h2 class="q" id="q">Name a country in Africa.</h2>
+  <h2 class="q" id="q" tabindex="-1"></h2>
+  <p class="scope" id="scope"></p>
   <form id="f" autocomplete="off">
     <div class="ansrow" id="ansrow">
-      <input id="ans" name="ans" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type your answer" aria-label="Your answer" enterkeyhint="go">
+      <input id="ans" name="ans" type="text" maxlength="120" required autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type your answer" aria-label="Your answer" enterkeyhint="go">
       <button class="btn" type="submit" id="sub">Drop it</button>
+      <button class="btn ghost skip" type="button" id="skip">Skip</button>
     </div>
     <p class="hint" id="hint" role="status" aria-live="polite"></p>
+    <div class="suggestions" id="suggestions"></div>
+    <button class="textlink" id="report" type="button" hidden>My answer is correct — report it</button>
   </form>
-  <div class="reveal" id="reveal" hidden>
-    <div class="stamp" id="stamp">Rare</div>
-    <p class="ans" id="rans">Answer</p>
-    <p class="pts" id="rpts">+75 points</p>
+  <div class="reveal panel" id="reveal" role="status" aria-live="polite" hidden>
+    <div class="stamp" id="stamp"></div>
+    <p class="ans" id="rans"></p>
+    <p class="pts" id="rpts"></p>
     <p class="deep" id="rdeep"></p>
-    <div class="nextrow"><button class="btn" id="next" type="button">Next prompt</button><div class="auto" id="auto" aria-hidden="true"><i></i></div></div>
   </div>
 </section>
 
 <section id="s-end" class="end" hidden>
-<style>
-.end{flex:1;max-width:980px;display:flex;flex-direction:column;gap:30px;padding-top:2vh}
-.end .kick{font:500 12px/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--foam);margin:0}
-.end h2{font-family:var(--display);font-variation-settings:'wdth' 135,'wght' 760;font-size:clamp(2rem,6vw,4.6rem);line-height:.98;letter-spacing:-.02em;margin:0;text-wrap:balance;max-width:16ch}
-.end .sub{font-size:1.2rem;margin:0;max-width:44ch}
-.end .sub b{font-weight:500;color:var(--bone)}
-.prof{padding:18px 18px 10px}
-.prof h3,.rows h3,.share h3{font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px;opacity:.85}
-.prof svg{display:block;width:100%;height:auto;overflow:visible}
-.prof .zl{stroke:rgba(233,240,232,.22);stroke-dasharray:3 5}
-.prof .zt{font:400 10px var(--mono);fill:rgba(233,240,232,.75);letter-spacing:.06em}
-.prof .ax{stroke:rgba(233,240,232,.35)}
-.prof .path{fill:none;stroke:var(--flare);stroke-width:2}
-.rows{padding:18px}
-.row{display:grid;grid-template-columns:2.2rem minmax(0,1fr) auto 3.4rem;gap:6px 14px;align-items:baseline;padding:12px 0;border-top:1px solid rgba(233,240,232,.14)}
-.row:first-of-type{border-top:0}
-.row .n{font:400 12px var(--mono);opacity:.7}
-.row .t{min-width:0}
-.row .t small{display:block;font:400 12px/1.4 var(--mono);opacity:.75;letter-spacing:.03em}
-.row .t span{font-style:italic;font-size:1.15rem}
-.chip{font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:5px 8px;border:1px solid currentColor;white-space:nowrap}
-.row .p{font:500 14px var(--mono);text-align:right;font-variant-numeric:tabular-nums}
-.share{padding:18px;display:grid;gap:14px}
-.share pre{margin:0;font:400 15px/1.5 var(--mono);white-space:pre-wrap;user-select:all}
-.share .acts{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center}
-.share .acts small{font:400 12px var(--mono)}
-.next-t{font:400 13px/1.4 var(--mono);letter-spacing:.06em;margin:0}
-.next-t b{font-weight:500;font-variant-numeric:tabular-nums}
-@media (max-width:560px){.row{grid-template-columns:1.8rem minmax(0,1fr) 3rem}.row .chip{grid-column:2;justify-self:start}.row .p{grid-row:1;grid-column:3}}
-</style>
+
   <p class="kick" id="e-kick">Descent complete</p>
-  <h2 id="e-head">You reached the Midnight zone.</h2>
+  <h2 id="e-head" tabindex="-1"></h2>
   <p class="sub" id="e-sub"></p>
   <div class="panel prof"><h3>Your descent, prompt by prompt</h3><div id="prof"></div></div>
   <div class="panel rows"><h3>What you said</h3><div id="rows"></div></div>
   <div class="panel share">
     <h3>Share your dive</h3>
     <pre id="sharetxt"></pre>
-    <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><small id="copymsg" role="status"></small></div>
+    <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><button class="textlink" id="back" type="button">Back to surface</button><small id="copymsg" role="status"></small></div>
   </div>
   <p class="next-t" id="nextt"></p>
-  <p class="fine">Tiers on this chart are hand-assigned by how obvious an answer feels, not counted from other players. An answer the chart does not hold scores nothing, so try another before the line runs out.</p>
+  <p class="fine" id="result-fine">Rarity is frozen from previous verified player answers. Unranked prompts never receive invented points.</p>
 </section>
 
+  <div id="notice" class="notice panel" role="status" hidden><span id="notice-text"></span><button class="textlink" id="retry" type="button" hidden>Retry</button></div>
 </div>
 
-<script>
-/* ---------- the chart: prompts and tiered answers ----------
-   tier 1 obvious .. 5 trench. "Name|alias|alias" ; separates answers. */
-const CHART=[
-{q:"Name a country in Africa.",tag:"Geography",t:[
-"Egypt;Nigeria;South Africa|RSA;Kenya",
-"Morocco;Ethiopia;Ghana;Algeria;Tanzania;Uganda;Senegal;Tunisia;Libya;Zimbabwe;Sudan;Somalia;Madagascar;Congo|DR Congo|Democratic Republic of the Congo|DRC",
-"Angola;Namibia;Botswana;Mozambique;Zambia;Cameroon;Mali;Ivory Coast|Cote d'Ivoire;Rwanda;Niger;Chad;Malawi;Liberia;Sierra Leone;Mauritius",
-"Gabon;Togo;Benin;Burkina Faso;Burundi;Eritrea;Djibouti;Gambia|The Gambia;Guinea;Lesotho;Eswatini|Swaziland;Mauritania;Seychelles;Central African Republic;South Sudan",
-"Comoros;Cape Verde|Cabo Verde;Sao Tome and Principe;Equatorial Guinea;Guinea-Bissau|Guinea Bissau;Republic of the Congo|Congo-Brazzaville"]},
-{q:"Name an instrument with strings.",tag:"Music",t:[
-"Guitar;Violin;Piano",
-"Harp;Cello;Double Bass|Bass|Upright Bass|Contrabass;Ukulele;Banjo;Bass Guitar|Electric Bass;Fiddle",
-"Viola;Mandolin;Sitar;Harpsichord;Lute;Balalaika",
-"Zither;Dulcimer|Hammered Dulcimer;Bouzouki;Koto;Oud;Guzheng;Pipa;Autoharp;Clavichord;Lyre;Cittern",
-"Erhu;Hurdy-Gurdy|Hurdy Gurdy;Nyckelharpa;Shamisen;Cimbalom;Kora;Theorbo;Charango;Santur|Santoor;Gusli;Kantele;Veena;Rebec;Viol|Viola da Gamba;Tanbur;Bandura;Saz|Baglama;Sarod;Biwa;Domra;Cavaquinho;Tres;Cuatro"]},
-{q:"Name a film set mostly at sea.",tag:"Film",t:[
-"Titanic;Jaws;Finding Nemo;Pirates of the Caribbean|Pirates of the Caribbean The Curse of the Black Pearl;Life of Pi;Moana",
-"The Little Mermaid|Little Mermaid;Waterworld;Cast Away;Dunkirk;Finding Dory;The Poseidon Adventure|Poseidon Adventure;Master and Commander|Master and Commander The Far Side of the World",
-"Moby Dick;The Abyss|Abyss;Das Boot;Open Water;The Perfect Storm|Perfect Storm;Mutiny on the Bounty;Captain Phillips;Deepwater Horizon;The Life Aquatic with Steve Zissou|Life Aquatic;In the Heart of the Sea;Crimson Tide;The Hunt for Red October|Hunt for Red October;Ponyo;Twenty Thousand Leagues Under the Sea|20000 Leagues Under the Sea",
-"Kon-Tiki|Kon Tiki;All Is Lost;U-571|U571;Greyhound;The Sea Beast|Sea Beast;The Finest Hours|Finest Hours;Adrift;The Lighthouse|Lighthouse;Captain Ron;Ice Station Zebra",
-"Billy Budd;Mister Roberts;The Caine Mutiny|Caine Mutiny;Captains Courageous;Sink the Bismarck;The Sea Hawk|Sea Hawk;The Cruel Sea|Cruel Sea;Run Silent Run Deep;In Which We Serve;The Wreck of the Mary Deare|Wreck of the Mary Deare;Down to the Sea in Ships;Souls at Sea;Abandon Ship;The Last Voyage|Last Voyage"]},
-{q:"Name a cheese.",tag:"Food",t:[
-"Cheddar;Mozzarella;Parmesan|Parmigiano Reggiano|Parmigiano;Brie;Feta",
-"Gouda;Swiss;Blue Cheese|Blue;Camembert;Cream Cheese;Halloumi;Ricotta;Paneer;Monterey Jack;Cottage Cheese;American;Goat Cheese|Chevre",
-"Gruyere;Manchego;Provolone;Mascarpone;Havarti;Gorgonzola;Roquefort;Stilton;Emmental|Emmentaler;Pecorino|Pecorino Romano;Edam;Colby;Burrata;String Cheese;Pepper Jack;Muenster|Munster;Fontina",
-"Asiago;Taleggio;Comte;Raclette;Jarlsberg;Cotija;Queso Fresco;Limburger;Wensleydale;Red Leicester;Double Gloucester;Cheshire;Labneh;Cashel Blue;Port Salut;Brillat-Savarin|Brillat Savarin;Boursin",
-"Appenzeller;Epoisses;Mimolette;Reblochon;Vacherin;Casu Marzu;Caciocavallo;Tete de Moine;Stinking Bishop;Valdeon;Idiazabal;Cabrales;Livarot;Maroilles;Banon;Pule;Bitto;Castelmagno;Gjetost|Brunost;Sbrinz"]},
-{q:"Name a programming language.",tag:"Code",t:[
-"Python;Java;JavaScript|JS;C;C++|Cpp",
-"C#|C Sharp|CSharp;Ruby;PHP;Go|Golang;Rust;Swift;Kotlin;TypeScript|TS;SQL;Scratch",
-"Perl;Lua;R;Haskell;Scala;Dart;Julia;MATLAB;Fortran;COBOL;Lisp|Common Lisp;Assembly|Assembler|ASM;Bash|Shell;Pascal;Visual Basic|VB|VBA;Objective-C|ObjC;Basic",
-"Elixir;Erlang;Clojure;OCaml;Prolog;Zig;Nim;Crystal;Racket;Smalltalk;Ada;Scheme;Logo;F#|F Sharp|FSharp;Groovy;D|D language;Delphi;Solidity;Apex",
-"Forth;APL;Brainfuck;Befunge;Malbolge;Whitespace;Tcl;Idris;Mercury;Eiffel;Hack;Pony;Raku;Io;Self;Oberon;Modula-2|Modula 2;Simula;Snobol;Jovial;Occam;Factor;Joy;Red;Agda;Coq;Chapel;Vale;Odin;Gleam;Janet;Wren"]},
-{q:"Name a bone in the human body.",tag:"Body",t:[
-"Femur|Thigh Bone;Skull;Rib|Ribs;Tibia|Shin Bone|Shinbone;Pelvis|Hip Bone",
-"Humerus;Fibula;Radius;Ulna;Clavicle|Collarbone|Collar Bone;Scapula|Shoulder Blade;Sternum|Breastbone;Patella|Kneecap;Mandible|Jawbone|Jaw;Cranium;Vertebra|Vertebrae|Spine",
-"Coccyx|Tailbone;Sacrum;Carpals|Carpal;Metacarpals|Metacarpal;Tarsals|Tarsal;Metatarsals|Metatarsal;Phalanges|Phalanx",
-"Talus|Ankle Bone;Calcaneus|Heel Bone;Hyoid;Maxilla;Atlas;Axis;Ilium;Pubis;Stapes|Stirrup;Scaphoid;Zygomatic|Cheekbone;Occipital;Temporal;Parietal;Frontal",
-"Ischium;Incus|Anvil;Malleus|Hammer;Lunate;Capitate;Hamate;Triquetrum;Pisiform;Trapezium;Trapezoid;Cuboid;Navicular;Cuneiform;Vomer;Ethmoid;Sphenoid;Lacrimal;Palatine;Xiphoid Process|Xiphoid;Manubrium;Nasal Bone|Nasal"]},
-{q:"Name an animal that lives in the ocean.",tag:"Nature",t:[
-"Whale;Shark;Dolphin;Octopus;Jellyfish;Crab;Turtle|Sea Turtle",
-"Seal;Starfish|Sea Star;Seahorse;Orca|Killer Whale;Squid;Lobster;Clownfish;Stingray;Pufferfish|Blowfish;Eel;Tuna;Swordfish;Blue Whale;Humpback Whale|Humpback;Great White|Great White Shark;Shrimp;Sea Lion",
-"Manatee;Walrus;Narwhal;Sea Otter|Otter;Anglerfish;Sea Urchin|Urchin;Lionfish;Moray Eel|Moray;Krill;Plankton;Scallop;Oyster;Clam;Mussel;Sea Anemone|Anemone;Cuttlefish;Marlin;Manta Ray|Manta;Sperm Whale;Beluga|Beluga Whale;Hammerhead;Whale Shark;Barracuda",
-"Sea Cucumber;Sea Slug;Nudibranch;Mantis Shrimp;Sunfish|Mola Mola|Ocean Sunfish;Oarfish;Blobfish;Coral;Sponge|Sea Sponge;Barnacle;Limpet;Nautilus;Leatherback;Dugong;Elephant Seal",
-"Vampire Squid;Dumbo Octopus;Barreleye;Gulper Eel;Fangtooth;Viperfish;Pyrosome;Siphonophore;Hagfish;Giant Isopod;Yeti Crab;Tube Worm|Giant Tube Worm;Sea Pig;Goblin Shark;Frilled Shark;Colossal Squid;Dragonfish;Lanternfish;Comb Jelly|Ctenophore;Salp;Pelican Eel;Cookiecutter Shark;Sea Angel;Glass Squid;Bobbit Worm;Chimaera|Ghost Shark"]},
-{q:"Name a Shakespeare play.",tag:"Literature",t:[
-"Hamlet;Macbeth;Romeo and Juliet|Romeo Juliet;Othello;King Lear|Lear",
-"A Midsummer Night's Dream|Midsummer Night's Dream;The Tempest|Tempest;Julius Caesar;Twelfth Night;Much Ado About Nothing;The Merchant of Venice|Merchant of Venice;Richard III",
-"As You Like It;Henry V;The Taming of the Shrew|Taming of the Shrew;Antony and Cleopatra;The Winter's Tale|Winter's Tale;Henry IV|Henry IV Part 1|Henry IV Part 2",
-"Coriolanus;Titus Andronicus;Cymbeline;Measure for Measure;All's Well That Ends Well;Love's Labour's Lost|Loves Labours Lost;The Comedy of Errors|Comedy of Errors;The Merry Wives of Windsor|Merry Wives of Windsor;Richard II;Henry VI|Henry VI Part 1|Henry VI Part 2|Henry VI Part 3;Henry VIII",
-"Timon of Athens;Pericles|Pericles Prince of Tyre;Troilus and Cressida;The Two Gentlemen of Verona|Two Gentlemen of Verona;King John;The Two Noble Kinsmen|Two Noble Kinsmen;Edward III;Sir Thomas More"]},
-{q:"Name a moon in our solar system.",tag:"Space",t:[
-"Moon|The Moon|Luna;Titan;Europa",
-"Io;Ganymede;Callisto;Triton;Phobos;Enceladus",
-"Deimos;Charon;Titania;Oberon;Miranda",
-"Mimas;Rhea;Iapetus;Dione;Tethys;Ariel;Hyperion;Phoebe;Amalthea",
-"Umbriel;Nereid;Proteus;Himalia;Puck;Larissa;Despina;Galatea;Janus;Epimetheus;Pan;Prometheus;Pandora;Telesto;Calypso;Nix;Hydra;Kerberos;Styx;Dysnomia;Cordelia;Ophelia;Thebe;Elara;Pasiphae;Sinope;Carme;Ananke;Lysithea;Metis;Adrastea;Helene;Atlas"]},
-{q:"Name a card game.",tag:"Games",t:[
-"Poker;Blackjack|Twenty One|21;Solitaire|Patience;Go Fish;Uno",
-"Hearts;Spades;Rummy;Bridge;War;Crazy Eights;Gin Rummy|Gin;Old Maid;Snap;Texas Hold'em|Texas Holdem|Hold'em|Holdem",
-"Euchre;Cribbage|Crib;Canasta;Pinochle;Whist;Baccarat;Speed;Spit;Spoons;Cheat|BS|Bullshit;Klondike;Spider;FreeCell|Free Cell;Slapjack;Omaha",
-"President|Presidents|Scum;Belote;Scopa;Oh Hell|Oh Heck;Egyptian Ratscrew|Egyptian Rat Screw;Pyramid;Golf;Mao;Pitch;Rook;Idiot|Shithead;Cassino|Casino;Ninety-Nine;Big Two",
-"Skat;Piquet;Ecarte;Bezique;Mau-Mau|Mau Mau;Durak;Briscola;Tressette;Faro;Brag|Three Card Brag;Newmarket;Sheepshead;Bourre;Mus;Kings in the Corner;Tonk;Hanafuda;Jass;Tarok;Schafkopf;Doppelkopf;Tichu;Sevens|Fan Tan;Klaberjass|Clobyosh"]},
-{q:"Name a famous bridge.",tag:"Places",t:[
-"Golden Gate Bridge|Golden Gate;Brooklyn Bridge|Brooklyn;Tower Bridge;London Bridge",
-"Sydney Harbour Bridge|Sydney Harbor Bridge|Harbour Bridge;George Washington Bridge;Millennium Bridge;Bay Bridge|San Francisco Bay Bridge|Oakland Bay Bridge",
-"Rialto Bridge|Rialto;Ponte Vecchio;Charles Bridge;Pont Neuf;Bridge of Sighs;Verrazzano-Narrows Bridge|Verrazzano Bridge|Verrazano Bridge;Tacoma Narrows Bridge|Tacoma Narrows|Galloping Gertie;Bridge on the River Kwai;Pont Alexandre III",
-"Forth Bridge;Stari Most|Mostar Bridge;Pont du Gard;Pont d'Avignon|Pont Saint-Benezet;Capilano Suspension Bridge|Capilano Bridge;Rainbow Bridge;Mackinac Bridge;Millau Viaduct;Akashi Kaikyo Bridge|Akashi Kaikyo;Bosphorus Bridge;Chain Bridge|Szechenyi Chain Bridge;Iron Bridge",
-"Oresund Bridge|Øresund Bridge|Oresund;Humber Bridge;Clifton Suspension Bridge;Royal Gorge Bridge;Confederation Bridge;Helix Bridge;Henderson Waves;Kintai Bridge;Zhaozhou Bridge;Tsing Ma Bridge;Menai Bridge|Menai Suspension Bridge;Si-o-se-pol|Khaju Bridge;Ponte Sant'Angelo;Vasco da Gama Bridge;25 de Abril Bridge;Alamillo Bridge;Gateshead Millennium Bridge;Sunshine Skyway|Sunshine Skyway Bridge;Seven Mile Bridge;Chesapeake Bay Bridge-Tunnel;Danyang-Kunshan Grand Bridge;Pont de Normandie;Erasmus Bridge"]},
-{q:"Name a letter of the Greek alphabet.",tag:"Language",t:[
-"Alpha;Beta;Gamma;Delta;Omega;Pi",
-"Sigma;Theta;Lambda|Lamda;Epsilon;Mu;Phi",
-"Zeta;Eta;Iota;Kappa;Nu;Rho;Tau;Chi;Psi",
-"Xi;Omicron;Upsilon",
-"Digamma;Koppa;Sampi;Stigma;San;Heta;Sho;Yot;Wau;Qoppa"]},
-{q:"Name a shape of pasta.",tag:"Food",t:[
-"Spaghetti;Penne;Macaroni|Elbow Macaroni|Elbows;Lasagna|Lasagne;Fettuccine|Fettucine|Fettuccini;Ravioli",
-"Linguine|Linguini;Rigatoni;Farfalle|Bowtie|Bow Tie;Fusilli;Tortellini;Orzo;Angel Hair|Capellini;Gnocchi",
-"Cannelloni;Ziti;Rotini;Bucatini;Orecchiette;Tagliatelle;Pappardelle;Conchiglie|Shells;Ditalini;Vermicelli;Manicotti",
-"Cavatappi;Gemelli;Paccheri;Cavatelli;Trofie;Strozzapreti;Casarecce;Mafaldine;Radiatori;Campanelle;Tortelloni;Agnolotti;Pastina;Garganelli;Tagliolini;Fideo;Spaghettini;Mezzelune",
-"Fregola;Trenette;Scialatielli;Culurgiones;Corzetti;Pici;Busiate;Maltagliati;Bigoli;Malloreddus;Lumache;Anelli;Fiori;Creste di Gallo;Capunti;Tripoline;Stelline;Farfalline;Casoncelli;Pizzoccheri"]},
-{q:"Name a dinosaur.",tag:"Science",t:[
-"T. Rex|T Rex|Tyrannosaurus|Tyrannosaurus Rex;Velociraptor|Raptor;Triceratops;Stegosaurus;Brontosaurus",
-"Diplodocus;Brachiosaurus;Ankylosaurus;Spinosaurus;Allosaurus;Apatosaurus",
-"Iguanodon;Parasaurolophus;Pachycephalosaurus;Gallimimus;Dilophosaurus;Compsognathus;Carnotaurus;Giganotosaurus;Archaeopteryx;Deinonychus;Oviraptor",
-"Utahraptor;Microraptor;Therizinosaurus;Argentinosaurus;Baryonyx;Ceratosaurus;Maiasaura;Protoceratops;Styracosaurus;Albertosaurus;Troodon;Edmontosaurus;Kentrosaurus;Plateosaurus;Coelophysis;Tarbosaurus;Corythosaurus",
-"Herrerasaurus;Eoraptor;Saltasaurus;Amargasaurus;Nigersaurus;Concavenator;Yutyrannus;Kosmoceratops;Psittacosaurus;Mamenchisaurus;Sinosauropteryx;Dracorex;Pegomastax;Masiakasaurus;Irritator;Majungasaurus;Gorgosaurus;Dreadnoughtus;Sauroposeidon;Minmi;Kulindadromeus;Tsintaosaurus;Lambeosaurus;Guanlong;Pinacosaurus;Zuniceratops;Thescelosaurus"]}
-];
-
-const TIER=[null,
- {n:'Obvious',p:10,c:'var(--t1)',blurb:'Everyone says it.'},
- {n:'Familiar',p:25,c:'var(--t2)',blurb:'Most people get there.'},
- {n:'Uncommon',p:50,c:'var(--t3)',blurb:'You had to look past the first idea.'},
- {n:'Rare',p:75,c:'var(--t4)',blurb:'Few people reach for this one.'},
- {n:'Trench',p:100,c:'var(--t5)',blurb:'Almost nobody goes this deep.'}];
-const MAXPTS=700, MAXDEPTH=6000, K=MAXDEPTH/MAXPTS; /* fathoms per point */
-const ZONES=[{at:0,name:'Sunlight'},{at:109,name:'Twilight'},{at:547,name:'Midnight'},{at:2187,name:'Abyssal'},{at:3281,name:'Hadal'}];
-const SECS=25;
-
-/* ---------- matching ---------- */
-function norm(s){
-  return String(s).toLowerCase().replace(/ø/g,'o').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
-   .replace(/c\+\+/g,'cpp').replace(/c#/g,'csharp').replace(/f#/g,'fsharp').replace(/&/g,' and ')
-   .replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim().replace(/^(the|a|an) /,'');
-}
-const key=s=>norm(s).replace(/ /g,'');
-CHART.forEach(p=>{
-  p.map=new Map();p.deep=[];
-  p.t.forEach((list,i)=>{
-    list.split(';').forEach(item=>{
-      const names=item.split('|'),name=names[0];
-      if(i===4)p.deep.push(name);
-      names.forEach(n=>{const k=key(n);if(k&&!p.map.has(k))p.map.set(k,{name,tier:i+1})});
-    });
-  });
-});
-function lev(a,b,max){
-  if(a===b)return 0;
-  const m=a.length,n=b.length;let prev=Array.from({length:n+1},(_,j)=>j);
-  for(let i=1;i<=m;i++){
-    const cur=[i];let rowMin=i;
-    for(let j=1;j<=n;j++){
-      const v=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));
-      cur[j]=v;if(v<rowMin)rowMin=v;
-    }
-    if(rowMin>max)return max+1;
-    prev=cur;
-  }
-  return prev[n];
-}
-function judge(p,raw){
-  const k=key(raw);if(!k)return null;
-  if(p.map.has(k))return p.map.get(k);
-  if(k.length>=6){
-    const max=k.length>=11?2:1;let best=null,bd=99;
-    for(const [kk,e] of p.map){
-      if(Math.abs(kk.length-k.length)>max)continue;
-      const d=lev(k,kk,max);
-      if(d<bd){bd=d;best=e}
-    }
-    if(best&&bd<=max)return best;
-  }
-  return null;
-}
-
-/* ---------- the day ---------- */
-const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const now0=new Date();
-const Y=now0.getUTCFullYear(),M=now0.getUTCMonth(),D=now0.getUTCDate();
-const DIVE_NO=Math.floor((Date.UTC(Y,M,D)-Date.UTC(2026,11,1))/864e5)+1;
-const DAY_KEY='sounding:v1:'+Y+'-'+(M+1)+'-'+D;
-function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
-function pick7(r){
-  const a=CHART.map((_,i)=>i);
-  for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
-  return a.slice(0,7);
-}
-const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-
-/* ---------- state ---------- */
-const $=s=>document.querySelector(s);
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const G={mode:'daily',ids:[],res:[],phase:'intro',tEnd:0,tStart:0,depthT:0,depthD:0,vel:0,adv:0};
-const fmt=n=>Math.round(n).toLocaleString('en-US');
-const zoneOf=d=>{let z=ZONES[0];for(const q of ZONES)if(d>=q.at)z=q;return z};
-const totalPts=()=>G.res.reduce((a,r)=>a+r.pts,0);
-
-/* ---------- intro ---------- */
-(function(){
-  const sink=$('#sink');let i=0;
-  sink.querySelectorAll('.ln').forEach(line=>{
-    const txt=line.textContent;line.textContent='';
-    [...txt].forEach(ch=>{const s=document.createElement('span');s.style.setProperty('--i',i++);if(ch===' '){s.className='sp';s.textContent='\u00a0'}else s.textContent=ch;line.appendChild(s)});
-    i++;
-  });
-  $('#eyebrow').textContent='Nº '+DIVE_NO+' · '+D+' '+MON[M]+' '+Y;
-})();
-function savedDay(){const raw=store.get(DAY_KEY);if(!raw)return null;try{const o=JSON.parse(raw);return o&&Array.isArray(o.res)&&o.res.length===7?o:null}catch(e){return null}}
-function setupIntro(){
-  const s=savedDay();
-  if(s){
-    $('#go').textContent="See today's descent";
-    $('#practice').hidden=false;
-    $('#cta-note').textContent='Today\'s dive is logged. A new one opens at 00:00 UTC.';
-  }
-}
-function show(id){
-  ['#s-intro','#s-play','#s-end'].forEach(s=>$(s).hidden=(s!==id));
-  window.scrollTo(0,0);
-}
-
-/* ---------- play ---------- */
-function startDaily(){
-  const s=savedDay();
-  if(s){G.mode='daily';G.ids=s.ids;G.res=s.res;G.depthT=totalPts()*K;G.depthD=G.depthT;return endGame(true)}
-  G.mode='daily';G.ids=pick7(rng(Y*10000+(M+1)*100+D));G.res=[];beginRun();
-}
-function startPractice(){G.mode='practice';G.ids=pick7(Math.random);G.res=[];G.depthT=0;G.depthD=0;beginRun()}
-function beginRun(){show('#s-play');$('#pprac').hidden=G.mode!=='practice';showPrompt()}
-function showPrompt(){
-  const i=G.res.length,p=CHART[G.ids[i]];
-  G.phase='ask';clearTimeout(G.adv);
-  $('#pcount').textContent='Prompt '+(i+1)+' of 7';
-  $('#ptag').textContent=p.tag;
-  $('#q').textContent=p.q;
-  $('#reveal').hidden=true;$('#f').hidden=false;
-  $('#ans').value='';$('#hint').textContent='';$('#hint').className='hint';
-  G.tStart=performance.now();G.tEnd=G.tStart+SECS*1000;
-  $('#sline').classList.remove('low');
-  setTimeout(()=>{try{$('#ans').focus({preventScroll:true})}catch(e){}},30);
-}
-function submit(){
-  if(G.phase!=='ask')return;
-  const raw=$('#ans').value.trim();if(!raw)return;
-  const p=CHART[G.ids[G.res.length]],e=judge(p,raw);
-  if(!e){
-    const hint=$('#hint');hint.textContent="That's not on this chart. Try another before the line runs out.";hint.className='hint err';
-    const row=$('#ansrow');row.classList.remove('shake');void row.offsetWidth;row.classList.add('shake');
-    $('#ans').select();return;
-  }
-  G.res.push({ans:e.name,tier:e.tier,pts:TIER[e.tier].p,said:raw});
-  reveal(p,e);
-}
-function timeUp(){
-  if(G.phase!=='ask')return;
-  const p=CHART[G.ids[G.res.length]];
-  G.res.push({ans:null,tier:0,pts:0,said:''});
-  reveal(p,null);
-}
-function reveal(p,e){
-  G.phase='reveal';
-  G.depthT=totalPts()*K;
-  const r=G.res[G.res.length-1];
-  $('#f').hidden=true;
-  const st=$('#stamp');
-  if(e){const T=TIER[e.tier];st.textContent=T.n;st.style.color=T.c;$('#rans').textContent=e.name;$('#rpts').textContent='+'+T.p+' points · +'+fmt(T.p*K)+' fathoms · '+T.blurb}
-  else{st.textContent='Drifted';st.style.color='var(--bone)';$('#rans').textContent='Time ran out.';$('#rpts').textContent='+0 points · you hold your depth'}
-  const alt=p.deep.filter(n=>!e||n!==e.name);
-  const d=alt[Math.floor(Math.random()*alt.length)];
-  $('#rdeep').textContent=d?'Deepest on the chart: '+d+'.':'';
-  const last=G.res.length===7;
-  $('#next').textContent=last?'Surface the result':'Next prompt';
-  const au=$('#auto');au.innerHTML='<i></i>';
-  $('#reveal').hidden=false;
-  clearTimeout(G.adv);G.adv=setTimeout(advance,4600);
-  setTimeout(()=>{try{$('#next').focus({preventScroll:true})}catch(x){}},30);
-  snap();
-}
-function advance(){
-  if(G.phase!=='reveal')return;
-  G.phase='moving';clearTimeout(G.adv);
-  if(G.res.length>=7)endGame(false);else showPrompt();
-}
-
-/* ---------- end ---------- */
-function shareText(total,depth){
-  const bars='▁▂▄▆█';
-  const line=G.res.map(r=>r.tier?bars[r.tier-1]:'·').join('');
-  return (G.mode==='daily'?'Sounding Nº '+DIVE_NO:'Sounding practice dive')+'\n'+fmt(depth)+' fathoms · '+total+'/'+MAXPTS+'\n'+line;
-}
-function profile(){
-  const W=720,H=320,L=44,R=104,T=14,B=30,pw=W-L-R,ph=H-T-B;
-  const X=j=>L+j*pw/7,Yy=d=>T+d/MAXDEPTH*ph;
-  let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Depth in fathoms after each of the seven prompts">';
-  ZONES.slice(1).forEach(z=>{const y=Yy(z.at);s+='<line class="zl" x1="'+L+'" x2="'+(L+pw)+'" y1="'+y+'" y2="'+y+'"/><text class="zt" x="'+(L+pw+8)+'" y="'+(y+3)+'">'+z.name+' '+fmt(z.at)+'</text>'});
-  s+='<line class="ax" x1="'+L+'" x2="'+L+'" y1="'+T+'" y2="'+(T+ph)+'"/><text class="zt" x="'+(L-8)+'" y="'+(T+4)+'" text-anchor="end">0</text><text class="zt" x="'+(L-8)+'" y="'+(T+ph+4)+'" text-anchor="end">6,000</text>';
-  let d=0,pts=[[X(0),Yy(0)]];
-  G.res.forEach((r,j)=>{d+=r.pts*K;pts.push([X(j+1),Yy(d)])});
-  s+='<path class="path" d="M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L')+'"/>';
-  G.res.forEach((r,j)=>{const p=pts[j+1];s+='<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="6" style="fill:'+(r.tier?TIER[r.tier].c:'#02070f')+';stroke:'+(r.tier?'#02070f':'rgba(233,240,232,.6)')+';stroke-width:2"/>'});
-  for(let j=1;j<=7;j++)s+='<text class="zt" x="'+X(j)+'" y="'+(H-8)+'" text-anchor="middle">'+j+'</text>';
-  s+='<text class="zt" x="'+L+'" y="'+(H-8)+'" text-anchor="middle">0</text></svg>';
-  return s;
-}
-function endGame(fromSaved){
-  G.phase='end';clearTimeout(G.adv);
-  const total=totalPts(),depth=total*K;
-  G.depthT=depth;if(fromSaved)G.depthD=depth;
-  if(G.mode==='daily'&&!fromSaved)store.set(DAY_KEY,JSON.stringify({ids:G.ids,res:G.res.map(r=>({ans:r.ans,tier:r.tier,pts:r.pts}))}));
-  show('#s-end');
-  const z=zoneOf(depth);
-  $('#e-kick').textContent=G.mode==='daily'?'Sounding Nº '+DIVE_NO+' · descent complete':'Practice dive · not counted';
-  $('#e-head').textContent=depth<1?'You never left the surface.':'You reached the '+z.name+' zone.';
-  $('#e-sub').innerHTML='<b>'+fmt(depth)+' fathoms</b> from '+total+' of '+MAXPTS+' points, '+Math.round(depth/MAXDEPTH*100)+'% of the way to the Challenger Deep.';
-  $('#prof').innerHTML=profile();
-  $('#rows').innerHTML=G.res.map((r,i)=>{
-    const p=CHART[G.ids[i]];
-    const chip=r.tier?'<span class="chip" style="color:'+TIER[r.tier].c+'">'+TIER[r.tier].n+'</span>':'<span class="chip" style="color:rgba(233,240,232,.7)">Drifted</span>';
-    return '<div class="row"><span class="n">0'+(i+1)+'</span><div class="t"><small>'+p.q+'</small><span>'+(r.ans?esc(r.ans):'No answer logged')+'</span></div>'+chip+'<span class="p">+'+r.pts+'</span></div>';
-  }).join('');
-  $('#sharetxt').textContent=shareText(total,depth);
-  $('#copymsg').textContent='';
-  $('#nextt').hidden=G.mode!=='daily';
-  window.scrollTo(0,0);
-  snap();
-}
-function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-function tickNext(){
-  const n=new Date();const next=Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()+1);
-  let s=Math.max(0,Math.floor((next-n.getTime())/1000));
-  const h=String(Math.floor(s/3600)).padStart(2,'0'),m=String(Math.floor(s%3600/60)).padStart(2,'0'),x=String(s%60).padStart(2,'0');
-  $('#nextt').innerHTML='Next sounding opens in <b>'+h+':'+m+':'+x+'</b> (00:00 UTC)';
-}
-setInterval(tickNext,1000);tickNext();
-
-/* ---------- events ---------- */
-$('#go').addEventListener('click',()=>{G.depthD=0;G.depthT=0;startDaily()});
-$('#practice').addEventListener('click',startPractice);
-$('#again').addEventListener('click',()=>{G.depthT=0;startPractice()});
-$('#f').addEventListener('submit',e=>{e.preventDefault();submit()});
-$('#next').addEventListener('click',advance);
-document.addEventListener('keydown',e=>{if(G.phase==='reveal'&&(e.key==='Enter'||e.key===' ')&&document.activeElement!==$('#next')){e.preventDefault();advance()}});
-$('#copy').addEventListener('click',async()=>{
-  const t=$('#sharetxt').textContent,msg=$('#copymsg');
-  try{await navigator.clipboard.writeText(t);msg.textContent='Copied.'}
-  catch(e){const r=document.createRange();r.selectNodeContents($('#sharetxt'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);msg.textContent='Selected. Copy it with your keyboard.'}
-});
-
-/* ---------- keep state across live reloads ---------- */
-function snap(){try{window.claude?.hot?.snapshot(()=>({mode:G.mode,ids:G.ids,res:G.res,phase:G.phase==='end'?'end':'play'}))}catch(e){}}
-function boot(d){
-  setupIntro();
-  if(d&&d.ids&&d.ids.length===7&&Array.isArray(d.res)){
-    G.mode=d.mode;G.ids=d.ids;G.res=d.res;G.depthT=G.depthD=totalPts()*K;
-    if(G.res.length>=7)return endGame(true);
-    if(G.res.length>0||d.phase==='play'){return beginRun()}
-  }
-}
-
-/* ---------- the ocean ---------- */
-const cv=$('#sea'),cx=cv.getContext('2d');
-let W=0,H=0,DPR=1,PX=5,RX=40,YM=0;
-const STOPS=[[0,[26,125,136]],[110,[15,88,112]],[550,[10,47,74]],[2187,[5,21,38]],[3281,[3,10,20]],[6000,[1,3,6]]];
-function water(d){
-  d=Math.max(0,Math.min(6000,d));
-  for(let i=1;i<STOPS.length;i++){
-    if(d<=STOPS[i][0]){const a=STOPS[i-1],b=STOPS[i],t=(d-a[0])/(b[0]-a[0]);return a[1].map((v,k)=>Math.round(v+(b[1][k]-v)*t))}
-  }
-  return STOPS[STOPS.length-1][1];
-}
-const rgb=c=>'rgb('+c[0]+','+c[1]+','+c[2]+')';
-const snow=[],glow=[];
-function rand(a,b){return a+Math.random()*(b-a)}
-function resize(){
-  DPR=Math.min(2,window.devicePixelRatio||1);W=innerWidth;H=innerHeight;
-  cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0);
-  PX=W<700?4:5;RX=W<700?12:40;YM=H*.38;
-  const n=RM?50:(W<700?90:150);
-  while(snow.length<n)snow.push({x:rand(0,W),y:rand(0,H),z:rand(.2,1),r:rand(.6,2),ph:rand(0,6.28)});
-  snow.length=n;
-  while(glow.length<46)glow.push({x:rand(0,W),y:rand(0,H),z:rand(.3,1),ph:rand(0,6.28),sp:rand(.6,1.8),warm:Math.random()<.16});
-}
-addEventListener('resize',resize);resize();
-
-function drawSea(dt,t){
-  const d=G.depthD,vel=G.vel,y0=YM+(0-d)*PX;
-  /* water column */
-  const top=water(d-120),bot=water(d+220);
-  let g=cx.createLinearGradient(0,0,0,H);g.addColorStop(0,rgb(top));g.addColorStop(1,rgb(bot));
-  cx.fillStyle=g;cx.fillRect(0,0,W,H);
-  /* light shafts */
-  const ray=Math.pow(Math.max(0,1-d/520),1.6);
-  if(ray>.01){
-    const yTop=Math.max(0,y0);
-    cx.save();cx.globalCompositeOperation='screen';
-    for(let i=0;i<7;i++){
-      const x=(i*.17+.06)*W+Math.sin(t/4200+i*1.7)*40,w=40+((i*37)%70),sl=160+i*30;
-      const lg=cx.createLinearGradient(0,yTop,0,H);
-      lg.addColorStop(0,'rgba(190,255,245,'+(.16*ray)+')');lg.addColorStop(1,'rgba(190,255,245,0)');
-      cx.fillStyle=lg;cx.beginPath();cx.moveTo(x,yTop);cx.lineTo(x+w,yTop);cx.lineTo(x+w+sl,H);cx.lineTo(x+sl-w*.4,H);cx.closePath();cx.fill();
-    }
-    cx.restore();
-  }
-  /* dusk sky above the waterline */
-  if(y0>0){
-    const sg=cx.createLinearGradient(0,0,0,y0);sg.addColorStop(0,'#0a1c2a');sg.addColorStop(1,'#2d6676');
-    cx.fillStyle=sg;cx.beginPath();cx.moveTo(0,0);cx.lineTo(W,0);
-    for(let x=W;x>=0;x-=16)cx.lineTo(x,y0+Math.sin(x/70+t/900)*2.2);
-    cx.closePath();cx.fill();
-    cx.strokeStyle='rgba(233,240,232,.7)';cx.lineWidth=1.5;cx.beginPath();
-    for(let x=0;x<=W;x+=16){const y=y0+Math.sin(x/70+t/900)*2.2;x?cx.lineTo(x,y):cx.moveTo(x,y)}
-    cx.stroke();
-  }
-  /* seabed */
-  const yb=YM+(MAXDEPTH-d)*PX;
-  if(yb<H+20){
-    cx.fillStyle='#010204';cx.beginPath();cx.moveTo(0,H+2);cx.lineTo(0,yb);
-    for(let x=0;x<=W;x+=24)cx.lineTo(x,yb+Math.sin(x*.05)*5+Math.sin(x*.013)*9);
-    cx.lineTo(W,H+2);cx.closePath();cx.fill();
-  }
-  /* marine snow, streaks when sinking fast */
-  const sp=RM?0:Math.abs(vel)*PX;
-  cx.strokeStyle='rgba(220,240,235,.6)';cx.fillStyle='rgba(220,240,235,.7)';
-  for(const s of snow){
-    s.y-=(sp*s.z*.75+(RM?0:9)*s.z)*dt;s.x+=Math.sin(t/1500+s.ph)*6*s.z*dt;
-    if(s.y<-30){s.y=H+rand(0,30);s.x=rand(0,W)}
-    if(s.x<-5)s.x=W+5;if(s.x>W+5)s.x=-5;
-    cx.globalAlpha=(.12+.4*s.z)*(d>3000?.8:1);
-    const len=Math.min(90,sp*s.z*.04);
-    if(len>3){cx.lineWidth=s.r*.8;cx.beginPath();cx.moveTo(s.x,s.y);cx.lineTo(s.x,s.y+len);cx.stroke()}
-    else{cx.beginPath();cx.arc(s.x,s.y,s.r*s.z+.3,0,6.283);cx.fill()}
-  }
-  cx.globalAlpha=1;
-  /* living light, thicker with depth */
-  const gn=Math.floor(Math.max(0,Math.min(1,(d-250)/2400))*40)+(d>110?6:0);
-  for(let i=0;i<gn&&i<glow.length;i++){
-    const o=glow[i];o.y-=(sp*o.z*.5+4*o.z)*dt;o.x+=Math.cos(t/2300+o.ph)*7*o.z*dt;
-    if(o.y<-20){o.y=H+20;o.x=rand(0,W)}
-    const a=(.5+.5*Math.sin(t/1000*o.sp+o.ph));const al=Math.pow(a,2)*.9*o.z;
-    const r=(o.warm?9:7)*o.z+2;
-    const gr=cx.createRadialGradient(o.x,o.y,0,o.x,o.y,r*3);
-    const c=o.warm?'255,122,80':'120,245,255';
-    gr.addColorStop(0,'rgba('+c+','+al+')');gr.addColorStop(1,'rgba('+c+',0)');
-    cx.fillStyle=gr;cx.beginPath();cx.arc(o.x,o.y,r*3,0,6.283);cx.fill();
-  }
-  /* zone lines */
-  cx.font='400 10px "DM Mono",monospace';cx.textAlign='right';cx.lineWidth=1;
-  for(const z of ZONES.slice(1)){
-    const y=YM+(z.at-d)*PX;if(y<-20||y>H+20)continue;
-    cx.strokeStyle='rgba(233,240,232,.16)';cx.setLineDash([3,6]);cx.beginPath();cx.moveTo(RX,y);cx.lineTo(W,y);cx.stroke();cx.setLineDash([]);
-    cx.fillStyle='rgba(233,240,232,.7)';cx.fillText((z.name+' zone begins · '+fmt(z.at)+' fm').toUpperCase(),W-12,y-6);
-  }
-  if(yb<H+20&&yb>-20){cx.fillStyle='rgba(255,122,80,.95)';cx.fillText('CHALLENGER DEEP · ≈ 6,000 FM',W-12,yb-10)}
-  /* depth ruler */
-  cx.textAlign='left';
-  const fmin=Math.max(0,Math.floor((d-YM/PX)/10)*10),fmax=Math.min(6000,d+(H-YM)/PX);
-  cx.strokeStyle='rgba(233,240,232,.55)';cx.fillStyle='rgba(233,240,232,.8)';
-  cx.beginPath();cx.moveTo(RX,Math.max(0,y0));cx.lineTo(RX,Math.min(H,yb));cx.stroke();
-  for(let f=fmin;f<=fmax;f+=10){
-    const y=YM+(f-d)*PX,maj=f%50===0,lab=f%100===0;
-    cx.beginPath();cx.moveTo(RX,y);cx.lineTo(RX+(lab?16:maj?11:5),y);cx.lineWidth=lab?1.6:1;cx.stroke();
-    if(lab&&W>=700)cx.fillText(fmt(f),RX+22,y+3.5);
-  }
-  if(y0>-20&&y0<H+20&&W>=700){cx.fillStyle='rgba(233,240,232,.9)';cx.fillText('SURFACE',RX+22,y0-8)}
-  /* marker */
-  cx.fillStyle='#ff6a3d';cx.beginPath();cx.moveTo(RX-12,YM-7);cx.lineTo(RX+2,YM);cx.lineTo(RX-12,YM+7);cx.closePath();cx.fill();
-  cx.fillRect(RX,YM-1,W<700?18:30,2);
-}
-
-/* ---------- loop ---------- */
-let last=performance.now(),lastDepthTxt='';
-const sfill=$('#sfill'),sbob=$('#sbob'),secs=$('#secs'),sline=$('#sline');
-function frame(t){
-  const dt=Math.min(.05,(t-last)/1000);last=t;
-  const diff=G.depthT-G.depthD;
-  if(RM||Math.abs(diff)<.05){G.depthD=G.depthT;G.vel=0}
-  else{const step=diff*(1-Math.exp(-dt*1.7));G.depthD+=step;G.vel=dt?step/dt:0}
-  drawSea(dt,t);
-  const txt=fmt(G.depthD);
-  if(txt!==lastDepthTxt){lastDepthTxt=txt;$('#depth').textContent=txt;$('#zone').textContent=zoneOf(G.depthD).name+' zone'}
-  if(G.phase==='ask'){
-    const left=Math.max(0,G.tEnd-t),fr=left/(SECS*1000);
-    sfill.style.transform='scaleX('+fr+')';sbob.style.left=(fr*100)+'%';
-    const s=Math.ceil(left/1000);secs.textContent=s+'s';
-    sline.classList.toggle('low',s<=5);
-    if(left<=0)timeUp();
-  }
-  requestAnimationFrame(frame);
-}
-requestAnimationFrame(frame);
-
-/* start */
-if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(boot);else boot({});
-</script>
 </body>
 </html>

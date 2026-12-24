@@ -1,0 +1,112 @@
+// Real Drifted controller, mocked DOM and API. Python tests exercise the actual API.
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+class Element {
+  constructor(){this.hidden=false;this.disabled=false;this.value="";this.textContent="";this.children=[];this.listeners={};this.style={};this.parentElement={hidden:false};this.classList={toggle(){}}}
+  replaceChildren(...items){this.children=items}
+  append(...items){this.children.push(...items)}
+  addEventListener(name,fn){this.listeners[name]=fn}
+  querySelectorAll(){return this.children}
+  get lastElementChild(){return this.children.at(-1)}
+  focus(){}
+}
+const tick=()=>new Promise(resolve=>setImmediate(resolve));
+const date="2026-12-24",challenge_id="a".repeat(64),server_time=date+"T12:00:00Z";
+const base={date,server_time,deadline_at:date+"T12:00:25Z",ends_at:"2026-12-24T18:30:00Z",challenge_id,question_count:2,ranked_questions:2,timer_mode:"question",question_duration_seconds:25,accepted:0,resolved:0,total_points:0,results:[],status:"in_progress",current_question:{position:1,category:"geography",prompt:"Name a district in Tamil Nadu.",ranked:true,accepted_scope:"Current districts."}};
+const receipt={position:1,prompt:base.current_question.prompt,outcome:"accepted",answer:{name:"Coimbatore"},rarity:{tier_id:"deep_cut",points:750,count:1,sample_size:500}};
+const second={...base,server_time:date+"T12:00:05Z",deadline_at:date+"T12:00:30Z",accepted:1,resolved:1,total_points:750,results:[receipt],current_question:{position:2,category:"geography",prompt:"Name a district in Kerala.",ranked:true}};
+const done={...second,status:"completed",current_question:null,deadline_at:null,resolved:2,results:[receipt,{position:2,prompt:second.current_question.prompt,outcome:"passed",points:0}]};
+
+
+async function withApp(testName,respond,fn){
+  const ids=[...readFileSync(new URL("../index.html",import.meta.url),"utf8").matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+  const elements=new Map(ids.map(id=>[id,new Element()]));const $=id=>elements.get(id);
+  for(let i=0;i<5;i++){const li=new Element();li.append(new Element());$("ladder").append(li)}
+  const old={document:globalThis.document,window:globalThis.window,localStorage:globalThis.localStorage,fetch:globalThis.fetch,setInterval:globalThis.setInterval};
+  const timeDesc=Object.getOwnPropertyDescriptor(globalThis,"performance"),navDesc=Object.getOwnPropertyDescriptor(globalThis,"navigator");
+  let now=0,clockTick,shared="";
+  globalThis.document={getElementById:$,createElement:()=>new Element(),addEventListener(){}};
+  globalThis.window={scrollTo(){}};globalThis.localStorage={getItem:()=>null,setItem(){},removeItem(){}};
+  globalThis.setInterval=cb=>{clockTick=cb;return 1};
+  Object.defineProperty(globalThis,"performance",{configurable:true,value:{now:()=>now}});
+  Object.defineProperty(globalThis,"navigator",{configurable:true,value:{clipboard:{writeText:async s=>{shared=s}}}});
+  const calls=[];
+  globalThis.fetch=async(url,options)=>{
+    const path=url.slice("/api/v1".length),body=options.body?JSON.parse(options.body):undefined;
+    calls.push({path,body,headers:options.headers});
+    const data=await respond(path,body);
+    return {ok:true,json:async()=>data};
+  };
+  try{await import("../frontend/app.mjs?"+testName);await tick();await fn({$,calls,clock:ms=>{now=ms;clockTick()},shared:()=>shared})}
+  finally{
+    Object.assign(globalThis,old);
+    if(timeDesc)Object.defineProperty(globalThis,"performance",timeDesc);else delete globalThis.performance;
+    if(navDesc)Object.defineProperty(globalThis,"navigator",navDesc);else delete globalThis.navigator;
+  }
+}
+test("daily controller: start, suggestion, report, accept, skip, share",async()=>{
+  let attempts=0;
+  await withApp("daily",async(path,body)=>{
+    switch(path){
+      case "/daily":return {...base,status:"published"};
+      case "/session":return {token:"guest-test"};
+      case "/daily/start":return base;
+      case "/daily/answer":
+        assert.equal(body.position,1);assert.ok(!("points" in body));attempts++;
+        if(attempts===1)return {server_time,submission_status:"unresolved",scorecard:base,match:{status:"confirm",message:"Did you mean Coimbatore?",candidates:[{name:"Coimbatore"}]}};
+        return {server_time:second.server_time,submission_status:"accepted",scorecard:second};
+      case "/daily/report":assert.equal(body.answer,"Coimbatoree");return {status:"submitted"};
+      case "/daily/pass":assert.equal(body.position,2);return {server_time,submission_status:"passed",scorecard:done};
+      default:throw Error(path);
+    }
+  },async({$,calls,shared})=>{
+    assert.equal($("go").disabled,false);await $("go").listeners.click();await tick();
+    assert.equal($("s-play").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");assert.equal($("secs").textContent,"25s");
+    $("ans").value="Coimbatoree";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("suggestions").children.length,1);assert.equal($("report").hidden,false);
+    await $("report").listeners.click();assert.equal($("report").hidden,true);
+    $("suggestions").children[0].listeners.click();assert.equal($("ans").value,"Coimbatore");
+    $("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
+    assert.equal($("stamp").textContent,"Rare");assert.match($("rpts").textContent,/75 points/);
+    assert.equal($("reveal").hidden,false);assert.equal($("ans").disabled,false);
+    await $("skip").listeners.click();await tick();
+    assert.equal($("s-end").hidden,false);assert.equal($("rows").children.length,2);
+    await $("copy").listeners.click();assert.match(shared(),/75\/200 points/);assert.ok(!shared().includes("Coimbatore"));
+    assert.equal(calls.find(c=>c.path==="/daily/start").headers.Authorization,"Bearer guest-test");
+  });
+});
+test("expiry advances on server without resetting or blocking the next prompt",async()=>{
+  let reads=0;const expired={...second,total_points:0,accepted:0,server_time:date+"T12:00:25Z",deadline_at:date+"T12:00:50Z",results:[{position:1,prompt:base.current_question.prompt,outcome:"timed_out"}]};
+  await withApp("timer",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/daily/start")return base;
+    if(path.startsWith("/daily/scorecard")){reads++;return expired}
+    throw Error(path);
+  },async({$,clock})=>{
+    await $("go").listeners.click();$("ans").value="not submitted";
+    clock(24000);assert.equal($("secs").textContent,"1s");
+    clock(25000);assert.equal($("ans").disabled,true);await tick();
+    assert.equal(reads,1);assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
+    assert.equal($("stamp").textContent,"Drifted");assert.equal($("rans").textContent,"Time ran out.");
+    assert.equal($("ans").value,"");assert.equal($("ans").disabled,false);
+    clock(26000);assert.equal($("secs").textContent,"24s");assert.equal(reads,1);
+  });
+});
+test("practice uses real validation endpoint and stays unranked",async()=>{
+  await withApp("practice",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"spare",prompt:"Practice question",category:"cinema"}]};
+    if(path==="/practice/check"){assert.equal(body.question_id,"spare");return {match:{status:"accepted",answer:{name:"Correct"}}}}
+    throw Error(path);
+  },async({$,calls})=>{
+    await $("practice").listeners.click();assert.equal($("pprac").textContent,"Practice · not counted");
+    $("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("s-end").hidden,false);assert.match($("e-sub").textContent,/1 of 1 correct/);
+    assert.equal($("prof").parentElement.hidden,true);
+    assert.ok(!calls.some(c=>c.path==="/daily/start"||c.path==="/daily/answer"));
+  });
+});

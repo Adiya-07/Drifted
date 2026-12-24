@@ -1,8 +1,8 @@
-# Niche (Tea Kadai engine)
+# Drifted
 
-Niche is a daily rarity trivia game built around South Indian knowledge and culture.
+Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.1 — Playable Niche interface
+## Current milestone: Phase 3.3 — Drifted
 
 The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
@@ -34,32 +34,35 @@ python -m pip install -r requirements.txt
 python -m uvicorn engine.api:create_app --factory --host 127.0.0.1 --port 8000 --no-proxy-headers
 ```
 
-Open **http://127.0.0.1:8000/**. The browser uses the existing guest-session
-API and server deadline. It stores the guest token and reaction language on
-this device. No account or deployment is required for local play.
+Open **http://127.0.0.1:8000/**. Drifted uses the uploaded ocean-column design:
+the animated depth ruler, drifting marine snow, progressive darkness, "Cast off",
+"Drop it", and the original tier vocabulary: Obvious, Familiar, Uncommon, Rare,
+Trench (10, 25, 50, 75, 100 points). The API still uses the stable tier IDs and
+verified frequency-derived scoring. No account is required; the guest token
+persists on this device.
 
-To preview all tea outcomes independently of real player statistics, open
-**http://127.0.0.1:8000/static/preview.html**. The preview does not contact
-the scoring API or record observations.
+Seven prompts are standard for new daily challenges. Each has an independent,
+server-enforced 25-second timer. Correct answers, skips and automatic timeouts
+advance immediately. The previous answer's coloured stamp appears below the
+new prompt, so the reveal never consumes a separate timer window. The ocean
+descends in real time by the scored depth; the completion screen shows the
+actual descent profile, resolved prompt/answer log and spoiler-free share text.
 
-The displayed score is the server's accumulated rarity points divided by ten
-(800 maximum for a fully ranked eight-question daily). Below 600, the spoon
-does not dissolve the sugar; at 600 it dissolves 25%, at 700 half, and at 800
-all. A practice round has no rarity score and does not simulate earned points.
-Real answer frequency observations are needed before any question is ranked.
+A maximum 700 points reaches 6,000 fathoms. Custom or historically frozen
+challenges keep their original question count; the scale adapts to that count.
+Unranked prompts have no invented rarity score. When no prompts are ranked,
+the result shows correctness instead of an artificial descent. Practice dive
+uses seven randomly selected, non-daily prompts where available, server
+validation, a local 25-second timer, and **no** daily scores, votes or streaks.
+The midnight countdown uses the server-defined India Standard Time boundary.
 
-The tea and steel spoon are original procedural Blender models. The browser
-animates rendered WebP layers rather than running a live 3D liquid/particle
-simulation. Animation respects reduced-motion preferences. To regenerate the
-artwork (optional; ordinary players do not need Blender or Pillow):
+The root `index.html` is the canonical interface. Run the Python API rather than
+opening the root HTML directly: a static-only host cannot validate or score the
+daily game. The previous illustrative chart and retired tea artwork are
+available in Git history, not used by the live game.
 
-```sh
-blender -b --python tools/render_tea.py -- --output build/tea-renders --size 550 --samples 80
-python -m pip install Pillow
-python tools/prepare_tea.py build/tea-renders
-```
-
-Browser score/clock unit tests: `node --test tests/test_frontend.mjs`.
+Browser-controller and presentation tests:
+`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs`.
 
 ## Quick start
 
@@ -186,7 +189,7 @@ The private store is `build/rarity.sqlite3` (override via global `--rarity-db PA
 
 ## Phase 2.2 — Daily rounds
 
-New default challenges rotate through eight distinct questions (two geography and six cinema, or fewer only if the catalog is smaller) and reset at midnight India Standard Time (UTC+05:30). Because the playtest catalog contains only 17 questions, prompts will repeat across dates; more source-backed categories are needed for variety. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. New challenges use `daily-v2` with a frozen 300-second duration.
+New default challenges rotate through seven distinct questions (two geography and five cinema, or fewer only if the catalog is smaller) and reset at midnight India Standard Time (UTC+05:30). Because the playtest catalog contains only 17 questions, prompts will repeat across dates; more source-backed categories are needed for variety. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. New challenges use `daily-v3`: an independent 25-second window for each question.
 
 Try a curated local round using an isolated demo database (do this before starting that day's demo challenge):
 
@@ -202,13 +205,13 @@ python -m engine --rarity-db build/demo.sqlite3 daily-streak player001
 
 Replace `CHALLENGE_ID` with the returned ID, and use an opaque stable participant identifier rather than personal info. For a normal automatic challenge, omit the publish command and read the current prompt from `daily-start`. Use `daily-today` to inspect publication status, `daily-scorecard PLAYER --date YYYY-MM-DD` to view a historical round, and `--locale ml` (or any supported locale) to change reaction labels.
 
-Only the current prompt and the player's own resolved results are returned. A wrong, ambiguous or typo-confirmation response does not consume a question: the player can enter an answer again or explicitly pass. A valid accepted or passed pick is final. Identical retries are idempotent; a challenge ID prevents a stale submission crossing into a new day. A new round gets a single **five-minute countdown**, starting when that player first starts the round. Reopening or refreshing never resets it; wrong answers, confirmations, passing and reporting do not pause it. The persisted deadline is the earlier of start + 300 seconds and midnight IST. Round responses include `deadline_at` (UTC ISO timestamp) and `remaining_seconds` (rounded up for display). At or after the deadline, new picks are refused even if a future frontend clock is altered. An identical retry of an already accepted or passed pick remains idempotent. Daily picks are independent of standalone snapshot plays, but at most one calibration observation per participant and exact question fingerprint still counts.
+Only the current prompt and the player's own resolved results are returned. A wrong, ambiguous or typo-confirmation response does not consume a question: the player can enter an answer again or explicitly pass. A valid accepted or passed pick is final. Identical retries are idempotent; a challenge ID prevents a stale submission crossing into a new day. Each new question gets **25 seconds**, starting at the round start or the preceding question’s resolution. Correct answers and skips immediately open the next window. Unresolved attempts and reports never pause or reset the current timer. At the deadline, the engine records a timeout and opens the next question; closing the page does not stop elapsed windows. Midnight IST caps every deadline. Round responses include `timer_mode`, `question_duration_seconds`, the current `deadline_at` (UTC ISO timestamp) and `remaining_seconds` (rounded up for display). Late submissions cannot change a timed-out question or consume the next question; identical retries of accepted or skipped picks remain idempotent. Timeouts never contribute calibration observations. Daily picks are independent of standalone snapshot plays, but at most one calibration observation per participant and exact question fingerprint still counts.
 
-On expiry, the engine finalizes the round at its deadline and displays unattempted slots as timed out (⌛). These are not fake picks or votes. A completed scorecard includes correctness, passes, timed-out slots, completion reason, ranked question coverage, points from ranked answers only, and a spoiler-free emoji share string. If every question is unranked, total points are null, not zero. A streak requires a completed daily round (including timeout completion) with at least one accepted answer; a player who has not finished today retains yesterday's streak until the day ends. A cold-start correct answer still qualifies.
+On question expiry, the engine records a distinct timed-out slot (⌛), advances to the next window, and completes the round only when all slots are resolved. Missed windows cannot create rarity votes. Historical round-timed challenges still finalize at their shared deadline. A completed scorecard includes correctness, passes, timed-out slots, completion reason, ranked question coverage, points from ranked answers only, and a spoiler-free emoji share string. If every question is unranked, total points are null, not zero. A streak requires a completed daily round (including timeout completion) with at least one accepted answer; a player who has not finished today retains yesterday's streak until the day ends. A cold-start correct answer still qualifies.
 
-Use `daily-report CHALLENGE_ID PLAYER POSITION ANSWER --source URL --note NOTE` to submit an unresolved answer against the exact frozen question to the private review queue. An unresolved answer at the last displayed position can still be reported after the countdown on the same day. Reports never alter the active challenge or grant points automatically. Approved corrections affect future releases, subject to review and a new question fingerprint.
+Use `daily-report CHALLENGE_ID PLAYER POSITION ANSWER --source URL --note NOTE` to submit an unresolved answer against the exact frozen question to the private review queue. In question-timed rounds, reports must target the currently unresolved question before its deadline. Historical round-timed challenges retain their previous report behavior. Reports never alter the active challenge or grant points automatically. Approved corrections affect future releases, subject to review and a new question fingerprint.
 
-The shared rarity SQLite store also holds daily challenge, round and pick records. The CLI is for local trusted playtesting; it is not yet a secure public service, nor does it render a live ticking timer. The web API enforces the engine deadline using server time; the forthcoming frontend will display the countdown. A public API needs server-managed identities, rate limiting, moderation access control and deployment. Do not expose operator commands or private databases to players.
+The shared rarity SQLite store also holds daily challenge, round and pick records. The CLI is for local trusted playtesting; it is not yet a secure public service, nor does it render a live ticking timer. The web API enforces the engine deadline using server time; the frontend displays the countdown. A public API needs server-managed identities, rate limiting, moderation access control and deployment. Do not expose operator commands or private databases to players.
 
 ## Phase 2.3 — Web API (local playtest)
 
@@ -227,9 +230,10 @@ Open [interactive API docs](http://127.0.0.1:8000/docs). The CLI still works wit
 2. `POST /api/v1/daily/start` with `{"locale":"mixed"}` starts/resumes today's timer and returns the current prompt, challenge ID, position and server-issued deadline. The same token resumes the same round across app restarts.
 3. `POST /api/v1/daily/answer` with the returned `challenge_id`, integer `position`, answer text, and optional `locale`. Check `submission_status`: accepted, unresolved, duplicate, already_resolved or time_expired. The nested `scorecard` has the authoritative game state; unresolved answers include a `match` result with a suggestion only when appropriate.
 4. `POST /api/v1/daily/pass` uses the same challenge ID and position, without answer text.
-5. `GET /api/v1/daily/scorecard` reads the current or historical result, finalizing a timeout if needed.
+5. `GET /api/v1/daily/scorecard` reads the current or historical result, finalizing a timeout if needed. Resolved results include their frozen prompt and category.
+6. `GET /api/v1/practice/prompts` returns non-daily practice prompts without answer lists; `POST /api/v1/practice/check` with `question_id` and `answer` validates an answer without scoring or writing data. Both require a guest session.
 
-The client should render remaining time from `deadline_at` and `server_time` (UTC ISO timestamps), and refresh state when the countdown reaches zero. It must never send a player ID, clock, answer ID, score, snapshot ID or rarity count. A client changing its own clock cannot extend the server deadline.
+The client should render remaining time from `deadline_at` and `server_time` (UTC ISO timestamps), and refresh state when the current countdown reaches zero to advance to the next question. It must never send a player ID, clock, answer ID, score, snapshot ID or rarity count. A client changing its own clock cannot extend the server deadline.
 
 | Method | Path (after /api/v1) | Guest token | Purpose |
 | --- | --- | --- | --- |
@@ -256,7 +260,7 @@ $env:TEAKADAI_ORIGINS = "http://localhost:5173"
 
 No cross-origin access is enabled by default; configure only exact origins, with no wildcard. Requests have an 8 KiB JSON body limit and bounded field lengths. Guest creation is budgeted at 20 per socket peer per hour and 120 globally per minute, reads 120 and writes 60 per guest per minute, reports five per guest per minute within the write budget. These are initial fixed-window playtest choices. Session secrets are stored only as hashes; peer budgets use a keyed digest rather than storing raw peer addresses. The local launch disables forwarded-header trust. Session tokens remain valid until revoked; losing the token loses access to the anonymous progress.
 
-This is a **local playtest API**, not a production security or scalability guarantee. Deploy behind HTTPS with trusted proxy configuration, production traffic/availability limits, account recovery, moderation controls, abuse prevention and data backups. Anonymous guest tokens and budgets do not prevent determined multi-device or IP-rotation abuse, so do not treat the resulting calibration as representative until recruiting and validating a real cohort. The timer is server-enforced; the visual game interface is not yet implemented.
+This is a **local playtest API**, not a production security or scalability guarantee. Deploy behind HTTPS with trusted proxy configuration, production traffic/availability limits, account recovery, moderation controls, abuse prevention and data backups. Anonymous guest tokens and budgets do not prevent determined multi-device or IP-rotation abuse, so do not treat the resulting calibration as representative until recruiting and validating a real cohort. The timer is server-enforced and displayed by the minimal web interface.
 
 ## Data model
 
