@@ -67,12 +67,9 @@ export function promptProgress(count,results,current=null){
   });
 }
 
-// The overview spaces named zones evenly; depth is interpolated within each labelled interval.
-export function mapPosition(depth){
-  const marks=[...ZONES.map(z=>z.at),MAX_DEPTH];
-  depth=Math.max(0,Math.min(MAX_DEPTH,Number.isFinite(depth)?depth:0));
-  for(let i=1;i<marks.length;i++){
-    if(depth<=marks[i])return ((i-1)+(depth-marks[i-1])/(marks[i]-marks[i-1]))/(marks.length-1)*100;
-  }
-  return 100;
+// Only ranked depths are scores. Exploration is a visual reward for correctness
+// when a whole round is unranked; it never alters receipts, points or sharing.
+export function displayDepth(card){
+  const s=summary(card);
+  return s.unranked?{depth:MAX_DEPTH*Math.max(0,Math.min(s.count,s.accepted))/s.count,scenic:true}:{depth:s.depth,scenic:false};
 }

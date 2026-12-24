@@ -45,14 +45,13 @@ Seven prompts are standard for new daily challenges. Each has an independent,
 server-enforced 25-second timer. Correct answers, skips and automatic timeouts
 advance immediately. The previous answer's coloured stamp appears below the
 new prompt, so the reveal never consumes a separate timer window. The ocean
-descends in real time by the scored depth with an original jellyfish scene,
-a coloured prompt track and a zone overview. The completion screen shows the
+descends visibly through a world-coordinate swimming-fish scene, with an original amber ray, a compact question panel and colour-coded prompt track. The completion screen shows the
 actual descent profile, resolved prompt/answer log and spoiler-free share text.
 
 A maximum 700 points reaches 6,000 fathoms. Custom or historically frozen
 challenges keep their original question count; the scale adapts to that count.
 Unranked prompts have no invented rarity score. When no prompts are ranked,
-the result shows correctness instead of an artificial descent. Practice dive
+the result shows correctness rather than a rarity score. Fully unranked and practice rounds also show explicitly labelled, visual-only exploration depth based on correct answers; it never affects scores, observations, or sharing. Practice dive
 uses seven randomly selected, non-daily prompts where available, server
 validation, a local 25-second timer, and **no** daily scores, votes or streaks.
 The midnight countdown uses the server-defined India Standard Time boundary.

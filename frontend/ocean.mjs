@@ -1,226 +1,178 @@
-// An original, lightweight procedural ocean scene. All motion is decorative;
-// depth targets come only from the authoritative scorecard.
+// Drifted's own dusk-to-trench scene. The camera follows the displayed depth,
+// while fish occupy world coordinates (rather than being stuck to the screen).
 import {MAX_DEPTH,ZONES,zoneOf,fmt} from "./result.mjs";
-
 const STOPS=[
-  [0,[13,64,80],[63,177,168]],
-  [109,[12,48,80],[50,145,208]],
-  [547,[19,30,79],[98,121,229]],
-  [2187,[29,21,62],[150,100,217]],
-  [3281,[36,17,50],[199,101,175]],
-  [6000,[30,17,32],[255,174,106]]
+  [0,[22,74,104],[115,206,207]],
+  [109,[17,58,93],[101,192,218]],
+  [547,[19,43,81],[99,145,222]],
+  [2187,[22,30,65],[145,136,227]],
+  [3281,[26,22,55],[183,144,217]],
+  [6000,[26,19,34],[241,163,119]]
 ];
-const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const mix=(a,b,f)=>a.map((v,i)=>Math.round(v+(b[i]-v)*f));
 const rgba=(c,a)=>"rgba("+c.join(",")+","+clamp(a,0,1)+")";
 const rgb=c=>"rgb("+c.join(",")+")";
-const rand=(min,max)=>min+Math.random()*(max-min);
-
-// Piecewise palette changes remain continuous as the player's score increases.
+const fract=v=>v-Math.floor(v);
+const noise=i=>fract(Math.sin(i*127.1+311.7)*43758.5453);
 export function oceanPalette(depth){
   const d=clamp(Number.isFinite(depth)?depth:0,0,MAX_DEPTH);
-  for(let i=1;i<STOPS.length;i++){
-    const a=STOPS[i-1],b=STOPS[i];
-    if(d<=b[0]){const f=(d-a[0])/(b[0]-a[0]);return {water:mix(a[1],b[1],f),light:mix(a[2],b[2],f)}}
-  }
+  for(let i=1;i<STOPS.length;i++){const a=STOPS[i-1],b=STOPS[i];if(d<=b[0]){const f=(d-a[0])/(b[0]-a[0]);return {water:mix(a[1],b[1],f),light:mix(a[2],b[2],f)}}}
   return {water:STOPS.at(-1)[1],light:STOPS.at(-1)[2]};
 }
-export function depthDuration(from,to){return from===to?0:clamp(650+Math.abs(to-from)*.65,750,1850)}
+export function depthDuration(from,to){return from===to?0:clamp(750+Math.abs(to-from)*.67,850,1850)}
 export function depthFrame(from,to,elapsed,duration){
   if(!duration||elapsed>=duration)return to;
-  const p=clamp(elapsed/duration,0,1),ease=p<.5?2*p*p:1-2*(1-p)*(1-p);
+  const p=clamp(elapsed/duration,0,1),ease=p*p*(3-2*p);
   return from+(to-from)*ease;
 }
-
+// Pure world-to-screen projection; descent makes a given fish rise out of frame.
+export function worldY(worldDepth,cameraDepth,anchor,scale){return anchor+(worldDepth-cameraDepth)*scale}
 export function createOcean(onDepth){
   const RM=globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches??false;
   const cv=document.getElementById("sea"),cx=cv?.getContext?.("2d");
-  let depth=0,target=0,from=0,start=0,duration=0,velocity=0,signal=null;
-  let reported=null;
+  let depth=0,target=0,from=0,start=0,duration=0,velocity=0,signal=null,reported=null,dirty=true,screen="intro";
+  let horizon=.72,horizonFrom=.72,horizonTo=.72,horizonStart=0;
   function emit(force=false){
     const text=fmt(depth),zone=zoneOf(depth).name+" zone";
     if(force||reported?.text!==text||reported?.zone!==zone||(depth===target&&reported?.depth!==depth)){reported={text,zone,depth};onDepth(text,zone,depth)}
   }
-  function reset(value=0){
-    target=depth=from=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);duration=velocity=0;signal=null;emit(true);dirty=true;
-  }
+  function reset(value=0){target=depth=from=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);duration=velocity=0;signal=null;emit(true);dirty=true}
   function setDepth(value){
-    const next=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);
-    if(next===target)return;
+    const next=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);if(next===target)return;
     from=depth;target=next;start=performance.now();duration=RM||!cx?0:depthDuration(from,target);dirty=true;
     if(!duration){depth=target;emit(true)}
   }
-  function react(color){
-    if(RM||!cx||!Array.isArray(color)||color.length!==3||!color.every(v=>Number.isFinite(v)&&v>=0&&v<=255))return;
-    signal={color:[...color],at:performance.now()};dirty=true;
+  function setScreen(next){
+    if(screen===next)return;screen=next;horizonFrom=horizon;horizonTo=next==="intro"?.72:.34;horizonStart=performance.now();
+    if(RM||!cx)horizon=horizonTo;dirty=true;
   }
-  let dirty=true;
-  if(!cx){emit(true);return {setDepth,reset,react}}
-
-  let W=0,H=0,DPR=1,RX=40,YM=0,PX=1;
-  let snow=[],glows=[];
+  function react(color,ranked=true){
+    if(RM||!cx||!Array.isArray(color)||color.length!==3||!color.every(v=>Number.isFinite(v)&&v>=0&&v<=255))return;
+    signal={color:[...color],at:performance.now(),ranked};dirty=true;
+  }
+  let W=0,H=0,DPR=1,PX=2.1,RX=30,snow=[];
+  emit(true);
+  if(!cx)return {setDepth,reset,react,setScreen};
   function resize(){
     W=Math.max(1,innerWidth);H=Math.max(1,innerHeight);DPR=Math.min(1.6,devicePixelRatio||1);
     cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);cx.setTransform(DPR,0,0,DPR,0,0);
-    RX=W<700?13:40;YM=H*.42;PX=W<700?2.4:3.8;
-    const n=RM?34:W<700?64:110;
-    snow=Array.from({length:n},()=>({x:rand(0,W),y:rand(0,H),z:rand(.2,1),r:rand(.5,1.9),phase:rand(0,Math.PI*2)}));
-    glows=Array.from({length:W<700?15:30},()=>({x:rand(W*.44,W),y:rand(0,H),r:rand(1.3,3.3),z:rand(.35,1),phase:rand(0,Math.PI*2)}));
-    dirty=true;
+    RX=W<650?10:Math.max(40,W*.048);PX=clamp(H/310,1.5,3.0);
+    snow=Array.from({length:RM?32:W<650?58:110},(_,i)=>({x:noise(i*4)*W,y:noise(i*4+1)*H,z:.2+noise(i*4+2)*.8,r:.5+noise(i*4+3)*1.25}));dirty=true;
   }
   addEventListener("resize",resize);resize();
-
-  function halo(x,y,r,color,opacity){
-    const g=cx.createRadialGradient(x,y,0,x,y,Math.max(1,r));
-    g.addColorStop(0,rgba(color,opacity));g.addColorStop(.38,rgba(color,opacity*.3));g.addColorStop(1,rgba(color,0));
-    cx.fillStyle=g;cx.fillRect(x-r,y-r,2*r,2*r);
+  function halo(x,y,r,color,alpha){
+    const g=cx.createRadialGradient(x,y,0,x,y,Math.max(1,r));g.addColorStop(0,rgba(color,alpha));g.addColorStop(1,rgba(color,0));cx.fillStyle=g;cx.fillRect(x-r,y-r,r*2,r*2);
   }
-  function waterline(y,t){
+  function sky(y,t){
     if(y<=0)return;
-    const sky=cx.createLinearGradient(0,0,0,y);
-    sky.addColorStop(0,"#061322");sky.addColorStop(1,"#163e50");
-    cx.fillStyle=sky;cx.beginPath();cx.moveTo(0,0);cx.lineTo(W,0);
-    for(let x=W;x>=0;x-=16)cx.lineTo(x,y+Math.sin(x/90+(RM?0:t/1900))*3);
+    const g=cx.createLinearGradient(0,0,0,Math.max(y,1));g.addColorStop(0,"#102537");g.addColorStop(.8,"#345b6b");g.addColorStop(1,"#597c84");
+    cx.fillStyle=g;cx.beginPath();cx.moveTo(0,0);cx.lineTo(W,0);
+    for(let x=W;x>=0;x-=12)cx.lineTo(x,y+Math.sin(x/120+t/1800)*3);
     cx.lineTo(0,y);cx.closePath();cx.fill();
-    cx.strokeStyle="rgba(144,235,231,.38)";cx.lineWidth=1.3;cx.beginPath();
-    for(let x=0;x<=W;x+=12){const yy=y+Math.sin(x/90+(RM?0:t/1900))*3;if(x)cx.lineTo(x,yy);else cx.moveTo(x,yy)}
-    cx.stroke();
+    if(screen==="intro"){
+      const moonX=W*.82,moonY=y*.24,r=clamp(W*.035,22,54);
+      halo(moonX,moonY,r*3.4,[247,208,152],.18);cx.fillStyle="#efd1a3";cx.beginPath();cx.arc(moonX,moonY,r,0,Math.PI*2);cx.fill();
+      for(let i=0;i<30;i++){const x=noise(i+60)*W,yy=noise(i+120)*y*.43;cx.fillStyle="rgba(232,230,202,.34)";cx.fillRect(x,yy,1.2,1.2)}
+      // Quiet, layered coastline silhouettes; no copied boat, sprite or scanlines.
+      for(let k=0;k<2;k++){
+        cx.fillStyle=k?"#213c46":"#34535e";cx.beginPath();cx.moveTo(0,y);
+        for(let x=0;x<=W*.33;x+=14){const f=x/(W*.33),yy=y-Math.max(0,(1-f)*(35+26*Math.sin(x*.014+k)+14*Math.cos(x*.032+k)));cx.lineTo(x,yy)}
+        cx.lineTo(W*.33,y);cx.closePath();cx.fill();
+      }
+    }
+    cx.strokeStyle="#bcd9d67a";cx.lineWidth=1;cx.beginPath();
+    for(let x=0;x<=W+12;x+=12){let yy=y+Math.sin(x/120+t/1800)*3;if(x)cx.lineTo(x,yy);else cx.moveTo(x,yy)}cx.stroke();
   }
-
-  // Hand-drawn jelly silhouettes, gently pulsing rather than mimicking another game's mascot.
-  function jelly(x,y,size,color,opacity,phase,t){
-    const wobble=RM?0:Math.sin(t/2100+phase);
-    cx.save();cx.translate(x,y);cx.scale(size/100,size/100);cx.rotate(.055*wobble);
-    const stretch=1+.065*wobble;
-    cx.scale(stretch,1/stretch);
-    const bell=cx.createLinearGradient(0,-52,0,13);
-    bell.addColorStop(0,rgba(color,.34*opacity));bell.addColorStop(.65,rgba(color,.1*opacity));bell.addColorStop(1,rgba(color,.025*opacity));
-    cx.beginPath();cx.moveTo(-48,4);cx.bezierCurveTo(-51,-22,-34,-47,0,-49);cx.bezierCurveTo(34,-47,51,-22,48,4);
-    cx.bezierCurveTo(36,14,24,-1,12,8);cx.bezierCurveTo(4,14,-4,14,-12,8);cx.bezierCurveTo(-24,-1,-36,14,-48,4);
-    cx.closePath();cx.fillStyle=bell;cx.fill();cx.strokeStyle=rgba(color,.52*opacity);cx.lineWidth=1.1;cx.stroke();
-    // Rib lines within the translucent bell.
-    for(let j=-2;j<=2;j++){
-      cx.beginPath();cx.moveTo(0,-44);cx.bezierCurveTo(j*10,-34,j*20,-9,j*19,4);cx.strokeStyle=rgba(color,.2*opacity);cx.lineWidth=.75;cx.stroke();
-    }
-    for(let j=-4;j<=4;j++){
-      const xx=j*9,len=34+(4-Math.abs(j))*11+((j+4)%3)*10;
-      cx.beginPath();cx.moveTo(xx,5);
-      cx.bezierCurveTo(xx+Math.sin(phase+j+t/2100)*14,16,xx-Math.cos(phase+j+t/2700)*18,len*.65,xx+Math.sin(j+phase+t/3000)*21,len);
-      cx.strokeStyle=rgba(color,(j%2?.28:.43)*opacity);cx.lineWidth=j%2?.8:1.35;cx.stroke();
-    }
-    for(let j=-2;j<=2;j++){
-      cx.beginPath();cx.arc(j*15,5+Math.sin(j)*2,1.6,0,Math.PI*2);cx.fillStyle=rgba(color,.73*opacity);cx.fill();
-    }
+  function fish(x,y,size,dir,phase,t,color,alpha,deep=false){
+    const tail=(RM?0:Math.sin(t*0.006+phase))*size*.2;
+    cx.save();cx.translate(x,y);cx.scale(dir,1);
+    cx.fillStyle=rgba(color,alpha);
+    cx.beginPath();cx.moveTo(size*.75,0);cx.quadraticCurveTo(size*.1,-size*.52,-size*.7,-size*.08);cx.quadraticCurveTo(size*.02,size*.45,size*.75,0);cx.closePath();cx.fill();
+    cx.beginPath();cx.moveTo(-size*.57,0);cx.lineTo(-size*1.22,-size*.4+tail);cx.lineTo(-size*1.05,0);cx.lineTo(-size*1.22,size*.36+tail);cx.closePath();cx.fill();
+    cx.strokeStyle=rgba(color,alpha*.64);cx.lineWidth=.9;cx.beginPath();cx.moveTo(-size*.05,-size*.12);cx.lineTo(-size*.28,-size*.55);cx.stroke();
+    cx.fillStyle=deep?rgba([171,232,218],alpha*.85):rgba([148,193,197],alpha*.38);cx.beginPath();cx.arc(size*.42,-size*.055,Math.max(.65,size*.075),0,Math.PI*2);cx.fill();
+    if(deep){cx.strokeStyle=rgba([160,220,218],alpha*.56);cx.beginPath();cx.moveTo(-size*.49,size*.13);cx.quadraticCurveTo(0,size*.23,size*.43,size*.07);cx.stroke()}
     cx.restore();
   }
-  function shoal(t,light,visibility){
-    if(visibility<.02)return;
-    const drift=RM?0:Math.sin(t/4800)*W*.025;
-    for(let i=0;i<12;i++){
-      const x=W*(.60+((i*73)%33)/100)+drift,y=H*(.66+Math.sin(i*2.3)*.13)+Math.sin(i+t/2300)*8;
-      const s=(W<700?4:7)+(i%4)*2;
-      cx.save();cx.translate(x,y);cx.rotate(Math.sin(i)*.16);cx.fillStyle=rgba(light,visibility*(.14+(i%4)*.055));
-      cx.beginPath();cx.ellipse(0,0,s,s*.38,0,0,Math.PI*2);cx.fill();
-      cx.beginPath();cx.moveTo(-s*.75,0);cx.lineTo(-s*1.65,-s*.5);cx.lineTo(-s*1.65,s*.5);cx.closePath();cx.fill();cx.restore();
+  function wildlife(t,pal,anchor){
+    // Seeded groups exist at fixed fathoms, so the player actually passes them.
+    const min=Math.max(4,depth-anchor/PX-50),max=Math.min(MAX_DEPTH,depth+(H-anchor)/PX+50);
+    const first=Math.max(0,Math.floor(min/42)-1),last=Math.ceil(max/42);
+    for(let band=first;band<=last;band++){
+      const d=band*42+10+noise(band*3+3)*22,dir=noise(band*3+5)>.5?1:-1;
+      const deep=d>=547,group=deep?2+(band%3):3+band%5;
+      const travel=(RM?0:t/1000)*(deep?10:18)+noise(band*3+7)*(W+120);
+      const leader=((travel%(W+160))+W+160)%(W+160)-80;
+      const color=deep?mix(pal.light,[31,52,70],.38):mix(pal.water,[4,19,30],.79);
+      for(let j=0;j<group;j++){
+        const x=dir===1?leader-j*33:W-leader+j*33;
+        const y=worldY(d+j*4+Math.sin((RM?0:t)/1700+j)*2,depth,anchor,PX);
+        if(x<-35||x>W+35||y<0||y>H+30)continue;
+        const sz=(W<650?6:10)+noise(band*7+j)*8;
+        fish(x,y,sz,dir,j+band,t,color,deep?.67:.83,deep);
+      }
     }
   }
-  function creatures(t,light){
-    const mobile=W<700,fade=mobile?.48:1,depthShift=depth/650;
-    const tt=RM?0:t;
-    shoal(tt,light,clamp(1-depth/1800,0,1)*fade);
-    const items=[
-      {x:.77,y:.48,size:mobile?75:Math.min(W*.13,182),p:1.1,a:.82},
-      {x:.92,y:.7,size:mobile?52:Math.min(W*.088,118),p:3.5,a:.52},
-      {x:.61,y:.83,size:mobile?32:Math.min(W*.05,75),p:4.9,a:.39},
-      {x:.9,y:.25,size:mobile?38:Math.min(W*.045,66),p:2.6,a:.34}
-    ];
-    for(const o of items){
-      const x=W*o.x+Math.sin(tt/4700+o.p+depthShift)*W*.015;
-      const y=H*o.y+Math.sin(tt/3600+o.p+depthShift*.7)*H*.035;
-      const c=mix(light,[197,247,255],.25+(o.p%2)*.12);
-      halo(x,y,o.size*1.6,c,.09*o.a*fade);
-      jelly(x,y,o.size,c,o.a*fade,o.p,tt);
-    }
-  }
-  function currents(t,color){
-    const tt=RM?0:t;
-    for(let i=0;i<6;i++){
-      const y=H*(.17+i*.145),amp=12+i*5,phase=tt/8500+i;
-      cx.beginPath();cx.moveTo(W*.45,y);
-      for(let x=W*.45;x<=W+20;x+=18){cx.lineTo(x,y+Math.sin(x/165+phase)*amp)}
-      cx.strokeStyle=rgba(color,.045+(i%2)*.018);cx.lineWidth=1;cx.stroke();
-    }
+  // A small amber ray is Drifted's original protagonist. It banks and tucks
+  // its wings while the world scrolls upward with each earned depth change.
+  function ray(t){
+    if(screen==="intro")return;
+    const x=W*(W<650?.73:.73),baseY=H*(W<650?.53:.56),moving=clamp(Math.abs(velocity)/850,0,1);
+    const age=signal?clamp((t-signal.at)/1100,0,1):1;
+    const kick=signal?Math.sin(age*Math.PI)*20:0;
+    const y=baseY+Math.sin(t/1400)*4+moving*32+kick;
+    const s=W<650?12:19,flap=(RM?0:Math.sin(t/(moving>0.1?125:230)))*s*.22;
+    if(signal&&age<1)halo(x,y,90,signal.color,.24*(1-age));
+    halo(x,y,s*3.5,[246,174,93],.11);
+    cx.save();cx.translate(x,y);cx.rotate(.20+moving*.37);cx.lineWidth=1.25;
+    // Tapering whip tail and a forked diamond-shaped body, seen from above.
+    cx.strokeStyle="#b7774d";cx.beginPath();cx.moveTo(-s*.35,s*.50);cx.quadraticCurveTo(-s*.65,s*1.15,-s*.25,s*1.85);cx.quadraticCurveTo(s*.1,s*2.2,-s*.14,s*2.55);cx.stroke();
+    cx.fillStyle="#d28a51";cx.beginPath();cx.moveTo(0,-s*.70);cx.quadraticCurveTo(s*.47,-s*.9,s*1.7,-s*.02+flap);cx.quadraticCurveTo(s*.85,s*.03,s*.36,s*.64);cx.quadraticCurveTo(0,s*.79,-s*.36,s*.64);cx.quadraticCurveTo(-s*.85,s*.03,-s*1.7,-s*.02+flap);cx.quadraticCurveTo(-s*.47,-s*.9,0,-s*.70);cx.closePath();cx.fill();
+    cx.strokeStyle="#f3ca98";cx.stroke();cx.fillStyle="#f0b978";cx.beginPath();cx.ellipse(0,-s*.04,s*.43,s*.60,0,0,Math.PI*2);cx.fill();
+    cx.fillStyle="#492f2e";for(const dir of [-1,1]){cx.beginPath();cx.arc(dir*s*.24,-s*.34,s*.08,0,Math.PI*2);cx.fill()}
+    cx.strokeStyle="#f7d9a5a0";cx.beginPath();cx.moveTo(-s*1.28,flap);cx.quadraticCurveTo(-s*.66,-s*.1,0,s*.35);cx.quadraticCurveTo(s*.66,-s*.1,s*1.28,flap);cx.stroke();cx.restore();
+    if(signal&&age>=1)signal=null;
   }
   function draw(t,dt){
-    const pal=oceanPalette(depth),ySurface=YM-depth*PX,yBottom=YM+(MAX_DEPTH-depth)*PX;
-    const bg=cx.createLinearGradient(0,0,W*.94,H);
-    bg.addColorStop(0,rgb(mix(pal.water,[2,7,18],.75)));bg.addColorStop(.48,rgb(mix(pal.water,[4,9,23],.35)));bg.addColorStop(1,rgb(mix(pal.water,[3,8,20],.08)));
-    cx.fillStyle=bg;cx.fillRect(0,0,W,H);
-    halo(W*.81,H*.51,Math.max(W,H)*.64,pal.light,.29);
-    halo(W*.98,H*.86,Math.max(W,H)*.36,pal.light,.14);
-    const rays=clamp(1-depth/700,0,1);
-    if(rays>.02){
-      cx.save();cx.globalCompositeOperation="screen";
-      const top=Math.max(0,ySurface);
-      for(let i=0;i<5;i++){
-        const x=W*(.56+i*.105)+Math.sin((RM?0:t)/5100+i)*30;
-        const g=cx.createLinearGradient(0,top,0,H);g.addColorStop(0,rgba([151,238,232],rays*.1));g.addColorStop(1,"rgba(151,238,232,0)");
-        cx.fillStyle=g;cx.beginPath();cx.moveTo(x,top);cx.lineTo(x+27,top);cx.lineTo(x+180+i*20,H);cx.lineTo(x+112+i*20,H);cx.closePath();cx.fill();
-      }
-      cx.restore();
-    }
-    waterline(ySurface,t);
-    currents(t,pal.light);creatures(t,pal.light);
-    // Bounded motion on each frame; high scores feel like a descent, not a flash.
-    const speed=RM?0:Math.min(1800,Math.abs(velocity)*PX),tt=RM?0:t;
+    const pal=oceanPalette(depth),anchor=H*horizon,surface=worldY(0,depth,anchor,PX),bottom=worldY(MAX_DEPTH,depth,anchor,PX)+H*.30,tt=RM?0:t;
+    const grad=cx.createLinearGradient(0,0,0,H);grad.addColorStop(0,rgb(mix(pal.water,[5,16,32],.30)));grad.addColorStop(.62,rgb(pal.water));grad.addColorStop(1,rgb(mix(pal.water,[3,10,25],.52)));cx.fillStyle=grad;cx.fillRect(0,0,W,H);
+    halo(W*.52,H*.32,Math.max(W,H)*.68,pal.light,.11);
+    const light=clamp(1-depth/900,0,1);
+    if(light>.01){cx.save();cx.globalCompositeOperation="screen";for(let i=0;i<6;i++){
+      const x=W*(i*.19-.08)+Math.sin(tt/5100+i)*20,top=Math.max(0,surface);
+      const g=cx.createLinearGradient(0,top,0,H);g.addColorStop(0,rgba([160,222,223],.11*light));g.addColorStop(1,"rgba(160,222,223,0)");cx.fillStyle=g;cx.beginPath();cx.moveTo(x,top);cx.lineTo(x+29,top);cx.lineTo(x+160,H);cx.lineTo(x+76,H);cx.closePath();cx.fill();
+    }cx.restore()}
+    wildlife(tt,pal,anchor);
+    // Marine snow speeds up during the plunge; no flashing or timer blocking.
+    const speed=RM?0:Math.min(Math.abs(velocity)*PX,2200);
     for(const p of snow){
-      p.y-=(RM?0:7*p.z+speed*.27*p.z)*dt;p.x+=(RM?0:Math.sin(tt/2100+p.phase)*4*p.z)*dt;
-      if(p.y<-25){p.y=H+rand(0,25);p.x=rand(0,W)}if(p.x<0)p.x=W;if(p.x>W)p.x=0;
-      const a=.12+.35*p.z,len=Math.min(28,speed*p.z*.02);
-      if(len>3){cx.strokeStyle=rgba(pal.light,a);cx.lineWidth=p.r*.65;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(p.x,p.y+len);cx.stroke()}
-      else{cx.fillStyle=rgba([200,226,235],a);cx.beginPath();cx.arc(p.x,p.y,p.r*p.z+.35,0,Math.PI*2);cx.fill()}
+      p.y-=((RM?0:5)+speed*.34)*p.z*dt;if(p.y<-24){p.y+=H+48;p.x=(p.x+W*.37)%W}
+      if(p.y<surface)continue;
+      const len=Math.min(45,speed*p.z*.028),a=.18+p.z*.28;cx.strokeStyle=rgba(pal.light,a);cx.fillStyle=rgba([203,229,233],a);
+      cx.beginPath();if(len>3){cx.moveTo(p.x,p.y);cx.lineTo(p.x,p.y+len);cx.lineWidth=p.r*.8;cx.stroke()}else{cx.arc(p.x,p.y,p.r*p.z+.35,0,Math.PI*2);cx.fill()}
     }
-    for(const g of glows){
-      g.y-=(RM?0:3*g.z+speed*.05*g.z)*dt;if(g.y<-12){g.y=H+12;g.x=rand(W*.45,W)}
-      const a=RM?.48:.28+.35*(.5+.5*Math.sin(tt/1900+g.phase));
-      halo(g.x,g.y,g.r*4,pal.light,a*.25);cx.fillStyle=rgba(pal.light,a*.75);cx.beginPath();cx.arc(g.x,g.y,g.r*.45,0,Math.PI*2);cx.fill();
+    sky(surface,tt);
+    if(bottom<H+50){
+      for(let k=0;k<2;k++){cx.fillStyle=k?"#100f1b":"#1b1827";cx.beginPath();cx.moveTo(0,H+3);cx.lineTo(0,bottom);for(let x=0;x<=W+20;x+=16)cx.lineTo(x,bottom+Math.sin(x*.018+k*1.7)*13+Math.sin(x*.007)*12+k*18);cx.lineTo(W,H+3);cx.closePath();cx.fill()}
     }
-    if(signal){
-      const f=(t-signal.at)/950;
-      if(f>=1)signal=null;
-      else{halo(W*.8,H*.45,Math.max(W,H)*(.18+.2*Math.max(0,f)),signal.color,.30*(1-Math.max(0,f)));cx.strokeStyle=rgba(signal.color,.15*(1-Math.max(0,f)));cx.lineWidth=1.7;cx.beginPath();cx.arc(W*.8,H*.45,30+190*Math.max(0,f),0,Math.PI*2);cx.stroke()}
+    if(screen!=="intro"){
+      // One quiet scale on the left, not a separate sidebar.
+      cx.strokeStyle="#d5e7e654";cx.fillStyle="#c4dbddaa";cx.lineWidth=1;cx.font='11px ui-monospace,monospace';cx.textAlign="left";
+      const fmin=Math.max(0,Math.ceil((depth-anchor/PX)/25)*25),fmax=Math.min(MAX_DEPTH,depth+(H-anchor)/PX);
+      cx.beginPath();cx.moveTo(RX,Math.max(0,surface));cx.lineTo(RX,Math.min(H,bottom));cx.stroke();
+      for(let f=fmin;f<=fmax;f+=25){const y=worldY(f,depth,anchor,PX),major=f%100===0;cx.beginPath();cx.moveTo(RX,y);cx.lineTo(RX+(major?10:4),y);cx.stroke();if(major&&W>=650)cx.fillText(fmt(f)+" fm",RX+15,y+4)}
+      ray(tt);
     }
-    if(yBottom<H+20){
-      cx.fillStyle="#060813";cx.beginPath();cx.moveTo(0,H+2);cx.lineTo(0,yBottom);
-      for(let x=0;x<=W;x+=18)cx.lineTo(x,yBottom+Math.sin(x*.025)*5+Math.sin(x*.009)*11);
-      cx.lineTo(W,H+2);cx.closePath();cx.fill();cx.fillStyle=rgba(pal.light,.85);cx.font='500 10px "DM Mono",monospace';cx.textAlign="right";cx.fillText("CHALLENGER DEEP · 6,000 FM",W-15,yBottom-12);
-    }
-    // Local scale follows the descent. The web UI supplies the full-zone overview.
-    cx.font='400 10px "DM Mono",monospace';cx.lineWidth=1;cx.textAlign="right";
-    for(const z of ZONES.slice(1)){
-      const y=YM+(z.at-depth)*PX;if(y<-20||y>H+20)continue;
-      cx.strokeStyle=rgba(pal.light,.2);cx.setLineDash([3,7]);cx.beginPath();cx.moveTo(RX,y);cx.lineTo(W,y);cx.stroke();cx.setLineDash([]);
-      if(W>700){cx.fillStyle=rgba(pal.light,.7);cx.fillText(z.name.toUpperCase()+" · "+fmt(z.at)+" FM",W-14,y-8)}
-    }
-    cx.textAlign="left";cx.strokeStyle="rgba(173,213,230,.42)";cx.fillStyle="rgba(207,232,241,.72)";
-    cx.beginPath();cx.moveTo(RX,Math.max(0,ySurface));cx.lineTo(RX,Math.min(H,yBottom));cx.stroke();
-    const fmin=Math.max(0,Math.floor((depth-YM/PX)/10)*10),fmax=Math.min(MAX_DEPTH,depth+(H-YM)/PX);
-    for(let f=fmin;f<=fmax;f+=10){
-      const y=YM+(f-depth)*PX,major=f%50===0,label=f%100===0;
-      cx.beginPath();cx.moveTo(RX,y);cx.lineTo(RX+(label?14:major?9:4),y);cx.lineWidth=label?1.4:.8;cx.stroke();
-      if(label&&W>=700)cx.fillText(fmt(f),RX+19,y+3.5);
-    }
-    cx.fillStyle=rgb(pal.light);cx.beginPath();cx.moveTo(RX-10,YM-6);cx.lineTo(RX+3,YM);cx.lineTo(RX-10,YM+6);cx.closePath();cx.fill();cx.fillRect(RX,YM-1,W<700?15:26,2);
   }
-
   let last=performance.now(),lastDraw=0;
   function frame(t){
     const dt=clamp((t-last)/1000,0,.05),old=depth;last=t;
+    horizon=depthFrame(horizonFrom,horizonTo,t-horizonStart,RM?0:1100);
     depth=depthFrame(from,target,t-start,duration);velocity=dt?(depth-old)/dt:0;emit();
-    // Render at ~30 FPS, and once per state change with reduced motion.
     if(!document.hidden&&(dirty||(!RM&&t-lastDraw>=31))){draw(t,clamp((t-lastDraw)/1000,0,.05));dirty=false;lastDraw=t}
     requestAnimationFrame(frame);
   }
-  emit(true);requestAnimationFrame(frame);
-  return {setDepth,reset,react};
+  requestAnimationFrame(frame);
+  return {setDepth,reset,react,setScreen};
 }

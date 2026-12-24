@@ -1,22 +1,20 @@
-import {fmt,zoneOf,TIERS,MAX_DEPTH,fathoms,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,mapPosition,ZONES} from "./result.mjs";
+import {fmt,zoneOf,MAX_DEPTH,fathoms,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,displayDepth} from "./result.mjs";
 import {createOcean} from "./ocean.mjs";
 
 const $=id=>document.getElementById(id);
 const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
 const S={token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null};
 function paintDepth(text,zone,depth){
-  $("depth").textContent=text;$("zone").textContent=zone;
-  $("map-percent").textContent=Math.round(depth/MAX_DEPTH*100)+"%";
-  const fraction=mapPosition(depth)+"%";
-  $("map-marker").style.top=fraction;$("map-fill").style.height=fraction;
-  const active=zoneOf(depth).name.toLowerCase();
-  for(const z of ZONES){$("zone-"+z.name.toLowerCase()).classList.toggle("active",z.name.toLowerCase()===active)}
+  $("depth").textContent=text+" fm";$("zone").textContent=zone;
 }
 const ocean=createOcean(paintDepth);
-const category=q=>({geography:"Geography",cinema:"Cinema"}[q?.category]||"Trivia");
-const words=["zero","one","two","three","four","five","six","seven","eight","nine","ten"];
-const dateText=date=>new Intl.DateTimeFormat("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(date+"T00:00:00Z"));
 const diveNumber=date=>Math.round((Date.parse(date+"T00:00:00Z")-Date.UTC(2026,11,1))/864e5)+1;
+function updateDepth(card){
+  const v=displayDepth(card);
+  $("depth-label").textContent=v.scenic?"Exploration · not scored":"Depth";
+  $("score").textContent=v.scenic?"—":String(summary(card).points);
+  ocean.setDepth(v.depth);
+}
 function storeToken(token){S.token=token;storage.set("drifted-guest",token);storage.set("niche-guest",null)}
 async function api(path,{method="GET",body,auth=true}={}){
   const headers={};if(auth&&S.token)headers.Authorization="Bearer "+S.token;
@@ -27,7 +25,7 @@ async function api(path,{method="GET",body,auth=true}={}){
   return data;
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
-function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}for(const id of ["intro","play","end"])$("s-"+id).hidden=id!==screen;$("dive-map").hidden=screen==="end"}
+function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=screen==="intro";for(const id of ["intro","play","end"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){$("hint").textContent=text;$("hint").classList.toggle("err",err)}
 function clearAnswer(clear=true){S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();hint();if(clear)$("ans").value=""}
@@ -55,19 +53,11 @@ async function run(task,retry=null){
 function updateDay(daily){
   S.daily=daily;
   S.dayClock={deadline:daily.ends_at,server:daily.server_time,received:performance.now()};
-  if(daily.date)$("eyebrow").textContent="Nº "+diveNumber(daily.date)+" · "+dateText(daily.date);
 }
 function renderIntro(){
   S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;show("intro");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
-  const n=S.daily?.question_count??7,count=words[n]??String(n);
-  const timer=S.daily?.timer_mode==="round"?Math.round(S.daily.duration_seconds/60)+" minutes for the dive.":S.daily?.timer_mode==="untimed"?"Untimed.":"Twenty-five seconds each.";
-  $("rules").textContent=count[0].toUpperCase()+count.slice(1)+" prompts a day, the same for everyone. "+timer;
-  $("intro-fine").textContent="A perfect "+(n*100)+" reaches 6,000 fathoms, about the floor of the Challenger Deep. Rarity comes from previous verified player answers. Prompts without enough observations are unranked.";
-  const labels=$("ladder").querySelectorAll("li");
-  Object.values(TIERS).forEach((tier,i)=>{labels[i].lastElementChild.textContent="+"+fmt(fathoms(tier.points,n))+" fathoms"});
   const done=S.card?.status==="completed"&&S.card.date===S.daily?.date;
   $("go").textContent=done?"See today's descent":"Cast off";
-  $("cta-note").textContent=done?"Today's dive is logged. A new one opens at midnight IST.":S.daily?"About "+Math.ceil(n*25/60)+" minutes. No sign-up.":"Loading today’s dive…";
   controls();
 }
 function renderTrack(target,count,results,current=null){
@@ -88,7 +78,7 @@ function reactToReceipt(r,view){
   const key=receiptKey(r);
   if(key===S.lastReceiptKey)return false;
   S.lastReceiptKey=key;
-  if(view.ranked)ocean.react(view.rgb);
+  if(r.outcome==="accepted")ocean.react(view.rgb,view.ranked);
   return true;
 }
 function renderReceipt(r,n){
@@ -102,7 +92,7 @@ function renderReceipt(r,n){
   if(fresh){el.classList.toggle("fresh",false);void el.offsetWidth;el.classList.toggle("fresh",true)}
 }
 function question(q,n,ranked,receipt){
-  show("play");$("pcount").textContent="Prompt "+q.position+" of "+n;$("ptag").textContent=category(q);
+  show("play");$("pcount").textContent="Prompt "+q.position+" of "+n;
   $("pprac").hidden=ranked;$("pprac").textContent=S.mode==="practice"?"Practice · not counted":"Unranked";
   const qel=$("q"),key=[S.mode,S.card?.challenge_id,q.position,q.question_id].join(":");
   qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";
@@ -120,7 +110,7 @@ function applyCard(card,serverTime,{clear=false}={}){
   const changed=previous?.current_question?.position!==card.current_question?.position||previous?.challenge_id!==card.challenge_id;
   if(clear||changed)clearAnswer();
   if(card.status==="in_progress"){
-    ocean.setDepth(summary(card).depth);question(card.current_question,card.question_count,card.current_question.ranked,card.results.at(-1));
+    updateDepth(card);question(card.current_question,card.question_count,card.current_question.ranked,card.results.at(-1));
   }else if(card.status==="completed")renderEnd(card);
   else renderIntro();
 }
@@ -177,8 +167,8 @@ function updateClock(){
     const ms=remaining(),seconds=ms===null?null:Math.ceil(ms/1000);
     const duration=S.mode==="practice"?25000:S.card.timer_mode==="round"?S.card.duration_seconds*1000:(S.card.question_duration_seconds??25)*1000;
     const f=ms===null?1:Math.max(0,Math.min(1,ms/duration));
-    $("sfill").style.transform="scaleX("+f+")";$("sbob").style.left=(f*100)+"%";$("secs").textContent=seconds===null?"Untimed":seconds+"s";
-    $("sline").classList.toggle("low",seconds!==null&&seconds<=(S.card?.timer_mode==="round"&&S.mode==="daily"?30:5));
+    $("sfill").style.transform="scaleX("+f+")";$("secs").textContent=seconds===null?"Untimed":seconds+"s";
+    const low=seconds!==null&&seconds<=(S.card?.timer_mode==="round"&&S.mode==="daily"?30:5);$("sline").classList.toggle("low",low);$("timer").classList.toggle("low",low);
     if(ms===0&&!S.busy){
       if(S.mode==="practice")expirePractice();
       else if(!S.expiry){S.expiry=true;void refresh()}
@@ -197,7 +187,7 @@ async function startPractice(){
   },()=>startPractice());
 }
 function practiceQuestion(){
-  const p=S.practice,q=p.questions[p.results.length];clearAnswer();
+  const p=S.practice,q=p.questions[p.results.length];clearAnswer();updateDepth(practiceCard());
   if(!q){renderEnd(practiceCard(),{practice:true});return}
   question({...q,position:p.results.length+1},p.questions.length,false,p.results.at(-1));
 }
@@ -228,12 +218,12 @@ async function practiceSubmit(skip,raw){
 }
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
 function renderEnd(card,{practice=false}={}){
-  const s=summary(card);show("end");ocean.setDepth(s.depth);
+  const s=summary(card);show("end");updateDepth(card);
   const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
   renderTrack($("result-track"),s.count,card.results);
   $("e-kick").textContent=practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
   $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
-  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct. "+(practice?"Practice does not award rarity points.":"Rarity is waiting for more player responses."):fmt(s.depth)+" fathoms from "+s.points+" of "+s.maximum+" points, "+Math.round(s.depth/MAX_DEPTH*100)+"% of the way to the Challenger Deep. "+s.accepted+"/"+s.count+" correct."+(s.ranked<s.count?" "+s.ranked+"/"+s.count+" prompts ranked.":"");
+  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct. "+(practice?"Exploration depth is visual only. Practice does not award rarity points.":"Exploration depth is visual only. Rarity is waiting for more player responses."):fmt(s.depth)+" fathoms from "+s.points+" of "+s.maximum+" points, "+Math.round(s.depth/MAX_DEPTH*100)+"% of the way to the Challenger Deep. "+s.accepted+"/"+s.count+" correct."+(s.ranked<s.count?" "+s.ranked+"/"+s.count+" prompts ranked.":"");
   $("prof").parentElement.hidden=s.unranked;$("prof").innerHTML=s.unranked?"":profileMarkup(card);
   const rows=$("rows");rows.replaceChildren();
   for(const r of card.results){

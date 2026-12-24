@@ -1,6 +1,6 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {oceanPalette,depthFrame,depthDuration,createOcean} from "../frontend/ocean.mjs";
+import {oceanPalette,depthFrame,depthDuration,createOcean,worldY} from "../frontend/ocean.mjs";
 test("depth motion is bounded, smooth, settles exactly at the earned score",()=>{
   const duration=depthDuration(0,6000);assert.ok(duration<=1850);
   assert.equal(depthFrame(0,6000,0,duration),0);
@@ -39,7 +39,7 @@ test("canvas animation reaches the authoritative depth and reduced motion snaps 
       for(const [k,v] of Object.entries(globals))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
       let observed;
       const scene=createOcean((label,zone,depth)=>{observed=depth});
-      scene.setDepth(6000);scene.react([255,207,114]);
+      scene.setScreen("play");scene.setDepth(6000);scene.react([255,207,114]);
       assert.equal(observed,reduced?6000:0);
       for(now=40;now<=2200;now+=40)frame(now);
       assert.equal(observed,6000);assert.ok(draws>0);
@@ -49,4 +49,10 @@ test("canvas animation reaches the authoritative depth and reduced motion snaps 
   }finally{
     for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}
   }
+});
+
+test("fish pass upward as depth increases and maintain fixed world positions",()=>{
+  assert.equal(worldY(200,0,300,2),700);
+  assert.equal(worldY(200,150,300,2),400);
+  assert.equal(worldY(200,300,300,2),100);
 });
