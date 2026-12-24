@@ -669,6 +669,12 @@
       "publisher": "Vanita’s Corner",
       "kind": "reference_directory",
       "note": "Description of Girmit as a North Karnataka street snack."
+    },
+    "iuf-road-unicycling": {
+      "url": "https://unicycling.org/rulebook/road-racing/",
+      "publisher": "International Unicycling Federation",
+      "kind": "official_rules",
+      "note": "Road race rules establish that unicycles are ridden on paved roads or cycle paths. This supports answer eligibility, not estimated player recall or blanket road legality."
     }
   },
   "questions": [
@@ -1617,12 +1623,13 @@
       "prompt": "Name a type of vehicle used on roads.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 50,
+      "expected_answers": 51,
       "as_of": "2026-12-24",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
-        "casual-vehicle-list"
+        "casual-vehicle-list",
+        "iuf-road-unicycling"
       ],
       "suffixes": [],
       "round_pool": "everyday"

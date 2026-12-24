@@ -153,3 +153,13 @@ titles) provide the new typography. Both are SIL Open Font License 1.1 fonts;
 license texts are bundled in frontend/fonts. The latter is subset for its
 English labels. Non-Latin answer text uses the system font fallback. No
 external font request or asset service is required.
+
+### Playtest catalog correction: Unicycle
+
+The road-vehicle prompt accepts Unicycle (and three reviewed variants:
+Unicycles, One-wheeled cycle, One-wheeled bicycle). The
+[International Unicycling Federation road racing rules](https://unicycling.org/rulebook/road-racing/)
+support its eligibility. The provisional Trench tier is an editorial recall
+estimate, not a surveyed frequency. The road-vehicle question is now version 3
+with 51 canonical answers. Previously frozen dives retain their version 2
+catalog; new publications and eligible practice use the corrected catalog.

@@ -125,6 +125,20 @@ class ApiTests(unittest.TestCase):
             self.assertEqual(receipt["game_points"],75)
             self.assertIsNone(receipt["rarity"]["points"])
 
+    def test_unicycle_and_alias_award_the_same_provisional_trench_reward(self):
+        daily.publish(self.game,self.catalog,question_ids=["casual-vehicles"],now=self.instant)
+        for raw in ("unicycle", "one-wheeled bicycle"):
+            h=self.new();card=self.start(h)
+            r=self.answer(h,card,1,raw)
+            self.assertEqual(r.status_code,200,r.text)
+            data=r.json()
+            self.assertEqual(data["submission_status"],"accepted")
+            receipt=data["scorecard"]["results"][0]
+            self.assertEqual(receipt["answer"]["name"],"Unicycle")
+            self.assertEqual(receipt["estimated_rarity"]["tier_id"],"kodi")
+            self.assertEqual(receipt["game_points"],100)
+            self.assertIsNone(receipt["rarity"]["points"])
+
     def test_health_openapi_and_endpoint_allowlist(self):
         self.assertEqual(self.client.get("/health").json(),{"status":"ok","api_version":"v1"})
         spec=self.client.get("/openapi.json")

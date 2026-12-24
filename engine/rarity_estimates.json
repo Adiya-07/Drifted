@@ -2765,7 +2765,7 @@
       }
     },
     "casual-vehicles": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-vehicles-car": "common",
         "casual-vehicles-bus": "common",
@@ -2816,7 +2816,8 @@
         "casual-vehicles-segway": "rare",
         "casual-vehicles-kick-scooter": "rare",
         "casual-vehicles-skateboard": "rare",
-        "casual-vehicles-electric-bicycle": "familiar"
+        "casual-vehicles-electric-bicycle": "familiar",
+        "casual-vehicles-unicycle": "kodi"
       }
     },
     "casual-stationery-items": {

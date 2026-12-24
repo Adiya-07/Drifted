@@ -41,10 +41,10 @@ class CatalogTests(unittest.TestCase):
                     "casual-indian-snacks":83,"casual-indian-sweets":72,"casual-instruments":74,
                     "casual-kitchen":69,"casual-pets":52,"casual-spices-herbs":56,
                     "casual-sports":81,"casual-stationery-items":67,"casual-vegetables":63,
-                    "casual-vehicles":50}
+                    "casual-vehicles":51}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 2932)
+        self.assertEqual(audit(self.catalog)["total_answers"], 2933)
 
     def test_every_canonical_name(self):
         for question in self.catalog["questions"]:
@@ -149,6 +149,17 @@ class CatalogTests(unittest.TestCase):
                 result=self.strict.validate(question,raw)
                 self.assertEqual(result["status"],"accepted")
                 self.assertEqual(result["answer"]["name"],name)
+
+    def test_unicycle_is_a_question_scoped_road_vehicle(self):
+        for raw in ("unicycle", "uni-cycle", "unicycles", "one-wheeled cycle", "one wheeled bicycle"):
+            with self.subTest(raw=raw):
+                match = self.strict.validate("casual-vehicles", raw)
+                self.assertEqual(match["status"], "accepted")
+                self.assertEqual(match["answer"]["id"], "casual-vehicles-unicycle")
+        typo = self.strict.validate("casual-vehicles", "unicyle")
+        self.assertEqual(typo["status"], "confirm")
+        self.assertIn("casual-vehicles-unicycle", [a["id"] for a in typo["candidates"]])
+        self.assertNotEqual(self.strict.validate("casual-kitchen", "unicycle")["status"], "accepted")
 
     def test_phase37_reviewed_aliases_accept_without_confirming(self):
         for qid, raw, canonical in [
