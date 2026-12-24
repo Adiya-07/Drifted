@@ -43,7 +43,8 @@ jobs:
         run: |
           node --check frontend/app.mjs
           node --check frontend/ocean.mjs
+          node --check frontend/world.mjs
           node --check frontend/result.mjs
           node --check frontend/journal.mjs
           node --check frontend/specimens.mjs
-          node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs
+          node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs tests/test_world.mjs

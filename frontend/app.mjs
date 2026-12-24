@@ -24,6 +24,7 @@ function positionWord(progress){
   el.style.setProperty("--word-scale",String(pose.scale));
 }
 const ocean=createOcean(paintDepth);
+let practiceWorld=0;
 const diveNumber=date=>Math.round((Date.parse(date+"T00:00:00Z")-Date.UTC(2026,11,1))/864e5)+1;
 function updateDepth(card,{deferScore=false}={}){
   const v=summary(card);
@@ -76,7 +77,7 @@ function updateDay(daily){
   S.dayClock={deadline:daily.ends_at,server:daily.server_time,received:performance.now()};
 }
 function renderIntro(){
-  S.diveDiscoveries.clear();S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
+  S.diveDiscoveries.clear();S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.setSeed("surface");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
   const done=S.card?.status==="completed"&&S.card.date===S.daily?.date;
   $("go").textContent=done?"See today's descent":"Cast off";
   updateJournalCount();controls();
@@ -176,6 +177,7 @@ function question(q,n,ranked,receipt){
 function applyCard(card,serverTime,{clear=false,revealFinal=false}={}){
   const previous=S.card;
   S.mode="daily";S.card=card;S.practice=null;
+  ocean.setSeed("daily:"+(card.challenge_id??card.date));
   S.clock=card.deadline_at?{deadline:card.deadline_at,server:serverTime,received:performance.now()}:null;
   if(previous?.current_question?.position!==card.current_question?.position||previous?.challenge_id!==card.challenge_id||remaining()>0)S.expiry=false;
   const changed=previous?.current_question?.position!==card.current_question?.position||previous?.challenge_id!==card.challenge_id;
@@ -291,7 +293,7 @@ async function startPractice(){
   await run(async()=>{
     await guest();const data=await api("/practice/prompts");
     if(!data.questions.length){notice("No spare practice prompts are available today.");return}
-    S.diveDiscoveries.clear();S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.reset();practiceQuestion();
+    S.diveDiscoveries.clear();S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.setSeed("practice:"+Date.now()+":"+(++practiceWorld));ocean.reset();practiceQuestion();
   },()=>startPractice());
 }
 function practiceQuestion(){

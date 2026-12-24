@@ -233,3 +233,36 @@ remains usable until reload and displays a storage warning. It is not a
 server-authoritative achievement system and is deliberately unsuitable for
 competitive leaderboards. The UI uses stylized illustrations, not biological
 identification plates.
+
+
+## Phase 3.9: ocean exploration
+
+Five distinct, continuously blended biomes now have unique world-space
+flora, fauna, landmarks and terrain. Sunlight features a kelp garden and
+coral ledges; Twilight has jelly blooms and comb shapes; Midnight adds
+lanternfish schools, anglerfish and light colonies; Abyssal introduces
+hydrothermal chimneys, pale glass sponges and subtle warm plumes; Hadal
+closes in with layered mineral walls, anemones and occasional pale life.
+Far creatures use a slower parallax projection. Zone crossings show
+subtle depth boundary lines and desktop labels. All visuals are original
+Canvas illustrations of a fictional ocean, not scientific habitat maps.
+
+The world is generated from a deterministic seed. Daily challenges use
+their frozen challenge ID (a resumed daily sees the same layout). Fresh
+practice dives choose a new seed. About 42% of seeds offer a single
+optional visual sighting at a fixed depth; it appears only if reached.
+No collection objective, score, depth, rarity estimator, timer or API
+changes are involved. The existing 2.6–4.2 second descent and immediate
+next-prompt control remain unchanged. The discovery journal still unlocks
+through gameplay milestones only. These environmental moments are not
+additional journal unlocks or competitive rewards.
+
+Verification checklist:
+- Compare scenes in each zone at 115, 620, 1,480, 4,390 and 6,110 m.
+- Confirm scenery passes the camera and blended light never produces a
+  sharp full-screen flash; verify clear central gameplay area.
+- Resume a daily and confirm the same scene seed; start a new practice
+  dive and confirm the layout changes, with no new score or time effects.
+- Confirm the same zone artwork in portrait mobile and reduced motion.
+- Check that a sighting does not interfere with submitting or advancing.
+- Watch performance during a whole 1,000 m descent on the target laptop.

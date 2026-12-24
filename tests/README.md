@@ -11,3 +11,9 @@ Journal tests: `node --test tests/test_journal.mjs tests/test_browser_flow.mjs`
 exercises milestone boundaries, verified rarity reward handling, repeat
 unlock prevention, browser-storage persistence and malformed data, original
 Canvas artwork, and surface → play → reveal → results → journal navigation.
+
+
+World tests: `node --test tests/test_world.mjs tests/test_ocean.mjs` checks
+all five biome boundaries, continuous light and terrain blending, seeded
+and viewport-independent landmarks, rarity-independent optional sightings,
+mobile/desktop Canvas drawing, and unchanged depth animation.

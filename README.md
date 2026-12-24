@@ -2,7 +2,7 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.8 — Discovery Journal
+## Current milestone: Phase 3.9 — Ocean exploration
 
 The catalog contains 55 date-versioned questions, 3,197 canonical answers and 2,625 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
@@ -86,6 +86,26 @@ opening the root HTML directly: a static-only host cannot validate or score the
 daily game. The previous illustrative chart and retired tea artwork are
 available in Git history, not used by the live game.
 
+### Ocean exploration (Phase 3.9)
+
+The actual earned depth now drives five recognisable, continuously blended
+environments: sunlit kelp and coral, twilight jelly blooms, midnight
+lanternfish and solitary deep-sea life, abyssal hydrothermal vent fields and
+glass sponges, and a constricting hadal canyon with pale organisms and
+mineral ridges. Named depth boundaries are visible in the desktop scene.
+Fixed-depth geological features and nearby creatures pass the camera as it
+descends; distant silhouettes drift more slowly for parallax.
+
+Each daily challenge has a deterministic scene seed, so resuming the same
+daily preserves the environment. Practice uses a new seed per dive. Some
+seeds contain one optional ambient sighting, in the path of the dive if
+the player reaches that depth. Such encounters are purely visual; they do
+not unlock a journal entry, alter rarity, affect score or delay the next
+prompt. The original creatures and terrain are procedurally illustrated
+in Canvas: no outside art or network requests. This is a fictional game
+environment, not a scientific model of where particular species live.
+Reduced motion keeps the scene static and still depicts the earned depth.
+
 ### Discovery Journal (Phase 3.8)
 
 The surface and results screens open a personal field journal of 12 original
@@ -105,7 +125,7 @@ does not carry the collection over. It can also be used with old scorecards
 when they are opened. There is no new network or external asset dependency.
 
 Browser-controller and presentation tests:
-`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs`.
+`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs tests/test_world.mjs`.
 
 ## Quick start
 
