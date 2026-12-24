@@ -247,7 +247,9 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         if result["status"]=="not_published":
             # Preview the planned length without publishing or disclosing IDs.
             result["question_count"]=len(daily.default_questions(catalog,result["date"]))
-            result["duration_seconds"]=daily.DEFAULT_DURATION
+            result["duration_seconds"]=None
+            result["timer_mode"]="question"
+            result["question_duration_seconds"]=daily.QUESTION_DURATION
         return decorate(result,instant)
 
     @app.get(PREFIX+"/tiers")

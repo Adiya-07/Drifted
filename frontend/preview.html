@@ -1,1 +1,84 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Niche — tea animation preview</title><link rel="stylesheet" href="/static/style.css"><script type="module" src="/static/preview.mjs"></script></head><body><main class="preview-shell"><a class="text-button preview-back" href="/">← Back to Niche</a><div class="preview-layout"><section class="preview-controls"><p class="overline">Animation preview · simulated score</p><h1>Make it sweet.</h1><p class="intro-copy">Try the four outcomes before playing. Preview scores never affect the daily challenge.</p><div class="preview-score" id="demo-score">700</div><label for="demo-slider">Final score (0–800)</label><input type="range" id="demo-slider" min="0" max="800" step="5" value="700"><div class="preview-buttons"><button class="secondary" data-score="450">450</button><button class="secondary" data-score="600">600</button><button class="secondary" data-score="700">700</button><button class="secondary" data-score="800">800</button></div><button id="demo-play" class="primary">Play animation</button><p id="demo-status" class="muted" role="status" style="margin-top:14px"></p></section><div class="tea-stage" id="tea-stage"><img class="tea-layer" src="/static/assets/tea-full-sugar.webp" alt="A rendered tea glass with sugar"><img class="tea-layer after-tea" src="/static/assets/tea-full-sugar.webp" alt=""><div class="surface-ripple" aria-hidden="true"></div><div class="spoon-window"><div class="spoon"><img src="/static/assets/spoon-layer.webp" alt=""></div></div><span class="tea-status"></span></div></div></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b2836">
+  <title>Niche — Minimal layout demo</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/preview.mjs"></script>
+</head>
+<body>
+  <div class="shell">
+    <header id="site-header" class="topbar">
+      <a class="wordmark" href="/" aria-label="Niche home">niche<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <button class="text-button" id="daily-nav">Daily</button>
+        <button class="text-button" id="help-button">How to play</button>
+      </nav>
+      <span class="streak" id="streak" hidden></span>
+    </header>
+    <main>
+      <section id="landing" class="landing">
+        <p class="muted" id="today-date">Daily challenge</p>
+        <h1>Layout demo</h1>
+        <p class="round-facts"><span id="question-count">8 questions</span> · <span id="duration">25 seconds per question</span></p>
+        <button id="start-button" class="primary start" disabled>Play demo</button>
+      </section>
+
+      <section id="game" hidden>
+        <div class="question-top">
+          <span id="position" class="muted"></span>
+          <span class="timer" id="timer" aria-label="Time remaining" aria-live="off">00:25</span>
+        </div>
+        <h1 id="prompt" tabindex="-1"></h1>
+        <p id="scope" class="scope"></p>
+        <form id="answer-form" autocomplete="off">
+          <label class="sr-only" for="answer">Your answer</label>
+          <input id="answer" maxlength="120" required placeholder="Type your answer…" autocomplete="off" spellcheck="false">
+          <button class="primary submit" id="submit-button" type="submit">Submit</button>
+        </form>
+        <div class="answer-actions">
+          <button class="text-button" id="pass-button">Skip →</button>
+        </div>
+        <p id="feedback" class="feedback" role="status" aria-live="polite" hidden></p>
+        <div id="suggestions" class="suggestions"></div>
+        <button id="report-button" class="text-button report" hidden>My answer is correct — report it</button>
+        <div id="last-result" class="last-result" role="status" aria-live="polite" hidden></div>
+      </section>
+
+      <section id="results" hidden>
+        <p class="muted" id="result-date"></p>
+        <h1 id="result-title" tabindex="-1">Daily complete.</h1>
+        <div class="result-score"><span id="final-score"></span><span id="score-max"></span></div>
+        <p id="result-description" class="muted"></p>
+        <p id="result-coverage" class="muted"></p>
+        <aside class="drop-board result-drop" id="result-drop" aria-label="Final drop"></aside>
+        <button class="primary share" id="share-button">Play demo again</button>
+        <button class="text-button replay" id="replay-button">Replay drop</button>
+        <p class="muted" id="share-status" role="status" hidden></p>
+        <details class="answers-details">
+          <summary>Your answers <span id="final-summary" class="muted"></span></summary>
+          <div id="result-tiles" class="answer-list"></div>
+        </details>
+      </section>
+
+      <div id="global-message" role="status" class="global-message" hidden><span id="global-text"></span><button id="retry-button" class="text-button" hidden>Retry</button></div>
+    </main>
+    <footer id="site-footer"><span>Resets at midnight IST</span><label>Reactions <select id="locale" aria-label="Reaction language"><option value="mixed">Mixed</option><option value="ta">தமிழ்</option><option value="ml">മലയാളം</option><option value="te">తెలుగు</option><option value="kn">ಕನ್ನಡ</option><option value="en">English</option></select></label></footer>
+  </div>
+  <dialog id="help">
+    <form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form>
+    <h2>How to play</h2>
+    <p>Find one correct answer to each question. You have 25 seconds per question; skip or let the timer run out to move on. Rarer answers earn more points. At the end, your points determine how far you drop.</p>
+    <div class="tier-guide">
+      <div><i class="tier-dot common"></i><span>Meh, da!</span><b>10</b></div>
+      <div><i class="tier-dot familiar"></i><span>Parledu!</span><b>25</b></div>
+      <div><i class="tier-dot rare"></i><span>Adipoli, chetta!</span><b>50</b></div>
+      <div><i class="tier-dot deep_cut"></i><span>Sakkath, guru!</span><b>75</b></div>
+      <div><i class="tier-dot kodi"></i><span>Oru kodi!</span><b>100</b></div>
+    </div>
+    <p class="muted">Rarity uses real previous answers. Unranked practice questions do not award rarity points.</p>
+  </dialog>
+</body>
+</html>

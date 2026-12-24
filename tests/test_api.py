@@ -105,7 +105,9 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(response.status_code,200)
         self.assertEqual(response.json()["status"],"not_published")
         self.assertEqual(response.json()["question_count"],8)
-        self.assertEqual(response.json()["duration_seconds"],300)
+        self.assertIsNone(response.json()["duration_seconds"])
+        self.assertEqual(response.json()["question_duration_seconds"],25)
+        self.assertEqual(response.json()["timer_mode"],"question")
         self.assertNotIn("question_id",response.text)
         self.assertEqual(self.records(self.game,"daily_challenges"),0)
 
@@ -114,13 +116,13 @@ class ApiTests(unittest.TestCase):
         a=self.new()
         card=self.start(a)
         self.assertEqual(card["current_question"]["question_id"],TN)
-        self.assertEqual(card["remaining_seconds"],300)
+        self.assertEqual(card["remaining_seconds"],25)
         self.assertEqual(card["results"],[])
         for forbidden in ("Coimbatore",RAJA,"snapshot_id","aliases","answer_id","participant_key"):
             self.assertNotIn(forbidden,json.dumps(card))
-        self.instant+=timedelta(seconds=70)
+        self.instant+=timedelta(seconds=7)
         resumed=self.start(a)
-        self.assertEqual(resumed["remaining_seconds"],230)
+        self.assertEqual(resumed["remaining_seconds"],18)
         self.assertEqual(resumed["deadline_at"],card["deadline_at"])
 
     def test_isolation_and_query_spoof_does_not_select_other_player(self):
@@ -184,12 +186,15 @@ class ApiTests(unittest.TestCase):
         self.publish()
         h=self.new()
         card=self.start(h)
-        self.instant+=timedelta(seconds=300)
+        self.instant+=timedelta(seconds=25)
         self.assertEqual(self.answer(h,card,now=NOW.isoformat()).status_code,422)
         response=self.answer(h,card)
         self.assertEqual(response.json()["submission_status"],"time_expired")
-        self.assertEqual(response.json()["scorecard"]["timed_out"],2)
+        self.assertEqual(response.json()["scorecard"]["timed_out"],1)
+        self.assertEqual(response.json()["scorecard"]["current_question"]["position"],2)
+        self.assertEqual(response.json()["scorecard"]["remaining_seconds"],25)
         self.assertEqual(self.records(self.game,"rarity_votes"),0)
+        self.instant+=timedelta(seconds=25)
         self.assertEqual(self.start(h)["remaining_seconds"],0)
 
     def test_out_of_order_and_stale_challenge_conflicts(self):
@@ -286,13 +291,14 @@ class ApiTests(unittest.TestCase):
         self.publish()
         h=self.new()
         first=self.start(h)
-        self.answer(h,first)
-        self.instant+=timedelta(seconds=90)
+        self.instant+=timedelta(seconds=3)
+        second=self.answer(h,first).json()["scorecard"]
+        self.instant+=timedelta(seconds=9)
         with self.make_client() as other:
             card=self.start(h,client=other)
             self.assertEqual(card["resolved"],1)
-            self.assertEqual(card["remaining_seconds"],210)
-            self.assertEqual(first["deadline_at"],card["deadline_at"])
+            self.assertEqual(card["remaining_seconds"],16)
+            self.assertEqual(second["deadline_at"],card["deadline_at"])
 
     def test_revoke_ends_token_access(self):
         h=self.new()

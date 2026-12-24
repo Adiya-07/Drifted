@@ -1,20 +1,52 @@
-// The scorecard comes from the server; the animation never awards points.
-export function teaOutcome(rawScore) {
-  if (rawScore === null || rawScore === undefined) {
-    return {score:null, stage:"practice", sugar:0, title:"Practice complete.", description:"Rarity scores are still being calibrated. Your correct answers help us learn.", asset:"tea-full-sugar", depth:-36};
-  }
-  if (typeof rawScore !== "number" || !Number.isFinite(rawScore) || rawScore < 0) {
-    throw new TypeError("Invalid game score");
-  }
-  const score=rawScore/10;
-  // A continuous position, limited to the glass even on longer curated rounds.
-  const depth=-53+Math.min(score,800)/800*53;
-  if(score>=800)return {score,stage:"full",sugar:100,title:"Perfect tea.",description:"Every grain dissolved. You made it.",asset:"tea-dissolved",depth};
-  if(score>=700)return {score,stage:"half",sugar:50,title:"Halfway sweet.",description:"Half the sugar dissolved.",asset:"tea-half",depth};
-  if(score>=600)return {score,stage:"partial",sugar:25,title:"Getting sweeter.",description:"A quarter of the sugar dissolved.",asset:"tea-partial",depth};
-  return {score,stage:"low",sugar:0,title:"Needs another stir.",description:"The spoon couldn't reach the sugar properly. Come back tomorrow.",asset:"tea-full-sugar",depth};
+// Display helpers. Only the game server computes earned rarity points.
+export const TIERS = Object.freeze({
+  common:"Common", familiar:"Familiar", rare:"Rare", deep_cut:"Deep cut",
+  kodi:"Oru kodi!", unranked:"Practice", passed:"Skipped", timed_out:"Time up"
+});
+export const GLYPHS = Object.freeze({
+  common:"⬜", familiar:"🟩", rare:"🟦", deep_cut:"🟪", kodi:"🟨",
+  unranked:"▫️", passed:"⬛", timed_out:"⏱️"
+});
+
+export function scaled(raw){
+  return raw === null || raw === undefined ? "—" : String(raw/10);
 }
 
+export function scoreSummary(card){
+  const {total_points:raw,ranked_questions:ranked,question_count:count,accepted}=card;
+  if(!Number.isInteger(count)||count<1||!Number.isInteger(ranked)||ranked<0||ranked>count||
+    !Number.isInteger(accepted)||accepted<0||accepted>count)
+    throw new TypeError("Invalid scorecard totals");
+  if(raw===null){
+    if(ranked!==0)throw new TypeError("Ranked round requires a numerical score");
+    return {practice:true,score:accepted,max:count,percentage:null,description:accepted+"/"+count+" correct"};
+  }
+  if(!ranked||typeof raw!=="number"||!Number.isFinite(raw)||raw<0||raw>ranked*1000)
+    throw new TypeError("Invalid ranked score");
+  return {practice:false,score:raw/10,max:ranked*100,percentage:100*raw/(ranked*1000),description:accepted+"/"+count+" correct"};
+}
+
+export function receiptTier(receipt){
+  if(!receipt)return null;
+  const id=receipt.outcome==="accepted"?receipt.rarity?.tier_id:receipt.outcome;
+  return Object.hasOwn(TIERS,id)?id:null;
+}
+export function receiptPoints(receipt){
+  if(!receipt)return "·";
+  return scaled(receipt.outcome==="accepted"?receipt.rarity?.points:receipt.points);
+}
+export function observedFrequency(receipt){
+  const r=receipt?.rarity;
+  if(!r||r.points===null||!Number.isInteger(r.count)||!Number.isInteger(r.sample_size)||
+    r.sample_size<=0||r.count<0||r.count>r.sample_size)return "";
+  return r.count+" of "+r.sample_size+" previous answers";
+}
+export function shareMessage(card){
+  const icons=card.results.map(r=>GLYPHS[receiptTier(r)]||"▫️").join("");
+  const summary=scoreSummary(card);
+  return "Niche · "+card.date+"\n"+icons+"\n"+summary.description+" · "+(summary.practice
+    ?"Practice round":summary.score+"/"+summary.max+" points · "+card.ranked_questions+"/"+card.question_count+" ranked");
+}
 export function remainingMilliseconds(deadline, serverTime, receivedAt, currentTime){
   if(!deadline)return null;
   const delta=Date.parse(deadline)-Date.parse(serverTime);
@@ -22,49 +54,58 @@ export function remainingMilliseconds(deadline, serverTime, receivedAt, currentT
   return Math.max(0,delta-Math.max(0,currentTime-receivedAt));
 }
 
-export class TeaAnimation {
-  constructor(stage) {
-    this.stage=stage;
-    this.spoon=stage.querySelector(".spoon");
-    this.after=stage.querySelector(".after-tea");
-    this.status=stage.querySelector(".tea-status");
-    this.timers=[];
-    this.serial=0;
+function element(tag,className,content){
+  const item=document.createElement(tag);
+  item.className=className;
+  if(content!==undefined)item.textContent=content;
+  return item;
+}
+function receiptDetails(receipt){
+  const tier=receiptTier(receipt);
+  const accepted=receipt.outcome==="accepted";
+  const details=element("div","receipt-text");
+  details.append(
+    element("p","receipt-name",accepted?receipt.answer?.name||"Accepted answer":TIERS[tier]||"Unresolved"),
+    element("p","receipt-rarity",accepted?(tier==="unranked"?"Correct · practice":receipt.rarity?.label||TIERS[tier]):tier==="timed_out"?"Time ran out":"No answer submitted")
+  );
+  return details;
+}
+export function renderLastReceipt(target,receipt){
+  target.replaceChildren();
+  target.hidden=!receipt;
+  if(!receipt)return;
+  target.className="last-result";
+  const tier=receiptTier(receipt);
+  if(tier)target.classList.add(tier);
+  const accepted=receipt.outcome==="accepted";
+  target.append(element("span","receipt-name",accepted?receipt.answer?.name||"Correct":receipt.outcome==="timed_out"?"Time’s up":"Skipped"));
+  if(accepted){
+    target.append(element("span","receipt-rarity",tier==="unranked"?"Correct · practice":receipt.rarity?.label||TIERS[tier]));
+    const points=receiptPoints(receipt);
+    if(points!=="—")target.append(element("span","receipt-points","+"+points));
   }
-  later(fn,ms,id){this.timers.push(setTimeout(()=>{if(this.serial===id)fn()},ms));}
-  stop(){this.serial++; this.timers.forEach(clearTimeout);this.timers=[]}
-  play(outcome){
-    this.stop();const id=this.serial;
-    this.stage.classList.remove("dissolved","stirring");
-    this.spoon.className="spoon";
-    this.spoon.style.setProperty("--depth",outcome.depth+"%");
-    this.spoon.style.transform="";
-    this.after.src="/static/assets/"+outcome.asset+".webp";
-    this.status.textContent="";
-    const practice=outcome.stage==="practice";
-    this.spoon.hidden=practice;
-    if(practice){this.status.textContent="Practice round";return}
-    const reduced=globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    const finish=()=>{
-      this.stage.classList.remove("stirring");
-      this.spoon.className="spoon settled";
-      this.stage.classList.add("dissolved");
-      this.status.textContent=outcome.sugar?outcome.sugar+"% dissolved":"Sugar untouched";
-    };
-    if(reduced){finish();return}
-    // Force the reset style to take effect, then lower the spoon.
-    void this.spoon.offsetWidth;
-    this.later(()=>{
-      this.spoon.classList.add("lowering");
-      this.spoon.style.transform="translateY("+outcome.depth+"%)";
-    },100,id);
-    this.later(()=>{
-      if(!outcome.sugar){this.spoon.style.transform="";finish();return}
-      this.spoon.style.transform="";
-      this.spoon.className="spoon stirring";
-      this.stage.classList.add("stirring");
-      this.later(()=>this.stage.classList.add("dissolved"),280,id);
-      this.later(finish,2700,id);
-    },1800,id);
+}
+export function renderAnswerList(target,card){
+  target.replaceChildren();
+  for(const receipt of card.results){
+    const tier=receiptTier(receipt);
+    const row=element("div","answer-row");
+    if(tier)row.classList.add(tier);
+    const details=receiptDetails(receipt);
+    const frequency=observedFrequency(receipt);
+    if(frequency)details.append(element("p","frequency",frequency));
+    row.append(element("span","row-number",String(receipt.position).padStart(2,"0")),details,
+      element("span","receipt-points",receiptPoints(receipt)));
+    target.append(row);
   }
+}
+export function renderScoreSummary(card,lookup){
+  const s=scoreSummary(card);
+  lookup("result-title").textContent=card.completion_reason==="timeout"?"Time's up.":"Daily complete.";
+  lookup("final-score").textContent=String(s.score);
+  lookup("score-max").textContent="/ "+s.max+(s.practice?" correct":"");
+  lookup("result-description").textContent=s.practice?"Practice round":s.description;
+  lookup("result-coverage").textContent=s.practice?"Rarity scoring is waiting for more player responses.":card.ranked_questions+"/"+card.question_count+" questions ranked.";
+  lookup("final-summary").textContent=s.description+(card.timed_out?" · "+card.timed_out+" timed out":"");
+  renderAnswerList(lookup("result-tiles"),card);
 }
