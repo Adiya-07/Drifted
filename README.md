@@ -48,13 +48,19 @@ the original amber ray descends through the ocean, then the reward appears.
 window or skip the reveal. Depth is always **10 metres per displayed game point**,
 so 75 points means 750 m and a perfect seven-prompt round is 7,000 m.
 
-Measured tiers use real frozen answer-frequency data. Before there are enough
-observations, a correct new-round answer earns 10 **starter** game points, not
-a fabricated rarity classification. The archived frequency-only `total_points`
-remains unchanged; `game_score` and per-answer `game_points` track gameplay
-rewards separately. Practice uses read-only live frequency data (or starter
-points), a local 25-second timer, and never changes daily scores, votes or streaks.
-Older frozen rounds keep their original timer and rarity-only rewards.
+Measured tiers use real frozen answer-frequency data. Before 100 accepted
+observations, the game uses explicitly labelled recognition estimates from
+`engine/rarity_estimates.json` (AI-assisted subjective game balancing, not
+surveyed popularity). All 465 current canonical answers have a provisional
+Obvious, Familiar, Uncommon or Rare tier; Trench is reserved for measured rarity.
+Uncovered/new-version answers earn 10 starter points. Newly published daily
+challenges freeze the estimate receipts alongside their question/count snapshots.
+Older published challenges keep their original score rules. The archived
+frequency-only `total_points` stays unchanged; `game_score` and per-answer
+`game_points` track gameplay rewards separately, with `points_basis` identifying
+measured, estimated or starter rewards. Practice reads current measured counts
+or estimates without changing daily scores, votes or streaks. The submitted
+answer visibly sways and sinks in its tier color before the reward appears.
 
 To try the new daily format today if your existing daily was already published,
 use a separate local database without touching the live data (PowerShell):
@@ -219,7 +225,7 @@ python -m engine --rarity-db build/demo.sqlite3 daily-streak player001
 
 Replace `CHALLENGE_ID` with the returned ID, and use an opaque stable participant identifier rather than personal info. For a normal automatic challenge, omit the publish command and read the current prompt from `daily-start`. Use `daily-today` to inspect publication status, `daily-scorecard PLAYER --date YYYY-MM-DD` to view a historical round, and `--locale ml` (or any supported locale) to change reaction labels.
 
-Only the current prompt and the player's own resolved results are returned. A wrong, ambiguous or typo-confirmation response does not consume a question: the player can enter an answer again or explicitly pass. A valid accepted or passed pick is final. Identical retries are idempotent; a challenge ID prevents a stale submission crossing into a new day. Each new v4 question gets **25 seconds**, starting at round start or a server-persisted `daily-next` / `POST /api/v1/daily/next` request for that position. A resolved prompt enters `phase: reveal` without exposing the next question or starting its clock. Opening a window is idempotent, the API refuses answers and reports before opening it, and unresolved attempts never extend its deadline. A timed-out prompt also enters reveal; it cannot create a calibration vote. Midnight IST caps all windows and resolves any unreached questions, even when waiting at a reveal. Historical v3 rounds continue to open successive windows at resolution or timeout. A completed v4 scorecard contains `game_score`, `starter_answers`, and each receipt's `game_points` and `points_basis`. Frequency-only `total_points` remains null for a wholly unranked round, while starter rewards count toward the visible game score. No synthetic player observations are created. A streak requires a completed daily round (including timeout completion) with at least one accepted answer; a player who has not finished today retains yesterday's streak until the day ends. A cold-start correct answer still qualifies.
+Only the current prompt and the player's own resolved results are returned. A wrong, ambiguous or typo-confirmation response does not consume a question: the player can enter an answer again or explicitly pass. A valid accepted or passed pick is final. Identical retries are idempotent; a challenge ID prevents a stale submission crossing into a new day. Each new v4 question gets **25 seconds**, starting at round start or a server-persisted `daily-next` / `POST /api/v1/daily/next` request for that position. A resolved prompt enters `phase: reveal` without exposing the next question or starting its clock. Opening a window is idempotent, the API refuses answers and reports before opening it, and unresolved attempts never extend its deadline. A timed-out prompt also enters reveal; it cannot create a calibration vote. Midnight IST caps all windows and resolves any unreached questions, even when waiting at a reveal. Historical v3 rounds continue to open successive windows at resolution or timeout. A completed v4 scorecard contains `game_score`, `starter_answers`, `estimated_answers`, and each receipt's `game_points` and `points_basis`. Frequency-only `total_points` remains null for a wholly unranked round, while estimated and starter rewards count toward the visible game score. No synthetic player observations are created. A streak requires a completed daily round (including timeout completion) with at least one accepted answer; a player who has not finished today retains yesterday's streak until the day ends. A cold-start correct answer still qualifies.
 
 Use `daily-report CHALLENGE_ID PLAYER POSITION ANSWER --source URL --note NOTE` to submit an unresolved answer against the exact frozen question to the private review queue. In question-timed rounds, reports must target the currently unresolved question before its deadline. Historical round-timed challenges retain their previous report behavior. Reports never alter the active challenge or grant points automatically. Approved corrections affect future releases, subject to review and a new question fingerprint.
 

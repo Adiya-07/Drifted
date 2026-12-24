@@ -502,7 +502,9 @@ class DailyTests(unittest.TestCase):
         self.assertEqual(self.count("daily_picks"),3)
 
     def test_v4_reveal_is_persisted_and_next_timer_is_idempotent(self):
-        published=daily.publish(self.db,self.catalog,question_ids=PICK,now=NOW)
+        # Simulate a v4 daily frozen before recognition estimates were introduced.
+        with patch("engine.daily.estimates.for_question",return_value={}):
+            published=daily.publish(self.db,self.catalog,question_ids=PICK,now=NOW)
         first=daily.start(self.db,self.catalog,PLAYER,now=NOW)
         self.assertTrue(first["reveal_mode"])
         self.assertEqual(first["game_score"],0)
@@ -566,7 +568,27 @@ class DailyTests(unittest.TestCase):
         final=self.answer(2,"Thalapathi")["scorecard"]
         self.assertEqual(final["total_points"],500)
         self.assertEqual(final["game_score"],60)
-        self.assertEqual(final["starter_answers"],1)
+        self.assertEqual(final["starter_answers"],0)
+        self.assertEqual(final["estimated_answers"],1)
+
+    def test_estimated_rarity_is_frozen_while_measured_observations_stay_separate(self):
+        pub=daily.publish(self.db,self.catalog,question_ids=[TN],now=NOW)
+        daily.start(self.db,self.catalog,PLAYER,now=NOW)
+        # Changes to the editable estimate table cannot change a published daily.
+        with patch("engine.daily.estimates.for_question",return_value={}):
+            card=self.answer(raw="Ariyalur")["scorecard"]
+            self.assertEqual(card["game_score"],75)
+            self.assertEqual(card["estimated_answers"],1)
+            self.assertEqual(card["starter_answers"],0)
+            self.assertIsNone(card["total_points"])
+            r=card["results"][0]
+            self.assertEqual(r["points_basis"],"estimate")
+            self.assertEqual(r["estimated_rarity"]["tier_id"],"deep_cut")
+            self.assertEqual(r["rarity"]["tier_id"],"unranked")
+            self.assertIsNone(r["rarity"]["points"])
+            self.assertEqual(self.count("rarity_votes"),1)
+            self.assertEqual(card,daily.scorecard(self.db,PLAYER,now=NOW))
+        self.assertEqual(daily.today(self.db,now=NOW)["challenge_id"],pub["challenge_id"])
 
     def test_cli_unicode_and_complete_round(self):
         env={**os.environ,"PYTHONUTF8":"0","PYTHONIOENCODING":"cp1252"}
@@ -576,7 +598,7 @@ class DailyTests(unittest.TestCase):
         card=run("daily-start",PLAYER)
         card=run("daily-answer",card["challenge_id"],PLAYER,"1","Coimbatore","--locale","ml")["scorecard"]
         self.assertEqual(card["status"],"completed")
-        self.assertIn("☕",card["share_text"])
+        self.assertIn("⬜",card["share_text"])
         self.assertEqual(run("daily-streak",PLAYER)["current_streak"],1)
 
 if __name__=="__main__":

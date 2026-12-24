@@ -20,12 +20,18 @@ const second={...base,server_time:date+"T12:00:05Z",deadline_at:date+"T12:00:30Z
 const done={...second,status:"completed",current_question:null,deadline_at:null,resolved:2,results:[receipt,{position:2,prompt:second.current_question.prompt,outcome:"passed",points:0}]};
 
 
-async function withApp(testName,respond,fn){
+async function withApp(testName,respond,fn,{animated=false}={}){
   const ids=[...readFileSync(new URL("../index.html",import.meta.url),"utf8").matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   const elements=new Map(ids.map(id=>[id,new Element()]));const $=id=>elements.get(id);
   const old={document:globalThis.document,window:globalThis.window,localStorage:globalThis.localStorage,fetch:globalThis.fetch,setInterval:globalThis.setInterval};
   const timeDesc=Object.getOwnPropertyDescriptor(globalThis,"performance"),navDesc=Object.getOwnPropertyDescriptor(globalThis,"navigator");
-  let now=0,clockTick,shared="";
+  let now=0,clockTick,shared="",frame;
+  const canvasKeys=["innerWidth","innerHeight","devicePixelRatio","addEventListener","matchMedia","requestAnimationFrame"],saved=canvasKeys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]);
+  if(animated){
+    const gradient={addColorStop(){}},ctx=new Proxy({},{get(obj,k){if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;return obj[k]??(()=>{})}});
+    $("sea").getContext=()=>ctx;
+    for(const [k,v] of Object.entries({innerWidth:1280,innerHeight:800,devicePixelRatio:1,addEventListener(){},matchMedia:()=>({matches:false}),requestAnimationFrame:f=>{frame=f}}))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
+  }
   globalThis.document={getElementById:$,createElement:()=>new Element(),addEventListener(){}};
   globalThis.window={scrollTo(){}};globalThis.localStorage={getItem:()=>null,setItem(){},removeItem(){}};
   globalThis.setInterval=cb=>{clockTick=cb;return 1};
@@ -38,9 +44,10 @@ async function withApp(testName,respond,fn){
     const data=await respond(path,body);
     return {ok:true,json:async()=>data};
   };
-  try{await import("../frontend/app.mjs?"+testName);await tick();await fn({$,calls,clock:ms=>{now=ms;clockTick()},shared:()=>shared})}
+  try{await import("../frontend/app.mjs?"+testName);await tick();await fn({$,calls,clock:ms=>{now=ms;if(animated)frame(now);clockTick()},shared:()=>shared})}
   finally{
     Object.assign(globalThis,old);
+    if(animated)for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}
     if(timeDesc)Object.defineProperty(globalThis,"performance",timeDesc);else delete globalThis.performance;
     if(navDesc)Object.defineProperty(globalThis,"navigator",navDesc);else delete globalThis.navigator;
   }
@@ -104,17 +111,18 @@ test("practice uses verified rewards and shows reveal before the next prompt",as
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
     if(path==="/practice/prompts")return {questions:[{question_id:"spare",prompt:"Practice question",category:"cinema"},{question_id:"spare2",prompt:"Another question"}]};
-    if(path==="/practice/check"){assert.equal(body.question_id,"spare");return {match:{status:"accepted",answer:{name:"Correct"}},rarity:{tier_id:"unranked",points:null},game_points:10,points_basis:"starter"}}
+    if(path==="/practice/check"){assert.equal(body.question_id,"spare");return {match:{status:"accepted",answer:{name:"Correct"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"deep_cut",points:750,policy_id:"editorial-recognition-v1"},game_points:75,points_basis:"estimate"}}
     throw Error(path);
   },async({$,calls,clock})=>{
     await $("practice").listeners.click();assert.equal($("pprac").textContent,"Practice");
     $("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);assert.equal($("s-play").hidden,true);
-    assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");assert.match($("rpts").textContent,/10 points.*100 m/);
+    assert.equal($("depth").textContent,"750 m");assert.equal($("score").textContent,"75");assert.match($("rpts").textContent,/75 points.*750 m/);
+    assert.equal($("stamp").textContent,"Rare");assert.equal($("stamp").style.color,"var(--t4)");assert.equal($("dive-word").textContent,"Correct");assert.equal($("dive-progress").style["--answer-ink"],"var(--t4)");
     clock(120000);assert.equal($("s-reveal").hidden,false);
     await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
-    await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"100 m");
-    await $("next").listeners.click();assert.equal($("s-end").hidden,false);assert.match($("e-sub").textContent,/100 m · 10 of 200 points/);
+    await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"750 m");
+    await $("next").listeners.click();assert.equal($("s-end").hidden,false);assert.match($("e-sub").textContent,/750 m · 75 of 200 points/);
     assert.ok(!calls.some(c=>c.path==="/daily/start"||c.path==="/daily/answer"));
   });
 });
@@ -136,10 +144,36 @@ test("new daily reveal holds the next question until Continue and matches score 
     await $("go").listeners.click();assert.equal($("depth").textContent,"0 m");
     $("ans").value="Coimbatore";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");
-    assert.equal($("s-play").hidden,true);assert.equal($("stamp").textContent,"Correct");assert.match($("rdeep").textContent,/calibrating/);
+    assert.equal($("s-play").hidden,true);assert.equal($("stamp").textContent,"Starter");assert.match($("rdeep").textContent,/unmeasured/);
     clock(120000);assert.ok(!calls.some(c=>c.path==="/daily/next"));
     await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
     await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"100 m");
     await $("next").listeners.click();await $("copy").listeners.click();assert.match(shared(),/100 m · 10\/200 points/);assert.match(shared(),/starter answers/);
   });
+});
+
+
+test("animated accepted word sinks and sways in its tier color before revealing",async()=>{
+  await withApp("wobble",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"q1",prompt:"Name a title."}]};
+    if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Jailer"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"common",points:100,policy_id:"editorial-recognition-v1"},game_points:10,points_basis:"estimate"};
+    throw Error(path);
+  },async({$,clock})=>{
+    await $("practice").listeners.click();$("ans").value="Jailer";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("dive-word").textContent,"Jailer");
+    assert.equal($("dive-progress").hidden,false);assert.equal($("reveal").hidden,true);assert.equal($("next").hidden,true);
+    assert.equal($("dive-progress").style["--answer-ink"],"var(--t1)");
+    const heights=[],swings=[];
+    for(let ms=100;ms<=1400;ms+=100){
+      clock(ms);heights.push(parseFloat($("dive-progress").style["--word-y"]));swings.push(parseFloat($("dive-progress").style["--word-x"]));assert.equal($("reveal").hidden,true);
+    }
+    assert.ok(heights.at(-1)>heights[0]+40);assert.ok(swings.some(x=>x< -2)&&swings.some(x=>x>2));
+    clock(1800);
+    assert.equal($("dive-progress").hidden,true);assert.equal($("reveal").hidden,false);
+    assert.equal($("stamp").textContent,"Obvious");assert.equal($("stamp").style.color,"var(--t1)");
+    assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");
+    assert.equal($("rdeep").textContent,"Estimated rarity");
+  },{animated:true});
 });

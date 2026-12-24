@@ -97,13 +97,28 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(result.status_code,200,result.text)
         self.assertEqual(result.json()["match"]["status"],"accepted")
         self.assertNotIn("rarity",result.json()["match"])
-        self.assertEqual(result.json()["game_points"],10)
-        self.assertEqual(result.json()["points_basis"],"starter")
+        self.assertEqual(result.json()["points_basis"],"estimate")
+        self.assertEqual(result.json()["game_points"],result.json()["estimated_rarity"]["points"]//10)
         self.assertIsNone(result.json()["rarity"]["points"])
         blocked=self.client.post(PREFIX+"/practice/check",headers=h,json={"question_id":TN,"answer":"Coimbatore"})
         self.assertEqual(blocked.status_code,409)
         self.assertEqual(self.records(self.game,"rarity_votes"),0)
         self.assertEqual(self.records(self.game,"daily_rounds"),0)
+
+    def test_practice_measured_rarity_takes_priority_over_estimate(self):
+        self.publish()
+        qid="cinema-rajinikanth"
+        for i in range(100):
+            rarity.record(self.game,self.catalog,qid,"sample%03d"%i,"Jailer")
+        before=self.records(self.game,"rarity_votes")
+        h=self.new()
+        response=self.client.post(PREFIX+"/practice/check",headers=h,json={"question_id":qid,"answer":"Bhagya Debata"})
+        self.assertEqual(response.status_code,200,response.text)
+        result=response.json()
+        self.assertEqual(result["points_basis"],"rarity")
+        self.assertEqual(result["game_points"],50)
+        self.assertIsNone(result["estimated_rarity"])
+        self.assertEqual(self.records(self.game,"rarity_votes"),before)
 
     def test_new_daily_continue_is_authenticated_and_hides_next_prompt(self):
         daily.publish(self.game,self.catalog,question_ids=[TN,RAJA],now=self.instant)
