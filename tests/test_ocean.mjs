@@ -2,7 +2,7 @@ import {test} from "node:test";
 import assert from "node:assert/strict";
 import {oceanPalette,depthFrame,depthDuration,createOcean,worldY} from "../frontend/ocean.mjs";
 test("depth motion is bounded, smooth, settles exactly at the earned score",()=>{
-  const duration=depthDuration(0,6000);assert.ok(duration<=2850);assert.ok(depthDuration(0,100)>=1700);assert.ok(depthDuration(0,100)<depthDuration(0,1000));
+  const duration=depthDuration(0,6000);assert.ok(duration<=4200);assert.ok(depthDuration(0,100)>=2600);assert.ok(depthDuration(0,100)<depthDuration(0,1000));
   assert.equal(depthFrame(0,6000,0,duration),0);
   let previous=0;
   for(let t=0;t<duration;t+=25){const next=depthFrame(0,6000,t,duration);assert.ok(next>=previous&&next<=6000);previous=next}
@@ -41,7 +41,7 @@ test("canvas animation reaches the authoritative depth and reduced motion snaps 
       const scene=createOcean((label,zone,depth)=>{observed=depth});
       scene.setScreen("play");scene.setDepth(6000);scene.react([255,207,114]);
       assert.equal(observed,reduced?6000:0);assert.equal(scene.isSettled(),reduced);
-      for(now=40;now<=3200;now+=40)frame(now);
+      for(now=40;now<=4400;now+=40)frame(now);
       assert.equal(observed,6000);assert.equal(scene.isSettled(),true);assert.ok(draws>0);
       scene.reset();assert.equal(observed,0);frame(now);
       scene.setDepth(550);if(reduced)assert.equal(observed,550);

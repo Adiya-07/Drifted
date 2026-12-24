@@ -72,9 +72,12 @@ test("daily controller: autofill a single correction, confirm by Enter, skip, sh
     assert.equal($("s-play").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");assert.equal($("secs").textContent,"25s");
     assert.equal($("prompt-track").children.length,2);assert.equal($("prompt-track").children[0].className,"current");
     $("ans").value="Coimbatoree";$("f").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("suggestions").children.length,1);assert.equal($("suggestions").children[0].textContent,"Confirm Coimbatore");assert.equal($("report").hidden,false);
+    assert.equal($("suggestions").children.length,1);assert.equal($("suggestions").children[0].textContent,"Coimbatore");assert.equal($("report").hidden,false);
     assert.equal($("ans").value,"Coimbatore");assert.equal($("sub").textContent,"Confirm");
-    assert.match($("hint").textContent,/Coimbatoree.*Coimbatore.*Press Enter/);
+    assert.equal($("correction-panel").hidden,false);
+    assert.equal($("correction-from").textContent,"“Coimbatoree” →");
+    assert.equal($("suggestions").children[0].textContent,"Coimbatore");
+    assert.match($("hint").textContent,/Press Enter/);
     assert.equal(calls.filter(c=>c.path==="/daily/answer").length,1);
     await $("report").listeners.click();assert.equal($("report").hidden,true);
     $("f").listeners.submit({preventDefault(){}});await tick();
@@ -170,11 +173,11 @@ test("animated accepted word sinks and sways in its tier color before revealing"
     assert.equal($("dive-progress").hidden,false);assert.equal($("reveal").hidden,true);assert.equal($("next").hidden,true);
     assert.equal($("dive-progress").style["--answer-ink"],"var(--t1)");
     const heights=[],swings=[];
-    for(let ms=250;ms<=1500;ms+=250){
+    for(let ms=400;ms<=2400;ms+=400){
       clock(ms);heights.push(parseFloat($("dive-progress").style["--word-y"]));swings.push(parseFloat($("dive-progress").style["--word-x"]));assert.equal($("reveal").hidden,true);
     }
     assert.ok(heights.at(-1)>heights[0]+40);assert.ok(swings.some(x=>x< -2)&&swings.some(x=>x>2));
-    clock(1800);
+    clock(2800);
     assert.equal($("dive-progress").hidden,true);assert.equal($("reveal").hidden,false);
     assert.equal($("stamp").textContent,"Obvious");assert.equal($("stamp").style.color,"var(--t1)");
     assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");
@@ -205,7 +208,7 @@ test("practice typo is filled without a click, stays editable, and does not rese
     assert.equal($("secs").textContent,"13s");
     assert.equal(calls.filter(c=>c.path==="/practice/check").length,1);
     $("ans").value="Mango";$("ans").listeners.input();
-    assert.equal($("sub").textContent,"Drop it");assert.equal($("hint").textContent,"");
+    assert.equal($("sub").textContent,"Drop it");assert.equal($("hint").textContent,"");assert.equal($("correction-panel").hidden,true);
     clock(13000);assert.equal($("secs").textContent,"12s");
     $("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);
@@ -254,15 +257,19 @@ test("single visible spelling correction is an explicit clickable submission",as
   },async({$,calls})=>{
     await $("practice").listeners.click();
     $("ans").value="mngo";$("f").listeners.submit({preventDefault(){}});await tick();
-    assert.equal(attempts,1);assert.equal($("suggestions").children[0].textContent,"Confirm Mango");
+    assert.equal(attempts,1);assert.equal($("suggestions").children[0].textContent,"Mango");
+    assert.equal($("correction-from").textContent,"“mngo” →");
+    assert.equal($("correction-panel").hidden,false);
     $("suggestions").children[0].listeners.click();await tick();
     assert.equal(attempts,2);assert.equal($("stamp").textContent,"Obvious");
   });
 });
 
 
-test("correction status and suggestion controls precede the answer field in the markup",()=>{
+test("correction notice is separate from and above the answer dock",()=>{
   const html=readFileSync(new URL("../index.html",import.meta.url),"utf8");
   assert.ok(html.indexOf('id="hint"')<html.indexOf('id="ansrow"'));
-  assert.ok(html.indexOf('id="suggestions"')<html.indexOf('id="ansrow"'));
+  assert.ok(html.indexOf('id="correction-panel"')<html.indexOf('id="suggestions"'));
+  assert.ok(html.indexOf('id="hint"')<html.indexOf('class="answer-dock"'));
+  assert.ok(html.indexOf('id="suggestions"')<html.indexOf('class="answer-dock"'));
 });

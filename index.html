@@ -39,11 +39,16 @@
     <span id="pprac" class="practice-label" hidden></span>
   </div>
   <div class="play-space" aria-hidden="true"></div>
+  <div class="correction-panel" id="correction-panel" hidden>
+    <div class="correction-line">
+      <span class="correction-from" id="correction-from" hidden></span>
+      <div class="suggestions" id="suggestions" aria-label="Answer suggestions"></div>
+    </div>
+    <p class="hint" id="hint" role="status" aria-live="polite"></p>
+  </div>
   <div class="answer-dock">
     <p id="legacy-feedback" class="legacy-feedback" hidden></p>
     <form id="f" autocomplete="off">
-      <p class="hint" id="hint" role="status" aria-live="polite"></p>
-      <div class="suggestions" id="suggestions" aria-label="Answer suggestions"></div>
       <div class="ansrow" id="ansrow">
         <div class="timer" id="timer"><span id="secs" role="timer" aria-live="off">25s</span></div>
         <input id="ans" name="ans" type="text" maxlength="120" required autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type your answer…" aria-label="Your answer" aria-describedby="hint" enterkeyhint="go">

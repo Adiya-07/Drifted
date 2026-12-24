@@ -20,7 +20,7 @@ export function oceanPalette(depth){
   for(let i=1;i<STOPS.length;i++){const a=STOPS[i-1],b=STOPS[i];if(d<=b[0]){const f=(d-a[0])/(b[0]-a[0]);return {water:mix(a[1],b[1],f),light:mix(a[2],b[2],f)}}}
   return {water:STOPS.at(-1)[1],light:STOPS.at(-1)[2]};
 }
-export function depthDuration(from,to){return from===to?0:clamp(1550+Math.abs(to-from)*1.25,1700,2850)}
+export function depthDuration(from,to){return from===to?0:clamp(2400+Math.abs(to-from)*1.65,2600,4200)}
 export function depthFrame(from,to,elapsed,duration){
   if(!duration||elapsed>=duration)return to;
   const p=clamp(elapsed/duration,0,1),ease=p*p*(3-2*p);

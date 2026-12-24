@@ -214,6 +214,17 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(synthetic.validate("test","hny")["status"],"not_found")
         self.assertEqual(self.strict.validate("casual-fruits","zqxv")["status"],"not_found")
 
+    def test_missing_vowels_in_multiword_answer_require_confirmation(self):
+        synthetic=AnswerMatcher({"questions":[{"id":"test","answers":[
+            {"id":"river","name":"Kumari River","aliases":[]}
+        ]}]})
+        for raw in ("kmri river", "kmari river"):
+            with self.subTest(raw=raw):
+                result=synthetic.validate("test",raw)
+                self.assertEqual(result["status"],"confirm")
+                self.assertEqual([a["name"] for a in result["candidates"]],["Kumari River"])
+        self.assertEqual(synthetic.validate("test","Kumari River")["status"],"accepted")
+
     def test_multiple_typo_candidates_are_not_accepted(self):
         synthetic=AnswerMatcher({"questions":[{"id":"test","answers":[
             {"id":"honey","name":"Honey","aliases":[]},

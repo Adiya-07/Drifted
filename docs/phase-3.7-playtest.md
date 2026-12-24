@@ -115,3 +115,16 @@ four-language dictionary or unrestricted translation engine. Aliases
 never receive a different rarity tier from their canonical answer. Newly
 published daily dives and practice use the expanded bank; past frozen daily
 rounds deliberately retain their original question and answer set.
+
+## Phase 3.7.2: correction placement and pacing
+
+The correction notice is now a separate panel above the answer dock. It
+shows the original entry and suggested canonical answer on the same line.
+The player must confirm the correction by clicking it, pressing Enter,
+or submitting the edited answer. Multiple possible matches are still
+presented as choices. The notice clears on editing or advancing.
+
+The score-driven descent now lasts 2.6–4.2 seconds, proportional to the
+earned depth. Zero-depth changes and reduced motion still settle
+immediately. The next question remains gated behind the reveal and
+the next-prompt button, not the elapsed animation time.

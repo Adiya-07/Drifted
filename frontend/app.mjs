@@ -39,8 +39,11 @@ async function api(path,{method="GET",body,auth=true}={}){
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
 function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=screen==="intro";for(const id of ["intro","play","reveal","end"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
-function hint(text="",err=false){$("hint").textContent=text;$("hint").classList.toggle("err",err)}
-function clearAnswer(clear=true){$("sub").textContent="Drop it";S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();hint();if(clear)$("ans").value=""}
+function hint(text="",err=false){
+  $("hint").textContent=text;$("hint").classList.toggle("err",err);
+  $("correction-panel").hidden=!text;
+}
+function clearAnswer(clear=true){$("sub").textContent="Drop it";S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();$("correction-from").hidden=true;$("correction-from").textContent="";hint();if(clear)$("ans").value=""}
 function remaining(){
   if(S.mode==="practice"&&S.practice)return S.practice.deadline===null?null:Math.max(0,S.practice.deadline-performance.now());
   if(!S.clock)return null;return remainingMilliseconds(S.clock.deadline,S.clock.server,S.clock.received,performance.now());
@@ -48,6 +51,7 @@ function remaining(){
 function controls(){
   const active=S.screen==="play"&&!S.busy&&remaining()!==0;
   for(const id of ["ans","sub","skip","report"])$(id).disabled=!active;
+  for(const btn of $("suggestions").children)btn.disabled=!active;
   $("go").disabled=S.busy||!S.daily;$("practice").disabled=S.busy||!S.daily;
   $("again").disabled=S.busy;$("home").disabled=["play","reveal"].includes(S.screen)||S.busy;$("back").disabled=S.busy;$("next").disabled=S.busy||!S.pending?.ready;
 }
@@ -188,8 +192,10 @@ function unresolved(match,raw,body){
     if(corrected){
       $("ans").value=corrected;
       $("sub").textContent="Confirm";
-      hint("“"+raw+"” → “"+corrected+"” · Press Enter to confirm or tap below.");
-      const chip=node("button","suggestion-primary","Confirm "+corrected);
+      $("correction-from").textContent="“"+raw+"” →";
+      $("correction-from").hidden=false;
+      hint("Press Enter to confirm, or edit your answer.");
+      const chip=node("button","suggestion-primary",corrected);
       chip.type="button";
       chip.setAttribute("aria-label","Confirm suggested answer "+corrected);
       chip.addEventListener("click",()=>{
@@ -207,6 +213,7 @@ function unresolved(match,raw,body){
         if(S.busy||remaining()===0)return;
         $("ans").value=btn.textContent;
         $("suggestions").replaceChildren();
+        $("correction-from").hidden=true;
         $("sub").textContent="Confirm";
         hint("Selected: "+btn.textContent+" · Press Enter to confirm or edit.");
         $("ans").focus({preventScroll:true});
@@ -235,7 +242,7 @@ async function submit(skip=false){
 async function report(){
   if(S.busy||!S.report||remaining()===0)return;
   const body=S.report;await run(async()=>{
-    await api("/daily/report",{method:"POST",body});S.report=null;$("report").hidden=true;hint("Thanks! We’ll review this answer. Try another or skip.");
+    await api("/daily/report",{method:"POST",body});clearAnswer(false);hint("Thanks! We’ll review this answer. Try another or skip.");
   },()=>refresh());
 }
 function updateClock(){
