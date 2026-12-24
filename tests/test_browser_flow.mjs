@@ -27,8 +27,9 @@ async function withApp(testName,respond,fn,{animated=false}={}){
   const timeDesc=Object.getOwnPropertyDescriptor(globalThis,"performance"),navDesc=Object.getOwnPropertyDescriptor(globalThis,"navigator");
   let now=0,clockTick,shared="",frame;
   const canvasKeys=["innerWidth","innerHeight","devicePixelRatio","addEventListener","matchMedia","requestAnimationFrame"],saved=canvasKeys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]);
+  const gradient={addColorStop(){}},ctx=new Proxy({},{get(obj,k){if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;return obj[k]??(()=>{})}});
+  $("rarity-emblem").getContext=()=>ctx;
   if(animated){
-    const gradient={addColorStop(){}},ctx=new Proxy({},{get(obj,k){if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;return obj[k]??(()=>{})}});
     $("sea").getContext=()=>ctx;
     for(const [k,v] of Object.entries({innerWidth:1280,innerHeight:800,devicePixelRatio:1,addEventListener(){},matchMedia:()=>({matches:false}),requestAnimationFrame:f=>{frame=f}}))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
   }
@@ -72,9 +73,12 @@ test("daily controller: autofill a single correction, confirm by Enter, skip, sh
     assert.equal($("s-play").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");assert.equal($("secs").textContent,"25s");
     assert.equal($("prompt-track").children.length,2);assert.equal($("prompt-track").children[0].className,"current");
     $("ans").value="Coimbatoree";$("f").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("suggestions").children.length,0);assert.equal($("report").hidden,false);
+    assert.equal($("suggestions").children.length,1);assert.equal($("suggestions").children[0].textContent,"Coimbatore");assert.equal($("report").hidden,false);
     assert.equal($("ans").value,"Coimbatore");assert.equal($("sub").textContent,"Confirm");
-    assert.match($("hint").textContent,/Coimbatoree.*Coimbatore.*Press Enter/);
+    assert.equal($("correction-panel").hidden,false);
+    assert.equal($("correction-from").textContent,"“Coimbatoree” →");
+    assert.equal($("suggestions").children[0].textContent,"Coimbatore");
+    assert.match($("hint").textContent,/Press Enter/);
     assert.equal(calls.filter(c=>c.path==="/daily/answer").length,1);
     await $("report").listeners.click();assert.equal($("report").hidden,true);
     $("f").listeners.submit({preventDefault(){}});await tick();
@@ -122,10 +126,13 @@ test("practice uses verified rewards and shows reveal before the next prompt",as
     $("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);assert.equal($("s-play").hidden,true);
     assert.equal($("depth").textContent,"750 m");assert.equal($("score").textContent,"75");assert.match($("rpts").textContent,/75 points.*750 m/);
-    assert.equal($("stamp").textContent,"Rare");assert.equal($("stamp").style.color,"var(--t4)");assert.equal($("dive-word").textContent,"Correct");assert.equal($("dive-progress").style["--answer-ink"],"var(--t4)");
+    assert.equal($("stamp").textContent,"Rare");assert.equal($("reveal").attributes["data-impact"],"rare");
+    assert.equal($("reveal").attributes["data-emblem"],"bloom");assert.equal($("rarity-emblem").hidden,false);
+    assert.equal($("progress-hud").hidden,false);assert.equal($("prompt-track").children[0].className,"ranked");
+    assert.equal($("stamp").style.color,"var(--t4)");assert.equal($("dive-word").textContent,"Correct");assert.equal($("dive-progress").style["--answer-ink"],"var(--t4)");
     clock(120000);assert.equal($("s-reveal").hidden,false);
     await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
-    await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"750 m");
+    await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"750 m");assert.equal($("rarity-emblem").hidden,true);assert.equal($("prompt-track").children[1].className,"passed");
     await $("next").listeners.click();assert.equal($("s-end").hidden,false);assert.match($("e-sub").textContent,/750 m · 75 of 200 points/);
     assert.ok(!calls.some(c=>c.path==="/daily/start"||c.path==="/daily/answer"));
   });
@@ -169,14 +176,18 @@ test("animated accepted word sinks and sways in its tier color before revealing"
     assert.equal($("dive-word").textContent,"Jailer");
     assert.equal($("dive-progress").hidden,false);assert.equal($("reveal").hidden,true);assert.equal($("next").hidden,true);
     assert.equal($("dive-progress").style["--answer-ink"],"var(--t1)");
+    assert.equal($("progress-hud").hidden,false);assert.equal($("prompt-track").children[0].className,"current");
+    assert.equal($("score").textContent,"0");assert.equal($("stage").attributes["data-descent"],"moving");
     const heights=[],swings=[];
-    for(let ms=100;ms<=1400;ms+=100){
+    for(let ms=400;ms<=2400;ms+=400){
       clock(ms);heights.push(parseFloat($("dive-progress").style["--word-y"]));swings.push(parseFloat($("dive-progress").style["--word-x"]));assert.equal($("reveal").hidden,true);
     }
     assert.ok(heights.at(-1)>heights[0]+40);assert.ok(swings.some(x=>x< -2)&&swings.some(x=>x>2));
-    clock(1800);
+    clock(2800);
     assert.equal($("dive-progress").hidden,true);assert.equal($("reveal").hidden,false);
     assert.equal($("stamp").textContent,"Obvious");assert.equal($("stamp").style.color,"var(--t1)");
+    assert.equal($("progress-hud").hidden,false);assert.equal($("prompt-track").children[0].className,"ranked");
+    assert.equal($("reveal").attributes["data-emblem"],"pearl");assert.equal($("stage").attributes["data-descent"],"settled");
     assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");
     assert.equal($("rdeep").textContent,"Estimated rarity");
   },{animated:true});
@@ -205,7 +216,7 @@ test("practice typo is filled without a click, stays editable, and does not rese
     assert.equal($("secs").textContent,"13s");
     assert.equal(calls.filter(c=>c.path==="/practice/check").length,1);
     $("ans").value="Mango";$("ans").listeners.input();
-    assert.equal($("sub").textContent,"Drop it");assert.equal($("hint").textContent,"");
+    assert.equal($("sub").textContent,"Drop it");assert.equal($("hint").textContent,"");assert.equal($("correction-panel").hidden,true);
     clock(13000);assert.equal($("secs").textContent,"12s");
     $("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);
@@ -235,4 +246,98 @@ test("ambiguous alternatives never silently replace the submitted text",async()=
     $("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);
   });
+});
+
+
+test("single visible spelling correction is an explicit clickable submission",async()=>{
+  let attempts=0;
+  await withApp("click-correction",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"fruit",prompt:"Name a fruit."}]};
+    if(path==="/practice/check"){
+      attempts++;
+      if(attempts===1)return {match:{status:"confirm",candidates:[{name:"Mango"}],message:"Confirm the suggested spelling."}};
+      assert.equal(body.answer,"Mango");
+      return {match:{status:"accepted",answer:{name:"Mango"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"common",points:100,policy_id:"editorial-recognition-v2"},game_points:10,points_basis:"estimate"};
+    }
+    throw Error(path);
+  },async({$,calls})=>{
+    await $("practice").listeners.click();
+    $("ans").value="mngo";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal(attempts,1);assert.equal($("suggestions").children[0].textContent,"Mango");
+    assert.equal($("correction-from").textContent,"“mngo” →");
+    assert.equal($("correction-panel").hidden,false);
+    $("suggestions").children[0].listeners.click();await tick();
+    assert.equal(attempts,2);assert.equal($("stamp").textContent,"Obvious");
+  });
+});
+
+
+test("correction notice is separate from and above the answer dock",()=>{
+  const html=readFileSync(new URL("../index.html",import.meta.url),"utf8");
+  assert.ok(html.indexOf('id="hint"')<html.indexOf('id="ansrow"'));
+  assert.ok(html.indexOf('id="correction-panel"')<html.indexOf('id="suggestions"'));
+  assert.ok(html.indexOf('id="hint"')<html.indexOf('class="answer-dock"'));
+  assert.ok(html.indexOf('id="suggestions"')<html.indexOf('class="answer-dock"'));
+});
+
+test("Trench reveal has a distinct emblem, completes without waiting on celebration, and preserves progress",async()=>{
+  await withApp("trench-reveal",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"q",prompt:"Name an answer."},{question_id:"q2",prompt:"Next question"}]};
+    if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"A valid answer"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"},game_points:100,points_basis:"estimate"};
+    throw Error(path);
+  },async({$,clock})=>{
+    await $("practice").listeners.click();$("ans").value="A valid answer";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("progress-hud").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");
+    assert.equal($("prompt-track").children[0].className,"current");assert.equal($("score").textContent,"0");
+    clock(3500);assert.equal($("next").hidden,true);
+    clock(4200);assert.equal($("next").hidden,false);assert.equal($("next").disabled,false);
+    assert.equal($("reveal").attributes["data-impact"],"trench");assert.equal($("reveal").attributes["data-emblem"],"crown");
+    assert.equal($("rarity-emblem").hidden,false);assert.equal($("score").textContent,"100");assert.equal($("depth").textContent,"1,000 m");
+    assert.equal($("prompt-track").children[0].style["--slot"],"var(--t5)");
+    await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
+  },{animated:true});
+});
+
+test("progress lives in the persistent header; reveal has no dedicated reward-card surface",()=>{
+  const html=readFileSync(new URL("../index.html",import.meta.url),"utf8");
+  const css=readFileSync(new URL("../frontend/style.css",import.meta.url),"utf8");
+  assert.ok(html.indexOf('id="prompt-track"')<html.indexOf('</header>'));
+  assert.ok(html.includes('id="rarity-emblem"'));assert.ok(!html.includes('reward-mark'));
+  const revealRules=[...css.matchAll(/[^{}]*\.reveal-result[^{}]*\{([^{}]*)\}/g)].map(m=>m[1]).join("\n");
+  assert.doesNotMatch(revealRules,/(?:^|;)\s*(?:background(?:-color)?|border(?:-radius)?|box-shadow)\s*:/);
+});
+
+test("journal opens at the surface, shows unlocked finds only after reveal, and returns to results",async()=>{
+  await withApp("journal",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"q1",prompt:"Name a fruit."}]};
+    if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Correct"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"},game_points:100,points_basis:"estimate"};
+    throw Error(path);
+  },async({$,calls,clock})=>{
+    $("journal-open").listeners.click();
+    assert.equal($("s-journal").hidden,false);assert.equal($("s-intro").hidden,true);
+    assert.equal($("journal-total").textContent,"0 / 12");assert.equal($("journal-groups").children.length,3);
+    assert.equal($("journal-groups").children[0].children[1].children[0].className,"specimen locked");
+    $("journal-back").listeners.click();assert.equal($("s-intro").hidden,false);
+    await $("practice").listeners.click();$("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("encounter-notice").hidden,true);assert.equal($("journal-count").textContent,"0 / 12");
+    clock(4200);assert.equal($("encounter-notice").hidden,false);assert.match($("encounter-text").textContent,/Siphonophore/);
+    assert.equal($("score").textContent,"100");assert.equal($("journal-count").textContent,"6 / 12");
+    await $("next").listeners.click();assert.equal($("s-end").hidden,false);
+    assert.equal($("dive-discovery-list").children.length,6);
+    $("journal-from-end").listeners.click();assert.equal($("s-journal").hidden,false);
+    assert.equal($("journal-progress").attributes["aria-valuenow"],"6");
+    assert.equal($("journal-groups").children[0].children[1].children[0].className,"specimen unlocked");
+    $("journal-back").listeners.click();assert.equal($("s-end").hidden,false);assert.equal($("sharetxt").textContent.includes("100/100 points"),true);
+    assert.ok(!calls.some(c=>c.path==="/daily/answer"||c.path==="/daily/start"));
+    // A second identical dive cannot award the same creature again.
+    await $("again").listeners.click();$("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
+    clock(8400);assert.equal($("encounter-notice").hidden,true);
+    await $("next").listeners.click();assert.equal($("dive-discovery-list").children.length,0);assert.match($("discovery-summary").textContent,/No new species/);
+  },{animated:true});
 });

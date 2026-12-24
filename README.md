@@ -2,9 +2,9 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.6 — Casual play and quick corrections
+## Current milestone: Phase 3.9 — Ocean exploration
 
-The catalog contains 55 date-versioned questions, 2,916 canonical answers and 1,867 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 55 date-versioned questions, 3,197 canonical answers and 2,625 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -29,7 +29,7 @@ The film answer sets are bounded filmography snapshots, not claims that all real
 
 ## Everyday question bank
 
-Twenty additional accessible prompts cover familiar topics such as fruit, vegetables, clothing, vehicles, drinks, sports, snacks, festivals, countries and movie genres. They add 1,264 canonical answers and 548 aliases. These are curated starter lists with provisional rarity estimates, not exhaustive inventories. Previously published questions and specialist prompts remain available for historical rounds and curated schedules.
+Twenty accessible prompts added in Phase 3.6 cover familiar topics such as fruit, vegetables, clothing, vehicles, drinks, sports, snacks, festivals, countries and movie genres. They add 1,264 canonical answers and 548 aliases. These are curated starter lists with provisional rarity estimates, not exhaustive inventories. Previously published questions and specialist prompts remain available for historical rounds and curated schedules. Phase 3.7 keeps hill stations, traditional South Indian breakfast and harvest-specific festivals out of ordinary rotation in favor of broader prompts.
 
 The new snapshots cover 908 films released in 2024 across Tamil, Telugu, Malayalam and Kannada, Indian states, major peninsular rivers, South Indian hill stations, National Film Award playback singers, Carnatic instruments, breakfast dishes, Kerala sadya, classical dance, harvest festivals, Dashavatara traditions, Tamil Nadu temples, Chennai malls and South Indian restaurant chains. Original language and year boundaries are explicit. Open-ended categories are **initial, source-backed snapshots**, not exhaustive inventories: valid missing names and aliases can be submitted to the review queue. The year-based movie lists are not a claim of complete film-release coverage. All new titles start with provisional editorial recognition tiers; no observed popularity is fabricated. Generic franchise abbreviations and known alternate names are curated separately. New content does not change previously published daily snapshots.
 
@@ -56,9 +56,10 @@ so 75 points means 750 m and a perfect seven-prompt round is 7,000 m.
 
 Measured tiers use real frozen answer-frequency data. Before 100 accepted
 observations, the game uses explicitly labelled recognition estimates from
-`engine/rarity_estimates.json` (AI-assisted subjective game balancing, not
-surveyed popularity). All 2,916 current canonical answers have a provisional
-Obvious, Familiar, Uncommon or Rare tier; Trench is reserved for measured rarity.
+`engine/rarity_estimates.json` (source-informed editorial game balancing, not
+surveyed popularity). All 3,197 current canonical answers have provisional estimates. The 21 ordinary
+question pools now support all five tiers, including Rare and Trench, with explicitly
+labelled estimates. Older specialist estimates are retained. See [balance research and playtest protocol](docs/phase-3.7-playtest.md).
 Uncovered/new-version answers earn 10 starter points. Newly published daily
 challenges freeze the estimate receipts alongside their question/count snapshots.
 Older published challenges keep their original score rules. The archived
@@ -85,8 +86,46 @@ opening the root HTML directly: a static-only host cannot validate or score the
 daily game. The previous illustrative chart and retired tea artwork are
 available in Git history, not used by the live game.
 
+### Ocean exploration (Phase 3.9)
+
+The actual earned depth now drives five recognisable, continuously blended
+environments: sunlit kelp and coral, twilight jelly blooms, midnight
+lanternfish and solitary deep-sea life, abyssal hydrothermal vent fields and
+glass sponges, and a constricting hadal canyon with pale organisms and
+mineral ridges. Named depth boundaries are visible in the desktop scene.
+Fixed-depth geological features and nearby creatures pass the camera as it
+descends; distant silhouettes drift more slowly for parallax.
+
+Each daily challenge has a deterministic scene seed, so resuming the same
+daily preserves the environment. Practice uses a new seed per dive. Some
+seeds contain one optional ambient sighting, in the path of the dive if
+the player reaches that depth. Such encounters are purely visual; they do
+not unlock a journal entry, alter rarity, affect score or delay the next
+prompt. The original creatures and terrain are procedurally illustrated
+in Canvas: no outside art or network requests. This is a fictional game
+environment, not a scientific model of where particular species live.
+Reduced motion keeps the scene static and still depicts the earned depth.
+
+### Discovery Journal (Phase 3.8)
+
+The surface and results screens open a personal field journal of 12 original
+illustrated marine-life discoveries. Reaching depth milestones, finding
+Uncommon/Rare/Trench answers, and completing mastery challenges unlock specimens
+automatically when the answer reveal settles; no additional waiting or action
+is needed. Locked entries give the objective without naming the creature.
+New discoveries also appear in the results screen. Milestones are gameplay
+objectives, not claims about the organisms' actual habitat depths.
+
+Both practice and daily dives contribute to the same collection. Unlocks are
+cosmetic and use the displayed reward receipts (including labelled estimates);
+no score, timer, rarity count, streak or answer-bank changes are made. Each
+creature can be discovered once. The journal is saved locally in browser
+storage, not in a server account; clearing site data or changing browsers
+does not carry the collection over. It can also be used with old scorecards
+when they are opened. There is no new network or external asset dependency.
+
 Browser-controller and presentation tests:
-`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs`.
+`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs tests/test_world.mjs`.
 
 ## Quick start
 

@@ -1,9 +1,13 @@
 import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,driftWordPose} from "./result.mjs";
 import {createOcean} from "./ocean.mjs";
+import {paintEmblem} from "./emblems.mjs";
+import {createJournal,SPECIMENS,GROUPS} from "./journal.mjs";
+import {paintSpecimen} from "./specimens.mjs";
 
 const $=id=>document.getElementById(id);
 const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
-const S={token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0};
+const journal=createJournal({getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)});
+const S={journalReturn:"intro",diveDiscoveries:new Set(),token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0};
 function paintDepth(text,zone,depth){
   S.visibleDepth=depth;
   $("depth").textContent=text+" m";$("zone").textContent=zone;
@@ -20,11 +24,12 @@ function positionWord(progress){
   el.style.setProperty("--word-scale",String(pose.scale));
 }
 const ocean=createOcean(paintDepth);
+let practiceWorld=0;
 const diveNumber=date=>Math.round((Date.parse(date+"T00:00:00Z")-Date.UTC(2026,11,1))/864e5)+1;
-function updateDepth(card){
+function updateDepth(card,{deferScore=false}={}){
   const v=summary(card);
   $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="practice"?"Practice score":"Score";
-  $("score").textContent=String(v.points??0);
+  if(!deferScore)$("score").textContent=String(v.points??0);
   ocean.setDepth(v.depth);
 }
 function storeToken(token){S.token=token;storage.set("drifted-guest",token);storage.set("niche-guest",null)}
@@ -37,10 +42,13 @@ async function api(path,{method="GET",body,auth=true}={}){
   return data;
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
-function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=screen==="intro";for(const id of ["intro","play","reveal","end"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
+function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=screen==="intro"||screen==="journal";$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
-function hint(text="",err=false){$("hint").textContent=text;$("hint").classList.toggle("err",err)}
-function clearAnswer(clear=true){$("sub").textContent="Drop it";S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();hint();if(clear)$("ans").value=""}
+function hint(text="",err=false){
+  $("hint").textContent=text;$("hint").classList.toggle("err",err);
+  $("correction-panel").hidden=!text;
+}
+function clearAnswer(clear=true){$("sub").textContent="Drop it";S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();$("correction-from").hidden=true;$("correction-from").textContent="";hint();if(clear)$("ans").value=""}
 function remaining(){
   if(S.mode==="practice"&&S.practice)return S.practice.deadline===null?null:Math.max(0,S.practice.deadline-performance.now());
   if(!S.clock)return null;return remainingMilliseconds(S.clock.deadline,S.clock.server,S.clock.received,performance.now());
@@ -48,8 +56,10 @@ function remaining(){
 function controls(){
   const active=S.screen==="play"&&!S.busy&&remaining()!==0;
   for(const id of ["ans","sub","skip","report"])$(id).disabled=!active;
+  for(const btn of $("suggestions").children)btn.disabled=!active;
   $("go").disabled=S.busy||!S.daily;$("practice").disabled=S.busy||!S.daily;
   $("again").disabled=S.busy;$("home").disabled=["play","reveal"].includes(S.screen)||S.busy;$("back").disabled=S.busy;$("next").disabled=S.busy||!S.pending?.ready;
+  for(const id of ["journal-open","journal-from-end","journal-back"])$(id).disabled=S.busy;
 }
 async function run(task,retry=null){
   if(S.busy)return;
@@ -67,10 +77,10 @@ function updateDay(daily){
   S.dayClock={deadline:daily.ends_at,server:daily.server_time,received:performance.now()};
 }
 function renderIntro(){
-  S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
+  S.diveDiscoveries.clear();S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.setSeed("surface");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
   const done=S.card?.status==="completed"&&S.card.date===S.daily?.date;
   $("go").textContent=done?"See today's descent":"Cast off";
-  controls();
+  updateJournalCount();controls();
 }
 function renderTrack(target,count,results,current=null){
   const slots=promptProgress(count,results,current);
@@ -90,12 +100,27 @@ function reactToReceipt(r,view){
   const key=receiptKey(r);
   if(key===S.lastReceiptKey)return false;
   S.lastReceiptKey=key;
-  if(r.outcome==="accepted")ocean.react(view.rgb,view.ranked||view.basis==="estimate");
+  if(r.outcome==="accepted")ocean.react(view.rgb,view.ranked||view.basis==="estimate",view.emblem);
   return true;
 }
 function finishReveal(){
   if(S.screen!=="reveal"||!S.pending||S.pending.ready||!ocean.isSettled())return;
-  S.pending.ready=true;$("dive-progress").hidden=true;$("reveal").hidden=false;$("next").hidden=false;
+  S.pending.ready=true;
+  // The visual payoff lands with the score reveal, not before it.
+  const last=S.pending.card.results.at(-1),view=receiptView(last);
+  reactToReceipt(last,view);
+  const fresh=logDiscoveries(S.pending.card,S.pending.practice);
+  $("encounter-notice").hidden=!fresh.length;
+  if(fresh.length){
+    const featured=fresh.at(-1);
+    $("encounter-art").hidden=!paintSpecimen($("encounter-art"),featured.id,featured.color);
+    $("encounter-text").textContent="Discovered: "+featured.name+(fresh.length>1?" + "+(fresh.length-1)+" more":"");
+  }else $("encounter-text").textContent="";
+  const score=$("score");score.textContent=String(summary(S.pending.card).points??0);
+  $("stage").setAttribute("data-descent","settled");
+  if(view.points>0){score.classList.toggle("score-bump",false);void score.offsetWidth;score.classList.toggle("score-bump",true)}
+  renderTrack($("prompt-track"),S.pending.card.question_count,S.pending.card.results);
+  $("dive-progress").hidden=true;$("reveal").hidden=false;$("next").hidden=false;
   $("reveal").classList.toggle("fresh",false);void $("reveal").offsetWidth;$("reveal").classList.toggle("fresh",true);
   controls();$("next").focus({preventScroll:true});
 }
@@ -106,17 +131,26 @@ function showReveal(card,{practice=false}={}){
   if(S.screen==="reveal"&&S.pending?.key===key){S.pending.card=card;finishReveal();return}
   S.pending={card,practice,key,ready:false,startDepth:S.visibleDepth,endDepth:summary(card).depth};
   show("reveal");clearAnswer();$("dive-progress").hidden=false;
+  $("stage").setAttribute("data-descent","moving");
+  $("score").classList.toggle("score-bump",false);
+  $("score").textContent=String(Math.max(0,(summary(card).points??0)-view.points));
+  $("pcount").textContent="Prompt "+r.position+" of "+card.question_count;
+  renderTrack($("prompt-track"),card.question_count,card.results.slice(0,-1),r.position);
+  S.trackKey=null;
   $("dive-word").textContent=view.answer||view.name;
   $("dive-progress").style.setProperty("--answer-ink",view.color);
   positionWord(0);
-  $("reveal").hidden=true;$("next").hidden=true;
+  $("reveal").hidden=true;$("next").hidden=true;$("encounter-notice").hidden=true;$("encounter-text").textContent="";
   const el=$("reveal");el.style.setProperty("--answer-ink",view.color);
+  el.setAttribute("data-impact",view.emblem==="crown"?"trench":view.emblem==="bloom"?"rare":"normal");
+  el.setAttribute("data-emblem",view.emblem||"none");
+  const emblem=$("rarity-emblem");emblem.hidden=!view.emblem||!paintEmblem(emblem,view.emblem,view.rgb);
   $("stamp").textContent=view.name;$("stamp").style.color=view.color;
   $("rans").textContent=view.answer;
   $("rpts").textContent="+"+view.points+" points · +"+fmt(metres(view.points))+" m";
   $("rdeep").textContent=view.frequency;
   $("next").textContent=card.status==="completed"?"View results":"Next prompt";
-  updateDepth(card);reactToReceipt(r,view);finishReveal();controls();
+  updateDepth(card,{deferScore:true});finishReveal();controls();
 }
 async function nextPrompt(){
   const pending=S.pending;if(S.busy||S.screen!=="reveal"||!pending?.ready)return;
@@ -128,7 +162,7 @@ async function nextPrompt(){
   },()=>nextPrompt());
 }
 function question(q,n,ranked,receipt){
-  S.pending=null;show("play");$("pcount").textContent="Prompt "+q.position+" of "+n;
+  S.pending=null;show("play");$("stage").setAttribute("data-descent","settled");$("pcount").textContent="Prompt "+q.position+" of "+n;
   $("pprac").hidden=S.mode!=="practice";$("pprac").textContent="Practice";
   const qel=$("q"),key=[S.mode,S.card?.challenge_id,q.position,q.question_id].join(":");
   qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";$("scope-details").hidden=!q.accepted_scope;$("scope-details").open=false;
@@ -143,13 +177,14 @@ function question(q,n,ranked,receipt){
 function applyCard(card,serverTime,{clear=false,revealFinal=false}={}){
   const previous=S.card;
   S.mode="daily";S.card=card;S.practice=null;
+  ocean.setSeed("daily:"+(card.challenge_id??card.date));
   S.clock=card.deadline_at?{deadline:card.deadline_at,server:serverTime,received:performance.now()}:null;
   if(previous?.current_question?.position!==card.current_question?.position||previous?.challenge_id!==card.challenge_id||remaining()>0)S.expiry=false;
   const changed=previous?.current_question?.position!==card.current_question?.position||previous?.challenge_id!==card.challenge_id;
   if(clear||changed)clearAnswer();
   if(card.status==="in_progress"){
     if(card.reveal_mode&&card.phase==="reveal"){showReveal(card);return}
-    updateDepth(card);question(card.current_question,card.question_count,card.current_question.ranked,card.results.at(-1));
+    logDiscoveries(card,false);updateDepth(card);question(card.current_question,card.question_count,card.current_question.ranked,card.results.at(-1));
   }else if(card.status==="completed"){
     if(card.reveal_mode&&(revealFinal||S.screen==="reveal"&&S.pending?.key===receiptKey(card.results.at(-1))))showReveal(card);
     else renderEnd(card);
@@ -170,7 +205,7 @@ async function refresh(){
 async function startDaily(){
   await run(async()=>{
     S.mode="daily";await guest();const card=await api("/daily/start",{method:"POST",body:{locale:"en"}});
-    ocean.reset();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;applyCard(card,card.server_time,{clear:true});
+    S.diveDiscoveries.clear();ocean.reset();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;applyCard(card,card.server_time,{clear:true});
   },()=>refresh());
 }
 function unresolved(match,raw,body){
@@ -183,18 +218,30 @@ function unresolved(match,raw,body){
     if(corrected){
       $("ans").value=corrected;
       $("sub").textContent="Confirm";
-      hint("“"+raw+"” → “"+corrected+"” · Press Enter to confirm or edit.");
+      $("correction-from").textContent="“"+raw+"” →";
+      $("correction-from").hidden=false;
+      hint("Press Enter to confirm, or edit your answer.");
+      const chip=node("button","suggestion-primary",corrected);
+      chip.type="button";
+      chip.setAttribute("aria-label","Confirm suggested answer "+corrected);
+      chip.addEventListener("click",()=>{
+        if(S.busy||remaining()===0||S.screen!=="play")return;
+        $("ans").value=corrected;
+        void submit();
+      });
+      $("suggestions").append(chip);
     }
   }else{
-    hint(match.status==="not_found"?"That's not on this chart. Try another before the line runs out.":match.message,true);
+    hint(match.status==="not_found"?(S.mode==="daily"?"Not in this answer bank yet. Try another or report it.":"Not in this answer bank yet. Try another."):match.message,true);
     for(const candidate of candidates){
       const btn=document.createElement("button");btn.type="button";btn.textContent=candidate.name||candidate.answer?.name;
       btn.addEventListener("click",()=>{
         if(S.busy||remaining()===0)return;
         $("ans").value=btn.textContent;
         $("suggestions").replaceChildren();
+        $("correction-from").hidden=true;
         $("sub").textContent="Confirm";
-        hint("Press Enter to confirm or edit.");
+        hint("Selected: "+btn.textContent+" · Press Enter to confirm or edit.");
         $("ans").focus({preventScroll:true});
       });
       $("suggestions").append(btn);
@@ -221,7 +268,7 @@ async function submit(skip=false){
 async function report(){
   if(S.busy||!S.report||remaining()===0)return;
   const body=S.report;await run(async()=>{
-    await api("/daily/report",{method:"POST",body});S.report=null;$("report").hidden=true;hint("Thanks! We’ll review this answer. Try another or skip.");
+    await api("/daily/report",{method:"POST",body});clearAnswer(false);hint("Thanks! We’ll review this answer. Try another or skip.");
   },()=>refresh());
 }
 function updateClock(){
@@ -246,7 +293,7 @@ async function startPractice(){
   await run(async()=>{
     await guest();const data=await api("/practice/prompts");
     if(!data.questions.length){notice("No spare practice prompts are available today.");return}
-    S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.reset();practiceQuestion();
+    S.diveDiscoveries.clear();S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.setSeed("practice:"+Date.now()+":"+(++practiceWorld));ocean.reset();practiceQuestion();
   },()=>startPractice());
 }
 function practiceQuestion(){
@@ -282,10 +329,74 @@ async function practiceSubmit(skip,raw){
   },()=>{if(remaining()===0)expirePractice();else void practiceSubmit(false,raw)});
 }
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
+function updateJournalCount(){
+  const entries=journal.read(),count=Object.keys(entries).length,total=SPECIMENS.length;
+  $("journal-count").textContent=count+" / "+total;
+  $("end-journal-count").textContent=count+" / "+total+" found";
+  return entries;
+}
+function logDiscoveries(card,practice){
+  const {fresh}=journal.record(card,{practice});
+  for(const s of fresh)S.diveDiscoveries.add(s.id);
+  updateJournalCount();
+  return fresh;
+}
+function specimenArt(specimen,locked=false){
+  const art=node("canvas","specimen-art");art.setAttribute("aria-hidden","true");
+  paintSpecimen(art,specimen.id,specimen.color,locked);
+  return art;
+}
+function specimenCard(specimen,entry){
+  const item=node("article","specimen"+(entry?" unlocked":" locked"));
+  item.style.setProperty("--specimen-ink","rgb("+specimen.color.join(",")+")");
+  const visual=node("div","specimen-visual");
+  visual.append(specimenArt(specimen,!entry));
+  if(!entry)visual.append(node("span","specimen-unknown","?"));
+  const detail=node("div","specimen-detail");
+  detail.append(node("h4","",entry?specimen.name:"Undiscovered species"),node("p","specimen-goal",specimen.goal));
+  if(entry)detail.append(node("p","specimen-description",specimen.description),node("small","specimen-log","Found in "+entry.mode+" · "+entry.date+" · "+fmt(entry.depth)+" m"));
+  item.append(visual,detail);return item;
+}
+function renderJournal(){
+  const entries=updateJournalCount(),count=Object.keys(entries).length,total=SPECIMENS.length;
+  $("journal-total").textContent=count+" / "+total;
+  $("journal-progress").setAttribute("aria-valuemax",String(total));$("journal-progress").setAttribute("aria-valuenow",String(count));
+  $("journal-fill").style.width=(count/total*100)+"%";
+  $("journal-storage").textContent=journal.isPersistent()?"Saved in this browser only. Discoveries do not affect scores.":"Browser storage unavailable. Discoveries may be lost on reload.";
+  const groups=$("journal-groups");groups.replaceChildren();
+  for(const group of GROUPS){
+    const specimens=SPECIMENS.filter(s=>s.group===group.id),section=node("section","journal-group"),heading=node("div","journal-group-heading"),grid=node("div","specimen-grid");
+    heading.append(node("h3","",group.name),node("span","",specimens.filter(s=>entries[s.id]).length+" / "+specimens.length));
+    for(const s of specimens)grid.append(specimenCard(s,entries[s.id]));
+    section.append(heading,grid);groups.append(section);
+  }
+}
+function openJournal(){
+  if(S.busy||!["intro","end"].includes(S.screen))return;
+  S.journalReturn=S.screen;show("journal");renderJournal();
+  $("journal-back").textContent=S.journalReturn==="end"?"← Back to dive results":"← Back to surface";
+  $("journal-title").focus({preventScroll:true});controls();
+}
+function closeJournal(){
+  if(S.busy||S.screen!=="journal")return;
+  const back=S.journalReturn==="end"?"end":"intro";
+  show(back);updateJournalCount();controls();
+  $(back==="end"?"journal-from-end":"journal-open").focus({preventScroll:true});
+}
+function renderDiveDiscoveries(card,practice){
+  logDiscoveries(card,practice);
+  const entries=updateJournalCount(),fresh=SPECIMENS.filter(s=>S.diveDiscoveries.has(s.id));
+  const list=$("dive-discovery-list");list.replaceChildren();
+  $("discovery-summary").textContent=fresh.length?fresh.length+" new species discovered.":
+    Object.keys(entries).length===SPECIMENS.length?"Collection complete.":"No new species this dive. Find your next encounter in the journal.";
+  for(const s of fresh){
+    const item=node("div","dive-specimen");item.append(specimenArt(s),node("span","",s.name));list.append(item);
+  }
+}
 function renderEnd(card,{practice=false}={}){
   const s=summary(card);S.pending=null;show("end");updateDepth(card);
   const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
-  renderTrack($("result-track"),s.count,card.results);
+  renderTrack($("result-track"),s.count,card.results);renderDiveDiscoveries(card,practice);
   $("e-kick").textContent=practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
   $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
   $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct · historical unranked round.":fmt(s.depth)+" m · "+s.points+" of "+s.maximum+" points · "+s.accepted+"/"+s.count+" correct."+(s.starter?" "+s.starter+" starter answers (rarity unmeasured).":"")+(s.estimated?" "+s.estimated+" estimated rarity answers.":"");
@@ -307,10 +418,11 @@ async function copy(){
 }
 function surface(){if(S.busy||["play","reveal"].includes(S.screen))return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
 $("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",startPractice);
+$("journal-open").addEventListener("click",openJournal);$("journal-from-end").addEventListener("click",openJournal);$("journal-back").addEventListener("click",closeJournal);
 $("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
 $("ans").addEventListener("input",()=>clearAnswer(false));
 $("f").addEventListener("submit",e=>{e.preventDefault();void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
 $("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);
 setInterval(updateClock,100);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&["play","reveal"].includes(S.screen)&&S.mode==="daily"&&!S.busy)void refresh();else if(!document.hidden)updateClock()});
-void refresh();
+updateJournalCount();void refresh();

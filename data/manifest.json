@@ -585,6 +585,372 @@
       "publisher": "Wikipedia",
       "kind": "reference_directory",
       "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "regional-food-names-ignou": {
+      "url": "https://egyankosh.ac.in/bitstream/123456789/14684/1/Section-6.pdf",
+      "publisher": "IGNOU",
+      "kind": "reference_directory",
+      "note": "Appendix 3: names of foodstuffs across Indian languages; romanized forms and ordinary spelling variants."
+    },
+    "regional-amla-spi": {
+      "url": "https://pcimh.gov.in/showfile.php?lang=1&level=1&lid=608&ls_id=797",
+      "publisher": "Pharmacopoeia Commission for Indian Medicine and Homoeopathy",
+      "kind": "reference_directory",
+      "note": "Indian gooseberry entry and regional names."
+    },
+    "regional-curry-iisc": {
+      "url": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=8023",
+      "publisher": "IISc India Flora Online",
+      "kind": "reference_directory",
+      "note": "Curry leaf vernacular names."
+    },
+    "regional-moringa-enam": {
+      "url": "https://enam.gov.in/web/docs/Quality_Parameters_114_commodities.pdf",
+      "publisher": "National Agriculture Market",
+      "kind": "reference_directory",
+      "note": "Drumstick commodity and regional names."
+    },
+    "regional-salem-district": {
+      "url": "https://tamil.vkp-tnrtp.org/wp-content/uploads/2023/06/SALEM-FINAL.pdf",
+      "publisher": "Tamil Nadu Rural Transformation Project",
+      "kind": "reference_directory",
+      "note": "Salem District Diagnostic Report 2019, page 70: Thattu Vadai Set."
+    },
+    "regional-salem-tnm": {
+      "url": "https://www.thenewsminute.com/tamil-nadu/thattuvaddai-set-humble-dish-now-inextricably-linked-salem-s-identity-81105",
+      "publisher": "The News Minute",
+      "kind": "reference_directory",
+      "note": "Thattu vadai set as a distinct street snack."
+    },
+    "regional-karnataka-baje": {
+      "url": "https://karnatakatourism.org/en/experiences/goli-baje/",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference_directory",
+      "note": "Goli Baje and Mangaluru Bonda alternative name."
+    },
+    "regional-karnataka-cuisine": {
+      "url": "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru",
+      "publisher": "Incredible India",
+      "kind": "reference_directory",
+      "note": "Mangaluru banana bun and Goli Baje."
+    },
+    "regional-kerala-snacks": {
+      "url": "https://www.keralatourism.org/kerala-food/snacks/",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Regional sweet and savoury snacks."
+    },
+    "regional-kerala-desserts": {
+      "url": "https://www.keralatourism.org/faq/what-are-the-must-try-local-desserts-and-snacks",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Unniyappam, Kozhukatta, and Vattayappam."
+    },
+    "regional-telangana-food": {
+      "url": "https://tourism.telangana.gov.in/page/where-eat",
+      "publisher": "Telangana Tourism",
+      "kind": "reference_directory",
+      "note": "Traditional Telangana foods, including Sarva Pindi."
+    },
+    "regional-telangana-ncert": {
+      "url": "https://www.ncert.nic.in/pdf/publication/otherpublications/Unity_cultural.pdf",
+      "publisher": "NCERT",
+      "kind": "reference_directory",
+      "note": "Telangana cultural overview, Sarvapindi and festival names."
+    },
+    "regional-telangana-legacy": {
+      "url": "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-4-Glorious-years.pdf",
+      "publisher": "Government of Telangana",
+      "kind": "reference_directory",
+      "note": "Regional foods and Osmania biscuits."
+    },
+    "regional-dharwad-girmit": {
+      "url": "https://vanitascorner.com/girmit/",
+      "publisher": "Vanita’s Corner",
+      "kind": "reference_directory",
+      "note": "Description of Girmit as a North Karnataka street snack."
+    },
+    "iuf-road-unicycling": {
+      "url": "https://unicycling.org/rulebook/road-racing/",
+      "publisher": "International Unicycling Federation",
+      "kind": "official_rules",
+      "note": "Road race rules establish that unicycles are ridden on paved roads or cycle paths. This supports answer eligibility, not estimated player recall or blanket road legality."
+    },
+    "exp-aquatic-pets": {
+      "url": "https://extension.purdue.edu/county/allen/_docs/4h/project-manuals/aqautic-science-manual.pdf",
+      "publisher": "Purdue Extension",
+      "kind": "reference_directory",
+      "note": "Aquarium species and identification; does not advise on ownership."
+    },
+    "exp-car-types": {
+      "url": "https://www.carfax.com/buying/types-of-cars-a-complete-guide",
+      "publisher": "CARFAX",
+      "kind": "reference_directory",
+      "note": "Recognised car body styles."
+    },
+    "exp-clothing-ielts": {
+      "url": "https://ielts.idp.com/vietnam/about/news-and-articles/article-ielts-vocabulary-fashion/en-gb",
+      "publisher": "IDP IELTS",
+      "kind": "reference_directory",
+      "note": "English clothing vocabulary and garment examples."
+    },
+    "exp-coffee-guide": {
+      "url": "https://www.nescafe.com/gb/coffee-culture/knowledge/coffee-types",
+      "publisher": "Nescafé",
+      "kind": "reference_directory",
+      "note": "Different kinds of coffee drinks; eligibility only."
+    },
+    "exp-cycle-types": {
+      "url": "https://wheelsforwellbeing.org.uk/cycling-sessions/types-of-cycles/",
+      "publisher": "Wheels for Wellbeing",
+      "kind": "reference_directory",
+      "note": "Cycle types including adapted and recumbent cycles."
+    },
+    "exp-film-crew": {
+      "url": "https://www.filmbirmingham.org/community/crew-positions/",
+      "publisher": "Film Birmingham",
+      "kind": "reference_directory",
+      "note": "Film production departments and crew roles."
+    },
+    "exp-film-genres": {
+      "url": "https://www.filmsite.org/genres.html",
+      "publisher": "Filmsite",
+      "kind": "reference_directory",
+      "note": "Genre and subgenre vocabulary; ordinary combinations of genres are not automatically new genres."
+    },
+    "exp-footwear": {
+      "url": "https://www.lloyd.com/wd/en/shoe-types/",
+      "publisher": "LLOYD",
+      "kind": "reference_directory",
+      "note": "Footwear style guide, used alongside existing general reference."
+    },
+    "exp-footwear-vocab": {
+      "url": "https://www.woodwardenglish.com/lesson/shoes-boots/",
+      "publisher": "Woodward English",
+      "kind": "reference_directory",
+      "note": "Named footwear types and examples."
+    },
+    "exp-fruit-canistel": {
+      "url": "https://ask.ifas.ufl.edu/publication/HS299",
+      "publisher": "University of Florida IFAS Extension",
+      "kind": "reference_directory",
+      "note": "Canistel (eggfruit)."
+    },
+    "exp-fruit-mamey": {
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/mamey-sapote/",
+      "publisher": "University of Florida IFAS Extension",
+      "kind": "reference_directory",
+      "note": "Mamey sapote fruit."
+    },
+    "exp-hemis": {
+      "url": "https://www.incredibleindia.gov.in/en/rural-tourism/hemis",
+      "publisher": "Incredible India",
+      "kind": "reference_directory",
+      "note": "Hemis Festival."
+    },
+    "exp-india-festivals": {
+      "url": "https://nri.up.gov.in/en/page/fairs",
+      "publisher": "Government of Uttar Pradesh",
+      "kind": "reference_directory",
+      "note": "Festival and fair reference, used alongside regional references in the manifest."
+    },
+    "exp-indian-instruments": {
+      "url": "https://artsandculture.google.com/story/musical-instruments-of-india-indian-music-experience-museum/_gWhXoI7TR4fJw?hl=en",
+      "publisher": "Indian Music Experience Museum",
+      "kind": "reference_directory",
+      "note": "Indian classical and folk musical instrument examples."
+    },
+    "exp-ioc-sports": {
+      "url": "https://www.olympics.com/ioc/recognised-international-federations",
+      "publisher": "International Olympic Committee",
+      "kind": "reference_directory",
+      "note": "Recognised international sports federations; validates categories only."
+    },
+    "exp-kerala-munchies": {
+      "url": "https://www.keralatourism.org/kerala-article/2020/malabar-special-munchies/1007",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Malabar snacks and desserts including Chatti Pathiri and Muttamala."
+    },
+    "exp-khaja": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/sweets.html",
+      "publisher": "Incredible India",
+      "kind": "reference_directory",
+      "note": "Khaja as a Nalanda sweet, distinct from the Kakinada preparation."
+    },
+    "exp-kitchen-purdue": {
+      "url": "https://www.extension.purdue.edu/4-H/_docs/get-involved/state-programs/CDE/kitchen-skillathon/kitchen-tools-appliances-herbs-skillathon-photo-id-key.pdf",
+      "publisher": "Purdue Extension",
+      "kind": "reference_directory",
+      "note": "Kitchen tools and appliance identification guide."
+    },
+    "exp-kitchen-scert": {
+      "url": "https://scert.kerala.gov.in/wp-content/uploads/2020/06/travel.pdf",
+      "publisher": "SCERT Kerala",
+      "kind": "reference_directory",
+      "note": "Cooking and food preparation equipment vocabulary."
+    },
+    "exp-kumbh": {
+      "url": "https://ich.unesco.org/en/RL/kumbh-mela-01258",
+      "publisher": "UNESCO",
+      "kind": "reference_directory",
+      "note": "Kumbh Mela as Indian intangible cultural heritage."
+    },
+    "exp-lukhmi": {
+      "url": "https://www.newindianexpress.com/hyderabad/2018/Feb/09/lukhmi-the-mince-stuffed-hyderabadi-savoury-1770942.html",
+      "publisher": "New Indian Express",
+      "kind": "reference_directory",
+      "note": "Regional reporting on Hyderabadi Lukhmi."
+    },
+    "exp-manipur-festivals": {
+      "url": "https://manipurtourism.gov.in/festivals-of-manipur/",
+      "publisher": "Manipur Tourism",
+      "kind": "reference_directory",
+      "note": "Festival descriptions for Manipur."
+    },
+    "exp-mim-kut": {
+      "url": "https://utsav.gov.in/public/view-event/mim-kut-festival-1",
+      "publisher": "Ministry of Tourism",
+      "kind": "reference_directory",
+      "note": "Mim Kut Festival."
+    },
+    "exp-odisha-sweets": {
+      "url": "https://odishatourism.gov.in/en/cuisine-culinary-trails",
+      "publisher": "Odisha Tourism",
+      "kind": "reference_directory",
+      "note": "Regional cuisine and sweets."
+    },
+    "exp-orchestra": {
+      "url": "https://caverunsymphony.org/instruments-of-the-orchestra/",
+      "publisher": "Cave Run Symphony Orchestra",
+      "kind": "reference_directory",
+      "note": "Orchestral instrument vocabulary."
+    },
+    "exp-panguni": {
+      "url": "https://utsav.gov.in/public/view-event/panguni-uthiram-festival-palani-1",
+      "publisher": "Ministry of Tourism, India",
+      "kind": "reference_directory",
+      "note": "Panguni Uthiram festival."
+    },
+    "exp-pet-choices": {
+      "url": "https://agriculture.vic.gov.au/livestock-and-animals/animal-welfare-victoria/choosing-a-pet/what-type-of-pet",
+      "publisher": "Agriculture Victoria",
+      "kind": "reference_directory",
+      "note": "Pet categories; jurisdiction-specific suitability and ownership are outside the trivia question."
+    },
+    "exp-rhs": {
+      "url": "https://www.rhs.org.uk/plants",
+      "publisher": "Royal Horticultural Society",
+      "kind": "reference_directory",
+      "note": "Horticultural plant directory; common flowering plants."
+    },
+    "exp-rhs-ageratum": {
+      "url": "https://www.rhs.org.uk/plants/156125/ageratum/details",
+      "publisher": "Royal Horticultural Society",
+      "kind": "reference_directory",
+      "note": "Ageratum plant profile."
+    },
+    "exp-rhs-heliconia": {
+      "url": "https://www.rhs.org.uk/plants/8548/heliconia/details",
+      "publisher": "Royal Horticultural Society",
+      "kind": "reference_directory",
+      "note": "Heliconia plant profile."
+    },
+    "exp-rhs-lisianthus": {
+      "url": "https://www.rhs.org.uk/plants/57097/eustoma-grandiflorum/details",
+      "publisher": "Royal Horticultural Society",
+      "kind": "reference_directory",
+      "note": "Lisianthus plant profile."
+    },
+    "exp-road-vehicles": {
+      "url": "https://highways.fhwa.dot.gov/policy/policy-information/topics/vehicles/fhwa-vehicle-types",
+      "publisher": "Federal Highway Administration",
+      "kind": "reference_directory",
+      "note": "Road vehicle types; not a legal-road-use claim for each jurisdiction."
+    },
+    "exp-sangai": {
+      "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/manipur/sangai-festival",
+      "publisher": "Incredible India",
+      "kind": "reference_directory",
+      "note": "Sangai Festival."
+    },
+    "exp-screenwest-crew": {
+      "url": "https://www.screenwest.com.au/wp-content/uploads/2025/02/FFWA-2025-GOVERNMENT-WHOS-WHO-ON-A-FILM-CREW.pdf",
+      "publisher": "Screenwest",
+      "kind": "reference_directory",
+      "note": "Film industry role guide, listed alongside existing crew references."
+    },
+    "exp-spices-board": {
+      "url": "https://www.indianspices.com/sites/default/files/spices%2520list%2520under%2520purview%2520of%2520spices%2520board.pdf",
+      "publisher": "Spices Board India",
+      "kind": "reference_directory",
+      "note": "Official spice common names and culinary plant parts."
+    },
+    "exp-stationery-ignou": {
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/62354/1/Unit-14.pdf",
+      "publisher": "Indira Gandhi National Open University",
+      "kind": "reference_directory",
+      "note": "Office stationery vocabulary and functions."
+    },
+    "exp-stationery-office": {
+      "url": "https://www.moglix.com/buyer-guide/office",
+      "publisher": "Moglix",
+      "kind": "reference_directory",
+      "note": "Office supplies categories and examples."
+    },
+    "exp-street-food": {
+      "url": "https://www.travanya.com/blog/tourist-attractions/famous-street-foods-from-different-cities-of-india/",
+      "publisher": "Travanya",
+      "kind": "reference_directory",
+      "note": "Examples of street snacks eaten in India, including momos."
+    },
+    "exp-tilkut": {
+      "url": "https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/sweet/tilkut",
+      "publisher": "Bihar Tourism",
+      "kind": "reference_directory",
+      "note": "Tilkut, a regional sweet."
+    },
+    "exp-tnau-drinks": {
+      "url": "https://agritech.tnau.ac.in/nutrition/nutrition_summer_drinks.html",
+      "publisher": "Tamil Nadu Agricultural University",
+      "kind": "reference_directory",
+      "note": "Traditional Indian non-alcoholic drinks and names."
+    },
+    "exp-uf-tropical": {
+      "url": "https://ask.ifas.ufl.edu/publication/hs1387",
+      "publisher": "University of Florida IFAS Extension",
+      "kind": "reference_directory",
+      "note": "Subtropical and tropical fruit crops. Names are independently selected, not a frequency sample."
+    },
+    "exp-umn-chard": {
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard",
+      "publisher": "University of Minnesota Extension",
+      "kind": "reference_directory",
+      "note": "Swiss chard."
+    },
+    "exp-umn-collards": {
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+      "publisher": "University of Minnesota Extension",
+      "kind": "reference_directory",
+      "note": "Collard greens."
+    },
+    "exp-umn-endive": {
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-lettuce-endive-and-radicchio",
+      "publisher": "University of Minnesota Extension",
+      "kind": "reference_directory",
+      "note": "Endive and radicchio."
+    },
+    "exp-veg-cornell": {
+      "url": "https://vegvariety.cce.cornell.edu/promo/intro_powerpoint.pdf",
+      "publisher": "Cornell Cooperative Extension",
+      "kind": "reference_directory",
+      "note": "Vegetable variety reference."
+    },
+    "exp-veg-umn": {
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+      "publisher": "University of Minnesota Extension",
+      "kind": "reference_directory",
+      "note": "Vegetable garden crops and examples."
     }
   },
   "questions": [
@@ -1034,7 +1400,7 @@
       "scope": "India",
       "expected_answers": 28,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "The 28 states; union territories do not count.",
       "source_ids": [
         "india-states"
@@ -1313,14 +1679,19 @@
       "prompt": "Name a fruit.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 66,
+      "expected_answers": 82,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 4,
       "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
       "source_ids": [
         "casual-fruit-guide",
         "casual-indian-fruit",
-        "casual-fruit-list"
+        "casual-fruit-list",
+        "regional-food-names-ignou",
+        "regional-amla-spi",
+        "exp-fruit-canistel",
+        "exp-fruit-mamey",
+        "exp-uf-tropical"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1330,12 +1701,19 @@
       "prompt": "Name a vegetable.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 63,
+      "expected_answers": 78,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 4,
       "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
       "source_ids": [
-        "casual-vegetable-list"
+        "casual-vegetable-list",
+        "regional-food-names-ignou",
+        "regional-moringa-enam",
+        "exp-veg-cornell",
+        "exp-veg-umn",
+        "exp-umn-chard",
+        "exp-umn-collards",
+        "exp-umn-endive"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1345,13 +1723,15 @@
       "prompt": "Name a kitchen utensil or appliance.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 69,
+      "expected_answers": 85,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-utensils",
-        "casual-kitchen-tools"
+        "casual-kitchen-tools",
+        "exp-kitchen-purdue",
+        "exp-kitchen-scert"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1361,12 +1741,13 @@
       "prompt": "Name a piece of clothing.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 76,
+      "expected_answers": 91,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
-        "casual-clothes"
+        "casual-clothes",
+        "exp-clothing-ielts"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1376,12 +1757,14 @@
       "prompt": "Name a type of footwear.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 48,
+      "expected_answers": 61,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Footwear worn on the feet, including shoes, sandals, slippers, traditional footwear and socks.",
       "source_ids": [
-        "casual-footwear"
+        "casual-footwear",
+        "exp-footwear",
+        "exp-footwear-vocab"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1391,12 +1774,14 @@
       "prompt": "Name a musical instrument.",
       "category": "music",
       "scope": "General",
-      "expected_answers": 74,
+      "expected_answers": 91,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
-        "casual-instrument-list"
+        "casual-instrument-list",
+        "exp-indian-instruments",
+        "exp-orchestra"
       ],
       "suffixes": [],
       "round_pool": "entertainment"
@@ -1406,12 +1791,13 @@
       "prompt": "Name a movie genre.",
       "category": "cinema",
       "scope": "General",
-      "expected_answers": 44,
+      "expected_answers": 57,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Well-established film genres or subgenres count, not individual film titles.",
       "source_ids": [
-        "casual-film-genre"
+        "casual-film-genre",
+        "exp-film-genres"
       ],
       "suffixes": [],
       "round_pool": "entertainment"
@@ -1421,12 +1807,14 @@
       "prompt": "Name a job involved in making a movie.",
       "category": "cinema",
       "scope": "General",
-      "expected_answers": 59,
+      "expected_answers": 72,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
-        "casual-crew"
+        "casual-crew",
+        "exp-film-crew",
+        "exp-screenwest-crew"
       ],
       "suffixes": [],
       "round_pool": "entertainment"
@@ -1436,13 +1824,19 @@
       "prompt": "Name an Indian sweet or dessert.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 72,
+      "expected_answers": 85,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-sweets-fssai",
-        "casual-sweets-list"
+        "casual-sweets-list",
+        "regional-food-names-ignou",
+        "regional-kerala-desserts",
+        "exp-kerala-munchies",
+        "exp-tilkut",
+        "exp-odisha-sweets",
+        "exp-khaja"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -1452,13 +1846,26 @@
       "prompt": "Name a snack eaten in India.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 71,
+      "expected_answers": 100,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-snacks-list",
-        "casual-south-snacks"
+        "casual-south-snacks",
+        "regional-salem-district",
+        "regional-salem-tnm",
+        "regional-karnataka-baje",
+        "regional-karnataka-cuisine",
+        "regional-kerala-snacks",
+        "regional-kerala-desserts",
+        "regional-telangana-food",
+        "regional-telangana-ncert",
+        "regional-telangana-legacy",
+        "regional-dharwad-girmit",
+        "exp-kerala-munchies",
+        "exp-street-food",
+        "exp-lukhmi"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -1468,12 +1875,14 @@
       "prompt": "Name a non-alcoholic drink.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 75,
+      "expected_answers": 90,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
-        "casual-drink-list"
+        "casual-drink-list",
+        "exp-coffee-guide",
+        "exp-tnau-drinks"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1483,13 +1892,16 @@
       "prompt": "Name a spice or herb used in cooking.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 56,
+      "expected_answers": 69,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-spice-board",
-        "casual-spices"
+        "casual-spices",
+        "regional-food-names-ignou",
+        "regional-curry-iisc",
+        "exp-spices-board"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1499,13 +1911,14 @@
       "prompt": "Name a sport.",
       "category": "sports",
       "scope": "General",
-      "expected_answers": 81,
+      "expected_answers": 101,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-sports-list",
-        "casual-asian-sports"
+        "casual-asian-sports",
+        "exp-ioc-sports"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1515,12 +1928,16 @@
       "prompt": "Name a type of vehicle used on roads.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 50,
+      "expected_answers": 70,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
-        "casual-vehicle-list"
+        "casual-vehicle-list",
+        "iuf-road-unicycling",
+        "exp-car-types",
+        "exp-cycle-types",
+        "exp-road-vehicles"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1530,12 +1947,14 @@
       "prompt": "Name a stationery item.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 67,
+      "expected_answers": 81,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
-        "casual-stationery"
+        "casual-stationery",
+        "exp-stationery-ignou",
+        "exp-stationery-office"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1547,7 +1966,7 @@
       "scope": "General",
       "expected_answers": 50,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Countries and commonly identified geographic country-level entities in Asia, including transcontinental Russia and Turkey.",
       "source_ids": [
         "casual-geography-un"
@@ -1562,7 +1981,7 @@
       "scope": "General",
       "expected_answers": 52,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "European sovereign states, commonly identified European country-level territories and constituent countries of the UK; conventional transcontinental cases count.",
       "source_ids": [
         "casual-geography-un"
@@ -1575,13 +1994,21 @@
       "prompt": "Name a festival celebrated in India.",
       "category": "culture",
       "scope": "General",
-      "expected_answers": 66,
+      "expected_answers": 77,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-festivals",
-        "casual-festival-culture"
+        "casual-festival-culture",
+        "regional-telangana-ncert",
+        "exp-india-festivals",
+        "exp-kumbh",
+        "exp-panguni",
+        "exp-hemis",
+        "exp-mim-kut",
+        "exp-manipur-festivals",
+        "exp-sangai"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -1591,12 +2018,16 @@
       "prompt": "Name a flower.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 73,
+      "expected_answers": 86,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
-        "casual-flowers"
+        "casual-flowers",
+        "exp-rhs",
+        "exp-rhs-lisianthus",
+        "exp-rhs-heliconia",
+        "exp-rhs-ageratum"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1606,12 +2037,14 @@
       "prompt": "Name an animal people keep as a pet.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 52,
+      "expected_answers": 67,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Animals kept as pets anywhere in the world; this is trivia, not advice on legality or suitability of owning animals.",
       "source_ids": [
-        "casual-pet-list"
+        "casual-pet-list",
+        "exp-aquatic-pets",
+        "exp-pet-choices"
       ],
       "suffixes": [],
       "round_pool": "everyday"

@@ -3,11 +3,11 @@ export const MAX_DEPTH=10000;
 export const METRES_PER_POINT=10;
 export const ZONES=[{at:0,name:"Sunlight"},{at:200,name:"Twilight"},{at:1000,name:"Midnight"},{at:4000,name:"Abyssal"},{at:6000,name:"Hadal"}];
 export const TIERS=Object.freeze({
-  common:{name:"Obvious",color:"var(--t1)",rgb:[170,190,205],bar:"▁",points:10},
-  familiar:{name:"Familiar",color:"var(--t2)",rgb:[87,226,163],bar:"▂",points:25},
-  rare:{name:"Uncommon",color:"var(--t3)",rgb:[94,171,255],bar:"▄",points:50},
-  deep_cut:{name:"Rare",color:"var(--t4)",rgb:[255,132,119],bar:"▆",points:75},
-  kodi:{name:"Trench",color:"var(--t5)",rgb:[255,207,114],bar:"█",points:100}
+  common:{name:"Obvious",emblem:"pearl",color:"var(--t1)",rgb:[170,190,205],bar:"▁",points:10},
+  familiar:{name:"Familiar",emblem:"frond",color:"var(--t2)",rgb:[54,243,155],bar:"▂",points:25},
+  rare:{name:"Uncommon",emblem:"lantern",color:"var(--t3)",rgb:[54,207,255],bar:"▄",points:50},
+  deep_cut:{name:"Rare",emblem:"bloom",color:"var(--t4)",rgb:[255,96,217],bar:"▆",points:75},
+  kodi:{name:"Trench",emblem:"crown",color:"var(--t5)",rgb:[255,225,77],bar:"█",points:100}
 });
 export const fmt=n=>Math.round(n).toLocaleString("en-US");
 export function zoneOf(depth){return ZONES.reduce((zone,next)=>depth>=next.at?next:zone,ZONES[0])}
@@ -26,12 +26,12 @@ export function receiptView(receipt){
   if(rarity.points===null||rarity.points===undefined){
     if(receipt.points_basis==="estimate"){
       const est=receipt.estimated_rarity,tier=est&&Object.hasOwn(TIERS,est.tier_id)?TIERS[est.tier_id]:null;
-      if(!tier||est.policy_id!=="editorial-recognition-v1"||est.points!==tier.points*10||receipt.game_points!==tier.points)throw new TypeError("Invalid estimated reward");
+      if(!tier||!["editorial-recognition-v1","editorial-recognition-v2"].includes(est.policy_id)||est.points!==tier.points*10||receipt.game_points!==tier.points)throw new TypeError("Invalid estimated reward");
       return {...tier,ranked:false,basis:"estimate",answer,frequency:"Estimated rarity"};
     }
     if(receipt.points_basis==="starter"){
       if(receipt.game_points!==10)throw new TypeError("Invalid starter reward");
-      return {...TIERS.common,name:"Starter",bar:"○",answer,frequency:"Rarity unmeasured",ranked:false,basis:"starter"};
+      return {...TIERS.common,name:"Starter",emblem:null,bar:"○",answer,frequency:"Rarity unmeasured",ranked:false,basis:"starter"};
     }
     if(receipt.game_points!==undefined)throw new TypeError("Missing reward basis");
     return {name:"Correct",color:"var(--foam)",rgb:[111,221,218],bar:"○",points:0,answer,frequency:"Historical unranked answer",ranked:false,basis:"none"};
