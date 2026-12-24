@@ -15,9 +15,13 @@
 <noscript><p>Drifted needs JavaScript to run.</p></noscript>
 <header class="top" id="top" hidden>
   <button type="button" id="home" class="brand-home" disabled>drifted.</button>
+  <div class="progress-hud" id="progress-hud" hidden>
+    <span id="pcount"></span>
+    <ol class="prompt-track" id="prompt-track" aria-label="Prompt progress"></ol>
+  </div>
   <div class="hud" aria-live="off">
-    <div class="stat"><span id="depth-label">Depth</span><b id="depth">0</b><small id="zone">Sunlight zone</small></div>
-    <div class="stat"><span id="score-label">Score</span><b id="score">—</b></div>
+    <div class="stat depth-stat"><span id="depth-label">Depth</span><b id="depth">0</b><small id="zone">Sunlight zone</small></div>
+    <div class="stat score-stat"><span id="score-label">Score</span><b id="score">—</b></div>
   </div>
 </header>
 <section id="s-intro" class="intro">
@@ -30,10 +34,6 @@
 </section>
 <section id="s-play" class="play" hidden>
   <div class="prompt-box">
-    <div class="play-header">
-      <span id="pcount"></span>
-      <ol class="prompt-track" id="prompt-track" aria-label="Prompt progress"></ol>
-    </div>
     <h2 class="q" id="q" tabindex="-1"></h2>
     <details class="scope-details" id="scope-details"><summary>Answer rules</summary><p class="scope" id="scope"></p></details>
     <span id="pprac" class="practice-label" hidden></span>
@@ -65,7 +65,7 @@
     <span id="dive-word" class="dive-word"></span>
   </div>
   <div class="reveal-result" id="reveal" role="status" aria-live="polite" hidden>
-    <span class="reward-mark" aria-hidden="true"></span>
+    <canvas id="rarity-emblem" class="rarity-emblem" width="360" height="360" aria-hidden="true" hidden></canvas>
     <h2 class="stamp" id="stamp"></h2>
     <p class="ans" id="rans"></p>
     <p class="pts" id="rpts"></p>

@@ -1,13 +1,14 @@
 // Drifted's own dusk-to-trench scene. The camera follows the displayed depth,
 // while fish occupy world coordinates (rather than being stuck to the screen).
-import {MAX_DEPTH,ZONES,zoneOf,fmt} from "./result.mjs";
+import {MAX_DEPTH,zoneOf,fmt} from "./result.mjs";
+import {EMBLEMS} from "./emblems.mjs";
 const STOPS=[
   [0,[22,74,104],[115,206,207]],
-  [200,[17,58,93],[101,192,218]],
-  [1000,[19,43,81],[99,145,222]],
-  [4000,[14,23,45],[145,136,227]],
-  [6000,[17,18,35],[183,144,217]],
-  [10000,[23,16,28],[241,163,119]]
+  [200,[14,46,74],[82,180,208]],
+  [1000,[9,23,49],[72,132,210]],
+  [4000,[5,10,25],[118,103,215]],
+  [6000,[7,8,20],[174,120,200]],
+  [10000,[11,8,19],[238,171,104]]
 ];
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const mix=(a,b,f)=>a.map((v,i)=>Math.round(v+(b[i]-v)*f));
@@ -19,6 +20,22 @@ export function oceanPalette(depth){
   const d=clamp(Number.isFinite(depth)?depth:0,0,MAX_DEPTH);
   for(let i=1;i<STOPS.length;i++){const a=STOPS[i-1],b=STOPS[i];if(d<=b[0]){const f=(d-a[0])/(b[0]-a[0]);return {water:mix(a[1],b[1],f),light:mix(a[2],b[2],f)}}}
   return {water:STOPS.at(-1)[1],light:STOPS.at(-1)[2]};
+}
+// Gradual environment changes tied to actual depth, never the player's score tier.
+export function depthAtmosphere(depth){
+  const d=clamp(Number.isFinite(depth)?depth:0,0,MAX_DEPTH);
+  return {sun:clamp(1-d/900,0,1),
+    biolume:clamp((d-200)/1500,0,1),
+    abyss:clamp((d-1800)/2600,0,1),
+    hadal:clamp((d-4700)/1800,0,1)};
+}
+export function celebrationFrame(kind,elapsed){
+  const intensity=Object.hasOwn(EMBLEMS,kind)?EMBLEMS[kind].intensity:0;
+  const duration=intensity===5?2800:intensity===4?1900:intensity===3?1250:850;
+  const p=clamp(elapsed/duration,0,1);
+  return {intensity,duration,progress:p,fade:(1-p)*(1-p),
+    particles:intensity===5?64:intensity===4?36:intensity===3?15:intensity===2?8:4,
+    waves:intensity===5?3:intensity===4?2:0};
 }
 export function depthDuration(from,to){return from===to?0:clamp(2400+Math.abs(to-from)*1.65,2600,4200)}
 export function depthFrame(from,to,elapsed,duration){
@@ -44,12 +61,12 @@ export function createOcean(onDepth){
     if(!duration){depth=target;emit(true)}
   }
   function setScreen(next){
-    if(screen===next)return;screen=next;horizonFrom=horizon;horizonTo=next==="intro"?.72:.34;horizonStart=performance.now();
+    if(screen===next)return;if(screen==="reveal")signal=null;screen=next;horizonFrom=horizon;horizonTo=next==="intro"?.72:.34;horizonStart=performance.now();
     if(RM||!cx)horizon=horizonTo;dirty=true;
   }
-  function react(color,ranked=true){
+  function react(color,ranked=true,kind=null){
     if(RM||!cx||!Array.isArray(color)||color.length!==3||!color.every(v=>Number.isFinite(v)&&v>=0&&v<=255))return;
-    signal={color:[...color],at:performance.now(),ranked};dirty=true;
+    signal={color:[...color],at:performance.now(),ranked,kind};dirty=true;
   }
   let W=0,H=0,DPR=1,PX=2.1,RX=30,snow=[];
   emit(true);
@@ -101,7 +118,10 @@ export function createOcean(onDepth){
     const first=Math.max(0,Math.floor(min/42)-1),last=Math.ceil(max/42);
     for(let band=first;band<=last;band++){
       const d=band*42+10+noise(band*3+3)*22,dir=noise(band*3+5)>.5?1:-1;
-      const deep=d>=1000,group=deep?2+(band%3):3+band%5;
+      const deep=d>=1000;
+      // Shoals become sparse at depth. Seeded decisions are fixed in world space.
+      if(d>=1000&&noise(band*13+7)<depthAtmosphere(d).biolume*.67)continue;
+      const group=deep?1+band%2:3+band%5;
       const travel=(RM?0:t/1000)*(deep?10:18)+noise(band*3+7)*(W+120);
       const leader=((travel%(W+160))+W+160)%(W+160)-80;
       const color=deep?mix(pal.light,[31,52,70],.38):mix(pal.water,[4,19,30],.79);
@@ -132,7 +152,84 @@ export function createOcean(onDepth){
     cx.strokeStyle="#f3ca98";cx.stroke();cx.fillStyle="#f0b978";cx.beginPath();cx.ellipse(0,-s*.04,s*.43,s*.60,0,0,Math.PI*2);cx.fill();
     cx.fillStyle="#492f2e";for(const dir of [-1,1]){cx.beginPath();cx.arc(dir*s*.24,-s*.34,s*.08,0,Math.PI*2);cx.fill()}
     cx.strokeStyle="#f7d9a5a0";cx.beginPath();cx.moveTo(-s*1.28,flap);cx.quadraticCurveTo(-s*.66,-s*.1,0,s*.35);cx.quadraticCurveTo(s*.66,-s*.1,s*1.28,flap);cx.stroke();cx.restore();
-    if(signal&&age>=1)signal=null;
+
+  }
+  // Distant living lights, positioned at fixed depth bands. Long filaments
+  // drift at the sides rather than visually competing with the player.
+  function strangeLife(t,anchor,pal,atmo){
+    if(atmo.biolume<=.01)return;
+    const bandSize=126,min=Math.max(280,depth-anchor/PX-48),max=depth+(H-anchor)/PX+48;
+    for(let n=Math.floor(min/bandSize);n<=Math.ceil(max/bandSize);n++){
+      const d=n*bandSize+32+noise(n*9)*62;if(d<280||d>MAX_DEPTH)continue;
+      const y=worldY(d,depth,anchor,PX);
+      if(y<-85||y>H+85)continue;
+      const side=n%2,drift=(RM?0:Math.sin(t/5000+n))*W*.022;
+      const x=W*(side?.86-noise(n*13)*.13:.13+noise(n*13)*.13)+drift;
+      const size=(W<650?13:20)+noise(n*17)*24,alpha=.12+.30*atmo.biolume;
+      const color=n%3===0?[95,231,213]:mix(pal.light,[148,233,248],.25);
+      cx.save();cx.translate(x,y);
+      if(d>=2500&&n%3===0){
+        // Slowly coiling siphonophore: tapering spaced glow nodes.
+        for(let i=0;i<14;i++){
+          const yy=(i-7)*size*.39,xx=Math.sin(i*.63+(RM?0:t/2900)+n)*size*.26;
+          halo(xx,yy,size*.7,color,alpha*.16);
+          cx.fillStyle=rgba(color,alpha*(1-i/20));cx.beginPath();cx.ellipse(xx,yy,Math.max(1,size*.12*(1-i/18)),Math.max(1,size*.08),0,0,Math.PI*2);cx.fill();
+        }
+      }else{
+        const pulse=RM?1:1+.08*Math.sin(t/1900+n);
+        halo(0,-size*.12,size*2,color,alpha*.24);
+        cx.strokeStyle=rgba(color,alpha*.8);cx.fillStyle=rgba(color,alpha*.13);cx.lineWidth=.9;
+        cx.beginPath();cx.moveTo(-size*.65,0);cx.quadraticCurveTo(-size*.56,-size*pulse,0,-size*.74*pulse);cx.quadraticCurveTo(size*.56,-size*pulse,size*.65,0);cx.quadraticCurveTo(0,size*.21,-size*.65,0);cx.closePath();cx.fill();cx.stroke();
+        for(let i=-2;i<=2;i++){const xx=i*size*.23;cx.beginPath();cx.moveTo(xx,0);cx.bezierCurveTo(xx+size*.32,size*.60,xx-size*.27,size*1.05,xx+Math.sin(t/2700+i)*size*.2,size*1.45);cx.stroke()}
+        cx.fillStyle=rgba(color,alpha);cx.beginPath();cx.arc(0,-size*.30,2,0,Math.PI*2);cx.fill();
+      }
+      cx.restore();
+    }
+  }
+  function pressureWalls(anchor,pal,atmo){
+    if(atmo.abyss<=.01)return;
+    // Curving canyon edges instead of repeated foreground rocks. Geometry
+    // follows camera depth so silhouettes move naturally during descent.
+    for(const side of [-1,1]){
+      cx.save();if(side===1){cx.translate(W,0);cx.scale(-1,1)}
+      const width=Math.min(W*.23,240)*(.45+atmo.hadal*.55);
+      for(let layer=0;layer<2;layer++){
+        cx.fillStyle=rgba(mix(pal.water,[1,3,10],.76),atmo.abyss*(layer?.68:.34));
+        cx.beginPath();cx.moveTo(0,0);
+        for(let y=0;y<=H+24;y+=24){
+          const d=depth+(y-anchor)/PX,edge=width*(.55+.19*Math.sin(d/170+side*2+layer)+.13*Math.sin(d/49+layer*2.3))*(layer?.6:1);
+          cx.lineTo(edge,y);
+        }
+        cx.lineTo(0,H+24);cx.closePath();cx.fill();
+      }
+      cx.restore();
+    }
+  }
+  function celebration(t){
+    if(!signal)return;
+    const f=celebrationFrame(signal.kind,t-signal.at);
+    if(f.progress>=1){signal=null;return}
+    // A brief current of light through the water, no solid flash or card.
+    const x=W*.5,y=H*.46,r=Math.min(W,H),p=f.progress,col=signal.color;
+    halo(x,y,r*(.31+p*.70),col,(f.intensity>=4?.16:.065)*f.fade);
+    if(f.waves){
+      cx.lineWidth=1.2;
+      for(let n=0;n<f.waves;n++){
+        const q=clamp(p*1.35-n*.16,0,1);if(q<=0||q>=1)continue;
+        cx.strokeStyle=rgba(col,.48*(1-q)*(1-q));
+        cx.beginPath();cx.ellipse(x,y,Math.max(2,r*(.10+q*.78)),Math.max(2,r*(.075+q*.54)),0,0,Math.PI*2);cx.stroke();
+      }
+    }
+    cx.lineCap="round";
+    for(let i=0;i<f.particles;i++){
+      const a=i*Math.PI*2/f.particles+noise(i*11)*.18,
+        speed=.45+noise(i*7+21)*.55,dist=r*(.09+p*speed*.61),
+        xx=x+Math.cos(a)*dist,yy=y+Math.sin(a)*dist*.72,
+        opacity=(.35+noise(i*19)*.55)*f.fade;
+      cx.strokeStyle=rgba(col,opacity*.76);cx.lineWidth=1+noise(i*3)*1.5;
+      cx.beginPath();cx.moveTo(xx,yy);cx.lineTo(xx-Math.cos(a)*(8+20*p),yy-Math.sin(a)*(8+20*p));cx.stroke();
+      cx.fillStyle=rgba([241,254,255],opacity);cx.beginPath();cx.arc(xx,yy,1+noise(i*9)*1.5,0,Math.PI*2);cx.fill();
+    }
   }
   function reef(t,anchor,pal){
     // Scattered, original silhouettes anchored in the water column.
@@ -153,22 +250,24 @@ export function createOcean(onDepth){
     }
   }
   function draw(t,dt){
-    const pal=oceanPalette(depth),anchor=H*horizon,surface=worldY(0,depth,anchor,PX),bottom=worldY(MAX_DEPTH,depth,anchor,PX)+H*.30,tt=RM?0:t;
+    const pal=oceanPalette(depth),atmo=depthAtmosphere(depth),anchor=H*horizon,surface=worldY(0,depth,anchor,PX),bottom=worldY(MAX_DEPTH,depth,anchor,PX)+H*.30,tt=RM?0:t;
     const grad=cx.createLinearGradient(0,0,0,H);grad.addColorStop(0,rgb(mix(pal.water,[5,16,32],.30)));grad.addColorStop(.62,rgb(pal.water));grad.addColorStop(1,rgb(mix(pal.water,[3,10,25],.52)));cx.fillStyle=grad;cx.fillRect(0,0,W,H);
-    halo(W*.52,H*.32,Math.max(W,H)*.68,pal.light,.11);
-    const light=clamp(1-depth/900,0,1);
+    halo(W*.52,H*.32,Math.max(W,H)*.68,pal.light,.09-.04*atmo.abyss);
+    if(atmo.abyss>0)halo(W*.76,H*.72,Math.min(W,H)*.46,pal.light,.04*atmo.abyss);
+    const light=atmo.sun;
     if(light>.01){cx.save();cx.globalCompositeOperation="screen";for(let i=0;i<6;i++){
       const x=W*(i*.19-.08)+Math.sin(tt/5100+i)*20,top=Math.max(0,surface);
       const g=cx.createLinearGradient(0,top,0,H);g.addColorStop(0,rgba([160,222,223],.11*light));g.addColorStop(1,"rgba(160,222,223,0)");cx.fillStyle=g;cx.beginPath();cx.moveTo(x,top);cx.lineTo(x+29,top);cx.lineTo(x+160,H);cx.lineTo(x+76,H);cx.closePath();cx.fill();
     }cx.restore()}
-    if(screen!=="intro")reef(tt,anchor,pal);
+    if(screen!=="intro"){pressureWalls(anchor,pal,atmo);reef(tt,anchor,pal)}
     wildlife(tt,pal,anchor);
+    if(screen!=="intro")strangeLife(tt,anchor,pal,atmo);
     // Marine snow speeds up during the plunge; no flashing or timer blocking.
     const speed=RM?0:Math.min(Math.abs(velocity)*PX,2200);
     for(const p of snow){
       p.y-=((RM?0:5)+speed*.34)*p.z*dt;if(p.y<-24){p.y+=H+48;p.x=(p.x+W*.37)%W}
       if(p.y<surface)continue;
-      const len=Math.min(45,speed*p.z*.028),a=.18+p.z*.28;cx.strokeStyle=rgba(pal.light,a);cx.fillStyle=rgba([203,229,233],a);
+      const len=Math.min(45,speed*p.z*.028),a=(.18+p.z*.28)*(1-atmo.abyss*.42);cx.strokeStyle=rgba(pal.light,a);cx.fillStyle=rgba([203,229,233],a);
       cx.beginPath();if(len>3){cx.moveTo(p.x,p.y);cx.lineTo(p.x,p.y+len);cx.lineWidth=p.r*.8;cx.stroke()}else{cx.arc(p.x,p.y,p.r*p.z+.35,0,Math.PI*2);cx.fill()}
     }
     sky(surface,tt);
@@ -176,6 +275,7 @@ export function createOcean(onDepth){
       for(let k=0;k<2;k++){cx.fillStyle=k?"#100f1b":"#1b1827";cx.beginPath();cx.moveTo(0,H+3);cx.lineTo(0,bottom);for(let x=0;x<=W+20;x+=16)cx.lineTo(x,bottom+Math.sin(x*.018+k*1.7)*13+Math.sin(x*.007)*12+k*18);cx.lineTo(W,H+3);cx.closePath();cx.fill()}
     }
     if(screen!=="intro"){
+      celebration(t);
       // One quiet scale on the left, not a separate sidebar.
       cx.strokeStyle="#d5e7e654";cx.fillStyle="#c4dbddaa";cx.lineWidth=1;cx.font='11px ui-monospace,monospace';cx.textAlign="left";
       const fmin=Math.max(0,Math.ceil((depth-anchor/PX)/25)*25),fmax=Math.min(MAX_DEPTH,depth+(H-anchor)/PX);

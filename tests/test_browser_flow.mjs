@@ -27,8 +27,9 @@ async function withApp(testName,respond,fn,{animated=false}={}){
   const timeDesc=Object.getOwnPropertyDescriptor(globalThis,"performance"),navDesc=Object.getOwnPropertyDescriptor(globalThis,"navigator");
   let now=0,clockTick,shared="",frame;
   const canvasKeys=["innerWidth","innerHeight","devicePixelRatio","addEventListener","matchMedia","requestAnimationFrame"],saved=canvasKeys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]);
+  const gradient={addColorStop(){}},ctx=new Proxy({},{get(obj,k){if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;return obj[k]??(()=>{})}});
+  $("rarity-emblem").getContext=()=>ctx;
   if(animated){
-    const gradient={addColorStop(){}},ctx=new Proxy({},{get(obj,k){if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;return obj[k]??(()=>{})}});
     $("sea").getContext=()=>ctx;
     for(const [k,v] of Object.entries({innerWidth:1280,innerHeight:800,devicePixelRatio:1,addEventListener(){},matchMedia:()=>({matches:false}),requestAnimationFrame:f=>{frame=f}}))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
   }
@@ -125,10 +126,13 @@ test("practice uses verified rewards and shows reveal before the next prompt",as
     $("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);assert.equal($("s-play").hidden,true);
     assert.equal($("depth").textContent,"750 m");assert.equal($("score").textContent,"75");assert.match($("rpts").textContent,/75 points.*750 m/);
-    assert.equal($("stamp").textContent,"Rare");assert.equal($("reveal").attributes["data-impact"],"rare");assert.equal($("stamp").style.color,"var(--t4)");assert.equal($("dive-word").textContent,"Correct");assert.equal($("dive-progress").style["--answer-ink"],"var(--t4)");
+    assert.equal($("stamp").textContent,"Rare");assert.equal($("reveal").attributes["data-impact"],"rare");
+    assert.equal($("reveal").attributes["data-emblem"],"bloom");assert.equal($("rarity-emblem").hidden,false);
+    assert.equal($("progress-hud").hidden,false);assert.equal($("prompt-track").children[0].className,"ranked");
+    assert.equal($("stamp").style.color,"var(--t4)");assert.equal($("dive-word").textContent,"Correct");assert.equal($("dive-progress").style["--answer-ink"],"var(--t4)");
     clock(120000);assert.equal($("s-reveal").hidden,false);
     await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
-    await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"750 m");
+    await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"750 m");assert.equal($("rarity-emblem").hidden,true);assert.equal($("prompt-track").children[1].className,"passed");
     await $("next").listeners.click();assert.equal($("s-end").hidden,false);assert.match($("e-sub").textContent,/750 m · 75 of 200 points/);
     assert.ok(!calls.some(c=>c.path==="/daily/start"||c.path==="/daily/answer"));
   });
@@ -172,6 +176,8 @@ test("animated accepted word sinks and sways in its tier color before revealing"
     assert.equal($("dive-word").textContent,"Jailer");
     assert.equal($("dive-progress").hidden,false);assert.equal($("reveal").hidden,true);assert.equal($("next").hidden,true);
     assert.equal($("dive-progress").style["--answer-ink"],"var(--t1)");
+    assert.equal($("progress-hud").hidden,false);assert.equal($("prompt-track").children[0].className,"current");
+    assert.equal($("score").textContent,"0");assert.equal($("stage").attributes["data-descent"],"moving");
     const heights=[],swings=[];
     for(let ms=400;ms<=2400;ms+=400){
       clock(ms);heights.push(parseFloat($("dive-progress").style["--word-y"]));swings.push(parseFloat($("dive-progress").style["--word-x"]));assert.equal($("reveal").hidden,true);
@@ -180,6 +186,8 @@ test("animated accepted word sinks and sways in its tier color before revealing"
     clock(2800);
     assert.equal($("dive-progress").hidden,true);assert.equal($("reveal").hidden,false);
     assert.equal($("stamp").textContent,"Obvious");assert.equal($("stamp").style.color,"var(--t1)");
+    assert.equal($("progress-hud").hidden,false);assert.equal($("prompt-track").children[0].className,"ranked");
+    assert.equal($("reveal").attributes["data-emblem"],"pearl");assert.equal($("stage").attributes["data-descent"],"settled");
     assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");
     assert.equal($("rdeep").textContent,"Estimated rarity");
   },{animated:true});
@@ -272,4 +280,33 @@ test("correction notice is separate from and above the answer dock",()=>{
   assert.ok(html.indexOf('id="correction-panel"')<html.indexOf('id="suggestions"'));
   assert.ok(html.indexOf('id="hint"')<html.indexOf('class="answer-dock"'));
   assert.ok(html.indexOf('id="suggestions"')<html.indexOf('class="answer-dock"'));
+});
+
+test("Trench reveal has a distinct emblem, completes without waiting on celebration, and preserves progress",async()=>{
+  await withApp("trench-reveal",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"q",prompt:"Name an answer."},{question_id:"q2",prompt:"Next question"}]};
+    if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"A valid answer"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"},game_points:100,points_basis:"estimate"};
+    throw Error(path);
+  },async({$,clock})=>{
+    await $("practice").listeners.click();$("ans").value="A valid answer";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("progress-hud").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");
+    assert.equal($("prompt-track").children[0].className,"current");assert.equal($("score").textContent,"0");
+    clock(3500);assert.equal($("next").hidden,true);
+    clock(4200);assert.equal($("next").hidden,false);assert.equal($("next").disabled,false);
+    assert.equal($("reveal").attributes["data-impact"],"trench");assert.equal($("reveal").attributes["data-emblem"],"crown");
+    assert.equal($("rarity-emblem").hidden,false);assert.equal($("score").textContent,"100");assert.equal($("depth").textContent,"1,000 m");
+    assert.equal($("prompt-track").children[0].style["--slot"],"var(--t5)");
+    await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
+  },{animated:true});
+});
+
+test("progress lives in the persistent header; reveal has no dedicated reward-card surface",()=>{
+  const html=readFileSync(new URL("../index.html",import.meta.url),"utf8");
+  const css=readFileSync(new URL("../frontend/style.css",import.meta.url),"utf8");
+  assert.ok(html.indexOf('id="prompt-track"')<html.indexOf('</header>'));
+  assert.ok(html.includes('id="rarity-emblem"'));assert.ok(!html.includes('reward-mark'));
+  const revealRules=[...css.matchAll(/[^{}]*\.reveal-result[^{}]*\{([^{}]*)\}/g)].map(m=>m[1]).join("\n");
+  assert.doesNotMatch(revealRules,/(?:^|;)\s*(?:background(?:-color)?|border(?:-radius)?|box-shadow)\s*:/);
 });

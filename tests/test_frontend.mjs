@@ -1,4 +1,5 @@
 import {test} from "node:test";
+import {EMBLEMS,paintEmblem} from "../frontend/emblems.mjs";
 import assert from "node:assert/strict";
 import {summary,metres,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS,promptProgress,driftWordPose} from "../frontend/result.mjs";
 
@@ -80,4 +81,23 @@ test("new provisional trench is playable without claiming measured rarity; old r
   const est={...accepted("unranked",null),game_points:100,points_basis:"estimate",estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"}};
   const view=receiptView(est);assert.equal(view.name,"Trench");assert.equal(view.color,"var(--t5)");assert.equal(view.frequency,"Estimated rarity");assert.equal(view.ranked,false);
   assert.throws(()=>receiptView({...est,estimated_rarity:{...est.estimated_rarity,policy_id:"unknown"}}),TypeError);
+});
+
+test("five original emblems have distinct silhouettes linked to validated tiers",()=>{
+  const tierList=Object.entries(TIERS);
+  assert.deepEqual(tierList.map(([key,t])=>receiptView(accepted(key,t.points*10)).emblem),["pearl","frond","lantern","bloom","crown"]);
+  assert.equal(new Set(Object.values(EMBLEMS).map(e=>e.name)).size,5);
+  const signatures=[];
+  for(const [,t] of tierList){
+    const calls=[],gradient={addColorStop(){}};
+    const ctx=new Proxy({},{get(obj,k){if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;return obj[k]??((...args)=>calls.push([k,...args]))}});
+    const canvas={getContext:()=>ctx};
+    assert.equal(paintEmblem(canvas,t.emblem,t.rgb),true);
+    assert.equal(canvas.width,360);assert.equal(canvas.height,360);
+    assert.ok(calls.length>10);
+    signatures.push(JSON.stringify(calls));
+  }
+  assert.equal(new Set(signatures).size,5);
+  assert.equal(paintEmblem(null,"pearl",[1,2,3]),false);
+  assert.equal(receiptView({...accepted("unranked",null),points_basis:"starter",game_points:10}).emblem,null);
 });

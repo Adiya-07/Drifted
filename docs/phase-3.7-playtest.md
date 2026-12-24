@@ -128,3 +128,28 @@ The score-driven descent now lasts 2.6–4.2 seconds, proportional to the
 earned depth. Zero-depth changes and reduced motion still settle
 immediately. The next question remains gated behind the reveal and
 the next-prompt button, not the elapsed animation time.
+
+## Phase 3.7.3: living ocean and open-water rarity reveals
+
+The floating reward card and its background, border and shadow are removed.
+Five hand-drawn Canvas emblems distinguish the verified tiers: Pearl (Obvious),
+Sea fern (Familiar), Lantern jelly (Uncommon), Radiant bloom (Rare), and
+Abyssal crown (Trench). Starter and unranked answers do not acquire a rarity
+emblem. Rare and Trench trigger larger ocean-wide, fading light currents and
+particles on arrival; no extra wait after the 2.6–4.2 second descent.
+Progress remains visible in the header during both prompts and reveals, with
+the current slot resolved at arrival. The independently colored depth and
+score counters now distinguish the moving depth and confirmed score; the
+score updates when the reveal settles.
+
+The water darkens continuously from the shallow teal through a midnight blue
+to a near-black violet. Shoals thin out, lantern organisms and filament
+colonies appear, and canyon walls close in at abyssal and hadal depths.
+All marine features are original procedural Canvas drawings. Reduced-motion
+players still settle instantly with static emblems and no celebration motion.
+
+Locally hosted Space Grotesk (interface) and Cormorant Garamond (Latin rarity
+titles) provide the new typography. Both are SIL Open Font License 1.1 fonts;
+license texts are bundled in frontend/fonts. The latter is subset for its
+English labels. Non-Latin answer text uses the system font fallback. No
+external font request or asset service is required.

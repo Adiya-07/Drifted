@@ -23,7 +23,7 @@ class FrontendTests(unittest.TestCase):
         self.assertIn("text/html", response.headers["content-type"])
         self.assertIn("Drifted", response.text)
         self.assertIn("frontend/app.mjs", response.text)
-        for name in ("style.css", "app.mjs", "result.mjs", "ocean.mjs"):
+        for name in ("style.css", "app.mjs", "result.mjs", "ocean.mjs", "emblems.mjs", "fonts/space-grotesk-regular.woff2", "fonts/space-grotesk-bold.woff2", "fonts/cormorant-garamond-bold.woff2", "fonts/space-grotesk-OFL.txt", "fonts/cormorant-garamond-OFL.txt"):
             for prefix in ("/frontend/", "/static/"):
                 with self.subTest(name=name,prefix=prefix):
                     asset = self.client.get(prefix + name)
