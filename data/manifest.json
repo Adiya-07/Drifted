@@ -1315,7 +1315,7 @@
       "scope": "General",
       "expected_answers": 66,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
       "source_ids": [
         "casual-fruit-guide",
@@ -1332,7 +1332,7 @@
       "scope": "General",
       "expected_answers": 63,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
       "source_ids": [
         "casual-vegetable-list"
@@ -1347,7 +1347,7 @@
       "scope": "General",
       "expected_answers": 69,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-utensils",
@@ -1363,7 +1363,7 @@
       "scope": "General",
       "expected_answers": 76,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-clothes"
@@ -1378,7 +1378,7 @@
       "scope": "General",
       "expected_answers": 48,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Footwear worn on the feet, including shoes, sandals, slippers, traditional footwear and socks.",
       "source_ids": [
         "casual-footwear"
@@ -1393,7 +1393,7 @@
       "scope": "General",
       "expected_answers": 74,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-instrument-list"
@@ -1408,7 +1408,7 @@
       "scope": "General",
       "expected_answers": 44,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Well-established film genres or subgenres count, not individual film titles.",
       "source_ids": [
         "casual-film-genre"
@@ -1423,7 +1423,7 @@
       "scope": "General",
       "expected_answers": 59,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-crew"
@@ -1438,7 +1438,7 @@
       "scope": "General",
       "expected_answers": 72,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-sweets-fssai",
@@ -1454,7 +1454,7 @@
       "scope": "General",
       "expected_answers": 71,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-snacks-list",
@@ -1470,7 +1470,7 @@
       "scope": "General",
       "expected_answers": 75,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-drink-list"
@@ -1485,7 +1485,7 @@
       "scope": "General",
       "expected_answers": 56,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-spice-board",
@@ -1501,7 +1501,7 @@
       "scope": "General",
       "expected_answers": 81,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-sports-list",
@@ -1517,7 +1517,7 @@
       "scope": "General",
       "expected_answers": 50,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-vehicle-list"
@@ -1532,7 +1532,7 @@
       "scope": "General",
       "expected_answers": 67,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-stationery"
@@ -1547,7 +1547,7 @@
       "scope": "General",
       "expected_answers": 50,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Countries and commonly identified geographic country-level entities in Asia, including transcontinental Russia and Turkey.",
       "source_ids": [
         "casual-geography-un"
@@ -1577,7 +1577,7 @@
       "scope": "General",
       "expected_answers": 66,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-festivals",
@@ -1593,7 +1593,7 @@
       "scope": "General",
       "expected_answers": 73,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-flowers"
@@ -1608,7 +1608,7 @@
       "scope": "General",
       "expected_answers": 52,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Animals kept as pets anywhere in the world; this is trivia, not advice on legality or suitability of owning animals.",
       "source_ids": [
         "casual-pet-list"

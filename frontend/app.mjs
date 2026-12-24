@@ -95,7 +95,11 @@ function reactToReceipt(r,view){
 }
 function finishReveal(){
   if(S.screen!=="reveal"||!S.pending||S.pending.ready||!ocean.isSettled())return;
-  S.pending.ready=true;$("dive-progress").hidden=true;$("reveal").hidden=false;$("next").hidden=false;
+  S.pending.ready=true;
+  // The visual payoff lands with the score reveal, not before it.
+  const last=S.pending.card.results.at(-1),view=receiptView(last);
+  reactToReceipt(last,view);
+  $("dive-progress").hidden=true;$("reveal").hidden=false;$("next").hidden=false;
   $("reveal").classList.toggle("fresh",false);void $("reveal").offsetWidth;$("reveal").classList.toggle("fresh",true);
   controls();$("next").focus({preventScroll:true});
 }
@@ -111,12 +115,13 @@ function showReveal(card,{practice=false}={}){
   positionWord(0);
   $("reveal").hidden=true;$("next").hidden=true;
   const el=$("reveal");el.style.setProperty("--answer-ink",view.color);
+  el.setAttribute("data-impact",view.points>=100?"trench":view.points>=75?"rare":"normal");
   $("stamp").textContent=view.name;$("stamp").style.color=view.color;
   $("rans").textContent=view.answer;
   $("rpts").textContent="+"+view.points+" points · +"+fmt(metres(view.points))+" m";
   $("rdeep").textContent=view.frequency;
   $("next").textContent=card.status==="completed"?"View results":"Next prompt";
-  updateDepth(card);reactToReceipt(r,view);finishReveal();controls();
+  updateDepth(card);finishReveal();controls();
 }
 async function nextPrompt(){
   const pending=S.pending;if(S.busy||S.screen!=="reveal"||!pending?.ready)return;
@@ -186,7 +191,7 @@ function unresolved(match,raw,body){
       hint("“"+raw+"” → “"+corrected+"” · Press Enter to confirm or edit.");
     }
   }else{
-    hint(match.status==="not_found"?"That's not on this chart. Try another before the line runs out.":match.message,true);
+    hint(match.status==="not_found"?(S.mode==="daily"?"Not in this answer bank yet. Try another or report it.":"Not in this answer bank yet. Try another."):match.message,true);
     for(const candidate of candidates){
       const btn=document.createElement("button");btn.type="button";btn.textContent=candidate.name||candidate.answer?.name;
       btn.addEventListener("click",()=>{

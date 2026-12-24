@@ -122,7 +122,7 @@ test("practice uses verified rewards and shows reveal before the next prompt",as
     $("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);assert.equal($("s-play").hidden,true);
     assert.equal($("depth").textContent,"750 m");assert.equal($("score").textContent,"75");assert.match($("rpts").textContent,/75 points.*750 m/);
-    assert.equal($("stamp").textContent,"Rare");assert.equal($("stamp").style.color,"var(--t4)");assert.equal($("dive-word").textContent,"Correct");assert.equal($("dive-progress").style["--answer-ink"],"var(--t4)");
+    assert.equal($("stamp").textContent,"Rare");assert.equal($("reveal").attributes["data-impact"],"rare");assert.equal($("stamp").style.color,"var(--t4)");assert.equal($("dive-word").textContent,"Correct");assert.equal($("dive-progress").style["--answer-ink"],"var(--t4)");
     clock(120000);assert.equal($("s-reveal").hidden,false);
     await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
     await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"750 m");
@@ -170,11 +170,11 @@ test("animated accepted word sinks and sways in its tier color before revealing"
     assert.equal($("dive-progress").hidden,false);assert.equal($("reveal").hidden,true);assert.equal($("next").hidden,true);
     assert.equal($("dive-progress").style["--answer-ink"],"var(--t1)");
     const heights=[],swings=[];
-    for(let ms=100;ms<=1400;ms+=100){
+    for(let ms=80;ms<=400;ms+=80){
       clock(ms);heights.push(parseFloat($("dive-progress").style["--word-y"]));swings.push(parseFloat($("dive-progress").style["--word-x"]));assert.equal($("reveal").hidden,true);
     }
     assert.ok(heights.at(-1)>heights[0]+40);assert.ok(swings.some(x=>x< -2)&&swings.some(x=>x>2));
-    clock(1800);
+    clock(600);
     assert.equal($("dive-progress").hidden,true);assert.equal($("reveal").hidden,false);
     assert.equal($("stamp").textContent,"Obvious");assert.equal($("stamp").style.color,"var(--t1)");
     assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");

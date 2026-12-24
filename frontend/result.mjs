@@ -26,7 +26,7 @@ export function receiptView(receipt){
   if(rarity.points===null||rarity.points===undefined){
     if(receipt.points_basis==="estimate"){
       const est=receipt.estimated_rarity,tier=est&&Object.hasOwn(TIERS,est.tier_id)?TIERS[est.tier_id]:null;
-      if(!tier||est.policy_id!=="editorial-recognition-v1"||est.points!==tier.points*10||receipt.game_points!==tier.points)throw new TypeError("Invalid estimated reward");
+      if(!tier||!["editorial-recognition-v1","editorial-recognition-v2"].includes(est.policy_id)||est.points!==tier.points*10||receipt.game_points!==tier.points)throw new TypeError("Invalid estimated reward");
       return {...tier,ranked:false,basis:"estimate",answer,frequency:"Estimated rarity"};
     }
     if(receipt.points_basis==="starter"){

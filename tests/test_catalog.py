@@ -150,6 +150,21 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual(result["status"],"accepted")
                 self.assertEqual(result["answer"]["name"],name)
 
+    def test_phase37_reviewed_aliases_accept_without_confirming(self):
+        for qid, raw, canonical in [
+            ("casual-fruits","nellikkai","Indian gooseberry"),
+            ("casual-vegetables","broad beans","Broad bean"),
+            ("casual-kitchen","kitchen shears","Kitchen scissors"),
+            ("casual-spices-herbs","thippili","Long pepper"),
+            ("casual-vehicles","concrete mixer truck","Cement mixer truck"),
+            ("casual-pets","axolotls","Axolotl"),
+        ]:
+            with self.subTest(qid=qid,raw=raw):
+                match=self.strict.validate(qid,raw)
+                self.assertEqual(match["status"],"accepted")
+                self.assertEqual(match["answer"]["name"],canonical)
+        self.assertEqual(self.strict.validate("casual-fruits","not a fruit")["status"],"not_found")
+
     def test_short_and_long_typos_require_explicit_confirmation(self):
         for question,raw,name in [
             ("geo-indian-states","chattigar","Chhattisgarh"),

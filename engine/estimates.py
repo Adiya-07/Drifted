@@ -5,7 +5,7 @@ from pathlib import Path
 
 from . import rarity
 
-POLICY_ID = "editorial-recognition-v1"
+POLICY_ID = "editorial-recognition-v2"
 POINTS = {tier: points for tier, _, points in rarity.TIERS}
 
 @lru_cache(maxsize=1)

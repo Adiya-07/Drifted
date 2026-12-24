@@ -2,9 +2,9 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.6 — Casual play and quick corrections
+## Current milestone: Phase 3.7 — Gameplay balance and playtest readiness
 
-The catalog contains 55 date-versioned questions, 2,916 canonical answers and 1,867 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 55 date-versioned questions, 2,916 canonical answers and 1,988 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -29,7 +29,7 @@ The film answer sets are bounded filmography snapshots, not claims that all real
 
 ## Everyday question bank
 
-Twenty additional accessible prompts cover familiar topics such as fruit, vegetables, clothing, vehicles, drinks, sports, snacks, festivals, countries and movie genres. They add 1,264 canonical answers and 548 aliases. These are curated starter lists with provisional rarity estimates, not exhaustive inventories. Previously published questions and specialist prompts remain available for historical rounds and curated schedules.
+Twenty accessible prompts added in Phase 3.6 cover familiar topics such as fruit, vegetables, clothing, vehicles, drinks, sports, snacks, festivals, countries and movie genres. They add 1,264 canonical answers and 548 aliases. These are curated starter lists with provisional rarity estimates, not exhaustive inventories. Previously published questions and specialist prompts remain available for historical rounds and curated schedules. Phase 3.7 keeps hill stations, traditional South Indian breakfast and harvest-specific festivals out of ordinary rotation in favor of broader prompts.
 
 The new snapshots cover 908 films released in 2024 across Tamil, Telugu, Malayalam and Kannada, Indian states, major peninsular rivers, South Indian hill stations, National Film Award playback singers, Carnatic instruments, breakfast dishes, Kerala sadya, classical dance, harvest festivals, Dashavatara traditions, Tamil Nadu temples, Chennai malls and South Indian restaurant chains. Original language and year boundaries are explicit. Open-ended categories are **initial, source-backed snapshots**, not exhaustive inventories: valid missing names and aliases can be submitted to the review queue. The year-based movie lists are not a claim of complete film-release coverage. All new titles start with provisional editorial recognition tiers; no observed popularity is fabricated. Generic franchise abbreviations and known alternate names are curated separately. New content does not change previously published daily snapshots.
 
@@ -56,9 +56,10 @@ so 75 points means 750 m and a perfect seven-prompt round is 7,000 m.
 
 Measured tiers use real frozen answer-frequency data. Before 100 accepted
 observations, the game uses explicitly labelled recognition estimates from
-`engine/rarity_estimates.json` (AI-assisted subjective game balancing, not
-surveyed popularity). All 2,916 current canonical answers have a provisional
-Obvious, Familiar, Uncommon or Rare tier; Trench is reserved for measured rarity.
+`engine/rarity_estimates.json` (source-informed editorial game balancing, not
+surveyed popularity). All 2,916 current canonical answers have provisional estimates. The 21 ordinary
+question pools now support all five tiers, including Rare and Trench, with explicitly
+labelled estimates. Older specialist estimates are retained. See [balance research and playtest protocol](docs/phase-3.7-playtest.md).
 Uncovered/new-version answers earn 10 starter points. Newly published daily
 challenges freeze the estimate receipts alongside their question/count snapshots.
 Older published challenges keep their original score rules. The archived

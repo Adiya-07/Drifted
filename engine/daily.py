@@ -103,13 +103,10 @@ def specialist_question(question):
     return bool(question.get("filmography") or question.get("specialist"))
 
 
-# Keep question fingerprints intact: the old, readily answerable prompts can
-# join the casual rotation without rewriting historical catalog entries.
+# Keep question fingerprints intact. Only broad legacy prompts belong to
+# ordinary rotation; smaller or specialist pools remain available for themed play.
 CASUAL_LEGACY = {
     "geo-indian-states": "geography",
-    "geo-south-hill-stations": "geography",
-    "food-south-breakfast": "regional",
-    "culture-harvest-festivals": "regional",
 }
 
 

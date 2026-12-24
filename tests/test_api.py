@@ -68,6 +68,49 @@ class ApiTests(unittest.TestCase):
         with closing(sqlite3.connect(db)) as con:
             return con.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
 
+    def test_phase37_full_casual_dive_with_new_aliases_and_all_reward_levels(self):
+        cases=[
+            ("casual-fruits","Phalsa","kodi",100),
+            ("casual-vegetables","broad beans","rare",50),
+            ("casual-spices-herbs","thippili","deep_cut",75),
+            ("casual-film-genres","Drama","familiar",25),
+            ("casual-sports","Cricket","common",10),
+            ("casual-indian-snacks","Sakinalu","kodi",100),
+            ("casual-asia","Timor-Leste","kodi",100),
+        ]
+        daily.publish(self.game,self.catalog,question_ids=[c[0] for c in cases],now=self.instant)
+        h=self.new()
+        card=self.start(h)
+        for i,(qid,raw,tier,points) in enumerate(cases,1):
+            self.assertEqual(card["current_question"]["question_id"],qid)
+            if qid=="casual-sports":
+                typo=self.answer(h,card,i,"crikcet").json()
+                self.assertEqual(typo["submission_status"],"unresolved")
+                self.assertEqual(typo["match"]["status"],"confirm")
+                self.assertEqual(typo["scorecard"]["deadline_at"],card["deadline_at"])
+            response=self.answer(h,card,i,raw)
+            self.assertEqual(response.status_code,200,response.text)
+            result=response.json()
+            self.assertEqual(result["submission_status"],"accepted")
+            card=result["scorecard"]
+            receipt=card["results"][-1]
+            self.assertEqual(receipt["estimated_rarity"]["tier_id"],tier)
+            self.assertEqual(receipt["estimated_rarity"]["policy_id"],"editorial-recognition-v2")
+            self.assertEqual(receipt["game_points"],points)
+            self.assertIsNone(receipt["rarity"]["points"])
+            if i<len(cases):
+                self.assertEqual(card["phase"],"reveal")
+                self.assertIsNone(card["deadline_at"])
+                next_response=self.client.post(PREFIX+"/daily/next",headers=h,json={
+                    "challenge_id":card["challenge_id"],"position":i+1,"locale":"en"})
+                self.assertEqual(next_response.status_code,200,next_response.text)
+                card=next_response.json()
+        self.assertEqual(card["status"],"completed")
+        self.assertEqual(card["game_score"],460)
+        self.assertEqual(card["estimated_answers"],7)
+        self.assertIsNone(card["total_points"])
+        self.assertEqual(self.records(self.game,"rarity_votes"),7)
+
     def test_health_openapi_and_endpoint_allowlist(self):
         self.assertEqual(self.client.get("/health").json(),{"status":"ok","api_version":"v1"})
         spec=self.client.get("/openapi.json")

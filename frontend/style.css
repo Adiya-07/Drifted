@@ -136,3 +136,25 @@ button:disabled{cursor:default;opacity:.56}
 .reveal-result.fresh{animation:appear .32s ease-out both}
 .next-dive{grid-row:3;align-self:end;min-width:165px}
 @media(max-width:650px){.reveal-screen{padding:14px 0 22px}.reveal-result{padding:18px 8px}}
+
+/* Rare and Trench have a distinct, score-driven payoff; no extra blocking delay. */
+.reveal-result[data-impact="rare"],.reveal-result[data-impact="trench"]{
+  position:relative;isolation:isolate;border:1px solid color-mix(in srgb,var(--answer-ink) 32%,transparent);
+  border-radius:24px;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--answer-ink) 14%,#081725) 0%,#081725ee 67%,#08172555 100%);
+  box-shadow:0 0 42px color-mix(in srgb,var(--answer-ink) 17%,transparent);
+  min-width:min(310px,100%);
+}
+.reveal-result[data-impact="trench"]{
+  border-color:color-mix(in srgb,var(--answer-ink) 68%,transparent);
+  box-shadow:0 0 65px color-mix(in srgb,var(--answer-ink) 29%,transparent),inset 0 0 30px color-mix(in srgb,var(--answer-ink) 10%,transparent);
+}
+.reveal-result[data-impact="rare"] .reward-mark,.reveal-result[data-impact="trench"] .reward-mark{width:64px;height:4px}
+.reveal-result[data-impact="trench"] .reward-mark{width:94px;box-shadow:0 0 22px var(--answer-ink)}
+.reveal-result[data-impact="rare"].fresh,.reveal-result[data-impact="trench"].fresh{animation:depth-impact .5s cubic-bezier(.2,.75,.2,1) both}
+.reveal-result[data-impact="trench"].fresh::before,.reveal-result[data-impact="rare"].fresh::before{
+  content:"";position:absolute;inset:0;z-index:-1;border:1px solid var(--answer-ink);border-radius:inherit;
+  pointer-events:none;animation:pressure-wave .7s ease-out both;
+}
+@keyframes depth-impact{from{opacity:.3;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+@keyframes pressure-wave{from{opacity:.65;transform:scale(1)}to{opacity:0;transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){.reveal-result.fresh,.reveal-result.fresh::before{animation:none!important}}

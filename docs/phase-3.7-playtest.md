@@ -1,0 +1,88 @@
+# Phase 3.7: casual balance and playtest protocol
+
+## Goal
+
+The prompt should be easy to understand and easy to answer correctly. The
+challenge should be recalling a less obvious valid answer under time pressure.
+A South Indian cultural slot keeps the local identity while most questions
+use everyday categories. Specialist filmographies, narrow locations and
+smaller traditional-category pools remain available for explicit themed dives.
+There are 21 eligible ordinary prompts (20 broad prompts plus Indian states).
+That is enough for a pilot, not enough for long-term daily variety.
+
+## Rarity research and limitations
+
+This release uses editorial-recall policy v2. We are distinguishing **validity**
+(a candidate belongs to the category), **recognition** (someone knows the
+candidate), and **spontaneous recall** (someone thinks of it for the prompt).
+Neither web result volume nor vocabulary frequency is a substitute for the
+last of those. Tier labels are relative estimates within each question, not
+an assertion of a particular probability or an artificially uniform quota.
+The previous estimate table made higher tiers unreachable in casual games.
+
+Research consulted for the approach and selected examples:
+
+- [Van Overschelde, Rawson & Dunlosky (2004), updated category production norms](https://doi.org/10.1016/j.jml.2003.10.003): actual category-member production data; the respondents were from the United States, so their ordering should not be carried over wholesale to an Indian audience.
+- [Brysbaert et al. (2019), word prevalence norms](https://pubmed.ncbi.nlm.nih.gov/29967979/): prevalence measures whether people know a word, not whether they would pick it in this particular game.
+- [Category exemplar production norms for Hong Kong Cantonese (2021)](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.657706/full): reinforces the need for locale-specific exemplars.
+- [Typicality and production research](https://pmc.ncbi.nlm.nih.gov/articles/PMC2266818/): category membership can be valid while the member is atypical.
+- [ICAR: underutilized arid fruits](https://epubs.icar.org.in/index.php/IndHort/article/view/87851) and [TNAU: commercial and lesser-known fruits](https://agritech.tnau.ac.in/horticulture/pdf/tech_bulletin/national/Checklist_of_CommercialFruits-18-01-13.pdf): support treating phalsa and karonda as valid lesser-known fruit candidates, but do not measure player recall.
+- [India Ministry of Youth Affairs and Sports: indigenous sports](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2036941&lang=2&reg=48): validates examples such as mallakhamb and silambam. Silambam may be particularly familiar to Tamil players and is not automatically a deep cut.
+- [Spices Board, India: recognized spices](https://www.indianspices.com/sites/default/files/spices%2520list%2520under%2520purview%2520of%2520spices%2520board.pdf): confirms such candidates as long pepper, galangal and juniper berry.
+
+The existing catalog's manifest contains factual source references for every
+category. The new editorial pass explicitly selects high-tier candidates for
+each ordinary prompt and revises some regionally familiar answers downward.
+It is **not** a completed empirical study of all 2,916 answers. The older
+specialist tiers and much of the ordinary middle tiers remain provisional.
+The precise distinction between Rare and Trench is a design hypothesis to
+test with real players. Trench is now available as an estimate, labelled as
+such on receipts, separate from a measured Trench. Measured scores still
+use unmodified frequency-wilson-v1 and the existing sample-size policy;
+conservative confidence bounds can limit the highest measured tier at
+small sample sizes. No observations or measured frequencies are invented.
+Old frozen estimate v1 receipts are supported unchanged.
+
+Answer validity is still catalog-backed; the 121 new reviewed variants are
+question-scoped and explicitly mapped to canonical IDs. Legitimate but missing
+answers need review. Exact matches and known synonyms are immediate, one
+clear suggested spelling is filled for explicit Enter confirmation (no
+timer restart), uncertain matches require a choice, and unknown text never
+earns an automatic score. Version bumps for affected questions protect
+previously frozen rounds.
+
+## Pilot (ask 4–8 friends, no account or personal info needed)
+
+1. Start a fresh local playtest database (see README). Each person plays a
+   complete dive once, without being shown the answer bank. Use a separate
+   browser profile or guest device for each person. Practice is useful for
+   unscored experimentation; daily rounds record accepted observations.
+2. Ask each person for one spontaneous answer per prompt, then allow the
+   normal timer and strategy. Don't explain which answers are rare in advance.
+3. For each round record: anonymous participant code, prompt, raw submission,
+   whether it was recognized, shown tier, whether that tier felt surprising or
+   wrong, and a rough reveal-satisfaction rating (1–5). Include skipped prompts
+   and missing aliases rather than counting only successes. Avoid names,
+   phones, emails, bearer tokens and other personal details.
+4. Ask the player: which prompt was unnecessarily difficult? Which valid
+   answer failed? Did the reveal feel too slow or too quick? Which reward was
+   most satisfying? Would they choose to play again tomorrow?
+5. Review candidate aliases and tier disagreements before revising the estimate
+   policy. Do not treat a handful of testers as representative frequencies.
+   Use same-question distinct participants for measurement, recruit across
+   Tamil, Malayalam, Telugu and Kannada speakers, and keep synthetic tests
+   isolated from genuine calibration.
+
+Initial pilot targets (design goals, not measured outcomes):
+
+- Most players can answer at least five of seven prompts.
+- Every ordinary prompt offers viable uncommon, rare and trench choices.
+- A known alternate spelling never changes the score for the same answer.
+- Valid-answer false rejections are logged, reviewed and reduced.
+- Correct-answer descent lasts roughly 0.5–1.22 seconds; the player controls
+  the next prompt, and its timer never begins during a reveal.
+- At least half of testers voluntarily choose another dive.
+
+Report uncertain or invalid candidate classifications, not just scoring
+complaints. Reassess difficulty and rarity after the pilot; don't add more
+game systems until these basics feel satisfying.
