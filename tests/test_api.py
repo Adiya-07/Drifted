@@ -175,7 +175,7 @@ class ApiTests(unittest.TestCase):
         paths=spec.json()["paths"]
         self.assertEqual(set(paths),{"/health",*[PREFIX+p for p in (
             "/session","/daily","/tiers","/daily/start","/daily/answer","/daily/pass",
-            "/daily/next","/daily/report","/daily/scorecard","/streak","/practice/prompts","/practice/check")]})
+            "/daily/next","/daily/report","/daily/scorecard","/streak","/practice/prompts","/practice/check","/practice/report")]})
         self.assertIn("security",paths[PREFIX+"/daily/answer"]["post"])
         for path in ("/catalog","/admin","/rarity-stats","/reviews","/daily/publish","/answers"):
             self.assertEqual(self.client.get(PREFIX+path).status_code,404)
@@ -207,7 +207,7 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(self.records(self.game,"rarity_votes"),0)
         self.assertEqual(self.records(self.game,"daily_rounds"),0)
 
-    def test_practice_measured_rarity_takes_priority_over_estimate(self):
+    def test_practice_measured_rarity_gradually_calibrates_estimate(self):
         self.publish()
         qid="cinema-rajinikanth"
         for i in range(100):
@@ -217,8 +217,9 @@ class ApiTests(unittest.TestCase):
         response=self.client.post(PREFIX+"/practice/check",headers=h,json={"question_id":qid,"answer":"Bhagya Debata"})
         self.assertEqual(response.status_code,200,response.text)
         result=response.json()
-        self.assertEqual(result["points_basis"],"rarity")
-        self.assertEqual(result["game_points"],50)
+        self.assertEqual(result["points_basis"],"blended")
+        self.assertEqual(result["game_points"],75)
+        self.assertEqual(result["rarity"]["points"],500)
         self.assertIsNone(result["estimated_rarity"])
         self.assertEqual(self.records(self.game,"rarity_votes"),before)
 
@@ -405,6 +406,23 @@ class ApiTests(unittest.TestCase):
         report=reviews.list_reports(self.reviews)[0]
         self.assertEqual(report["question_id"],TN)
         self.assertEqual(self.start(h)["resolved"],0)
+
+    def test_practice_reports_share_moderation_queue_without_votes(self):
+        self.publish()
+        h=self.new()
+        url=PREFIX+"/practice/report"
+        body={"question_id":"casual-fruits","answer":"Imaginary missing fruit"}
+        self.assertEqual(self.client.post(url,json=body).status_code,401)
+        r=self.client.post(url,headers=h,json=body)
+        self.assertEqual(r.status_code,201,r.text)
+        self.assertEqual(r.json()["status"],"submitted")
+        self.assertNotIn("report_id",r.json())
+        self.assertEqual(reviews.list_reports(self.reviews)[0]["question_id"],"casual-fruits")
+        self.assertEqual(self.client.post(url,headers=h,json={**body,"answer":"Mango"}).status_code,400)
+        self.assertEqual(self.client.post(url,headers=h,json={**body,"question_id":TN}).status_code,409)
+        self.assertEqual(self.records(self.game,"rarity_votes"),0)
+        self.assertEqual(self.records(self.game,"daily_rounds"),0)
+        self.assertEqual(self.records(self.reviews,"reports"),1)
 
     def test_invalid_evidence_and_already_valid_report(self):
         self.publish()

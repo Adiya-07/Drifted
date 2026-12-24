@@ -341,3 +341,26 @@ test("journal opens at the surface, shows unlocked finds only after reveal, and 
     await $("next").listeners.click();assert.equal($("dive-discovery-list").children.length,0);assert.match($("discovery-summary").textContent,/No new species/);
   },{animated:true});
 });
+
+test("practice permits reporting missing answers without advancing or restarting the clock",async()=>{
+  await withApp("practice-report",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"spare",prompt:"Name a fruit.",category:"food"}]};
+    if(path==="/practice/check")return {match:{status:"not_found",message:"Not found"}};
+    if(path==="/practice/report"){assert.deepEqual(body,{question_id:"spare",answer:"Missing fruit"});return {status:"submitted"}}
+    throw Error(path);
+  },async({$,calls,clock})=>{
+    await $("practice").listeners.click();clock(6000);
+    $("ans").value="Missing fruit";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("report").hidden,false);assert.match($("hint").textContent,/report it/);
+    await $("report").listeners.click();await tick();
+    clock(7000);
+    assert.equal($("secs").textContent,"18s");
+    assert.equal($("report").hidden,true);assert.equal($("pcount").textContent,"Prompt 1 of 1");
+    assert.equal($("score").textContent,"0");
+    assert.match($("hint").textContent,/review this answer/);
+    assert.equal(calls.filter(c=>c.path==="/practice/report").length,1);
+    assert.equal(calls.filter(c=>c.path==="/daily/report").length,0);
+  });
+});

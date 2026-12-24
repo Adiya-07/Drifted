@@ -23,6 +23,13 @@ export function receiptView(receipt){
     return {name:receipt.outcome==="timed_out"?"Time’s up":"Skipped",color:"var(--muted)",rgb:[127,149,168],bar:"·",points:0,answer:"",frequency:"",ranked:false,basis:"none"};
   }
   const rarity=receipt.rarity??{},answer=receipt.answer?.name??"Correct answer";
+  if(receipt.points_basis==="blended"){
+    const game=receipt.game_rarity,tier=game&&Object.hasOwn(TIERS,game.tier_id)?TIERS[game.tier_id]:null;
+    if(!tier||game.policy_id!=="game-calibration-v1"||game.points!==tier.points*10||receipt.game_points!==tier.points||
+       !Number.isFinite(game.measured_weight)||game.measured_weight<0||game.measured_weight>=1||!Object.hasOwn(TIERS,game.editorial_tier)||
+       !Object.hasOwn(TIERS,rarity.tier_id)||rarity.points!==TIERS[rarity.tier_id].points*10)throw new TypeError("Invalid calibration reward");
+    return {...tier,ranked:false,basis:"blended",answer,frequency:"Calibrating rarity · "+Math.round(game.measured_weight*100)+"% measured weighting"};
+  }
   if(rarity.points===null||rarity.points===undefined){
     if(receipt.points_basis==="estimate"){
       const est=receipt.estimated_rarity,tier=est&&Object.hasOwn(TIERS,est.tier_id)?TIERS[est.tier_id]:null;
@@ -46,22 +53,23 @@ export function summary(card){
   if(!Number.isInteger(n)||n<1||n>10||!Number.isInteger(ranked)||ranked<0||ranked>n)throw new TypeError("Invalid round length");
   if(ranked===0?raw!==null:!Number.isFinite(raw)||raw<0||raw>ranked*1000)throw new TypeError("Invalid score");
   const modern=card.game_score!==undefined;
-  let points=raw===null?null:raw/10,starter=0,estimated=0;
+  let points=raw===null?null:raw/10,starter=0,estimated=0,blended=0;
   if(modern){
     const views=card.results.map(receiptView);
     const total=views.reduce((sum,v)=>sum+v.points,0);
     starter=views.filter(v=>v.basis==="starter").length;
     estimated=views.filter(v=>v.basis==="estimate").length;
-    if(!Number.isInteger(card.game_score)||card.game_score<0||card.game_score>n*100||card.game_score!==total||card.starter_answers!==starter||(card.estimated_answers??0)!==estimated)throw new TypeError("Invalid game score");
+    blended=views.filter(v=>v.basis==="blended").length;
+    if(!Number.isInteger(card.game_score)||card.game_score<0||card.game_score>n*100||card.game_score!==total||card.starter_answers!==starter||(card.estimated_answers??0)!==estimated||(card.blended_answers??0)!==blended)throw new TypeError("Invalid game score");
     points=card.game_score;
   }
-  return {count:n,ranked,points,maximum:n*100,available:ranked*100,depth:metres(points??0),accepted:card.accepted,unranked:points===null,starter,estimated};
+  return {count:n,ranked,points,maximum:n*100,available:ranked*100,depth:metres(points??0),accepted:card.accepted,unranked:points===null,starter,estimated,blended};
 }
 export function shareText(card,{practice=false,demo=false}={}){
   const s=summary(card),bars=card.results.map(r=>receiptView(r).bar).join("");
   return "Drifted · "+(demo?"layout demo":practice?"practice dive":card.date)+"\n"+
     (s.unranked?s.accepted+"/"+s.count+" correct · unranked":fmt(s.depth)+" m · "+s.points+"/"+s.maximum+" points")+
-    "\n"+bars+(s.starter?"\n"+s.starter+" starter answers (rarity unmeasured)":"")+(s.estimated?"\n"+s.estimated+" estimated rarity answers":"")+(practice?"\nPractice only":"");
+    "\n"+bars+(s.starter?"\n"+s.starter+" starter answers (rarity unmeasured)":"")+(s.estimated?"\n"+s.estimated+" estimated rarity answers":"")+(s.blended?"\n"+s.blended+" calibrating rarity answers":"")+(practice?"\nPractice only":"");
 }
 export function profileMarkup(card){
   const s=summary(card),W=720,H=320,L=52,R=118,T=12,B=32,pw=W-L-R,ph=H-T-B;
@@ -82,8 +90,8 @@ export function promptProgress(count,results,current=null){
   return Array.from({length:count},(_,i)=>{
     const position=i+1,r=byPosition.get(position);
     if(r){
-      const v=receiptView(r),symbol=r.outcome==="timed_out"?"×":r.outcome==="passed"?"–":v.ranked||v.basis==="estimate"?v.bar:"○";
-      return {position,state:r.outcome==="accepted"?(v.ranked||v.basis==="estimate"?"ranked":"correct"):r.outcome,color:v.color,symbol,label:"Prompt "+position+": "+v.name};
+      const v=receiptView(r),symbol=r.outcome==="timed_out"?"×":r.outcome==="passed"?"–":v.ranked||v.basis==="estimate"||v.basis==="blended"?v.bar:"○";
+      return {position,state:r.outcome==="accepted"?(v.ranked||v.basis==="estimate"||v.basis==="blended"?"ranked":"correct"):r.outcome,color:v.color,symbol,label:"Prompt "+position+": "+v.name};
     }
     return {position,state:position===current?"current":"pending",color:"var(--foam)",symbol:String(position),label:"Prompt "+position+(position===current?": current":": upcoming")};
   });

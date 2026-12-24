@@ -27,7 +27,7 @@ const validDate=d=>typeof d==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(d);
 export function encounterStats(card){
   const s=summary(card),views=card.results.map(receiptView);
   // Starter and historical unranked answers are never treated as rare.
-  const tiers=views.filter(v=>v.basis==="estimate"||v.basis==="rarity");
+  const tiers=views.filter(v=>v.basis==="estimate"||v.basis==="blended"||v.basis==="rarity");
   return {...s,complete:card.status==="completed"&&card.results.length===s.count,
     uncommon:tiers.filter(v=>["lantern","bloom","crown"].includes(v.emblem)).length,
     rare:tiers.filter(v=>["bloom","crown"].includes(v.emblem)).length,

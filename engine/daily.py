@@ -109,6 +109,10 @@ def specialist_question(question):
 # ordinary rotation; smaller or specialist pools remain available for themed play.
 CASUAL_LEGACY = {
     "geo-indian-states": "geography",
+    "geo-south-hill-stations": "geography",
+    "food-south-breakfast": "regional",
+    "food-kerala-sadya": "regional",
+    "lifestyle-south-indian-restaurants": "regional",
 }
 
 
@@ -116,11 +120,80 @@ def round_pool(question):
     return question.get("round_pool", CASUAL_LEGACY.get(question["id"]))
 
 
+# These selection-only labels are deliberately outside older frozen questions.
+SOUTH_FOCUS = {"p4-south-districts", "p4-dosa-types", "geo-south-hill-stations",
+               "food-south-breakfast", "food-kerala-sadya", "lifestyle-south-indian-restaurants"}
+INDIA_FOCUS = {"geo-indian-states", "p4-state-capitals", "p4-indian-rivers",
+                "p4-breakfast-india", "p4-indian-garments", "p4-indian-languages",
+                "p4-indian-dances", "casual-indian-festivals", "casual-indian-snacks",
+                "casual-indian-sweets"}
+WORLD_FOCUS = {"casual-asia", "casual-europe", "p4-africa", "p4-north-america"}
+INTERNATIONAL_PERIOD = 4
+
+def rotation_focus(question):
+    qid = question["id"]
+    return question.get("rotation_focus") or (
+        "south" if qid in SOUTH_FOCUS else "india" if qid in INDIA_FOCUS
+        else "international" if qid in WORLD_FOCUS else "general")
+
+# Avoid asking nearly identical questions in the same dive.
+TOPIC_FAMILIES = (
+    {"p41-south-cities", "p41-india-cities", "p4-south-districts", "p4-state-capitals"},
+    {"p41-south-rivers", "p4-indian-rivers"},
+    {"p41-south-festivals", "casual-indian-festivals"},
+    {"p41-south-dances", "p4-indian-dances"},
+    {"p41-south-sweets", "casual-indian-sweets"},
+    {"p41-south-snacks", "casual-indian-snacks"},
+    {"food-south-breakfast", "p4-breakfast-india", "p4-dosa-types"},
+    {"p41-south-rice", "p4-rice-dishes"},
+    {"p41-south-chutneys", "p4-sauces"},
+    {"p41-south-sarees", "p4-indian-garments"},
+    {"p41-south-actors", "p41-south-actresses"},
+    {"p41-south-games", "p4-board-games", "p4-card-games"},
+)
+FAMILY = {qid:i for i,group in enumerate(TOPIC_FAMILIES) for qid in group}
+
+def _regional_plan(pool, seed, last_seen):
+    """Three South, two pan-India, two general; international replaces
+    one pan-India slot every fourth day (or 1/4 of practice seeds).
+    Prefer the seven-day cooldown before relaxing it, always cap categories.
+    """
+    global_slot = seed % INTERNATIONAL_PERIOD == 0
+    slots = ["international" if global_slot else "india", "south", "south",
+             "south", "india", "general", "general"]
+    grouped = {focus:[q for q in pool if round_pool(q) and not specialist_question(q)
+                      and rotation_focus(q)==focus] for focus in set(slots)}
+    if any(len(grouped[focus]) < slots.count(focus) for focus in grouped):
+        return None
+    def choose(strict):
+        chosen=[]; categories={}; families=set()
+        def fill(i):
+            if i==len(slots):
+                return True
+            for q in grouped[slots[i]]:
+                qid=q["id"]; cat=question_category(q); family=FAMILY.get(qid)
+                if q in chosen or categories.get(cat,0)>=2 or family is not None and family in families:
+                    continue
+                if strict and last_seen and last_seen.get(qid,0)>=seed-ROTATION_COOLDOWN_DAYS:
+                    continue
+                chosen.append(q); categories[cat]=categories.get(cat,0)+1
+                if family is not None: families.add(family)
+                if fill(i+1): return True
+                chosen.pop(); categories[cat]-=1
+                if family is not None: families.remove(family)
+            return False
+        return chosen if fill(0) else None
+    result=choose(True) or choose(False)
+    if result:
+        # Open with a familiar everyday prompt, interleave regional and broader topics.
+        return [result[i]["id"] for i in (5,1,0,2,6,4,3)]
+    return None
+
 def balanced_questions(questions, seed, *, last_seen=None):
     """Seven quick, open-response prompts; difficulty comes from rarity.
 
-    Standard catalog: four everyday, one geography, one broad entertainment,
-    and one Indian food/culture prompt. Detailed filmographies, dates, awards
+    Standard catalog: South Indian first, pan-Indian second, with general
+    and periodic international prompts. Detailed filmographies, dates, awards
     and local directories are available for custom curation, not default rounds.
     Daily and practice use the same planner; only their seeds/exclusions differ.
     """
@@ -130,6 +203,9 @@ def balanced_questions(questions, seed, *, last_seen=None):
     # first, with a date-seeded tie breaker. Practice does not supply history.
     if last_seen:
         pool.sort(key=lambda q: last_seen.get(q['id'], 0))
+    regional = _regional_plan(pool, seed, last_seen)
+    if regional is not None:
+        return regional
     selected = []
 
     def pick(group=None, *, categories=None, limit=True):
@@ -176,7 +252,7 @@ def balanced_questions(questions, seed, *, last_seen=None):
 def _rotation_signature(catalog):
     """The rotation depends only on selection metadata, never on answer text."""
     return tuple(sorted((q["id"], question_category(q), round_pool(q) or "",
-                         specialist_question(q)) for q in catalog["questions"]))
+                         specialist_question(q), rotation_focus(q)) for q in catalog["questions"]))
 
 
 @lru_cache(maxsize=24)
@@ -194,7 +270,7 @@ def _rotation_year(signature, year):
     else:
         last_seen = {}
     pool = [{"id":qid,"category":category,"round_pool":group or None,
-             "specialist":special} for qid,category,group,special in signature]
+             "specialist":special,"rotation_focus":focus} for qid,category,group,special,focus in signature]
     day = date(year,1,1)
     plans = []
     while day.year == year:
@@ -300,10 +376,11 @@ def _publish(connection,catalog,day,question_ids,instant,policy=DAILY_POLICY):
         slots.append({"question_id":qid,"question_version":snap["question_version"],
                       "snapshot_id":snap["snapshot_id"],"ranked":snap["ranked"],
                       "prompt":question["prompt"],"category":question_category(question)})
-        if policy==DAILY_POLICY and not snap["ranked"]:
+        if policy==DAILY_POLICY and snap["sample_size"]<estimates.FULL_MEASURED_SAMPLE:
             tiers=estimates.for_question(question)
             if tiers:
                 slots[-1]["recognition_estimates"]={aid:estimates.receipt(tiers,aid) for aid in tiers}
+                slots[-1]["reward_policy"]=estimates.CALIBRATION_POLICY
     payload={"day":day.isoformat(),"policy":policy,"timezone":TIMEZONE_NAME,
              "question_duration_seconds":QUESTION_DURATION,"slots":slots}
     encoded=rarity._json(payload)
@@ -489,10 +566,11 @@ def _card(connection,challenge,day,key,locale,instant):
           "completed_at":round_row["completed_at"],"results":progress}
     if challenge["policy"]==DAILY_POLICY:
         for item in progress:
-            item.update(game_reward(item["outcome"],item.get("rarity"),item.get("estimated_rarity")))
+            item.update(game_reward(item["outcome"],item.get("rarity"),item.get("estimated_rarity"),item.get("game_rarity")))
         card["game_score"]=sum(p["game_points"] for p in progress)
         card["starter_answers"]=sum(p["points_basis"]=="starter" for p in progress)
         card["estimated_answers"]=sum(p["points_basis"]=="estimate" for p in progress)
+        card["blended_answers"]=sum(p["points_basis"]=="blended" for p in progress)
         card["phase"]="complete" if complete else "reveal" if deadline is None else "question"
         if not complete and deadline is None:
             card["next_position"]=len(picks)+1
@@ -500,11 +578,14 @@ def _card(connection,challenge,day,key,locale,instant):
         if challenge["policy"]!=DAILY_POLICY or deadline is not None:
             card["current_question"]=_active_question(connection,challenge,len(picks)+1)
     else:
-        glyphs="".join(GLYPHS[(p.get("estimated_rarity") or p["rarity"])["tier_id"]] if p["outcome"]=="accepted" else GLYPHS[p["outcome"]] for p in progress)
+        glyphs="".join(GLYPHS[(p.get("game_rarity") or p.get("estimated_rarity") or p["rarity"])["tier_id"]] if p["outcome"]=="accepted" else GLYPHS[p["outcome"]] for p in progress)
         card["completion_reason"]="timeout" if timed_out or progress[-1]["outcome"]=="timed_out" else "all_resolved"
         point_line=f"{points} points · {ranked}/{n} ranked" if ranked else "Unranked · collecting answers"
         if challenge["policy"]==DAILY_POLICY:
-            point_line=f'{card["game_score"]} game points · {card["starter_answers"]} starter · {card["estimated_answers"]} estimated · {ranked}/{n} ranked'
+            point_line=f'{card["game_score"]} game points · {card["starter_answers"]} starter · {card["estimated_answers"]} estimated'
+            if card["blended_answers"]:
+                point_line+=f' · {card["blended_answers"]} calibrating'
+            point_line+=f" · {ranked}/{n} ranked"
         card["qualifies_for_streak"]=accepted>0
         card["share_text"]=f"Drifted · {day.isoformat()}\n{glyphs}\n{accepted}/{n} correct · {point_line}"
     return card
@@ -527,10 +608,12 @@ def start(db,catalog,participant,*,locale="mixed",now=None,policy=DAILY_POLICY):
         _expire(connection,challenge,day,key,instant)
         return _card(connection,challenge,day,key,locale,instant)
 
-def game_reward(outcome, measured, estimate=None):
+def game_reward(outcome, measured, estimate=None, calibrated=None):
     """Game points are separate from frequency data. Starter points never become rarity."""
     if outcome!="accepted":
         return {"game_points":0,"points_basis":"none"}
+    if calibrated is not None:
+        return {"game_points":calibrated["points"]//10,"points_basis":"blended"}
     if measured is not None and measured.get("points") is not None:
         return {"game_points":measured["points"]//10,"points_basis":"rarity"}
     if estimate is not None:
@@ -632,10 +715,13 @@ def _resolve(db,challenge_id,participant,position,raw,skip,locale,now):
                         "scorecard":_card(connection,challenge,day,key,locale,instant)}
             outcome="accepted"
             result=rarity._accepted_receipt(connection,payload,q,slot["snapshot_id"],key,match)
-            if result["rarity"]["points"] is None:
-                estimate=slot.get("recognition_estimates",{}).get(match["answer"]["id"])
-                if estimate is not None:
-                    result["estimated_rarity"]=estimate
+            estimate=slot.get("recognition_estimates",{}).get(match["answer"]["id"])
+            if result["rarity"]["points"] is None and estimate is not None:
+                result["estimated_rarity"]=estimate
+            elif slot.get("reward_policy")==estimates.CALIBRATION_POLICY:
+                calibrated=estimates.calibrated_receipt(result["rarity"],estimate)
+                if calibrated is not None:
+                    result["game_rarity"]=calibrated
         connection.execute("INSERT INTO daily_picks(day,participant_key,position,outcome,receipt,resolved_at) VALUES(?,?,?,?,?,?)",
                            (day.isoformat(),key,position,outcome,rarity._json(result),_stamp(instant)))
         if position==len(challenge["slots"]):

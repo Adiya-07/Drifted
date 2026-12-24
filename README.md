@@ -2,9 +2,9 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 4.0 — Question bank expansion and intelligent rotation
+## Current milestone: Phase 4.1 — South India-first rotation and rarity calibration
 
-The catalog contains 94 date-versioned questions, 4,867 canonical answers and 3,000 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 118 date-versioned questions, 7,579 canonical answers and 3,887 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -29,9 +29,9 @@ The film answer sets are bounded filmography snapshots, not claims that all real
 
 ## Everyday question bank
 
-Phase 4.0 adds 39 casual prompts, taking the normal rotation from 21 to 60 (94 total). The 60-prompt pool has 36 everyday, eight geography, eight entertainment and eight Indian food/culture questions. The new starter lists combine closed lists (e.g. countries and state capitals), reused audited district names, and source-informed editorial everyday categories. Open sets remain non-exhaustive; every new prompt has at least 23 canonical answers and all five provisional rarity tiers. Regional and selected native-script aliases are included; spelling and cultural coverage still require local player review. The previous ocean exploration, discovery journal, scoring and 25-second timer are unchanged. See [Phase 4.0 content and rotation report](docs/phase-4.0-content-rotation.md) and run `python -m tools.audit_rotation --start 2026-12-25 --days 30` to reproduce the reference-calendar analysis.
+Phase 4.1 expands the standard casual pool from 60 to 88 prompts (118 total), adding 24 regional or Indian questions and re-enabling four previously reserved South Indian prompts. The rotation includes three South India questions, two India-wide questions and two general questions; every fourth day one India-wide slot becomes an international question. Variety and cooldown rules keep closely related prompts apart and normally prevent repeat questions within seven days. The sources for open answer banks are reference material and starter vocabulary, not an independently verified or exhaustive inventory. Regional spelling and native-script support have improved, but still require native-speaker review. See [Phase 4.1 notes](docs/phase-4.1-regional-calibration.md) and [Phase 4.0 report](docs/phase-4.0-content-rotation.md).
 
-Twenty accessible prompts added in Phase 3.6 cover familiar topics such as fruit, vegetables, clothing, vehicles, drinks, sports, snacks, festivals, countries and movie genres. They add 1,264 canonical answers and 548 aliases. These are curated starter lists with provisional rarity estimates, not exhaustive inventories. Previously published questions and specialist prompts remain available for historical rounds and curated schedules. Phase 3.7 keeps hill stations, traditional South Indian breakfast and harvest-specific festivals out of ordinary rotation in favor of broader prompts.
+Twenty accessible prompts added in Phase 3.6 cover familiar topics such as fruit, vegetables, clothing, vehicles, drinks, sports, snacks, festivals, countries and movie genres. They add 1,264 canonical answers and 548 aliases. These are curated starter lists with provisional rarity estimates, not exhaustive inventories. Previously published questions and specialist prompts remain available for historical rounds and curated schedules. Phase 3.7 originally kept hill stations and traditional South Indian breakfast out of ordinary rotation; Phase 4.1 re-enables them in moderation alongside broader regional prompts.
 
 The new snapshots cover 908 films released in 2024 across Tamil, Telugu, Malayalam and Kannada, Indian states, major peninsular rivers, South Indian hill stations, National Film Award playback singers, Carnatic instruments, breakfast dishes, Kerala sadya, classical dance, harvest festivals, Dashavatara traditions, Tamil Nadu temples, Chennai malls and South Indian restaurant chains. Original language and year boundaries are explicit. Open-ended categories are **initial, source-backed snapshots**, not exhaustive inventories: valid missing names and aliases can be submitted to the review queue. The year-based movie lists are not a claim of complete film-release coverage. All new titles start with provisional editorial recognition tiers; no observed popularity is fabricated. Generic franchise abbreviations and known alternate names are curated separately. New content does not change previously published daily snapshots.
 
@@ -58,17 +58,20 @@ so 75 points means 750 m and a perfect seven-prompt round is 7,000 m.
 
 Measured tiers use real frozen answer-frequency data. Before 100 accepted
 observations, the game uses explicitly labelled recognition estimates from
-`engine/rarity_estimates.json` (source-informed editorial game balancing, not
-surveyed popularity). All 4,867 current canonical answers have provisional estimates. The 60 ordinary
-question pools now support all five tiers, including Rare and Trench, with explicitly
-labelled estimates. Older specialist estimates are retained. See [balance research and playtest protocol](docs/phase-3.7-playtest.md).
-Uncovered/new-version answers earn 10 starter points. Newly published daily
-challenges freeze the estimate receipts alongside their question/count snapshots.
-Older published challenges keep their original score rules. The archived
-frequency-only `total_points` stays unchanged; `game_score` and per-answer
-`game_points` track gameplay rewards separately, with `points_basis` identifying
-measured, estimated or starter rewards. Practice reads current measured counts
-or estimates without changing daily scores, votes or streaks. The submitted
+`engine/rarity_estimates.json` (editorial game balancing, not surveyed popularity).
+All 7,579 current canonical answers have provisional estimates; all 88 ordinary
+prompts support all five reward tiers. From 100 through 699 observations new
+daily challenges and practice blend editorial and measured **game scores** using
+`game-calibration-v1`, moving linearly toward the measured value and rounding
+to the nearest of the five reward tiers (ties favor the higher tier). At 700
+observations, only the measured reward is used. Actual Wilson statistics remain
+unchanged and separately accessible in the resolved receipt; no counts are synthesized.
+Uncovered/new-version answers without an estimate earn 10 starter points when
+unmeasured. Daily slots freeze the policy and estimate alongside counts; older
+published challenges keep their original rewards. `total_points` remains the
+frequency-only score, `game_score` and `game_points` are gameplay rewards, and
+`points_basis` distinguishes measured, blended, estimated and starter rewards.
+Practice checks do not affect daily scores, observations or streaks. The submitted
 answer visibly sways and sinks in its tier color before the reward appears.
 
 To try the new daily format today if your existing daily was already published,
@@ -254,7 +257,7 @@ The private store is `build/rarity.sqlite3` (override via global `--rarity-db PA
 
 ## Phase 2.2 — Daily rounds
 
-New default challenges rotate through seven distinct questions: four everyday topics, one geography, one broad entertainment and one Indian food or culture prompt. Specialist filmographies are kept out of the standard casual rotation. Phase 4.0 prioritizes questions not seen in the preceding seven days; the planner falls back to least-recently-used options if a category is too small. A deterministic reference calendar supports clean installs and simulations, while real published history overrides planned history whenever present. Publication and practice exclusions use the same read-only preview, and frozen challenges are never rewritten. Practice uses the same category planner with a random seed, excluding today's daily prompts. The daily resets at midnight India Standard Time (UTC+05:30). A small custom catalog may produce a shorter round. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. Frozen `daily-v3` challenges retain automatic consecutive 25-second windows. New challenges use `daily-v4`: each question opens on explicit continuation after the prior reward reveal.
+New default challenges rotate through seven distinct questions: three South India-focused, two India-wide and two general topics; every fourth day one India-wide slot becomes international. At most two prompts share a category, and overlapping question families cannot appear together. Specialist filmographies are kept out of the standard casual rotation. Phase 4.1 prioritizes questions not seen in the preceding seven days; the planner falls back to least-recently-used options if a category is too small. A deterministic reference calendar supports clean installs and simulations, while real published history overrides planned history whenever present. Publication and practice exclusions use the same read-only preview, and frozen challenges are never rewritten. Practice uses the same category planner with a random seed, excluding today's daily prompts. The daily resets at midnight India Standard Time (UTC+05:30). A small custom catalog may produce a shorter round. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. Frozen `daily-v3` challenges retain automatic consecutive 25-second windows. New challenges use `daily-v4`: each question opens on explicit continuation after the prior reward reveal.
 
 Try a curated local round using an isolated demo database (do this before starting that day's demo challenge):
 
@@ -297,6 +300,7 @@ Open [interactive API docs](http://127.0.0.1:8000/docs). The CLI still works wit
 4. `POST /api/v1/daily/pass` uses the same challenge ID and position, without answer text.
 5. `GET /api/v1/daily/scorecard` reads the current or historical result, finalizing a timeout if needed. Resolved results include their frozen prompt and category.
 6. `GET /api/v1/practice/prompts` returns non-daily practice prompts without answer lists; `POST /api/v1/practice/check` with `question_id` and `answer` validates an answer and returns a read-only gameplay reward without writing data. Both require a guest session.
+7. `POST /api/v1/practice/report` accepts an unresolved non-daily practice answer (`question_id`, `answer`, optional `source` and `note`) and sends it to the same private moderation queue as daily reports. It requires a guest session, shares the report rate limit, and never grants points or records a vote.
 
 The client should render remaining time from `deadline_at` and `server_time` (UTC ISO timestamps), and refresh state when the current countdown reaches zero to advance to the next question. It must never send a player ID, clock, answer ID, score, snapshot ID or rarity count. A client changing its own clock cannot extend the server deadline.
 

@@ -1185,6 +1185,102 @@
       "publisher": "Wikipedia",
       "kind": "reference_directory",
       "note": "General category reference; curated starter list of freshwater and marine fish."
+    },
+    "p41-cities": {
+      "url": "https://en.wikipedia.org/wiki/List_of_cities_in_India_by_population",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-tourism": {
+      "url": "https://kstdc.co/blog/expert-tips-for-booking-south-india-tour-packages/",
+      "publisher": "Karnataka State Tourism Development Corporation",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-culture": {
+      "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/ebsb%20letter%2020.11.2020.pdf",
+      "publisher": "Ministry of Education, Government of India",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-textiles": {
+      "url": "https://ignca.gov.in/PDF_data/Report_Mapping_Indian_Textiles.pdf",
+      "publisher": "Indira Gandhi National Centre for the Arts",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-food": {
+      "url": "https://tnou.ac.in/wp-content/uploads/2023/01/BTTSS-31_merged_compressed.pdf",
+      "publisher": "Tamil Nadu Open University",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-temples": {
+      "url": "https://sansad.in/getFile/annex/262/AU2221.pdf?source=pqars",
+      "publisher": "Ministry of Tourism, Parliamentary answer",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-actors": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_male_film_actors",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-actresses": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_film_actresses",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-directors": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_film_directors",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-composers": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_film_music_directors",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-singers": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_playback_singers",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-cricket": {
+      "url": "https://www.mykhel.com/cricket/india-tm4/players/",
+      "publisher": "myKhel",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-deities": {
+      "url": "https://egyankosh.ac.in/bitstream/123456789/21708/1/Unit-19.pdf",
+      "publisher": "IGNOU",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-bread": {
+      "url": "https://www.cbse.gov.in/cbsenew/skill-education/books/Food%20Production%20XII%28735%29.pdf",
+      "publisher": "CBSE",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-monuments": {
+      "url": "https://www.asi.nic.in/pages/m_category/isTicketed/monument/HQ",
+      "publisher": "Archaeological Survey of India",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-parks": {
+      "url": "https://v1.wii.gov.in/nwdc_national_parks",
+      "publisher": "Wildlife Institute of India",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
     }
   },
   "questions": [
@@ -1794,9 +1890,9 @@
       "prompt": "Name a traditional South Indian breakfast dish.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 20,
+      "expected_answers": 21,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
       "source_ids": [
         "south-breakfast-study",
@@ -1977,7 +2073,7 @@
       "scope": "General",
       "expected_answers": 91,
       "as_of": "2026-12-25",
-      "version": 4,
+      "version": 5,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-clothes",
@@ -2060,7 +2156,7 @@
       "scope": "General",
       "expected_answers": 85,
       "as_of": "2026-12-24",
-      "version": 4,
+      "version": 5,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-sweets-fssai",
@@ -2082,7 +2178,7 @@
       "scope": "General",
       "expected_answers": 101,
       "as_of": "2026-12-25",
-      "version": 5,
+      "version": 6,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-snacks-list",
@@ -2515,7 +2611,7 @@
       "scope": "General",
       "expected_answers": 52,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
         "phase4-p4-birds"
@@ -2829,9 +2925,9 @@
       "prompt": "Name a breakfast dish commonly eaten in India.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 45,
+      "expected_answers": 46,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
         "phase4-p4-breakfast-india"
@@ -2883,6 +2979,397 @@
       ],
       "suffixes": [],
       "round_pool": "regional"
+    },
+    {
+      "id": "p41-south-cities",
+      "prompt": "Name a city or town in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 139,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Cities and towns in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana and Puducherry.",
+      "source_ids": [
+        "p41-cities",
+        "p41-tourism"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-rivers",
+      "prompt": "Name a river that flows through South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 54,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Rivers and named tributaries flowing through the five southern states or Puducherry.",
+      "source_ids": [
+        "phase4-p4-indian-rivers"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-coast",
+      "prompt": "Name a beach or coastal town in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 58,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named beaches and towns on the coastline of southern India; not inland cities.",
+      "source_ids": [
+        "p41-tourism"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-temples",
+      "prompt": "Name a Hindu temple in South India.",
+      "category": "religion",
+      "scope": "South India",
+      "expected_answers": 66,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named temple or unambiguous common name; multiple temples sharing a deity need a location.",
+      "source_ids": [
+        "p41-temples",
+        "p41-tourism",
+        "tn-tourism-hills"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-festivals",
+      "prompt": "Name a festival celebrated in South India.",
+      "category": "culture",
+      "scope": "South India",
+      "expected_answers": 56,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Festivals celebrated in southern India, including regional and shared festivals.",
+      "source_ids": [
+        "p41-culture"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-dances",
+      "prompt": "Name a dance form from South India.",
+      "category": "culture",
+      "scope": "South India",
+      "expected_answers": 35,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Classical and regional folk or ritual dance forms of southern India.",
+      "source_ids": [
+        "p41-culture",
+        "phase4-p4-indian-dances"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-games",
+      "prompt": "Name a traditional game played in South India.",
+      "category": "sports",
+      "scope": "South India",
+      "expected_answers": 28,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Traditional playground, board and sporting games played in the region.",
+      "source_ids": [
+        "p41-culture"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-sarees",
+      "prompt": "Name a traditional saree variety from South India.",
+      "category": "culture",
+      "scope": "South India",
+      "expected_answers": 25,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named regional weaves or distinct saree styles; not generic colours.",
+      "source_ids": [
+        "p41-textiles"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-actors",
+      "prompt": "Name a male actor from South Indian cinema.",
+      "category": "cinema",
+      "scope": "South India",
+      "expected_answers": 233,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Male actors with credited roles in Tamil, Telugu, Malayalam or Kannada film industries; stage names accepted.",
+      "source_ids": [
+        "p41-actors"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-actresses",
+      "prompt": "Name a female actor from South Indian cinema.",
+      "category": "cinema",
+      "scope": "South India",
+      "expected_answers": 182,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Female actors with credited roles in Tamil, Telugu, Malayalam or Kannada film industries.",
+      "source_ids": [
+        "p41-actresses"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-singers",
+      "prompt": "Name a singer who has sung in South Indian films.",
+      "category": "music",
+      "scope": "South India",
+      "expected_answers": 147,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Playback singers with a credited song in Tamil, Telugu, Malayalam or Kannada cinema.",
+      "source_ids": [
+        "p41-singers"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-composers",
+      "prompt": "Name a music composer who has worked in South Indian films.",
+      "category": "music",
+      "scope": "South India",
+      "expected_answers": 115,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Music directors and original score composers credited in South Indian cinema.",
+      "source_ids": [
+        "p41-composers"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-directors",
+      "prompt": "Name a director who has made South Indian films.",
+      "category": "cinema",
+      "scope": "South India",
+      "expected_answers": 229,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Directors of Tamil, Telugu, Kannada or Malayalam feature films.",
+      "source_ids": [
+        "p41-directors"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-sweets",
+      "prompt": "Name a traditional South Indian sweet.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 54,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named sweets traditional to at least one southern state; shared preparations count.",
+      "source_ids": [
+        "p41-food",
+        "phase4-p4-breakfast-india"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-snacks",
+      "prompt": "Name a traditional South Indian snack.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 61,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named snacks commonly eaten in southern India; regional names count.",
+      "source_ids": [
+        "p41-food"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-rice",
+      "prompt": "Name a South Indian rice dish.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 41,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named rice-based preparations traditionally served in South India, including biryani varieties and rice meals.",
+      "source_ids": [
+        "p41-food",
+        "phase4-p4-rice-dishes"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-chutneys",
+      "prompt": "Name a variety of chutney eaten in South India.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 35,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named traditional chutney, thogayal or pachadi varieties; ordinary non-chutney sauces do not count.",
+      "source_ids": [
+        "p41-food",
+        "phase4-p4-sauces"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-curries",
+      "prompt": "Name a South Indian curry or gravy.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 62,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Traditional named gravy, curry, sambar, kuzhambu, stew or similar cooked dish.",
+      "source_ids": [
+        "p41-food"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-india-cities",
+      "prompt": "Name a city or town in India.",
+      "category": "geography",
+      "scope": "India",
+      "expected_answers": 538,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Indian cities and towns, including Union Territories.",
+      "source_ids": [
+        "p41-cities"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p41-india-cricketers",
+      "prompt": "Name a cricketer who has represented India internationally.",
+      "category": "sports",
+      "scope": "India",
+      "expected_answers": 189,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Indian men and women with senior international appearances, across formats and eras.",
+      "source_ids": [
+        "p41-cricket"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p41-india-deities",
+      "prompt": "Name a Hindu deity.",
+      "category": "religion",
+      "scope": "India",
+      "expected_answers": 93,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Names of deities and distinct worshipped avatars or manifestations; alternate names for the same form count once. The tiers estimate name recall only, never religious significance.",
+      "source_ids": [
+        "p41-deities"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p41-india-breads",
+      "prompt": "Name an Indian flatbread or bun.",
+      "category": "food",
+      "scope": "India",
+      "expected_answers": 50,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Traditional Indian breads, rotis, parathas, puris and buns.",
+      "source_ids": [
+        "p41-bread"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p41-india-monuments",
+      "prompt": "Name a historic monument in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 122,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named monuments, forts, historic palaces, tombs, temples, archaeological sites and historic structures.",
+      "source_ids": [
+        "p41-monuments"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p41-india-parks",
+      "prompt": "Name a national park in India.",
+      "category": "nature",
+      "scope": "India",
+      "expected_answers": 98,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Formally designated national parks in India, not wildlife sanctuaries or zoos unless also a national park.",
+      "source_ids": [
+        "p41-parks"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
     }
   ]
 }

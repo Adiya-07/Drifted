@@ -94,13 +94,13 @@ function renderTrack(target,count,results,current=null){
   }
 }
 function receiptKey(r){
-  return [S.mode,S.mode==="practice"?"practice":S.card?.challenge_id,r.position,r.outcome,(r.estimated_rarity??r.rarity)?.tier_id].join(":");
+  return [S.mode,S.mode==="practice"?"practice":S.card?.challenge_id,r.position,r.outcome,(r.game_rarity??r.estimated_rarity??r.rarity)?.tier_id].join(":");
 }
 function reactToReceipt(r,view){
   const key=receiptKey(r);
   if(key===S.lastReceiptKey)return false;
   S.lastReceiptKey=key;
-  if(r.outcome==="accepted")ocean.react(view.rgb,view.ranked||view.basis==="estimate",view.emblem);
+  if(r.outcome==="accepted")ocean.react(view.rgb,view.ranked||view.basis==="estimate"||view.basis==="blended",view.emblem);
   return true;
 }
 function finishReveal(){
@@ -168,7 +168,7 @@ function question(q,n,ranked,receipt){
   qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";$("scope-details").hidden=!q.accepted_scope;$("scope-details").open=false;
   if(key!==S.lastPromptKey){S.lastPromptKey=key;qel.classList.toggle("fresh",false);void qel.offsetWidth;qel.classList.toggle("fresh",true)}
   const results=S.mode==="practice"?S.practice.results:S.card.results;
-  const trackKey=key+":"+results.map(r=>r.outcome+":"+(r.estimated_rarity??r.rarity)?.tier_id).join(",");
+  const trackKey=key+":"+results.map(r=>r.outcome+":"+(r.game_rarity??r.estimated_rarity??r.rarity)?.tier_id).join(",");
   if(trackKey!==S.trackKey){S.trackKey=trackKey;renderTrack($("prompt-track"),n,results,q.position)}
   const feedback=$("legacy-feedback");feedback.hidden=!receipt||S.mode==="practice"||S.card?.reveal_mode;
   if(!feedback.hidden){const v=receiptView(receipt);feedback.textContent=v.name+(v.answer?" · "+v.answer:"")+" · +"+v.points+" points"}
@@ -232,7 +232,7 @@ function unresolved(match,raw,body){
       $("suggestions").append(chip);
     }
   }else{
-    hint(match.status==="not_found"?(S.mode==="daily"?"Not in this answer bank yet. Try another or report it.":"Not in this answer bank yet. Try another."):match.message,true);
+    hint(match.status==="not_found"?"Not in this answer bank yet. Try another or report it.":match.message,true);
     for(const candidate of candidates){
       const btn=document.createElement("button");btn.type="button";btn.textContent=candidate.name||candidate.answer?.name;
       btn.addEventListener("click",()=>{
@@ -247,8 +247,9 @@ function unresolved(match,raw,body){
       $("suggestions").append(btn);
     }
   }
-  if(S.mode==="daily"&&["not_found","confirm","ambiguous"].includes(match.status)){
-    S.report={challenge_id:body.challenge_id,position:body.position,answer:raw};$("report").hidden=false;
+  if(["not_found","confirm","ambiguous"].includes(match.status)){
+    S.report=S.mode==="daily"?{challenge_id:body.challenge_id,position:body.position,answer:raw}:{question_id:body.question_id,answer:raw};
+    $("report").hidden=false;
   }
 }
 
@@ -268,8 +269,8 @@ async function submit(skip=false){
 async function report(){
   if(S.busy||!S.report||remaining()===0)return;
   const body=S.report;await run(async()=>{
-    await api("/daily/report",{method:"POST",body});clearAnswer(false);hint("Thanks! We’ll review this answer. Try another or skip.");
-  },()=>refresh());
+    await api(S.mode==="practice"?"/practice/report":"/daily/report",{method:"POST",body});clearAnswer(false);hint("Thanks! We’ll review this answer. Try another or skip.");
+  },()=>report());
 }
 function updateClock(){
   if(S.screen==="play"){
@@ -304,15 +305,15 @@ function practiceQuestion(){
   $("ans").focus({preventScroll:true});
 }
 function practiceCard(){
-  const p=S.practice,ranked=p.results.filter(r=>r.points_basis==="rarity");
+  const p=S.practice,ranked=p.results.filter(r=>r.rarity?.points!=null);
   return {date:S.daily?.date,question_count:p.questions.length,ranked_questions:ranked.length,
     total_points:ranked.length?ranked.reduce((n,r)=>n+r.rarity.points,0):null,
-    game_score:p.results.reduce((n,r)=>n+r.game_points,0),starter_answers:p.results.filter(r=>r.points_basis==="starter").length,estimated_answers:p.results.filter(r=>r.points_basis==="estimate").length,
+    game_score:p.results.reduce((n,r)=>n+r.game_points,0),starter_answers:p.results.filter(r=>r.points_basis==="starter").length,estimated_answers:p.results.filter(r=>r.points_basis==="estimate").length,blended_answers:p.results.filter(r=>r.points_basis==="blended").length,
     accepted:p.results.filter(r=>r.outcome==="accepted").length,results:p.results,status:p.results.length===p.questions.length?"completed":"in_progress"};
 }
 function recordPractice(outcome,data=null){
   const p=S.practice,q=p.questions[p.results.length];if(!q)return;
-  const reward=outcome==="accepted"?{answer:data.match.answer,rarity:data.rarity,estimated_rarity:data.estimated_rarity,game_points:data.game_points,points_basis:data.points_basis}:{game_points:0,points_basis:"none"};
+  const reward=outcome==="accepted"?{answer:data.match.answer,rarity:data.rarity,estimated_rarity:data.estimated_rarity,game_rarity:data.game_rarity,game_points:data.game_points,points_basis:data.points_basis}:{game_points:0,points_basis:"none"};
   const r={position:p.results.length+1,prompt:q.prompt,category:q.category,outcome,...reward};receiptView(r);
   p.results.push(r);p.deadline=null;showReveal(practiceCard(),{practice:true});
 }
@@ -325,7 +326,7 @@ async function practiceSubmit(skip,raw){
     if(p!==S.practice||position!==p.results.length)return;
     if(performance.now()>=p.deadline){expirePractice();return}
     if(data.match.status==="accepted"){recordPractice("accepted",data)}
-    else unresolved(data.match,raw,{});
+    else unresolved(data.match,raw,{question_id:q.question_id});
   },()=>{if(remaining()===0)expirePractice();else void practiceSubmit(false,raw)});
 }
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
@@ -399,7 +400,7 @@ function renderEnd(card,{practice=false}={}){
   renderTrack($("result-track"),s.count,card.results);renderDiveDiscoveries(card,practice);
   $("e-kick").textContent=practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
   $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
-  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct · historical unranked round.":fmt(s.depth)+" m · "+s.points+" of "+s.maximum+" points · "+s.accepted+"/"+s.count+" correct."+(s.starter?" "+s.starter+" starter answers (rarity unmeasured).":"")+(s.estimated?" "+s.estimated+" estimated rarity answers.":"");
+  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct · historical unranked round.":fmt(s.depth)+" m · "+s.points+" of "+s.maximum+" points · "+s.accepted+"/"+s.count+" correct."+(s.starter?" "+s.starter+" starter answers (rarity unmeasured).":"")+(s.estimated?" "+s.estimated+" estimated rarity answers.":"")+(s.blended?" "+s.blended+" calibrating rarity answers.":"");
   $("prof").parentElement.hidden=s.unranked;$("prof").innerHTML=s.unranked?"":profileMarkup(card);
   const rows=$("rows");rows.replaceChildren();
   for(const r of card.results){
@@ -408,7 +409,7 @@ function renderEnd(card,{practice=false}={}){
     if(v.frequency)details.append(node("small","",v.frequency));row.append(node("span","n",String(r.position).padStart(2,"0")),details,chip,node("span","p","+"+v.points));rows.append(row);
   }
   $("sharetxt").textContent=shareText(card,{practice});$("copymsg").textContent="";$("nextt").hidden=practice;
-  $("result-fine").textContent=practice?"Practice does not affect daily scores, counts or streaks. Estimated tiers are provisional.":"Measured tiers use player responses; estimated tiers are provisional.";
+  $("result-fine").textContent=practice?"Practice does not affect daily scores, counts or streaks. Estimated and calibrating tiers are provisional.":"Measured tiers use player responses; estimated and calibrating tiers are provisional.";
   $("e-head").focus({preventScroll:true});controls();
 }
 async function copy(){

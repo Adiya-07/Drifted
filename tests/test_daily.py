@@ -71,13 +71,17 @@ class DailyTests(unittest.TestCase):
     def assert_casual_dive(self, ids, lookup):
         self.assertEqual(len(set(ids)),7)
         questions=[lookup[qid] for qid in ids]
-        self.assertEqual(Counter(daily.round_pool(q) for q in questions),
-                         {"everyday":4,"geography":1,"entertainment":1,"regional":1})
+        focus=Counter(daily.rotation_focus(q) for q in questions)
+        self.assertEqual(focus["south"],3)
+        self.assertEqual(focus["general"],2)
+        self.assertLessEqual(focus["international"],1)
+        self.assertEqual(focus["india"]+focus["international"],2)
+        self.assertTrue(all(daily.round_pool(q) for q in questions))
         self.assertFalse(any(map(daily.specialist_question,questions)))
         categories=Counter(daily.question_category(q) for q in questions)
         self.assertLessEqual(max(categories.values()),2)
         self.assertGreaterEqual(len(categories),4)
-        self.assertEqual(daily.round_pool(questions[0]),"everyday")
+        self.assertEqual(daily.rotation_focus(questions[0]),"general")
 
     def test_default_rotation(self):
         lookup={q["id"]:q for q in self.catalog["questions"]}
@@ -89,6 +93,8 @@ class DailyTests(unittest.TestCase):
             self.assertEqual(ids,daily.default_questions(self.catalog,day))
             self.assert_casual_dive(ids,lookup)
             self.assertFalse(set(ids).intersection(set().union(*map(set,history[-7:]))))
+            self.assertEqual(sum(daily.rotation_focus(lookup[q])=="international" for q in ids),
+                             int(day.toordinal()%daily.INTERNATIONAL_PERIOD==0))
             seen.update(ids)
             history.append(tuple(ids))
         # Exercise every accessible question; detailed legacy prompts remain
@@ -628,12 +634,14 @@ class DailyTests(unittest.TestCase):
         daily.start(self.db,self.catalog,PLAYER,now=NOW)
         card=self.answer(raw="Ariyalur")["scorecard"]
         self.assertEqual(card["total_points"],500)
-        self.assertEqual(card["game_score"],50)
-        self.assertEqual(card["results"][0]["points_basis"],"rarity")
+        self.assertEqual(card["game_score"],75)
+        self.assertEqual(card["results"][0]["points_basis"],"blended")
+        self.assertEqual(card["results"][0]["game_rarity"]["measured_weight"],0)
+        self.assertEqual(card["blended_answers"],1)
         daily.advance(self.db,pub["challenge_id"],PLAYER,2,now=NOW)
         final=self.answer(2,"Thalapathi")["scorecard"]
         self.assertEqual(final["total_points"],500)
-        self.assertEqual(final["game_score"],60)
+        self.assertEqual(final["game_score"],85)
         self.assertEqual(final["starter_answers"],0)
         self.assertEqual(final["estimated_answers"],1)
 

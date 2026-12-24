@@ -14,7 +14,7 @@ from engine.catalog import build_catalog
 
 def simulate(catalog, start, days):
     by_id={q["id"]:q for q in catalog["questions"]}
-    history=[];uses=Counter();adjacent=[];cooldown=[];ceilings=[]
+    history=[];uses=Counter();focus=Counter();adjacent=[];cooldown=[];ceilings=[]
     for offset in range(days):
         day=start+timedelta(days=offset)
         ids=daily.default_questions(catalog,day)
@@ -22,12 +22,13 @@ def simulate(catalog, start, days):
         if history:
             adjacent.append(len(current & history[-1]))
             cooldown.append(len(current & set().union(*history[-daily.ROTATION_COOLDOWN_DAYS:])))
-        history.append(current);uses.update(ids)
+        history.append(current);uses.update(ids);focus.update(daily.rotation_focus(by_id[qid]) for qid in ids)
         ceilings.append(sum(max((estimates.POINTS[t]//10 for t in estimates.for_question(by_id[qid]).values()),default=daily.STARTER_POINTS) for qid in ids))
     return {
         "start":start.isoformat(),"days":days,
         "eligible_casual_prompts":sum(bool(daily.round_pool(q)) and not daily.specialist_question(q) for q in by_id.values()),
         "unique_prompts":len(uses),
+        "focus_slots":dict(focus),
         "mean_consecutive_day_repeats":round(sum(adjacent)/len(adjacent),3) if adjacent else 0,
         "max_consecutive_day_repeats":max(adjacent,default=0),
         "days_with_7_day_cooldown_repeats":sum(n>0 for n in cooldown),

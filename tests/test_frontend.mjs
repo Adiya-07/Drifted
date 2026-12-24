@@ -101,3 +101,16 @@ test("five original emblems have distinct silhouettes linked to validated tiers"
   assert.equal(paintEmblem(null,"pearl",[1,2,3]),false);
   assert.equal(receiptView({...accepted("unranked",null),points_basis:"starter",game_points:10}).emblem,null);
 });
+
+test("calibrating rarity uses its reward color and depth without asserting measured rarity",()=>{
+  const r={...accepted("rare",500),points_basis:"blended",game_points:100,
+    game_rarity:{policy_id:"game-calibration-v1",tier_id:"kodi",points:1000,editorial_tier:"kodi",measured_weight:0.1}};
+  const v=receiptView(r);
+  assert.equal(v.name,"Trench");assert.equal(v.color,"var(--t5)");assert.equal(v.ranked,false);
+  assert.match(v.frequency,/Calibrating rarity/);
+  const card=makeCard({question_count:1,ranked_questions:1,total_points:500,accepted:1,results:[r],game_score:100,starter_answers:0,estimated_answers:0,blended_answers:1});
+  assert.equal(summary(card).depth,1000);assert.match(shareText(card),/calibrating rarity answers/);
+  assert.equal(promptProgress(1,[r])[0].color,"var(--t5)");
+  assert.throws(()=>receiptView({...r,game_points:50}),TypeError);
+  assert.throws(()=>summary({...card,blended_answers:0}),TypeError);
+});

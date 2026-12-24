@@ -31,7 +31,7 @@ class CatalogTests(unittest.TestCase):
                     "geo-indian-states":28,"geo-south-hill-stations":22,"geo-major-rivers":6,
                     "music-carnatic-instruments":8,"music-male-playback-award":37,
                     "music-female-playback-award":33,"food-kerala-sadya":22,
-                    "food-south-breakfast":20,"culture-classical-dance":8,
+                    "food-south-breakfast":21,"culture-classical-dance":8,
                     "culture-harvest-festivals":6,"religion-vishnu-avatars":11,
                     "religion-tamil-temples":20,"lifestyle-chennai-malls":23,
                     "lifestyle-south-indian-restaurants":35,
@@ -43,7 +43,7 @@ class CatalogTests(unittest.TestCase):
                     "casual-sports":101,"casual-stationery-items":81,"casual-vegetables":78,
                     "casual-vehicles":70,
                     "p4-africa":54,"p4-bags":35,"p4-birds":52,"p4-board-games":39,
-                    "p4-breads":36,"p4-breakfast-india":45,"p4-card-games":37,"p4-cleaning":36,
+                    "p4-breads":36,"p4-breakfast-india":46,"p4-card-games":37,"p4-cleaning":36,
                     "p4-dairy":35,"p4-dog-breeds":43,"p4-dosa-types":35,"p4-egg-dishes":36,
                     "p4-fish":61,"p4-furniture":36,"p4-game-genres":44,"p4-gemstones":39,
                     "p4-grooming":37,"p4-hand-tools":37,"p4-headwear":37,"p4-ice-cream":38,
@@ -51,11 +51,44 @@ class CatalogTests(unittest.TestCase):
                     "p4-insects":40,"p4-jewellery":31,"p4-marine-animals":48,"p4-music-genres":48,
                     "p4-north-america":23,"p4-nuts-seeds":30,"p4-pulses":32,"p4-reptiles":38,
                     "p4-rice-dishes":37,"p4-sauces":37,"p4-south-districts":144,"p4-state-capitals":27,
-                    "p4-trees":41,"p4-tv-genres":41,"p4-wild-mammals":49}
+                    "p4-trees":41,"p4-tv-genres":41,"p4-wild-mammals":49,
+                    "p41-india-breads":50,"p41-india-cities":538,"p41-india-cricketers":189,
+                    "p41-india-deities":93,"p41-india-monuments":122,"p41-india-parks":98,
+                    "p41-south-actors":233,"p41-south-actresses":182,"p41-south-chutneys":35,
+                    "p41-south-cities":139,"p41-south-coast":58,"p41-south-composers":115,
+                    "p41-south-curries":62,"p41-south-dances":35,"p41-south-directors":229,
+                    "p41-south-festivals":56,"p41-south-games":28,"p41-south-rice":41,
+                    "p41-south-rivers":54,"p41-south-sarees":25,"p41-south-singers":147,
+                    "p41-south-snacks":61,"p41-south-sweets":54,"p41-south-temples":66}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 4867)
-        self.assertEqual(audit(self.catalog)["total_aliases"], 3000)
+        self.assertEqual(audit(self.catalog)["total_answers"], 7579)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 3887)
+
+    def test_phase41_reported_answer_regressions(self):
+        for qid,raw,canonical in [
+           ("p4-breakfast-india","Ven pongal","Pongal"),
+           ("p4-breakfast-india","Ragi dosa","Ragi dosa"),
+           ("food-south-breakfast","Ragi dosa","Ragi dosa"),
+           ("p4-dosa-types","Ragi dosa","Ragi dosa"),
+           ("p4-birds","Parakeet","Parrot"),
+           ("casual-pets","Parakeet","Parrot"),
+           ("casual-clothing","T-shirts","T-shirt"),
+           ("casual-indian-snacks","முறுக்கு","Murukku"),
+           ("p41-south-cities","ಬೆಂಗಳೂರು","Bengaluru"),
+           ("p41-south-cities","കൊച്ചി","Kochi"),
+           ("p41-south-cities","హైదరాబాద్","Hyderabad"),
+           ("p41-south-cities","கோவை","Coimbatore"),
+           ("p41-south-actors","Thalapathy","Vijay"),
+           ("p4-breakfast-india","ఉప్మా","Upma"),
+           ("p4-breakfast-india","ಉಪ್ಪಿಟ್ಟು","Upma"),
+           ("casual-indian-snacks","సర్వపిండి","Sarva Pindi"),
+           ("casual-indian-sweets","ಮೈಸೂರು ಪಾಕ್","Mysore pak"),
+        ]:
+            with self.subTest(qid=qid,raw=raw):
+                result=self.strict.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],canonical)
 
     def test_phase4_observed_rejections_and_native_scripts(self):
         samples=[
