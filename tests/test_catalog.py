@@ -37,14 +37,14 @@ class CatalogTests(unittest.TestCase):
                     "lifestyle-south-indian-restaurants":35,
                     "casual-asia":50,"casual-clothing":76,"casual-drinks":75,"casual-europe":52,
                     "casual-film-crew":59,"casual-film-genres":44,"casual-flowers":73,
-                    "casual-footwear-types":48,"casual-fruits":66,"casual-indian-festivals":66,
-                    "casual-indian-snacks":71,"casual-indian-sweets":72,"casual-instruments":74,
+                    "casual-footwear-types":48,"casual-fruits":70,"casual-indian-festivals":66,
+                    "casual-indian-snacks":83,"casual-indian-sweets":72,"casual-instruments":74,
                     "casual-kitchen":69,"casual-pets":52,"casual-spices-herbs":56,
                     "casual-sports":81,"casual-stationery-items":67,"casual-vegetables":63,
                     "casual-vehicles":50}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 2916)
+        self.assertEqual(audit(self.catalog)["total_answers"], 2932)
 
     def test_every_canonical_name(self):
         for question in self.catalog["questions"]:
@@ -164,6 +164,34 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual(match["status"],"accepted")
                 self.assertEqual(match["answer"]["name"],canonical)
         self.assertEqual(self.strict.validate("casual-fruits","not a fruit")["status"],"not_found")
+
+    def test_feedback_regional_spellings_and_missing_answers(self):
+        examples=[
+            ("casual-indian-snacks","thattu vada set","Thattu Vadai Set"),
+            ("casual-indian-snacks","thattuvadai settu","Thattu Vadai Set"),
+            ("casual-indian-snacks","goli bajji","Goli Baje"),
+            ("casual-indian-snacks","sarvapindi","Sarva Pindi"),
+            ("casual-fruits","mosambi","Sweet lime"),
+            ("casual-fruits","jeedi pandu","Cashew apple"),
+            ("casual-fruits","mampazham","Mango"),       # Tamil
+            ("casual-fruits","nellikka","Indian gooseberry"), # Malayalam
+            ("casual-fruits","mamidi pandu","Mango"),    # Telugu
+            ("casual-fruits","mavina hannu","Mango"),     # Kannada
+            ("casual-vegetables","vankaya","Brinjal"),
+            ("casual-vegetables","nuggekayi","Drumstick"),
+            ("casual-vegetables","muringakka","Drumstick"),
+            ("casual-spices-herbs","kariveppilai","Curry leaves"),
+            ("casual-spices-herbs","kariveppila","Curry leaves"),
+            ("casual-spices-herbs","karivepaku","Curry leaves"),
+            ("casual-spices-herbs","kari bevu","Curry leaves"),
+        ]
+        for qid,raw,name in examples:
+            with self.subTest(qid=qid,raw=raw):
+                match=self.strict.validate(qid,raw)
+                self.assertEqual(match["status"],"accepted")
+                self.assertEqual(match["answer"]["name"],name)
+        self.assertNotEqual(self.strict.validate("casual-indian-snacks","mavina hannu")["status"],"accepted")
+        self.assertNotEqual(self.strict.validate("casual-fruits","thattu vada set")["status"],"accepted")
 
     def test_short_and_long_typos_require_explicit_confirmation(self):
         for question,raw,name in [

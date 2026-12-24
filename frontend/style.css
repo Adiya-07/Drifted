@@ -1,6 +1,6 @@
 :root{
   --bone:#e6edf0;--muted:#9aaebc;--foam:#8ad9d4;--flare:#f3b66d;
-  --t1:#aabecd;--t2:#57e2a3;--t3:#5eabff;--t4:#ff8477;--t5:#ffcf72;
+  --t1:#aabecd;--t2:#36f39b;--t3:#36cfff;--t4:#ff60d9;--t5:#ffe14d;
   --mono:ui-monospace,"Cascadia Mono",Consolas,monospace;
   --sans:system-ui,-apple-system,"Segoe UI",sans-serif;
   color-scheme:dark;
@@ -65,11 +65,16 @@ button:disabled{cursor:default;opacity:.56}
 .sline .rail{position:absolute;inset:0}
 .sline .fill{position:absolute;inset:0;background:var(--foam);transform-origin:left center}
 .sline.low .fill{background:#ff9c80}
-.hint{margin:6px 3px 0;font-size:12px;color:var(--foam)}
+.hint{margin:0 2px 8px;font-size:13px;color:var(--foam);font-weight:550;overflow-wrap:anywhere}
 .hint:empty{display:none}
 .hint.err{color:#ffb69d}
-.suggestions{display:flex;flex-wrap:wrap;gap:5px}
-.suggestions button{font-size:12px;margin-top:6px;background:#21394a;border:1px solid #83b4c460;border-radius:4px;padding:5px 8px}
+.suggestions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.suggestions:empty{display:none}
+.suggestions button{min-height:36px;font-size:13px;font-weight:650;color:#d5fcff;background:#143a49;border:1px solid #51d9df80;border-radius:8px;padding:7px 12px;overflow-wrap:anywhere;max-width:100%}
+.suggestions button:hover:not(:disabled){background:#21576a;border-color:#78f5ed}
+.suggestions .suggestion-primary{background:#173e44;border-color:#63e4c5;color:#bdfff0;box-shadow:0 0 15px #35f4ab20}
+.suggestions .suggestion-primary:hover:not(:disabled){background:#21554d}
+@media(max-width:650px){.suggestions button{min-height:44px}.hint{font-size:12px}}
 .textlink{background:none;border:0;padding:4px 0;color:var(--foam);text-decoration:underline;font-size:12px}
 .reveal{display:flex;align-items:baseline;gap:6px 10px;flex-wrap:wrap;padding:0 4px 10px;margin:0 0 8px;border-bottom:1px solid #b9e1e12c;--answer-ink:var(--foam)}
 .reveal p{margin:0;font-size:12px;overflow-wrap:anywhere}
@@ -158,3 +163,17 @@ button:disabled{cursor:default;opacity:.56}
 @keyframes depth-impact{from{opacity:.3;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
 @keyframes pressure-wave{from{opacity:.65;transform:scale(1)}to{opacity:0;transform:scale(1.12)}}
 @media(prefers-reduced-motion:reduce){.reveal-result.fresh,.reveal-result.fresh::before{animation:none!important}}
+
+
+/* The score trail is deliberately muted for Obvious, with vivid higher tiers. */
+.reveal-result[data-impact="rare"]{
+  background:radial-gradient(ellipse at center,#55165080 0%,#17112ce8 58%,#08172588 100%);
+  box-shadow:0 0 54px #ff60d933,inset 0 0 28px #ff60d914;
+}
+.reveal-result[data-impact="trench"]{
+  background:radial-gradient(ellipse at center,#6b521b77 0%,#241b17ea 55%,#08172588 100%);
+  box-shadow:0 0 70px #ffe14d48,inset 0 0 30px #ffe14d18;
+}
+.reveal-result[data-impact="rare"] .stamp,.reveal-result[data-impact="trench"] .stamp{
+  text-shadow:0 0 20px color-mix(in srgb,var(--answer-ink) 75%,transparent),0 0 40px color-mix(in srgb,var(--answer-ink) 22%,transparent);
+}

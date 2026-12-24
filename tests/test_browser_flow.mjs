@@ -72,7 +72,7 @@ test("daily controller: autofill a single correction, confirm by Enter, skip, sh
     assert.equal($("s-play").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");assert.equal($("secs").textContent,"25s");
     assert.equal($("prompt-track").children.length,2);assert.equal($("prompt-track").children[0].className,"current");
     $("ans").value="Coimbatoree";$("f").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("suggestions").children.length,0);assert.equal($("report").hidden,false);
+    assert.equal($("suggestions").children.length,1);assert.equal($("suggestions").children[0].textContent,"Confirm Coimbatore");assert.equal($("report").hidden,false);
     assert.equal($("ans").value,"Coimbatore");assert.equal($("sub").textContent,"Confirm");
     assert.match($("hint").textContent,/Coimbatoree.*Coimbatore.*Press Enter/);
     assert.equal(calls.filter(c=>c.path==="/daily/answer").length,1);
@@ -170,11 +170,11 @@ test("animated accepted word sinks and sways in its tier color before revealing"
     assert.equal($("dive-progress").hidden,false);assert.equal($("reveal").hidden,true);assert.equal($("next").hidden,true);
     assert.equal($("dive-progress").style["--answer-ink"],"var(--t1)");
     const heights=[],swings=[];
-    for(let ms=80;ms<=400;ms+=80){
+    for(let ms=250;ms<=1500;ms+=250){
       clock(ms);heights.push(parseFloat($("dive-progress").style["--word-y"]));swings.push(parseFloat($("dive-progress").style["--word-x"]));assert.equal($("reveal").hidden,true);
     }
     assert.ok(heights.at(-1)>heights[0]+40);assert.ok(swings.some(x=>x< -2)&&swings.some(x=>x>2));
-    clock(600);
+    clock(1800);
     assert.equal($("dive-progress").hidden,true);assert.equal($("reveal").hidden,false);
     assert.equal($("stamp").textContent,"Obvious");assert.equal($("stamp").style.color,"var(--t1)");
     assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");
@@ -235,4 +235,34 @@ test("ambiguous alternatives never silently replace the submitted text",async()=
     $("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);
   });
+});
+
+
+test("single visible spelling correction is an explicit clickable submission",async()=>{
+  let attempts=0;
+  await withApp("click-correction",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"fruit",prompt:"Name a fruit."}]};
+    if(path==="/practice/check"){
+      attempts++;
+      if(attempts===1)return {match:{status:"confirm",candidates:[{name:"Mango"}],message:"Confirm the suggested spelling."}};
+      assert.equal(body.answer,"Mango");
+      return {match:{status:"accepted",answer:{name:"Mango"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"common",points:100,policy_id:"editorial-recognition-v2"},game_points:10,points_basis:"estimate"};
+    }
+    throw Error(path);
+  },async({$,calls})=>{
+    await $("practice").listeners.click();
+    $("ans").value="mngo";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal(attempts,1);assert.equal($("suggestions").children[0].textContent,"Confirm Mango");
+    $("suggestions").children[0].listeners.click();await tick();
+    assert.equal(attempts,2);assert.equal($("stamp").textContent,"Obvious");
+  });
+});
+
+
+test("correction status and suggestion controls precede the answer field in the markup",()=>{
+  const html=readFileSync(new URL("../index.html",import.meta.url),"utf8");
+  assert.ok(html.indexOf('id="hint"')<html.indexOf('id="ansrow"'));
+  assert.ok(html.indexOf('id="suggestions"')<html.indexOf('id="ansrow"'));
 });

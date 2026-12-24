@@ -188,7 +188,16 @@ function unresolved(match,raw,body){
     if(corrected){
       $("ans").value=corrected;
       $("sub").textContent="Confirm";
-      hint("“"+raw+"” → “"+corrected+"” · Press Enter to confirm or edit.");
+      hint("“"+raw+"” → “"+corrected+"” · Press Enter to confirm or tap below.");
+      const chip=node("button","suggestion-primary","Confirm "+corrected);
+      chip.type="button";
+      chip.setAttribute("aria-label","Confirm suggested answer "+corrected);
+      chip.addEventListener("click",()=>{
+        if(S.busy||remaining()===0||S.screen!=="play")return;
+        $("ans").value=corrected;
+        void submit();
+      });
+      $("suggestions").append(chip);
     }
   }else{
     hint(match.status==="not_found"?(S.mode==="daily"?"Not in this answer bank yet. Try another or report it.":"Not in this answer bank yet. Try another."):match.message,true);
@@ -199,7 +208,7 @@ function unresolved(match,raw,body){
         $("ans").value=btn.textContent;
         $("suggestions").replaceChildren();
         $("sub").textContent="Confirm";
-        hint("Press Enter to confirm or edit.");
+        hint("Selected: "+btn.textContent+" · Press Enter to confirm or edit.");
         $("ans").focus({preventScroll:true});
       });
       $("suggestions").append(btn);

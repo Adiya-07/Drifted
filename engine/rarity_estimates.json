@@ -1830,7 +1830,7 @@
       }
     },
     "casual-fruits": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-fruits-mango": "common",
         "casual-fruits-apple": "common",
@@ -1897,11 +1897,15 @@
         "casual-fruits-salak": "kodi",
         "casual-fruits-feijoa": "kodi",
         "casual-fruits-phalsa": "kodi",
-        "casual-fruits-karonda": "kodi"
+        "casual-fruits-karonda": "kodi",
+        "casual-fruits-sweet-lime": "familiar",
+        "casual-fruits-cashew-apple": "deep_cut",
+        "casual-fruits-bilimbi": "kodi",
+        "casual-fruits-manila-tamarind": "deep_cut"
       }
     },
     "casual-vegetables": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-vegetables-potato": "common",
         "casual-vegetables-tomato": "common",
@@ -2369,7 +2373,7 @@
       }
     },
     "casual-indian-sweets": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-indian-sweets-gulab-jamun": "common",
         "casual-indian-sweets-jalebi": "common",
@@ -2446,7 +2450,7 @@
       }
     },
     "casual-indian-snacks": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-indian-snacks-samosa": "common",
         "casual-indian-snacks-vada": "common",
@@ -2518,7 +2522,19 @@
         "casual-indian-snacks-maddur-vada": "deep_cut",
         "casual-indian-snacks-egg-bonda": "rare",
         "casual-indian-snacks-chicken-pakora": "rare",
-        "casual-indian-snacks-paneer-pakora": "rare"
+        "casual-indian-snacks-paneer-pakora": "rare",
+        "casual-indian-snacks-thattu-vadai-set": "deep_cut",
+        "casual-indian-snacks-goli-baje": "deep_cut",
+        "casual-indian-snacks-mangaluru-banana-bun": "deep_cut",
+        "casual-indian-snacks-unnakaya": "deep_cut",
+        "casual-indian-snacks-unniyappam": "rare",
+        "casual-indian-snacks-vattayappam": "deep_cut",
+        "casual-indian-snacks-kozhukattai": "familiar",
+        "casual-indian-snacks-kottayam-churuttu": "kodi",
+        "casual-indian-snacks-sarva-pindi": "deep_cut",
+        "casual-indian-snacks-chegodilu": "deep_cut",
+        "casual-indian-snacks-osmania-biscuit": "rare",
+        "casual-indian-snacks-girmit": "deep_cut"
       }
     },
     "casual-drinks": {
@@ -2602,7 +2618,7 @@
       }
     },
     "casual-spices-herbs": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-spices-herbs-turmeric": "common",
         "casual-spices-herbs-cumin": "common",
@@ -2988,7 +3004,7 @@
       }
     },
     "casual-indian-festivals": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "casual-indian-festivals-diwali": "common",
         "casual-indian-festivals-holi": "common",

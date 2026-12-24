@@ -1198,3 +1198,237 @@ casual-pets-african-grey-parrot,African gray parrot,reviewed
 casual-pets-guinea-pig,Guinea pigs,reviewed
 casual-pets-newt,Newts,reviewed
 casual-pets-salamander,Salamanders,reviewed
+casual-fruits-mango,Mampazham,reviewed
+casual-fruits-mango,Mamidi pandu,reviewed
+casual-fruits-mango,Mavina hannu,reviewed
+casual-fruits-banana,Vazha pazham,reviewed
+casual-fruits-banana,Arati pandu,reviewed
+casual-fruits-banana,Bale hannu,reviewed
+casual-fruits-indian-gooseberry,Nellikka,reviewed
+casual-fruits-indian-gooseberry,Usirikaya,reviewed
+casual-fruits-indian-gooseberry,Usirikayi,reviewed
+casual-fruits-indian-gooseberry,Nellikayi,reviewed
+casual-fruits-indian-gooseberry,Bettada nelli,reviewed
+casual-fruits-guava,Perakka,reviewed
+casual-fruits-guava,Jami pandu,reviewed
+casual-fruits-guava,Seebe,reviewed
+casual-fruits-guava,Seebe hannu,reviewed
+casual-fruits-guava,Koya pazham,reviewed
+casual-fruits-jackfruit,Chakka,reviewed
+casual-fruits-jackfruit,Panasa,reviewed
+casual-fruits-jackfruit,Panasa pandu,reviewed
+casual-fruits-jackfruit,Halasu,reviewed
+casual-fruits-jackfruit,Halasina hannu,reviewed
+casual-fruits-jamun,Neredu pandu,reviewed
+casual-fruits-jamun,Nerale hannu,reviewed
+casual-fruits-jamun,Njaval pazham,reviewed
+casual-fruits-jamun,Naaval pazham,reviewed
+casual-fruits-fig,Athi pazham,reviewed
+casual-fruits-fig,Athi pallu,reviewed
+casual-fruits-fig,Anjura,reviewed
+casual-fruits-grape,Draksha,reviewed
+casual-fruits-grape,Drakshi,reviewed
+casual-fruits-grape,Munthiringa,reviewed
+casual-fruits-watermelon,Thannir mathan,reviewed
+casual-fruits-watermelon,Thanneer mathan,reviewed
+casual-fruits-watermelon,Darbusini,reviewed
+casual-fruits-watermelon,Puchakayi,reviewed
+casual-fruits-watermelon,Kallangadi,reviewed
+casual-fruits-coconut,Thengai,reviewed
+casual-fruits-coconut,Thenga,reviewed
+casual-fruits-coconut,Kobbari,reviewed
+casual-fruits-coconut,Tengina kai,reviewed
+casual-fruits-date,Eethapazham,reviewed
+casual-fruits-date,Pericham pazham,reviewed
+casual-fruits-date,Khajoora pandu,reviewed
+casual-fruits-bael,Bilwa pazham,reviewed
+casual-fruits-bael,Maredu pandu,reviewed
+casual-fruits-loquat,Lokat,reviewed
+casual-fruits-loquat,Lakot pazham,reviewed
+casual-fruits-sweet-lime,Mosambi,reviewed
+casual-fruits-sweet-lime,Musambi,reviewed
+casual-fruits-sweet-lime,Mausambi,reviewed
+casual-fruits-sweet-lime,Sweet lemon,reviewed
+casual-fruits-cashew-apple,Cashew fruit,reviewed
+casual-fruits-cashew-apple,Jeedi pandu,reviewed
+casual-fruits-cashew-apple,Geru hannu,reviewed
+casual-fruits-cashew-apple,Kasu manga,reviewed
+casual-fruits-bilimbi,Bilimbi fruit,reviewed
+casual-fruits-bilimbi,Kamaleku,reviewed
+casual-fruits-manila-tamarind,Manila imli,reviewed
+casual-fruits-manila-tamarind,Seema chinta,reviewed
+casual-fruits-manila-tamarind,Seema hunise,reviewed
+casual-fruits-manila-tamarind,Kodukka puli,reviewed
+casual-fruits-manila-tamarind,Koukkapalli,reviewed
+casual-vegetables-brinjal,Vankaya,reviewed
+casual-vegetables-brinjal,Badane kayi,reviewed
+casual-vegetables-brinjal,Badane,reviewed
+casual-vegetables-brinjal,Vazhuthananga,reviewed
+casual-vegetables-brinjal,Vazhuthininga,reviewed
+casual-vegetables-brinjal,Kathiri,reviewed
+casual-vegetables-bottle-gourd,Sorekai,reviewed
+casual-vegetables-bottle-gourd,Sorakaya,reviewed
+casual-vegetables-bottle-gourd,Anapakaya,reviewed
+casual-vegetables-bottle-gourd,Surai kai,reviewed
+casual-vegetables-bottle-gourd,Charanga,reviewed
+casual-vegetables-drumstick,Muringakka,reviewed
+casual-vegetables-drumstick,Muringakkai,reviewed
+casual-vegetables-drumstick,Muringakkaya,reviewed
+casual-vegetables-drumstick,Munagakaya,reviewed
+casual-vegetables-drumstick,Nugge kayi,reviewed
+casual-vegetables-drumstick,Murungai,reviewed
+casual-vegetables-okra,Bendakaya,reviewed
+casual-vegetables-okra,Benda kayi,reviewed
+casual-vegetables-okra,Bendekayi,reviewed
+casual-vegetables-okra,Bende,reviewed
+casual-vegetables-okra,Vendakka,reviewed
+casual-vegetables-ivy-gourd,Dondakaya,reviewed
+casual-vegetables-ivy-gourd,Donda kayi,reviewed
+casual-vegetables-ivy-gourd,Tondekayi,reviewed
+casual-vegetables-ivy-gourd,Kova kai,reviewed
+casual-vegetables-ivy-gourd,Kovakka,reviewed
+casual-vegetables-ridge-gourd,Beerakaya,reviewed
+casual-vegetables-ridge-gourd,Beera kayi,reviewed
+casual-vegetables-ridge-gourd,Heerikai,reviewed
+casual-vegetables-ridge-gourd,Peechinga,reviewed
+casual-vegetables-snake-gourd,Podalangai,reviewed
+casual-vegetables-snake-gourd,Podlangai,reviewed
+casual-vegetables-snake-gourd,Padavalanga,reviewed
+casual-vegetables-snake-gourd,Padavala kayi,reviewed
+casual-vegetables-snake-gourd,Potlakaya,reviewed
+casual-vegetables-snake-gourd,Potla kayi,reviewed
+casual-vegetables-cluster-bean,Kothavara,reviewed
+casual-vegetables-cluster-bean,Goruchikkudu,reviewed
+casual-vegetables-cluster-bean,Gorchukkudu,reviewed
+casual-vegetables-cluster-bean,Gori kayi,reviewed
+casual-vegetables-green-pea,Batani,reviewed
+casual-vegetables-green-pea,Pattani,reviewed
+casual-vegetables-banana-flower,Vazhappoo,reviewed
+casual-vegetables-banana-flower,Arati puvvu,reviewed
+casual-vegetables-banana-flower,Bale motho,reviewed
+casual-vegetables-banana-stem,Unnipindi,reviewed
+casual-vegetables-banana-stem,Arai doota,reviewed
+casual-vegetables-banana-stem,Bale dindu,reviewed
+casual-vegetables-raw-banana,Aratikaya,reviewed
+casual-vegetables-raw-banana,Arati kayi,reviewed
+casual-vegetables-raw-banana,Bale kayi,reviewed
+casual-vegetables-raw-banana,Vazhakka,reviewed
+casual-vegetables-pumpkin,Parangikkai,reviewed
+casual-vegetables-pumpkin,Mathan,reviewed
+casual-vegetables-pumpkin,Gummadikaya,reviewed
+casual-vegetables-pumpkin,Gummadi kayi,reviewed
+casual-vegetables-pumpkin,Kumbalakayi,reviewed
+casual-vegetables-chayote,Seeme badane,reviewed
+casual-vegetables-chayote,Seemai kathirikai,reviewed
+casual-vegetables-chayote,Seema vankayi,reviewed
+casual-vegetables-cucumber,Vellarikka,reviewed
+casual-vegetables-cucumber,Vellarika,reviewed
+casual-vegetables-cucumber,Souche kayi,reviewed
+casual-vegetables-cucumber,Kakkarikai,reviewed
+casual-vegetables-cucumber,Dosakaya,reviewed
+casual-vegetables-capsicum,Kuda milagai,reviewed
+casual-vegetables-capsicum,Koda milagai,reviewed
+casual-vegetables-capsicum,Unda mulagu,reviewed
+casual-vegetables-tomato,Thakkali,reviewed
+casual-vegetables-lotus-stem,Thamara thandu,reviewed
+casual-vegetables-lotus-stem,Thamara kadaa,reviewed
+casual-spices-herbs-turmeric,Pasupu,reviewed
+casual-spices-herbs-turmeric,Arishina,reviewed
+casual-spices-herbs-cumin,Jeerakam,reviewed
+casual-spices-herbs-cumin,Jeelakarra,reviewed
+casual-spices-herbs-cumin,Jeerige,reviewed
+casual-spices-herbs-black-pepper,Kurumulaku,reviewed
+casual-spices-herbs-black-pepper,Miriyalu,reviewed
+casual-spices-herbs-black-pepper,Kari menasu,reviewed
+casual-spices-herbs-fenugreek,Venthayam,reviewed
+casual-spices-herbs-fenugreek,Uluva,reviewed
+casual-spices-herbs-fenugreek,Menthulu,reviewed
+casual-spices-herbs-fenugreek,Menthe,reviewed
+casual-spices-herbs-asafoetida,Inguva,reviewed
+casual-spices-herbs-asafoetida,Hingu,reviewed
+casual-spices-herbs-asafoetida,Kayam,reviewed
+casual-spices-herbs-ginger,Inji,reviewed
+casual-spices-herbs-ginger,Allam,reviewed
+casual-spices-herbs-ginger,Shunti,reviewed
+casual-spices-herbs-garlic,Poondu,reviewed
+casual-spices-herbs-garlic,Ullipoondu,reviewed
+casual-spices-herbs-garlic,Vellulli,reviewed
+casual-spices-herbs-garlic,Bellulli,reviewed
+casual-spices-herbs-chilli,Milagai,reviewed
+casual-spices-herbs-chilli,Mulaku,reviewed
+casual-spices-herbs-chilli,Mirapakaya,reviewed
+casual-spices-herbs-chilli,Mirapakayalu,reviewed
+casual-spices-herbs-chilli,Menasinakayi,reviewed
+casual-spices-herbs-cardamom,Elakka,reviewed
+casual-spices-herbs-cardamom,Yelakki,reviewed
+casual-spices-herbs-cardamom,Elathari,reviewed
+casual-spices-herbs-clove,Kirambu,reviewed
+casual-spices-herbs-clove,Krambu,reviewed
+casual-spices-herbs-clove,Lavanga,reviewed
+casual-spices-herbs-clove,Lavangalu,reviewed
+casual-spices-herbs-curry-leaves,Karuveppilai,reviewed
+casual-spices-herbs-curry-leaves,Kariveppila,reviewed
+casual-spices-herbs-curry-leaves,Karivepaku,reviewed
+casual-spices-herbs-curry-leaves,Karuvepaku,reviewed
+casual-spices-herbs-curry-leaves,Karepaku,reviewed
+casual-spices-herbs-curry-leaves,Kari bevu,reviewed
+casual-spices-herbs-coriander,Kothamalli vidhai,reviewed
+casual-spices-herbs-coriander,Dhaniyalu,reviewed
+casual-spices-herbs-coriander-leaves,Kothamalli ilai,reviewed
+casual-spices-herbs-coriander-leaves,Kothimeera,reviewed
+casual-spices-herbs-coriander-leaves,Kothambari soppu,reviewed
+casual-spices-herbs-ajwain,Omum,reviewed
+casual-spices-herbs-ajwain,Vamu,reviewed
+casual-spices-herbs-ajwain,Ayamothakam,reviewed
+casual-spices-herbs-mace,Jathipatri,reviewed
+casual-spices-herbs-mace,Japatri,reviewed
+casual-spices-herbs-nutmeg,Jathikkai,reviewed
+casual-spices-herbs-nutmeg,Jathikka,reviewed
+casual-spices-herbs-nutmeg,Jaji kayi,reviewed
+casual-spices-herbs-sesame-seed,Ellu,reviewed
+casual-spices-herbs-sesame-seed,Nuvvulu,reviewed
+casual-indian-snacks-medu-vada,Garelu,reviewed
+casual-indian-snacks-mirchi-bajji,Mirapakaya bajji,reviewed
+casual-indian-snacks-mirchi-bajji,Mirchi bajjilu,reviewed
+casual-indian-snacks-mirchi-bajji,Menassinakai bajji,reviewed
+casual-indian-snacks-sakinalu,Sakkinaalu,reviewed
+casual-indian-snacks-chekkalu,Pappu chekkalu,reviewed
+casual-indian-snacks-bajji,Bajji snack,reviewed
+casual-indian-snacks-thattu-vadai-set,Thattu vada set,reviewed
+casual-indian-snacks-thattu-vadai-set,Thattuvadai settu,reviewed
+casual-indian-snacks-thattu-vadai-set,Salem thattu vadai set,reviewed
+casual-indian-snacks-thattu-vadai-set,Tattu vada set,reviewed
+casual-indian-snacks-goli-baje,Goli bajji,reviewed
+casual-indian-snacks-goli-baje,Mangalore bonda,reviewed
+casual-indian-snacks-goli-baje,Mangaluru bonda,reviewed
+casual-indian-snacks-mangaluru-banana-bun,Mangalore bun,reviewed
+casual-indian-snacks-mangaluru-banana-bun,Mangalore buns,reviewed
+casual-indian-snacks-mangaluru-banana-bun,Mangaluru bun,reviewed
+casual-indian-snacks-mangaluru-banana-bun,Banana bun,reviewed
+casual-indian-snacks-mangaluru-banana-bun,Banana buns,reviewed
+casual-indian-snacks-unnakaya,Unnakkaaya,reviewed
+casual-indian-snacks-unnakaya,Unnakai,reviewed
+casual-indian-snacks-unnakaya,Unnakkaya,reviewed
+casual-indian-snacks-unniyappam,Unni appam,reviewed
+casual-indian-snacks-vattayappam,Vattayappam snack,reviewed
+casual-indian-snacks-vattayappam,Vatta appam,reviewed
+casual-indian-snacks-kozhukattai,Kozhukatta,reviewed
+casual-indian-snacks-kozhukattai,Kozhukattai dumpling,reviewed
+casual-indian-snacks-kozhukattai,Kolukattai,reviewed
+casual-indian-snacks-kottayam-churuttu,Churuttu,reviewed
+casual-indian-snacks-kottayam-churuttu,Kottayam churuttu snack,reviewed
+casual-indian-snacks-sarva-pindi,Tapala attu,reviewed
+casual-indian-snacks-sarva-pindi,Tapala chekka,reviewed
+casual-indian-snacks-chegodilu,Chegolilu,reviewed
+casual-indian-snacks-chegodilu,Chegodilu snack,reviewed
+casual-indian-snacks-chegodilu,Chegodi,reviewed
+casual-indian-snacks-osmania-biscuit,Osmania biscuits,reviewed
+casual-indian-snacks-girmit,Dharwad girmit,reviewed
+casual-indian-snacks-girmit,Hubli girmit,reviewed
+casual-indian-sweets-kozhukattai,Kozhukatta,reviewed
+casual-indian-sweets-unniyappam,Unni appam,reviewed
+casual-indian-sweets-puran-poli,Bobbatlu,reviewed
+casual-indian-sweets-modak,Modakam,reviewed
+casual-indian-festivals-ganesh-chaturthi,Vinayaka Chavithi,reviewed
+casual-indian-festivals-makar-sankranti,Sankranthi,reviewed
+casual-indian-festivals-buddha-purnima,Buddha Poornima,reviewed

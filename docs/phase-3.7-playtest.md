@@ -33,7 +33,7 @@ Research consulted for the approach and selected examples:
 The existing catalog's manifest contains factual source references for every
 category. The new editorial pass explicitly selects high-tier candidates for
 each ordinary prompt and revises some regionally familiar answers downward.
-It is **not** a completed empirical study of all 2,916 answers. The older
+It is **not** a completed empirical study of all 2,932 answers. The older
 specialist tiers and much of the ordinary middle tiers remain provisional.
 The precise distinction between Rare and Trench is a design hypothesis to
 test with real players. Trench is now available as an estimate, labelled as
@@ -79,10 +79,39 @@ Initial pilot targets (design goals, not measured outcomes):
 - Every ordinary prompt offers viable uncommon, rare and trench choices.
 - A known alternate spelling never changes the score for the same answer.
 - Valid-answer false rejections are logged, reviewed and reduced.
-- Correct-answer descent lasts roughly 0.5–1.22 seconds; the player controls
+- Correct-answer descent lasts roughly 1.7–2.8 seconds; the player controls
   the next prompt, and its timer never begins during a reveal.
 - At least half of testers voluntarily choose another dive.
 
 Report uncertain or invalid candidate classifications, not just scoring
 complaints. Reassess difficulty and rarity after the pilot; don't add more
 game systems until these basics feel satisfying.
+
+## Phase 3.7.1: first real-playtest feedback
+
+The player requested a slower descent, visible corrections immediately above
+the input, brighter rarity colours, and selected Latin-script Tamil, Malayalam,
+Telugu, and Kannada names. The score-driven descent is now 1.7–2.8 seconds
+for normal earned rewards (reduced motion still settles immediately). Clear
+single suggestions are filled and shown in a prominent confirmation button
+above the answer bar; the player may explicitly tap it or press Enter.
+Multiple suggestions remain choices. No timing window is extended.
+
+The player's missing answer "thattu vada set" was confirmed as the distinct
+Salem street food [in the district diagnostic report, p. 70](https://tamil.vkp-tnrtp.org/wp-content/uploads/2023/06/SALEM-FINAL.pdf)
+and [regional reporting](https://www.thenewsminute.com/tamil-nadu/thattuvaddai-set-humble-dish-now-inextricably-linked-salem-s-identity-81105).
+It now maps to Thattu Vadai Set (provisional Rare). Plain vada and thattai
+remain distinct answers. Additional verified snacks are supported by the
+Karnataka, Kerala and Telangana tourism references in the manifest.
+
+Added 16 canonical answers (12 snacks, four fruits) and 234 explicitly
+mapped variants, with revised snapshots for the affected questions. The
+[IGNOU food-name appendix](https://egyankosh.ac.in/bitstream/123456789/14684/1/Section-6.pdf),
+[Indian gooseberry pharmacopoeia entry](https://pcimh.gov.in/showfile.php?lang=1&level=1&lid=608&ls_id=797),
+and [IISc India Flora Online curry leaf entry](https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=8023)
+provide lexical reference points. Ordinary spelling variants were selected
+editorially and still warrant native-speaker review; this is not a complete
+four-language dictionary or unrestricted translation engine. Aliases
+never receive a different rarity tier from their canonical answer. Newly
+published daily dives and practice use the expanded bank; past frozen daily
+rounds deliberately retain their original question and answer set.

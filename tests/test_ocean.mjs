@@ -2,7 +2,7 @@ import {test} from "node:test";
 import assert from "node:assert/strict";
 import {oceanPalette,depthFrame,depthDuration,createOcean,worldY} from "../frontend/ocean.mjs";
 test("depth motion is bounded, smooth, settles exactly at the earned score",()=>{
-  const duration=depthDuration(0,6000);assert.ok(duration<=1250);assert.ok(depthDuration(0,100)<depthDuration(0,1000));
+  const duration=depthDuration(0,6000);assert.ok(duration<=2850);assert.ok(depthDuration(0,100)>=1700);assert.ok(depthDuration(0,100)<depthDuration(0,1000));
   assert.equal(depthFrame(0,6000,0,duration),0);
   let previous=0;
   for(let t=0;t<duration;t+=25){const next=depthFrame(0,6000,t,duration);assert.ok(next>=previous&&next<=6000);previous=next}

@@ -42,15 +42,15 @@
   <div class="answer-dock">
     <p id="legacy-feedback" class="legacy-feedback" hidden></p>
     <form id="f" autocomplete="off">
+      <p class="hint" id="hint" role="status" aria-live="polite"></p>
+      <div class="suggestions" id="suggestions" aria-label="Answer suggestions"></div>
       <div class="ansrow" id="ansrow">
         <div class="timer" id="timer"><span id="secs" role="timer" aria-live="off">25s</span></div>
-        <input id="ans" name="ans" type="text" maxlength="120" required autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type your answer…" aria-label="Your answer" enterkeyhint="go">
+        <input id="ans" name="ans" type="text" maxlength="120" required autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type your answer…" aria-label="Your answer" aria-describedby="hint" enterkeyhint="go">
         <button class="btn" type="submit" id="sub">Drop it</button>
         <button class="skip" type="button" id="skip">Skip</button>
       </div>
       <div class="sline" id="sline" aria-hidden="true"><div class="rail"></div><div class="fill" id="sfill"></div></div>
-      <p class="hint" id="hint" role="status" aria-live="polite"></p>
-      <div class="suggestions" id="suggestions"></div>
       <button class="textlink" id="report" type="button" hidden>My answer is correct — report it</button>
     </form>
   </div>

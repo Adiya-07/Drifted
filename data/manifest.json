@@ -585,6 +585,90 @@
       "publisher": "Wikipedia",
       "kind": "reference_directory",
       "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "regional-food-names-ignou": {
+      "url": "https://egyankosh.ac.in/bitstream/123456789/14684/1/Section-6.pdf",
+      "publisher": "IGNOU",
+      "kind": "reference_directory",
+      "note": "Appendix 3: names of foodstuffs across Indian languages; romanized forms and ordinary spelling variants."
+    },
+    "regional-amla-spi": {
+      "url": "https://pcimh.gov.in/showfile.php?lang=1&level=1&lid=608&ls_id=797",
+      "publisher": "Pharmacopoeia Commission for Indian Medicine and Homoeopathy",
+      "kind": "reference_directory",
+      "note": "Indian gooseberry entry and regional names."
+    },
+    "regional-curry-iisc": {
+      "url": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=8023",
+      "publisher": "IISc India Flora Online",
+      "kind": "reference_directory",
+      "note": "Curry leaf vernacular names."
+    },
+    "regional-moringa-enam": {
+      "url": "https://enam.gov.in/web/docs/Quality_Parameters_114_commodities.pdf",
+      "publisher": "National Agriculture Market",
+      "kind": "reference_directory",
+      "note": "Drumstick commodity and regional names."
+    },
+    "regional-salem-district": {
+      "url": "https://tamil.vkp-tnrtp.org/wp-content/uploads/2023/06/SALEM-FINAL.pdf",
+      "publisher": "Tamil Nadu Rural Transformation Project",
+      "kind": "reference_directory",
+      "note": "Salem District Diagnostic Report 2019, page 70: Thattu Vadai Set."
+    },
+    "regional-salem-tnm": {
+      "url": "https://www.thenewsminute.com/tamil-nadu/thattuvaddai-set-humble-dish-now-inextricably-linked-salem-s-identity-81105",
+      "publisher": "The News Minute",
+      "kind": "reference_directory",
+      "note": "Thattu vadai set as a distinct street snack."
+    },
+    "regional-karnataka-baje": {
+      "url": "https://karnatakatourism.org/en/experiences/goli-baje/",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference_directory",
+      "note": "Goli Baje and Mangaluru Bonda alternative name."
+    },
+    "regional-karnataka-cuisine": {
+      "url": "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru",
+      "publisher": "Incredible India",
+      "kind": "reference_directory",
+      "note": "Mangaluru banana bun and Goli Baje."
+    },
+    "regional-kerala-snacks": {
+      "url": "https://www.keralatourism.org/kerala-food/snacks/",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Regional sweet and savoury snacks."
+    },
+    "regional-kerala-desserts": {
+      "url": "https://www.keralatourism.org/faq/what-are-the-must-try-local-desserts-and-snacks",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Unniyappam, Kozhukatta, and Vattayappam."
+    },
+    "regional-telangana-food": {
+      "url": "https://tourism.telangana.gov.in/page/where-eat",
+      "publisher": "Telangana Tourism",
+      "kind": "reference_directory",
+      "note": "Traditional Telangana foods, including Sarva Pindi."
+    },
+    "regional-telangana-ncert": {
+      "url": "https://www.ncert.nic.in/pdf/publication/otherpublications/Unity_cultural.pdf",
+      "publisher": "NCERT",
+      "kind": "reference_directory",
+      "note": "Telangana cultural overview, Sarvapindi and festival names."
+    },
+    "regional-telangana-legacy": {
+      "url": "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-4-Glorious-years.pdf",
+      "publisher": "Government of Telangana",
+      "kind": "reference_directory",
+      "note": "Regional foods and Osmania biscuits."
+    },
+    "regional-dharwad-girmit": {
+      "url": "https://vanitascorner.com/girmit/",
+      "publisher": "Vanita’s Corner",
+      "kind": "reference_directory",
+      "note": "Description of Girmit as a North Karnataka street snack."
     }
   },
   "questions": [
@@ -1313,14 +1397,16 @@
       "prompt": "Name a fruit.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 66,
+      "expected_answers": 70,
       "as_of": "2026-12-24",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
       "source_ids": [
         "casual-fruit-guide",
         "casual-indian-fruit",
-        "casual-fruit-list"
+        "casual-fruit-list",
+        "regional-food-names-ignou",
+        "regional-amla-spi"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1332,10 +1418,12 @@
       "scope": "General",
       "expected_answers": 63,
       "as_of": "2026-12-24",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
       "source_ids": [
-        "casual-vegetable-list"
+        "casual-vegetable-list",
+        "regional-food-names-ignou",
+        "regional-moringa-enam"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1438,11 +1526,13 @@
       "scope": "General",
       "expected_answers": 72,
       "as_of": "2026-12-24",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-sweets-fssai",
-        "casual-sweets-list"
+        "casual-sweets-list",
+        "regional-food-names-ignou",
+        "regional-kerala-desserts"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -1452,13 +1542,23 @@
       "prompt": "Name a snack eaten in India.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 71,
+      "expected_answers": 83,
       "as_of": "2026-12-24",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-snacks-list",
-        "casual-south-snacks"
+        "casual-south-snacks",
+        "regional-salem-district",
+        "regional-salem-tnm",
+        "regional-karnataka-baje",
+        "regional-karnataka-cuisine",
+        "regional-kerala-snacks",
+        "regional-kerala-desserts",
+        "regional-telangana-food",
+        "regional-telangana-ncert",
+        "regional-telangana-legacy",
+        "regional-dharwad-girmit"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -1485,11 +1585,13 @@
       "scope": "General",
       "expected_answers": 56,
       "as_of": "2026-12-24",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-spice-board",
-        "casual-spices"
+        "casual-spices",
+        "regional-food-names-ignou",
+        "regional-curry-iisc"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -1577,11 +1679,12 @@
       "scope": "General",
       "expected_answers": 66,
       "as_of": "2026-12-24",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-festivals",
-        "casual-festival-culture"
+        "casual-festival-culture",
+        "regional-telangana-ncert"
       ],
       "suffixes": [],
       "round_pool": "regional"

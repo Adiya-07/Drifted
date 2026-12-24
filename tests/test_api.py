@@ -111,6 +111,20 @@ class ApiTests(unittest.TestCase):
         self.assertIsNone(card["total_points"])
         self.assertEqual(self.records(self.game,"rarity_votes"),7)
 
+    def test_regional_snack_alias_is_accepted_with_same_estimate(self):
+        daily.publish(self.game,self.catalog,question_ids=["casual-indian-snacks"],now=self.instant)
+        for raw in ("thattu vada set","Thattu Vadai Set"):
+            h=self.new();card=self.start(h)
+            r=self.answer(h,card,1,raw)
+            self.assertEqual(r.status_code,200,r.text)
+            data=r.json()
+            self.assertEqual(data["submission_status"],"accepted")
+            receipt=data["scorecard"]["results"][0]
+            self.assertEqual(receipt["answer"]["name"],"Thattu Vadai Set")
+            self.assertEqual(receipt["estimated_rarity"]["tier_id"],"deep_cut")
+            self.assertEqual(receipt["game_points"],75)
+            self.assertIsNone(receipt["rarity"]["points"])
+
     def test_health_openapi_and_endpoint_allowlist(self):
         self.assertEqual(self.client.get("/health").json(),{"status":"ok","api_version":"v1"})
         spec=self.client.get("/openapi.json")
