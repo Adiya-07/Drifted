@@ -90,21 +90,101 @@ def _window(day):
             "ends_at":datetime.combine(day+timedelta(days=1),time.min,IST).isoformat(),
             "timezone":TIMEZONE_NAME}
 
-def default_questions(catalog,day):
-    """Rotate two geography and five cinema prompts; deterministic without RNG."""
-    day = _parse_day(day)
-    q = catalog["questions"]
-    geography = sorted(x["id"] for x in q if x["category"]=="geography")
-    cinema = sorted(x["id"] for x in q if x["category"]=="cinema")
-    n = day.toordinal()
-    if len(geography)>=2 and len(cinema)>=5:
-        g=[geography[(2*n+i)%len(geography)] for i in range(2)]
-        c=[cinema[(5*n+i)%len(cinema)] for i in range(5)]
-        return [g[0],*c[:2],g[1],*c[2:]]
-    all_ids = sorted(x["id"] for x in q)
-    if not all_ids:
+EXTRA_CATEGORIES = ("food", "culture", "religion", "lifestyle")
+
+
+def question_category(question):
+    """Old composer filmographies belong to music without altering frozen data."""
+    kinds = question.get("filmography", {}).get("credit_kinds", ())
+    if any(kind in {"composer", "score_composer", "song_composer"} for kind in kinds):
+        return "music"
+    return question["category"]
+
+
+def specialist_question(question):
+    return bool(question.get("filmography") or question.get("specialist"))
+
+
+def balanced_questions(questions, seed):
+    """Select 2 geography, 2 cinema, 1 music and 2 rotating everyday topics.
+
+    Calendar dates supply the daily seed; practice supplies a random seed.
+    In the full catalog at most one specialist prompt appears per round.
+    A smaller or custom catalog falls back to available distinct prompts.
+    """
+    pool = sorted(questions, key=lambda q: q["id"])
+    if not pool:
+        return []
+    selected = []
+
+    def pick(category=None, *, specialist=False, predicate=lambda q: True, offset=0):
+        options = [q for q in pool if q not in selected
+                   and (category is None or question_category(q) == category)
+                   and specialist_question(q) == specialist and predicate(q)]
+        if options:
+            q = options[(seed + offset) % len(options)]
+            selected.append(q)
+            return q
+        return None
+
+    # Prefer broader geography first. Never ask two district questions if
+    # another geography topic is available.
+    non_district = lambda q: not q["id"].startswith("district-")
+    district = lambda q: q["id"].startswith("district-")
+    pick("geography", predicate=non_district) or pick("geography")
+    prefer = non_district if seed % 3 == 0 else district
+    pick("geography", predicate=prefer, offset=1) or pick("geography", offset=1)
+
+    # Only occasionally surface the older detailed actor/director/composer
+    # prompts, and never both in the same round.
+    special_category = {0: "cinema", 3: "music"}.get(seed % 6)
+    for category, count in (("cinema", 2), ("music", 1)):
+        for i in range(count):
+            if category == special_category and i == count - 1 and not any(map(specialist_question, selected)):
+                if pick(category, specialist=True, offset=seed // 6):
+                    continue
+            if not pick(category, offset=i) and not any(map(specialist_question, selected)):
+                pick(category, specialist=True, offset=i)
+
+    # Every fourth seed prefers a food pair; otherwise mix everyday topics.
+    if seed % 4 == 0:
+        extra_order = ("food", "food", "culture", "religion", "lifestyle")
+    else:
+        start = seed % len(EXTRA_CATEGORIES)
+        extra_order = EXTRA_CATEGORIES[start:] + EXTRA_CATEGORIES[:start]
+    extra_count = 0
+    for category in extra_order:
+        if pick(category, offset=seed // 4):
+            extra_count += 1
+            if extra_count == 2:
+                break
+
+    # Small/custom catalogs still work; use non-specialist prompts first.
+    while len(selected) < min(DEFAULT_QUESTIONS, len(pool)):
+        if not pick(offset=len(selected)):
+            break
+    if len(selected) < min(DEFAULT_QUESTIONS, len(pool)) and not any(map(specialist_question, selected)):
+        pick(specialist=True)
+    # Do not fill a short round with several niche filmographies.
+    # Interleave categories so the player does not receive blocks of cinema.
+    ordered = []
+    for category in ("geography", "cinema", "music", "extra", "geography", "cinema", "extra"):
+        for q in selected:
+            if q not in ordered and (question_category(q) == category or
+                                     (category == "extra" and question_category(q) in EXTRA_CATEGORIES)):
+                ordered.append(q)
+                break
+    ordered.extend(q for q in selected if q not in ordered)
+    return [q["id"] for q in ordered]
+
+
+def default_questions(catalog, day):
+    """Deterministic balanced selection for a newly published daily dive."""
+    ids = balanced_questions(catalog["questions"], _parse_day(day).toordinal())
+    if not ids:
         raise ValueError("No questions available")
-    return [all_ids[(n+i)%len(all_ids)] for i in range(min(DEFAULT_QUESTIONS,len(all_ids)))]
+    return ids
+
 
 def _load_challenge(connection,day):
     row = connection.execute("SELECT * FROM daily_challenges WHERE day=?",(day.isoformat(),)).fetchone()
@@ -142,7 +222,7 @@ def _publish(connection,catalog,day,question_ids,instant,policy=DAILY_POLICY):
         question=rarity._question(catalog,qid)
         slots.append({"question_id":qid,"question_version":snap["question_version"],
                       "snapshot_id":snap["snapshot_id"],"ranked":snap["ranked"],
-                      "prompt":question["prompt"],"category":question["category"]})
+                      "prompt":question["prompt"],"category":question_category(question)})
         if policy==DAILY_POLICY and not snap["ranked"]:
             tiers=estimates.for_question(question)
             if tiers:
@@ -206,7 +286,7 @@ def _slot(connection,challenge,position):
 def _active_question(connection,challenge,position):
     slot,payload,q=_slot(connection,challenge,position)
     return {"position":position,"question_id":q["id"],"question_version":q["version"],
-            "prompt":q["prompt"],"category":q["category"],"accepted_scope":q.get("accepted_scope",""),"ranked":slot["ranked"]}
+            "prompt":q["prompt"],"category":slot["category"],"accepted_scope":q.get("accepted_scope",""),"ranked":slot["ranked"]}
 
 def _localized_receipt(receipt,locale):
     # Do not expose snapshot IDs or the full frozen catalog to game clients.

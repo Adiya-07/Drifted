@@ -90,7 +90,9 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(len(questions),7)
         self.assertNotIn(TN,[q["question_id"] for q in questions])
         self.assertNotIn(RAJA,[q["question_id"] for q in questions])
-        self.assertNotIn("answers",json.dumps(questions))
+        self.assertNotIn('"answers":',json.dumps(questions))
+        self.assertNotIn('"aliases":',json.dumps(questions))
+        self.assertNotIn('"counts":',json.dumps(questions))
         chosen=questions[0]["question_id"]
         raw=next(q for q in self.catalog["questions"] if q["id"]==chosen)["answers"][0]["name"]
         result=self.client.post(PREFIX+"/practice/check",headers=h,json={"question_id":chosen,"answer":raw})

@@ -2,9 +2,9 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.4 — Color and depth polish
+## Current milestone: Phase 3.5 — Balanced South Indian trivia
 
-The catalog contains 17 date-versioned questions, 465 canonical answers and 1,039 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 35 date-versioned questions, 1,652 canonical answers and 1,319 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -26,6 +26,10 @@ The catalog contains 17 date-versioned questions, 465 canonical answers and 1,03
 These new questions use the lead feature director credit, or original music composition (including guest song and background score credits). Producer/writer-only roles, singing-only credits and recycled tracks alone are not eligible. The date and original language filters are explicit. For example, Eega and Naan Ee share one film ID, while Yuva and Aayutha Ezhuthu are separately filmed productions. Kundapura Kannada is included for Ravi Basrur, and feature-length anthology segments are included for Anirudh.
 
 The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
+
+## Everyday question bank
+
+The new snapshots cover 908 films released in 2024 across Tamil, Telugu, Malayalam and Kannada, Indian states, major peninsular rivers, South Indian hill stations, National Film Award playback singers, Carnatic instruments, breakfast dishes, Kerala sadya, classical dance, harvest festivals, Dashavatara traditions, Tamil Nadu temples, Chennai malls and South Indian restaurant chains. Original language and year boundaries are explicit. Open-ended categories are **initial, source-backed snapshots**, not exhaustive inventories: valid missing names and aliases can be submitted to the review queue. The year-based movie lists are not a claim of complete film-release coverage. All new titles start with provisional editorial recognition tiers; no observed popularity is fabricated. Generic franchise abbreviations and known alternate names are curated separately. New content does not change previously published daily snapshots.
 
 ## Play the local build
 
@@ -51,7 +55,7 @@ so 75 points means 750 m and a perfect seven-prompt round is 7,000 m.
 Measured tiers use real frozen answer-frequency data. Before 100 accepted
 observations, the game uses explicitly labelled recognition estimates from
 `engine/rarity_estimates.json` (AI-assisted subjective game balancing, not
-surveyed popularity). All 465 current canonical answers have a provisional
+surveyed popularity). All 1,652 current canonical answers have a provisional
 Obvious, Familiar, Uncommon or Rare tier; Trench is reserved for measured rarity.
 Uncovered/new-version answers earn 10 starter points. Newly published daily
 challenges freeze the estimate receipts alongside their question/count snapshots.
@@ -207,7 +211,7 @@ The private store is `build/rarity.sqlite3` (override via global `--rarity-db PA
 
 ## Phase 2.2 — Daily rounds
 
-New default challenges rotate through seven distinct questions (two geography and five cinema, or fewer only if the catalog is smaller) and reset at midnight India Standard Time (UTC+05:30). Because the playtest catalog contains only 17 questions, prompts will repeat across dates; more source-backed categories are needed for variety. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. Frozen `daily-v3` challenges retain automatic consecutive 25-second windows. New challenges use `daily-v4`: each question opens on explicit continuation after the prior reward reveal.
+New default challenges rotate through seven distinct questions: two geography, two cinema, one music and two rotating food, culture, religion or lifestyle prompts. About one in three daily rounds has a specialist actor, director or composer prompt; no round has more than one by default. Practice uses the same category planner with a random seed, excluding today's daily prompts. Some rounds feature two food questions. The daily resets at midnight India Standard Time (UTC+05:30). A small custom catalog may produce a shorter round. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. Frozen `daily-v3` challenges retain automatic consecutive 25-second windows. New challenges use `daily-v4`: each question opens on explicit continuation after the prior reward reveal.
 
 Try a curated local round using an isolated demo database (do this before starting that day's demo challenge):
 

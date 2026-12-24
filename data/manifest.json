@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-19",
+  "snapshot_date": "2026-12-24",
   "sources": {
     "tn-government": {
       "url": "https://www.tn.gov.in/district_list.php",
@@ -201,6 +201,228 @@
       "publisher": "Wikipedia",
       "kind": "filmography",
       "note": "Filmographic facts; no source prose or media reproduced."
+    },
+    "india-states": {
+      "url": "https://www.eoiukraine.gov.in/polity.php",
+      "publisher": "Embassy of India, Kyiv",
+      "kind": "official_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "tn-hill-tourism": {
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/coimbatore/weekend-getaways-from-coimbatore",
+      "publisher": "Ministry of Tourism, Incredible India",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "tn-tourism-hills": {
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu",
+      "publisher": "Ministry of Tourism, Incredible India",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "kerala-hill-tourism": {
+      "url": "https://www.keralatourism.org/faq/top-10-hill-stations-in-kerala",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "coorg-tourism": {
+      "url": "https://www.incredibleindia.gov.in/en/karnataka/coorg",
+      "publisher": "Ministry of Tourism, Incredible India",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "hyderabad-hills": {
+      "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/visakhapatnam/hills-weekend-getaways-from-hyderabad-you-must-explore",
+      "publisher": "Ministry of Tourism, Incredible India",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "nandi-hills": {
+      "url": "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-garden-city",
+      "publisher": "Ministry of Tourism, Incredible India",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "ncert-rivers": {
+      "url": "https://www.ncert.nic.in/textbook/pdf/hees107.pdf",
+      "publisher": "NCERT",
+      "kind": "textbook",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "tamil-releases-2024": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Tamil_films_of_2024",
+      "publisher": "Wikipedia",
+      "kind": "release_year_list",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "telugu-releases-2024": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2024",
+      "publisher": "Wikipedia",
+      "kind": "release_year_list",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "malayalam-releases-2024": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2024",
+      "publisher": "Wikipedia",
+      "kind": "release_year_list",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "kannada-releases-2024": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2024",
+      "publisher": "Wikipedia",
+      "kind": "release_year_list",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "ncert-carnatic": {
+      "url": "https://ncert.nic.in/textbook/pdf/fekr108.pdf",
+      "publisher": "NCERT",
+      "kind": "textbook",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "national-male-playback": {
+      "url": "https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Male_Playback_Singer",
+      "publisher": "Wikipedia",
+      "kind": "award_history",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "national-female-playback": {
+      "url": "https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Female_Playback_Singer",
+      "publisher": "Wikipedia",
+      "kind": "award_history",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "kerala-sadya": {
+      "url": "https://www.keralatourism.org/kerala-food/sadya/",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "kerala-sadya-vegetarian": {
+      "url": "https://www.keralatourism.org/faq/options-for-vegetarians-those-interested-in-exploring-keralas-culinary",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "south-breakfast-study": {
+      "url": "https://ycmou.ac.in/wp-content/uploads/custom-assets/ebooks/HTS202_Food_and_Beverages_Services_II_241017.pdf",
+      "publisher": "YCMOU",
+      "kind": "textbook",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "ncert-food": {
+      "url": "https://n20.ncert.org.in/pdf/publication/otherpublications/Unity_cultural.pdf",
+      "publisher": "NCERT",
+      "kind": "textbook",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "india-classical-dance": {
+      "url": "https://www.mcrhrdi.gov.in/army/week2/24/Indian%20History%20and%20Culture.pdf",
+      "publisher": "MCR HRD Institute of Telangana",
+      "kind": "government_education",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "india-harvest-festivals": {
+      "url": "https://utsav.gov.in/event-category/harvest-festival",
+      "publisher": "Ministry of Tourism",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "dashavatara-museum": {
+      "url": "https://nationalmuseumindia.gov.in/uploads/collections/1611212140_Dashavatara%20or%20Avatars%20of%20Vishnu.pdf",
+      "publisher": "National Museum, India",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "dashavatara-traditions": {
+      "url": "https://www.sydneymurugan.org.au/wp-content/uploads/2023/11/Resources/Education/Public-Schools/hindu-scripture-book-1.pdf",
+      "publisher": "Sydney Murugan Temple education",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "chennai-mall-tourism": {
+      "url": "https://chennaitourism.travel/shopping-malls-in-chennai",
+      "publisher": "Chennai Tourism travel guide",
+      "kind": "reference_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "chennai-mall-directory": {
+      "url": "https://www.justdial.com/Chennai/Shopping-Centres/nct-10434613",
+      "publisher": "Justdial",
+      "kind": "business_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "chennai-nexus-vijaya": {
+      "url": "https://www.nexusselecttrust.com/nexus-vijaya",
+      "publisher": "Nexus Select Trust",
+      "kind": "operator_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "chennai-mallsmarket": {
+      "url": "https://chennai.mallsmarket.com/brands",
+      "publisher": "MallsMarket",
+      "kind": "business_directory",
+      "note": "Factual names only; source-backed snapshot, not an exhaustive claim for open-ended categories."
+    },
+    "murugan-six-abodes": {
+      "url": "https://www.tnurbantree.tn.gov.in/thiruthani/wp-content/uploads/sites/135/2023/12/CHARECTERISTICS-AND-TOURIST-ATTRACTION-IN-AND-AROUND-TIRUTTANI.pdf",
+      "publisher": "Tamil Nadu municipal administration",
+      "kind": "reference_directory",
+      "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "srirangam-tourism": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/tiruchirapalli/srirangam.html",
+      "publisher": "Incredible India",
+      "kind": "reference_directory",
+      "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "karnataka-neer-dosa": {
+      "url": "https://karnatakatourism.org/en/experiences/neer-dosa/",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference_directory",
+      "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "karnataka-akki-rotti": {
+      "url": "https://karnatakatourism.org/en/experiences/akki-rotti/",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference_directory",
+      "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "south-indian-restaurant-index": {
+      "url": "https://qsrwire.com/rankings/south-indian",
+      "publisher": "QSR Wire India",
+      "kind": "reference_directory",
+      "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "saravanaa-restaurant": {
+      "url": "https://saravanabhavan.com/",
+      "publisher": "Saravanaa Bhavan",
+      "kind": "reference_directory",
+      "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "sagar-ratna-restaurant": {
+      "url": "https://www.sagarratna.com/",
+      "publisher": "Sagar Ratna",
+      "kind": "reference_directory",
+      "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "mtr-restaurant": {
+      "url": "https://mavallitiffinrooms.com/locations",
+      "publisher": "Mavalli Tiffin Rooms",
+      "kind": "reference_directory",
+      "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "thalappakatti-restaurant": {
+      "url": "https://thalappakatti.com/about-us",
+      "publisher": "Dindigul Thalappakatti",
+      "kind": "reference_directory",
+      "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "kuppanna-restaurant": {
+      "url": "https://kuppanna.com/pages/franchise",
+      "publisher": "Junior Kuppanna",
+      "kind": "reference_directory",
+      "note": "Factual names only, for a reviewable answer snapshot."
     }
   },
   "questions": [
@@ -642,6 +864,287 @@
         ],
         "wikidata_person_id": "Q3523638"
       }
+    },
+    {
+      "id": "geo-indian-states",
+      "prompt": "Name a state in India.",
+      "category": "geography",
+      "scope": "India",
+      "expected_answers": 28,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "The 28 states; union territories do not count.",
+      "source_ids": [
+        "india-states"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "geo-south-hill-stations",
+      "prompt": "Name a hill station in South India.",
+      "category": "geography",
+      "scope": "Southern India",
+      "expected_answers": 22,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
+      "source_ids": [
+        "tn-hill-tourism",
+        "tn-tourism-hills",
+        "kerala-hill-tourism",
+        "coorg-tourism",
+        "hyderabad-hills",
+        "nandi-hills"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "geo-major-rivers",
+      "prompt": "Name a major river of peninsular India.",
+      "category": "geography",
+      "scope": "Peninsular India",
+      "expected_answers": 6,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Six major peninsular river systems in the NCERT map; tributaries do not count.",
+      "source_ids": [
+        "ncert-rivers"
+      ],
+      "suffixes": [
+        "river"
+      ]
+    },
+    {
+      "id": "cinema-tamil-2024",
+      "prompt": "Name a Tamil film released in 2024.",
+      "category": "cinema",
+      "scope": "Tamil, 2024",
+      "expected_answers": 218,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Original-language feature films first released in 2024; dubbed-only releases, short films and re-releases do not count. Release-list snapshot; report missing eligible titles.",
+      "source_ids": [
+        "tamil-releases-2024"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "cinema-telugu-2024",
+      "prompt": "Name a Telugu film released in 2024.",
+      "category": "cinema",
+      "scope": "Telugu, 2024",
+      "expected_answers": 253,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Original-language feature films first released in 2024; dubbed-only releases, short films and re-releases do not count. Release-list snapshot; report missing eligible titles.",
+      "source_ids": [
+        "telugu-releases-2024"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "cinema-malayalam-2024",
+      "prompt": "Name a Malayalam film released in 2024.",
+      "category": "cinema",
+      "scope": "Malayalam, 2024",
+      "expected_answers": 229,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Original-language feature films first released in 2024; dubbed-only releases, short films and re-releases do not count. Release-list snapshot; report missing eligible titles.",
+      "source_ids": [
+        "malayalam-releases-2024"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "cinema-kannada-2024",
+      "prompt": "Name a Kannada film released in 2024.",
+      "category": "cinema",
+      "scope": "Kannada, 2024",
+      "expected_answers": 208,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Original-language feature films first released in 2024; dubbed-only releases, short films and re-releases do not count. Release-list snapshot; report missing eligible titles.",
+      "source_ids": [
+        "kannada-releases-2024"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "music-carnatic-instruments",
+      "prompt": "Name an instrument used in Carnatic music.",
+      "category": "music",
+      "scope": "Carnatic music",
+      "expected_answers": 8,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
+      "source_ids": [
+        "ncert-carnatic"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "music-male-playback-award",
+      "prompt": "Name a male singer who has won a National Film Award for playback singing.",
+      "category": "music",
+      "scope": "Indian National Film Awards through film year 2024",
+      "expected_answers": 37,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Recipients for film years 1968–2024; other categories and nominations do not count.",
+      "source_ids": [
+        "national-male-playback"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "music-female-playback-award",
+      "prompt": "Name a female singer who has won a National Film Award for playback singing.",
+      "category": "music",
+      "scope": "Indian National Film Awards through film year 2024",
+      "expected_answers": 33,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Recipients for film years 1968–2024; other categories and nominations do not count.",
+      "source_ids": [
+        "national-female-playback"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "food-kerala-sadya",
+      "prompt": "Name something served as part of a Kerala sadya.",
+      "category": "food",
+      "scope": "Kerala",
+      "expected_answers": 22,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
+      "source_ids": [
+        "kerala-sadya",
+        "kerala-sadya-vegetarian"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "food-south-breakfast",
+      "prompt": "Name a traditional South Indian breakfast dish.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 20,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
+      "source_ids": [
+        "south-breakfast-study",
+        "ncert-food",
+        "karnataka-neer-dosa",
+        "karnataka-akki-rotti"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "culture-classical-dance",
+      "prompt": "Name an Indian classical dance form.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 8,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "The eight conventionally recognised classical forms; folk dances do not count.",
+      "source_ids": [
+        "india-classical-dance"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "culture-harvest-festivals",
+      "prompt": "Name a harvest festival celebrated in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 6,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
+      "source_ids": [
+        "india-harvest-festivals"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "religion-vishnu-avatars",
+      "prompt": "Name an avatar of Vishnu from the Dashavatara tradition.",
+      "category": "religion",
+      "scope": "Hindu traditions",
+      "expected_answers": 11,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Traditional Dashavatara lists vary: both Buddha and Balarama are accepted.",
+      "source_ids": [
+        "dashavatara-museum",
+        "dashavatara-traditions"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "lifestyle-chennai-malls",
+      "prompt": "Name a shopping mall in Chennai.",
+      "category": "lifestyle",
+      "scope": "Chennai metropolitan area",
+      "expected_answers": 23,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Recognised shopping malls and established shopping complexes in greater Chennai; known former names count. Directory snapshot, so report missing malls.",
+      "source_ids": [
+        "chennai-mall-tourism",
+        "chennai-mall-directory",
+        "chennai-nexus-vijaya",
+        "chennai-mallsmarket"
+      ],
+      "suffixes": []
+    },
+    {
+      "id": "religion-tamil-temples",
+      "prompt": "Name a Hindu temple in Tamil Nadu.",
+      "category": "religion",
+      "scope": "Tamil Nadu",
+      "expected_answers": 20,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Named Hindu temples in the initial tourism snapshot; report missing eligible temples.",
+      "source_ids": [
+        "tn-tourism-hills",
+        "murugan-six-abodes",
+        "srirangam-tourism"
+      ],
+      "suffixes": [
+        "temple",
+        "kovil",
+        "koil"
+      ]
+    },
+    {
+      "id": "lifestyle-south-indian-restaurants",
+      "prompt": "Name a restaurant chain known for South Indian food.",
+      "category": "lifestyle",
+      "scope": "India",
+      "expected_answers": 35,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Chains with multiple outlets serving South Indian cuisine; recognised brands and abbreviations count. The directory is not exhaustive; report missing chains.",
+      "source_ids": [
+        "saravanaa-restaurant",
+        "sagar-ratna-restaurant",
+        "mtr-restaurant",
+        "thalappakatti-restaurant",
+        "kuppanna-restaurant",
+        "south-indian-restaurant-index"
+      ],
+      "suffixes": [
+        "restaurant",
+        "restaurants"
+      ]
     }
   ]
 }
