@@ -255,6 +255,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
             result["question_count"]=len(daily.default_questions(catalog,result["date"]))
             result["duration_seconds"]=None
             result["timer_mode"]="question"
+            result["reveal_mode"]=True
             result["question_duration_seconds"]=daily.QUESTION_DURATION
         return decorate(result,instant)
 
@@ -266,6 +267,12 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     def start(player:Player,body:StartBody|None=None):
         participant,instant,_=player
         return decorate(daily.start(game_db,catalog,participant,locale=(body or StartBody()).locale,now=instant),instant)
+
+    @app.post(PREFIX+"/daily/next")
+    def next_prompt(body:PassBody,player:Player):
+        participant,instant,_=player
+        return decorate(daily.advance(game_db,body.challenge_id,participant,body.position,
+                                      locale=body.locale,now=instant),instant)
 
     @app.post(PREFIX+"/daily/answer")
     def answer(body:AnswerBody,player:Player):
@@ -301,7 +308,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     @app.post(PREFIX+"/practice/check")
     def practice_check(body:PracticeBody,player:Player):
         _,instant,_=player
-        return decorate({"match":practice.check(game_db,catalog,body.question_id,body.answer,now=instant)},instant)
+        return decorate(practice.check_scored(game_db,catalog,body.question_id,body.answer,now=instant),instant)
 
     @app.get(PREFIX+"/streak")
     def streak(player:Player):

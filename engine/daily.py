@@ -14,7 +14,9 @@ IST = timezone(timedelta(hours=5,minutes=30),"IST")
 TIMEZONE_NAME = "Asia/Kolkata"
 LEGACY_POLICY = "daily-v1"
 ROUND_POLICY = "daily-v2"
-DAILY_POLICY = "daily-v3"
+QUESTION_POLICY = "daily-v3"
+DAILY_POLICY = "daily-v4"
+STARTER_POINTS = 10
 ROUND_DURATION = 300
 QUESTION_DURATION = 25
 DEFAULT_QUESTIONS = 7
@@ -32,6 +34,14 @@ CREATE TABLE IF NOT EXISTS daily_rounds (
     started_at TEXT NOT NULL,
     completed_at TEXT,
     PRIMARY KEY(day,participant_key)
+);
+CREATE TABLE IF NOT EXISTS daily_windows (
+    day TEXT NOT NULL,
+    participant_key TEXT NOT NULL,
+    position INTEGER NOT NULL CHECK(position>=1),
+    opened_at TEXT NOT NULL,
+    PRIMARY KEY(day,participant_key,position),
+    FOREIGN KEY(day,participant_key) REFERENCES daily_rounds(day,participant_key)
 );
 CREATE TABLE IF NOT EXISTS daily_picks (
     day TEXT NOT NULL,
@@ -103,19 +113,21 @@ def _load_challenge(connection,day):
     if rarity._digest(row["payload"])!=row["digest"]:
         raise ValueError("Daily challenge integrity check failed")
     payload=json.loads(row["payload"])
-    if payload["day"]!=day.isoformat() or payload["policy"] not in {LEGACY_POLICY,ROUND_POLICY,DAILY_POLICY} or payload["timezone"]!=TIMEZONE_NAME:
+    if payload["day"]!=day.isoformat() or payload["policy"] not in {LEGACY_POLICY,ROUND_POLICY,QUESTION_POLICY,DAILY_POLICY} or payload["timezone"]!=TIMEZONE_NAME:
         raise ValueError("Unsupported daily challenge")
     legacy=payload["policy"]==LEGACY_POLICY
     if payload["policy"]==ROUND_POLICY and (type(payload.get("duration_seconds")) is not int or payload["duration_seconds"]!=ROUND_DURATION):
         raise ValueError("Unsupported daily round duration")
-    if payload["policy"]==DAILY_POLICY and (type(payload.get("question_duration_seconds")) is not int or payload["question_duration_seconds"]!=QUESTION_DURATION):
+    if payload["policy"] in {QUESTION_POLICY,DAILY_POLICY} and (type(payload.get("question_duration_seconds")) is not int or payload["question_duration_seconds"]!=QUESTION_DURATION):
         raise ValueError("Unsupported daily question duration")
     slots=payload["slots"]
     if not 1<=len(slots)<=(5 if legacy else MAX_QUESTIONS) or len({s["question_id"] for s in slots})!=len(slots):
         raise ValueError("Invalid daily challenge slots")
     return {**payload,"challenge_id":row["digest"],"published_at":row["published_at"]}
 
-def _publish(connection,catalog,day,question_ids,instant):
+def _publish(connection,catalog,day,question_ids,instant,policy=DAILY_POLICY):
+    if policy not in {QUESTION_POLICY,DAILY_POLICY}:
+        raise ValueError("Unsupported daily challenge")
     existing = _load_challenge(connection,day)
     if existing is not None:
         if question_ids is not None and list(question_ids)!=[s["question_id"] for s in existing["slots"]]:
@@ -131,7 +143,7 @@ def _publish(connection,catalog,day,question_ids,instant):
         slots.append({"question_id":qid,"question_version":snap["question_version"],
                       "snapshot_id":snap["snapshot_id"],"ranked":snap["ranked"],
                       "prompt":question["prompt"],"category":question["category"]})
-    payload={"day":day.isoformat(),"policy":DAILY_POLICY,"timezone":TIMEZONE_NAME,
+    payload={"day":day.isoformat(),"policy":policy,"timezone":TIMEZONE_NAME,
              "question_duration_seconds":QUESTION_DURATION,"slots":slots}
     encoded=rarity._json(payload)
     digest=rarity._digest(encoded)
@@ -142,12 +154,12 @@ def _publish(connection,catalog,day,question_ids,instant):
 def _public(challenge,day):
     return {"date":day.isoformat(),"challenge_id":challenge["challenge_id"],**_window(day),
             "question_count":len(challenge["slots"]),"ranked_questions":sum(s["ranked"] for s in challenge["slots"]),
-            "timer_mode":{LEGACY_POLICY:"untimed",ROUND_POLICY:"round",DAILY_POLICY:"question"}[challenge["policy"]],
+            "timer_mode":{LEGACY_POLICY:"untimed",ROUND_POLICY:"round",QUESTION_POLICY:"question",DAILY_POLICY:"question"}[challenge["policy"]],
             "duration_seconds":challenge.get("duration_seconds"),
             "question_duration_seconds":challenge.get("question_duration_seconds"),
-            "published_at":challenge["published_at"]}
+            "published_at":challenge["published_at"],"reveal_mode":challenge["policy"]==DAILY_POLICY}
 
-def publish(db,catalog,day=None,question_ids=None,*,now=None):
+def publish(db,catalog,day=None,question_ids=None,*,now=None,policy=DAILY_POLICY):
     """Operator: freeze today or a future date; never overwrite/backdate."""
     instant=_clock(now)
     day=instant.date() if day is None else _parse_day(day)
@@ -159,7 +171,7 @@ def publish(db,catalog,day=None,question_ids=None,*,now=None):
         raise ValueError("Choose question IDs as a list")
     with _connect(db) as connection:
         connection.execute("BEGIN IMMEDIATE")
-        challenge=_publish(connection,catalog,day,question_ids,instant)
+        challenge=_publish(connection,catalog,day,question_ids,instant,policy)
     return _public(challenge,day)
 
 def today(db,*,now=None):
@@ -199,7 +211,7 @@ def _localized_receipt(receipt,locale):
         receipt["rarity"]=rarity._with_label(receipt["rarity"],locale)
     return receipt
 
-def _deadline(challenge,day,round_row,picks):
+def _deadline(connection,challenge,day,round_row,picks):
     """The next window starts at the previous resolution, not at a client refresh."""
     policy=challenge["policy"]
     if policy==LEGACY_POLICY:
@@ -210,7 +222,13 @@ def _deadline(challenge,day,round_row,picks):
         return min(start+timedelta(seconds=challenge["duration_seconds"]),midnight)
     if len(picks)==len(challenge["slots"]):
         return None
-    if picks:
+    if policy==DAILY_POLICY:
+        window=connection.execute("SELECT opened_at FROM daily_windows WHERE day=? AND participant_key=? AND position=?",
+            (day.isoformat(),round_row["participant_key"],len(picks)+1)).fetchone()
+        if window is None:
+            return None
+        start=datetime.fromisoformat(window["opened_at"])
+    elif picks:
         start=datetime.fromisoformat(picks[-1]["resolved_at"])
     return min(start+timedelta(seconds=challenge["question_duration_seconds"]),midnight)
 
@@ -221,10 +239,30 @@ def _expire(connection,challenge,day,key,instant):
     if row is None or row["completed_at"] is not None:
         return
     picks=_picks(connection,day,key)
-    deadline=_deadline(challenge,day,row,picks)
+    deadline=_deadline(connection,challenge,day,row,picks)
+    if challenge["policy"]==DAILY_POLICY:
+        midnight=datetime.combine(day+timedelta(days=1),time.min,IST)
+        n=len(challenge["slots"])
+        if instant<midnight and (deadline is None or instant<deadline):
+            return
+        # A timeout resolves only the currently opened prompt. At midnight
+        # all unreached prompts expire, including a player waiting at a reveal.
+        end=n if instant>=midnight else len(picks)+1
+        last_at=midnight
+        for pos in range(len(picks)+1,end+1):
+            slot=challenge["slots"][pos-1]
+            last_at=deadline if pos==len(picks)+1 and deadline is not None else midnight
+            receipt={"status":"timed_out","question_id":slot["question_id"],
+                     "question_version":slot["question_version"],"points":0 if slot["ranked"] else None}
+            connection.execute("INSERT INTO daily_picks(day,participant_key,position,outcome,receipt,resolved_at) VALUES(?,?,?,?,?,?)",
+                (day.isoformat(),key,pos,"passed",rarity._json(receipt),_stamp(last_at)))
+        if end==n:
+            connection.execute("UPDATE daily_rounds SET completed_at=? WHERE day=? AND participant_key=?",
+                (_stamp(last_at),day.isoformat(),key))
+        return
     if deadline is None or instant<deadline:
         return
-    if challenge["policy"]==DAILY_POLICY:
+    if challenge["policy"]==QUESTION_POLICY:
         midnight=datetime.combine(day+timedelta(days=1),time.min,IST)
         n=len(challenge["slots"])
         for pos in range(len(picks)+1,n+1):
@@ -257,7 +295,7 @@ def _card(connection,challenge,day,key,locale,instant):
         outcome="timed_out" if pick["outcome"]=="passed" and receipt.get("status")=="timed_out" else pick["outcome"]
         progress.append({"position":pick["position"],"outcome":outcome,**receipt})
     n=len(challenge["slots"])
-    deadline=_deadline(challenge,day,round_row,picks)
+    deadline=_deadline(connection,challenge,day,round_row,picks)
     complete=round_row["completed_at"] is not None
     timed_out=complete and len(picks)<n and deadline is not None and datetime.fromisoformat(round_row["completed_at"])==deadline
     if (len(picks)==n and not complete) or (complete and len(picks)<n and not timed_out):
@@ -284,21 +322,32 @@ def _card(connection,challenge,day,key,locale,instant):
     card={**_public(challenge,day),"status":"completed" if complete else "in_progress",
           "resolved":len(picks),"accepted":accepted,"passed":sum(p["outcome"]=="passed" for p in progress),"timed_out":sum(p["outcome"]=="timed_out" for p in progress),
           "deadline_at":_stamp(deadline) if deadline is not None else None,
-          "remaining_seconds":(0 if complete else max(0,math.ceil((deadline-instant).total_seconds()))) if deadline is not None else (0 if complete and challenge["policy"]==DAILY_POLICY else None),
+          "remaining_seconds":(0 if complete else max(0,math.ceil((deadline-instant).total_seconds()))) if deadline is not None else (0 if complete and challenge["policy"] in {QUESTION_POLICY,DAILY_POLICY} else None),
           "unranked_accepted":sum(p["outcome"]=="accepted" and p["rarity"]["points"] is None for p in progress),
           "total_points":points if ranked else None,"started_at":round_row["started_at"],
           "completed_at":round_row["completed_at"],"results":progress}
+    if challenge["policy"]==DAILY_POLICY:
+        for item in progress:
+            item.update(game_reward(item["outcome"],item.get("rarity")))
+        card["game_score"]=sum(p["game_points"] for p in progress)
+        card["starter_answers"]=sum(p["points_basis"]=="starter" for p in progress)
+        card["phase"]="complete" if complete else "reveal" if deadline is None else "question"
+        if not complete and deadline is None:
+            card["next_position"]=len(picks)+1
     if not complete:
-        card["current_question"]=_active_question(connection,challenge,len(picks)+1)
+        if challenge["policy"]!=DAILY_POLICY or deadline is not None:
+            card["current_question"]=_active_question(connection,challenge,len(picks)+1)
     else:
         glyphs="".join(GLYPHS[p["rarity"]["tier_id"]] if p["outcome"]=="accepted" else GLYPHS[p["outcome"]] for p in progress)
         card["completion_reason"]="timeout" if timed_out or progress[-1]["outcome"]=="timed_out" else "all_resolved"
         point_line=f"{points} points · {ranked}/{n} ranked" if ranked else "Unranked · collecting answers"
+        if challenge["policy"]==DAILY_POLICY:
+            point_line=f'{card["game_score"]} game points · {card["starter_answers"]} starter answers · {ranked}/{n} ranked'
         card["qualifies_for_streak"]=accepted>0
         card["share_text"]=f"Drifted · {day.isoformat()}\n{glyphs}\n{accepted}/{n} correct · {point_line}"
     return card
 
-def start(db,catalog,participant,*,locale="mixed",now=None):
+def start(db,catalog,participant,*,locale="mixed",now=None,policy=DAILY_POLICY):
     """Start or resume today's challenge, publishing its default only once."""
     key=rarity._participant(participant)
     rarity._locale(locale)
@@ -306,10 +355,50 @@ def start(db,catalog,participant,*,locale="mixed",now=None):
     day=instant.date()
     with _connect(db) as connection:
         connection.execute("BEGIN IMMEDIATE")
-        challenge=_publish(connection,catalog,day,None,instant)
+        challenge=_publish(connection,catalog,day,None,instant,policy)
         connection.execute("INSERT OR IGNORE INTO daily_rounds(day,participant_key,started_at) VALUES(?,?,?)",
                            (day.isoformat(),key,_stamp(instant)))
+        if challenge["policy"]==DAILY_POLICY:
+            row=_round(connection,day,key)
+            connection.execute("INSERT OR IGNORE INTO daily_windows(day,participant_key,position,opened_at) VALUES(?,?,1,?)",
+                (day.isoformat(),key,row["started_at"]))
         _expire(connection,challenge,day,key,instant)
+        return _card(connection,challenge,day,key,locale,instant)
+
+def game_reward(outcome, measured):
+    """Game points are separate from frequency data. Starter points never become rarity."""
+    if outcome!="accepted":
+        return {"game_points":0,"points_basis":"none"}
+    if measured is not None and measured.get("points") is not None:
+        return {"game_points":measured["points"]//10,"points_basis":"rarity"}
+    return {"game_points":STARTER_POINTS,"points_basis":"starter"}
+
+def advance(db,challenge_id,participant,position,*,locale="mixed",now=None):
+    """Open exactly the next question; retries never restart an open timer."""
+    key=rarity._participant(participant)
+    rarity._locale(locale)
+    if type(position) is not int or not 1<=position<=MAX_QUESTIONS:
+        raise ValueError("Invalid question position")
+    instant=_clock(now)
+    day=instant.date()
+    with _connect(db) as connection:
+        connection.execute("BEGIN IMMEDIATE")
+        challenge=_load_challenge(connection,day)
+        if challenge is None or _round(connection,day,key) is None:
+            raise ValueError("Start today's round first")
+        if challenge["challenge_id"]!=challenge_id:
+            raise ValueError("Challenge is not today's active challenge")
+        if challenge["policy"]!=DAILY_POLICY:
+            raise ValueError("Resolve the current question first")
+        _expire(connection,challenge,day,key,instant)
+        picks=_picks(connection,day,key)
+        if position>len(challenge["slots"]):
+            raise ValueError("Question position is outside this challenge")
+        if position>len(picks)+1:
+            raise ValueError("Resolve the current question first")
+        if position==len(picks)+1 and not _round(connection,day,key)["completed_at"]:
+            connection.execute("INSERT OR IGNORE INTO daily_windows(day,participant_key,position,opened_at) VALUES(?,?,?,?)",
+                (day.isoformat(),key,position,_stamp(instant)))
         return _card(connection,challenge,day,key,locale,instant)
 
 def scorecard(db,participant,day=None,*,locale="mixed",now=None):
@@ -365,6 +454,8 @@ def _resolve(db,challenge_id,participant,position,raw,skip,locale,now):
                     "scorecard":_card(connection,challenge,day,key,locale,instant)}
         if position!=len(picks)+1:
             raise ValueError("Resolve the current question first")
+        if challenge["policy"]==DAILY_POLICY and _deadline(connection,challenge,day,_round(connection,day,key),picks) is None:
+            raise ValueError("Resolve the current question first")
         slot,payload,q=_slot(connection,challenge,position)
         if skip:
             outcome="passed"
@@ -405,9 +496,11 @@ def report(db,reviews_db,challenge_id,participant,position,raw,*,source="",note=
             raise ValueError("Start today's round first")
         if challenge["challenge_id"]!=challenge_id:
             raise ValueError("Challenge is not today's active challenge")
-        if challenge["policy"]==DAILY_POLICY:
+        if challenge["policy"] in {QUESTION_POLICY,DAILY_POLICY}:
             _expire(connection,challenge,day,key,instant)
         if position!=len(_picks(connection,day,key))+1 or position>len(challenge["slots"]):
+            raise ValueError("Reports must target the unresolved current question")
+        if challenge["policy"]==DAILY_POLICY and _deadline(connection,challenge,day,_round(connection,day,key),_picks(connection,day,key)) is None:
             raise ValueError("Reports must target the unresolved current question")
         _,payload,q=_slot(connection,challenge,position)
     return reviews.submit(reviews_db,payload["catalog"],q["id"],raw,source=source,note=note)

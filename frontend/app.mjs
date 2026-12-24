@@ -1,18 +1,18 @@
-import {fmt,zoneOf,MAX_DEPTH,fathoms,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,displayDepth} from "./result.mjs";
+import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress} from "./result.mjs";
 import {createOcean} from "./ocean.mjs";
 
 const $=id=>document.getElementById(id);
 const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
-const S={token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null};
+const S={token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null};
 function paintDepth(text,zone,depth){
-  $("depth").textContent=text+" fm";$("zone").textContent=zone;
+  $("depth").textContent=text+" m";$("zone").textContent=zone;
 }
 const ocean=createOcean(paintDepth);
 const diveNumber=date=>Math.round((Date.parse(date+"T00:00:00Z")-Date.UTC(2026,11,1))/864e5)+1;
 function updateDepth(card){
-  const v=displayDepth(card);
-  $("depth-label").textContent=v.scenic?"Exploration · not scored":"Depth";
-  $("score").textContent=v.scenic?"—":String(summary(card).points);
+  const v=summary(card);
+  $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="practice"?"Practice score":"Score";
+  $("score").textContent=String(v.points??0);
   ocean.setDepth(v.depth);
 }
 function storeToken(token){S.token=token;storage.set("drifted-guest",token);storage.set("niche-guest",null)}
@@ -25,19 +25,19 @@ async function api(path,{method="GET",body,auth=true}={}){
   return data;
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
-function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=screen==="intro";for(const id of ["intro","play","end"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
+function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=screen==="intro";for(const id of ["intro","play","reveal","end"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){$("hint").textContent=text;$("hint").classList.toggle("err",err)}
 function clearAnswer(clear=true){S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();hint();if(clear)$("ans").value=""}
 function remaining(){
-  if(S.mode==="practice"&&S.practice)return Math.max(0,S.practice.deadline-performance.now());
+  if(S.mode==="practice"&&S.practice)return S.practice.deadline===null?null:Math.max(0,S.practice.deadline-performance.now());
   if(!S.clock)return null;return remainingMilliseconds(S.clock.deadline,S.clock.server,S.clock.received,performance.now());
 }
 function controls(){
   const active=S.screen==="play"&&!S.busy&&remaining()!==0;
   for(const id of ["ans","sub","skip","report"])$(id).disabled=!active;
   $("go").disabled=S.busy||!S.daily;$("practice").disabled=S.busy||!S.daily;
-  $("again").disabled=S.busy;$("home").disabled=S.screen==="play"||S.busy;$("back").disabled=S.busy;
+  $("again").disabled=S.busy;$("home").disabled=["play","reveal"].includes(S.screen)||S.busy;$("back").disabled=S.busy;$("next").disabled=S.busy||!S.pending?.ready;
 }
 async function run(task,retry=null){
   if(S.busy)return;
@@ -55,7 +55,7 @@ function updateDay(daily){
   S.dayClock={deadline:daily.ends_at,server:daily.server_time,received:performance.now()};
 }
 function renderIntro(){
-  S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;show("intro");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
+  S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
   const done=S.card?.status==="completed"&&S.card.date===S.daily?.date;
   $("go").textContent=done?"See today's descent":"Cast off";
   controls();
@@ -81,28 +81,52 @@ function reactToReceipt(r,view){
   if(r.outcome==="accepted")ocean.react(view.rgb,view.ranked);
   return true;
 }
-function renderReceipt(r,n){
-  const el=$("reveal");el.hidden=!r;if(!r)return;
-  const view=receiptView(r),fresh=reactToReceipt(r,view);
-  el.style.setProperty("--answer-ink",view.color);
+function finishReveal(){
+  if(S.screen!=="reveal"||!S.pending||S.pending.ready||!ocean.isSettled())return;
+  S.pending.ready=true;$("dive-progress").hidden=true;$("reveal").hidden=false;$("next").hidden=false;
+  $("reveal").classList.toggle("fresh",false);void $("reveal").offsetWidth;$("reveal").classList.toggle("fresh",true);
+  controls();$("next").focus({preventScroll:true});
+}
+function showReveal(card,{practice=false}={}){
+  const r=card.results.at(-1);
+  if(!r){renderEnd(card,{practice});return}
+  const view=receiptView(r),key=receiptKey(r);
+  if(S.screen==="reveal"&&S.pending?.key===key){S.pending.card=card;finishReveal();return}
+  S.pending={card,practice,key,ready:false};
+  show("reveal");clearAnswer();$("dive-progress").hidden=false;
+  $("dive-progress").textContent=view.points>0?"Descending…":"Holding depth…";
+  $("reveal").hidden=true;$("next").hidden=true;
+  const el=$("reveal");el.style.setProperty("--answer-ink",view.color);
   $("stamp").textContent=view.name;$("stamp").style.color=view.color;
   $("rans").textContent=view.answer;
-  $("rpts").textContent=view.ranked?"+"+view.points+" points · +"+fmt(fathoms(view.points,n))+" fathoms":r.outcome==="accepted"?"Correct · no rarity points":"+0 points · you hold your depth";
+  $("rpts").textContent="+"+view.points+" points · +"+fmt(metres(view.points))+" m";
   $("rdeep").textContent=view.frequency;
-  if(fresh){el.classList.toggle("fresh",false);void el.offsetWidth;el.classList.toggle("fresh",true)}
+  $("next").textContent=card.status==="completed"?"View results":"Next prompt";
+  updateDepth(card);reactToReceipt(r,view);finishReveal();controls();
+}
+async function nextPrompt(){
+  const pending=S.pending;if(S.busy||S.screen!=="reveal"||!pending?.ready)return;
+  if(pending.card.status==="completed"){S.pending=null;renderEnd(pending.card,{practice:pending.practice});return}
+  if(pending.practice){S.pending=null;practiceQuestion();return}
+  await run(async()=>{
+    const next=await api("/daily/next",{method:"POST",body:{challenge_id:pending.card.challenge_id,position:pending.card.next_position,locale:"en"}});
+    S.pending=null;applyCard(next,next.server_time,{clear:true});
+  },()=>nextPrompt());
 }
 function question(q,n,ranked,receipt){
-  show("play");$("pcount").textContent="Prompt "+q.position+" of "+n;
-  $("pprac").hidden=ranked;$("pprac").textContent=S.mode==="practice"?"Practice · not counted":"Unranked";
+  S.pending=null;show("play");$("pcount").textContent="Prompt "+q.position+" of "+n;
+  $("pprac").hidden=S.mode!=="practice";$("pprac").textContent="Practice";
   const qel=$("q"),key=[S.mode,S.card?.challenge_id,q.position,q.question_id].join(":");
-  qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";
+  qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";$("scope-details").hidden=!q.accepted_scope;$("scope-details").open=false;
   if(key!==S.lastPromptKey){S.lastPromptKey=key;qel.classList.toggle("fresh",false);void qel.offsetWidth;qel.classList.toggle("fresh",true)}
   const results=S.mode==="practice"?S.practice.results:S.card.results;
   const trackKey=key+":"+results.map(r=>r.outcome+":"+r.rarity?.tier_id).join(",");
   if(trackKey!==S.trackKey){S.trackKey=trackKey;renderTrack($("prompt-track"),n,results,q.position)}
-  renderReceipt(receipt,n);updateClock();controls();
+  const feedback=$("legacy-feedback");feedback.hidden=!receipt||S.mode==="practice"||S.card?.reveal_mode;
+  if(!feedback.hidden){const v=receiptView(receipt);feedback.textContent=v.name+(v.answer?" · "+v.answer:"")+" · +"+v.points+" points"}
+  updateClock();controls();
 }
-function applyCard(card,serverTime,{clear=false}={}){
+function applyCard(card,serverTime,{clear=false,revealFinal=false}={}){
   const previous=S.card;
   S.mode="daily";S.card=card;S.practice=null;
   S.clock=card.deadline_at?{deadline:card.deadline_at,server:serverTime,received:performance.now()}:null;
@@ -110,8 +134,12 @@ function applyCard(card,serverTime,{clear=false}={}){
   const changed=previous?.current_question?.position!==card.current_question?.position||previous?.challenge_id!==card.challenge_id;
   if(clear||changed)clearAnswer();
   if(card.status==="in_progress"){
+    if(card.reveal_mode&&card.phase==="reveal"){showReveal(card);return}
     updateDepth(card);question(card.current_question,card.question_count,card.current_question.ranked,card.results.at(-1));
-  }else if(card.status==="completed")renderEnd(card);
+  }else if(card.status==="completed"){
+    if(card.reveal_mode&&(revealFinal||S.screen==="reveal"&&S.pending?.key===receiptKey(card.results.at(-1))))showReveal(card);
+    else renderEnd(card);
+  }
   else renderIntro();
 }
 async function refresh(){
@@ -121,7 +149,7 @@ async function refresh(){
     const old=S.card?.status==="in_progress"&&S.card.date!==daily.date?S.card.date:null;
     const card=await api("/daily/scorecard?locale=en"+(old?"&date="+encodeURIComponent(old):""));
     if(card.status==="in_progress")applyCard(card,card.server_time,{clear:false});
-    else if(S.screen==="play"&&card.status==="completed")applyCard(card,card.server_time,{clear:true});
+    else if(["play","reveal"].includes(S.screen)&&card.status==="completed")applyCard(card,card.server_time,{clear:true,revealFinal:true});
     else {S.card=card;renderIntro()}
   },()=>refresh());
 }
@@ -152,8 +180,8 @@ async function submit(skip=false){
   if(!skip)body.answer=raw;
   await run(async()=>{
     const data=await api("/daily/"+(skip?"pass":"answer"),{method:"POST",body});
-    applyCard(data.scorecard,data.server_time,{clear:data.submission_status!=="unresolved"});
-    if(data.submission_status==="unresolved"&&data.scorecard.status==="in_progress"&&data.scorecard.current_question.position===body.position)unresolved(data.match,raw,body);
+    applyCard(data.scorecard,data.server_time,{clear:data.submission_status!=="unresolved",revealFinal:data.submission_status!=="unresolved"});
+    if(data.submission_status==="unresolved"&&data.scorecard.status==="in_progress"&&data.scorecard.current_question?.position===body.position)unresolved(data.match,raw,body);
   },()=>refresh());
 }
 async function report(){
@@ -174,6 +202,7 @@ function updateClock(){
       else if(!S.expiry){S.expiry=true;void refresh()}
     }
   }
+  if(S.screen==="reveal")finishReveal();
   if(S.dayClock){
     const ms=remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now());
     if(ms!==null){const sec=Math.ceil(ms/1000),h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;$("nextt").textContent="Next dive opens in "+[h,m,s].map(v=>String(v).padStart(2,"0")).join(":")+" (midnight IST)"}
@@ -183,56 +212,58 @@ async function startPractice(){
   await run(async()=>{
     await guest();const data=await api("/practice/prompts");
     if(!data.questions.length){notice("No spare practice prompts are available today.");return}
-    S.mode="practice";S.practice={questions:data.questions,results:[],deadline:performance.now()+25000};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.reset();practiceQuestion();
+    S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.reset();practiceQuestion();
   },()=>startPractice());
 }
 function practiceQuestion(){
-  const p=S.practice,q=p.questions[p.results.length];clearAnswer();updateDepth(practiceCard());
+  const p=S.practice,q=p.questions[p.results.length];clearAnswer();
   if(!q){renderEnd(practiceCard(),{practice:true});return}
-  question({...q,position:p.results.length+1},p.questions.length,false,p.results.at(-1));
+  p.deadline=performance.now()+25000;updateDepth(practiceCard());
+  question({...q,position:p.results.length+1},p.questions.length,false,null);
+  $("ans").focus({preventScroll:true});
 }
 function practiceCard(){
-  const p=S.practice;return {date:S.daily?.date,question_count:p.questions.length,ranked_questions:0,total_points:null,accepted:p.results.filter(r=>r.outcome==="accepted").length,results:p.results,status:"completed"};
+  const p=S.practice,ranked=p.results.filter(r=>r.points_basis==="rarity");
+  return {date:S.daily?.date,question_count:p.questions.length,ranked_questions:ranked.length,
+    total_points:ranked.length?ranked.reduce((n,r)=>n+r.rarity.points,0):null,
+    game_score:p.results.reduce((n,r)=>n+r.game_points,0),starter_answers:p.results.filter(r=>r.points_basis==="starter").length,
+    accepted:p.results.filter(r=>r.outcome==="accepted").length,results:p.results,status:p.results.length===p.questions.length?"completed":"in_progress"};
 }
-function recordPractice(outcome,answer=null,at=performance.now()){
+function recordPractice(outcome,data=null){
   const p=S.practice,q=p.questions[p.results.length];if(!q)return;
-  p.results.push({position:p.results.length+1,prompt:q.prompt,category:q.category,outcome,answer,rarity:outcome==="accepted"?{tier_id:"unranked",points:null}:undefined});
-  p.deadline=at+25000;
+  const reward=outcome==="accepted"?{answer:data.match.answer,rarity:data.rarity,game_points:data.game_points,points_basis:data.points_basis}:{game_points:0,points_basis:"none"};
+  const r={position:p.results.length+1,prompt:q.prompt,category:q.category,outcome,...reward};receiptView(r);
+  p.results.push(r);p.deadline=null;showReveal(practiceCard(),{practice:true});
 }
-function expirePractice(){
-  const p=S.practice;if(!p)return;
-  const now=performance.now();
-  while(p.results.length<p.questions.length&&now>=p.deadline)recordPractice("timed_out",null,p.deadline);
-  practiceQuestion();
-}
+function expirePractice(){if(S.practice?.deadline!==null)recordPractice("timed_out")}
 async function practiceSubmit(skip,raw){
   const p=S.practice,q=p.questions[p.results.length],position=p.results.length;
-  if(skip){recordPractice("passed");practiceQuestion();$("ans").focus();return}
+  if(skip){recordPractice("passed");return}
   await run(async()=>{
     const data=await api("/practice/check",{method:"POST",body:{question_id:q.question_id,answer:raw}});
     if(p!==S.practice||position!==p.results.length)return;
     if(performance.now()>=p.deadline){expirePractice();return}
-    if(data.match.status==="accepted"){recordPractice("accepted",data.match.answer);practiceQuestion()}
+    if(data.match.status==="accepted"){recordPractice("accepted",data)}
     else unresolved(data.match,raw,{});
   },()=>{if(remaining()===0)expirePractice();else void practiceSubmit(false,raw)});
 }
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
 function renderEnd(card,{practice=false}={}){
-  const s=summary(card);show("end");updateDepth(card);
+  const s=summary(card);S.pending=null;show("end");updateDepth(card);
   const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
   renderTrack($("result-track"),s.count,card.results);
   $("e-kick").textContent=practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
   $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
-  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct. "+(practice?"Exploration depth is visual only. Practice does not award rarity points.":"Exploration depth is visual only. Rarity is waiting for more player responses."):fmt(s.depth)+" fathoms from "+s.points+" of "+s.maximum+" points, "+Math.round(s.depth/MAX_DEPTH*100)+"% of the way to the Challenger Deep. "+s.accepted+"/"+s.count+" correct."+(s.ranked<s.count?" "+s.ranked+"/"+s.count+" prompts ranked.":"");
+  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct · historical unranked round.":fmt(s.depth)+" m · "+s.points+" of "+s.maximum+" points · "+s.accepted+"/"+s.count+" correct."+(s.starter?" "+s.starter+" starter answers (rarity unmeasured).":"");
   $("prof").parentElement.hidden=s.unranked;$("prof").innerHTML=s.unranked?"":profileMarkup(card);
   const rows=$("rows");rows.replaceChildren();
   for(const r of card.results){
     const v=receiptView(r),row=node("div","row"),details=node("div","t"),chip=node("span","chip",v.name);
     chip.style.color=v.color;details.append(node("small","",r.prompt||"Prompt "+r.position),node("span","",r.outcome==="accepted"?v.answer:"No answer logged"));
-    if(v.frequency)details.append(node("small","",v.frequency));row.append(node("span","n",String(r.position).padStart(2,"0")),details,chip,node("span","p",v.ranked?"+"+v.points:r.outcome==="accepted"?"—":"+0"));rows.append(row);
+    if(v.frequency)details.append(node("small","",v.frequency));row.append(node("span","n",String(r.position).padStart(2,"0")),details,chip,node("span","p","+"+v.points));rows.append(row);
   }
   $("sharetxt").textContent=shareText(card,{practice});$("copymsg").textContent="";$("nextt").hidden=practice;
-  $("result-fine").textContent=practice?"Practice answers do not affect daily scores, rarity counts, or streaks.":"Tiers are based on previous verified player answers. Unranked prompts never receive invented points.";
+  $("result-fine").textContent=practice?"Practice answers do not affect daily scores, rarity counts, or streaks.":"Measured tiers use verified player responses. Starter points reward correctness, not rarity.";
   $("e-head").focus({preventScroll:true});controls();
 }
 async function copy(){
@@ -240,11 +271,11 @@ async function copy(){
   try{await navigator.clipboard.writeText(text);$("copymsg").textContent="Copied."}
   catch{const range=document.createRange();range.selectNodeContents($("sharetxt"));const sel=getSelection();sel.removeAllRanges();sel.addRange(range);$("copymsg").textContent="Selected. Copy it with your keyboard."}
 }
-function surface(){if(S.busy||S.screen==="play")return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
+function surface(){if(S.busy||["play","reveal"].includes(S.screen))return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
 $("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",startPractice);
 $("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
 $("f").addEventListener("submit",e=>{e.preventDefault();void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
-$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);
+$("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);
 setInterval(updateClock,100);
-document.addEventListener("visibilitychange",()=>{if(!document.hidden&&S.screen==="play"&&S.mode==="daily"&&!S.busy)void refresh();else if(!document.hidden)updateClock()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&["play","reveal"].includes(S.screen)&&S.mode==="daily"&&!S.busy)void refresh();else if(!document.hidden)updateClock()});
 void refresh();

@@ -41,20 +41,32 @@ Trench (10, 25, 50, 75, 100 points). The API still uses the stable tier IDs and
 verified frequency-derived scoring. No account is required; the guest token
 persists on this device.
 
-Seven prompts are standard for new daily challenges. Each has an independent,
-server-enforced 25-second timer. Correct answers, skips and automatic timeouts
-advance immediately. The previous answer's coloured stamp appears below the
-new prompt, so the reveal never consumes a separate timer window. The ocean
-descends visibly through a world-coordinate swimming-fish scene, with an original amber ray, a compact question panel and colour-coded prompt track. The completion screen shows the
-actual descent profile, resolved prompt/answer log and spoiler-free share text.
+Seven prompts are standard for new daily challenges. Each has a server-enforced
+25-second answer window. Submit an answer or skip; the prompt and input disappear,
+the original amber ray descends through the ocean, then the reward appears.
+**Next prompt** opens the next 25-second window. A refresh cannot reset an open
+window or skip the reveal. Depth is always **10 metres per displayed game point**,
+so 75 points means 750 m and a perfect seven-prompt round is 7,000 m.
 
-A maximum 700 points reaches 6,000 fathoms. Custom or historically frozen
-challenges keep their original question count; the scale adapts to that count.
-Unranked prompts have no invented rarity score. When no prompts are ranked,
-the result shows correctness rather than a rarity score. Fully unranked and practice rounds also show explicitly labelled, visual-only exploration depth based on correct answers; it never affects scores, observations, or sharing. Practice dive
-uses seven randomly selected, non-daily prompts where available, server
-validation, a local 25-second timer, and **no** daily scores, votes or streaks.
-The midnight countdown uses the server-defined India Standard Time boundary.
+Measured tiers use real frozen answer-frequency data. Before there are enough
+observations, a correct new-round answer earns 10 **starter** game points, not
+a fabricated rarity classification. The archived frequency-only `total_points`
+remains unchanged; `game_score` and per-answer `game_points` track gameplay
+rewards separately. Practice uses read-only live frequency data (or starter
+points), a local 25-second timer, and never changes daily scores, votes or streaks.
+Older frozen rounds keep their original timer and rarity-only rewards.
+
+To try the new daily format today if your existing daily was already published,
+use a separate local database without touching the live data (PowerShell):
+
+```powershell
+$env:TEAKADAI_RARITY_DB = "build/dev-reveal.sqlite3"
+python -m uvicorn engine.api:create_app --factory --host 127.0.0.1 --port 8000 --no-proxy-headers
+```
+
+Use a fresh filename if that demo store already contains today's challenge.
+Unset the variable with `Remove-Item Env:TEAKADAI_RARITY_DB` after testing.
+Practice works immediately with your normal database. The midnight boundary is IST.
 
 The root `index.html` is the canonical interface. Run the Python API rather than
 opening the root HTML directly: a static-only host cannot validate or score the
@@ -189,7 +201,7 @@ The private store is `build/rarity.sqlite3` (override via global `--rarity-db PA
 
 ## Phase 2.2 — Daily rounds
 
-New default challenges rotate through seven distinct questions (two geography and five cinema, or fewer only if the catalog is smaller) and reset at midnight India Standard Time (UTC+05:30). Because the playtest catalog contains only 17 questions, prompts will repeat across dates; more source-backed categories are needed for variety. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. New challenges use `daily-v3`: an independent 25-second window for each question.
+New default challenges rotate through seven distinct questions (two geography and five cinema, or fewer only if the catalog is smaller) and reset at midnight India Standard Time (UTC+05:30). Because the playtest catalog contains only 17 questions, prompts will repeat across dates; more source-backed categories are needed for variety. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. Frozen `daily-v3` challenges retain automatic consecutive 25-second windows. New challenges use `daily-v4`: each question opens on explicit continuation after the prior reward reveal.
 
 Try a curated local round using an isolated demo database (do this before starting that day's demo challenge):
 
@@ -197,7 +209,9 @@ Try a curated local round using an isolated demo database (do this before starti
 python -m engine --rarity-db build/demo.sqlite3 daily-publish --questions district-tn cinema-mani-ratnam cinema-ss-rajamouli
 python -m engine --rarity-db build/demo.sqlite3 daily-start player001
 python -m engine --rarity-db build/demo.sqlite3 daily-answer CHALLENGE_ID player001 1 Coimbatore
+python -m engine --rarity-db build/demo.sqlite3 daily-next CHALLENGE_ID player001 2
 python -m engine --rarity-db build/demo.sqlite3 daily-answer CHALLENGE_ID player001 2 Thalapathi
+python -m engine --rarity-db build/demo.sqlite3 daily-next CHALLENGE_ID player001 3
 python -m engine --rarity-db build/demo.sqlite3 daily-pass CHALLENGE_ID player001 3
 python -m engine --rarity-db build/demo.sqlite3 daily-scorecard player001
 python -m engine --rarity-db build/demo.sqlite3 daily-streak player001
@@ -205,9 +219,7 @@ python -m engine --rarity-db build/demo.sqlite3 daily-streak player001
 
 Replace `CHALLENGE_ID` with the returned ID, and use an opaque stable participant identifier rather than personal info. For a normal automatic challenge, omit the publish command and read the current prompt from `daily-start`. Use `daily-today` to inspect publication status, `daily-scorecard PLAYER --date YYYY-MM-DD` to view a historical round, and `--locale ml` (or any supported locale) to change reaction labels.
 
-Only the current prompt and the player's own resolved results are returned. A wrong, ambiguous or typo-confirmation response does not consume a question: the player can enter an answer again or explicitly pass. A valid accepted or passed pick is final. Identical retries are idempotent; a challenge ID prevents a stale submission crossing into a new day. Each new question gets **25 seconds**, starting at the round start or the preceding question’s resolution. Correct answers and skips immediately open the next window. Unresolved attempts and reports never pause or reset the current timer. At the deadline, the engine records a timeout and opens the next question; closing the page does not stop elapsed windows. Midnight IST caps every deadline. Round responses include `timer_mode`, `question_duration_seconds`, the current `deadline_at` (UTC ISO timestamp) and `remaining_seconds` (rounded up for display). Late submissions cannot change a timed-out question or consume the next question; identical retries of accepted or skipped picks remain idempotent. Timeouts never contribute calibration observations. Daily picks are independent of standalone snapshot plays, but at most one calibration observation per participant and exact question fingerprint still counts.
-
-On question expiry, the engine records a distinct timed-out slot (⌛), advances to the next window, and completes the round only when all slots are resolved. Missed windows cannot create rarity votes. Historical round-timed challenges still finalize at their shared deadline. A completed scorecard includes correctness, passes, timed-out slots, completion reason, ranked question coverage, points from ranked answers only, and a spoiler-free emoji share string. If every question is unranked, total points are null, not zero. A streak requires a completed daily round (including timeout completion) with at least one accepted answer; a player who has not finished today retains yesterday's streak until the day ends. A cold-start correct answer still qualifies.
+Only the current prompt and the player's own resolved results are returned. A wrong, ambiguous or typo-confirmation response does not consume a question: the player can enter an answer again or explicitly pass. A valid accepted or passed pick is final. Identical retries are idempotent; a challenge ID prevents a stale submission crossing into a new day. Each new v4 question gets **25 seconds**, starting at round start or a server-persisted `daily-next` / `POST /api/v1/daily/next` request for that position. A resolved prompt enters `phase: reveal` without exposing the next question or starting its clock. Opening a window is idempotent, the API refuses answers and reports before opening it, and unresolved attempts never extend its deadline. A timed-out prompt also enters reveal; it cannot create a calibration vote. Midnight IST caps all windows and resolves any unreached questions, even when waiting at a reveal. Historical v3 rounds continue to open successive windows at resolution or timeout. A completed v4 scorecard contains `game_score`, `starter_answers`, and each receipt's `game_points` and `points_basis`. Frequency-only `total_points` remains null for a wholly unranked round, while starter rewards count toward the visible game score. No synthetic player observations are created. A streak requires a completed daily round (including timeout completion) with at least one accepted answer; a player who has not finished today retains yesterday's streak until the day ends. A cold-start correct answer still qualifies.
 
 Use `daily-report CHALLENGE_ID PLAYER POSITION ANSWER --source URL --note NOTE` to submit an unresolved answer against the exact frozen question to the private review queue. In question-timed rounds, reports must target the currently unresolved question before its deadline. Historical round-timed challenges retain their previous report behavior. Reports never alter the active challenge or grant points automatically. Approved corrections affect future releases, subject to review and a new question fingerprint.
 

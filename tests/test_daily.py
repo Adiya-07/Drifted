@@ -37,10 +37,10 @@ class DailyTests(unittest.TestCase):
         self.catalog = copy.deepcopy(self.base)
 
     def publish(self, ids=PICK, now=NOW, day=None):
-        return daily.publish(self.db,self.catalog,day,ids,now=now)
+        return daily.publish(self.db,self.catalog,day,ids,now=now,policy=daily.QUESTION_POLICY)
 
     def start(self, player=PLAYER, now=NOW):
-        return daily.start(self.db,self.catalog,player,now=now)
+        return daily.start(self.db,self.catalog,player,now=now,policy=daily.QUESTION_POLICY)
 
     def answer(self, pos=1, raw="Coimbatore", player=PLAYER, now=NOW, **kwargs):
         sid = daily.today(self.db,now=now)["challenge_id"]
@@ -500,6 +500,73 @@ class DailyTests(unittest.TestCase):
         self.assertTrue(all(c==cards[0] for c in cards))
         self.assertEqual(cards[0]["timed_out"],3)
         self.assertEqual(self.count("daily_picks"),3)
+
+    def test_v4_reveal_is_persisted_and_next_timer_is_idempotent(self):
+        published=daily.publish(self.db,self.catalog,question_ids=PICK,now=NOW)
+        first=daily.start(self.db,self.catalog,PLAYER,now=NOW)
+        self.assertTrue(first["reveal_mode"])
+        self.assertEqual(first["game_score"],0)
+        self.assertEqual(first["phase"],"question")
+        answer=self.answer(now=NOW+timedelta(seconds=8))["scorecard"]
+        self.assertEqual(answer["phase"],"reveal")
+        self.assertIsNone(answer["deadline_at"])
+        self.assertNotIn("current_question",answer)
+        self.assertEqual(answer["next_position"],2)
+        self.assertEqual(answer["game_score"],10)
+        self.assertEqual(answer["results"][0]["points_basis"],"starter")
+        self.assertIsNone(answer["results"][0]["rarity"]["points"])
+        later=NOW+timedelta(minutes=2)
+        waiting=daily.start(self.db,self.catalog,PLAYER,now=later)
+        self.assertEqual(waiting,answer)
+        with self.assertRaisesRegex(ValueError,"Resolve the current question first"):
+            self.answer(2,"Thalapathi",now=later)
+        with self.assertRaisesRegex(ValueError,"Resolve the current question first"):
+            daily.advance(self.db,published["challenge_id"],PLAYER,3,now=later)
+        next_card=daily.advance(self.db,published["challenge_id"],PLAYER,2,now=later)
+        self.assertEqual(next_card["current_question"]["position"],2)
+        self.assertEqual(next_card["remaining_seconds"],25)
+        retry=daily.advance(self.db,published["challenge_id"],PLAYER,2,now=later+timedelta(seconds=8))
+        self.assertEqual(retry["remaining_seconds"],17)
+        self.assertEqual(retry["deadline_at"],next_card["deadline_at"])
+        timed=daily.scorecard(self.db,PLAYER,now=later+timedelta(seconds=25))
+        self.assertEqual(timed["phase"],"reveal")
+        self.assertEqual(timed["timed_out"],1)
+        self.assertEqual(timed["game_score"],10)
+        self.assertNotIn("current_question",timed)
+        third=daily.advance(self.db,published["challenge_id"],PLAYER,3,now=later+timedelta(seconds=90))
+        self.assertEqual(third["remaining_seconds"],25)
+        done=self.skip(3,now=later+timedelta(seconds=91))["scorecard"]
+        self.assertEqual(done["status"],"completed")
+        self.assertEqual(done["game_score"],10)
+        self.assertIsNone(done["total_points"])
+        self.assertEqual(self.count("rarity_votes"),1)
+
+    def test_v4_midnight_expiry_while_waiting_for_continue(self):
+        near=datetime(2026,12,19,18,29,40,tzinfo=timezone.utc)
+        daily.publish(self.db,self.catalog,question_ids=PICK,now=near)
+        daily.start(self.db,self.catalog,PLAYER,now=near)
+        self.answer(now=near+timedelta(seconds=5))
+        archived=daily.scorecard(self.db,PLAYER,DAY,now=near+timedelta(seconds=20))
+        self.assertEqual(archived["status"],"completed")
+        self.assertEqual(archived["timed_out"],2)
+        self.assertEqual(archived["game_score"],10)
+        self.assertEqual(archived["completion_reason"],"timeout")
+        self.assertEqual(self.count("rarity_votes"),1)
+
+    def test_v4_measured_reward_keeps_rarity_and_game_score_distinct(self):
+        for i in range(100):
+            rarity.record(self.db,self.catalog,TN,"sample%03d"%i,"Coimbatore")
+        pub=daily.publish(self.db,self.catalog,question_ids=[TN,MANI],now=NOW)
+        daily.start(self.db,self.catalog,PLAYER,now=NOW)
+        card=self.answer(raw="Ariyalur")["scorecard"]
+        self.assertEqual(card["total_points"],500)
+        self.assertEqual(card["game_score"],50)
+        self.assertEqual(card["results"][0]["points_basis"],"rarity")
+        daily.advance(self.db,pub["challenge_id"],PLAYER,2,now=NOW)
+        final=self.answer(2,"Thalapathi")["scorecard"]
+        self.assertEqual(final["total_points"],500)
+        self.assertEqual(final["game_score"],60)
+        self.assertEqual(final["starter_answers"],1)
 
     def test_cli_unicode_and_complete_round(self):
         env={**os.environ,"PYTHONUTF8":"0","PYTHONIOENCODING":"cp1252"}

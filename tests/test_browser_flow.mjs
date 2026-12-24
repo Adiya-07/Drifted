@@ -70,10 +70,9 @@ test("daily controller: start, suggestion, report, accept, skip, share",async()=
     $("suggestions").children[0].listeners.click();assert.equal($("ans").value,"Coimbatore");
     $("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
-    assert.equal($("stamp").textContent,"Rare");assert.match($("rpts").textContent,/75 points/);
-    assert.equal($("reveal").hidden,false);assert.equal($("ans").disabled,false);
+    assert.match($("legacy-feedback").textContent,/Rare.*75 points/);assert.equal($("ans").disabled,false);
     assert.equal($("prompt-track").children[0].className,"ranked");assert.equal($("prompt-track").children[0].style["--slot"],"var(--t4)");
-    assert.equal($("prompt-track").children[1].attributes["aria-current"],"step");assert.equal($("depth").textContent,"2,250 fm");assert.equal($("score").textContent,"75");
+    assert.equal($("prompt-track").children[1].attributes["aria-current"],"step");assert.equal($("depth").textContent,"750 m");assert.equal($("score").textContent,"75");
     await $("skip").listeners.click();await tick();
     assert.equal($("s-end").hidden,false);assert.equal($("rows").children.length,2);
     assert.equal($("result-track").children[1].className,"passed");assert.equal($("stage").attributes["data-screen"],"end");
@@ -94,45 +93,53 @@ test("expiry advances on server without resetting or blocking the next prompt",a
     clock(24000);assert.equal($("secs").textContent,"1s");
     clock(25000);assert.equal($("ans").disabled,true);await tick();
     assert.equal(reads,1);assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
-    assert.equal($("stamp").textContent,"Drifted");assert.equal($("rans").textContent,"Time ran out.");
+    assert.match($("legacy-feedback").textContent,/Time’s up/);
     assert.equal($("ans").value,"");assert.equal($("ans").disabled,false);
     assert.equal($("prompt-track").children[0].className,"timed_out");
     clock(26000);assert.equal($("secs").textContent,"24s");assert.equal(reads,1);
   });
 });
-test("practice uses real validation endpoint and stays unranked",async()=>{
+test("practice uses verified rewards and shows reveal before the next prompt",async()=>{
   await withApp("practice",async(path,body)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"spare",prompt:"Practice question",category:"cinema"}]};
-    if(path==="/practice/check"){assert.equal(body.question_id,"spare");return {match:{status:"accepted",answer:{name:"Correct"}}}}
+    if(path==="/practice/prompts")return {questions:[{question_id:"spare",prompt:"Practice question",category:"cinema"},{question_id:"spare2",prompt:"Another question"}]};
+    if(path==="/practice/check"){assert.equal(body.question_id,"spare");return {match:{status:"accepted",answer:{name:"Correct"}},rarity:{tier_id:"unranked",points:null},game_points:10,points_basis:"starter"}}
     throw Error(path);
-  },async({$,calls})=>{
-    await $("practice").listeners.click();assert.equal($("pprac").textContent,"Practice · not counted");
+  },async({$,calls,clock})=>{
+    await $("practice").listeners.click();assert.equal($("pprac").textContent,"Practice");
     $("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("s-end").hidden,false);assert.match($("e-sub").textContent,/1 of 1 correct/);
-    assert.equal($("prof").parentElement.hidden,true);assert.equal($("result-track").children[0].className,"correct");assert.equal($("depth").textContent,"6,000 fm");assert.equal($("depth-label").textContent,"Exploration · not scored");assert.equal($("score").textContent,"—");
+    assert.equal($("s-reveal").hidden,false);assert.equal($("s-play").hidden,true);
+    assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");assert.match($("rpts").textContent,/10 points.*100 m/);
+    clock(120000);assert.equal($("s-reveal").hidden,false);
+    await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
+    await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"100 m");
+    await $("next").listeners.click();assert.equal($("s-end").hidden,false);assert.match($("e-sub").textContent,/100 m · 10 of 200 points/);
     assert.ok(!calls.some(c=>c.path==="/daily/start"||c.path==="/daily/answer"));
   });
 });
-test("unranked daily explores after a correct answer without inventing rarity scores",async()=>{
-  const initial={...base,ranked_questions:0,total_points:null,current_question:{...base.current_question,ranked:false}};
-  const answer={...receipt,rarity:{tier_id:"unranked",points:null}};
-  const after={...second,ranked_questions:0,total_points:null,results:[answer],current_question:{...second.current_question,ranked:false}};
-  const complete={...done,ranked_questions:0,total_points:null,results:[answer,done.results[1]]};
-  await withApp("unranked",async(path)=>{
+test("new daily reveal holds the next question until Continue and matches score with depth",async()=>{
+  const initial={...base,reveal_mode:true,phase:"question",ranked_questions:0,total_points:null,game_score:0,starter_answers:0,current_question:{...base.current_question,ranked:false}};
+  const answer={...receipt,rarity:{tier_id:"unranked",points:null},game_points:10,points_basis:"starter"};
+  const after={...initial,phase:"reveal",next_position:2,deadline_at:null,current_question:null,accepted:1,resolved:1,game_score:10,starter_answers:1,results:[answer]};
+  const active={...after,phase:"question",current_question:{...second.current_question,ranked:false},server_time:date+"T12:02:00Z",deadline_at:date+"T12:02:25Z"};
+  const complete={...after,status:"completed",phase:"complete",results:[answer,{...done.results[1],game_points:0,points_basis:"none"}]};
+  await withApp("modern",async(path,body)=>{
     if(path==="/daily")return {...initial,status:"published"};
     if(path==="/session")return {token:"guest-test"};
     if(path==="/daily/start")return initial;
-    if(path==="/daily/answer")return {server_time:after.server_time,submission_status:"accepted",scorecard:after};
+    if(path==="/daily/answer")return {server_time,submission_status:"accepted",scorecard:after};
+    if(path==="/daily/next"){assert.equal(body.position,2);return active}
     if(path==="/daily/pass")return {server_time,submission_status:"passed",scorecard:complete};
     throw Error(path);
-  },async({$,shared})=>{
-    await $("go").listeners.click();assert.equal($("depth").textContent,"0 fm");
+  },async({$,shared,calls,clock})=>{
+    await $("go").listeners.click();assert.equal($("depth").textContent,"0 m");
     $("ans").value="Coimbatore";$("f").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("depth").textContent,"3,000 fm");assert.equal($("depth-label").textContent,"Exploration · not scored");assert.equal($("score").textContent,"—");
-    assert.equal($("stamp").textContent,"Correct");assert.equal($("secs").textContent,"25s");
-    await $("skip").listeners.click();assert.equal($("depth").textContent,"3,000 fm");
-    await $("copy").listeners.click();assert.match(shared(),/1\/2 correct · unranked/);assert.doesNotMatch(shared(),/fathoms|points/);
+    assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");
+    assert.equal($("s-play").hidden,true);assert.equal($("stamp").textContent,"Correct");assert.match($("rdeep").textContent,/calibrating/);
+    clock(120000);assert.ok(!calls.some(c=>c.path==="/daily/next"));
+    await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
+    await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"100 m");
+    await $("next").listeners.click();await $("copy").listeners.click();assert.match(shared(),/100 m · 10\/200 points/);assert.match(shared(),/starter answers/);
   });
 });

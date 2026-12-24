@@ -3,11 +3,11 @@
 import {MAX_DEPTH,ZONES,zoneOf,fmt} from "./result.mjs";
 const STOPS=[
   [0,[22,74,104],[115,206,207]],
-  [109,[17,58,93],[101,192,218]],
-  [547,[19,43,81],[99,145,222]],
-  [2187,[22,30,65],[145,136,227]],
-  [3281,[26,22,55],[183,144,217]],
-  [6000,[26,19,34],[241,163,119]]
+  [200,[17,58,93],[101,192,218]],
+  [1000,[19,43,81],[99,145,222]],
+  [4000,[14,23,45],[145,136,227]],
+  [6000,[17,18,35],[183,144,217]],
+  [10000,[23,16,28],[241,163,119]]
 ];
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const mix=(a,b,f)=>a.map((v,i)=>Math.round(v+(b[i]-v)*f));
@@ -20,7 +20,7 @@ export function oceanPalette(depth){
   for(let i=1;i<STOPS.length;i++){const a=STOPS[i-1],b=STOPS[i];if(d<=b[0]){const f=(d-a[0])/(b[0]-a[0]);return {water:mix(a[1],b[1],f),light:mix(a[2],b[2],f)}}}
   return {water:STOPS.at(-1)[1],light:STOPS.at(-1)[2]};
 }
-export function depthDuration(from,to){return from===to?0:clamp(750+Math.abs(to-from)*.67,850,1850)}
+export function depthDuration(from,to){return from===to?0:clamp(1250+Math.abs(to-from)*1.4,1500,2900)}
 export function depthFrame(from,to,elapsed,duration){
   if(!duration||elapsed>=duration)return to;
   const p=clamp(elapsed/duration,0,1),ease=p*p*(3-2*p);
@@ -53,7 +53,7 @@ export function createOcean(onDepth){
   }
   let W=0,H=0,DPR=1,PX=2.1,RX=30,snow=[];
   emit(true);
-  if(!cx)return {setDepth,reset,react,setScreen};
+  if(!cx)return {setDepth,reset,react,setScreen,isSettled:()=>depth===target};
   function resize(){
     W=Math.max(1,innerWidth);H=Math.max(1,innerHeight);DPR=Math.min(1.6,devicePixelRatio||1);
     cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);cx.setTransform(DPR,0,0,DPR,0,0);
@@ -96,12 +96,12 @@ export function createOcean(onDepth){
     cx.restore();
   }
   function wildlife(t,pal,anchor){
-    // Seeded groups exist at fixed fathoms, so the player actually passes them.
+    // Seeded groups exist at fixed metres, so the player actually passes them.
     const min=Math.max(4,depth-anchor/PX-50),max=Math.min(MAX_DEPTH,depth+(H-anchor)/PX+50);
     const first=Math.max(0,Math.floor(min/42)-1),last=Math.ceil(max/42);
     for(let band=first;band<=last;band++){
       const d=band*42+10+noise(band*3+3)*22,dir=noise(band*3+5)>.5?1:-1;
-      const deep=d>=547,group=deep?2+(band%3):3+band%5;
+      const deep=d>=1000,group=deep?2+(band%3):3+band%5;
       const travel=(RM?0:t/1000)*(deep?10:18)+noise(band*3+7)*(W+120);
       const leader=((travel%(W+160))+W+160)%(W+160)-80;
       const color=deep?mix(pal.light,[31,52,70],.38):mix(pal.water,[4,19,30],.79);
@@ -118,10 +118,10 @@ export function createOcean(onDepth){
   // its wings while the world scrolls upward with each earned depth change.
   function ray(t){
     if(screen==="intro")return;
-    const x=W*(W<650?.73:.73),baseY=H*(W<650?.53:.56),moving=clamp(Math.abs(velocity)/850,0,1);
+    const moving=clamp(Math.abs(velocity)/700,0,1),x=W*(W<650?.76:.77)-moving*W*.11,baseY=H*horizon+15;
     const age=signal?clamp((t-signal.at)/1100,0,1):1;
     const kick=signal?Math.sin(age*Math.PI)*20:0;
-    const y=baseY+Math.sin(t/1400)*4+moving*32+kick;
+    const y=baseY+Math.sin(t/1400)*4+moving*60+kick;
     const s=W<650?12:19,flap=(RM?0:Math.sin(t/(moving>0.1?125:230)))*s*.22;
     if(signal&&age<1)halo(x,y,90,signal.color,.24*(1-age));
     halo(x,y,s*3.5,[246,174,93],.11);
@@ -134,6 +134,24 @@ export function createOcean(onDepth){
     cx.strokeStyle="#f7d9a5a0";cx.beginPath();cx.moveTo(-s*1.28,flap);cx.quadraticCurveTo(-s*.66,-s*.1,0,s*.35);cx.quadraticCurveTo(s*.66,-s*.1,s*1.28,flap);cx.stroke();cx.restore();
     if(signal&&age>=1)signal=null;
   }
+  function reef(t,anchor,pal){
+    // Scattered, original silhouettes anchored in the water column.
+    for(const [d,side,seed] of [[145,0,1],[410,1,2],[940,0,3],[1390,1,4],[2600,0,5],[4150,1,6],[6100,0,7],[7850,1,8]]){
+      const y=worldY(d,depth,anchor,PX),w=Math.min(W*.16,170),x=side?W-w:0;
+      if(y<-160||y>H+180)continue;
+      cx.fillStyle=rgba(mix(pal.water,[2,8,17],.67),.78);
+      cx.beginPath();cx.moveTo(x,y+60);cx.lineTo(x,y-70);
+      for(let i=0;i<=8;i++){const xx=x+i*w/8,yy=y-20-noise(seed*19+i)*70;cx.lineTo(xx,yy)}
+      cx.lineTo(x+w,y+70);cx.closePath();cx.fill();
+      // Small soft coral / sea fans on ledges.
+      cx.strokeStyle=rgba(mix(pal.light,[9,21,34],.80),.86);cx.lineWidth=3;cx.lineCap="round";
+      for(let i=0;i<4;i++){
+        let xx=x+w*(.13+i*.19),yy=y-15-noise(i+seed)*35,h=12+noise(i*9+seed)*27;
+        const bend=Math.sin(t/1900+i)*2;
+        cx.beginPath();cx.moveTo(xx,yy);cx.quadraticCurveTo(xx+4,yy-h*.5,xx+bend,yy-h);cx.moveTo(xx+1,yy-h*.3);cx.lineTo(xx-8,yy-h*.7);cx.moveTo(xx+2,yy-h*.5);cx.lineTo(xx+9,yy-h*.85);cx.stroke();
+      }
+    }
+  }
   function draw(t,dt){
     const pal=oceanPalette(depth),anchor=H*horizon,surface=worldY(0,depth,anchor,PX),bottom=worldY(MAX_DEPTH,depth,anchor,PX)+H*.30,tt=RM?0:t;
     const grad=cx.createLinearGradient(0,0,0,H);grad.addColorStop(0,rgb(mix(pal.water,[5,16,32],.30)));grad.addColorStop(.62,rgb(pal.water));grad.addColorStop(1,rgb(mix(pal.water,[3,10,25],.52)));cx.fillStyle=grad;cx.fillRect(0,0,W,H);
@@ -143,6 +161,7 @@ export function createOcean(onDepth){
       const x=W*(i*.19-.08)+Math.sin(tt/5100+i)*20,top=Math.max(0,surface);
       const g=cx.createLinearGradient(0,top,0,H);g.addColorStop(0,rgba([160,222,223],.11*light));g.addColorStop(1,"rgba(160,222,223,0)");cx.fillStyle=g;cx.beginPath();cx.moveTo(x,top);cx.lineTo(x+29,top);cx.lineTo(x+160,H);cx.lineTo(x+76,H);cx.closePath();cx.fill();
     }cx.restore()}
+    if(screen!=="intro")reef(tt,anchor,pal);
     wildlife(tt,pal,anchor);
     // Marine snow speeds up during the plunge; no flashing or timer blocking.
     const speed=RM?0:Math.min(Math.abs(velocity)*PX,2200);
@@ -161,7 +180,8 @@ export function createOcean(onDepth){
       cx.strokeStyle="#d5e7e654";cx.fillStyle="#c4dbddaa";cx.lineWidth=1;cx.font='11px ui-monospace,monospace';cx.textAlign="left";
       const fmin=Math.max(0,Math.ceil((depth-anchor/PX)/25)*25),fmax=Math.min(MAX_DEPTH,depth+(H-anchor)/PX);
       cx.beginPath();cx.moveTo(RX,Math.max(0,surface));cx.lineTo(RX,Math.min(H,bottom));cx.stroke();
-      for(let f=fmin;f<=fmax;f+=25){const y=worldY(f,depth,anchor,PX),major=f%100===0;cx.beginPath();cx.moveTo(RX,y);cx.lineTo(RX+(major?10:4),y);cx.stroke();if(major&&W>=650)cx.fillText(fmt(f)+" fm",RX+15,y+4)}
+      for(let f=fmin;f<=fmax;f+=25){const y=worldY(f,depth,anchor,PX),major=f%100===0;cx.beginPath();cx.moveTo(RX,y);cx.lineTo(RX+(major?10:4),y);cx.stroke();if(major&&W>=650)cx.fillText(fmt(f)+" m",RX+15,y+4)}
+      cx.fillStyle="#f3b66d";cx.beginPath();cx.moveTo(RX-7,anchor);cx.lineTo(RX-14,anchor-5);cx.lineTo(RX-14,anchor+5);cx.closePath();cx.fill();
       ray(tt);
     }
   }
@@ -174,5 +194,5 @@ export function createOcean(onDepth){
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
-  return {setDepth,reset,react,setScreen};
+  return {setDepth,reset,react,setScreen,isSettled:()=>depth===target};
 }

@@ -2,7 +2,7 @@ import {test} from "node:test";
 import assert from "node:assert/strict";
 import {oceanPalette,depthFrame,depthDuration,createOcean,worldY} from "../frontend/ocean.mjs";
 test("depth motion is bounded, smooth, settles exactly at the earned score",()=>{
-  const duration=depthDuration(0,6000);assert.ok(duration<=1850);
+  const duration=depthDuration(0,6000);assert.ok(duration<=2900);
   assert.equal(depthFrame(0,6000,0,duration),0);
   let previous=0;
   for(let t=0;t<duration;t+=25){const next=depthFrame(0,6000,t,duration);assert.ok(next>=previous&&next<=6000);previous=next}
@@ -12,9 +12,9 @@ test("depth motion is bounded, smooth, settles exactly at the earned score",()=>
 });
 test("water colors change continuously between zones and clamp depth",()=>{
   assert.deepEqual(oceanPalette(-1),oceanPalette(0));
-  assert.deepEqual(oceanPalette(9999),oceanPalette(6000));
+  assert.deepEqual(oceanPalette(99999),oceanPalette(10000));
   assert.notDeepEqual(oceanPalette(0).light,oceanPalette(3281).light);
-  const before=oceanPalette(546).water,after=oceanPalette(548).water;
+  const before=oceanPalette(999).water,after=oceanPalette(1001).water;
   assert.ok(before.every((n,i)=>Math.abs(n-after[i])<=2));
 });
 test("no canvas fallback preserves actual depth without inventing animation",()=>{
@@ -22,7 +22,7 @@ test("no canvas fallback preserves actual depth without inventing animation",()=
   try{
     const updates=[],scene=createOcean((label,zone,depth)=>updates.push({label,zone,depth}));
     scene.setDepth(2500);assert.equal(updates.at(-1).depth,2500);
-    assert.equal(updates.at(-1).zone,"Abyssal zone");scene.react([1,2,3]);
+    assert.equal(updates.at(-1).zone,"Midnight zone");scene.react([1,2,3]);
     scene.reset();assert.equal(updates.at(-1).depth,0);
   }finally{globalThis.document=doc}
 });
@@ -40,9 +40,9 @@ test("canvas animation reaches the authoritative depth and reduced motion snaps 
       let observed;
       const scene=createOcean((label,zone,depth)=>{observed=depth});
       scene.setScreen("play");scene.setDepth(6000);scene.react([255,207,114]);
-      assert.equal(observed,reduced?6000:0);
-      for(now=40;now<=2200;now+=40)frame(now);
-      assert.equal(observed,6000);assert.ok(draws>0);
+      assert.equal(observed,reduced?6000:0);assert.equal(scene.isSettled(),reduced);
+      for(now=40;now<=3200;now+=40)frame(now);
+      assert.equal(observed,6000);assert.equal(scene.isSettled(),true);assert.ok(draws>0);
       scene.reset();assert.equal(observed,0);frame(now);
       scene.setDepth(550);if(reduced)assert.equal(observed,550);
     }
