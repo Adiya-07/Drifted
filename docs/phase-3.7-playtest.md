@@ -195,3 +195,41 @@ catalogs or market/production statistics cannot establish player recall.
 
 Additional regressions exercise all 21 prompt types and an API dive with
 seven newly accepted answers, including aliases and multiple rarity levels.
+
+
+## Phase 3.8: Discovery Journal playtest
+
+Twelve original Canvas illustrations and twelve explicit unlock objectives:
+six depth milestones (100, 500, 1,000, 2,500, 4,000 and 6,000 metres), four
+rarity goals (Uncommon or better, Rare or Trench, Trench, two Rare/Trench
+answers in a single dive), and two mastery goals (three Uncommon-or-better
+answers, all prompts correctly answered in a completed dive of at least
+seven prompts). These are collection objectives, not actual habitat depths.
+They are initial balance decisions for playtesting; the collection can
+expand later without replacing existing specimen IDs.
+
+The journal is cosmetic, browser-local and available from the surface and
+the results page. Each unlock is unique; repeating a reward or viewing a
+completed card again does not duplicate it. Practice counts for discovery
+only, never for daily scores, rarity observations or streaks. A discovery
+appears after the depth settles, and the result screen lists new creatures.
+The next-prompt control is not delayed by journal art or celebration.
+
+Playtest checklist:
+- Open the empty journal, inspect locked goals, return to the surface.
+- In a practice dive, earn at least 100 m and confirm Moon jelly appears at
+  reveal; finish the dive and open the collection from results.
+- Reload the same origin and check the specimen is still unlocked.
+- Replay a qualifying dive; previously discovered species should not be
+  announced or counted again. A newly satisfied goal should unlock normally.
+- Check at narrow phone widths and with reduced-motion enabled.
+- Test a Rare or Trench answer, then verify that the score and next-prompt
+  button are unchanged by the discovery.
+- Verify the existing daily scorecard, timer and rarity display still work.
+
+The journal is stored in localStorage; it is not synchronized between
+browsers, devices or accounts. If storage is blocked, the in-memory journal
+remains usable until reload and displays a storage warning. It is not a
+server-authoritative achievement system and is deliberately unsuitable for
+competitive leaderboards. The UI uses stylized illustrations, not biological
+identification plates.

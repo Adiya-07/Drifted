@@ -5,3 +5,9 @@ The tests cover the catalog contract, every seeded canonical answer and alias, e
 Correction tests use temporary SQLite databases and copied dataset snapshots. Synthetic proposals and example.test evidence are fixtures only; nothing is published. They exercise the full local moderation and staging pipeline with stale-version, collision, scope and privacy guards.
 
 Rarity tests exercise all tier IDs and locale packs, sample-size guards, conservative frequency bounds, canonical vote deduplication, version/fingerprint isolation, concurrency and frozen scoring. They use temporary databases and synthetic calibration observations only, never real player data.
+
+
+Journal tests: `node --test tests/test_journal.mjs tests/test_browser_flow.mjs`
+exercises milestone boundaries, verified rarity reward handling, repeat
+unlock prevention, browser-storage persistence and malformed data, original
+Canvas artwork, and surface → play → reveal → results → journal navigation.

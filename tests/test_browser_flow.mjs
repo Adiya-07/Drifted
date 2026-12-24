@@ -310,3 +310,34 @@ test("progress lives in the persistent header; reveal has no dedicated reward-ca
   const revealRules=[...css.matchAll(/[^{}]*\.reveal-result[^{}]*\{([^{}]*)\}/g)].map(m=>m[1]).join("\n");
   assert.doesNotMatch(revealRules,/(?:^|;)\s*(?:background(?:-color)?|border(?:-radius)?|box-shadow)\s*:/);
 });
+
+test("journal opens at the surface, shows unlocked finds only after reveal, and returns to results",async()=>{
+  await withApp("journal",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"q1",prompt:"Name a fruit."}]};
+    if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Correct"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"},game_points:100,points_basis:"estimate"};
+    throw Error(path);
+  },async({$,calls,clock})=>{
+    $("journal-open").listeners.click();
+    assert.equal($("s-journal").hidden,false);assert.equal($("s-intro").hidden,true);
+    assert.equal($("journal-total").textContent,"0 / 12");assert.equal($("journal-groups").children.length,3);
+    assert.equal($("journal-groups").children[0].children[1].children[0].className,"specimen locked");
+    $("journal-back").listeners.click();assert.equal($("s-intro").hidden,false);
+    await $("practice").listeners.click();$("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("encounter-notice").hidden,true);assert.equal($("journal-count").textContent,"0 / 12");
+    clock(4200);assert.equal($("encounter-notice").hidden,false);assert.match($("encounter-text").textContent,/Siphonophore/);
+    assert.equal($("score").textContent,"100");assert.equal($("journal-count").textContent,"6 / 12");
+    await $("next").listeners.click();assert.equal($("s-end").hidden,false);
+    assert.equal($("dive-discovery-list").children.length,6);
+    $("journal-from-end").listeners.click();assert.equal($("s-journal").hidden,false);
+    assert.equal($("journal-progress").attributes["aria-valuenow"],"6");
+    assert.equal($("journal-groups").children[0].children[1].children[0].className,"specimen unlocked");
+    $("journal-back").listeners.click();assert.equal($("s-end").hidden,false);assert.equal($("sharetxt").textContent.includes("100/100 points"),true);
+    assert.ok(!calls.some(c=>c.path==="/daily/answer"||c.path==="/daily/start"));
+    // A second identical dive cannot award the same creature again.
+    await $("again").listeners.click();$("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
+    clock(8400);assert.equal($("encounter-notice").hidden,true);
+    await $("next").listeners.click();assert.equal($("dive-discovery-list").children.length,0);assert.match($("discovery-summary").textContent,/No new species/);
+  },{animated:true});
+});

@@ -1,10 +1,13 @@
 import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,driftWordPose} from "./result.mjs";
 import {createOcean} from "./ocean.mjs";
 import {paintEmblem} from "./emblems.mjs";
+import {createJournal,SPECIMENS,GROUPS} from "./journal.mjs";
+import {paintSpecimen} from "./specimens.mjs";
 
 const $=id=>document.getElementById(id);
 const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
-const S={token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0};
+const journal=createJournal({getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)});
+const S={journalReturn:"intro",diveDiscoveries:new Set(),token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0};
 function paintDepth(text,zone,depth){
   S.visibleDepth=depth;
   $("depth").textContent=text+" m";$("zone").textContent=zone;
@@ -38,7 +41,7 @@ async function api(path,{method="GET",body,auth=true}={}){
   return data;
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
-function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=screen==="intro";$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
+function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=screen==="intro"||screen==="journal";$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){
   $("hint").textContent=text;$("hint").classList.toggle("err",err);
@@ -55,6 +58,7 @@ function controls(){
   for(const btn of $("suggestions").children)btn.disabled=!active;
   $("go").disabled=S.busy||!S.daily;$("practice").disabled=S.busy||!S.daily;
   $("again").disabled=S.busy;$("home").disabled=["play","reveal"].includes(S.screen)||S.busy;$("back").disabled=S.busy;$("next").disabled=S.busy||!S.pending?.ready;
+  for(const id of ["journal-open","journal-from-end","journal-back"])$(id).disabled=S.busy;
 }
 async function run(task,retry=null){
   if(S.busy)return;
@@ -72,10 +76,10 @@ function updateDay(daily){
   S.dayClock={deadline:daily.ends_at,server:daily.server_time,received:performance.now()};
 }
 function renderIntro(){
-  S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
+  S.diveDiscoveries.clear();S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
   const done=S.card?.status==="completed"&&S.card.date===S.daily?.date;
   $("go").textContent=done?"See today's descent":"Cast off";
-  controls();
+  updateJournalCount();controls();
 }
 function renderTrack(target,count,results,current=null){
   const slots=promptProgress(count,results,current);
@@ -104,6 +108,13 @@ function finishReveal(){
   // The visual payoff lands with the score reveal, not before it.
   const last=S.pending.card.results.at(-1),view=receiptView(last);
   reactToReceipt(last,view);
+  const fresh=logDiscoveries(S.pending.card,S.pending.practice);
+  $("encounter-notice").hidden=!fresh.length;
+  if(fresh.length){
+    const featured=fresh.at(-1);
+    $("encounter-art").hidden=!paintSpecimen($("encounter-art"),featured.id,featured.color);
+    $("encounter-text").textContent="Discovered: "+featured.name+(fresh.length>1?" + "+(fresh.length-1)+" more":"");
+  }else $("encounter-text").textContent="";
   const score=$("score");score.textContent=String(summary(S.pending.card).points??0);
   $("stage").setAttribute("data-descent","settled");
   if(view.points>0){score.classList.toggle("score-bump",false);void score.offsetWidth;score.classList.toggle("score-bump",true)}
@@ -128,7 +139,7 @@ function showReveal(card,{practice=false}={}){
   $("dive-word").textContent=view.answer||view.name;
   $("dive-progress").style.setProperty("--answer-ink",view.color);
   positionWord(0);
-  $("reveal").hidden=true;$("next").hidden=true;
+  $("reveal").hidden=true;$("next").hidden=true;$("encounter-notice").hidden=true;$("encounter-text").textContent="";
   const el=$("reveal");el.style.setProperty("--answer-ink",view.color);
   el.setAttribute("data-impact",view.emblem==="crown"?"trench":view.emblem==="bloom"?"rare":"normal");
   el.setAttribute("data-emblem",view.emblem||"none");
@@ -171,7 +182,7 @@ function applyCard(card,serverTime,{clear=false,revealFinal=false}={}){
   if(clear||changed)clearAnswer();
   if(card.status==="in_progress"){
     if(card.reveal_mode&&card.phase==="reveal"){showReveal(card);return}
-    updateDepth(card);question(card.current_question,card.question_count,card.current_question.ranked,card.results.at(-1));
+    logDiscoveries(card,false);updateDepth(card);question(card.current_question,card.question_count,card.current_question.ranked,card.results.at(-1));
   }else if(card.status==="completed"){
     if(card.reveal_mode&&(revealFinal||S.screen==="reveal"&&S.pending?.key===receiptKey(card.results.at(-1))))showReveal(card);
     else renderEnd(card);
@@ -192,7 +203,7 @@ async function refresh(){
 async function startDaily(){
   await run(async()=>{
     S.mode="daily";await guest();const card=await api("/daily/start",{method:"POST",body:{locale:"en"}});
-    ocean.reset();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;applyCard(card,card.server_time,{clear:true});
+    S.diveDiscoveries.clear();ocean.reset();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;applyCard(card,card.server_time,{clear:true});
   },()=>refresh());
 }
 function unresolved(match,raw,body){
@@ -280,7 +291,7 @@ async function startPractice(){
   await run(async()=>{
     await guest();const data=await api("/practice/prompts");
     if(!data.questions.length){notice("No spare practice prompts are available today.");return}
-    S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.reset();practiceQuestion();
+    S.diveDiscoveries.clear();S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.reset();practiceQuestion();
   },()=>startPractice());
 }
 function practiceQuestion(){
@@ -316,10 +327,74 @@ async function practiceSubmit(skip,raw){
   },()=>{if(remaining()===0)expirePractice();else void practiceSubmit(false,raw)});
 }
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
+function updateJournalCount(){
+  const entries=journal.read(),count=Object.keys(entries).length,total=SPECIMENS.length;
+  $("journal-count").textContent=count+" / "+total;
+  $("end-journal-count").textContent=count+" / "+total+" found";
+  return entries;
+}
+function logDiscoveries(card,practice){
+  const {fresh}=journal.record(card,{practice});
+  for(const s of fresh)S.diveDiscoveries.add(s.id);
+  updateJournalCount();
+  return fresh;
+}
+function specimenArt(specimen,locked=false){
+  const art=node("canvas","specimen-art");art.setAttribute("aria-hidden","true");
+  paintSpecimen(art,specimen.id,specimen.color,locked);
+  return art;
+}
+function specimenCard(specimen,entry){
+  const item=node("article","specimen"+(entry?" unlocked":" locked"));
+  item.style.setProperty("--specimen-ink","rgb("+specimen.color.join(",")+")");
+  const visual=node("div","specimen-visual");
+  visual.append(specimenArt(specimen,!entry));
+  if(!entry)visual.append(node("span","specimen-unknown","?"));
+  const detail=node("div","specimen-detail");
+  detail.append(node("h4","",entry?specimen.name:"Undiscovered species"),node("p","specimen-goal",specimen.goal));
+  if(entry)detail.append(node("p","specimen-description",specimen.description),node("small","specimen-log","Found in "+entry.mode+" · "+entry.date+" · "+fmt(entry.depth)+" m"));
+  item.append(visual,detail);return item;
+}
+function renderJournal(){
+  const entries=updateJournalCount(),count=Object.keys(entries).length,total=SPECIMENS.length;
+  $("journal-total").textContent=count+" / "+total;
+  $("journal-progress").setAttribute("aria-valuemax",String(total));$("journal-progress").setAttribute("aria-valuenow",String(count));
+  $("journal-fill").style.width=(count/total*100)+"%";
+  $("journal-storage").textContent=journal.isPersistent()?"Saved in this browser only. Discoveries do not affect scores.":"Browser storage unavailable. Discoveries may be lost on reload.";
+  const groups=$("journal-groups");groups.replaceChildren();
+  for(const group of GROUPS){
+    const specimens=SPECIMENS.filter(s=>s.group===group.id),section=node("section","journal-group"),heading=node("div","journal-group-heading"),grid=node("div","specimen-grid");
+    heading.append(node("h3","",group.name),node("span","",specimens.filter(s=>entries[s.id]).length+" / "+specimens.length));
+    for(const s of specimens)grid.append(specimenCard(s,entries[s.id]));
+    section.append(heading,grid);groups.append(section);
+  }
+}
+function openJournal(){
+  if(S.busy||!["intro","end"].includes(S.screen))return;
+  S.journalReturn=S.screen;show("journal");renderJournal();
+  $("journal-back").textContent=S.journalReturn==="end"?"← Back to dive results":"← Back to surface";
+  $("journal-title").focus({preventScroll:true});controls();
+}
+function closeJournal(){
+  if(S.busy||S.screen!=="journal")return;
+  const back=S.journalReturn==="end"?"end":"intro";
+  show(back);updateJournalCount();controls();
+  $(back==="end"?"journal-from-end":"journal-open").focus({preventScroll:true});
+}
+function renderDiveDiscoveries(card,practice){
+  logDiscoveries(card,practice);
+  const entries=updateJournalCount(),fresh=SPECIMENS.filter(s=>S.diveDiscoveries.has(s.id));
+  const list=$("dive-discovery-list");list.replaceChildren();
+  $("discovery-summary").textContent=fresh.length?fresh.length+" new species discovered.":
+    Object.keys(entries).length===SPECIMENS.length?"Collection complete.":"No new species this dive. Find your next encounter in the journal.";
+  for(const s of fresh){
+    const item=node("div","dive-specimen");item.append(specimenArt(s),node("span","",s.name));list.append(item);
+  }
+}
 function renderEnd(card,{practice=false}={}){
   const s=summary(card);S.pending=null;show("end");updateDepth(card);
   const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
-  renderTrack($("result-track"),s.count,card.results);
+  renderTrack($("result-track"),s.count,card.results);renderDiveDiscoveries(card,practice);
   $("e-kick").textContent=practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
   $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
   $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct · historical unranked round.":fmt(s.depth)+" m · "+s.points+" of "+s.maximum+" points · "+s.accepted+"/"+s.count+" correct."+(s.starter?" "+s.starter+" starter answers (rarity unmeasured).":"")+(s.estimated?" "+s.estimated+" estimated rarity answers.":"");
@@ -341,10 +416,11 @@ async function copy(){
 }
 function surface(){if(S.busy||["play","reveal"].includes(S.screen))return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
 $("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",startPractice);
+$("journal-open").addEventListener("click",openJournal);$("journal-from-end").addEventListener("click",openJournal);$("journal-back").addEventListener("click",closeJournal);
 $("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
 $("ans").addEventListener("input",()=>clearAnswer(false));
 $("f").addEventListener("submit",e=>{e.preventDefault();void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
 $("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);
 setInterval(updateClock,100);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&["play","reveal"].includes(S.screen)&&S.mode==="daily"&&!S.busy)void refresh();else if(!document.hidden)updateClock()});
-void refresh();
+updateJournalCount();void refresh();

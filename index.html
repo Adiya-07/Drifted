@@ -31,6 +31,7 @@
     <button class="btn" id="go" type="button" disabled>Cast off</button>
     <button class="btn ghost" id="practice" type="button" disabled>Practice dive</button>
   </div>
+  <button class="journal-entry" id="journal-open" type="button"><span aria-hidden="true" class="journal-entry-dot"></span> Discovery journal <span id="journal-count">0 / 12</span></button>
 </section>
 <section id="s-play" class="play" hidden>
   <div class="prompt-box">
@@ -70,6 +71,7 @@
     <p class="ans" id="rans"></p>
     <p class="pts" id="rpts"></p>
     <p class="deep" id="rdeep"></p>
+    <div class="encounter-notice" id="encounter-notice" role="status" hidden><canvas id="encounter-art" class="encounter-art" aria-hidden="true"></canvas><span id="encounter-text"></span></div>
   </div>
   <button class="btn next-dive" id="next" type="button" hidden>Next prompt</button>
 </section>
@@ -78,6 +80,12 @@
   <h2 id="e-head" tabindex="-1"></h2>
   <p class="sub" id="e-sub"></p>
   <ol class="prompt-track result-track" id="result-track" aria-label="Answer rarity progression"></ol>
+  <section class="dive-discoveries" aria-labelledby="discoveries-heading">
+    <div class="discovery-head"><h3 id="discoveries-heading">Discovery journal</h3><span id="end-journal-count"></span></div>
+    <p id="discovery-summary"></p>
+    <div id="dive-discovery-list" class="dive-discovery-list"></div>
+    <button class="btn ghost" id="journal-from-end" type="button">Open journal</button>
+  </section>
   <div class="panel prof"><h3>Your descent, prompt by prompt</h3><div id="prof"></div></div>
   <div class="panel rows"><h3>What you said</h3><div id="rows"></div></div>
   <div class="panel share">
@@ -85,6 +93,16 @@
     <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><button class="textlink" id="back" type="button">Back to surface</button><small id="copymsg" role="status"></small></div>
   </div>
   <p class="fine" id="nextt"></p><p class="fine" id="result-fine"></p>
+</section>
+<section id="s-journal" class="journal" hidden aria-labelledby="journal-title">
+  <button class="journal-back" id="journal-back" type="button">← Back to surface</button>
+  <div class="journal-heading">
+    <div><h2 id="journal-title" tabindex="-1">Discovery journal<span>.</span></h2><p>Discover marine life as you descend in daily or practice dives. Rarity goals use the displayed tiers, including estimates.</p></div>
+    <div class="journal-completion"><b id="journal-total">0 / 12</b><span>species found</span></div>
+  </div>
+  <div class="journal-progress" role="progressbar" aria-label="Species discovered" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="journal-progress"><div id="journal-fill"></div></div>
+  <p id="journal-storage" class="fine">Saved in this browser only.</p>
+  <div id="journal-groups"></div>
 </section>
 <div id="notice" class="notice panel" role="status" hidden><span id="notice-text"></span><button class="textlink" id="retry" type="button" hidden>Retry</button></div>
 </div>

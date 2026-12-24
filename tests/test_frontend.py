@@ -23,7 +23,7 @@ class FrontendTests(unittest.TestCase):
         self.assertIn("text/html", response.headers["content-type"])
         self.assertIn("Drifted", response.text)
         self.assertIn("frontend/app.mjs", response.text)
-        for name in ("style.css", "app.mjs", "result.mjs", "ocean.mjs", "emblems.mjs", "fonts/space-grotesk-regular.woff2", "fonts/space-grotesk-bold.woff2", "fonts/cormorant-garamond-bold.woff2", "fonts/space-grotesk-OFL.txt", "fonts/cormorant-garamond-OFL.txt"):
+        for name in ("style.css", "app.mjs", "result.mjs", "ocean.mjs", "emblems.mjs", "journal.mjs", "specimens.mjs", "fonts/space-grotesk-regular.woff2", "fonts/space-grotesk-bold.woff2", "fonts/cormorant-garamond-bold.woff2", "fonts/space-grotesk-OFL.txt", "fonts/cormorant-garamond-OFL.txt"):
             for prefix in ("/frontend/", "/static/"):
                 with self.subTest(name=name,prefix=prefix):
                     asset = self.client.get(prefix + name)
@@ -35,7 +35,7 @@ class FrontendTests(unittest.TestCase):
         html=self.client.get("/").text
         for word in ("Cast off","Drop it","Skip","Practice dive","The rarer the answer, the deeper you sink."):
             self.assertIn(word,html)
-        for element in ("sea","sline","q","ans","skip","report","reveal","prof","rows","sharetxt"):
+        for element in ("sea","sline","q","ans","skip","report","reveal","prof","rows","sharetxt","s-journal","journal-open","journal-from-end","journal-groups","encounter-notice"):
             self.assertIn('id="'+element+'"',html)
         for removed in ("dive-map","ladder","intro-fine"):
             self.assertNotIn('id="'+removed+'"',html)

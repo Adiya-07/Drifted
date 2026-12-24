@@ -2,7 +2,7 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.7.4 — Everyday answer-bank expansion
+## Current milestone: Phase 3.8 — Discovery Journal
 
 The catalog contains 55 date-versioned questions, 3,197 canonical answers and 2,625 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
@@ -86,8 +86,26 @@ opening the root HTML directly: a static-only host cannot validate or score the
 daily game. The previous illustrative chart and retired tea artwork are
 available in Git history, not used by the live game.
 
+### Discovery Journal (Phase 3.8)
+
+The surface and results screens open a personal field journal of 12 original
+illustrated marine-life discoveries. Reaching depth milestones, finding
+Uncommon/Rare/Trench answers, and completing mastery challenges unlock specimens
+automatically when the answer reveal settles; no additional waiting or action
+is needed. Locked entries give the objective without naming the creature.
+New discoveries also appear in the results screen. Milestones are gameplay
+objectives, not claims about the organisms' actual habitat depths.
+
+Both practice and daily dives contribute to the same collection. Unlocks are
+cosmetic and use the displayed reward receipts (including labelled estimates);
+no score, timer, rarity count, streak or answer-bank changes are made. Each
+creature can be discovered once. The journal is saved locally in browser
+storage, not in a server account; clearing site data or changing browsers
+does not carry the collection over. It can also be used with old scorecards
+when they are opened. There is no new network or external asset dependency.
+
 Browser-controller and presentation tests:
-`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs`.
+`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs`.
 
 ## Quick start
 
