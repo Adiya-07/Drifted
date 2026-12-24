@@ -23,7 +23,6 @@ const done={...second,status:"completed",current_question:null,deadline_at:null,
 async function withApp(testName,respond,fn){
   const ids=[...readFileSync(new URL("../index.html",import.meta.url),"utf8").matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   const elements=new Map(ids.map(id=>[id,new Element()]));const $=id=>elements.get(id);
-  for(let i=0;i<5;i++){const li=new Element();li.append(new Element());$("ladder").append(li)}
   const old={document:globalThis.document,window:globalThis.window,localStorage:globalThis.localStorage,fetch:globalThis.fetch,setInterval:globalThis.setInterval};
   const timeDesc=Object.getOwnPropertyDescriptor(globalThis,"performance"),navDesc=Object.getOwnPropertyDescriptor(globalThis,"navigator");
   let now=0,clockTick,shared="";
@@ -62,7 +61,7 @@ test("daily controller: start, suggestion, report, accept, skip, share",async()=
       default:throw Error(path);
     }
   },async({$,calls,shared})=>{
-    assert.equal($("go").disabled,false);await $("go").listeners.click();await tick();
+    assert.equal($("go").disabled,false);assert.equal($("top").hidden,true);await $("go").listeners.click();await tick();
     assert.equal($("s-play").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");assert.equal($("secs").textContent,"25s");
     assert.equal($("prompt-track").children.length,2);assert.equal($("prompt-track").children[0].className,"current");
     $("ans").value="Coimbatoree";$("f").listeners.submit({preventDefault(){}});await tick();
@@ -74,10 +73,10 @@ test("daily controller: start, suggestion, report, accept, skip, share",async()=
     assert.equal($("stamp").textContent,"Rare");assert.match($("rpts").textContent,/75 points/);
     assert.equal($("reveal").hidden,false);assert.equal($("ans").disabled,false);
     assert.equal($("prompt-track").children[0].className,"ranked");assert.equal($("prompt-track").children[0].style["--slot"],"var(--t4)");
-    assert.equal($("prompt-track").children[1].attributes["aria-current"],"step");assert.equal($("map-percent").textContent,"38%");
+    assert.equal($("prompt-track").children[1].attributes["aria-current"],"step");assert.equal($("depth").textContent,"2,250 fm");assert.equal($("score").textContent,"75");
     await $("skip").listeners.click();await tick();
     assert.equal($("s-end").hidden,false);assert.equal($("rows").children.length,2);
-    assert.equal($("result-track").children[1].className,"passed");assert.equal($("dive-map").hidden,true);
+    assert.equal($("result-track").children[1].className,"passed");assert.equal($("stage").attributes["data-screen"],"end");
     await $("copy").listeners.click();assert.match(shared(),/75\/200 points/);assert.ok(!shared().includes("Coimbatore"));
     assert.equal(calls.find(c=>c.path==="/daily/start").headers.Authorization,"Bearer guest-test");
   });
@@ -112,7 +111,28 @@ test("practice uses real validation endpoint and stays unranked",async()=>{
     await $("practice").listeners.click();assert.equal($("pprac").textContent,"Practice · not counted");
     $("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-end").hidden,false);assert.match($("e-sub").textContent,/1 of 1 correct/);
-    assert.equal($("prof").parentElement.hidden,true);assert.equal($("result-track").children[0].className,"correct");assert.equal($("map-percent").textContent,"0%");
+    assert.equal($("prof").parentElement.hidden,true);assert.equal($("result-track").children[0].className,"correct");assert.equal($("depth").textContent,"6,000 fm");assert.equal($("depth-label").textContent,"Exploration · not scored");assert.equal($("score").textContent,"—");
     assert.ok(!calls.some(c=>c.path==="/daily/start"||c.path==="/daily/answer"));
+  });
+});
+test("unranked daily explores after a correct answer without inventing rarity scores",async()=>{
+  const initial={...base,ranked_questions:0,total_points:null,current_question:{...base.current_question,ranked:false}};
+  const answer={...receipt,rarity:{tier_id:"unranked",points:null}};
+  const after={...second,ranked_questions:0,total_points:null,results:[answer],current_question:{...second.current_question,ranked:false}};
+  const complete={...done,ranked_questions:0,total_points:null,results:[answer,done.results[1]]};
+  await withApp("unranked",async(path)=>{
+    if(path==="/daily")return {...initial,status:"published"};
+    if(path==="/session")return {token:"guest-test"};
+    if(path==="/daily/start")return initial;
+    if(path==="/daily/answer")return {server_time:after.server_time,submission_status:"accepted",scorecard:after};
+    if(path==="/daily/pass")return {server_time,submission_status:"passed",scorecard:complete};
+    throw Error(path);
+  },async({$,shared})=>{
+    await $("go").listeners.click();assert.equal($("depth").textContent,"0 fm");
+    $("ans").value="Coimbatore";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("depth").textContent,"3,000 fm");assert.equal($("depth-label").textContent,"Exploration · not scored");assert.equal($("score").textContent,"—");
+    assert.equal($("stamp").textContent,"Correct");assert.equal($("secs").textContent,"25s");
+    await $("skip").listeners.click();assert.equal($("depth").textContent,"3,000 fm");
+    await $("copy").listeners.click();assert.match(shared(),/1\/2 correct · unranked/);assert.doesNotMatch(shared(),/fathoms|points/);
   });
 });

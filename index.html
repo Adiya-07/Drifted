@@ -4,106 +4,63 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Drifted — The rarer the answer, the deeper you sink.</title>
-<meta name="description" content="Drifted is a daily South Indian rarity trivia game. Seven prompts, 25 seconds each. The rarer the answer, the deeper you sink.">
-<meta name="theme-color" content="#02070f">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
-
+<meta name="description" content="Drifted is a daily South Indian rarity trivia game. Seven prompts, 25 seconds each.">
+<meta name="theme-color" content="#0d2031">
 <link rel="stylesheet" href="frontend/style.css">
 <script type="module" src="frontend/app.mjs"></script>
 </head>
 <body>
 <canvas id="sea" aria-hidden="true"></canvas>
-
-<div class="stage" id="stage">
-<noscript><p>Drifted needs JavaScript to run the dive.</p></noscript>
-
-
-
-<header class="top">
-  <p class="brand"><button type="button" id="home" class="brand-home" disabled>Drifted</button> <b>/</b> <span id="eyebrow">Daily dive</span></p>
+<div class="stage" id="stage" data-screen="intro">
+<noscript><p>Drifted needs JavaScript to run.</p></noscript>
+<header class="top" id="top" hidden>
+  <button type="button" id="home" class="brand-home" disabled>drifted.</button>
   <div class="hud" aria-live="off">
-    <div class="lab">Depth</div>
-    <div class="num" id="depth">0</div>
-    <div class="unit"><i>fathoms</i> · <span id="zone">Sunlight zone</span></div>
+    <div class="stat"><span id="depth-label">Depth</span><b id="depth">0</b><small id="zone">Sunlight zone</small></div>
+    <div class="stat"><span>Score</span><b id="score">—</b></div>
   </div>
 </header>
-
-<aside class="dive-map" id="dive-map" aria-label="Descent overview">
-  <div class="map-head"><span>Depth zones</span><span id="map-percent">0%</span></div>
-  <div class="map-body">
-    <div class="map-rail" aria-hidden="true">
-      <div class="map-water"></div><div id="map-fill" class="map-fill"></div><div id="map-marker" class="map-marker"></div>
-    </div>
-    <ol class="map-zones" id="map-zones">
-      <li class="map-zone surface-zone" id="zone-sunlight"><strong>Sunlight</strong><small>0 fm</small></li>
-      <li class="map-zone" id="zone-twilight"><strong>Twilight</strong><small>109 fm</small></li>
-      <li class="map-zone" id="zone-midnight"><strong>Midnight</strong><small>547 fm</small></li>
-      <li class="map-zone" id="zone-abyssal"><strong>Abyssal</strong><small>2,187 fm</small></li>
-      <li class="map-zone" id="zone-hadal"><strong>Hadal</strong><small>3,281 fm</small></li>
-      <li class="map-zone map-bottom"><strong>Challenger Deep</strong><small>6,000 fm</small></li>
-    </ol>
-  </div>
-</aside>
-
 <section id="s-intro" class="intro">
-
-  <h1 aria-label="The rarer the answer, the deeper you sink.">
-    <span class="ln" aria-hidden="true">the rarer</span>
-    <span class="ln" aria-hidden="true">the answer,</span>
-    <span class="sink" aria-hidden="true" id="sink"><span class="ln">the deeper</span><span class="ln">you sink.</span></span>
-  </h1>
-  <p class="lede"><span id="rules">Seven prompts a day, the same for everyone. Twenty-five seconds each.</span> Name something that fits, and <em>the less obvious the better</em>.</p>
+  <h1>drifted<span>.</span></h1>
+  <p class="tagline">The rarer the answer, the deeper you sink.</p>
   <div class="cta">
     <button class="btn" id="go" type="button" disabled>Cast off</button>
     <button class="btn ghost" id="practice" type="button" disabled>Practice dive</button>
-    <small id="cta-note">Loading today’s dive…</small>
   </div>
-  <ol id="ladder" class="ladder" aria-label="What each answer pays">
-    <li style="color:var(--t1)"><b>Obvious</b><span class="pts">10</span><span>+86 fathoms</span></li>
-    <li style="color:var(--t2)"><b>Familiar</b><span class="pts">25</span><span>+214 fathoms</span></li>
-    <li style="color:var(--t3)"><b>Uncommon</b><span class="pts">50</span><span>+429 fathoms</span></li>
-    <li style="color:var(--t4)"><b>Rare</b><span class="pts">75</span><span>+643 fathoms</span></li>
-    <li style="color:var(--t5)"><b>Trench</b><span class="pts">100</span><span>+857 fathoms</span></li>
-  </ol>
-  <p class="fine" id="intro-fine">A perfect 700 reaches 6,000 fathoms, about the floor of the Challenger Deep. Rarity comes from verified previous player answers. Prompts without enough observations are unranked.</p>
 </section>
-
 <section id="s-play" class="play" hidden>
-
-  <div>
+  <div class="prompt-box">
     <div class="play-header">
-      <div class="meta"><span id="pcount"></span><span class="tag" id="ptag"></span><span class="prac" id="pprac" hidden>Practice · not counted</span></div>
+      <span id="pcount"></span>
       <ol class="prompt-track" id="prompt-track" aria-label="Prompt progress"></ol>
     </div>
+    <h2 class="q" id="q" tabindex="-1"></h2>
+    <p class="scope" id="scope"></p>
+    <span id="pprac" class="practice-label" hidden></span>
   </div>
-  <div class="sline-wrap">
-    <div class="sline" id="sline" aria-hidden="true"><div class="rail"></div><div class="fill" id="sfill"></div><div class="bob" id="sbob"></div></div>
-    <div class="secs" id="secs" role="timer" aria-live="off">25s</div>
-  </div>
-  <h2 class="q" id="q" tabindex="-1"></h2>
-  <p class="scope" id="scope"></p>
-  <form id="f" autocomplete="off">
-    <div class="ansrow" id="ansrow">
-      <input id="ans" name="ans" type="text" maxlength="120" required autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type your answer" aria-label="Your answer" enterkeyhint="go">
-      <button class="btn" type="submit" id="sub">Drop it</button>
-      <button class="btn ghost skip" type="button" id="skip">Skip</button>
+  <div class="play-space" aria-hidden="true"></div>
+  <div class="answer-dock">
+    <div class="reveal" id="reveal" role="status" aria-live="polite" hidden>
+      <div class="stamp" id="stamp"></div>
+      <p class="ans" id="rans"></p>
+      <p class="pts" id="rpts"></p>
+      <p class="deep" id="rdeep"></p>
     </div>
-    <p class="hint" id="hint" role="status" aria-live="polite"></p>
-    <div class="suggestions" id="suggestions"></div>
-    <button class="textlink" id="report" type="button" hidden>My answer is correct — report it</button>
-  </form>
-  <div class="reveal panel" id="reveal" role="status" aria-live="polite" hidden>
-    <div class="stamp" id="stamp"></div>
-    <p class="ans" id="rans"></p>
-    <p class="pts" id="rpts"></p>
-    <p class="deep" id="rdeep"></p>
+    <form id="f" autocomplete="off">
+      <div class="ansrow" id="ansrow">
+        <div class="timer" id="timer"><span id="secs" role="timer" aria-live="off">25s</span></div>
+        <input id="ans" name="ans" type="text" maxlength="120" required autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type your answer…" aria-label="Your answer" enterkeyhint="go">
+        <button class="btn" type="submit" id="sub">Drop it</button>
+        <button class="skip" type="button" id="skip">Skip</button>
+      </div>
+      <div class="sline" id="sline" aria-hidden="true"><div class="rail"></div><div class="fill" id="sfill"></div></div>
+      <p class="hint" id="hint" role="status" aria-live="polite"></p>
+      <div class="suggestions" id="suggestions"></div>
+      <button class="textlink" id="report" type="button" hidden>My answer is correct — report it</button>
+    </form>
   </div>
 </section>
-
 <section id="s-end" class="end" hidden>
-
   <p class="kick" id="e-kick">Descent complete</p>
   <h2 id="e-head" tabindex="-1"></h2>
   <p class="sub" id="e-sub"></p>
@@ -111,16 +68,12 @@
   <div class="panel prof"><h3>Your descent, prompt by prompt</h3><div id="prof"></div></div>
   <div class="panel rows"><h3>What you said</h3><div id="rows"></div></div>
   <div class="panel share">
-    <h3>Share your dive</h3>
-    <pre id="sharetxt"></pre>
+    <h3>Share your dive</h3><pre id="sharetxt"></pre>
     <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><button class="textlink" id="back" type="button">Back to surface</button><small id="copymsg" role="status"></small></div>
   </div>
-  <p class="next-t" id="nextt"></p>
-  <p class="fine" id="result-fine">Rarity is frozen from previous verified player answers. Unranked prompts never receive invented points.</p>
+  <p class="fine" id="nextt"></p><p class="fine" id="result-fine"></p>
 </section>
-
-  <div id="notice" class="notice panel" role="status" hidden><span id="notice-text"></span><button class="textlink" id="retry" type="button" hidden>Retry</button></div>
+<div id="notice" class="notice panel" role="status" hidden><span id="notice-text"></span><button class="textlink" id="retry" type="button" hidden>Retry</button></div>
 </div>
-
 </body>
 </html>

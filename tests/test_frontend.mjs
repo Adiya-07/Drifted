@@ -1,6 +1,6 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {summary,fathoms,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS,promptProgress,mapPosition} from "../frontend/result.mjs";
+import {summary,fathoms,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS,promptProgress,displayDepth} from "../frontend/result.mjs";
 
 const accepted=(tier,points,position=1)=>({position,outcome:"accepted",answer:{name:"SECRET"},rarity:{tier_id:tier,points,count:1,sample_size:500}});
 const makeCard=overrides=>({date:"2026-12-24",total_points:3850,ranked_questions:7,question_count:7,accepted:5,results:[],...overrides});
@@ -47,9 +47,11 @@ test("progress slots distinguish rarity, incorrect outcomes, unranked and pendin
   assert.equal(slots[0].color,"var(--t4)");assert.match(slots[0].label,/Rare/);
   assert.equal(slots[1].symbol,"–");assert.equal(slots[2].symbol,"×");
 });
-test("overview marker is piecewise accurate at every named depth",()=>{
-  assert.equal(mapPosition(0),0);assert.equal(mapPosition(109),20);assert.equal(mapPosition(547),40);
-  assert.equal(mapPosition(2187),60);assert.equal(mapPosition(3281),80);assert.equal(mapPosition(6000),100);
-  assert.equal(mapPosition(9000),100);assert.equal(mapPosition(-4),0);
-  assert.ok(mapPosition(1500)>40&&mapPosition(1500)<60);
+test("exploration is visible without changing ranked depth or score",()=>{
+  const card=makeCard({ranked_questions:0,total_points:null,accepted:2});
+  assert.deepEqual(displayDepth(card),{depth:12000/7,scenic:true});
+  assert.equal(summary(card).depth,0);assert.equal(summary(card).points,null);
+  assert.match(shareText(card),/unranked/);assert.doesNotMatch(shareText(card),/fathoms/);
+  assert.deepEqual(displayDepth(makeCard()),{depth:3300,scenic:false});
+  assert.deepEqual(displayDepth({...card,accepted:7}),{depth:6000,scenic:true});
 });

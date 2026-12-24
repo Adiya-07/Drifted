@@ -33,10 +33,12 @@ class FrontendTests(unittest.TestCase):
 
     def test_design_vocabulary_and_real_controls(self):
         html=self.client.get("/").text
-        for word in ("Cast off","Drop it","Obvious","Familiar","Uncommon","Rare","Trench","Skip","Practice dive","Challenger Deep"):
+        for word in ("Cast off","Drop it","Skip","Practice dive","The rarer the answer, the deeper you sink."):
             self.assertIn(word,html)
         for element in ("sea","sline","q","ans","skip","report","reveal","prof","rows","sharetxt"):
             self.assertIn('id="'+element+'"',html)
+        for removed in ("dive-map","ladder","intro-fine"):
+            self.assertNotIn('id="'+removed+'"',html)
         self.assertNotIn("CHART=",html)
         self.assertNotIn("Sounding",html)
         self.assertNotIn("hand-assigned",html)
