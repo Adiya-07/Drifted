@@ -25,10 +25,19 @@ class CatalogTests(unittest.TestCase):
                     "cinema-mani-ratnam":29,"cinema-ss-rajamouli":12,
                     "cinema-jeethu-joseph":19,"cinema-upendra":11,
                     "cinema-anirudh-ravichander":39,"cinema-sushin-shyam":27,
-                    "cinema-ravi-basrur":27,"cinema-devi-sri-prasad":24}
+                    "cinema-ravi-basrur":27,"cinema-devi-sri-prasad":24,
+                    "cinema-tamil-2024":218,"cinema-telugu-2024":253,
+                    "cinema-malayalam-2024":229,"cinema-kannada-2024":208,
+                    "geo-indian-states":28,"geo-south-hill-stations":22,"geo-major-rivers":6,
+                    "music-carnatic-instruments":8,"music-male-playback-award":37,
+                    "music-female-playback-award":33,"food-kerala-sadya":22,
+                    "food-south-breakfast":20,"culture-classical-dance":8,
+                    "culture-harvest-festivals":6,"religion-vishnu-avatars":11,
+                    "religion-tamil-temples":20,"lifestyle-chennai-malls":23,
+                    "lifestyle-south-indian-restaurants":35}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 465)
+        self.assertEqual(audit(self.catalog)["total_answers"], 1652)
 
     def test_every_canonical_name(self):
         for question in self.catalog["questions"]:
@@ -67,6 +76,29 @@ class CatalogTests(unittest.TestCase):
         ]:
             with self.subTest(answer=answer):
                 self.assertEqual(self.matcher.validate(qid,answer)["answer"]["name"],canonical)
+
+    def test_everyday_question_aliases_and_scope(self):
+        examples = [
+            ("cinema-tamil-2024","GOAT","The Greatest of All Time"),
+            ("cinema-malayalam-2024","Aadujeevitham","The Goat Life"),
+            ("cinema-telugu-2024","Pushpa 2","Pushpa 2: The Rule"),
+            ("geo-south-hill-stations","Udhagamandalam","Ooty"),
+            ("geo-indian-states","Orissa","Odisha"),
+            ("music-male-playback-award","SPB","S. P. Balasubrahmanyam"),
+            ("food-south-breakfast","Dosai","Dosa"),
+            ("food-kerala-sadya","Aviyal","Avial"),
+            ("religion-tamil-temples","Palani","Palani Murugan Temple"),
+            ("lifestyle-chennai-malls","Forum Vijaya","Nexus Vijaya Mall"),
+            ("lifestyle-south-indian-restaurants","A2B","Adyar Ananda Bhavan"),
+        ]
+        for qid, raw, name in examples:
+            with self.subTest(qid=qid,raw=raw):
+                result=self.strict.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],name)
+        for qid,raw in [("geo-indian-states","Delhi"),("cinema-tamil-2024","Jailer"),
+                        ("culture-classical-dance","Bhangra"),("music-female-playback-award","SPB")]:
+            self.assertNotEqual(self.strict.validate(qid,raw)["status"],"accepted")
 
     def test_native_scripts_and_suffixes(self):
         for qid,answer,name in [

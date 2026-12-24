@@ -20,10 +20,11 @@ def _available(db, catalog, now):
 
 def prompts(db, catalog, *, now=None):
     available = _available(db, catalog, now)
-    SystemRandom().shuffle(available)
-    return [{"question_id":q["id"], "prompt":q["prompt"], "category":q["category"],
+    by_id = {q["id"]: q for q in available}
+    ids = daily.balanced_questions(available, SystemRandom().randrange(1 << 30))
+    return [{"question_id":q["id"], "prompt":q["prompt"], "category":daily.question_category(q),
              "accepted_scope":q.get("accepted_scope",""), "ranked":False}
-            for q in available[:daily.DEFAULT_QUESTIONS]]
+            for q in (by_id[qid] for qid in ids)]
 
 
 def check(db, catalog, question_id, answer, *, now=None):

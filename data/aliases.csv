@@ -249,3 +249,283 @@ tg-wanaparthy,వనపర్తి,curated_pending_native_speaker_review
 tg-warangal,వరంగల్,curated_pending_native_speaker_review
 tg-yadadri-bhuvanagiri,Yadadri Bhongir,curated_pending_native_speaker_review
 tg-yadadri-bhuvanagiri,యాదాద్రి భువనగిరి,curated_pending_native_speaker_review
+geo-indian-states-tamil-nadu,TN,reviewed
+geo-indian-states-kerala,KL,reviewed
+geo-indian-states-karnataka,KA,reviewed
+geo-indian-states-andhra-pradesh,AP,reviewed
+geo-indian-states-andhra-pradesh,Andhra,reviewed
+geo-indian-states-telangana,TG,reviewed
+geo-indian-states-telangana,TS,reviewed
+geo-indian-states-west-bengal,WB,reviewed
+geo-indian-states-uttar-pradesh,UP,reviewed
+geo-indian-states-madhya-pradesh,MP,reviewed
+geo-indian-states-odisha,Orissa,reviewed
+geo-indian-states-himachal-pradesh,HP,reviewed
+geo-indian-states-uttarakhand,Uttaranchal,reviewed
+geo-indian-states-chhattisgarh,Chattisgarh,reviewed
+geo-south-hill-stations-ooty,Udhagamandalam,reviewed
+geo-south-hill-stations-ooty,Udagamandalam,reviewed
+geo-south-hill-stations-ooty,Ootacamund,reviewed
+geo-south-hill-stations-kodaikanal,Kodai,reviewed
+geo-south-hill-stations-coonoor,Conoor,reviewed
+geo-south-hill-stations-coorg,Kodagu,reviewed
+geo-south-hill-stations-chikmagalur,Chikkamagaluru,reviewed
+geo-south-hill-stations-chikmagalur,Chikkamagalur,reviewed
+geo-south-hill-stations-nandi-hills,Nandidurga,reviewed
+geo-south-hill-stations-araku-valley,Araku,reviewed
+geo-south-hill-stations-yelagiri,Elagiri,reviewed
+geo-south-hill-stations-vagamon,Wagamon,reviewed
+geo-south-hill-stations-peermade,Peerumedu,reviewed
+geo-south-hill-stations-peermade,Peermedu,reviewed
+geo-major-rivers-kaveri,Cauvery,reviewed
+geo-major-rivers-kaveri,Kavery,reviewed
+geo-major-rivers-tapi,Tapti,reviewed
+cinema-tamil-2024-the-greatest-of-all-time,GOAT,reviewed
+cinema-tamil-2024-the-greatest-of-all-time,The GOAT,reviewed
+cinema-tamil-2024-the-greatest-of-all-time,Greatest of All Time,reviewed
+cinema-tamil-2024-viduthalai-part-2,Viduthalai 2,reviewed
+cinema-telugu-2024-guntur-kaaram,Guntur Karam,reviewed
+cinema-telugu-2024-kalki-2898-ad,Kalki,reviewed
+cinema-telugu-2024-kalki-2898-ad,Kalki 2898,reviewed
+cinema-telugu-2024-devara-part-1,Devara,reviewed
+cinema-telugu-2024-devara-part-1,Devara 1,reviewed
+cinema-telugu-2024-pushpa-2-the-rule,Pushpa 2,reviewed
+cinema-telugu-2024-pushpa-2-the-rule,Pushpa The Rule,reviewed
+cinema-telugu-2024-35-chinna-katha-kaadu,35,reviewed
+cinema-telugu-2024-35-chinna-katha-kaadu,35 Chinna Katha Kadhu,reviewed
+cinema-malayalam-2024-the-goat-life,Aadujeevitham,reviewed
+cinema-malayalam-2024-the-goat-life,Aadu Jeevitham,reviewed
+cinema-malayalam-2024-the-goat-life,Goat Life,reviewed
+cinema-malayalam-2024-kishkindha-kaandam,Kishkindha Kandam,reviewed
+cinema-malayalam-2024-barroz-guardian-of-treasures,Barroz,reviewed
+cinema-kannada-2024-behind-the-scenes-bts,Behind The Scenes,reviewed
+cinema-kannada-2024-behind-the-scenes-bts,BTS,reviewed
+music-carnatic-instruments-veena,Vina,reviewed
+music-carnatic-instruments-veena,Saraswati Veena,reviewed
+music-carnatic-instruments-veena,Saraswathi Veena,reviewed
+music-carnatic-instruments-flute,Venu,reviewed
+music-carnatic-instruments-flute,Pullanguzhal,reviewed
+music-carnatic-instruments-mridangam,Mridang,reviewed
+music-carnatic-instruments-mridangam,Mrudangam,reviewed
+music-carnatic-instruments-nadaswaram,Nagaswaram,reviewed
+music-carnatic-instruments-nadaswaram,Nadhaswaram,reviewed
+music-carnatic-instruments-kanjira,Khanjira,reviewed
+music-carnatic-instruments-morsing,Mukharsing,reviewed
+music-carnatic-instruments-morsing,Morchang,reviewed
+music-male-playback-award-s-p-balasubrahmanyam,SPB,reviewed
+music-male-playback-award-s-p-balasubrahmanyam,SP Balasubramaniam,reviewed
+music-male-playback-award-s-p-balasubrahmanyam,S P Balasubramanyam,reviewed
+music-male-playback-award-s-p-balasubrahmanyam,SP Bala,reviewed
+music-male-playback-award-k-j-yesudas,Yesudas,reviewed
+music-male-playback-award-k-j-yesudas,KJ Yesudass,reviewed
+music-male-playback-award-mohammed-rafi,Mohammad Rafi,reviewed
+music-male-playback-award-mohammed-rafi,Rafi,reviewed
+music-male-playback-award-rajkumar,Dr Rajkumar,reviewed
+music-male-playback-award-rajkumar,Dr Raj Kumar,reviewed
+music-male-playback-award-p-unni-krishnan,Unnikrishnan,reviewed
+music-male-playback-award-m-g-sreekumar,MG Srikumar,reviewed
+music-male-playback-award-jayachandran,P Jayachandran,reviewed
+music-male-playback-award-bhimsen-joshi,Pandit Bhimsen Joshi,reviewed
+music-male-playback-award-sachin-dev-burman,S D Burman,reviewed
+music-male-playback-award-sachin-dev-burman,SD Burman,reviewed
+music-female-playback-award-shreya-ghoshal,Shreya Goshal,reviewed
+music-female-playback-award-k-s-chithra,KS Chitra,reviewed
+music-female-playback-award-k-s-chithra,Chitra,reviewed
+music-female-playback-award-k-s-chithra,Chithra,reviewed
+music-female-playback-award-s-janaki,Janaki,reviewed
+music-female-playback-award-p-susheela,P Sushila,reviewed
+music-female-playback-award-p-susheela,Susheela,reviewed
+music-female-playback-award-p-susheela,Sushila,reviewed
+music-female-playback-award-lata-mangeshkar,Latha Mangeshkar,reviewed
+music-female-playback-award-vani-jairam,Vani Jayaram,reviewed
+music-female-playback-award-bhavatharini,Bhavatharani,reviewed
+music-female-playback-award-bhavatharini,Bhavadharini,reviewed
+music-female-playback-award-bombay-jayashri,Bombay Jayashree,reviewed
+music-female-playback-award-k-b-sundarambal,Sundarambal,reviewed
+music-female-playback-award-sandhya-mukhopadhyay,Sandhya Mukherjee,reviewed
+music-female-playback-award-roopa-ganguly,Rupa Ganguly,reviewed
+food-kerala-sadya-avial,Aviyal,reviewed
+food-kerala-sadya-pappadam,Pappad,reviewed
+food-kerala-sadya-pappadam,Papad,reviewed
+food-kerala-sadya-pappadam,Appalam,reviewed
+food-kerala-sadya-pappadam,Pappadum,reviewed
+food-kerala-sadya-kaalan,Kalan,reviewed
+food-kerala-sadya-pulissery,Puliseri,reviewed
+food-kerala-sadya-pulissery,Pulisherry,reviewed
+food-kerala-sadya-koottukari,Kootu curry,reviewed
+food-kerala-sadya-koottukari,Kootucurry,reviewed
+food-kerala-sadya-inji-curry,Puli inji,reviewed
+food-kerala-sadya-inji-curry,Inchi kari,reviewed
+food-kerala-sadya-inji-curry,Inji kari,reviewed
+food-kerala-sadya-sharkara-varatti,Sarkara upperi,reviewed
+food-kerala-sadya-sharkara-varatti,Sharkara upperi,reviewed
+food-south-breakfast-idli,Idly,reviewed
+food-south-breakfast-idli,Iddli,reviewed
+food-south-breakfast-dosa,Dosai,reviewed
+food-south-breakfast-dosa,Dosay,reviewed
+food-south-breakfast-dosa,Dhosai,reviewed
+food-south-breakfast-dosa,Dose,reviewed
+food-south-breakfast-dosa,Plain dosa,reviewed
+food-south-breakfast-vada,Vadai,reviewed
+food-south-breakfast-vada,Medu vada,reviewed
+food-south-breakfast-vada,Medhu vadai,reviewed
+food-south-breakfast-vada,Uzhunnu vada,reviewed
+food-south-breakfast-pongal,Ven pongal,reviewed
+food-south-breakfast-pongal,Khara pongal,reviewed
+food-south-breakfast-upma,Uppuma,reviewed
+food-south-breakfast-upma,Uppittu,reviewed
+food-south-breakfast-poori,Puri,reviewed
+food-south-breakfast-idiyappam,String hoppers,reviewed
+food-south-breakfast-idiyappam,Nool puttu,reviewed
+food-south-breakfast-idiyappam,Sevai,reviewed
+food-south-breakfast-uttapam,Uthappam,reviewed
+food-south-breakfast-uttapam,Oothappam,reviewed
+food-south-breakfast-uttapam,Uttappa,reviewed
+food-south-breakfast-masala-dosa,Masala dosai,reviewed
+food-south-breakfast-masala-dosa,Masala dose,reviewed
+food-south-breakfast-thayir-vadai,Curd vada,reviewed
+food-south-breakfast-thayir-vadai,Dahi vada,reviewed
+food-south-breakfast-parotta,Porotta,reviewed
+food-south-breakfast-parotta,Barotta,reviewed
+food-south-breakfast-bisi-bele-bath,Bisi bele bhaat,reviewed
+culture-classical-dance-bharatanatyam,Bharatnatyam,reviewed
+culture-classical-dance-bharatanatyam,Bharatha Natyam,reviewed
+culture-classical-dance-mohiniyattam,Mohiniattam,reviewed
+culture-classical-dance-odissi,Orissi,reviewed
+culture-classical-dance-sattriya,Satriya,reviewed
+culture-harvest-festivals-pongal,Thai Pongal,reviewed
+culture-harvest-festivals-pongal,Makara Pongal,reviewed
+culture-harvest-festivals-makar-sankranti,Sankranti,reviewed
+culture-harvest-festivals-makar-sankranti,Makara Sankranthi,reviewed
+culture-harvest-festivals-makar-sankranti,Sankranthi,reviewed
+culture-harvest-festivals-makar-sankranti,Uttarayan,reviewed
+culture-harvest-festivals-baisakhi,Vaisakhi,reviewed
+culture-harvest-festivals-bihu,Magh Bihu,reviewed
+culture-harvest-festivals-bihu,Bhogali Bihu,reviewed
+culture-harvest-festivals-bihu,Rongali Bihu,reviewed
+religion-vishnu-avatars-rama,Ram,reviewed
+religion-vishnu-avatars-rama,Sri Rama,reviewed
+religion-vishnu-avatars-rama,Ramachandra,reviewed
+religion-vishnu-avatars-krishna,Sri Krishna,reviewed
+religion-vishnu-avatars-krishna,Kannan,reviewed
+religion-vishnu-avatars-narasimha,Narasimhar,reviewed
+religion-vishnu-avatars-narasimha,Narasimhan,reviewed
+religion-vishnu-avatars-narasimha,Narasinha,reviewed
+religion-vishnu-avatars-varaha,Varahar,reviewed
+religion-vishnu-avatars-vamana,Vaman,reviewed
+religion-vishnu-avatars-parashurama,Parasurama,reviewed
+religion-vishnu-avatars-parashurama,Parshuram,reviewed
+religion-vishnu-avatars-buddha,Gautama Buddha,reviewed
+religion-vishnu-avatars-balarama,Balram,reviewed
+religion-vishnu-avatars-balarama,Balaraman,reviewed
+lifestyle-chennai-malls-phoenix-marketcity,Phoenix,reviewed
+lifestyle-chennai-malls-phoenix-marketcity,Phoenix Mall,reviewed
+lifestyle-chennai-malls-express-avenue,EA,reviewed
+lifestyle-chennai-malls-express-avenue,EA Mall,reviewed
+lifestyle-chennai-malls-express-avenue,Express Avenue Mall,reviewed
+lifestyle-chennai-malls-vr-chennai,VR,reviewed
+lifestyle-chennai-malls-vr-chennai,VR Mall,reviewed
+lifestyle-chennai-malls-vr-chennai,Virtuous Retail Mall,reviewed
+lifestyle-chennai-malls-nexus-vijaya-mall,Forum Vijaya Mall,reviewed
+lifestyle-chennai-malls-nexus-vijaya-mall,Forum Vijaya,reviewed
+lifestyle-chennai-malls-nexus-vijaya-mall,Vijaya Mall,reviewed
+lifestyle-chennai-malls-nexus-vijaya-mall,Nexus Vijaya,reviewed
+lifestyle-chennai-malls-nexus-vijaya-mall,Forum Mall,reviewed
+lifestyle-chennai-malls-spencer-plaza,Spencers Plaza,reviewed
+lifestyle-chennai-malls-spencer-plaza,Spencer,reviewed
+lifestyle-chennai-malls-spencer-plaza,Spencer Mall,reviewed
+lifestyle-chennai-malls-ampa-skyone,Ampa Skywalk,reviewed
+lifestyle-chennai-malls-ampa-skyone,Skywalk,reviewed
+lifestyle-chennai-malls-ampa-skyone,Ampa Mall,reviewed
+lifestyle-chennai-malls-the-marina-mall,Marina Mall,reviewed
+lifestyle-chennai-malls-the-marina-mall,Grand Marina Mall,reviewed
+lifestyle-chennai-malls-chennai-citi-centre,City Centre,reviewed
+lifestyle-chennai-malls-chennai-citi-centre,Citi Centre,reviewed
+lifestyle-chennai-malls-chennai-citi-centre,Chennai City Center,reviewed
+lifestyle-chennai-malls-palladium-mall,Palladium,reviewed
+lifestyle-chennai-malls-grand-square-mall,Grand Square,reviewed
+lifestyle-chennai-malls-chandra-metro-mall,Chandra Metro,reviewed
+lifestyle-chennai-malls-spectrum-the-grand-venus-mall,Spectrum Mall,reviewed
+lifestyle-chennai-malls-spectrum-the-grand-venus-mall,Grand Venus Mall,reviewed
+lifestyle-chennai-malls-ramee-mall,Ramee,reviewed
+lifestyle-chennai-malls-ispahani-centre,Ispahani Center,reviewed
+religion-tamil-temples-meenakshi-amman-temple,Meenakshi Temple,reviewed
+religion-tamil-temples-meenakshi-amman-temple,Madurai Meenakshi Temple,reviewed
+religion-tamil-temples-meenakshi-amman-temple,Madurai Meenakshi,reviewed
+religion-tamil-temples-brihadeeswarar-temple,Brihadisvara Temple,reviewed
+religion-tamil-temples-brihadeeswarar-temple,Brihadeeshwara Temple,reviewed
+religion-tamil-temples-brihadeeswarar-temple,Thanjavur Big Temple,reviewed
+religion-tamil-temples-brihadeeswarar-temple,Tanjore Big Temple,reviewed
+religion-tamil-temples-brihadeeswarar-temple,Peruvudaiyar Kovil,reviewed
+religion-tamil-temples-ramanathaswamy-temple,Rameswaram Temple,reviewed
+religion-tamil-temples-ramanathaswamy-temple,Rameshwaram Temple,reviewed
+religion-tamil-temples-kapaleeshwarar-temple,Kapaleeswarar Temple,reviewed
+religion-tamil-temples-kapaleeshwarar-temple,Mylapore Kapaleeswarar Temple,reviewed
+religion-tamil-temples-nataraja-temple,Chidambaram Temple,reviewed
+religion-tamil-temples-nataraja-temple,Chidambaram Nataraja Temple,reviewed
+religion-tamil-temples-arunachaleswarar-temple,Annamalaiyar Temple,reviewed
+religion-tamil-temples-arunachaleswarar-temple,Arunachala Temple,reviewed
+religion-tamil-temples-arunachaleswarar-temple,Tiruvannamalai Temple,reviewed
+religion-tamil-temples-andal-temple,Srivilliputhur Andal Temple,reviewed
+religion-tamil-temples-andal-temple,Srivilliputhur Temple,reviewed
+religion-tamil-temples-kumari-amman-temple,Kanyakumari Bhagavathy Amman Temple,reviewed
+religion-tamil-temples-airavatesvara-temple,Airavateswara Temple,reviewed
+religion-tamil-temples-airavatesvara-temple,Darasuram Temple,reviewed
+religion-tamil-temples-gangaikonda-cholapuram-temple,Gangaikondacholapuram,reviewed
+religion-tamil-temples-gangaikonda-cholapuram-temple,Gangaikonda Choleeswarar Temple,reviewed
+religion-tamil-temples-shore-temple,Mahabalipuram Shore Temple,reviewed
+religion-tamil-temples-shore-temple,Mamallapuram Shore Temple,reviewed
+religion-tamil-temples-palani-murugan-temple,Palani,reviewed
+religion-tamil-temples-palani-murugan-temple,Pazhani,reviewed
+religion-tamil-temples-palani-murugan-temple,Dhandayuthapani Swamy Temple,reviewed
+religion-tamil-temples-palani-murugan-temple,Palani Temple,reviewed
+religion-tamil-temples-tiruchendur-murugan-temple,Tiruchendur,reviewed
+religion-tamil-temples-tiruchendur-murugan-temple,Thiruchendur,reviewed
+religion-tamil-temples-tiruchendur-murugan-temple,Thiruchendur Murugan Temple,reviewed
+religion-tamil-temples-tiruttani-murugan-temple,Thiruttani,reviewed
+religion-tamil-temples-tiruttani-murugan-temple,Tiruttani,reviewed
+religion-tamil-temples-tiruttani-murugan-temple,Tiruttani Subramaniya Swamy Temple,reviewed
+religion-tamil-temples-thiruparankundram-murugan-temple,Thiruparankundram,reviewed
+religion-tamil-temples-thiruparankundram-murugan-temple,Tirupparankundram,reviewed
+religion-tamil-temples-thiruparankundram-murugan-temple,Thirupparankundram Murugan Temple,reviewed
+religion-tamil-temples-swamimalai-murugan-temple,Swamimalai,reviewed
+religion-tamil-temples-swamimalai-murugan-temple,Swamimalai Temple,reviewed
+religion-tamil-temples-pazhamudircholai-murugan-temple,Pazhamudircholai,reviewed
+religion-tamil-temples-pazhamudircholai-murugan-temple,Pazhamudhircholai,reviewed
+religion-tamil-temples-pazhamudircholai-murugan-temple,Pazhamudirsolai Temple,reviewed
+religion-tamil-temples-sri-ranganathaswamy-temple,Srirangam,reviewed
+religion-tamil-temples-sri-ranganathaswamy-temple,Srirangam Temple,reviewed
+religion-tamil-temples-sri-ranganathaswamy-temple,Ranganatha Swamy Temple,reviewed
+religion-tamil-temples-sri-ranganathaswamy-temple,Ranganathaswamy Temple,reviewed
+food-south-breakfast-neer-dosa,Neer dose,reviewed
+food-south-breakfast-set-dosa,Set dose,reviewed
+food-south-breakfast-akki-rotti,Akki roti,reviewed
+lifestyle-south-indian-restaurants-saravanaa-bhavan,Saravana Bhavan,reviewed
+lifestyle-south-indian-restaurants-saravanaa-bhavan,Hotel Saravana Bhavan,reviewed
+lifestyle-south-indian-restaurants-saravanaa-bhavan,HSB,reviewed
+lifestyle-south-indian-restaurants-mavalli-tiffin-rooms,MTR,reviewed
+lifestyle-south-indian-restaurants-mavalli-tiffin-rooms,Mavalli Tiffin Room,reviewed
+lifestyle-south-indian-restaurants-dindigul-thalappakatti,Thalappakatti,reviewed
+lifestyle-south-indian-restaurants-dindigul-thalappakatti,Thalapakatti,reviewed
+lifestyle-south-indian-restaurants-dindigul-thalappakatti,Dindigul Thalapakatti,reviewed
+lifestyle-south-indian-restaurants-dindigul-thalappakatti,Thalappakatti Biriyani,reviewed
+lifestyle-south-indian-restaurants-junior-kuppanna,Junior Kuppana,reviewed
+lifestyle-south-indian-restaurants-junior-kuppanna,Kuppanna,reviewed
+lifestyle-south-indian-restaurants-naadbramha-idli,Naad Brahma Idli,reviewed
+lifestyle-south-indian-restaurants-adyar-ananda-bhavan,A2B,reviewed
+lifestyle-south-indian-restaurants-adyar-ananda-bhavan,AAB,reviewed
+lifestyle-south-indian-restaurants-adyar-ananda-bhavan,Adayar Ananda Bhavan,reviewed
+lifestyle-south-indian-restaurants-rice-express-by-shero,Rice Express,reviewed
+lifestyle-south-indian-restaurants-sangeetha-veg-restaurant,Sangeetha,reviewed
+lifestyle-south-indian-restaurants-sangeetha-veg-restaurant,Sangeetha Veg,reviewed
+lifestyle-south-indian-restaurants-sangeetha-veg-restaurant,Sangeetha Restaurants,reviewed
+lifestyle-south-indian-restaurants-vasudev-adiga-s,Adigas,reviewed
+lifestyle-south-indian-restaurants-vasudev-adiga-s,Vasudev Adigas,reviewed
+lifestyle-south-indian-restaurants-the-idli-xpress,Idli Xpress,reviewed
+lifestyle-south-indian-restaurants-murugan-idli-shop,Murugan Idly Shop,reviewed
+lifestyle-south-indian-restaurants-murugan-idli-shop,Murugan Idli,reviewed
+lifestyle-south-indian-restaurants-nithya-amirtham,Nithya Amirtham Sweets,reviewed
+lifestyle-south-indian-restaurants-nandhini,Nandhini Deluxe,reviewed
+lifestyle-south-indian-restaurants-idc-kitchen,IDC,reviewed
+lifestyle-south-indian-restaurants-the-filter-coffee,Filter Coffee,reviewed
+lifestyle-south-indian-restaurants-the-rameshwaram-cafe,Rameshwaram Cafe,reviewed

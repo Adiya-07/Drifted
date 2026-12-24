@@ -8,6 +8,7 @@ import sys
 import tempfile
 import unittest
 from concurrent.futures import ThreadPoolExecutor
+from collections import Counter
 from contextlib import closing
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -68,12 +69,47 @@ class DailyTests(unittest.TestCase):
             daily.today(self.db,now=before.replace(tzinfo=None))
 
     def test_default_rotation(self):
-        ids = daily.default_questions(self.catalog,DAY)
-        self.assertEqual(len(set(ids)),7)
-        self.assertEqual(sum(q.startswith("district-") for q in ids),2)
-        self.assertEqual(sum(q.startswith("cinema-") for q in ids),5)
-        self.assertEqual(ids,daily.default_questions(self.catalog,DAY))
-        self.assertNotEqual(ids,daily.default_questions(self.catalog,DAY+timedelta(days=1)))
+        lookup={q["id"]:q for q in self.catalog["questions"]}
+        history=[]
+        special_count=0
+        food_pair=False
+        seen=set()
+        for offset in range(90):
+            day=DAY+timedelta(days=offset)
+            ids=daily.default_questions(self.catalog,day)
+            self.assertEqual(ids,daily.default_questions(self.catalog,day))
+            self.assertEqual(len(set(ids)),7)
+            questions=[lookup[qid] for qid in ids]
+            counts=Counter(daily.question_category(q) for q in questions)
+            self.assertEqual((counts["geography"],counts["cinema"],counts["music"]),(2,2,1))
+            self.assertEqual(sum(counts[c] for c in daily.EXTRA_CATEGORIES),2)
+            specialist=sum(map(daily.specialist_question,questions))
+            self.assertLessEqual(specialist,1)
+            self.assertLessEqual(sum(qid.startswith("district-") for qid in ids),1)
+            special_count+=specialist
+            seen.update(counts)
+            food_pair |= counts["food"]==2
+            history.append(tuple(ids))
+        self.assertEqual(seen,{"geography","cinema","music",*daily.EXTRA_CATEGORIES})
+        self.assertTrue(food_pair)
+        self.assertGreater(special_count,0)
+        self.assertLess(special_count,45)
+        self.assertGreater(len(set(history)),30)
+
+    def test_practice_balanced_when_daily_is_excluded(self):
+        lookup={q["id"]:q for q in self.catalog["questions"]}
+        for offset in range(14):
+            today=set(daily.default_questions(self.catalog,DAY+timedelta(days=offset)))
+            available=[q for q in lookup.values() if q["id"] not in today]
+            for seed in range(12):
+                ids=daily.balanced_questions(available,seed)
+                self.assertEqual(len(set(ids)),7)
+                self.assertFalse(today.intersection(ids))
+                questions=[lookup[qid] for qid in ids]
+                counts=Counter(daily.question_category(q) for q in questions)
+                self.assertEqual((counts["geography"],counts["cinema"],counts["music"]),(2,2,1))
+                self.assertEqual(sum(counts[c] for c in daily.EXTRA_CATEGORIES),2)
+                self.assertLessEqual(sum(map(daily.specialist_question,questions)),1)
 
     def test_today_does_not_publish(self):
         self.assertEqual(daily.today(self.db,now=NOW)["status"],"not_published")
@@ -488,7 +524,7 @@ class DailyTests(unittest.TestCase):
             self.publish(ids[:11])
         card=self.publish(ids[:10])
         self.assertEqual(card["question_count"],10)
-        small={**self.catalog,"questions":self.catalog["questions"][:2]}
+        small={**self.catalog,"questions":[q for q in self.catalog["questions"] if not daily.specialist_question(q)][:2]}
         self.assertEqual(len(daily.default_questions(small,DAY)),2)
 
     def test_concurrent_timeout_idempotent(self):
