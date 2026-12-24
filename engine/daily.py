@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import math
+import random
 import sqlite3
 from contextlib import contextmanager
 from datetime import date, datetime, time, timedelta, timezone
@@ -90,9 +91,6 @@ def _window(day):
             "ends_at":datetime.combine(day+timedelta(days=1),time.min,IST).isoformat(),
             "timezone":TIMEZONE_NAME}
 
-EXTRA_CATEGORIES = ("food", "culture", "religion", "lifestyle")
-
-
 def question_category(question):
     """Old composer filmographies belong to music without altering frozen data."""
     kinds = question.get("filmography", {}).get("credit_kinds", ())
@@ -105,75 +103,69 @@ def specialist_question(question):
     return bool(question.get("filmography") or question.get("specialist"))
 
 
-def balanced_questions(questions, seed):
-    """Select 2 geography, 2 cinema, 1 music and 2 rotating everyday topics.
+# Keep question fingerprints intact: the old, readily answerable prompts can
+# join the casual rotation without rewriting historical catalog entries.
+CASUAL_LEGACY = {
+    "geo-indian-states": "geography",
+    "geo-south-hill-stations": "geography",
+    "food-south-breakfast": "regional",
+    "culture-harvest-festivals": "regional",
+}
 
-    Calendar dates supply the daily seed; practice supplies a random seed.
-    In the full catalog at most one specialist prompt appears per round.
-    A smaller or custom catalog falls back to available distinct prompts.
+
+def round_pool(question):
+    return question.get("round_pool", CASUAL_LEGACY.get(question["id"]))
+
+
+def balanced_questions(questions, seed):
+    """Seven quick, open-response prompts; difficulty comes from rarity.
+
+    Standard catalog: four everyday, one geography, one broad entertainment,
+    and one Indian food/culture prompt. Detailed filmographies, dates, awards
+    and local directories are available for custom curation, not default rounds.
+    Daily and practice use the same planner; only their seeds/exclusions differ.
     """
     pool = sorted(questions, key=lambda q: q["id"])
-    if not pool:
-        return []
+    random.Random(seed).shuffle(pool)
     selected = []
 
-    def pick(category=None, *, specialist=False, predicate=lambda q: True, offset=0):
-        options = [q for q in pool if q not in selected
-                   and (category is None or question_category(q) == category)
-                   and specialist_question(q) == specialist and predicate(q)]
-        if options:
-            q = options[(seed + offset) % len(options)]
+    def pick(group=None, *, categories=None, limit=True):
+        for q in pool:
+            if q in selected or specialist_question(q):
+                continue
+            if group is not None and round_pool(q) != group:
+                continue
+            category = question_category(q)
+            if categories is not None and category not in categories:
+                continue
+            if limit and sum(question_category(x) == category for x in selected) >= 2:
+                continue
             selected.append(q)
             return q
         return None
 
-    # Prefer broader geography first. Never ask two district questions if
-    # another geography topic is available.
-    non_district = lambda q: not q["id"].startswith("district-")
-    district = lambda q: q["id"].startswith("district-")
-    pick("geography", predicate=non_district) or pick("geography")
-    prefer = non_district if seed % 3 == 0 else district
-    pick("geography", predicate=prefer, offset=1) or pick("geography", offset=1)
-
-    # Only occasionally surface the older detailed actor/director/composer
-    # prompts, and never both in the same round.
-    special_category = {0: "cinema", 3: "music"}.get(seed % 6)
-    for category, count in (("cinema", 2), ("music", 1)):
-        for i in range(count):
-            if category == special_category and i == count - 1 and not any(map(specialist_question, selected)):
-                if pick(category, specialist=True, offset=seed // 6):
-                    continue
-            if not pick(category, offset=i) and not any(map(specialist_question, selected)):
-                pick(category, specialist=True, offset=i)
-
-    # Every fourth seed prefers a food pair; otherwise mix everyday topics.
-    if seed % 4 == 0:
-        extra_order = ("food", "food", "culture", "religion", "lifestyle")
-    else:
-        start = seed % len(EXTRA_CATEGORIES)
-        extra_order = EXTRA_CATEGORIES[start:] + EXTRA_CATEGORIES[:start]
-    extra_count = 0
-    for category in extra_order:
-        if pick(category, offset=seed // 4):
-            extra_count += 1
-            if extra_count == 2:
-                break
-
-    # Small/custom catalogs still work; use non-specialist prompts first.
+    # Reserve the regional slot first to prevent three food questions.
+    regional = pick("regional")
+    geography = pick("geography")
+    entertainment = pick("entertainment")
+    everyday = [
+        pick("everyday", categories={"food"}),
+        pick("everyday", categories={"lifestyle"}),
+        pick("everyday", categories={"nature", "sports"}),
+        pick("everyday"),
+    ]
+    # Small or third-party catalogs may lack these pools; maintain useful
+    # fallback behavior without promoting multiple specialist questions.
     while len(selected) < min(DEFAULT_QUESTIONS, len(pool)):
-        if not pick(offset=len(selected)):
+        if not (pick("everyday") or pick(limit=False)):
             break
-    if len(selected) < min(DEFAULT_QUESTIONS, len(pool)) and not any(map(specialist_question, selected)):
-        pick(specialist=True)
-    # Do not fill a short round with several niche filmographies.
-    # Interleave categories so the player does not receive blocks of cinema.
-    ordered = []
-    for category in ("geography", "cinema", "music", "extra", "geography", "cinema", "extra"):
-        for q in selected:
-            if q not in ordered and (question_category(q) == category or
-                                     (category == "extra" and question_category(q) in EXTRA_CATEGORIES)):
-                ordered.append(q)
-                break
+    if len(selected) < min(DEFAULT_QUESTIONS, len(pool)):
+        special = next((q for q in pool if specialist_question(q) and q not in selected), None)
+        if special is not None:
+            selected.append(special)
+    ordered = [everyday[0], geography, everyday[1], entertainment,
+               everyday[2], regional, everyday[3]]
+    ordered = [q for q in ordered if q is not None]
     ordered.extend(q for q in selected if q not in ordered)
     return [q["id"] for q in ordered]
 

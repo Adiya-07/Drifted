@@ -40,7 +40,7 @@ async function guest(){if(!S.token){const r=await api("/session",{method:"POST",
 function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=screen==="intro";for(const id of ["intro","play","reveal","end"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){$("hint").textContent=text;$("hint").classList.toggle("err",err)}
-function clearAnswer(clear=true){S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();hint();if(clear)$("ans").value=""}
+function clearAnswer(clear=true){$("sub").textContent="Drop it";S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();hint();if(clear)$("ans").value=""}
 function remaining(){
   if(S.mode==="practice"&&S.practice)return S.practice.deadline===null?null:Math.max(0,S.practice.deadline-performance.now());
   if(!S.clock)return null;return remainingMilliseconds(S.clock.deadline,S.clock.server,S.clock.received,performance.now());
@@ -175,16 +175,36 @@ async function startDaily(){
 }
 function unresolved(match,raw,body){
   clearAnswer(false);
-  hint(match.status==="not_found"?"That's not on this chart. Try another before the line runs out.":match.message,true);
-  for(const candidate of match.candidates||[]){
-    const btn=document.createElement("button");btn.type="button";btn.textContent=candidate.name||candidate.answer?.name;
-    btn.addEventListener("click",()=>{if(S.busy||remaining()===0)return;$("ans").value=btn.textContent;$("ans").focus()});
-    $("suggestions").append(btn);
+  const candidates=match.candidates||[];
+  if(match.status==="confirm"&&candidates.length===1){
+    // Never award points for a guess: fill the suggested canonical answer
+    // and leave the player in control of their next explicit submission.
+    const corrected=candidates[0].name||candidates[0].answer?.name;
+    if(corrected){
+      $("ans").value=corrected;
+      $("sub").textContent="Confirm";
+      hint("“"+raw+"” → “"+corrected+"” · Press Enter to confirm or edit.");
+    }
+  }else{
+    hint(match.status==="not_found"?"That's not on this chart. Try another before the line runs out.":match.message,true);
+    for(const candidate of candidates){
+      const btn=document.createElement("button");btn.type="button";btn.textContent=candidate.name||candidate.answer?.name;
+      btn.addEventListener("click",()=>{
+        if(S.busy||remaining()===0)return;
+        $("ans").value=btn.textContent;
+        $("suggestions").replaceChildren();
+        $("sub").textContent="Confirm";
+        hint("Press Enter to confirm or edit.");
+        $("ans").focus({preventScroll:true});
+      });
+      $("suggestions").append(btn);
+    }
   }
   if(S.mode==="daily"&&["not_found","confirm","ambiguous"].includes(match.status)){
     S.report={challenge_id:body.challenge_id,position:body.position,answer:raw};$("report").hidden=false;
   }
 }
+
 async function submit(skip=false){
   if(S.busy||S.screen!=="play"||remaining()===0)return;
   const raw=$("ans").value.trim();if(!skip&&!raw)return;
@@ -288,6 +308,7 @@ async function copy(){
 function surface(){if(S.busy||["play","reveal"].includes(S.screen))return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
 $("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",startPractice);
 $("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
+$("ans").addEventListener("input",()=>clearAnswer(false));
 $("f").addEventListener("submit",e=>{e.preventDefault();void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
 $("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);
 setInterval(updateClock,100);

@@ -52,7 +52,7 @@ async function withApp(testName,respond,fn,{animated=false}={}){
     if(navDesc)Object.defineProperty(globalThis,"navigator",navDesc);else delete globalThis.navigator;
   }
 }
-test("daily controller: start, suggestion, report, accept, skip, share",async()=>{
+test("daily controller: autofill a single correction, confirm by Enter, skip, share",async()=>{
   let attempts=0;
   await withApp("daily",async(path,body)=>{
     switch(path){
@@ -72,10 +72,14 @@ test("daily controller: start, suggestion, report, accept, skip, share",async()=
     assert.equal($("s-play").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");assert.equal($("secs").textContent,"25s");
     assert.equal($("prompt-track").children.length,2);assert.equal($("prompt-track").children[0].className,"current");
     $("ans").value="Coimbatoree";$("f").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("suggestions").children.length,1);assert.equal($("report").hidden,false);
+    assert.equal($("suggestions").children.length,0);assert.equal($("report").hidden,false);
+    assert.equal($("ans").value,"Coimbatore");assert.equal($("sub").textContent,"Confirm");
+    assert.match($("hint").textContent,/Coimbatoree.*Coimbatore.*Press Enter/);
+    assert.equal(calls.filter(c=>c.path==="/daily/answer").length,1);
     await $("report").listeners.click();assert.equal($("report").hidden,true);
-    $("suggestions").children[0].listeners.click();assert.equal($("ans").value,"Coimbatore");
     $("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal(calls.filter(c=>c.path==="/daily/answer").at(-1).body.answer,"Coimbatore");
+    assert.equal($("sub").textContent,"Drop it");
     assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
     assert.match($("legacy-feedback").textContent,/Rare.*75 points/);assert.equal($("ans").disabled,false);
     assert.equal($("prompt-track").children[0].className,"ranked");assert.equal($("prompt-track").children[0].style["--slot"],"var(--t4)");
@@ -176,4 +180,59 @@ test("animated accepted word sinks and sways in its tier color before revealing"
     assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");
     assert.equal($("rdeep").textContent,"Estimated rarity");
   },{animated:true});
+});
+
+
+test("practice typo is filled without a click, stays editable, and does not reset the timer",async()=>{
+  let attempts=0;
+  await withApp("practice-correction",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"casual-fruits",prompt:"Name a fruit."}]};
+    if(path==="/practice/check"){
+      attempts++;
+      if(attempts===1)return {match:{status:"confirm",candidates:[{name:"Mango"}]}};
+      assert.equal(body.answer,"Mango");
+      return {match:{status:"accepted",answer:{name:"Mango"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"common",points:100,policy_id:"editorial-recognition-v1"},game_points:10,points_basis:"estimate"};
+    }
+    throw Error(path);
+  },async({$,calls,clock})=>{
+    await $("practice").listeners.click();clock(12000);
+    $("ans").value="mngo";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("ans").value,"Mango");
+    assert.equal($("sub").textContent,"Confirm");
+    assert.equal($("s-play").hidden,false);
+    assert.equal($("secs").textContent,"13s");
+    assert.equal(calls.filter(c=>c.path==="/practice/check").length,1);
+    $("ans").value="Mango";$("ans").listeners.input();
+    assert.equal($("sub").textContent,"Drop it");assert.equal($("hint").textContent,"");
+    clock(13000);assert.equal($("secs").textContent,"12s");
+    $("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("s-reveal").hidden,false);
+    assert.equal($("score").textContent,"10");
+  });
+});
+
+test("ambiguous alternatives never silently replace the submitted text",async()=>{
+  let attempts=0;
+  await withApp("ambiguous-correction",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"q",prompt:"Name an answer."}]};
+    if(path==="/practice/check"){
+      attempts++;
+      if(attempts===1)return {match:{status:"confirm",message:"Choose the answer you meant.",candidates:[{name:"Honey"},{name:"Pony"}]}};
+      assert.equal(body.answer,"Honey");
+      return {match:{status:"accepted",answer:{name:"Honey"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"common",points:100,policy_id:"editorial-recognition-v1"},game_points:10,points_basis:"estimate"};
+    }
+    throw Error(path);
+  },async({$,calls})=>{
+    await $("practice").listeners.click();$("ans").value="hony";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("ans").value,"hony");assert.equal($("suggestions").children.length,2);
+    $("suggestions").children[0].listeners.click();
+    assert.equal($("ans").value,"Honey");assert.equal($("sub").textContent,"Confirm");
+    assert.equal(calls.filter(c=>c.path==="/practice/check").length,1);
+    $("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("s-reveal").hidden,false);
+  });
 });

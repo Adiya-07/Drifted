@@ -68,48 +68,43 @@ class DailyTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             daily.today(self.db,now=before.replace(tzinfo=None))
 
+    def assert_casual_dive(self, ids, lookup):
+        self.assertEqual(len(set(ids)),7)
+        questions=[lookup[qid] for qid in ids]
+        self.assertEqual(Counter(daily.round_pool(q) for q in questions),
+                         {"everyday":4,"geography":1,"entertainment":1,"regional":1})
+        self.assertFalse(any(map(daily.specialist_question,questions)))
+        categories=Counter(daily.question_category(q) for q in questions)
+        self.assertLessEqual(max(categories.values()),2)
+        self.assertGreaterEqual(len(categories),4)
+        self.assertEqual(daily.round_pool(questions[0]),"everyday")
+
     def test_default_rotation(self):
         lookup={q["id"]:q for q in self.catalog["questions"]}
         history=[]
-        special_count=0
-        food_pair=False
         seen=set()
         for offset in range(90):
             day=DAY+timedelta(days=offset)
             ids=daily.default_questions(self.catalog,day)
             self.assertEqual(ids,daily.default_questions(self.catalog,day))
-            self.assertEqual(len(set(ids)),7)
-            questions=[lookup[qid] for qid in ids]
-            counts=Counter(daily.question_category(q) for q in questions)
-            self.assertEqual((counts["geography"],counts["cinema"],counts["music"]),(2,2,1))
-            self.assertEqual(sum(counts[c] for c in daily.EXTRA_CATEGORIES),2)
-            specialist=sum(map(daily.specialist_question,questions))
-            self.assertLessEqual(specialist,1)
-            self.assertLessEqual(sum(qid.startswith("district-") for qid in ids),1)
-            special_count+=specialist
-            seen.update(counts)
-            food_pair |= counts["food"]==2
+            self.assert_casual_dive(ids,lookup)
+            seen.update(ids)
             history.append(tuple(ids))
-        self.assertEqual(seen,{"geography","cinema","music",*daily.EXTRA_CATEGORIES})
-        self.assertTrue(food_pair)
-        self.assertGreater(special_count,0)
-        self.assertLess(special_count,45)
-        self.assertGreater(len(set(history)),30)
+        # Exercise every accessible question; detailed legacy prompts remain
+        # explicitly selectable, but no longer intrude into default dives.
+        expected={q["id"] for q in lookup.values() if daily.round_pool(q)}
+        self.assertEqual(seen,expected)
+        self.assertGreater(len(set(history)),80)
 
     def test_practice_balanced_when_daily_is_excluded(self):
         lookup={q["id"]:q for q in self.catalog["questions"]}
-        for offset in range(14):
+        for offset in range(21):
             today=set(daily.default_questions(self.catalog,DAY+timedelta(days=offset)))
             available=[q for q in lookup.values() if q["id"] not in today]
-            for seed in range(12):
+            for seed in range(25):
                 ids=daily.balanced_questions(available,seed)
-                self.assertEqual(len(set(ids)),7)
                 self.assertFalse(today.intersection(ids))
-                questions=[lookup[qid] for qid in ids]
-                counts=Counter(daily.question_category(q) for q in questions)
-                self.assertEqual((counts["geography"],counts["cinema"],counts["music"]),(2,2,1))
-                self.assertEqual(sum(counts[c] for c in daily.EXTRA_CATEGORIES),2)
-                self.assertLessEqual(sum(map(daily.specialist_question,questions)),1)
+                self.assert_casual_dive(ids,lookup)
 
     def test_today_does_not_publish(self):
         self.assertEqual(daily.today(self.db,now=NOW)["status"],"not_published")

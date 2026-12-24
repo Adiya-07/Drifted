@@ -34,10 +34,17 @@ class CatalogTests(unittest.TestCase):
                     "food-south-breakfast":20,"culture-classical-dance":8,
                     "culture-harvest-festivals":6,"religion-vishnu-avatars":11,
                     "religion-tamil-temples":20,"lifestyle-chennai-malls":23,
-                    "lifestyle-south-indian-restaurants":35}
+                    "lifestyle-south-indian-restaurants":35,
+                    "casual-asia":50,"casual-clothing":76,"casual-drinks":75,"casual-europe":52,
+                    "casual-film-crew":59,"casual-film-genres":44,"casual-flowers":73,
+                    "casual-footwear-types":48,"casual-fruits":66,"casual-indian-festivals":66,
+                    "casual-indian-snacks":71,"casual-indian-sweets":72,"casual-instruments":74,
+                    "casual-kitchen":69,"casual-pets":52,"casual-spices-herbs":56,
+                    "casual-sports":81,"casual-stationery-items":67,"casual-vegetables":63,
+                    "casual-vehicles":50}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 1652)
+        self.assertEqual(audit(self.catalog)["total_answers"], 2916)
 
     def test_every_canonical_name(self):
         for question in self.catalog["questions"]:
@@ -121,6 +128,57 @@ class CatalogTests(unittest.TestCase):
         result=self.matcher.validate("district-tn","Coimbatoree")
         self.assertEqual(result["status"],"confirm")
         self.assertEqual(result["candidates"][0]["name"],"Coimbatore")
+
+    def test_casual_answers_and_regional_synonyms(self):
+        examples = [
+            ("casual-fruits","nungu","Palmyra fruit"),
+            ("casual-vegetables","vendakkai","Okra"),
+            ("casual-kitchen","mixie","Mixer grinder"),
+            ("casual-clothing","veshti","Dhoti"),
+            ("casual-indian-sweets","ladoo","Laddu"),
+            ("casual-indian-snacks","golgappa","Pani puri"),
+            ("casual-drinks","neer mor","Buttermilk"),
+            ("casual-spices-herbs","hing","Asafoetida"),
+            ("casual-sports","soccer","Football"),
+            ("casual-instruments","nagaswaram","Nadaswaram"),
+            ("casual-stationery-items","rubber","Eraser"),
+            ("casual-vehicles","lorry","Truck"),
+        ]
+        for question,raw,name in examples:
+            with self.subTest(question=question,answer=raw):
+                result=self.strict.validate(question,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],name)
+
+    def test_short_and_long_typos_require_explicit_confirmation(self):
+        for question,raw,name in [
+            ("geo-indian-states","chattigar","Chhattisgarh"),
+            ("casual-fruits","mngo","Mango"),
+            ("casual-fruits","aple","Apple"),
+            ("casual-clothing","shrit","Shirt"),
+            ("casual-indian-sweets","jalbi","Jalebi"),
+        ]:
+            with self.subTest(question=question,answer=raw):
+                result=self.strict.validate(question,raw)
+                self.assertEqual(result["status"],"confirm")
+                self.assertEqual([a["name"] for a in result["candidates"]],[name])
+                self.assertEqual(self.strict.validate(question,name)["status"],"accepted")
+        synthetic=AnswerMatcher({"questions":[{"id":"test","answers":[
+            {"id":"honey","name":"Honey","aliases":[]}
+        ]}]})
+        self.assertEqual(synthetic.validate("test","hony")["status"],"confirm")
+        self.assertEqual(synthetic.validate("test","hony")["candidates"][0]["name"],"Honey")
+        self.assertEqual(synthetic.validate("test","hny")["status"],"not_found")
+        self.assertEqual(self.strict.validate("casual-fruits","zqxv")["status"],"not_found")
+
+    def test_multiple_typo_candidates_are_not_accepted(self):
+        synthetic=AnswerMatcher({"questions":[{"id":"test","answers":[
+            {"id":"honey","name":"Honey","aliases":[]},
+            {"id":"pony","name":"Pony","aliases":[]}
+        ]}]})
+        result=synthetic.validate("test","hony")
+        self.assertEqual(result["status"],"confirm")
+        self.assertEqual({a["name"] for a in result["candidates"]},{"Honey","Pony"})
 
     def test_no_automatic_acceptance_of_unknown_answers(self):
         for answer in ["Pollachi", "Ooty", "Mars", "xyz", "Hyderabad"]:

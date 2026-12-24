@@ -423,6 +423,168 @@
       "publisher": "Junior Kuppanna",
       "kind": "reference_directory",
       "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "casual-fruit-guide": {
+      "url": "https://archive.rhizome.org/artbase/53981/www.choosemyplate.gov/food-groups/fruits.html",
+      "publisher": "Archived USDA MyPlate",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-indian-fruit": {
+      "url": "https://www.nhb.gov.in/KnowledgeCenter/Expansion-of-HVCI/Theme1/Dr-B-N-S-Murthy.pdf",
+      "publisher": "National Horticulture Board",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-fruit-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_culinary_fruits",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-vegetable-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_vegetables",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-utensils": {
+      "url": "https://www.vedantu.com/english/kitchen-utensils-names",
+      "publisher": "Vedantu",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-kitchen-tools": {
+      "url": "https://en.wikipedia.org/wiki/Kitchen_utensil",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-clothes": {
+      "url": "https://en.wikipedia.org/wiki/Clothing",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-footwear": {
+      "url": "https://en.wikipedia.org/wiki/Footwear",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-instrument-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_musical_instruments",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-film-genre": {
+      "url": "https://en.wikipedia.org/wiki/Film_genre",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-crew": {
+      "url": "https://en.wikipedia.org/wiki/Film_crew",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-sweets-fssai": {
+      "url": "https://fssai.gov.in/upload/advisories/2021/07/60f6a6554438dDirection_Indian_Sweets_Snacks_20_07_2021.pdf",
+      "publisher": "FSSAI",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-sweets-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_sweets_and_desserts",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-snacks-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_snack_foods_from_the_Indian_subcontinent",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-south-snacks": {
+      "url": "https://en.wikipedia.org/wiki/South_Indian_snacks",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-drink-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_drinks",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-spice-board": {
+      "url": "https://www.indianspices.com/node/26.html",
+      "publisher": "Spices Board India",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-spices": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_spices",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-sports-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_sports",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-asian-sports": {
+      "url": "https://en.wikipedia.org/wiki/Sports_in_Asia",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-vehicle-list": {
+      "url": "https://en.wikipedia.org/wiki/Motor_vehicle",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-stationery": {
+      "url": "https://www.majesticbookhouse.com/blogs/school-college-guides/essential-stationery-items-for-every-student",
+      "publisher": "Majestic Book House",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-geography-un": {
+      "url": "https://unstats.un.org/unsd/methodology/M49",
+      "publisher": "UN Statistics Division",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-festivals": {
+      "url": "https://en.wikipedia.org/wiki/List_of_festivals_in_India",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-festival-culture": {
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/1711/AU5098.pdf?source=pqals",
+      "publisher": "Lok Sabha",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-flowers": {
+      "url": "https://www.agritech.tnau.ac.in/horticulture/horti_Landscaping_plant%20components.html",
+      "publisher": "Tamil Nadu Agricultural University",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-pet-list": {
+      "url": "https://en.wikipedia.org/wiki/Pet",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
     }
   },
   "questions": [
@@ -1145,6 +1307,314 @@
         "restaurant",
         "restaurants"
       ]
+    },
+    {
+      "id": "casual-fruits",
+      "prompt": "Name a fruit.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 66,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
+      "source_ids": [
+        "casual-fruit-guide",
+        "casual-indian-fruit",
+        "casual-fruit-list"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-vegetables",
+      "prompt": "Name a vegetable.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 63,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
+      "source_ids": [
+        "casual-vegetable-list"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-kitchen",
+      "prompt": "Name a kitchen utensil or appliance.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 69,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-utensils",
+        "casual-kitchen-tools"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-clothing",
+      "prompt": "Name a piece of clothing.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 76,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-clothes"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-footwear-types",
+      "prompt": "Name a type of footwear.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 48,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Footwear worn on the feet, including shoes, sandals, slippers, traditional footwear and socks.",
+      "source_ids": [
+        "casual-footwear"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-instruments",
+      "prompt": "Name a musical instrument.",
+      "category": "music",
+      "scope": "General",
+      "expected_answers": 74,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-instrument-list"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "casual-film-genres",
+      "prompt": "Name a movie genre.",
+      "category": "cinema",
+      "scope": "General",
+      "expected_answers": 44,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Well-established film genres or subgenres count, not individual film titles.",
+      "source_ids": [
+        "casual-film-genre"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "casual-film-crew",
+      "prompt": "Name a job involved in making a movie.",
+      "category": "cinema",
+      "scope": "General",
+      "expected_answers": 59,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-crew"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "casual-indian-sweets",
+      "prompt": "Name an Indian sweet or dessert.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 72,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-sweets-fssai",
+        "casual-sweets-list"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "casual-indian-snacks",
+      "prompt": "Name a snack eaten in India.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 71,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-snacks-list",
+        "casual-south-snacks"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "casual-drinks",
+      "prompt": "Name a non-alcoholic drink.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 75,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-drink-list"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-spices-herbs",
+      "prompt": "Name a spice or herb used in cooking.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 56,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-spice-board",
+        "casual-spices"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-sports",
+      "prompt": "Name a sport.",
+      "category": "sports",
+      "scope": "General",
+      "expected_answers": 81,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-sports-list",
+        "casual-asian-sports"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-vehicles",
+      "prompt": "Name a type of vehicle used on roads.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 50,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-vehicle-list"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-stationery-items",
+      "prompt": "Name a stationery item.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 67,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-stationery"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-asia",
+      "prompt": "Name a country in Asia.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 50,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Countries and commonly identified geographic country-level entities in Asia, including transcontinental Russia and Turkey.",
+      "source_ids": [
+        "casual-geography-un"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "casual-europe",
+      "prompt": "Name a country in Europe.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 52,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "European sovereign states, commonly identified European country-level territories and constituent countries of the UK; conventional transcontinental cases count.",
+      "source_ids": [
+        "casual-geography-un"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "casual-indian-festivals",
+      "prompt": "Name a festival celebrated in India.",
+      "category": "culture",
+      "scope": "General",
+      "expected_answers": 66,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-festivals",
+        "casual-festival-culture"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "casual-flowers",
+      "prompt": "Name a flower.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 73,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-flowers"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-pets",
+      "prompt": "Name an animal people keep as a pet.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 52,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "Animals kept as pets anywhere in the world; this is trivia, not advice on legality or suitability of owning animals.",
+      "source_ids": [
+        "casual-pet-list"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
     }
   ]
 }
