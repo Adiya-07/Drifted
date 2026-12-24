@@ -6,7 +6,7 @@ export const TIERS=Object.freeze({
   common:{name:"Obvious",color:"var(--t1)",rgb:[170,190,205],bar:"▁",points:10},
   familiar:{name:"Familiar",color:"var(--t2)",rgb:[87,226,163],bar:"▂",points:25},
   rare:{name:"Uncommon",color:"var(--t3)",rgb:[94,171,255],bar:"▄",points:50},
-  deep_cut:{name:"Rare",color:"var(--t4)",rgb:[194,145,255],bar:"▆",points:75},
+  deep_cut:{name:"Rare",color:"var(--t4)",rgb:[255,132,119],bar:"▆",points:75},
   kodi:{name:"Trench",color:"var(--t5)",rgb:[255,207,114],bar:"█",points:100}
 });
 export const fmt=n=>Math.round(n).toLocaleString("en-US");
@@ -24,9 +24,14 @@ export function receiptView(receipt){
   }
   const rarity=receipt.rarity??{},answer=receipt.answer?.name??"Correct answer";
   if(rarity.points===null||rarity.points===undefined){
+    if(receipt.points_basis==="estimate"){
+      const est=receipt.estimated_rarity,tier=est&&Object.hasOwn(TIERS,est.tier_id)?TIERS[est.tier_id]:null;
+      if(!tier||est.policy_id!=="editorial-recognition-v1"||est.points!==tier.points*10||receipt.game_points!==tier.points)throw new TypeError("Invalid estimated reward");
+      return {...tier,ranked:false,basis:"estimate",answer,frequency:"Estimated rarity"};
+    }
     if(receipt.points_basis==="starter"){
       if(receipt.game_points!==10)throw new TypeError("Invalid starter reward");
-      return {name:"Correct",color:"var(--foam)",rgb:[111,221,218],bar:"○",points:10,answer,frequency:"Starter points · rarity still calibrating",ranked:false,basis:"starter"};
+      return {...TIERS.common,name:"Starter",bar:"○",answer,frequency:"Rarity unmeasured",ranked:false,basis:"starter"};
     }
     if(receipt.game_points!==undefined)throw new TypeError("Missing reward basis");
     return {name:"Correct",color:"var(--foam)",rgb:[111,221,218],bar:"○",points:0,answer,frequency:"Historical unranked answer",ranked:false,basis:"none"};
@@ -41,21 +46,22 @@ export function summary(card){
   if(!Number.isInteger(n)||n<1||n>10||!Number.isInteger(ranked)||ranked<0||ranked>n)throw new TypeError("Invalid round length");
   if(ranked===0?raw!==null:!Number.isFinite(raw)||raw<0||raw>ranked*1000)throw new TypeError("Invalid score");
   const modern=card.game_score!==undefined;
-  let points=raw===null?null:raw/10,starter=0;
+  let points=raw===null?null:raw/10,starter=0,estimated=0;
   if(modern){
     const views=card.results.map(receiptView);
     const total=views.reduce((sum,v)=>sum+v.points,0);
     starter=views.filter(v=>v.basis==="starter").length;
-    if(!Number.isInteger(card.game_score)||card.game_score<0||card.game_score>n*100||card.game_score!==total||card.starter_answers!==starter)throw new TypeError("Invalid game score");
+    estimated=views.filter(v=>v.basis==="estimate").length;
+    if(!Number.isInteger(card.game_score)||card.game_score<0||card.game_score>n*100||card.game_score!==total||card.starter_answers!==starter||(card.estimated_answers??0)!==estimated)throw new TypeError("Invalid game score");
     points=card.game_score;
   }
-  return {count:n,ranked,points,maximum:n*100,available:ranked*100,depth:metres(points??0),accepted:card.accepted,unranked:points===null,starter};
+  return {count:n,ranked,points,maximum:n*100,available:ranked*100,depth:metres(points??0),accepted:card.accepted,unranked:points===null,starter,estimated};
 }
 export function shareText(card,{practice=false,demo=false}={}){
   const s=summary(card),bars=card.results.map(r=>receiptView(r).bar).join("");
   return "Drifted · "+(demo?"layout demo":practice?"practice dive":card.date)+"\n"+
     (s.unranked?s.accepted+"/"+s.count+" correct · unranked":fmt(s.depth)+" m · "+s.points+"/"+s.maximum+" points")+
-    "\n"+bars+(s.starter?"\n"+s.starter+" starter answers (rarity unmeasured)":"")+(practice?"\nPractice only":"");
+    "\n"+bars+(s.starter?"\n"+s.starter+" starter answers (rarity unmeasured)":"")+(s.estimated?"\n"+s.estimated+" estimated rarity answers":"")+(practice?"\nPractice only":"");
 }
 export function profileMarkup(card){
   const s=summary(card),W=720,H=320,L=52,R=118,T=12,B=32,pw=W-L-R,ph=H-T-B;
@@ -76,9 +82,17 @@ export function promptProgress(count,results,current=null){
   return Array.from({length:count},(_,i)=>{
     const position=i+1,r=byPosition.get(position);
     if(r){
-      const v=receiptView(r),symbol=r.outcome==="timed_out"?"×":r.outcome==="passed"?"–":v.ranked?v.bar:"○";
-      return {position,state:r.outcome==="accepted"?(v.ranked?"ranked":"correct"):r.outcome,color:v.color,symbol,label:"Prompt "+position+": "+v.name};
+      const v=receiptView(r),symbol=r.outcome==="timed_out"?"×":r.outcome==="passed"?"–":v.ranked||v.basis==="estimate"?v.bar:"○";
+      return {position,state:r.outcome==="accepted"?(v.ranked||v.basis==="estimate"?"ranked":"correct"):r.outcome,color:v.color,symbol,label:"Prompt "+position+": "+v.name};
     }
     return {position,state:position===current?"current":"pending",color:"var(--foam)",symbol:String(position),label:"Prompt "+position+(position===current?": current":": upcoming")};
   });
+}
+
+// A sinking answer moves with the same depth interpolation as the ocean.
+// Entire grapheme clusters/words stay intact (including Tamil, Telugu, etc.).
+export function driftWordPose(progress){
+  const p=Math.max(0,Math.min(1,Number.isFinite(progress)?progress:0));
+  const damp=Math.sin(Math.PI*p);
+  return {x:Math.sin(p*Math.PI*5)*20*damp,y:18+56*p,tilt:Math.sin(p*Math.PI*4)*5*damp,scale:1-.13*p};
 }

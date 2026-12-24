@@ -1,6 +1,6 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {summary,metres,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS,promptProgress} from "../frontend/result.mjs";
+import {summary,metres,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS,promptProgress,driftWordPose} from "../frontend/result.mjs";
 
 const accepted=(tier,points,position=1)=>({position,outcome:"accepted",answer:{name:"SECRET"},rarity:{tier_id:tier,points,count:1,sample_size:500}});
 const makeCard=overrides=>({date:"2026-12-24",total_points:3850,ranked_questions:7,question_count:7,accepted:5,results:[],...overrides});
@@ -52,9 +52,26 @@ test("starter points and measured rarity reconcile exactly with metres",()=>{
   const measured={...accepted("deep_cut",750,2),game_points:75,points_basis:"rarity"};
   const card=makeCard({ranked_questions:1,total_points:750,accepted:2,results:[starter,measured],game_score:85,starter_answers:1});
   assert.equal(summary(card).depth,850);assert.equal(summary(card).points,85);
-  assert.equal(receiptView(starter).ranked,false);assert.match(receiptView(starter).frequency,/calibrating/);
+  assert.equal(receiptView(starter).ranked,false);assert.match(receiptView(starter).frequency,/unmeasured/);
   assert.match(shareText(card),/850 m · 85\/700 points/);assert.match(shareText(card),/starter answers/);
   assert.throws(()=>summary({...card,game_score:99}),TypeError);
   assert.throws(()=>receiptView({...starter,game_points:100}),TypeError);
   assert.throws(()=>receiptView({outcome:"passed",game_points:10}),TypeError);
+});
+
+
+test("provisional tiers have distinct colors and no fake frequencies",()=>{
+  const est={...accepted("unranked",null),game_points:75,points_basis:"estimate",estimated_rarity:{tier_id:"deep_cut",points:750,policy_id:"editorial-recognition-v1"}};
+  const view=receiptView(est);assert.equal(view.name,"Rare");assert.equal(view.color,"var(--t4)");assert.equal(view.frequency,"Estimated rarity");assert.equal(view.ranked,false);
+  assert.equal(promptProgress(1,[est])[0].color,"var(--t4)");
+  const card=makeCard({question_count:1,ranked_questions:0,total_points:null,accepted:1,results:[est],game_score:75,starter_answers:0,estimated_answers:1});
+  assert.equal(summary(card).depth,750);assert.match(shareText(card),/estimated rarity answers/);
+  assert.throws(()=>receiptView({...est,game_points:100}),TypeError);
+  assert.throws(()=>summary({...card,estimated_answers:0}),TypeError);
+});
+test("word sinks monotonically while swaying, settling without a tilt",()=>{
+  const a=driftWordPose(0),b=driftWordPose(1);assert.equal(a.y,18);assert.equal(b.y,74);
+  let previous=a.y,xmin=0,xmax=0;
+  for(let i=1;i<=100;i++){const p=driftWordPose(i/100);assert.ok(p.y>=previous);previous=p.y;xmin=Math.min(xmin,p.x);xmax=Math.max(xmax,p.x);assert.ok(Math.abs(p.tilt)<=5)}
+  assert.ok(xmin<-5&&xmax>5);assert.ok(Math.abs(b.x)<.001&&Math.abs(b.tilt)<.001);
 });

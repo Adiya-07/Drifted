@@ -1,11 +1,23 @@
-import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress} from "./result.mjs";
+import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,driftWordPose} from "./result.mjs";
 import {createOcean} from "./ocean.mjs";
 
 const $=id=>document.getElementById(id);
 const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
-const S={token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null};
+const S={token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0};
 function paintDepth(text,zone,depth){
+  S.visibleDepth=depth;
   $("depth").textContent=text+" m";$("zone").textContent=zone;
+  if(S.screen==="reveal"&&S.pending&&!S.pending.ready){
+    const {startDepth,endDepth}=S.pending;
+    positionWord(endDepth>startDepth?(depth-startDepth)/(endDepth-startDepth):1);
+  }
+}
+function positionWord(progress){
+  const pose=driftWordPose(progress),el=$("dive-progress");
+  el.style.setProperty("--word-y",pose.y+"%");
+  el.style.setProperty("--word-x",pose.x+"px");
+  el.style.setProperty("--word-tilt",pose.tilt+"deg");
+  el.style.setProperty("--word-scale",String(pose.scale));
 }
 const ocean=createOcean(paintDepth);
 const diveNumber=date=>Math.round((Date.parse(date+"T00:00:00Z")-Date.UTC(2026,11,1))/864e5)+1;
@@ -72,13 +84,13 @@ function renderTrack(target,count,results,current=null){
   }
 }
 function receiptKey(r){
-  return [S.mode,S.mode==="practice"?"practice":S.card?.challenge_id,r.position,r.outcome,r.rarity?.tier_id].join(":");
+  return [S.mode,S.mode==="practice"?"practice":S.card?.challenge_id,r.position,r.outcome,(r.estimated_rarity??r.rarity)?.tier_id].join(":");
 }
 function reactToReceipt(r,view){
   const key=receiptKey(r);
   if(key===S.lastReceiptKey)return false;
   S.lastReceiptKey=key;
-  if(r.outcome==="accepted")ocean.react(view.rgb,view.ranked);
+  if(r.outcome==="accepted")ocean.react(view.rgb,view.ranked||view.basis==="estimate");
   return true;
 }
 function finishReveal(){
@@ -92,9 +104,11 @@ function showReveal(card,{practice=false}={}){
   if(!r){renderEnd(card,{practice});return}
   const view=receiptView(r),key=receiptKey(r);
   if(S.screen==="reveal"&&S.pending?.key===key){S.pending.card=card;finishReveal();return}
-  S.pending={card,practice,key,ready:false};
+  S.pending={card,practice,key,ready:false,startDepth:S.visibleDepth,endDepth:summary(card).depth};
   show("reveal");clearAnswer();$("dive-progress").hidden=false;
-  $("dive-progress").textContent=view.points>0?"Descending…":"Holding depth…";
+  $("dive-word").textContent=view.answer||view.name;
+  $("dive-progress").style.setProperty("--answer-ink",view.color);
+  positionWord(0);
   $("reveal").hidden=true;$("next").hidden=true;
   const el=$("reveal");el.style.setProperty("--answer-ink",view.color);
   $("stamp").textContent=view.name;$("stamp").style.color=view.color;
@@ -120,7 +134,7 @@ function question(q,n,ranked,receipt){
   qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";$("scope-details").hidden=!q.accepted_scope;$("scope-details").open=false;
   if(key!==S.lastPromptKey){S.lastPromptKey=key;qel.classList.toggle("fresh",false);void qel.offsetWidth;qel.classList.toggle("fresh",true)}
   const results=S.mode==="practice"?S.practice.results:S.card.results;
-  const trackKey=key+":"+results.map(r=>r.outcome+":"+r.rarity?.tier_id).join(",");
+  const trackKey=key+":"+results.map(r=>r.outcome+":"+(r.estimated_rarity??r.rarity)?.tier_id).join(",");
   if(trackKey!==S.trackKey){S.trackKey=trackKey;renderTrack($("prompt-track"),n,results,q.position)}
   const feedback=$("legacy-feedback");feedback.hidden=!receipt||S.mode==="practice"||S.card?.reveal_mode;
   if(!feedback.hidden){const v=receiptView(receipt);feedback.textContent=v.name+(v.answer?" · "+v.answer:"")+" · +"+v.points+" points"}
@@ -226,16 +240,16 @@ function practiceCard(){
   const p=S.practice,ranked=p.results.filter(r=>r.points_basis==="rarity");
   return {date:S.daily?.date,question_count:p.questions.length,ranked_questions:ranked.length,
     total_points:ranked.length?ranked.reduce((n,r)=>n+r.rarity.points,0):null,
-    game_score:p.results.reduce((n,r)=>n+r.game_points,0),starter_answers:p.results.filter(r=>r.points_basis==="starter").length,
+    game_score:p.results.reduce((n,r)=>n+r.game_points,0),starter_answers:p.results.filter(r=>r.points_basis==="starter").length,estimated_answers:p.results.filter(r=>r.points_basis==="estimate").length,
     accepted:p.results.filter(r=>r.outcome==="accepted").length,results:p.results,status:p.results.length===p.questions.length?"completed":"in_progress"};
 }
 function recordPractice(outcome,data=null){
   const p=S.practice,q=p.questions[p.results.length];if(!q)return;
-  const reward=outcome==="accepted"?{answer:data.match.answer,rarity:data.rarity,game_points:data.game_points,points_basis:data.points_basis}:{game_points:0,points_basis:"none"};
+  const reward=outcome==="accepted"?{answer:data.match.answer,rarity:data.rarity,estimated_rarity:data.estimated_rarity,game_points:data.game_points,points_basis:data.points_basis}:{game_points:0,points_basis:"none"};
   const r={position:p.results.length+1,prompt:q.prompt,category:q.category,outcome,...reward};receiptView(r);
   p.results.push(r);p.deadline=null;showReveal(practiceCard(),{practice:true});
 }
-function expirePractice(){if(S.practice?.deadline!==null)recordPractice("timed_out")}
+function expirePractice(){if(S.practice&&S.practice.deadline!==null)recordPractice("timed_out")}
 async function practiceSubmit(skip,raw){
   const p=S.practice,q=p.questions[p.results.length],position=p.results.length;
   if(skip){recordPractice("passed");return}
@@ -254,7 +268,7 @@ function renderEnd(card,{practice=false}={}){
   renderTrack($("result-track"),s.count,card.results);
   $("e-kick").textContent=practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
   $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
-  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct · historical unranked round.":fmt(s.depth)+" m · "+s.points+" of "+s.maximum+" points · "+s.accepted+"/"+s.count+" correct."+(s.starter?" "+s.starter+" starter answers (rarity unmeasured).":"");
+  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct · historical unranked round.":fmt(s.depth)+" m · "+s.points+" of "+s.maximum+" points · "+s.accepted+"/"+s.count+" correct."+(s.starter?" "+s.starter+" starter answers (rarity unmeasured).":"")+(s.estimated?" "+s.estimated+" estimated rarity answers.":"");
   $("prof").parentElement.hidden=s.unranked;$("prof").innerHTML=s.unranked?"":profileMarkup(card);
   const rows=$("rows");rows.replaceChildren();
   for(const r of card.results){
@@ -263,7 +277,7 @@ function renderEnd(card,{practice=false}={}){
     if(v.frequency)details.append(node("small","",v.frequency));row.append(node("span","n",String(r.position).padStart(2,"0")),details,chip,node("span","p","+"+v.points));rows.append(row);
   }
   $("sharetxt").textContent=shareText(card,{practice});$("copymsg").textContent="";$("nextt").hidden=practice;
-  $("result-fine").textContent=practice?"Practice answers do not affect daily scores, rarity counts, or streaks.":"Measured tiers use verified player responses. Starter points reward correctness, not rarity.";
+  $("result-fine").textContent=practice?"Practice does not affect daily scores, counts or streaks. Estimated tiers are provisional.":"Measured tiers use player responses; estimated tiers are provisional.";
   $("e-head").focus({preventScroll:true});controls();
 }
 async function copy(){

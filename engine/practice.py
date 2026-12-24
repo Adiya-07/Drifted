@@ -5,7 +5,7 @@ Its game points are local to practice, and never count toward daily results.
 """
 from random import SystemRandom
 
-from . import daily, rarity
+from . import daily, rarity, estimates
 from .match import AnswerMatcher
 
 
@@ -40,4 +40,8 @@ def check_scored(db, catalog, question_id, answer, *, now=None):
         return {"match":match}
     stats=rarity.stats(db,catalog,question_id)
     measured=rarity.score(stats["counts"][match["answer"]["id"]],stats["sample_size"],locale="en")
-    return {"match":match,"rarity":measured,**daily.game_reward("accepted",measured)}
+    estimate=None
+    if measured["points"] is None:
+        question=rarity._question(catalog,question_id)
+        estimate=estimates.receipt(estimates.for_question(question),match["answer"]["id"])
+    return {"match":match,"rarity":measured,"estimated_rarity":estimate,**daily.game_reward("accepted",measured,estimate)}

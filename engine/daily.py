@@ -7,7 +7,7 @@ import sqlite3
 from contextlib import contextmanager
 from datetime import date, datetime, time, timedelta, timezone
 
-from . import rarity
+from . import rarity, estimates
 from .match import AnswerMatcher
 
 IST = timezone(timedelta(hours=5,minutes=30),"IST")
@@ -143,6 +143,10 @@ def _publish(connection,catalog,day,question_ids,instant,policy=DAILY_POLICY):
         slots.append({"question_id":qid,"question_version":snap["question_version"],
                       "snapshot_id":snap["snapshot_id"],"ranked":snap["ranked"],
                       "prompt":question["prompt"],"category":question["category"]})
+        if policy==DAILY_POLICY and not snap["ranked"]:
+            tiers=estimates.for_question(question)
+            if tiers:
+                slots[-1]["recognition_estimates"]={aid:estimates.receipt(tiers,aid) for aid in tiers}
     payload={"day":day.isoformat(),"policy":policy,"timezone":TIMEZONE_NAME,
              "question_duration_seconds":QUESTION_DURATION,"slots":slots}
     encoded=rarity._json(payload)
@@ -328,9 +332,10 @@ def _card(connection,challenge,day,key,locale,instant):
           "completed_at":round_row["completed_at"],"results":progress}
     if challenge["policy"]==DAILY_POLICY:
         for item in progress:
-            item.update(game_reward(item["outcome"],item.get("rarity")))
+            item.update(game_reward(item["outcome"],item.get("rarity"),item.get("estimated_rarity")))
         card["game_score"]=sum(p["game_points"] for p in progress)
         card["starter_answers"]=sum(p["points_basis"]=="starter" for p in progress)
+        card["estimated_answers"]=sum(p["points_basis"]=="estimate" for p in progress)
         card["phase"]="complete" if complete else "reveal" if deadline is None else "question"
         if not complete and deadline is None:
             card["next_position"]=len(picks)+1
@@ -338,11 +343,11 @@ def _card(connection,challenge,day,key,locale,instant):
         if challenge["policy"]!=DAILY_POLICY or deadline is not None:
             card["current_question"]=_active_question(connection,challenge,len(picks)+1)
     else:
-        glyphs="".join(GLYPHS[p["rarity"]["tier_id"]] if p["outcome"]=="accepted" else GLYPHS[p["outcome"]] for p in progress)
+        glyphs="".join(GLYPHS[(p.get("estimated_rarity") or p["rarity"])["tier_id"]] if p["outcome"]=="accepted" else GLYPHS[p["outcome"]] for p in progress)
         card["completion_reason"]="timeout" if timed_out or progress[-1]["outcome"]=="timed_out" else "all_resolved"
         point_line=f"{points} points · {ranked}/{n} ranked" if ranked else "Unranked · collecting answers"
         if challenge["policy"]==DAILY_POLICY:
-            point_line=f'{card["game_score"]} game points · {card["starter_answers"]} starter answers · {ranked}/{n} ranked'
+            point_line=f'{card["game_score"]} game points · {card["starter_answers"]} starter · {card["estimated_answers"]} estimated · {ranked}/{n} ranked'
         card["qualifies_for_streak"]=accepted>0
         card["share_text"]=f"Drifted · {day.isoformat()}\n{glyphs}\n{accepted}/{n} correct · {point_line}"
     return card
@@ -365,12 +370,14 @@ def start(db,catalog,participant,*,locale="mixed",now=None,policy=DAILY_POLICY):
         _expire(connection,challenge,day,key,instant)
         return _card(connection,challenge,day,key,locale,instant)
 
-def game_reward(outcome, measured):
+def game_reward(outcome, measured, estimate=None):
     """Game points are separate from frequency data. Starter points never become rarity."""
     if outcome!="accepted":
         return {"game_points":0,"points_basis":"none"}
     if measured is not None and measured.get("points") is not None:
         return {"game_points":measured["points"]//10,"points_basis":"rarity"}
+    if estimate is not None:
+        return {"game_points":estimate["points"]//10,"points_basis":"estimate"}
     return {"game_points":STARTER_POINTS,"points_basis":"starter"}
 
 def advance(db,challenge_id,participant,position,*,locale="mixed",now=None):
@@ -468,6 +475,10 @@ def _resolve(db,challenge_id,participant,position,raw,skip,locale,now):
                         "scorecard":_card(connection,challenge,day,key,locale,instant)}
             outcome="accepted"
             result=rarity._accepted_receipt(connection,payload,q,slot["snapshot_id"],key,match)
+            if result["rarity"]["points"] is None:
+                estimate=slot.get("recognition_estimates",{}).get(match["answer"]["id"])
+                if estimate is not None:
+                    result["estimated_rarity"]=estimate
         connection.execute("INSERT INTO daily_picks(day,participant_key,position,outcome,receipt,resolved_at) VALUES(?,?,?,?,?,?)",
                            (day.isoformat(),key,position,outcome,rarity._json(result),_stamp(instant)))
         if position==len(challenge["slots"]):
