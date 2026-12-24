@@ -73,7 +73,7 @@ function renderReceipt(r,n){
 function question(q,n,ranked,receipt){
   show("play");$("pcount").textContent="Prompt "+q.position+" of "+n;$("ptag").textContent=category(q);
   $("pprac").hidden=ranked;$("pprac").textContent=S.mode==="practice"?"Practice · not counted":"Unranked";
-  $("q").textContent=q.prompt;$("scope").textContent=q.accepted_scope||"";
+  $("q").textContent=q.prompt;$("q").classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";
   renderReceipt(receipt,n);updateClock();controls();
 }
 function applyCard(card,serverTime,{clear=false}={}){

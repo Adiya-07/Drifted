@@ -127,8 +127,10 @@ def _publish(connection,catalog,day,question_ids,instant):
     slots=[]
     for qid in qids:
         snap=rarity._freeze(connection,catalog,qid)
+        question=rarity._question(catalog,qid)
         slots.append({"question_id":qid,"question_version":snap["question_version"],
-                      "snapshot_id":snap["snapshot_id"],"ranked":snap["ranked"]})
+                      "snapshot_id":snap["snapshot_id"],"ranked":snap["ranked"],
+                      "prompt":question["prompt"],"category":question["category"]})
     payload={"day":day.isoformat(),"policy":DAILY_POLICY,"timezone":TIMEZONE_NAME,
              "question_duration_seconds":QUESTION_DURATION,"slots":slots}
     encoded=rarity._json(payload)
@@ -271,9 +273,14 @@ def _card(connection,challenge,day,key,locale,instant):
     # Historical scorecards also need the exact frozen prompt for the descent log.
     # Never include the unplayed prompts during an active round.
     for item in progress:
-        _,_,question=_slot(connection,challenge,item["position"])
-        item["prompt"]=question["prompt"]
-        item["category"]=question["category"]
+        slot=challenge["slots"][item["position"]-1]
+        if "prompt" in slot and "category" in slot:
+            item["prompt"]=slot["prompt"]
+            item["category"]=slot["category"]
+        else:
+            _,_,question=_slot(connection,challenge,item["position"])
+            item["prompt"]=question["prompt"]
+            item["category"]=question["category"]
     card={**_public(challenge,day),"status":"completed" if complete else "in_progress",
           "resolved":len(picks),"accepted":accepted,"passed":sum(p["outcome"]=="passed" for p in progress),"timed_out":sum(p["outcome"]=="timed_out" for p in progress),
           "deadline_at":_stamp(deadline) if deadline is not None else None,

@@ -148,3 +148,7 @@ button{font:inherit;color:inherit}
 }
 @media(max-width:380px){.stage{padding-left:34px;padding-right:10px}.ladder{gap:2px!important}}
 @media(prefers-reduced-motion:reduce){.btn:hover{transform:none}.intro h1 .sink span{transform:none}}
+
+/* Filmography prompts carry their full validated date/language scope. */
+.q.long{font-size:clamp(1.6rem,3.6vw,3rem);line-height:1.14;max-width:34ch}
+@media(max-width:640px){.q.long{font-size:clamp(1.4rem,5.8vw,2rem)}}
