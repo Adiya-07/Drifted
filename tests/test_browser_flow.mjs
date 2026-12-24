@@ -3,12 +3,13 @@ import {test} from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 class Element {
-  constructor(){this.hidden=false;this.disabled=false;this.value="";this.textContent="";this.children=[];this.listeners={};this.style={};this.parentElement={hidden:false};this.classList={toggle(){}}}
+  constructor(){this.hidden=false;this.disabled=false;this.value="";this.textContent="";this.children=[];this.listeners={};this.style={setProperty(k,v){this[k]=v}};this.attributes={};this.parentElement={hidden:false};this.classList={toggle(){}}}
   replaceChildren(...items){this.children=items}
   append(...items){this.children.push(...items)}
   addEventListener(name,fn){this.listeners[name]=fn}
   querySelectorAll(){return this.children}
   get lastElementChild(){return this.children.at(-1)}
+  setAttribute(k,v){this.attributes[k]=v}
   focus(){}
 }
 const tick=()=>new Promise(resolve=>setImmediate(resolve));
@@ -63,6 +64,7 @@ test("daily controller: start, suggestion, report, accept, skip, share",async()=
   },async({$,calls,shared})=>{
     assert.equal($("go").disabled,false);await $("go").listeners.click();await tick();
     assert.equal($("s-play").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");assert.equal($("secs").textContent,"25s");
+    assert.equal($("prompt-track").children.length,2);assert.equal($("prompt-track").children[0].className,"current");
     $("ans").value="Coimbatoree";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("suggestions").children.length,1);assert.equal($("report").hidden,false);
     await $("report").listeners.click();assert.equal($("report").hidden,true);
@@ -71,8 +73,11 @@ test("daily controller: start, suggestion, report, accept, skip, share",async()=
     assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
     assert.equal($("stamp").textContent,"Rare");assert.match($("rpts").textContent,/75 points/);
     assert.equal($("reveal").hidden,false);assert.equal($("ans").disabled,false);
+    assert.equal($("prompt-track").children[0].className,"ranked");assert.equal($("prompt-track").children[0].style["--slot"],"var(--t4)");
+    assert.equal($("prompt-track").children[1].attributes["aria-current"],"step");assert.equal($("map-percent").textContent,"38%");
     await $("skip").listeners.click();await tick();
     assert.equal($("s-end").hidden,false);assert.equal($("rows").children.length,2);
+    assert.equal($("result-track").children[1].className,"passed");assert.equal($("dive-map").hidden,true);
     await $("copy").listeners.click();assert.match(shared(),/75\/200 points/);assert.ok(!shared().includes("Coimbatore"));
     assert.equal(calls.find(c=>c.path==="/daily/start").headers.Authorization,"Bearer guest-test");
   });
@@ -92,6 +97,7 @@ test("expiry advances on server without resetting or blocking the next prompt",a
     assert.equal(reads,1);assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
     assert.equal($("stamp").textContent,"Drifted");assert.equal($("rans").textContent,"Time ran out.");
     assert.equal($("ans").value,"");assert.equal($("ans").disabled,false);
+    assert.equal($("prompt-track").children[0].className,"timed_out");
     clock(26000);assert.equal($("secs").textContent,"24s");assert.equal(reads,1);
   });
 });
@@ -106,7 +112,7 @@ test("practice uses real validation endpoint and stays unranked",async()=>{
     await $("practice").listeners.click();assert.equal($("pprac").textContent,"Practice · not counted");
     $("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-end").hidden,false);assert.match($("e-sub").textContent,/1 of 1 correct/);
-    assert.equal($("prof").parentElement.hidden,true);
+    assert.equal($("prof").parentElement.hidden,true);assert.equal($("result-track").children[0].className,"correct");assert.equal($("map-percent").textContent,"0%");
     assert.ok(!calls.some(c=>c.path==="/daily/start"||c.path==="/daily/answer"));
   });
 });

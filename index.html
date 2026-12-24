@@ -30,6 +30,23 @@
   </div>
 </header>
 
+<aside class="dive-map" id="dive-map" aria-label="Descent overview">
+  <div class="map-head"><span>Depth zones</span><span id="map-percent">0%</span></div>
+  <div class="map-body">
+    <div class="map-rail" aria-hidden="true">
+      <div class="map-water"></div><div id="map-fill" class="map-fill"></div><div id="map-marker" class="map-marker"></div>
+    </div>
+    <ol class="map-zones" id="map-zones">
+      <li class="map-zone surface-zone" id="zone-sunlight"><strong>Sunlight</strong><small>0 fm</small></li>
+      <li class="map-zone" id="zone-twilight"><strong>Twilight</strong><small>109 fm</small></li>
+      <li class="map-zone" id="zone-midnight"><strong>Midnight</strong><small>547 fm</small></li>
+      <li class="map-zone" id="zone-abyssal"><strong>Abyssal</strong><small>2,187 fm</small></li>
+      <li class="map-zone" id="zone-hadal"><strong>Hadal</strong><small>3,281 fm</small></li>
+      <li class="map-zone map-bottom"><strong>Challenger Deep</strong><small>6,000 fm</small></li>
+    </ol>
+  </div>
+</aside>
+
 <section id="s-intro" class="intro">
 
   <h1 aria-label="The rarer the answer, the deeper you sink.">
@@ -56,7 +73,10 @@
 <section id="s-play" class="play" hidden>
 
   <div>
-    <div class="meta"><span id="pcount"></span><span class="tag" id="ptag"></span><span class="prac" id="pprac" hidden>Practice · not counted</span></div>
+    <div class="play-header">
+      <div class="meta"><span id="pcount"></span><span class="tag" id="ptag"></span><span class="prac" id="pprac" hidden>Practice · not counted</span></div>
+      <ol class="prompt-track" id="prompt-track" aria-label="Prompt progress"></ol>
+    </div>
   </div>
   <div class="sline-wrap">
     <div class="sline" id="sline" aria-hidden="true"><div class="rail"></div><div class="fill" id="sfill"></div><div class="bob" id="sbob"></div></div>
@@ -87,6 +107,7 @@
   <p class="kick" id="e-kick">Descent complete</p>
   <h2 id="e-head" tabindex="-1"></h2>
   <p class="sub" id="e-sub"></p>
+  <ol class="prompt-track result-track" id="result-track" aria-label="Answer rarity progression"></ol>
   <div class="panel prof"><h3>Your descent, prompt by prompt</h3><div id="prof"></div></div>
   <div class="panel rows"><h3>What you said</h3><div id="rows"></div></div>
   <div class="panel share">
