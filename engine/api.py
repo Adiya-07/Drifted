@@ -1,4 +1,4 @@
-"""Tea Kadai's versioned, local-playtest HTTP API.
+"""Drifted's versioned, local-playtest HTTP API.
 
 Launch with: python -m uvicorn engine.api:create_app --factory --host 127.0.0.1 --port 8000 --no-proxy-headers
 The engine and SQLite stores remain the sole scoring authority.
@@ -20,7 +20,7 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from . import daily, rarity
+from . import daily, practice, rarity
 from .catalog import build_catalog
 from .sessions import GuestStore, RateLimitExceeded
 
@@ -116,6 +116,11 @@ class AnswerBody(PassBody):
     answer: str=Field(min_length=1,max_length=120)
 
 
+class PracticeBody(StrictBody):
+    question_id: str=Field(min_length=1,max_length=120)
+    answer: str=Field(min_length=1,max_length=120)
+
+
 class ReportBody(PositionBody):
     answer: str=Field(min_length=1,max_length=120)
     source: str=Field(default="",max_length=2048)
@@ -135,7 +140,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     session_path=_setting(sessions_db,"TEAKADAI_SESSIONS_DB","build/sessions.sqlite3")
     catalog=build_catalog(data)
     store=GuestStore(session_path,limits)
-    app=FastAPI(title="Tea Kadai API",version="1.0.0",docs_url="/docs",redoc_url=None)
+    app=FastAPI(title="Drifted API",version="1.0.0",docs_url="/docs",redoc_url=None)
     app.add_middleware(RequestGuard)
     origins=allowed_origins if allowed_origins is not None else [
         o.strip() for o in os.environ.get("TEAKADAI_ORIGINS","").split(",") if o.strip()]
@@ -193,6 +198,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
             "Question position is outside this challenge":("invalid_position",400,"Question position is outside this challenge."),
             "Reports must target the unresolved current question":("invalid_report",409,"Report the unresolved current question."),
             "Only unresolved, valid answers can be reported":("invalid_report",400,"Only unresolved, valid answers can be reported."),
+            "Practice prompt is unavailable":("practice_unavailable",409,"This practice prompt is unavailable. Start a new practice dive."),
             "Future scorecards are unavailable":("future_scorecard",400,"Future scorecards are unavailable."),
             "Use a date in YYYY-MM-DD format":("invalid_date",400,"Use a date in YYYY-MM-DD format."),
         }
@@ -247,7 +253,9 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         if result["status"]=="not_published":
             # Preview the planned length without publishing or disclosing IDs.
             result["question_count"]=len(daily.default_questions(catalog,result["date"]))
-            result["duration_seconds"]=daily.DEFAULT_DURATION
+            result["duration_seconds"]=None
+            result["timer_mode"]="question"
+            result["question_duration_seconds"]=daily.QUESTION_DURATION
         return decorate(result,instant)
 
     @app.get(PREFIX+"/tiers")
@@ -285,6 +293,16 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         participant,instant,_=player
         return decorate(daily.scorecard(game_db,participant,date,locale=locale,now=instant),instant)
 
+    @app.get(PREFIX+"/practice/prompts")
+    def practice_prompts(player:Player):
+        _,instant,_=player
+        return decorate({"questions":practice.prompts(game_db,catalog,now=instant)},instant)
+
+    @app.post(PREFIX+"/practice/check")
+    def practice_check(body:PracticeBody,player:Player):
+        _,instant,_=player
+        return decorate({"match":practice.check(game_db,catalog,body.question_id,body.answer,now=instant)},instant)
+
     @app.get(PREFIX+"/streak")
     def streak(player:Player):
         participant,instant,_=player
@@ -294,10 +312,11 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     mimetypes.add_type("text/javascript", ".mjs")
     mimetypes.add_type("image/webp", ".webp")
     frontend = Path(__file__).resolve().parent.parent / "frontend"
-    app.mount("/static", StaticFiles(directory=frontend), name="frontend")
+    app.mount("/static", StaticFiles(directory=frontend), name="static")
+    app.mount("/frontend", StaticFiles(directory=frontend), name="frontend")
 
     @app.get("/", include_in_schema=False)
     def game_page():
-        return FileResponse(frontend / "index.html")
+        return FileResponse(frontend.parent / "index.html")
 
     return app

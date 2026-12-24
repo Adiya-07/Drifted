@@ -75,10 +75,47 @@ class ApiTests(unittest.TestCase):
         paths=spec.json()["paths"]
         self.assertEqual(set(paths),{"/health",*[PREFIX+p for p in (
             "/session","/daily","/tiers","/daily/start","/daily/answer","/daily/pass",
-            "/daily/report","/daily/scorecard","/streak")]})
+            "/daily/report","/daily/scorecard","/streak","/practice/prompts","/practice/check")]})
         self.assertIn("security",paths[PREFIX+"/daily/answer"]["post"])
         for path in ("/catalog","/admin","/rarity-stats","/reviews","/daily/publish","/answers"):
             self.assertEqual(self.client.get(PREFIX+path).status_code,404)
+
+    def test_practice_is_read_only_and_excludes_current_daily(self):
+        self.publish()
+        h=self.new()
+        endpoint=PREFIX+"/practice/prompts"
+        self.assertEqual(self.client.get(endpoint).status_code,401)
+        data=self.client.get(endpoint,headers=h).json()
+        questions=data["questions"]
+        self.assertEqual(len(questions),7)
+        self.assertNotIn(TN,[q["question_id"] for q in questions])
+        self.assertNotIn(RAJA,[q["question_id"] for q in questions])
+        self.assertNotIn("answers",json.dumps(questions))
+        chosen=questions[0]["question_id"]
+        raw=next(q for q in self.catalog["questions"] if q["id"]==chosen)["answers"][0]["name"]
+        result=self.client.post(PREFIX+"/practice/check",headers=h,json={"question_id":chosen,"answer":raw})
+        self.assertEqual(result.status_code,200,result.text)
+        self.assertEqual(result.json()["match"]["status"],"accepted")
+        self.assertNotIn("rarity",result.json()["match"])
+        blocked=self.client.post(PREFIX+"/practice/check",headers=h,json={"question_id":TN,"answer":"Coimbatore"})
+        self.assertEqual(blocked.status_code,409)
+        self.assertEqual(self.records(self.game,"rarity_votes"),0)
+        self.assertEqual(self.records(self.game,"daily_rounds"),0)
+
+    def test_scorecard_exposes_only_resolved_prompt_metadata(self):
+        self.publish()
+        h=self.new()
+        card=self.start(h)
+        self.assertEqual(card["current_question"]["category"],"geography")
+        self.assertEqual(card["results"],[])
+        answer=self.answer(h,card).json()["scorecard"]
+        self.assertEqual(answer["results"][0]["prompt"],card["current_question"]["prompt"])
+        self.assertEqual(answer["results"][0]["category"],"geography")
+        self.instant+=timedelta(seconds=25)
+        done=self.client.get(PREFIX+"/daily/scorecard",headers=h).json()
+        self.assertEqual(done["results"][1]["outcome"],"timed_out")
+        self.assertEqual(done["results"][1]["prompt"],answer["current_question"]["prompt"])
+        self.assertIn("Drifted",done["share_text"])
 
     def test_guest_secret_is_random_and_not_stored_raw(self):
         a,b=self.new(),self.new()
@@ -104,8 +141,10 @@ class ApiTests(unittest.TestCase):
         response=self.client.get(PREFIX+"/daily")
         self.assertEqual(response.status_code,200)
         self.assertEqual(response.json()["status"],"not_published")
-        self.assertEqual(response.json()["question_count"],8)
-        self.assertEqual(response.json()["duration_seconds"],300)
+        self.assertEqual(response.json()["question_count"],7)
+        self.assertIsNone(response.json()["duration_seconds"])
+        self.assertEqual(response.json()["question_duration_seconds"],25)
+        self.assertEqual(response.json()["timer_mode"],"question")
         self.assertNotIn("question_id",response.text)
         self.assertEqual(self.records(self.game,"daily_challenges"),0)
 
@@ -114,13 +153,13 @@ class ApiTests(unittest.TestCase):
         a=self.new()
         card=self.start(a)
         self.assertEqual(card["current_question"]["question_id"],TN)
-        self.assertEqual(card["remaining_seconds"],300)
+        self.assertEqual(card["remaining_seconds"],25)
         self.assertEqual(card["results"],[])
         for forbidden in ("Coimbatore",RAJA,"snapshot_id","aliases","answer_id","participant_key"):
             self.assertNotIn(forbidden,json.dumps(card))
-        self.instant+=timedelta(seconds=70)
+        self.instant+=timedelta(seconds=7)
         resumed=self.start(a)
-        self.assertEqual(resumed["remaining_seconds"],230)
+        self.assertEqual(resumed["remaining_seconds"],18)
         self.assertEqual(resumed["deadline_at"],card["deadline_at"])
 
     def test_isolation_and_query_spoof_does_not_select_other_player(self):
@@ -184,12 +223,15 @@ class ApiTests(unittest.TestCase):
         self.publish()
         h=self.new()
         card=self.start(h)
-        self.instant+=timedelta(seconds=300)
+        self.instant+=timedelta(seconds=25)
         self.assertEqual(self.answer(h,card,now=NOW.isoformat()).status_code,422)
         response=self.answer(h,card)
         self.assertEqual(response.json()["submission_status"],"time_expired")
-        self.assertEqual(response.json()["scorecard"]["timed_out"],2)
+        self.assertEqual(response.json()["scorecard"]["timed_out"],1)
+        self.assertEqual(response.json()["scorecard"]["current_question"]["position"],2)
+        self.assertEqual(response.json()["scorecard"]["remaining_seconds"],25)
         self.assertEqual(self.records(self.game,"rarity_votes"),0)
+        self.instant+=timedelta(seconds=25)
         self.assertEqual(self.start(h)["remaining_seconds"],0)
 
     def test_out_of_order_and_stale_challenge_conflicts(self):
@@ -286,13 +328,14 @@ class ApiTests(unittest.TestCase):
         self.publish()
         h=self.new()
         first=self.start(h)
-        self.answer(h,first)
-        self.instant+=timedelta(seconds=90)
+        self.instant+=timedelta(seconds=3)
+        second=self.answer(h,first).json()["scorecard"]
+        self.instant+=timedelta(seconds=9)
         with self.make_client() as other:
             card=self.start(h,client=other)
             self.assertEqual(card["resolved"],1)
-            self.assertEqual(card["remaining_seconds"],210)
-            self.assertEqual(first["deadline_at"],card["deadline_at"])
+            self.assertEqual(card["remaining_seconds"],16)
+            self.assertEqual(second["deadline_at"],card["deadline_at"])
 
     def test_revoke_ends_token_access(self):
         h=self.new()

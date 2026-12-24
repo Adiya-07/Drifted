@@ -1,4 +1,4 @@
-"""The same-origin UI ships only public game assets."""
+"""Verify the canonical Drifted page and private-data boundaries."""
 import tempfile
 import unittest
 from pathlib import Path
@@ -21,34 +21,36 @@ class FrontendTests(unittest.TestCase):
         response = self.client.get("/")
         self.assertEqual(response.status_code, 200)
         self.assertIn("text/html", response.headers["content-type"])
-        self.assertIn("Niche", response.text)
-        self.assertIn("/static/app.mjs", response.text)
-        for name in ("style.css", "app.mjs", "result.mjs", "preview.mjs", "preview.html"):
-            with self.subTest(name=name):
-                asset = self.client.get("/static/" + name)
-                self.assertEqual(asset.status_code, 200)
-                if name.endswith(".mjs"):
-                    self.assertIn("javascript", asset.headers["content-type"])
+        self.assertIn("Drifted", response.text)
+        self.assertIn("frontend/app.mjs", response.text)
+        for name in ("style.css", "app.mjs", "result.mjs", "ocean.mjs"):
+            for prefix in ("/frontend/", "/static/"):
+                with self.subTest(name=name,prefix=prefix):
+                    asset = self.client.get(prefix + name)
+                    self.assertEqual(asset.status_code, 200)
+                    if name.endswith(".mjs"):
+                        self.assertIn("javascript", asset.headers["content-type"])
 
-    def test_original_tea_layers(self):
-        for name in ("tea-full-sugar", "tea-partial", "tea-half", "tea-dissolved", "spoon-layer"):
-            with self.subTest(name=name):
-                response = self.client.get("/static/assets/" + name + ".webp")
-                self.assertEqual(response.status_code, 200)
-                self.assertEqual(response.headers["content-type"], "image/webp")
-                self.assertEqual(response.content[:4], b"RIFF")
-                self.assertEqual(response.content[8:12], b"WEBP")
+    def test_design_vocabulary_and_real_controls(self):
+        html=self.client.get("/").text
+        for word in ("Cast off","Drop it","Obvious","Familiar","Uncommon","Rare","Trench","Skip","Practice dive","Challenger Deep"):
+            self.assertIn(word,html)
+        for element in ("sea","sline","q","ans","skip","report","reveal","prof","rows","sharetxt"):
+            self.assertIn('id="'+element+'"',html)
+        self.assertNotIn("CHART=",html)
+        self.assertNotIn("Sounding",html)
+        self.assertNotIn("hand-assigned",html)
+        self.assertEqual(self.client.get("/static/assets/tea-full-sugar.webp").status_code,404)
 
     def test_private_files_not_served(self):
-        for url in ("/static/../data", "/static/%2e%2e/engine/api.py",
-                    "/static/%2e%2e/build/rarity.sqlite3", "/static/data/catalog.json"):
+        for url in ("/static/../data", "/frontend/%2e%2e/engine/api.py",
+                    "/frontend/%2e%2e/build/rarity.sqlite3", "/static/data/catalog.json"):
             with self.subTest(url=url):
                 self.assertEqual(self.client.get(url).status_code, 404)
 
-    def test_preview_is_separate_from_game(self):
-        response = self.client.get("/static/preview.html")
-        self.assertEqual(response.status_code, 200)
-        self.assertIn("preview.mjs", response.text)
-        script = self.client.get("/static/preview.mjs").text
-        self.assertNotIn("/api/", script)
-        self.assertNotIn("fetch(", script)
+    def test_frontend_does_not_embed_answers(self):
+        script=self.client.get("/frontend/app.mjs").text
+        self.assertIn("/api/v1",script)
+        self.assertIn("/daily/answer",script.replace('"/daily/"+(skip?"pass":"answer")','"/daily/answer"'))
+        self.assertNotIn("CHART=",script)
+        self.assertNotIn("Coimbatore",script)

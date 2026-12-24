@@ -1,233 +1,222 @@
-import {teaOutcome,TeaAnimation,remainingMilliseconds} from "./result.mjs";
+import {fmt,zoneOf,TIERS,MAX_DEPTH,fathoms,summary,receiptView,shareText,profileMarkup,remainingMilliseconds} from "./result.mjs";
+import {createOcean} from "./ocean.mjs";
 
 const $=id=>document.getElementById(id);
-const locales=["mixed","ta","ml","te","kn","en"];
-const storage={
-  get(key){try{return localStorage.getItem(key)}catch{return null}},
-  set(key,value){try{value===null?localStorage.removeItem(key):localStorage.setItem(key,value)}catch{}}
-};
-const state={token:storage.get("niche-guest"),locale:storage.get("niche-locale"),busy:false,card:null,daily:null,clock:null,retry:null,report:null,completedKey:null,outcome:null,expiryAttempted:false};
-if(!locales.includes(state.locale))state.locale="mixed";
-$("locale").value=state.locale;
-const animation=new TeaAnimation($("tea-stage"));
-const tiers={common:"Common",familiar:"Familiar",rare:"Rare",deep_cut:"Deep cut",kodi:"Oru kodi!",unranked:"Practice",passed:"Skipped",timed_out:"Time up"};
-const glyphs={common:"⬜",familiar:"🟩",rare:"🟦",deep_cut:"🟪",kodi:"🟨",unranked:"▫️",passed:"⬛",timed_out:"⏱️"};
-const number=n=>String(n);
-const dateLabel=date=>date?new Intl.DateTimeFormat("en-IN",{weekday:"short",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(date+"T00:00:00Z")):"Daily challenge";
-const scaled=raw=>raw===null||raw===undefined?"—":number(raw/10);
-function storeToken(token){state.token=token;storage.set("niche-guest",token)}
+const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
+const S={token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null};
+const ocean=createOcean((depth,zone)=>{$("depth").textContent=depth;$("zone").textContent=zone});
+const category=q=>({geography:"Geography",cinema:"Cinema"}[q?.category]||"Trivia");
+const words=["zero","one","two","three","four","five","six","seven","eight","nine","ten"];
+const dateText=date=>new Intl.DateTimeFormat("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(date+"T00:00:00Z"));
+const diveNumber=date=>Math.round((Date.parse(date+"T00:00:00Z")-Date.UTC(2026,11,1))/864e5)+1;
+function storeToken(token){S.token=token;storage.set("drifted-guest",token);storage.set("niche-guest",null)}
 async function api(path,{method="GET",body,auth=true}={}){
-  const headers={};
-  if(auth&&state.token)headers.Authorization="Bearer "+state.token;
+  const headers={};if(auth&&S.token)headers.Authorization="Bearer "+S.token;
   if(body!==undefined)headers["Content-Type"]="application/json";
-  const response=await fetch("/api/v1"+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body),cache:"no-store"});
-  const data=await response.json();
-  if(!response.ok){
-    const error=new Error(data.error?.message||"The game is temporarily unavailable.");error.status=response.status;error.code=data.error?.code;throw error;
-  }
+  const res=await fetch("/api/v1"+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body),cache:"no-store"});
+  let data;try{data=await res.json()}catch{throw Error("The game server is unavailable. Start Drifted with its Python API.")}
+  if(!res.ok){const err=Error(data.error?.message||"The dive could not be loaded.");err.status=res.status;err.code=data.error?.code;throw err}
   return data;
 }
-function view(name){
-  for(const id of ["landing","game","results"])$(id).hidden=id!==name;
-  if(name!=="results")animation.stop();
+async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
+function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}for(const id of ["intro","play","end"])$("s-"+id).hidden=id!==screen}
+function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
+function hint(text="",err=false){$("hint").textContent=text;$("hint").classList.toggle("err",err)}
+function clearAnswer(clear=true){S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();hint();if(clear)$("ans").value=""}
+function remaining(){
+  if(S.mode==="practice"&&S.practice)return Math.max(0,S.practice.deadline-performance.now());
+  if(!S.clock)return null;return remainingMilliseconds(S.clock.deadline,S.clock.server,S.clock.received,performance.now());
 }
-function globalMessage(message="",retry=null){
-  state.retry=retry;$("global-message").hidden=!message;$("global-text").textContent=message;$("retry-button").hidden=!retry;
+function controls(){
+  const active=S.screen==="play"&&!S.busy&&remaining()!==0;
+  for(const id of ["ans","sub","skip","report"])$(id).disabled=!active;
+  $("go").disabled=S.busy||!S.daily;$("practice").disabled=S.busy||!S.daily;
+  $("again").disabled=S.busy;$("home").disabled=S.screen==="play"||S.busy;$("back").disabled=S.busy;
 }
-function feedback(message="",error=false){$("feedback").textContent=message;$("feedback").classList.toggle("error",error)}
-function setBusy(busy){
-  state.busy=busy;
-  $("start-button").disabled=busy||!state.daily;
-  $("locale").disabled=busy;
-  $("daily-nav").disabled=busy;
-  const ended=state.card?.status!=="in_progress"||remaining()===0;
-  for(const id of ["answer","submit-button","pass-button","report-button"])$(id).disabled=busy||ended;
-}
-function resetAnswer(clear=true){
-  state.report=null;$("report-button").hidden=true;$("suggestions").replaceChildren();feedback();
-  if(clear)$("answer").value="";
-}
-function remaining(){return state.clock?remainingMilliseconds(state.clock.deadline,state.clock.server,state.clock.received,performance.now()):null}
-function renderLanding(){
-  state.card=null;state.clock=null;resetAnswer();view("landing");
-  $("today-date").textContent=dateLabel(state.daily?.date);
-  $("question-count").textContent=(state.daily?.question_count??8)+" questions";
-  $("duration").textContent=Math.round((state.daily?.duration_seconds??300)/60)+" minutes";
-  $("start-button").textContent="Start today's challenge";
-}
-function appendText(parent,tag,className,content){
-  const el=document.createElement(tag);el.className=className;el.textContent=content;parent.append(el);return el;
-}
-function renderTiles(target,card,showAnswers=false){
-  target.replaceChildren();target.style.setProperty("--slots",card.question_count);
-  const results=new Map(card.results.map(r=>[r.position,r]));
-  for(let pos=1;pos<=card.question_count;pos++){
-    const receipt=results.get(pos);
-    const type=receipt?(receipt.outcome==="accepted"?receipt.rarity.tier_id:receipt.outcome):"";
-    const tile=document.createElement("div");tile.className="tile";
-    if(Object.hasOwn(tiers,type))tile.classList.add(type);
-    if(card.current_question?.position===pos)tile.classList.add("active");
-    appendText(tile,"span","num",String(pos).padStart(2,"0"));
-    const value=receipt?(receipt.outcome==="accepted"?scaled(receipt.rarity.points):scaled(receipt.points)):"·";
-    appendText(tile,"span","value",value);
-    appendText(tile,"span","tier",tiers[type]||(card.current_question?.position===pos?"Current":"Waiting"));
-    if(showAnswers&&receipt?.answer)appendText(tile,"span","answer-name",receipt.answer.name);
-    target.append(tile);
-  }
-}
-function updateClock(){
-  if(state.card?.status!=="in_progress")return;
-  const ms=remaining();
-  const seconds=ms===null?null:Math.ceil(ms/1000);
-  $("timer").textContent=seconds===null?"—":String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0");
-  $("timer").classList.toggle("urgent",seconds!==null&&seconds<=30);
-  $("timer-fill").style.width=(seconds===null?100:Math.min(100,100*seconds/(state.card.duration_seconds||300)))+"%";
-  if(ms===0&&!state.busy&&!state.expiryAttempted){
-    state.expiryAttempted=true;
-    void refresh(false);
-  }
-}
-function renderGame(card){
-  view("game");
-  const question=card.current_question;
-  $("game-date").textContent=dateLabel(card.date);
-  $("position").textContent="Question "+question.position+" of "+card.question_count;
-  $("question-category").textContent=question.question_id.startsWith("district-")?"Geography":question.question_id.startsWith("cinema-")?"Cinema":"General knowledge";
-  $("prompt").textContent=question.prompt;
-  $("scope").textContent=question.accepted_scope;
-  $("score").textContent=scaled(card.total_points);
-  $("coverage").textContent=card.ranked_questions?card.ranked_questions+"/"+card.question_count+" questions ranked":"Practice · collecting answers";
-  const latest=card.results.at(-1);
-  $("last-reaction").textContent=latest?.rarity?.label||"";
-  $("progress-summary").textContent=card.accepted+" correct · "+card.resolved+"/"+card.question_count+" answered";
-  renderTiles($("tiles"),card);updateClock();
-}
-function renderResult(card,play=true){
-  view("results");
-  const outcome=teaOutcome(card.total_points);
-  const key=card.challenge_id+":"+card.completed_at;
-  const changed=state.completedKey!==key;
-  state.completedKey=key;state.outcome=outcome;
-  $("result-date").textContent=dateLabel(card.date);
-  $("result-heading").textContent=card.completion_reason==="timeout"?"Time's up · your tea":"Your tea";
-  $("result-title").textContent=outcome.title;
-  $("final-score").textContent=outcome.score===null?number(card.accepted):number(outcome.score);
-  $("score-max").textContent=outcome.score===null?"/ "+card.question_count+" correct":"/ "+(card.question_count*100);
-  $("result-description").textContent=outcome.description;
-  $("result-coverage").textContent=card.ranked_questions?card.ranked_questions+"/"+card.question_count+" questions ranked. "+card.unranked_accepted+" practice answers.":"No rarity score yet; this round is unranked.";
-  $("final-summary").textContent=card.accepted+"/"+card.question_count+" correct"+(card.timed_out?" · "+card.timed_out+" timed out":"");
-  $("replay-button").hidden=outcome.stage==="practice";
-  renderTiles($("result-tiles"),card,true);
-  if(changed||play)animation.play(outcome);
-  if(changed){$("share-status").textContent="";$("result-title").focus({preventScroll:true});void updateStreak()}
-}
-function applyCard(card,serverTime,{clear=false,play=false,focus=false}={}){
-  const previous=state.card;
-  state.card=card;
-  state.clock=card.deadline_at?{deadline:card.deadline_at,server:serverTime,received:performance.now()}:null;
-  if(previous?.challenge_id!==card.challenge_id||previous?.current_question?.position!==card.current_question?.position||remaining()>0)state.expiryAttempted=false;
-  if(clear)resetAnswer();
-  if(card.status==="in_progress"){renderGame(card);if(focus)$("answer").focus({preventScroll:true})}
-  else if(card.status==="completed")renderResult(card,play);
-  else renderLanding();
-}
-async function updateStreak(){
-  if(!state.token)return;
-  const token=state.token;
-  try{const s=await api("/streak");if(token!==state.token)return;$("streak").textContent=s.current_streak+" day streak";$("streak").hidden=s.current_streak===0}catch{}
-}
-async function run(task,retry){
-  if(state.busy)return;
-  setBusy(true);globalMessage();
+async function run(task,retry=null){
+  if(S.busy)return;
+  S.busy=true;controls();notice();
   try{await task()}
-  catch(error){
-    if(error.status===401){storeToken(null);$("streak").hidden=true;renderLanding();globalMessage("Guest session expired. Start again when ready.")}
-    else if(error.status===409){globalMessage(error.message+" Refresh to continue.",()=>refresh(true))}
-    else globalMessage(error.message||"Connection lost. Try again.",retry||(()=>refresh(true)));
-  }finally{setBusy(false)}
+  catch(err){
+    if(err.status===401){storeToken(null);S.card=null;S.practice=null;S.mode="daily";renderIntro();notice("Guest session expired. Cast off again.")}
+    else if(err.status===409&&S.mode==="daily"){notice(err.message+" Refresh to continue.",()=>refresh())}
+    else if(err.code==="practice_unavailable"){S.practice=null;renderIntro();notice(err.message,()=>startPractice())}
+    else notice(err.message||"Connection lost. Try again.",retry||(()=>refresh()));
+  }finally{S.busy=false;controls();if(S.screen==="play"&&remaining()!==0&&!$("ans").disabled)$("ans").focus({preventScroll:true})}
 }
-async function refresh(clear=false){
-  await run(async()=>{
-    state.daily=await api("/daily",{auth:false});
-    if(!state.token){renderLanding();return}
-    // Preserve a completed old date if the active round expired at midnight.
-    let data=await api("/daily/scorecard?locale="+state.locale+(state.card?.status==="in_progress"&&state.card.date!==state.daily.date?"&date="+state.card.date:""));
-    applyCard(data,data.server_time,{clear:clear||data.current_question?.position!==state.card?.current_question?.position,focus:false});
-    void updateStreak();
-  },()=>refresh(true));
+function updateDay(daily){
+  S.daily=daily;
+  S.dayClock={deadline:daily.ends_at,server:daily.server_time,received:performance.now()};
+  if(daily.date)$("eyebrow").textContent="Nº "+diveNumber(daily.date)+" · "+dateText(daily.date);
 }
-async function start(){
-  await run(async()=>{
-    if(!state.token){const guest=await api("/session",{method:"POST",body:{},auth:false});storeToken(guest.token)}
-    const card=await api("/daily/start",{method:"POST",body:{locale:state.locale}});
-    applyCard(card,card.server_time,{clear:true,focus:true,play:true});void updateStreak();
-  },()=>refresh(true));
-  if(state.card?.status==="in_progress"&&!$("answer").disabled)$("answer").focus({preventScroll:true});
+function renderIntro(){
+  S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;show("intro");ocean.reset();clearAnswer();
+  const n=S.daily?.question_count??7,count=words[n]??String(n);
+  const timer=S.daily?.timer_mode==="round"?Math.round(S.daily.duration_seconds/60)+" minutes for the dive.":S.daily?.timer_mode==="untimed"?"Untimed.":"Twenty-five seconds each.";
+  $("rules").textContent=count[0].toUpperCase()+count.slice(1)+" prompts a day, the same for everyone. "+timer;
+  $("intro-fine").textContent="A perfect "+(n*100)+" reaches 6,000 fathoms, about the floor of the Challenger Deep. Rarity comes from previous verified player answers. Prompts without enough observations are unranked.";
+  const labels=$("ladder").querySelectorAll("li");
+  Object.values(TIERS).forEach((tier,i)=>{labels[i].lastElementChild.textContent="+"+fmt(fathoms(tier.points,n))+" fathoms"});
+  const done=S.card?.status==="completed"&&S.card.date===S.daily?.date;
+  $("go").textContent=done?"See today's descent":"Cast off";
+  $("cta-note").textContent=done?"Today's dive is logged. A new one opens at midnight IST.":S.daily?"About "+Math.ceil(n*25/60)+" minutes. No sign-up.":"Loading today’s dive…";
+  controls();
 }
-async function submit(pass=false){
-  if(state.busy||state.card?.status!=="in_progress"||remaining()===0)return;
-  const raw=$("answer").value.trim();
-  if(!pass&&!raw)return;
-  const body={challenge_id:state.card.challenge_id,position:state.card.current_question.position,locale:state.locale};
-  if(!pass)body.answer=raw;
+function renderReceipt(r,n){
+  const el=$("reveal");el.hidden=!r;if(!r)return;
+  const view=receiptView(r);
+  $("stamp").textContent=view.name;$("stamp").style.color=view.color;
+  $("rans").textContent=view.answer;
+  $("rpts").textContent=view.ranked?"+"+view.points+" points · +"+fmt(fathoms(view.points,n))+" fathoms":r.outcome==="accepted"?"Correct · no rarity points":"+0 points · you hold your depth";
+  $("rdeep").textContent=view.frequency;
+}
+function question(q,n,ranked,receipt){
+  show("play");$("pcount").textContent="Prompt "+q.position+" of "+n;$("ptag").textContent=category(q);
+  $("pprac").hidden=ranked;$("pprac").textContent=S.mode==="practice"?"Practice · not counted":"Unranked";
+  $("q").textContent=q.prompt;$("q").classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";
+  renderReceipt(receipt,n);updateClock();controls();
+}
+function applyCard(card,serverTime,{clear=false}={}){
+  const previous=S.card;
+  S.mode="daily";S.card=card;S.practice=null;
+  S.clock=card.deadline_at?{deadline:card.deadline_at,server:serverTime,received:performance.now()}:null;
+  if(previous?.current_question?.position!==card.current_question?.position||previous?.challenge_id!==card.challenge_id||remaining()>0)S.expiry=false;
+  const changed=previous?.current_question?.position!==card.current_question?.position||previous?.challenge_id!==card.challenge_id;
+  if(clear||changed)clearAnswer();
+  if(card.status==="in_progress"){
+    ocean.setDepth(summary(card).depth);question(card.current_question,card.question_count,card.current_question.ranked,card.results.at(-1));
+  }else if(card.status==="completed")renderEnd(card);
+  else renderIntro();
+}
+async function refresh(){
   await run(async()=>{
-    const data=await api("/daily/"+(pass?"pass":"answer"),{method:"POST",body});
-    if(data.submission_status==="unresolved"){
-      applyCard(data.scorecard,data.server_time);
-      resetAnswer(false);
-      const match=data.match;
-      feedback(match.message,match.status==="not_found"||match.status==="invalid_input");
-      for(const candidate of match.candidates||[]){
-        const answer=candidate.answer||candidate;
-        const button=document.createElement("button");button.type="button";button.textContent=answer.name;
-        button.addEventListener("click",()=>{$("answer").value=answer.name;$("answer").focus()});
-        $("suggestions").append(button);
-      }
-      if(["not_found","confirm","ambiguous"].includes(match.status)){
-        state.report={challenge_id:body.challenge_id,position:body.position,answer:raw};
-        $("report-button").hidden=false;
-      }
-      return;
-    }
-    applyCard(data.scorecard,data.server_time,{clear:true,focus:true,play:true});
-    if(data.scorecard.status==="in_progress"){
-      const receipt=data.scorecard.results.find(r=>r.position===body.position);
-      if(receipt?.outcome==="accepted")feedback(receipt.answer.name+" ✓ · "+receipt.rarity.label+(receipt.rarity.points===null?"":" · +"+scaled(receipt.rarity.points)));
-      else feedback("Skipped.");
-    }
-  },()=>refresh(true));
-  if(state.card?.status==="in_progress"&&!$("answer").disabled)$("answer").focus({preventScroll:true});
+    const daily=await api("/daily",{auth:false});updateDay(daily);
+    if(!S.token){S.card=null;renderIntro();return}
+    const old=S.card?.status==="in_progress"&&S.card.date!==daily.date?S.card.date:null;
+    const card=await api("/daily/scorecard?locale=en"+(old?"&date="+encodeURIComponent(old):""));
+    if(card.status==="in_progress")applyCard(card,card.server_time,{clear:false});
+    else if(S.screen==="play"&&card.status==="completed")applyCard(card,card.server_time,{clear:true});
+    else {S.card=card;renderIntro()}
+  },()=>refresh());
+}
+async function startDaily(){
+  await run(async()=>{
+    S.mode="daily";await guest();const card=await api("/daily/start",{method:"POST",body:{locale:"en"}});
+    ocean.reset();applyCard(card,card.server_time,{clear:true});
+  },()=>refresh());
+}
+function unresolved(match,raw,body){
+  clearAnswer(false);
+  hint(match.status==="not_found"?"That's not on this chart. Try another before the line runs out.":match.message,true);
+  for(const candidate of match.candidates||[]){
+    const btn=document.createElement("button");btn.type="button";btn.textContent=candidate.name||candidate.answer?.name;
+    btn.addEventListener("click",()=>{if(S.busy||remaining()===0)return;$("ans").value=btn.textContent;$("ans").focus()});
+    $("suggestions").append(btn);
+  }
+  if(S.mode==="daily"&&["not_found","confirm","ambiguous"].includes(match.status)){
+    S.report={challenge_id:body.challenge_id,position:body.position,answer:raw};$("report").hidden=false;
+  }
+}
+async function submit(skip=false){
+  if(S.busy||S.screen!=="play"||remaining()===0)return;
+  const raw=$("ans").value.trim();if(!skip&&!raw)return;
+  if(S.mode==="practice")return practiceSubmit(skip,raw);
+  if(S.card?.status!=="in_progress")return;
+  const body={challenge_id:S.card.challenge_id,position:S.card.current_question.position,locale:"en"};
+  if(!skip)body.answer=raw;
+  await run(async()=>{
+    const data=await api("/daily/"+(skip?"pass":"answer"),{method:"POST",body});
+    applyCard(data.scorecard,data.server_time,{clear:data.submission_status!=="unresolved"});
+    if(data.submission_status==="unresolved"&&data.scorecard.status==="in_progress"&&data.scorecard.current_question.position===body.position)unresolved(data.match,raw,body);
+  },()=>refresh());
 }
 async function report(){
-  if(!state.report||state.busy)return;
-  const body=state.report;
+  if(S.busy||!S.report||remaining()===0)return;
+  const body=S.report;await run(async()=>{
+    await api("/daily/report",{method:"POST",body});S.report=null;$("report").hidden=true;hint("Thanks! We’ll review this answer. Try another or skip.");
+  },()=>refresh());
+}
+function updateClock(){
+  if(S.screen==="play"){
+    const ms=remaining(),seconds=ms===null?null:Math.ceil(ms/1000);
+    const duration=S.mode==="practice"?25000:S.card.timer_mode==="round"?S.card.duration_seconds*1000:(S.card.question_duration_seconds??25)*1000;
+    const f=ms===null?1:Math.max(0,Math.min(1,ms/duration));
+    $("sfill").style.transform="scaleX("+f+")";$("sbob").style.left=(f*100)+"%";$("secs").textContent=seconds===null?"Untimed":seconds+"s";
+    $("sline").classList.toggle("low",seconds!==null&&seconds<=(S.card?.timer_mode==="round"&&S.mode==="daily"?30:5));
+    if(ms===0&&!S.busy){
+      if(S.mode==="practice")expirePractice();
+      else if(!S.expiry){S.expiry=true;void refresh()}
+    }
+  }
+  if(S.dayClock){
+    const ms=remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now());
+    if(ms!==null){const sec=Math.ceil(ms/1000),h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;$("nextt").textContent="Next dive opens in "+[h,m,s].map(v=>String(v).padStart(2,"0")).join(":")+" (midnight IST)"}
+  }
+}
+async function startPractice(){
   await run(async()=>{
-    await api("/daily/report",{method:"POST",body});
-    state.report=null;$("report-button").hidden=true;feedback("Thanks! We’ll review this answer. Try another answer or skip.");
-  },()=>report());
+    await guest();const data=await api("/practice/prompts");
+    if(!data.questions.length){notice("No spare practice prompts are available today.");return}
+    S.mode="practice";S.practice={questions:data.questions,results:[],deadline:performance.now()+25000};S.expiry=false;ocean.reset();practiceQuestion();
+  },()=>startPractice());
 }
-async function share(){
-  const card=state.card;if(card?.status!=="completed")return;
-  const icons=card.results.map(r=>glyphs[r.outcome==="accepted"?r.rarity.tier_id:r.outcome]).join("");
-  const message="Niche · "+card.date+"\n"+icons+"\n"+card.accepted+"/"+card.question_count+" correct · "+(card.total_points===null?"Practice round":scaled(card.total_points)+" points · "+card.ranked_questions+"/"+card.question_count+" ranked");
-  try{
-    if(navigator.share){await navigator.share({text:message});$("share-status").textContent="Shared."}
-    else if(navigator.clipboard){await navigator.clipboard.writeText(message);$("share-status").textContent="Copied to clipboard."}
-    else window.prompt("Copy your result:",message);
-  }catch(error){if(error.name!=="AbortError")window.prompt("Copy your result:",message)}
+function practiceQuestion(){
+  const p=S.practice,q=p.questions[p.results.length];clearAnswer();
+  if(!q){renderEnd(practiceCard(),{practice:true});return}
+  question({...q,position:p.results.length+1},p.questions.length,false,p.results.at(-1));
 }
-$("start-button").addEventListener("click",start);
-$("answer-form").addEventListener("submit",event=>{event.preventDefault();void submit()});
-$("pass-button").addEventListener("click",()=>submit(true));
-$("report-button").addEventListener("click",report);
-$("daily-nav").addEventListener("click",()=>{if(state.card?.status==="completed"&&state.card.date!==state.daily?.date){state.completedKey=null;renderLanding()}void refresh(true)});
-$("retry-button").addEventListener("click",()=>state.retry?.());
-$("help-button").addEventListener("click",()=>$("help").showModal());
-$("replay-button").addEventListener("click",()=>{if(state.outcome)animation.play(state.outcome)});
-$("share-button").addEventListener("click",share);
-$("locale").addEventListener("change",()=>{
-  state.locale=$("locale").value;storage.set("niche-locale",state.locale);void refresh(false);
-});
-setInterval(updateClock,250);
-document.addEventListener("visibilitychange",()=>{if(!document.hidden&&state.card?.status==="in_progress"&&!state.busy)void refresh(false)});
-void refresh(true);
+function practiceCard(){
+  const p=S.practice;return {date:S.daily?.date,question_count:p.questions.length,ranked_questions:0,total_points:null,accepted:p.results.filter(r=>r.outcome==="accepted").length,results:p.results,status:"completed"};
+}
+function recordPractice(outcome,answer=null,at=performance.now()){
+  const p=S.practice,q=p.questions[p.results.length];if(!q)return;
+  p.results.push({position:p.results.length+1,prompt:q.prompt,category:q.category,outcome,answer,rarity:outcome==="accepted"?{tier_id:"unranked",points:null}:undefined});
+  p.deadline=at+25000;
+}
+function expirePractice(){
+  const p=S.practice;if(!p)return;
+  const now=performance.now();
+  while(p.results.length<p.questions.length&&now>=p.deadline)recordPractice("timed_out",null,p.deadline);
+  practiceQuestion();
+}
+async function practiceSubmit(skip,raw){
+  const p=S.practice,q=p.questions[p.results.length],position=p.results.length;
+  if(skip){recordPractice("passed");practiceQuestion();$("ans").focus();return}
+  await run(async()=>{
+    const data=await api("/practice/check",{method:"POST",body:{question_id:q.question_id,answer:raw}});
+    if(p!==S.practice||position!==p.results.length)return;
+    if(performance.now()>=p.deadline){expirePractice();return}
+    if(data.match.status==="accepted"){recordPractice("accepted",data.match.answer);practiceQuestion()}
+    else unresolved(data.match,raw,{});
+  },()=>{if(remaining()===0)expirePractice();else void practiceSubmit(false,raw)});
+}
+function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
+function renderEnd(card,{practice=false}={}){
+  const s=summary(card);show("end");ocean.setDepth(s.depth);
+  $("e-kick").textContent=practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
+  $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
+  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct. "+(practice?"Practice does not award rarity points.":"Rarity is waiting for more player responses."):fmt(s.depth)+" fathoms from "+s.points+" of "+s.maximum+" points, "+Math.round(s.depth/MAX_DEPTH*100)+"% of the way to the Challenger Deep. "+s.accepted+"/"+s.count+" correct."+(s.ranked<s.count?" "+s.ranked+"/"+s.count+" prompts ranked.":"");
+  $("prof").parentElement.hidden=s.unranked;$("prof").innerHTML=s.unranked?"":profileMarkup(card);
+  const rows=$("rows");rows.replaceChildren();
+  for(const r of card.results){
+    const v=receiptView(r),row=node("div","row"),details=node("div","t"),chip=node("span","chip",v.name);
+    chip.style.color=v.color;details.append(node("small","",r.prompt||"Prompt "+r.position),node("span","",r.outcome==="accepted"?v.answer:"No answer logged"));
+    if(v.frequency)details.append(node("small","",v.frequency));row.append(node("span","n",String(r.position).padStart(2,"0")),details,chip,node("span","p",v.ranked?"+"+v.points:r.outcome==="accepted"?"—":"+0"));rows.append(row);
+  }
+  $("sharetxt").textContent=shareText(card,{practice});$("copymsg").textContent="";$("nextt").hidden=practice;
+  $("result-fine").textContent=practice?"Practice answers do not affect daily scores, rarity counts, or streaks.":"Tiers are based on previous verified player answers. Unranked prompts never receive invented points.";
+  $("e-head").focus({preventScroll:true});controls();
+}
+async function copy(){
+  const text=$("sharetxt").textContent;
+  try{await navigator.clipboard.writeText(text);$("copymsg").textContent="Copied."}
+  catch{const range=document.createRange();range.selectNodeContents($("sharetxt"));const sel=getSelection();sel.removeAllRanges();sel.addRange(range);$("copymsg").textContent="Selected. Copy it with your keyboard."}
+}
+function surface(){if(S.busy||S.screen==="play")return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
+$("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",startPractice);
+$("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
+$("f").addEventListener("submit",e=>{e.preventDefault();void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
+$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);
+setInterval(updateClock,100);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&S.screen==="play"&&S.mode==="daily"&&!S.busy)void refresh();else if(!document.hidden)updateClock()});
+void refresh();
