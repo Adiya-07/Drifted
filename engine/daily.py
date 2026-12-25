@@ -138,34 +138,47 @@ def rotation_focus(question):
 
 # Avoid asking nearly identical questions in the same dive.
 TOPIC_FAMILIES = (
-    {"p41-south-cities", "p41-india-cities", "p4-south-districts", "p4-state-capitals"},
+    {"p41-south-cities", "p41-india-cities", "p4-south-districts", "p4-state-capitals", "p42-south-airports"},
     {"p41-south-rivers", "p4-indian-rivers"},
     {"p41-south-festivals", "casual-indian-festivals"},
     {"p41-south-dances", "p4-indian-dances"},
-    {"p41-south-sweets", "casual-indian-sweets"},
+    {"p41-south-sweets", "casual-indian-sweets", "p42-south-payasam"},
     {"p41-south-snacks", "casual-indian-snacks"},
-    {"food-south-breakfast", "p4-breakfast-india", "p4-dosa-types"},
-    {"p41-south-rice", "p4-rice-dishes"},
-    {"p41-south-chutneys", "p4-sauces"},
-    {"p41-south-sarees", "p4-indian-garments"},
+    {"food-south-breakfast", "p4-breakfast-india", "p4-dosa-types", "p42-south-idli"},
+    {"p41-south-rice", "p4-rice-dishes", "p42-biryani"},
+    {"p41-south-chutneys", "p4-sauces", "p42-south-pickles"},
+    {"p41-south-sarees", "p4-indian-garments", "p42-south-crafts"},
     {"p41-south-actors", "p41-south-actresses"},
     {"p41-south-games", "p4-board-games", "p4-card-games"},
+    {"p41-india-cricketers", "p42-t20-teams", "p42-ipl-teams"},
+    {"p41-india-monuments", "p42-south-forts"},
+    {"casual-instruments", "p42-south-instruments"},
+    {"lifestyle-chennai-malls", "p42-south-malls"},
 )
 FAMILY = {qid:i for i,group in enumerate(TOPIC_FAMILIES) for qid in group}
+# Editorial accessibility—not player-measured difficulty. Prefer at most one
+# prompt requiring specialist cultural/geographic familiarity.
+CHALLENGING = {"p41-south-sarees", "p41-south-directors", "p41-south-dances",
+               "p42-south-crafts", "p41-india-parks", "p41-india-monuments",
+               "p42-south-forts"}
 
 def _regional_plan(pool, seed, last_seen):
-    """Three South, two pan-India, two general; international replaces
-    one pan-India slot every fourth day (or 1/4 of practice seeds).
-    Prefer the seven-day cooldown before relaxing it, always cap categories.
+    """Prefer four South Indian prompts, one India-wide and two broad prompts.
+
+    International replaces one broad slot every fourth day. Fall back to the
+    Phase 4.1 mix for smaller catalogs or constrained history before relaxing
+    the cooldown. Published historical challenges retain their frozen prompts.
     """
     global_slot = seed % INTERNATIONAL_PERIOD == 0
-    slots = ["international" if global_slot else "india", "south", "south",
-             "south", "india", "general", "general"]
-    grouped = {focus:[q for q in pool if round_pool(q) and not specialist_question(q)
-                      and rotation_focus(q)==focus] for focus in set(slots)}
-    if any(len(grouped[focus]) < slots.count(focus) for focus in grouped):
-        return None
-    def choose(strict):
+    strong = ["india", "south", "south", "south", "south", "general",
+              "international" if global_slot else "general"]
+    legacy = ["international" if global_slot else "india", "south", "south",
+              "south", "india", "general", "general"]
+    def choose(slots, strict, easy):
+        grouped = {focus: [q for q in pool if round_pool(q) and not specialist_question(q)
+                           and rotation_focus(q) == focus] for focus in set(slots)}
+        if any(len(grouped[focus]) < slots.count(focus) for focus in grouped):
+            return None
         chosen=[]; categories={}; families=set()
         def fill(i):
             if i==len(slots):
@@ -173,6 +186,8 @@ def _regional_plan(pool, seed, last_seen):
             for q in grouped[slots[i]]:
                 qid=q["id"]; cat=question_category(q); family=FAMILY.get(qid)
                 if q in chosen or categories.get(cat,0)>=2 or family is not None and family in families:
+                    continue
+                if easy and qid in CHALLENGING and any(x["id"] in CHALLENGING for x in chosen):
                     continue
                 if strict and last_seen and last_seen.get(qid,0)>=seed-ROTATION_COOLDOWN_DAYS:
                     continue
@@ -183,10 +198,12 @@ def _regional_plan(pool, seed, last_seen):
                 if family is not None: families.remove(family)
             return False
         return chosen if fill(0) else None
-    result=choose(True) or choose(False)
-    if result:
-        # Open with a familiar everyday prompt, interleave regional and broader topics.
-        return [result[i]["id"] for i in (5,1,0,2,6,4,3)]
+    for strict in (True, False):
+        for slots, order in ((strong, (5,1,0,2,6,3,4)), (legacy, (5,1,0,2,6,4,3))):
+            for easy in (True, False):
+                result=choose(slots, strict, easy)
+                if result:
+                    return [result[i]["id"] for i in order]
     return None
 
 def balanced_questions(questions, seed, *, last_seen=None):

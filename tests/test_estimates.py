@@ -19,7 +19,7 @@ class EstimateTests(unittest.TestCase):
     def test_every_ordinary_prompt_can_award_all_five_estimated_tiers(self):
         catalog=build_catalog(Path(__file__).resolve().parents[1]/"data")
         ordinary=[q for q in catalog["questions"] if daily.round_pool(q) and not daily.specialist_question(q)]
-        self.assertEqual(len(ordinary),88)
+        self.assertEqual(len(ordinary),101)
         for q in ordinary:
             with self.subTest(question=q["id"]):
                 self.assertEqual(set(estimates.for_question(q).values()),{"common","familiar","rare","deep_cut","kodi"})

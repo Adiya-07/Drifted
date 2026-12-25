@@ -1281,6 +1281,318 @@
       "publisher": "Wildlife Institute of India",
       "kind": "reference_directory",
       "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p42-tn-falls": {
+      "url": "https://www.ttdcbooking.com/destinations/waterfalls",
+      "publisher": "Tamil Nadu Tourism Development Corporation",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-kl-falls": {
+      "url": "https://www.keralatourism.org/destination/waterfalls/",
+      "publisher": "Kerala Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-falls": {
+      "url": "https://karnatakatourism.org/documents/tourist-guide.pdf",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference",
+      "note": "See waterfalls section."
+    },
+    "p42-ap-falls": {
+      "url": "https://en.wikipedia.org/wiki/List_of_waterfalls_in_Andhra_Pradesh",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Factual names only; starter list cross-check, not a complete inventory."
+    },
+    "p42-tg-falls": {
+      "url": "https://www.tourism.telangana.gov.in/destinations/adilabad",
+      "publisher": "Telangana Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-falls-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_waterfalls_in_Karnataka",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Factual names only."
+    },
+    "p42-tn-forts": {
+      "url": "https://www.ttdcbooking.com/destinations/forts",
+      "publisher": "Tamil Nadu Tourism Development Corporation",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-kl-forts": {
+      "url": "https://www.keralatourism.org/destination/forts-palaces/",
+      "publisher": "Kerala Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tg-forts": {
+      "url": "https://www.tourism.telangana.gov.in/attractions/golconda-fort",
+      "publisher": "Telangana Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ap-forts": {
+      "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/konda-reddy-fort",
+      "publisher": "Incredible India",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-forts": {
+      "url": "https://karnatakatourism.org/en/attractions/chitradurga-fort/",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tn-lakes": {
+      "url": "https://www.ttdcbooking.com/destinations/lakes",
+      "publisher": "Tamil Nadu Tourism Development Corporation",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-lakes": {
+      "url": "https://karnatakatourism.org/wp-content/uploads/2020/05/Bangalore-Map-1.pdf",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-kl-lakes": {
+      "url": "https://www.keralatourism.org/kerala-article/2023/sasthamkotta-lake/1317",
+      "publisher": "Kerala Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tg-lakes": {
+      "url": "https://tourism.telangana.gov.in/attractions/laknavaram-lake",
+      "publisher": "Telangana Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-lakes-ref": {
+      "url": "https://en.wikipedia.org/wiki/List_of_lakes_of_India",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Selected factual names, includes lake-like reservoirs and tanks."
+    },
+    "p42-aai": {
+      "url": "https://kalyanmayee.aai.aero/region-details/south",
+      "publisher": "Airports Authority of India",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-aai-dir": {
+      "url": "https://www.aai.aero/sites/default/files/rtidir/rtisrcpio1.pdf",
+      "publisher": "Airports Authority of India",
+      "kind": "reference",
+      "note": "Southern-region airport directory; city/airport names are factual, no staff details used."
+    },
+    "p42-airports-ref": {
+      "url": "https://en.wikipedia.org/wiki/List_of_airports_in_India",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Named civilian passenger airports, including those with limited service."
+    },
+    "p42-malls-ref": {
+      "url": "https://en.wikipedia.org/wiki/List_of_shopping_malls_in_India",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Names of malls; shared names count as one answer rather than guessing a branch."
+    },
+    "p42-malls-cross": {
+      "url": "https://wiseretail.in/malls",
+      "publisher": "WiseRetail",
+      "kind": "reference",
+      "note": "Regional directory, facts only; operating status may change."
+    },
+    "p42-instruments": {
+      "url": "https://stationeryprinting.tn.gov.in/extraordinary/2025/587_Ex_II_2_2025.pdf",
+      "publisher": "Government of Tamil Nadu",
+      "kind": "reference",
+      "note": "Gazette indigenous musical instruments list; regional eligibility curated separately."
+    },
+    "p42-instruments-ref": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/kanyakumari/art-and-crafts/musical-instruments.html",
+      "publisher": "Incredible India",
+      "kind": "reference",
+      "note": "Cross-check instrument names; source contains at least one apparent erroneous literary-title classification and is not imported wholesale."
+    },
+    "p42-pickle": {
+      "url": "https://consumeraffairs.nic.in/sites/default/files/file-uploads/comparative-test-by-consumers-association-of-india/Pickle-English.pdf",
+      "publisher": "Consumer Association of India / Department of Consumer Affairs",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-pickle-ref": {
+      "url": "https://www.sgr777foods.com/pickles/",
+      "publisher": "777 Foods",
+      "kind": "reference",
+      "note": "Regional pickle factual names/ingredients."
+    },
+    "p42-idli": {
+      "url": "https://bieap.apcfss.in/Uploads/Materials/II_HOTEL_OPERATIONS_compressed.pdf",
+      "publisher": "Board of Intermediate Education Andhra Pradesh",
+      "kind": "reference",
+      "note": "Food production educational material."
+    },
+    "p42-idli-ref": {
+      "url": "https://www.southindianfoods.in/idli-varieties.html",
+      "publisher": "South Indian Foods",
+      "kind": "reference",
+      "note": "Named idli variants; recipes and text not copied."
+    },
+    "p42-idli-cftri": {
+      "url": "https://www.cftri.res.in/sites/default/files/technologies/BP/BP-IRIM.pdf",
+      "publisher": "CSIR-CFTRI",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-crafts": {
+      "url": "https://ipindia.gov.in/geographical-indications-track-application-list-of-registered-geographical-indications-and-authorised-users-part-a-register-list-of-registered-gi-of-india",
+      "publisher": "Geographical Indications Registry, IP India",
+      "kind": "reference",
+      "note": "Regional crafts; names of craft traditions, not a requirement to hold GI status."
+    },
+    "p42-payasam": {
+      "url": "https://www.keralatourism.org/kerala-article/2021/payasam-onam-sadya/1106",
+      "publisher": "Kerala Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-t20": {
+      "url": "https://cricsheet.org/licensing/",
+      "publisher": "Cricsheet (Stephen Rushe); user-supplied T20 tournament CSV derivative",
+      "kind": "licensed_dataset",
+      "note": "ODC-By 1.0; data dictionary identifies Cricsheet match IDs. Only factual team names and curated player aliases are used; see docs/phase-4.2-dataset-integration.md."
+    },
+    "p42-icc": {
+      "url": "https://www.icc-cricket.com/media-releases/a-brief-history-of-the-icc-men-s-t20-world-cup",
+      "publisher": "International Cricket Council",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ipl": {
+      "url": "https://www.iplt20.com/teams",
+      "publisher": "Indian Premier League",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ipl-history": {
+      "url": "https://en.wikipedia.org/wiki/Indian_Premier_League",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Historical franchise facts, checked against user-provided historical deliveries data; no delivery rows copied."
+    },
+    "p42-biryani": {
+      "url": "https://www.dsource.in/sites/default/files/course/artifact-temporal-and-spatial-mapping-visualization/case-studies/spread-biryani/file/The_Spread_of_Biryani.pdf",
+      "publisher": "Dsource, IDC School of Design IIT Bombay",
+      "kind": "reference",
+      "note": "Biryani geographical fact map; no reproduction of graphic or prose."
+    },
+    "p42-telangana-food": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states/telangana/experiences/food.html",
+      "publisher": "Incredible India",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tn-ulb": {
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/21381/1/1999tn9.pdf",
+      "publisher": "India Code / Tamil Nadu Government",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ap-ulb": {
+      "url": "https://www.pmay-urban.gov.in/list-ulb.pdf",
+      "publisher": "Ministry of Housing and Urban Affairs",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-ulb": {
+      "url": "https://cdn.s3waas.gov.in/s3c0f168ce8900fa56e57789e2a2f2c9d0/uploads/2024/08/2024080694.pdf",
+      "publisher": "Government of Karnataka municipal council register",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-mandya": {
+      "url": "https://mandya.nic.in/en/urban-development/",
+      "publisher": "Mandya District",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tg-ulb": {
+      "url": "https://nalgonda.telangana.gov.in/public-utility-category/municipality/",
+      "publisher": "Nalgonda District",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tanglish": {
+      "url": "https://doi.org/10.34740/KAGGLE/DSV/10467951",
+      "publisher": "Younus_Mohamed (2025), Tamil and Tanglish Transliterated Words Dataset",
+      "kind": "licensed_dataset",
+      "note": "CC0 1.0 as declared in included README; word frequency used only to check spelling candidates, never rarity."
+    },
+    "p42-rest-anjappar": {
+      "url": "https://anjappargrand.com/contact/",
+      "publisher": "Grand Anjappar",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-rest-sree-annapoorna": {
+      "url": "https://www.sreeannapoorna.com/pages/restaurants",
+      "publisher": "Sree Annapoorna",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-rest-dasaprakash": {
+      "url": "https://www.dasaprakash.in/",
+      "publisher": "Dasaprakash",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-rest-aasife-biriyani": {
+      "url": "https://aasifebiriyani.com/",
+      "publisher": "Aasife Biriyani",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-rest-donne-biriyani-mane": {
+      "url": "https://www.swiggy.com/city/bangalore/donne-biriyani-mane",
+      "publisher": "Swiggy outlet listing",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-kgf-credit": {
+      "url": "https://www.excelmovies.com/films/k-g-f/",
+      "publisher": "Excel Entertainment",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-drishyam-credit": {
+      "url": "https://b4uentertainment.com/b4u-plus-uae/drishyam-1",
+      "publisher": "B4U Entertainment",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-soorarai-credit": {
+      "url": "https://www.youtube.com/watch?v=nMjcTNVIhNw",
+      "publisher": "Prime Video India official trailer description (credits only)",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-bandar": {
+      "url": "https://krishna.ap.gov.in/culinary-delight/bandar-laddu/",
+      "publisher": "Krishna District, Government of Andhra Pradesh",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-obbattu": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/bengaluru/food-and-cuisine.html",
+      "publisher": "Incredible India",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
     }
   },
   "questions": [
@@ -1892,13 +2204,14 @@
       "scope": "South India",
       "expected_answers": 21,
       "as_of": "2026-12-24",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
       "source_ids": [
         "south-breakfast-study",
         "ncert-food",
         "karnataka-neer-dosa",
-        "karnataka-akki-rotti"
+        "karnataka-akki-rotti",
+        "p42-tanglish"
       ],
       "suffixes": []
     },
@@ -1987,9 +2300,9 @@
       "prompt": "Name a restaurant chain known for South Indian food.",
       "category": "lifestyle",
       "scope": "India",
-      "expected_answers": 35,
+      "expected_answers": 40,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Chains with multiple outlets serving South Indian cuisine; recognised brands and abbreviations count. The directory is not exhaustive; report missing chains.",
       "source_ids": [
         "saravanaa-restaurant",
@@ -1997,7 +2310,12 @@
         "mtr-restaurant",
         "thalappakatti-restaurant",
         "kuppanna-restaurant",
-        "south-indian-restaurant-index"
+        "south-indian-restaurant-index",
+        "p42-rest-anjappar",
+        "p42-rest-sree-annapoorna",
+        "p42-rest-dasaprakash",
+        "p42-rest-aasife-biriyani",
+        "p42-rest-donne-biriyani-mane"
       ],
       "suffixes": [
         "restaurant",
@@ -2011,7 +2329,7 @@
       "scope": "General",
       "expected_answers": 83,
       "as_of": "2026-12-25",
-      "version": 6,
+      "version": 7,
       "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
       "source_ids": [
         "casual-fruit-guide",
@@ -2021,7 +2339,8 @@
         "regional-amla-spi",
         "exp-fruit-canistel",
         "exp-fruit-mamey",
-        "exp-uf-tropical"
+        "exp-uf-tropical",
+        "p42-tanglish"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2033,7 +2352,7 @@
       "scope": "General",
       "expected_answers": 78,
       "as_of": "2026-12-25",
-      "version": 5,
+      "version": 6,
       "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
       "source_ids": [
         "casual-vegetable-list",
@@ -2043,7 +2362,8 @@
         "exp-veg-umn",
         "exp-umn-chard",
         "exp-umn-collards",
-        "exp-umn-endive"
+        "exp-umn-endive",
+        "p42-tanglish"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2154,9 +2474,9 @@
       "prompt": "Name an Indian sweet or dessert.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 85,
+      "expected_answers": 86,
       "as_of": "2026-12-24",
-      "version": 5,
+      "version": 6,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-sweets-fssai",
@@ -2166,7 +2486,8 @@
         "exp-kerala-munchies",
         "exp-tilkut",
         "exp-odisha-sweets",
-        "exp-khaja"
+        "exp-khaja",
+        "p42-bandar"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -2985,13 +3306,19 @@
       "prompt": "Name a city or town in South India.",
       "category": "geography",
       "scope": "South India",
-      "expected_answers": 139,
+      "expected_answers": 157,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Cities and towns in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana and Puducherry.",
       "source_ids": [
         "p41-cities",
-        "p41-tourism"
+        "p41-tourism",
+        "p42-tn-ulb",
+        "p42-ka-ulb",
+        "p42-ka-mandya",
+        "p42-ap-ulb",
+        "p42-tg-ulb",
+        "p42-tanglish"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3117,12 +3444,14 @@
       "prompt": "Name a male actor from South Indian cinema.",
       "category": "cinema",
       "scope": "South India",
-      "expected_answers": 233,
+      "expected_answers": 235,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Male actors with credited roles in Tamil, Telugu, Malayalam or Kannada film industries; stage names accepted.",
       "source_ids": [
-        "p41-actors"
+        "p41-actors",
+        "p42-kgf-credit",
+        "p42-soorarai-credit"
       ],
       "suffixes": [],
       "round_pool": "entertainment",
@@ -3133,12 +3462,14 @@
       "prompt": "Name a female actor from South Indian cinema.",
       "category": "cinema",
       "scope": "South India",
-      "expected_answers": 182,
+      "expected_answers": 185,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Female actors with credited roles in Tamil, Telugu, Malayalam or Kannada film industries.",
       "source_ids": [
-        "p41-actresses"
+        "p41-actresses",
+        "p42-kgf-credit",
+        "p42-drishyam-credit"
       ],
       "suffixes": [],
       "round_pool": "entertainment",
@@ -3151,7 +3482,7 @@
       "scope": "South India",
       "expected_answers": 147,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Playback singers with a credited song in Tamil, Telugu, Malayalam or Kannada cinema.",
       "source_ids": [
         "p41-singers"
@@ -3167,7 +3498,7 @@
       "scope": "South India",
       "expected_answers": 115,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Music directors and original score composers credited in South Indian cinema.",
       "source_ids": [
         "p41-composers"
@@ -3197,13 +3528,16 @@
       "prompt": "Name a traditional South Indian sweet.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 54,
+      "expected_answers": 55,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Named sweets traditional to at least one southern state; shared preparations count.",
       "source_ids": [
         "p41-food",
-        "phase4-p4-breakfast-india"
+        "phase4-p4-breakfast-india",
+        "p42-bandar",
+        "p42-obbattu",
+        "p42-telangana-food"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3216,10 +3550,11 @@
       "scope": "South India",
       "expected_answers": 61,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Named snacks commonly eaten in southern India; regional names count.",
       "source_ids": [
-        "p41-food"
+        "p41-food",
+        "p42-tanglish"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3266,10 +3601,11 @@
       "scope": "South India",
       "expected_answers": 62,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Traditional named gravy, curry, sambar, kuzhambu, stew or similar cooked dish.",
       "source_ids": [
-        "p41-food"
+        "p41-food",
+        "p42-tanglish"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3280,12 +3616,18 @@
       "prompt": "Name a city or town in India.",
       "category": "geography",
       "scope": "India",
-      "expected_answers": 538,
+      "expected_answers": 556,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Indian cities and towns, including Union Territories.",
       "source_ids": [
-        "p41-cities"
+        "p41-cities",
+        "p42-tn-ulb",
+        "p42-ka-ulb",
+        "p42-ka-mandya",
+        "p42-ap-ulb",
+        "p42-tg-ulb",
+        "p42-tanglish"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3296,12 +3638,13 @@
       "prompt": "Name a cricketer who has represented India internationally.",
       "category": "sports",
       "scope": "India",
-      "expected_answers": 189,
+      "expected_answers": 191,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Indian men and women with senior international appearances, across formats and eras.",
       "source_ids": [
-        "p41-cricket"
+        "p41-cricket",
+        "p42-t20"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3366,6 +3709,240 @@
       "accepted_scope": "Formally designated national parks in India, not wildlife sanctuaries or zoos unless also a national park.",
       "source_ids": [
         "p41-parks"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p42-south-waterfalls",
+      "prompt": "Name a waterfall in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 62,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named waterfalls in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana or Puducherry. Alternate spellings of the same site count once; named falls within a complex may count separately.",
+      "source_ids": [
+        "p42-tn-falls",
+        "p42-kl-falls",
+        "p42-ka-falls",
+        "p42-ap-falls",
+        "p42-tg-falls",
+        "p42-ka-falls-list"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-forts",
+      "prompt": "Name a fort in South India.",
+      "category": "culture",
+      "scope": "South India",
+      "expected_answers": 27,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named historical forts in the five southern states or Puducherry; a palace without a fort does not count.",
+      "source_ids": [
+        "p42-tn-forts",
+        "p42-kl-forts",
+        "p42-tg-forts",
+        "p42-ap-forts",
+        "p42-ka-forts",
+        "p41-monuments"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-lakes",
+      "prompt": "Name a lake in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 39,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named lakes, tanks and reservoirs commonly referred to as lakes, in the five southern states or Puducherry.",
+      "source_ids": [
+        "p42-tn-lakes",
+        "p42-ka-lakes",
+        "p42-kl-lakes",
+        "p42-tg-lakes",
+        "p42-lakes-ref"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-airports",
+      "prompt": "Name an airport in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 27,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Civilian passenger airports in the five southern states or Puducherry. The city name, airport name or IATA code is accepted if unique.",
+      "source_ids": [
+        "p42-aai",
+        "p42-aai-dir",
+        "p42-airports-ref"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-malls",
+      "prompt": "Name a shopping mall in South India.",
+      "category": "lifestyle",
+      "scope": "South India",
+      "expected_answers": 42,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named shopping malls in the five southern states or Puducherry; shared mall names across branches count once. Individual stores are not malls.",
+      "source_ids": [
+        "p42-malls-ref",
+        "p42-malls-cross"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-instruments",
+      "prompt": "Name a traditional musical instrument used in South India.",
+      "category": "music",
+      "scope": "South India",
+      "expected_answers": 36,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Traditional and long-established instruments of southern classical, folk or devotional music. Generic flute, violin and harmonium are accepted where used in those traditions.",
+      "source_ids": [
+        "p42-instruments",
+        "p42-instruments-ref",
+        "ncert-carnatic"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-pickles",
+      "prompt": "Name a type of pickle eaten in South India.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 26,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Recognizable varieties of oorugai, oorugaya, achar or uppinakaayi; distinct regional recipes and named main-ingredient variants count. Generic pickle alone does not.",
+      "source_ids": [
+        "p42-pickle",
+        "p42-pickle-ref"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-idli",
+      "prompt": "Name a variety of idli.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 24,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Recognizable idli styles, batter variations and prepared toppings; plain steamed idli counts.",
+      "source_ids": [
+        "p42-idli",
+        "p42-idli-ref",
+        "p42-idli-cftri"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-crafts",
+      "prompt": "Name a traditional craft from South India.",
+      "category": "culture",
+      "scope": "South India",
+      "expected_answers": 41,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named South Indian craft, textile, traditional craft product or painting style. Examples of a broader craft tradition count only when regionally identifiable.",
+      "source_ids": [
+        "p42-crafts"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-payasam",
+      "prompt": "Name a type of payasam.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 20,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named payasam, payasa or pradhaman varieties. Generic payasam alone is not a variety.",
+      "source_ids": [
+        "p42-payasam",
+        "p42-idli"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-t20-teams",
+      "prompt": "Name a team that has played in the men’s T20 World Cup.",
+      "category": "sports",
+      "scope": "India",
+      "expected_answers": 25,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "National or representative teams with an appearance from 2007 through 2026 (including West Indies and Hong Kong).",
+      "source_ids": [
+        "p42-t20",
+        "p42-icc"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p42-ipl-teams",
+      "prompt": "Name an IPL franchise, past or present.",
+      "category": "sports",
+      "scope": "India",
+      "expected_answers": 15,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Men’s IPL franchises that have played at least one season through 2026. Historical names of a renamed franchise count as aliases.",
+      "source_ids": [
+        "p42-ipl",
+        "p42-ipl-history"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p42-biryani",
+      "prompt": "Name a regional style of biryani from India.",
+      "category": "food",
+      "scope": "India",
+      "expected_answers": 23,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named geographical and regional biryani styles, rather than only a meat or vegetable ingredient.",
+      "source_ids": [
+        "p42-biryani",
+        "p42-telangana-food"
       ],
       "suffixes": [],
       "round_pool": "regional",

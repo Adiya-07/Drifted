@@ -72,15 +72,17 @@ class DailyTests(unittest.TestCase):
         self.assertEqual(len(set(ids)),7)
         questions=[lookup[qid] for qid in ids]
         focus=Counter(daily.rotation_focus(q) for q in questions)
-        self.assertEqual(focus["south"],3)
-        self.assertEqual(focus["general"],2)
+        self.assertEqual(focus["south"],4)
+        self.assertEqual(focus["general"]+focus["international"],2)
         self.assertLessEqual(focus["international"],1)
-        self.assertEqual(focus["india"]+focus["international"],2)
+        self.assertEqual(focus["india"],1)
         self.assertTrue(all(daily.round_pool(q) for q in questions))
         self.assertFalse(any(map(daily.specialist_question,questions)))
         categories=Counter(daily.question_category(q) for q in questions)
         self.assertLessEqual(max(categories.values()),2)
         self.assertGreaterEqual(len(categories),4)
+        families=[daily.FAMILY[qid] for qid in ids if qid in daily.FAMILY]
+        self.assertEqual(len(families),len(set(families)))
         self.assertEqual(daily.rotation_focus(questions[0]),"general")
 
     def test_default_rotation(self):
@@ -92,6 +94,7 @@ class DailyTests(unittest.TestCase):
             ids=daily.default_questions(self.catalog,day)
             self.assertEqual(ids,daily.default_questions(self.catalog,day))
             self.assert_casual_dive(ids,lookup)
+            self.assertLessEqual(len(set(ids) & daily.CHALLENGING),1)
             self.assertFalse(set(ids).intersection(set().union(*map(set,history[-7:]))))
             self.assertEqual(sum(daily.rotation_focus(lookup[q])=="international" for q in ids),
                              int(day.toordinal()%daily.INTERNATIONAL_PERIOD==0))

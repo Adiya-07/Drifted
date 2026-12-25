@@ -7257,3 +7257,460 @@ p41-india-parks-marine-national-park-gulf-of-kutch,p41-india-parks,Marine Nation
 p41-india-parks-vansda-national-park,p41-india-parks,Vansda National Park,p41-parks
 p4-breakfast-india-ragi-dosa,p4-breakfast-india,Ragi dosa,phase4-p4-breakfast-india
 food-south-breakfast-ragi-dosa,food-south-breakfast,Ragi dosa,south-breakfast-study|ncert-food|karnataka-neer-dosa|karnataka-akki-rotti
+p42-south-waterfalls-hogenakkal-falls,p42-south-waterfalls,Hogenakkal Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-jog-falls,p42-south-waterfalls,Jog Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-courtallam-falls,p42-south-waterfalls,Courtallam Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-athirappilly-falls,p42-south-waterfalls,Athirappilly Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-shivanasamudra-falls,p42-south-waterfalls,Shivanasamudra Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-abbey-falls,p42-south-waterfalls,Abbey Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-soochipara-falls,p42-south-waterfalls,Soochipara Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-meenmutty-falls,p42-south-waterfalls,Meenmutty Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-monkey-falls,p42-south-waterfalls,Monkey Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-talakona-falls,p42-south-waterfalls,Talakona Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-kuntala-falls,p42-south-waterfalls,Kuntala Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-palaruvi-falls,p42-south-waterfalls,Palaruvi Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-vazhachal-falls,p42-south-waterfalls,Vazhachal Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-iruppu-falls,p42-south-waterfalls,Iruppu Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-bear-shola-falls,p42-south-waterfalls,Bear Shola Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-catherine-falls,p42-south-waterfalls,Catherine Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-fairy-falls,p42-south-waterfalls,Fairy Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-kumbakkarai-falls,p42-south-waterfalls,Kumbakkarai Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-manimuthar-falls,p42-south-waterfalls,Manimuthar Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-papanasam-agasthiyar-falls,p42-south-waterfalls,Papanasam Agasthiyar Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-cheeyappara-falls,p42-south-waterfalls,Cheeyappara Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-valara-falls,p42-south-waterfalls,Valara Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-thusharagiri-falls,p42-south-waterfalls,Thusharagiri Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-kanthanpara-falls,p42-south-waterfalls,Kanthanpara Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-pochera-falls,p42-south-waterfalls,Pochera Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-ethipothala-falls,p42-south-waterfalls,Ethipothala Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-ubbalamadugu-falls,p42-south-waterfalls,Ubbalamadugu Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-kailasakona-falls,p42-south-waterfalls,Kailasakona Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-jhari-falls,p42-south-waterfalls,Jhari Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-jalagamparai-falls,p42-south-waterfalls,Jalagamparai Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-kalhatti-falls,p42-south-waterfalls,Kalhatti Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-kutladampatti-falls,p42-south-waterfalls,Kutladampatti Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-pambar-falls,p42-south-waterfalls,Pambar Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-puliyancholai-falls,p42-south-waterfalls,Puliyancholai Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-adyanpara-falls,p42-south-waterfalls,Adyanpara Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-arippara-falls,p42-south-waterfalls,Arippara Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-chethalayam-falls,p42-south-waterfalls,Chethalayam Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-perunthenaruvi-falls,p42-south-waterfalls,Perunthenaruvi Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-thommankuthu-falls,p42-south-waterfalls,Thommankuthu Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-attukad-falls,p42-south-waterfalls,Attukad Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-meenvallam-falls,p42-south-waterfalls,Meenvallam Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-gaganachukki-falls,p42-south-waterfalls,Gaganachukki Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-bharachukki-falls,p42-south-waterfalls,Bharachukki Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-vibhooti-falls,p42-south-waterfalls,Vibhooti Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-kaigal-falls,p42-south-waterfalls,Kaigal Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-penchalakona-falls,p42-south-waterfalls,Penchalakona Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-keralamkundu-falls,p42-south-waterfalls,Keralamkundu Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-moolepadam-falls,p42-south-waterfalls,Moolepadam Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-ezharakund-falls,p42-south-waterfalls,Ezharakund Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-kalakkayam-falls,p42-south-waterfalls,Kalakkayam Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-keezharkuthu-falls,p42-south-waterfalls,Keezharkuthu Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-madammakkulam-falls,p42-south-waterfalls,Madammakkulam Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-anjukuzhi-falls,p42-south-waterfalls,Anjukuzhi Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-lalguli-falls,p42-south-waterfalls,Lalguli Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-burude-falls,p42-south-waterfalls,Burude Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-dabbe-falls,p42-south-waterfalls,Dabbe Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-apsarakonda-falls,p42-south-waterfalls,Apsarakonda Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-shivagange-falls,p42-south-waterfalls,Shivagange Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-megam-falls,p42-south-waterfalls,Megam Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-salugu-falls,p42-south-waterfalls,Salugu Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-kudiki-falls,p42-south-waterfalls,Kudiki Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-waterfalls-dharapalli-falls,p42-south-waterfalls,Dharapalli Falls,p42-tn-falls|p42-kl-falls|p42-ka-falls|p42-ap-falls|p42-tg-falls|p42-ka-falls-list
+p42-south-forts-golconda-fort,p42-south-forts,Golconda Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-gingee-fort,p42-south-forts,Gingee Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-vellore-fort,p42-south-forts,Vellore Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-bekal-fort,p42-south-forts,Bekal Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-fort-st-george,p42-south-forts,Fort St George,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-tiruchirappalli-rockfort,p42-south-forts,Tiruchirappalli Rockfort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-warangal-fort,p42-south-forts,Warangal Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-bidar-fort,p42-south-forts,Bidar Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-chitradurga-fort,p42-south-forts,Chitradurga Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-dindigul-fort,p42-south-forts,Dindigul Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-palakkad-fort,p42-south-forts,Palakkad Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-srirangapatna-fort,p42-south-forts,Srirangapatna Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-st-angelo-fort,p42-south-forts,St Angelo Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-thalassery-fort,p42-south-forts,Thalassery Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-vattakottai-fort,p42-south-forts,Vattakottai Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-sankagiri-fort,p42-south-forts,Sankagiri Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-chandragiri-fort,p42-south-forts,Chandragiri Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-konda-reddy-fort,p42-south-forts,Konda Reddy Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-basavakalyan-fort,p42-south-forts,Basavakalyan Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-mirjan-fort,p42-south-forts,Mirjan Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-alamparai-fort,p42-south-forts,Alamparai Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-sadras-fort,p42-south-forts,Sadras Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-thirumayam-fort,p42-south-forts,Thirumayam Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-manjarabad-fort,p42-south-forts,Manjarabad Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-kittur-fort,p42-south-forts,Kittur Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-anjengo-fort,p42-south-forts,Anjengo Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-forts-cranganore-fort,p42-south-forts,Cranganore Fort,p42-tn-forts|p42-kl-forts|p42-tg-forts|p42-ap-forts|p42-ka-forts|p41-monuments
+p42-south-lakes-ooty-lake,p42-south-lakes,Ooty Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-kodaikanal-lake,p42-south-lakes,Kodaikanal Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-hussain-sagar,p42-south-lakes,Hussain Sagar,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-vembanad-lake,p42-south-lakes,Vembanad Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-pulicat-lake,p42-south-lakes,Pulicat Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-ashtamudi-lake,p42-south-lakes,Ashtamudi Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-kolleru-lake,p42-south-lakes,Kolleru Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-pykara-lake,p42-south-lakes,Pykara Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-ulsoor-lake,p42-south-lakes,Ulsoor Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-veeranam-lake,p42-south-lakes,Veeranam Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-bellandur-lake,p42-south-lakes,Bellandur Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-sasthamkotta-lake,p42-south-lakes,Sasthamkotta Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-avalanche-lake,p42-south-lakes,Avalanche Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-berijam-lake,p42-south-lakes,Berijam Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-emerald-lake,p42-south-lakes,Emerald Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-chembarambakkam-lake,p42-south-lakes,Chembarambakkam Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-singanallur-lake,p42-south-lakes,Singanallur Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-ukkadam-periyakulam-lake,p42-south-lakes,Ukkadam Periyakulam Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-laknavaram-lake,p42-south-lakes,Laknavaram Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-pakhal-lake,p42-south-lakes,Pakhal Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-osman-sagar,p42-south-lakes,Osman Sagar,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-himayat-sagar,p42-south-lakes,Himayat Sagar,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-kukkarahalli-lake,p42-south-lakes,Kukkarahalli Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-hebbal-lake,p42-south-lakes,Hebbal Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-upper-bhavani-lake,p42-south-lakes,Upper Bhavani Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-punganoor-lake,p42-south-lakes,Punganoor Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-mannavanur-lake,p42-south-lakes,Mannavanur Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-chittar-lake,p42-south-lakes,Chittar Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-jakkur-lake,p42-south-lakes,Jakkur Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-varthur-lake,p42-south-lakes,Varthur Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-nagavara-lake,p42-south-lakes,Nagavara Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-hennur-lake,p42-south-lakes,Hennur Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-madiwala-lake,p42-south-lakes,Madiwala Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-rachenahalli-lake,p42-south-lakes,Rachenahalli Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-chetpet-lake,p42-south-lakes,Chetpet Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-ayanambakkam-lake,p42-south-lakes,Ayanambakkam Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-chitlapakkam-lake,p42-south-lakes,Chitlapakkam Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-kaveripakkam-lake,p42-south-lakes,Kaveripakkam Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-lakes-kaduvetti-lake,p42-south-lakes,Kaduvetti Lake,p42-tn-lakes|p42-ka-lakes|p42-kl-lakes|p42-tg-lakes|p42-lakes-ref
+p42-south-airports-chennai-international-airport,p42-south-airports,Chennai International Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-kempegowda-international-airport,p42-south-airports,Kempegowda International Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-rajiv-gandhi-international-airport,p42-south-airports,Rajiv Gandhi International Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-cochin-international-airport,p42-south-airports,Cochin International Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-coimbatore-international-airport,p42-south-airports,Coimbatore International Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-thiruvananthapuram-international-airport,p42-south-airports,Thiruvananthapuram International Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-madurai-airport,p42-south-airports,Madurai Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-tiruchirappalli-international-airport,p42-south-airports,Tiruchirappalli International Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-visakhapatnam-airport,p42-south-airports,Visakhapatnam Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-calicut-international-airport,p42-south-airports,Calicut International Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-mangaluru-international-airport,p42-south-airports,Mangaluru International Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-vijayawada-airport,p42-south-airports,Vijayawada Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-tirupati-airport,p42-south-airports,Tirupati Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-kannur-international-airport,p42-south-airports,Kannur International Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-salem-airport,p42-south-airports,Salem Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-mysuru-airport,p42-south-airports,Mysuru Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-tuticorin-airport,p42-south-airports,Tuticorin Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-hubballi-airport,p42-south-airports,Hubballi Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-belagavi-airport,p42-south-airports,Belagavi Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-rajahmundry-airport,p42-south-airports,Rajahmundry Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-kadapa-airport,p42-south-airports,Kadapa Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-puducherry-airport,p42-south-airports,Puducherry Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-shivamogga-airport,p42-south-airports,Shivamogga Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-kurnool-airport,p42-south-airports,Kurnool Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-kalaburagi-airport,p42-south-airports,Kalaburagi Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-vidyanagar-airport,p42-south-airports,Vidyanagar Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-airports-bidar-airport,p42-south-airports,Bidar Airport,p42-aai|p42-aai-dir|p42-airports-ref
+p42-south-malls-phoenix-marketcity,p42-south-malls,Phoenix Marketcity,p42-malls-ref|p42-malls-cross
+p42-south-malls-lulu-mall,p42-south-malls,LuLu Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-express-avenue,p42-south-malls,Express Avenue,p42-malls-ref|p42-malls-cross
+p42-south-malls-vr-chennai,p42-south-malls,VR Chennai,p42-malls-ref|p42-malls-cross
+p42-south-malls-brookefields-mall,p42-south-malls,Brookefields Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-prozone-mall,p42-south-malls,Prozone Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-spencer-plaza,p42-south-malls,Spencer Plaza,p42-malls-ref|p42-malls-cross
+p42-south-malls-nexus-vijaya-mall,p42-south-malls,Nexus Vijaya Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-mantri-square,p42-south-malls,Mantri Square,p42-malls-ref|p42-malls-cross
+p42-south-malls-orion-mall,p42-south-malls,Orion Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-forum-mall,p42-south-malls,Forum Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-sarath-city-capital-mall,p42-south-malls,Sarath City Capital Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-inorbit-mall,p42-south-malls,Inorbit Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-the-marina-mall,p42-south-malls,The Marina Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-chennai-citi-centre,p42-south-malls,Chennai Citi Centre,p42-malls-ref|p42-malls-cross
+p42-south-malls-ampa-skyone,p42-south-malls,Ampa Skyone,p42-malls-ref|p42-malls-cross
+p42-south-malls-palladium-mall,p42-south-malls,Palladium Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-nexus-koramangala,p42-south-malls,Nexus Koramangala,p42-malls-ref|p42-malls-cross
+p42-south-malls-garuda-mall,p42-south-malls,Garuda Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-ub-city,p42-south-malls,UB City,p42-malls-ref|p42-malls-cross
+p42-south-malls-bangalore-central,p42-south-malls,Bangalore Central,p42-malls-ref|p42-malls-cross
+p42-south-malls-nexus-shantiniketan,p42-south-malls,Nexus Shantiniketan,p42-malls-ref|p42-malls-cross
+p42-south-malls-gopalan-signature-mall,p42-south-malls,Gopalan Signature Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-centre-square-mall,p42-south-malls,Centre Square Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-oberon-mall,p42-south-malls,Oberon Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-gvk-one,p42-south-malls,GVK One,p42-malls-ref|p42-malls-cross
+p42-south-malls-hyderabad-central,p42-south-malls,Hyderabad Central,p42-malls-ref|p42-malls-cross
+p42-south-malls-manjeera-mall,p42-south-malls,Manjeera Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-next-galleria-mall,p42-south-malls,Next Galleria Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-dsl-virtue-mall,p42-south-malls,DSL Virtue Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-grand-square-mall,p42-south-malls,Grand Square Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-chandra-metro-mall,p42-south-malls,Chandra Metro Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-bsr-mall,p42-south-malls,BSR Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-grand-galada-mall,p42-south-malls,Grand Galada Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-fountain-plaza,p42-south-malls,Fountain Plaza,p42-malls-ref|p42-malls-cross
+p42-south-malls-ramee-mall,p42-south-malls,Ramee Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-alsa-mall,p42-south-malls,Alsa Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-skls-galaxy-mall,p42-south-malls,SKLS Galaxy Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-ispahani-centre,p42-south-malls,Ispahani Centre,p42-malls-ref|p42-malls-cross
+p42-south-malls-challa-mall,p42-south-malls,Challa Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-spectrum-the-grand-venus-mall,p42-south-malls,Spectrum The Grand Venus Mall,p42-malls-ref|p42-malls-cross
+p42-south-malls-bergamo,p42-south-malls,Bergamo,p42-malls-ref|p42-malls-cross
+p42-south-instruments-veena,p42-south-instruments,Veena,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-mridangam,p42-south-instruments,Mridangam,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-flute,p42-south-instruments,Flute,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-nadaswaram,p42-south-instruments,Nadaswaram,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-chenda,p42-south-instruments,Chenda,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-violin,p42-south-instruments,Violin,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-thavil,p42-south-instruments,Thavil,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-ghatam,p42-south-instruments,Ghatam,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-kanjira,p42-south-instruments,Kanjira,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-parai,p42-south-instruments,Parai,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-tabla,p42-south-instruments,Tabla,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-harmonium,p42-south-instruments,Harmonium,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-tanpura,p42-south-instruments,Tanpura,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-morsing,p42-south-instruments,Morsing,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-idakka,p42-south-instruments,Idakka,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-maddalam,p42-south-instruments,Maddalam,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-udukkai,p42-south-instruments,Udukkai,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-thimila,p42-south-instruments,Thimila,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-elathalam,p42-south-instruments,Elathalam,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-kombu,p42-south-instruments,Kombu,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-dollu,p42-south-instruments,Dollu,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-dappu,p42-south-instruments,Dappu,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-yazh,p42-south-instruments,Yazh,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-kuzhal,p42-south-instruments,Kuzhal,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-panchamukha-vadya,p42-south-instruments,Panchamukha Vadya,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-tudumbu,p42-south-instruments,Tudumbu,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-thappu,p42-south-instruments,Thappu,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-kinnari,p42-south-instruments,Kinnari,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-gummeta,p42-south-instruments,Gummeta,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-talam,p42-south-instruments,Talam,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-saraswati-veena,p42-south-instruments,Saraswati Veena,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-bobbili-veena,p42-south-instruments,Bobbili Veena,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-pulluvan-kudam,p42-south-instruments,Pulluvan Kudam,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-pulluvan-veena,p42-south-instruments,Pulluvan Veena,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-nanduni,p42-south-instruments,Nanduni,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-instruments-onavillu,p42-south-instruments,Onavillu,p42-instruments|p42-instruments-ref|ncert-carnatic
+p42-south-pickles-mango-pickle,p42-south-pickles,Mango pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-lemon-pickle,p42-south-pickles,Lemon pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-garlic-pickle,p42-south-pickles,Garlic pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-avakaya,p42-south-pickles,Avakaya,p42-pickle|p42-pickle-ref
+p42-south-pickles-vadu-mango-pickle,p42-south-pickles,Vadu mango pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-gongura-pickle,p42-south-pickles,Gongura pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-ginger-pickle,p42-south-pickles,Ginger pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-tomato-pickle,p42-south-pickles,Tomato pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-mixed-vegetable-pickle,p42-south-pickles,Mixed vegetable pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-green-chilli-pickle,p42-south-pickles,Green chilli pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-gooseberry-pickle,p42-south-pickles,Gooseberry pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-citron-pickle,p42-south-pickles,Citron pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-fish-pickle,p42-south-pickles,Fish pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-prawn-pickle,p42-south-pickles,Prawn pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-chicken-pickle,p42-south-pickles,Chicken pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-tamarind-pickle,p42-south-pickles,Tamarind pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-onion-pickle,p42-south-pickles,Onion pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-bitter-gourd-pickle,p42-south-pickles,Bitter gourd pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-brinjal-pickle,p42-south-pickles,Brinjal pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-carrot-pickle,p42-south-pickles,Carrot pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-drumstick-pickle,p42-south-pickles,Drumstick pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-raw-turmeric-pickle,p42-south-pickles,Raw turmeric pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-curry-leaf-pickle,p42-south-pickles,Curry leaf pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-jeerige-midi,p42-south-pickles,Jeerige midi,p42-pickle|p42-pickle-ref
+p42-south-pickles-bamboo-shoot-pickle,p42-south-pickles,Bamboo shoot pickle,p42-pickle|p42-pickle-ref
+p42-south-pickles-lime-chilli-pickle,p42-south-pickles,Lime chilli pickle,p42-pickle|p42-pickle-ref
+p42-south-idli-plain-idli,p42-south-idli,Plain idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-rava-idli,p42-south-idli,Rava idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-mini-idli,p42-south-idli,Mini idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-podi-idli,p42-south-idli,Podi idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-thatte-idli,p42-south-idli,Thatte idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-kanchipuram-idli,p42-south-idli,Kanchipuram idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-sambar-idli,p42-south-idli,Sambar idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-ragi-idli,p42-south-idli,Ragi idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-fried-idli,p42-south-idli,Fried idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-oats-idli,p42-south-idli,Oats idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-vermicelli-idli,p42-south-idli,Vermicelli idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-stuffed-idli,p42-south-idli,Stuffed idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-masala-idli,p42-south-idli,Masala idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-vegetable-idli,p42-south-idli,Vegetable idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-millet-idli,p42-south-idli,Millet idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-rava-vegetable-idli,p42-south-idli,Rava vegetable idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-mallige-idli,p42-south-idli,Mallige idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-sanna,p42-south-idli,Sanna,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-kotte-kadubu,p42-south-idli,Kotte kadubu,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-foxtail-millet-idli,p42-south-idli,Foxtail millet idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-little-millet-idli,p42-south-idli,Little millet idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-kodo-millet-idli,p42-south-idli,Kodo millet idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-ragi-rava-idli,p42-south-idli,Ragi rava idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-idli-horse-gram-idli,p42-south-idli,Horse gram idli,p42-idli|p42-idli-ref|p42-idli-cftri
+p42-south-crafts-kanchipuram-silk,p42-south-crafts,Kanchipuram silk,p42-crafts
+p42-south-crafts-thanjavur-painting,p42-south-crafts,Thanjavur painting,p42-crafts
+p42-south-crafts-mysore-silk,p42-south-crafts,Mysore silk,p42-crafts
+p42-south-crafts-kalamkari,p42-south-crafts,Kalamkari,p42-crafts
+p42-south-crafts-channapatna-toys,p42-south-crafts,Channapatna toys,p42-crafts
+p42-south-crafts-pochampally-ikat,p42-south-crafts,Pochampally ikat,p42-crafts
+p42-south-crafts-kasavu-saree,p42-south-crafts,Kasavu saree,p42-crafts
+p42-south-crafts-aranmula-kannadi,p42-south-crafts,Aranmula Kannadi,p42-crafts
+p42-south-crafts-kondapalli-toys,p42-south-crafts,Kondapalli toys,p42-crafts
+p42-south-crafts-mysore-painting,p42-south-crafts,Mysore painting,p42-crafts
+p42-south-crafts-thanjavur-doll,p42-south-crafts,Thanjavur doll,p42-crafts
+p42-south-crafts-bidriware,p42-south-crafts,Bidriware,p42-crafts
+p42-south-crafts-etikoppaka-toys,p42-south-crafts,Etikoppaka toys,p42-crafts
+p42-south-crafts-cheriyal-scroll-painting,p42-south-crafts,Cheriyal scroll painting,p42-crafts
+p42-south-crafts-nirmal-toys,p42-south-crafts,Nirmal toys,p42-crafts
+p42-south-crafts-athangudi-tiles,p42-south-crafts,Athangudi tiles,p42-crafts
+p42-south-crafts-swamimalai-bronze-idols,p42-south-crafts,Swamimalai bronze idols,p42-crafts
+p42-south-crafts-thanjavur-art-plate,p42-south-crafts,Thanjavur art plate,p42-crafts
+p42-south-crafts-madurai-sungudi,p42-south-crafts,Madurai Sungudi,p42-crafts
+p42-south-crafts-ilkal-saree,p42-south-crafts,Ilkal saree,p42-crafts
+p42-south-crafts-balaramapuram-handloom,p42-south-crafts,Balaramapuram handloom,p42-crafts
+p42-south-crafts-kuthampully-saree,p42-south-crafts,Kuthampully saree,p42-crafts
+p42-south-crafts-venkatagiri-saree,p42-south-crafts,Venkatagiri saree,p42-crafts
+p42-south-crafts-thanjavur-veena,p42-south-crafts,Thanjavur veena,p42-crafts
+p42-south-crafts-mysore-rosewood-inlay,p42-south-crafts,Mysore rosewood inlay,p42-crafts
+p42-south-crafts-kinhal-toys,p42-south-crafts,Kinhal toys,p42-crafts
+p42-south-crafts-molakalmuru-saree,p42-south-crafts,Molakalmuru saree,p42-crafts
+p42-south-crafts-gadwal-saree,p42-south-crafts,Gadwal saree,p42-crafts
+p42-south-crafts-dharmavaram-silk,p42-south-crafts,Dharmavaram silk,p42-crafts
+p42-south-crafts-mangalagiri-fabric,p42-south-crafts,Mangalagiri fabric,p42-crafts
+p42-south-crafts-pembarthi-metal-craft,p42-south-crafts,Pembarthi metal craft,p42-crafts
+p42-south-crafts-narasapur-crochet-lace,p42-south-crafts,Narasapur crochet lace,p42-crafts
+p42-south-crafts-chendamangalam-handloom,p42-south-crafts,Chendamangalam handloom,p42-crafts
+p42-south-crafts-kasaragod-saree,p42-south-crafts,Kasaragod saree,p42-crafts
+p42-south-crafts-thazha-mat-weaving,p42-south-crafts,Thazha mat weaving,p42-crafts
+p42-south-crafts-pattamadai-mat,p42-south-crafts,Pattamadai mat,p42-crafts
+p42-south-crafts-toda-embroidery,p42-south-crafts,Toda embroidery,p42-crafts
+p42-south-crafts-sandur-lambani-embroidery,p42-south-crafts,Sandur Lambani embroidery,p42-crafts
+p42-south-crafts-udayagiri-wooden-cutlery,p42-south-crafts,Udayagiri wooden cutlery,p42-crafts
+p42-south-crafts-budithi-bell-metal-craft,p42-south-crafts,Budithi bell metal craft,p42-crafts
+p42-south-crafts-adilabad-dokra,p42-south-crafts,Adilabad Dokra,p42-crafts
+p42-south-payasam-paal-payasam,p42-south-payasam,Paal payasam,p42-payasam|p42-idli
+p42-south-payasam-semiya-payasam,p42-south-payasam,Semiya payasam,p42-payasam|p42-idli
+p42-south-payasam-ada-pradhaman,p42-south-payasam,Ada pradhaman,p42-payasam|p42-idli
+p42-south-payasam-palada-payasam,p42-south-payasam,Palada payasam,p42-payasam|p42-idli
+p42-south-payasam-parippu-payasam,p42-south-payasam,Parippu payasam,p42-payasam|p42-idli
+p42-south-payasam-aval-payasam,p42-south-payasam,Aval payasam,p42-payasam|p42-idli
+p42-south-payasam-arisi-payasam,p42-south-payasam,Arisi payasam,p42-payasam|p42-idli
+p42-south-payasam-elaneer-payasam,p42-south-payasam,Elaneer payasam,p42-payasam|p42-idli
+p42-south-payasam-gothambu-payasam,p42-south-payasam,Gothambu payasam,p42-payasam|p42-idli
+p42-south-payasam-chakka-pradhaman,p42-south-payasam,Chakka pradhaman,p42-payasam|p42-idli
+p42-south-payasam-pazham-pradhaman,p42-south-payasam,Pazham pradhaman,p42-payasam|p42-idli
+p42-south-payasam-pineapple-payasam,p42-south-payasam,Pineapple payasam,p42-payasam|p42-idli
+p42-south-payasam-oats-payasam,p42-south-payasam,Oats payasam,p42-payasam|p42-idli
+p42-south-payasam-carrot-payasam,p42-south-payasam,Carrot payasam,p42-payasam|p42-idli
+p42-south-payasam-sooji-gothambu-payasam,p42-south-payasam,Sooji gothambu payasam,p42-payasam|p42-idli
+p42-south-payasam-mathanga-payasam,p42-south-payasam,Mathanga payasam,p42-payasam|p42-idli
+p42-south-payasam-rosapoo-payasam,p42-south-payasam,Rosapoo payasam,p42-payasam|p42-idli
+p42-south-payasam-beetroot-payasam,p42-south-payasam,Beetroot payasam,p42-payasam|p42-idli
+p42-south-payasam-beetroot-carrot-payasam,p42-south-payasam,Beetroot carrot payasam,p42-payasam|p42-idli
+p42-south-payasam-sago-payasam,p42-south-payasam,Sago payasam,p42-payasam|p42-idli
+p42-t20-teams-india,p42-t20-teams,India,p42-t20|p42-icc
+p42-t20-teams-australia,p42-t20-teams,Australia,p42-t20|p42-icc
+p42-t20-teams-england,p42-t20-teams,England,p42-t20|p42-icc
+p42-t20-teams-pakistan,p42-t20-teams,Pakistan,p42-t20|p42-icc
+p42-t20-teams-south-africa,p42-t20-teams,South Africa,p42-t20|p42-icc
+p42-t20-teams-new-zealand,p42-t20-teams,New Zealand,p42-t20|p42-icc
+p42-t20-teams-sri-lanka,p42-t20-teams,Sri Lanka,p42-t20|p42-icc
+p42-t20-teams-west-indies,p42-t20-teams,West Indies,p42-t20|p42-icc
+p42-t20-teams-bangladesh,p42-t20-teams,Bangladesh,p42-t20|p42-icc
+p42-t20-teams-afghanistan,p42-t20-teams,Afghanistan,p42-t20|p42-icc
+p42-t20-teams-ireland,p42-t20-teams,Ireland,p42-t20|p42-icc
+p42-t20-teams-scotland,p42-t20-teams,Scotland,p42-t20|p42-icc
+p42-t20-teams-zimbabwe,p42-t20-teams,Zimbabwe,p42-t20|p42-icc
+p42-t20-teams-netherlands,p42-t20-teams,Netherlands,p42-t20|p42-icc
+p42-t20-teams-nepal,p42-t20-teams,Nepal,p42-t20|p42-icc
+p42-t20-teams-united-states-of-america,p42-t20-teams,United States of America,p42-t20|p42-icc
+p42-t20-teams-canada,p42-t20-teams,Canada,p42-t20|p42-icc
+p42-t20-teams-united-arab-emirates,p42-t20-teams,United Arab Emirates,p42-t20|p42-icc
+p42-t20-teams-oman,p42-t20-teams,Oman,p42-t20|p42-icc
+p42-t20-teams-namibia,p42-t20-teams,Namibia,p42-t20|p42-icc
+p42-t20-teams-hong-kong,p42-t20-teams,Hong Kong,p42-t20|p42-icc
+p42-t20-teams-kenya,p42-t20-teams,Kenya,p42-t20|p42-icc
+p42-t20-teams-uganda,p42-t20-teams,Uganda,p42-t20|p42-icc
+p42-t20-teams-papua-new-guinea,p42-t20-teams,Papua New Guinea,p42-t20|p42-icc
+p42-t20-teams-italy,p42-t20-teams,Italy,p42-t20|p42-icc
+p42-ipl-teams-chennai-super-kings,p42-ipl-teams,Chennai Super Kings,p42-ipl|p42-ipl-history
+p42-ipl-teams-mumbai-indians,p42-ipl-teams,Mumbai Indians,p42-ipl|p42-ipl-history
+p42-ipl-teams-royal-challengers-bengaluru,p42-ipl-teams,Royal Challengers Bengaluru,p42-ipl|p42-ipl-history
+p42-ipl-teams-kolkata-knight-riders,p42-ipl-teams,Kolkata Knight Riders,p42-ipl|p42-ipl-history
+p42-ipl-teams-sunrisers-hyderabad,p42-ipl-teams,Sunrisers Hyderabad,p42-ipl|p42-ipl-history
+p42-ipl-teams-rajasthan-royals,p42-ipl-teams,Rajasthan Royals,p42-ipl|p42-ipl-history
+p42-ipl-teams-punjab-kings,p42-ipl-teams,Punjab Kings,p42-ipl|p42-ipl-history
+p42-ipl-teams-delhi-capitals,p42-ipl-teams,Delhi Capitals,p42-ipl|p42-ipl-history
+p42-ipl-teams-gujarat-titans,p42-ipl-teams,Gujarat Titans,p42-ipl|p42-ipl-history
+p42-ipl-teams-lucknow-super-giants,p42-ipl-teams,Lucknow Super Giants,p42-ipl|p42-ipl-history
+p42-ipl-teams-deccan-chargers,p42-ipl-teams,Deccan Chargers,p42-ipl|p42-ipl-history
+p42-ipl-teams-gujarat-lions,p42-ipl-teams,Gujarat Lions,p42-ipl|p42-ipl-history
+p42-ipl-teams-kochi-tuskers-kerala,p42-ipl-teams,Kochi Tuskers Kerala,p42-ipl|p42-ipl-history
+p42-ipl-teams-pune-warriors-india,p42-ipl-teams,Pune Warriors India,p42-ipl|p42-ipl-history
+p42-ipl-teams-rising-pune-supergiant,p42-ipl-teams,Rising Pune Supergiant,p42-ipl|p42-ipl-history
+p42-biryani-hyderabadi-biryani,p42-biryani,Hyderabadi biryani,p42-biryani|p42-telangana-food
+p42-biryani-dindigul-biryani,p42-biryani,Dindigul biryani,p42-biryani|p42-telangana-food
+p42-biryani-ambur-biryani,p42-biryani,Ambur biryani,p42-biryani|p42-telangana-food
+p42-biryani-kolkata-biryani,p42-biryani,Kolkata biryani,p42-biryani|p42-telangana-food
+p42-biryani-thalassery-biryani,p42-biryani,Thalassery biryani,p42-biryani|p42-telangana-food
+p42-biryani-lucknowi-biryani,p42-biryani,Lucknowi biryani,p42-biryani|p42-telangana-food
+p42-biryani-donne-biryani,p42-biryani,Donne biryani,p42-biryani|p42-telangana-food
+p42-biryani-bombay-biryani,p42-biryani,Bombay biryani,p42-biryani|p42-telangana-food
+p42-biryani-kalyani-biryani,p42-biryani,Kalyani biryani,p42-biryani|p42-telangana-food
+p42-biryani-bhatkali-biryani,p42-biryani,Bhatkali biryani,p42-biryani|p42-telangana-food
+p42-biryani-beary-biryani,p42-biryani,Beary biryani,p42-biryani|p42-telangana-food
+p42-biryani-malabar-biryani,p42-biryani,Malabar biryani,p42-biryani|p42-telangana-food
+p42-biryani-mughlai-biryani,p42-biryani,Mughlai biryani,p42-biryani|p42-telangana-food
+p42-biryani-kashmiri-biryani,p42-biryani,Kashmiri biryani,p42-biryani|p42-telangana-food
+p42-biryani-memoni-biryani,p42-biryani,Memoni biryani,p42-biryani|p42-telangana-food
+p42-biryani-muradabadi-biryani,p42-biryani,Muradabadi biryani,p42-biryani|p42-telangana-food
+p42-biryani-kolhapuri-biryani,p42-biryani,Kolhapuri biryani,p42-biryani|p42-telangana-food
+p42-biryani-rawther-biryani,p42-biryani,Rawther biryani,p42-biryani|p42-telangana-food
+p42-biryani-rampuri-biryani,p42-biryani,Rampuri biryani,p42-biryani|p42-telangana-food
+p42-biryani-kataki-biryani,p42-biryani,Kataki biryani,p42-biryani|p42-telangana-food
+p42-biryani-doodh-ki-biryani,p42-biryani,Doodh ki biryani,p42-biryani|p42-telangana-food
+p42-biryani-mutanjan-biryani,p42-biryani,Mutanjan biryani,p42-biryani|p42-telangana-food
+p42-biryani-kampuri-biryani,p42-biryani,Kampuri biryani,p42-biryani|p42-telangana-food
+p41-south-cities-avadi,p41-south-cities,Avadi,p42-tn-ulb
+p41-south-cities-kanchipuram,p41-south-cities,Kanchipuram,p42-tn-ulb
+p41-south-cities-tambaram,p41-south-cities,Tambaram,p42-tn-ulb
+p41-south-cities-tiruvannamalai,p41-south-cities,Tiruvannamalai,p42-tn-ulb
+p41-south-cities-bhadravati,p41-south-cities,Bhadravati,p42-ka-ulb
+p41-south-cities-chikkamagaluru,p41-south-cities,Chikkamagaluru,p42-ka-ulb
+p41-south-cities-gangavathi,p41-south-cities,Gangavathi,p42-ka-ulb
+p41-south-cities-hosapete,p41-south-cities,Hosapete,p42-ka-ulb
+p41-south-cities-kolar,p41-south-cities,Kolar,p42-ka-ulb
+p41-south-cities-mandya,p41-south-cities,Mandya,p42-ka-mandya
+p41-south-cities-guntakal,p41-south-cities,Guntakal,p42-ap-ulb
+p41-south-cities-tadipatri,p41-south-cities,Tadipatri,p42-ap-ulb
+p41-south-cities-madanapalle,p41-south-cities,Madanapalle,p42-ap-ulb
+p41-south-cities-chilakaluripet,p41-south-cities,Chilakaluripet,p42-ap-ulb
+p41-south-cities-dharmavaram,p41-south-cities,Dharmavaram,p42-ap-ulb
+p41-south-cities-gudivada,p41-south-cities,Gudivada,p42-ap-ulb
+p41-south-cities-nandyal,p41-south-cities,Nandyal,p42-ap-ulb
+p41-south-cities-miryalaguda,p41-south-cities,Miryalaguda,p42-tg-ulb
+p41-india-cities-avadi,p41-india-cities,Avadi,p42-tn-ulb
+p41-india-cities-kanchipuram,p41-india-cities,Kanchipuram,p42-tn-ulb
+p41-india-cities-tambaram,p41-india-cities,Tambaram,p42-tn-ulb
+p41-india-cities-tiruvannamalai,p41-india-cities,Tiruvannamalai,p42-tn-ulb
+p41-india-cities-bhadravati,p41-india-cities,Bhadravati,p42-ka-ulb
+p41-india-cities-chikkamagaluru,p41-india-cities,Chikkamagaluru,p42-ka-ulb
+p41-india-cities-gangavathi,p41-india-cities,Gangavathi,p42-ka-ulb
+p41-india-cities-hosapete,p41-india-cities,Hosapete,p42-ka-ulb
+p41-india-cities-kolar,p41-india-cities,Kolar,p42-ka-ulb
+p41-india-cities-mandya,p41-india-cities,Mandya,p42-ka-mandya
+p41-india-cities-guntakal,p41-india-cities,Guntakal,p42-ap-ulb
+p41-india-cities-tadipatri,p41-india-cities,Tadipatri,p42-ap-ulb
+p41-india-cities-madanapalle,p41-india-cities,Madanapalle,p42-ap-ulb
+p41-india-cities-chilakaluripet,p41-india-cities,Chilakaluripet,p42-ap-ulb
+p41-india-cities-dharmavaram,p41-india-cities,Dharmavaram,p42-ap-ulb
+p41-india-cities-gudivada,p41-india-cities,Gudivada,p42-ap-ulb
+p41-india-cities-nandyal,p41-india-cities,Nandyal,p42-ap-ulb
+p41-india-cities-miryalaguda,p41-india-cities,Miryalaguda,p42-tg-ulb
+p41-india-cricketers-deepak-hooda,p41-india-cricketers,Deepak Hooda,p42-t20
+p41-india-cricketers-ashoke-dinda,p41-india-cricketers,Ashoke Dinda,p42-t20
+lifestyle-south-indian-restaurants-anjappar,lifestyle-south-indian-restaurants,Anjappar,p42-rest-anjappar
+lifestyle-south-indian-restaurants-sree-annapoorna,lifestyle-south-indian-restaurants,Sree Annapoorna,p42-rest-sree-annapoorna
+lifestyle-south-indian-restaurants-dasaprakash,lifestyle-south-indian-restaurants,Dasaprakash,p42-rest-dasaprakash
+lifestyle-south-indian-restaurants-aasife-biriyani,lifestyle-south-indian-restaurants,Aasife Biriyani,p42-rest-aasife-biriyani
+lifestyle-south-indian-restaurants-donne-biriyani-mane,lifestyle-south-indian-restaurants,Donne Biriyani Mane,p42-rest-donne-biriyani-mane
+p41-south-actors-ramachandra-raju,p41-south-actors,Ramachandra Raju,p42-kgf-credit
+p41-south-actresses-archana-jois,p41-south-actresses,Archana Jois,p42-kgf-credit
+p41-south-actresses-asha-sharath,p41-south-actresses,Asha Sharath,p42-drishyam-credit
+p41-south-actresses-ansiba-hassan,p41-south-actresses,Ansiba Hassan,p42-drishyam-credit
+p41-south-actors-paresh-rawal,p41-south-actors,Paresh Rawal,p42-soorarai-credit
+p41-south-sweets-bandar-laddu,p41-south-sweets,Bandar laddu,p42-bandar
+casual-indian-sweets-bandar-laddu,casual-indian-sweets,Bandar laddu,p42-bandar

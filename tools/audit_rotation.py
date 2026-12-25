@@ -14,11 +14,12 @@ from engine.catalog import build_catalog
 
 def simulate(catalog, start, days):
     by_id={q["id"]:q for q in catalog["questions"]}
-    history=[];uses=Counter();focus=Counter();adjacent=[];cooldown=[];ceilings=[]
+    history=[];uses=Counter();focus=Counter();adjacent=[];cooldown=[];ceilings=[];challenging=[]
     for offset in range(days):
         day=start+timedelta(days=offset)
         ids=daily.default_questions(catalog,day)
         current=set(ids)
+        challenging.append(len(current & daily.CHALLENGING))
         if history:
             adjacent.append(len(current & history[-1]))
             cooldown.append(len(current & set().union(*history[-daily.ROTATION_COOLDOWN_DAYS:])))
@@ -32,6 +33,8 @@ def simulate(catalog, start, days):
         "mean_consecutive_day_repeats":round(sum(adjacent)/len(adjacent),3) if adjacent else 0,
         "max_consecutive_day_repeats":max(adjacent,default=0),
         "days_with_7_day_cooldown_repeats":sum(n>0 for n in cooldown),
+        "max_editorially_challenging_prompts":max(challenging,default=0),
+        "days_with_multiple_editorially_challenging_prompts":sum(n>1 for n in challenging),
         "estimated_score_ceiling_min":min(ceilings),"estimated_score_ceiling_max":max(ceilings),
         "most_used":uses.most_common(10),
         "note":"Reference calendar only; published operator-curated history can alter selection. Estimated ceilings are not actual player scores."
