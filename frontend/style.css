@@ -206,3 +206,40 @@ button:disabled{cursor:default;opacity:.56}
 #journal-from-end{width:100%;border-color:#a1e7d943}
 @media(max-width:760px){.specimen-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.journal-group{margin-top:24px}}
 @media(max-width:420px){.journal-heading{align-items:start;gap:12px}.journal-heading h2{font-size:39px}.journal-heading p{font-size:12px}.journal-completion{padding-top:4px}.journal-completion b{font-size:23px}.journal-completion span{font-size:10px}.specimen-grid{gap:8px}.specimen-detail{padding:10px}.specimen-detail h4{font-size:15px}.specimen.locked .specimen-detail h4{font-size:13px}.specimen-goal,.specimen-description{font-size:11px}.specimen-log{font-size:10px}.journal-entry{margin-top:15px}}
+
+/* A quiet personal archive, separate from the timed dive. */
+.surface-links{display:flex;justify-content:center;align-items:center;gap:9px;flex-wrap:wrap;margin-top:22px}
+.surface-links .journal-entry{margin-top:0}
+#history-open{background:transparent;border-color:#b9d6de55}
+.dive-log{width:min(100%,720px);margin:0 auto;padding-bottom:30px}
+.dive-log h2{font:700 clamp(48px,8vw,76px)/1 var(--display);letter-spacing:-.04em;margin:0 0 20px;color:#eff7f4}
+.dive-log h2 span{color:var(--flare)}
+.log-status{font-size:14px;color:var(--muted);margin:0 0 20px}
+.log-status:empty{display:none}
+.log-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#b4d9e434;border:1px solid #b4d9e434;margin:0 0 28px;border-radius:8px;overflow:hidden}
+.log-stats>div{background:#0b1c2be8;min-width:0;padding:15px 13px 16px;display:flex;flex-direction:column;gap:5px}
+.log-stats dt{color:#bfd3df;font-size:12px}
+.log-stats dd{font-size:clamp(21px,3.4vw,30px);font-weight:700;line-height:1.2;letter-spacing:-.045em;color:#edf4f4;margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.log-stats>div:first-child dd{color:var(--foam)}
+.log-stats>div:nth-child(3) dd{color:var(--t5)}
+.log-stats small,.log-row small{font-size:11px;color:#9eb6c5}
+.log-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 10px}
+.log-heading h3{font-size:17px;margin:0;color:#e8f3f4}
+.log-heading span{font:10px/1.4 var(--mono);color:var(--muted);text-align:right}
+.log-list{border-top:1px solid #a6c8d739}
+.log-row{padding:13px 0 14px;border-bottom:1px solid #a6c8d739}
+.log-row-main{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.log-row-identity,.log-row-depth{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+.log-row-identity time{font-size:15px;font-weight:700;color:#e0eaee}
+.log-row-depth{justify-content:flex-end;flex:none}
+.log-row-depth b{font-size:17px;letter-spacing:-.025em;color:var(--foam)}
+.log-depth-track{height:4px;margin:9px 0 9px;background:#324d60;border-radius:4px;overflow:hidden}
+.log-depth-fill{height:100%;background:#9cddd6;border-radius:4px}
+.log-tier-track{gap:4px}
+.log-tier-track li{width:12px;height:10px;border-radius:2px;font-size:10px}
+.log-tier-track li.passed,.log-tier-track li.timed_out{height:12px}
+.log-more{width:100%;margin-top:18px}
+.log-foot{margin-top:22px;max-width:70ch}
+@media(max-width:640px){.log-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.log-stats>div{padding:13px}.surface-links{margin-top:15px}.log-row-depth small{display:block}.log-row-depth{flex-direction:column;align-items:flex-end;gap:0}}
+
+.stage[data-screen="history"]{background:linear-gradient(180deg,#07131ee8,#091b27b8)}

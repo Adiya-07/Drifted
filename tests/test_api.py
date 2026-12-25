@@ -175,8 +175,9 @@ class ApiTests(unittest.TestCase):
         paths=spec.json()["paths"]
         self.assertEqual(set(paths),{"/health",*[PREFIX+p for p in (
             "/session","/daily","/tiers","/daily/start","/daily/answer","/daily/pass",
-            "/daily/next","/daily/report","/daily/scorecard","/streak","/practice/prompts","/practice/check","/practice/report")]})
+            "/daily/next","/daily/report","/daily/scorecard","/history","/streak","/practice/prompts","/practice/check","/practice/report")]})
         self.assertIn("security",paths[PREFIX+"/daily/answer"]["post"])
+        self.assertIn("security",paths[PREFIX+"/history"]["get"])
         for path in ("/catalog","/admin","/rarity-stats","/reviews","/daily/publish","/answers"):
             self.assertEqual(self.client.get(PREFIX+path).status_code,404)
 

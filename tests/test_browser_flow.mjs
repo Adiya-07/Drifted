@@ -364,3 +364,56 @@ test("practice permits reporting missing answers without advancing or restarting
     assert.equal(calls.filter(c=>c.path==="/daily/report").length,0);
   });
 });
+
+test("new guest can open and close an empty dive log without creating a session",async()=>{
+  await withApp("empty-history",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    throw Error(path);
+  },async({$,calls})=>{
+    await $("history-open").listeners.click();
+    assert.equal($("s-history").hidden,false);assert.equal($("top").hidden,true);
+    assert.equal($("history-completed").textContent,"0");
+    assert.equal($("history-deepest").textContent,"—");
+    assert.match($("history-status").textContent,/Complete a daily dive/);
+    assert.equal($("history-more").hidden,true);
+    assert.ok(!calls.some(c=>c.path==="/session"||c.path==="/history"));
+    $("history-back").listeners.click();assert.equal($("s-intro").hidden,false);
+  });
+});
+
+test("dive log uses authenticated history, pages older dives, and returns to the saved result",async()=>{
+  const stats={deepest_depth_m:1000,deepest_date:"2026-12-24",current_streak:2,best_streak:2,
+    trench_answers:1,measured_trench_answers:0,provisional_trench_answers:1,completed_rounds:2,accepted_answers:1};
+  const entries=[{date:"2026-12-24",score:100,depth_m:1000,score_kind:"game",question_count:2,accepted:1,slots:[{outcome:"accepted",tier:"kodi",basis:"estimate"},{outcome:"passed",tier:null,basis:"none"}]},
+    {date:"2026-12-23",score:null,depth_m:null,score_kind:"legacy_unranked",question_count:1,accepted:0,slots:[{outcome:"timed_out",tier:null,basis:"none"}]}];
+  await withApp("history",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"history-guest"};
+    if(path==="/daily/start")return done;
+    if(path==="/history")return {stats,dives:[entries[0]],next_before:"2026-12-24"};
+    if(path==="/history?before=2026-12-24")return {stats,dives:[entries[1]],next_before:null};
+    throw Error(path);
+  },async({$,calls})=>{
+    await $("go").listeners.click();
+    assert.equal($("s-end").hidden,false);
+    const originalResult=$("e-sub").textContent;
+    await $("history-from-end").listeners.click();
+    assert.equal($("s-history").hidden,false);
+    assert.equal($("history-deepest").textContent,"1,000 m");
+    assert.equal($("history-streak").textContent,"2 days");
+    assert.match($("history-trench-basis").textContent,/0 measured · 1 provisional/);
+    assert.equal($("history-list").children.length,1);
+    const row=$("history-list").children[0],slot=row.children[2].children[0];
+    assert.equal(slot.style["--slot"],"var(--t5)");
+    assert.match(slot.attributes["aria-label"],/Trench.*estimated/);
+    assert.equal(row.children[1].children[0].style.width,"10%");
+    assert.equal($("history-more").hidden,false);
+    await $("history-more").listeners.click();assert.equal($("history-list").children.length,2);
+    assert.equal($("history-more").hidden,true);
+    assert.equal($("history-list").children[1].children[0].children[1].children[0].textContent,"Unranked");
+    assert.ok(calls.filter(c=>c.path.startsWith("/history")).every(c=>c.headers.Authorization==="Bearer history-guest"));
+    $("history-back").listeners.click();assert.equal($("s-end").hidden,false);
+    assert.equal($("e-sub").textContent,originalResult);
+    assert.equal(calls.filter(c=>c.path==="/daily/start").length,1);
+  });
+});
