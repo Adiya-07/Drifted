@@ -1593,6 +1593,31 @@
       "publisher": "Incredible India",
       "kind": "official_reference",
       "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p45-udumalpet": {
+      "url": "https://www.tnurbantree.tn.gov.in/udumalpettai/",
+      "publisher": "Udumalpettai Municipality",
+      "kind": "official_directory"
+    },
+    "p45-ramassery": {
+      "url": "https://www.keralatourism.org/destination/ramassery-palakkad/574/",
+      "publisher": "Kerala Tourism",
+      "kind": "official_tourism"
+    },
+    "p45-kovai-falls": {
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/coimbatore/kovai-kutralam-falls",
+      "publisher": "Incredible India",
+      "kind": "official_tourism"
+    },
+    "p45-kushboo": {
+      "url": "https://www.onmanorama.com/food/recipe/2019/01/28/kushboo-idli-recipe.html",
+      "publisher": "Onmanorama",
+      "kind": "secondary_reference"
+    },
+    "p45-citron": {
+      "url": "https://dhanyam.in/all-products/pickles-preserves/pickles/organic-narthangai-pickle-organic-citron-pickle/",
+      "publisher": "Dhanyam",
+      "kind": "commercial_food_reference"
     }
   },
   "questions": [
@@ -2329,7 +2354,7 @@
       "scope": "General",
       "expected_answers": 83,
       "as_of": "2026-12-25",
-      "version": 7,
+      "version": 8,
       "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
       "source_ids": [
         "casual-fruit-guide",
@@ -3306,9 +3331,9 @@
       "prompt": "Name a city or town in South India.",
       "category": "geography",
       "scope": "South India",
-      "expected_answers": 157,
+      "expected_answers": 158,
       "as_of": "2026-12-25",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Cities and towns in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana and Puducherry.",
       "source_ids": [
         "p41-cities",
@@ -3318,7 +3343,8 @@
         "p42-ka-mandya",
         "p42-ap-ulb",
         "p42-tg-ulb",
-        "p42-tanglish"
+        "p42-tanglish",
+        "p45-udumalpet"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3616,9 +3642,9 @@
       "prompt": "Name a city or town in India.",
       "category": "geography",
       "scope": "India",
-      "expected_answers": 556,
+      "expected_answers": 557,
       "as_of": "2026-12-25",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Indian cities and towns, including Union Territories.",
       "source_ids": [
         "p41-cities",
@@ -3627,7 +3653,8 @@
         "p42-ka-mandya",
         "p42-ap-ulb",
         "p42-tg-ulb",
-        "p42-tanglish"
+        "p42-tanglish",
+        "p45-udumalpet"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3719,9 +3746,9 @@
       "prompt": "Name a waterfall in South India.",
       "category": "geography",
       "scope": "South India",
-      "expected_answers": 62,
+      "expected_answers": 63,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Named waterfalls in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana or Puducherry. Alternate spellings of the same site count once; named falls within a complex may count separately.",
       "source_ids": [
         "p42-tn-falls",
@@ -3729,7 +3756,8 @@
         "p42-ka-falls",
         "p42-ap-falls",
         "p42-tg-falls",
-        "p42-ka-falls-list"
+        "p42-ka-falls-list",
+        "p45-kovai-falls"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3836,11 +3864,12 @@
       "scope": "South India",
       "expected_answers": 26,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Recognizable varieties of oorugai, oorugaya, achar or uppinakaayi; distinct regional recipes and named main-ingredient variants count. Generic pickle alone does not.",
       "source_ids": [
         "p42-pickle",
-        "p42-pickle-ref"
+        "p42-pickle-ref",
+        "p45-citron"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3851,14 +3880,16 @@
       "prompt": "Name a variety of idli.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 24,
+      "expected_answers": 25,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Recognizable idli styles, batter variations and prepared toppings; plain steamed idli counts.",
       "source_ids": [
         "p42-idli",
         "p42-idli-ref",
-        "p42-idli-cftri"
+        "p42-idli-cftri",
+        "p45-ramassery",
+        "p45-kushboo"
       ],
       "suffixes": [],
       "round_pool": "regional",

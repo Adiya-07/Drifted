@@ -390,8 +390,9 @@ test("dive log uses authenticated history, pages older dives, and returns to the
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"history-guest"};
     if(path==="/daily/start")return done;
-    if(path==="/history")return {stats,dives:[entries[0]],next_before:"2026-12-24"};
-    if(path==="/history?before=2026-12-24")return {stats,dives:[entries[1]],next_before:null};
+    if(path==="/history")return {date,stats,dives:[entries[0]],next_before:"2026-12-24"};
+    if(path==="/history?before=2026-12-24")return {date,stats,dives:[entries[1]],next_before:null};
+    if(path==="/history/explore?date=2026-12-23")return {questions:[{prompt:"Name a fruit",your_answer:null,examples:[{name:"Mango",tier:"common",basis:"estimate"}]}]};
     throw Error(path);
   },async({$,calls})=>{
     await $("go").listeners.click();
@@ -407,10 +408,15 @@ test("dive log uses authenticated history, pages older dives, and returns to the
     assert.equal(slot.style["--slot"],"var(--t5)");
     assert.match(slot.attributes["aria-label"],/Trench.*estimated/);
     assert.equal(row.children[1].children[0].style.width,"10%");
+    assert.match(row.children[3].textContent,/after midnight/);
     assert.equal($("history-more").hidden,false);
     await $("history-more").listeners.click();assert.equal($("history-list").children.length,2);
     assert.equal($("history-more").hidden,true);
     assert.equal($("history-list").children[1].children[0].children[1].children[0].textContent,"Unranked");
+    const oldRow=$("history-list").children[1];
+    await oldRow.children[3].listeners.click();
+    assert.equal(oldRow.children[4].hidden,false);
+    assert.equal(oldRow.children[4].children[0].children[2].children[0].children[0].textContent,"Mango");
     assert.ok(calls.filter(c=>c.path.startsWith("/history")).every(c=>c.headers.Authorization==="Bearer history-guest"));
     $("history-back").listeners.click();assert.equal($("s-end").hidden,false);
     assert.equal($("e-sub").textContent,originalResult);

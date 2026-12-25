@@ -2,9 +2,9 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 4.4 — Personal dive log
+## Current milestone: Phase 4.5 — Beta corrections and answer exploration
 
-The catalog contains 131 date-versioned questions, 8,036 canonical answers and 4,620 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 131 date-versioned questions, 8,040 canonical answers and 4,643 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -26,6 +26,16 @@ The catalog contains 131 date-versioned questions, 8,036 canonical answers and 4
 These new questions use the lead feature director credit, or original music composition (including guest song and background score credits). Producer/writer-only roles, singing-only credits and recycled tracks alone are not eligible. The date and original language filters are explicit. For example, Eega and Naan Ee share one film ID, while Yuva and Aayutha Ezhuthu are separately filmed productions. Kundapura Kannada is included for Ravi Basrur, and feature-length anthology segments are included for Anirudh.
 
 The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
+
+## Phase 4.5 — Beta corrections, answer exploration and sound
+
+Five reported answer gaps are now covered, alongside further regional spellings.
+The Dive log offers examples from a guest's own expired daily dives, grouped by
+the original frozen rarity tier and marked estimated, calibrating or measured.
+The server rejects exploration of active or future dailies. Sound effects and
+ambient water noise are synthesized locally and start only when enabled.
+The existing discovery journal remains unchanged.
+See [Phase 4.5 notes](docs/phase-4.5-beta-exploration.md) for the pilot checklist.
 
 ## Personal dive log
 
@@ -88,7 +98,7 @@ so 75 points means 750 m and a perfect seven-prompt round is 7,000 m.
 Measured tiers use real frozen answer-frequency data. Before 100 accepted
 observations, the game uses explicitly labelled recognition estimates from
 `engine/rarity_estimates.json` (editorial game balancing, not surveyed popularity).
-All 8,036 current canonical answers have provisional estimates; all 101 ordinary
+All 8,040 current canonical answers have provisional estimates; all 101 ordinary
 prompts support all five reward tiers. From 100 through 699 observations new
 daily challenges and practice blend editorial and measured **game scores** using
 `game-calibration-v1`, moving linearly toward the measured value and rounding
@@ -347,7 +357,7 @@ The client should render remaining time from `deadline_at` and `server_time` (UT
 | GET | /streak | Yes | Current and longest streak |
 | GET | /history?limit=14&before=YYYY-MM-DD | Yes | Own lifetime daily stats and completed dive summaries; optional exclusive date cursor |
 
-`GET /health` verifies the HTTP process is responding. Guest requests use the `Authorization: Bearer TOKEN` header. Do not put tokens in URLs or logs. Validation errors are 422, missing/invalid tokens 401, stale/out-of-order submissions 409, invalid report/date requests 400, oversized bodies 413, non-JSON request bodies 415, and exhausted request budgets 429 with `Retry-After`. The API never exposes the private correction queue, answer catalog, publishing controls, session identifiers or full rarity snapshot counts. A successful report returns an acknowledgment, not other players' report details. The matcher and review rules are unchanged: aliases marked pending native-speaker review remain unresolved in strict play.
+`GET /health` verifies the HTTP process is responding. Guest requests use the `Authorization: Bearer TOKEN` header. Do not put tokens in URLs or logs. Validation errors are 422, missing/invalid tokens 401, stale/out-of-order submissions 409, invalid report/date requests 400, oversized bodies 413, non-JSON request bodies 415, and exhausted request budgets 429 with `Retry-After`. The API never exposes the private correction queue, full answer catalog, publishing controls, session identifiers or full rarity snapshot counts. Expired personal dives can expose a bounded set of examples through the authenticated exploration endpoint. A successful report returns an acknowledgment, not other players' report details. The matcher and review rules are unchanged: aliases marked pending native-speaker review remain unresolved in strict play.
 
 ### Server configuration and limits
 

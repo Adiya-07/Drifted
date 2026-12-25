@@ -3,6 +3,8 @@ import {createOcean} from "./ocean.mjs";
 import {paintEmblem} from "./emblems.mjs";
 import {createJournal,SPECIMENS,GROUPS} from "./journal.mjs";
 import {paintSpecimen} from "./specimens.mjs";
+import {createSound} from "./sound.mjs";
+const sound=createSound();
 
 const $=id=>document.getElementById(id);
 const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
@@ -30,7 +32,7 @@ function updateDepth(card,{deferScore=false}={}){
   const v=summary(card);
   $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="practice"?"Practice score":"Score";
   if(!deferScore)$("score").textContent=String(v.points??0);
-  ocean.setDepth(v.depth);
+  ocean.setDepth(v.depth);sound.depth(v.depth);
 }
 function storeToken(token){S.token=token;storage.set("drifted-guest",token);storage.set("niche-guest",null)}
 async function api(path,{method="GET",body,auth=true}={}){
@@ -77,7 +79,7 @@ function updateDay(daily){
   S.dayClock={deadline:daily.ends_at,server:daily.server_time,received:performance.now()};
 }
 function renderIntro(){
-  S.diveDiscoveries.clear();S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.setSeed("surface");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
+  S.diveDiscoveries.clear();S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.setSeed("surface");ocean.reset();sound.depth(0);clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
   const done=S.card?.status==="completed"&&S.card.date===S.daily?.date;
   $("go").textContent=done?"See today's descent":"Cast off";
   updateJournalCount();controls();
@@ -108,7 +110,7 @@ function finishReveal(){
   S.pending.ready=true;
   // The visual payoff lands with the score reveal, not before it.
   const last=S.pending.card.results.at(-1),view=receiptView(last);
-  reactToReceipt(last,view);
+  if(reactToReceipt(last,view)&&last.outcome==="accepted")sound.effect(view.emblem);
   const fresh=logDiscoveries(S.pending.card,S.pending.practice);
   $("encounter-notice").hidden=!fresh.length;
   if(fresh.length){
@@ -402,7 +404,8 @@ function historySlot(slot){
   item.style.setProperty("--slot",color);item.title=name;item.setAttribute("aria-label",name);
   return item;
 }
-function historyRow(dive){
+function historyRow(dive,today){
+
   const item=node("article","log-row"),main=node("div","log-row-main"),identity=node("div","log-row-identity"),depth=node("div","log-row-depth");
   const time=node("time","",historyDate(dive.date));time.setAttribute("datetime",dive.date);
   identity.append(time,node("small","",dive.accepted+"/"+dive.question_count+" correct"));
@@ -414,7 +417,43 @@ function historyRow(dive){
   track.append(fill);item.append(track);
   const slots=node("ol","prompt-track log-tier-track");slots.setAttribute("aria-label","Answer rarity progression");
   for(const slot of dive.slots)slots.append(historySlot(slot));
-  item.append(slots);return item;
+  item.append(slots);
+  if(dive.date>=today){
+    item.append(node("small","log-explore-lock","Answer exploration opens after midnight IST."));
+  }else{
+    const button=node("button","textlink log-explore-button","Explore answers");
+    button.type="button";button.setAttribute("aria-expanded","false");
+    const panel=node("div","log-explore");panel.hidden=true;
+    let loaded=false;
+    button.addEventListener("click",async()=>{
+      if(!panel.hidden){panel.hidden=true;button.setAttribute("aria-expanded","false");return}
+      panel.hidden=false;button.setAttribute("aria-expanded","true");
+      if(loaded)return;
+      button.disabled=true;panel.textContent="Loading examples…";
+      try{
+        const data=await api("/history/explore?date="+encodeURIComponent(dive.date));
+        panel.replaceChildren();
+        for(const q of data.questions){
+          const section=node("section","log-explore-question");
+          section.append(node("h4","",q.prompt),node("small","",q.your_answer?"Your answer: "+q.your_answer:"No accepted answer"));
+          const list=node("ul","log-explore-list");
+          for(const example of q.examples){
+            const tier=TIERS[example.tier],row=node("li","log-explore-example");
+            const basis={estimate:"Estimated",blended:"Calibrating",rarity:"Measured",unranked:"Unranked"}[example.basis];
+            const label=node("span","",(tier?tier.name+" · ":"")+basis);
+            if(tier)label.style.color=tier.color;
+            row.append(node("span","",example.name),label);list.append(row);
+          }
+          if(!q.examples.length)section.append(node("small","","No alternative examples."));
+          section.append(list);panel.append(section);
+        }
+        loaded=true;
+      }catch(err){panel.textContent=err.message||"Could not load examples.";panel.append(node("small",""," Close and reopen to retry."))}
+      finally{button.disabled=false}
+    });
+    item.append(button,panel);
+  }
+  return item;
 }
 function showHistoryData(data,{append=false}={}){
   const stats=data.stats;
@@ -427,7 +466,7 @@ function showHistoryData(data,{append=false}={}){
   $("history-completed").textContent=historyNumber(stats.completed_rounds);
   $("history-correct").textContent=fmt(stats.accepted_answers)+" correct answers";
   const list=$("history-list");if(!append)list.replaceChildren();
-  for(const dive of data.dives)list.append(historyRow(dive));
+  for(const dive of data.dives)list.append(historyRow(dive,data.date));
   $("history-content").hidden=false;
   $("history-list-heading").hidden=!list.children.length;
   $("history-status").textContent=list.children.length?"":"Complete a daily dive to start your log.";
@@ -491,12 +530,20 @@ async function copy(){
   catch{const range=document.createRange();range.selectNodeContents($("sharetxt"));const sel=getSelection();sel.removeAllRanges();sel.addRange(range);$("copymsg").textContent="Selected. Copy it with your keyboard."}
 }
 function surface(){if(S.busy||["play","reveal"].includes(S.screen))return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
+async function toggleSound(){
+  for(const id of ["sound-intro","sound-top"])$(id).disabled=true;
+  const on=await sound.toggle();
+  for(const id of ["sound-intro","sound-top"]){
+    $(id).textContent=on?"Sound on":"Sound off";$(id).setAttribute("aria-pressed",String(on));$(id).disabled=false;
+  }
+}
+$("sound-intro").addEventListener("click",toggleSound);$("sound-top").addEventListener("click",toggleSound);
 $("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",startPractice);
 $("journal-open").addEventListener("click",openJournal);$("journal-from-end").addEventListener("click",openJournal);$("journal-back").addEventListener("click",closeJournal);
 $("history-open").addEventListener("click",openHistory);$("history-from-end").addEventListener("click",openHistory);$("history-back").addEventListener("click",closeHistory);$("history-more").addEventListener("click",()=>S.historyCursor&&loadHistory(S.historyCursor));
 $("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
 $("ans").addEventListener("input",()=>clearAnswer(false));
-$("f").addEventListener("submit",e=>{e.preventDefault();void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
+$("f").addEventListener("submit",e=>{e.preventDefault();if(!S.busy&&S.screen==="play")sound.effect("submit");void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
 $("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);
 setInterval(updateClock,100);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&["play","reveal"].includes(S.screen)&&S.mode==="daily"&&!S.busy)void refresh();else if(!document.hidden)updateClock()});

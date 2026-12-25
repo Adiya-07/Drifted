@@ -52,27 +52,35 @@ class CatalogTests(unittest.TestCase):
                     "p4-north-america":23,"p4-nuts-seeds":30,"p4-pulses":32,"p4-reptiles":38,
                     "p4-rice-dishes":37,"p4-sauces":37,"p4-south-districts":144,"p4-state-capitals":27,
                     "p4-trees":41,"p4-tv-genres":41,"p4-wild-mammals":49,
-                    "p41-india-breads":50,"p41-india-cities":556,"p41-india-cricketers":191,
+                    "p41-india-breads":50,"p41-india-cities":557,"p41-india-cricketers":191,
                     "p41-india-deities":93,"p41-india-monuments":122,"p41-india-parks":98,
                     "p41-south-actors":235,"p41-south-actresses":185,"p41-south-chutneys":35,
-                    "p41-south-cities":157,"p41-south-coast":58,"p41-south-composers":115,
+                    "p41-south-cities":158,"p41-south-coast":58,"p41-south-composers":115,
                     "p41-south-curries":62,"p41-south-dances":35,"p41-south-directors":229,
                     "p41-south-festivals":56,"p41-south-games":28,"p41-south-rice":41,
                     "p41-south-rivers":54,"p41-south-sarees":25,"p41-south-singers":147,
                     "p41-south-snacks":61,"p41-south-sweets":55,"p41-south-temples":66,
                     "p42-biryani":23,"p42-ipl-teams":15,"p42-south-airports":27,
-                    "p42-south-crafts":41,"p42-south-forts":27,"p42-south-idli":24,
+                    "p42-south-crafts":41,"p42-south-forts":27,"p42-south-idli":25,
                     "p42-south-instruments":36,"p42-south-lakes":39,"p42-south-malls":42,
-                    "p42-south-payasam":20,"p42-south-pickles":26,"p42-south-waterfalls":62,
+                    "p42-south-payasam":20,"p42-south-pickles":26,"p42-south-waterfalls":63,
                     "p42-t20-teams":25}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 8036)
-        self.assertEqual(audit(self.catalog)["total_aliases"], 4620)
+        self.assertEqual(audit(self.catalog)["total_answers"], 8040)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 4643)
 
     def test_phase42_recognition_and_scope(self):
         # Representative regression for each new prompt; not an accuracy benchmark.
         samples = [
+            ("p41-south-cities","Udumalpet","Udumalpet"),
+            ("p41-india-cities","Udumalpettai","Udumalpet"),
+            ("p42-south-waterfalls","Siruvani Falls","Kovai Kutralam Falls"),
+            ("p42-south-idli","Kushboo idli","Mallige idli"),
+            ("p42-south-idli","Ramassery idli","Ramassery idli"),
+            ("p42-south-pickles","Narthangai pickle","Citron pickle"),
+            ("casual-fruits","മാങ്ങ","Mango"),
+            ("casual-fruits","మామిడి","Mango"),
             ("p42-south-waterfalls","Kutralam","Courtallam Falls"),
             ("p42-south-forts","Senji","Gingee Fort"),
             ("p42-south-lakes","Kodai Lake","Kodaikanal Lake"),

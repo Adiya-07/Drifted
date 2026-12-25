@@ -9,7 +9,7 @@ from pathlib import Path
 
 from fastapi.testclient import TestClient
 
-from engine import daily, history, rarity, practice
+from engine import daily, explore, history, rarity, practice
 from engine.api import create_app
 from engine.catalog import build_catalog
 
@@ -57,6 +57,24 @@ class HistoryTests(unittest.TestCase):
         self.assertIsNone(data["next_before"])
         self.assertEqual(self.count("daily_rounds"), 0)
         self.assertEqual(self.count("rarity_votes"), 0)
+
+    def test_exploration_after_close_only_and_frozen(self):
+        self.finish(raw="Mango")
+        with self.assertRaisesRegex(ValueError, "after the daily closes"):
+            explore.explore(self.db, PLAYER, "2026-12-25", now=NOW)
+        tomorrow = NOW + timedelta(days=1)
+        with self.assertRaisesRegex(ValueError, "Completed dive not found"):
+            explore.explore(self.db, "other-private-player", "2026-12-25", now=tomorrow)
+        before = self.count("rarity_votes")
+        data = explore.explore(self.db, PLAYER, "2026-12-25", now=tomorrow)
+        q = data["questions"][0]
+        self.assertEqual(q["your_answer"], "Mango")
+        self.assertEqual(len(q["examples"]), 5)
+        self.assertNotIn("Mango", [a["name"] for a in q["examples"]])
+        self.assertEqual({a["basis"] for a in q["examples"]}, {"estimate"})
+        self.assertEqual(self.count("rarity_votes"), before)
+        rarity.record(self.db, self.catalog, FRUIT, "later-player-123", "Phalsa")
+        self.assertEqual(data, explore.explore(self.db, PLAYER, "2026-12-25", now=tomorrow))
 
     def test_history_uses_frozen_reward_not_live_counts(self):
         card = self.finish()
@@ -150,6 +168,26 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(card["results"][0]["points_basis"],"rarity")
         stats=self.read(NOW+timedelta(days=1))["stats"]
         self.assertEqual((stats["trench_answers"],stats["provisional_trench_answers"],stats["measured_trench_answers"]),(2,1,1))
+
+    def test_http_exploration_lock_and_guest_privacy(self):
+        instant = [NOW]
+        with TestClient(create_app(data_dir=DATA,rarity_db=self.db,reviews_db=self.root/"reviews.sqlite3",
+                                   sessions_db=self.root/"sessions.sqlite3",clock=lambda:instant[0])) as client:
+            path = "/api/v1/history/explore?date=2026-12-25"
+            self.assertEqual(client.get(path).status_code,401)
+            self.publish()
+            h={"Authorization":"Bearer "+client.post("/api/v1/session").json()["token"]}
+            card=client.post("/api/v1/daily/start",headers=h).json()
+            client.post("/api/v1/daily/answer",headers=h,json={"challenge_id":card["challenge_id"],"position":1,"answer":"Mango"})
+            self.assertEqual(client.get(path,headers=h).status_code,409)
+            instant[0] = NOW+timedelta(days=1)
+            r=client.get(path,headers=h)
+            self.assertEqual(r.status_code,200,r.text)
+            self.assertEqual(r.headers["cache-control"],"no-store")
+            self.assertEqual(r.json()["questions"][0]["your_answer"],"Mango")
+            self.assertNotIn("snapshot_id",r.text)
+            other={"Authorization":"Bearer "+client.post("/api/v1/session").json()["token"]}
+            self.assertEqual(client.get(path,headers=other).status_code,404)
 
     def test_http_history_is_guest_isolated_validated_and_no_store(self):
         with TestClient(create_app(data_dir=DATA,rarity_db=self.db,reviews_db=self.root/"reviews.sqlite3",

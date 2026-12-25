@@ -20,7 +20,7 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from . import daily, history, practice, rarity
+from . import daily, explore, history, practice, rarity
 from .catalog import build_catalog
 from .sessions import GuestStore, RateLimitExceeded
 
@@ -204,6 +204,8 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
             "Reports must target the unresolved current question":("invalid_report",409,"Report the unresolved current question."),
             "Only unresolved, valid answers can be reported":("invalid_report",400,"Only unresolved, valid answers can be reported."),
             "Practice prompt is unavailable":("practice_unavailable",409,"This practice prompt is unavailable. Start a new practice dive."),
+            "Answer exploration opens after the daily closes":("exploration_locked",409,"Answer exploration opens after the daily closes."),
+            "Completed dive not found":("dive_not_found",404,"Completed dive not found."),
             "Future scorecards are unavailable":("future_scorecard",400,"Future scorecards are unavailable."),
             "Use a date in YYYY-MM-DD format":("invalid_date",400,"Use a date in YYYY-MM-DD format."),
         }
@@ -321,6 +323,11 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         receipt=practice.report(game_db,review_db,catalog,body.question_id,body.answer,
                                 source=body.source,note=body.note,now=instant)
         return decorate({"status":"submitted","question_version":receipt["question_version"]},instant)
+
+    @app.get(PREFIX+"/history/explore")
+    def explore_dive(player:Player,date:Annotated[str,Query(pattern=r"^\d{4}-\d{2}-\d{2}$")]):
+        participant,instant,_=player
+        return decorate(explore.explore(game_db,participant,date,now=instant),instant)
 
     @app.get(PREFIX+"/history")
     def dive_history(player:Player,

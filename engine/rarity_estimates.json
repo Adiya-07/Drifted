@@ -1836,7 +1836,7 @@
       }
     },
     "casual-fruits": {
-      "question_version": 7,
+      "question_version": 8,
       "tiers": {
         "casual-fruits-mango": "common",
         "casual-fruits-apple": "common",
@@ -5348,7 +5348,7 @@
       }
     },
     "p41-south-cities": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p41-south-cities-chennai": "common",
         "p41-south-cities-bengaluru": "common",
@@ -5506,7 +5506,8 @@
         "p41-south-cities-dharmavaram": "deep_cut",
         "p41-south-cities-gudivada": "deep_cut",
         "p41-south-cities-nandyal": "rare",
-        "p41-south-cities-miryalaguda": "deep_cut"
+        "p41-south-cities-miryalaguda": "deep_cut",
+        "p41-south-cities-udumalpet": "deep_cut"
       }
     },
     "p41-south-rivers": {
@@ -7082,7 +7083,7 @@
       }
     },
     "p41-india-cities": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p41-india-cities-mumbai": "common",
         "p41-india-cities-delhi": "common",
@@ -7639,7 +7640,8 @@
         "p41-india-cities-dharmavaram": "deep_cut",
         "p41-india-cities-gudivada": "deep_cut",
         "p41-india-cities-nandyal": "rare",
-        "p41-india-cities-miryalaguda": "deep_cut"
+        "p41-india-cities-miryalaguda": "deep_cut",
+        "p41-india-cities-udumalpet": "deep_cut"
       }
     },
     "p41-india-cricketers": {
@@ -8222,7 +8224,7 @@
       }
     },
     "p42-south-waterfalls": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p42-south-waterfalls-hogenakkal-falls": "common",
         "p42-south-waterfalls-jog-falls": "common",
@@ -8285,7 +8287,8 @@
         "p42-south-waterfalls-megam-falls": "kodi",
         "p42-south-waterfalls-salugu-falls": "kodi",
         "p42-south-waterfalls-kudiki-falls": "kodi",
-        "p42-south-waterfalls-dharapalli-falls": "kodi"
+        "p42-south-waterfalls-dharapalli-falls": "kodi",
+        "p42-south-waterfalls-kovai-kutralam-falls": "deep_cut"
       }
     },
     "p42-south-forts": {
@@ -8485,7 +8488,7 @@
       }
     },
     "p42-south-pickles": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p42-south-pickles-mango-pickle": "common",
         "p42-south-pickles-lemon-pickle": "common",
@@ -8516,7 +8519,7 @@
       }
     },
     "p42-south-idli": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p42-south-idli-plain-idli": "common",
         "p42-south-idli-rava-idli": "common",
@@ -8541,7 +8544,8 @@
         "p42-south-idli-little-millet-idli": "deep_cut",
         "p42-south-idli-kodo-millet-idli": "deep_cut",
         "p42-south-idli-ragi-rava-idli": "kodi",
-        "p42-south-idli-horse-gram-idli": "kodi"
+        "p42-south-idli-horse-gram-idli": "kodi",
+        "p42-south-idli-ramassery-idli": "kodi"
       }
     },
     "p42-south-crafts": {
