@@ -5,7 +5,7 @@ from pathlib import Path
 
 from . import rarity
 
-POLICY_ID = "editorial-recognition-v1"
+POLICY_ID = "editorial-recognition-v2"
 POINTS = {tier: points for tier, _, points in rarity.TIERS}
 
 @lru_cache(maxsize=1)
@@ -27,3 +27,27 @@ def receipt(tiers, answer_id):
     if tier is None:
         return None
     return {"policy_id": POLICY_ID, "tier_id": tier, "points": POINTS[tier]}
+
+# Game balancing is separate from the observed Wilson statistic. A gradual
+# score-space blend preserves uncertainty and uses the measured tier alone once
+# the sample reaches 700. No fabricated counts or probabilities are introduced.
+CALIBRATION_POLICY = "game-calibration-v1"
+FULL_MEASURED_SAMPLE = 700
+
+def calibrated_receipt(measured, estimate):
+    """Return the provisional game tier during the 100–699 sample transition.
+
+    Snap to the nearest existing reward tier, ties toward the higher reward.
+    Wilson counts and tier are kept unchanged in the original receipt.
+    """
+    if estimate is None or measured is None or measured.get("points") is None:
+        return None
+    total = measured["sample_size"]
+    if not rarity.MIN_SAMPLE <= total < FULL_MEASURED_SAMPLE:
+        return None
+    span = FULL_MEASURED_SAMPLE - rarity.MIN_SAMPLE
+    measured_weight = total - rarity.MIN_SAMPLE
+    weighted = (span - measured_weight)*estimate["points"] + measured_weight*measured["points"]
+    tier = min(POINTS, key=lambda k:(abs(POINTS[k]*span-weighted),-POINTS[k]))
+    return {"policy_id":CALIBRATION_POLICY,"tier_id":tier,"points":POINTS[tier],
+            "editorial_tier":estimate["tier_id"],"measured_weight":measured_weight/span}

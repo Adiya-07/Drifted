@@ -15,9 +15,13 @@
 <noscript><p>Drifted needs JavaScript to run.</p></noscript>
 <header class="top" id="top" hidden>
   <button type="button" id="home" class="brand-home" disabled>drifted.</button>
+  <div class="progress-hud" id="progress-hud" hidden>
+    <span id="pcount"></span>
+    <ol class="prompt-track" id="prompt-track" aria-label="Prompt progress"></ol>
+  </div>
   <div class="hud" aria-live="off">
-    <div class="stat"><span id="depth-label">Depth</span><b id="depth">0</b><small id="zone">Sunlight zone</small></div>
-    <div class="stat"><span id="score-label">Score</span><b id="score">—</b></div>
+    <div class="stat depth-stat"><span id="depth-label">Depth</span><b id="depth">0</b><small id="zone">Sunlight zone</small></div>
+    <div class="stat score-stat"><span id="score-label">Score</span><b id="score">—</b></div>
   </div>
 </header>
 <section id="s-intro" class="intro">
@@ -27,30 +31,32 @@
     <button class="btn" id="go" type="button" disabled>Cast off</button>
     <button class="btn ghost" id="practice" type="button" disabled>Practice dive</button>
   </div>
+  <button class="journal-entry" id="journal-open" type="button"><span aria-hidden="true" class="journal-entry-dot"></span> Discovery journal <span id="journal-count">0 / 12</span></button>
 </section>
 <section id="s-play" class="play" hidden>
   <div class="prompt-box">
-    <div class="play-header">
-      <span id="pcount"></span>
-      <ol class="prompt-track" id="prompt-track" aria-label="Prompt progress"></ol>
-    </div>
     <h2 class="q" id="q" tabindex="-1"></h2>
     <details class="scope-details" id="scope-details"><summary>Answer rules</summary><p class="scope" id="scope"></p></details>
     <span id="pprac" class="practice-label" hidden></span>
   </div>
   <div class="play-space" aria-hidden="true"></div>
+  <div class="correction-panel" id="correction-panel" hidden>
+    <div class="correction-line">
+      <span class="correction-from" id="correction-from" hidden></span>
+      <div class="suggestions" id="suggestions" aria-label="Answer suggestions"></div>
+    </div>
+    <p class="hint" id="hint" role="status" aria-live="polite"></p>
+  </div>
   <div class="answer-dock">
     <p id="legacy-feedback" class="legacy-feedback" hidden></p>
     <form id="f" autocomplete="off">
       <div class="ansrow" id="ansrow">
         <div class="timer" id="timer"><span id="secs" role="timer" aria-live="off">25s</span></div>
-        <input id="ans" name="ans" type="text" maxlength="120" required autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type your answer…" aria-label="Your answer" enterkeyhint="go">
+        <input id="ans" name="ans" type="text" maxlength="120" required autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type your answer…" aria-label="Your answer" aria-describedby="hint" enterkeyhint="go">
         <button class="btn" type="submit" id="sub">Drop it</button>
         <button class="skip" type="button" id="skip">Skip</button>
       </div>
       <div class="sline" id="sline" aria-hidden="true"><div class="rail"></div><div class="fill" id="sfill"></div></div>
-      <p class="hint" id="hint" role="status" aria-live="polite"></p>
-      <div class="suggestions" id="suggestions"></div>
       <button class="textlink" id="report" type="button" hidden>My answer is correct — report it</button>
     </form>
   </div>
@@ -60,11 +66,12 @@
     <span id="dive-word" class="dive-word"></span>
   </div>
   <div class="reveal-result" id="reveal" role="status" aria-live="polite" hidden>
-    <span class="reward-mark" aria-hidden="true"></span>
+    <canvas id="rarity-emblem" class="rarity-emblem" width="360" height="360" aria-hidden="true" hidden></canvas>
     <h2 class="stamp" id="stamp"></h2>
     <p class="ans" id="rans"></p>
     <p class="pts" id="rpts"></p>
     <p class="deep" id="rdeep"></p>
+    <div class="encounter-notice" id="encounter-notice" role="status" hidden><canvas id="encounter-art" class="encounter-art" aria-hidden="true"></canvas><span id="encounter-text"></span></div>
   </div>
   <button class="btn next-dive" id="next" type="button" hidden>Next prompt</button>
 </section>
@@ -73,6 +80,12 @@
   <h2 id="e-head" tabindex="-1"></h2>
   <p class="sub" id="e-sub"></p>
   <ol class="prompt-track result-track" id="result-track" aria-label="Answer rarity progression"></ol>
+  <section class="dive-discoveries" aria-labelledby="discoveries-heading">
+    <div class="discovery-head"><h3 id="discoveries-heading">Discovery journal</h3><span id="end-journal-count"></span></div>
+    <p id="discovery-summary"></p>
+    <div id="dive-discovery-list" class="dive-discovery-list"></div>
+    <button class="btn ghost" id="journal-from-end" type="button">Open journal</button>
+  </section>
   <div class="panel prof"><h3>Your descent, prompt by prompt</h3><div id="prof"></div></div>
   <div class="panel rows"><h3>What you said</h3><div id="rows"></div></div>
   <div class="panel share">
@@ -80,6 +93,16 @@
     <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><button class="textlink" id="back" type="button">Back to surface</button><small id="copymsg" role="status"></small></div>
   </div>
   <p class="fine" id="nextt"></p><p class="fine" id="result-fine"></p>
+</section>
+<section id="s-journal" class="journal" hidden aria-labelledby="journal-title">
+  <button class="journal-back" id="journal-back" type="button">← Back to surface</button>
+  <div class="journal-heading">
+    <div><h2 id="journal-title" tabindex="-1">Discovery journal<span>.</span></h2><p>Discover marine life as you descend in daily or practice dives. Rarity goals use the displayed tiers, including estimates.</p></div>
+    <div class="journal-completion"><b id="journal-total">0 / 12</b><span>species found</span></div>
+  </div>
+  <div class="journal-progress" role="progressbar" aria-label="Species discovered" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="journal-progress"><div id="journal-fill"></div></div>
+  <p id="journal-storage" class="fine">Saved in this browser only.</p>
+  <div id="journal-groups"></div>
 </section>
 <div id="notice" class="notice panel" role="status" hidden><span id="notice-text"></span><button class="textlink" id="retry" type="button" hidden>Retry</button></div>
 </div>

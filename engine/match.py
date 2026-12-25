@@ -8,6 +8,23 @@ from difflib import SequenceMatcher
 from .catalog import normalize
 
 
+
+def one_edit_apart(left: str, right: str) -> bool:
+    """Single insertion, deletion, substitution or adjacent transposition."""
+    if left == right or abs(len(left)-len(right)) > 1:
+        return False
+    if len(left) == len(right):
+        mismatches = [i for i, (a,b) in enumerate(zip(left,right)) if a != b]
+        return len(mismatches) == 1 or (
+            len(mismatches) == 2 and mismatches[1] == mismatches[0]+1
+            and left[mismatches[0]] == right[mismatches[1]]
+            and left[mismatches[1]] == right[mismatches[0]])
+    if len(left) > len(right):
+        left,right = right,left
+    i=next((i for i,(a,b) in enumerate(zip(left,right)) if a!=b),len(left))
+    return left[i:]==right[i+1:]
+
+
 class AnswerMatcher:
     def __init__(self, catalog: dict, *, allow_unreviewed_aliases: bool = False):
         self.catalog = catalog
@@ -53,13 +70,19 @@ class AnswerMatcher:
         # Suggestions are advisory; only a subsequent explicit exact/alias
         # submission can accept them. Do not guess very short submissions.
         query = keys[-1]
-        if len(query) >= 5:
+        if len(query) >= 4:
             scores: dict[str, tuple[float,dict]] = {}
             for existing, entities in index.items():
-                if len(existing) < 5 or abs(len(existing)-len(query)) > max(2, len(query)//4):
+                if len(existing) < 3 or abs(len(existing)-len(query)) > max(2, len(query)//4):
                     continue
                 score = SequenceMatcher(None, query, existing, autojunk=False).ratio()
-                if score >= 0.84:
+                # For short words require a single real typo (hony → honey,
+                # or an adjacent swap), not a loose similarity guess. The
+                # player must still submit the corrected canonical name.
+                short = min(len(query),len(existing)) < 5
+                qualifies = one_edit_apart(query,existing) if short else (
+                    score >= 0.84 or one_edit_apart(query,existing))
+                if qualifies:
                     for aid, answer in entities.items():
                         if aid not in scores or score > scores[aid][0]:
                             scores[aid] = (score, answer)
@@ -68,5 +91,6 @@ class AnswerMatcher:
                 return {"status":"confirm", "candidates":[
                     {**{k:v for k,v in answer.items() if k != "match_basis"}, "similarity":round(score,3)}
                     for score,answer in ranked[:3]
-                ], "message":"Did you mean one of these? Confirm by entering its name."}
+                ], "message":("Confirm the suggested spelling or edit your answer."
+                               if len(ranked)==1 else "Choose the answer you meant.")}
         return {"status":"not_found", "message":"Answer not found in this snapshot. It may need review."}

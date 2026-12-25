@@ -68,6 +68,106 @@ class ApiTests(unittest.TestCase):
         with closing(sqlite3.connect(db)) as con:
             return con.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
 
+    def test_phase37_full_casual_dive_with_new_aliases_and_all_reward_levels(self):
+        cases=[
+            ("casual-fruits","Phalsa","kodi",100),
+            ("casual-vegetables","broad beans","rare",50),
+            ("casual-spices-herbs","thippili","deep_cut",75),
+            ("casual-film-genres","Drama","familiar",25),
+            ("casual-sports","Cricket","common",10),
+            ("casual-indian-snacks","Sakinalu","kodi",100),
+            ("casual-asia","Timor-Leste","kodi",100),
+        ]
+        daily.publish(self.game,self.catalog,question_ids=[c[0] for c in cases],now=self.instant)
+        h=self.new()
+        card=self.start(h)
+        for i,(qid,raw,tier,points) in enumerate(cases,1):
+            self.assertEqual(card["current_question"]["question_id"],qid)
+            if qid=="casual-sports":
+                typo=self.answer(h,card,i,"crikcet").json()
+                self.assertEqual(typo["submission_status"],"unresolved")
+                self.assertEqual(typo["match"]["status"],"confirm")
+                self.assertEqual(typo["scorecard"]["deadline_at"],card["deadline_at"])
+            response=self.answer(h,card,i,raw)
+            self.assertEqual(response.status_code,200,response.text)
+            result=response.json()
+            self.assertEqual(result["submission_status"],"accepted")
+            card=result["scorecard"]
+            receipt=card["results"][-1]
+            self.assertEqual(receipt["estimated_rarity"]["tier_id"],tier)
+            self.assertEqual(receipt["estimated_rarity"]["policy_id"],"editorial-recognition-v2")
+            self.assertEqual(receipt["game_points"],points)
+            self.assertIsNone(receipt["rarity"]["points"])
+            if i<len(cases):
+                self.assertEqual(card["phase"],"reveal")
+                self.assertIsNone(card["deadline_at"])
+                next_response=self.client.post(PREFIX+"/daily/next",headers=h,json={
+                    "challenge_id":card["challenge_id"],"position":i+1,"locale":"en"})
+                self.assertEqual(next_response.status_code,200,next_response.text)
+                card=next_response.json()
+        self.assertEqual(card["status"],"completed")
+        self.assertEqual(card["game_score"],460)
+        self.assertEqual(card["estimated_answers"],7)
+        self.assertIsNone(card["total_points"])
+        self.assertEqual(self.records(self.game,"rarity_votes"),7)
+
+    def test_regional_snack_alias_is_accepted_with_same_estimate(self):
+        daily.publish(self.game,self.catalog,question_ids=["casual-indian-snacks"],now=self.instant)
+        for raw in ("thattu vada set","Thattu Vadai Set"):
+            h=self.new();card=self.start(h)
+            r=self.answer(h,card,1,raw)
+            self.assertEqual(r.status_code,200,r.text)
+            data=r.json()
+            self.assertEqual(data["submission_status"],"accepted")
+            receipt=data["scorecard"]["results"][0]
+            self.assertEqual(receipt["answer"]["name"],"Thattu Vadai Set")
+            self.assertEqual(receipt["estimated_rarity"]["tier_id"],"deep_cut")
+            self.assertEqual(receipt["game_points"],75)
+            self.assertIsNone(receipt["rarity"]["points"])
+
+    def test_unicycle_and_alias_award_the_same_provisional_trench_reward(self):
+        daily.publish(self.game,self.catalog,question_ids=["casual-vehicles"],now=self.instant)
+        for raw in ("unicycle", "one-wheeled bicycle"):
+            h=self.new();card=self.start(h)
+            r=self.answer(h,card,1,raw)
+            self.assertEqual(r.status_code,200,r.text)
+            data=r.json()
+            self.assertEqual(data["submission_status"],"accepted")
+            receipt=data["scorecard"]["results"][0]
+            self.assertEqual(receipt["answer"]["name"],"Unicycle")
+            self.assertEqual(receipt["estimated_rarity"]["tier_id"],"kodi")
+            self.assertEqual(receipt["game_points"],100)
+            self.assertIsNone(receipt["rarity"]["points"])
+
+    def test_expanded_answer_bank_awards_verified_estimates(self):
+        cases=[
+            ("casual-vehicles","Recumbent bike","Recumbent bicycle","kodi",100),
+            ("casual-indian-snacks","Kati roll","Kathi roll","rare",50),
+            ("casual-drinks","Cortado","Cortado","kodi",100),
+            ("casual-kitchen","Basting brush","Pastry brush","rare",50),
+            ("casual-fruits","Eggfruit","Canistel","kodi",100),
+            ("casual-sports","Gridiron football","American football","familiar",25),
+            ("casual-indian-festivals","Panguni Uththiram","Panguni Uthiram","rare",50),
+        ]
+        daily.publish(self.game,self.catalog,question_ids=[c[0] for c in cases],now=self.instant)
+        h=self.new();card=self.start(h)
+        for i,(qid,raw,name,tier,points) in enumerate(cases,1):
+            self.assertEqual(card["current_question"]["question_id"],qid)
+            r=self.answer(h,card,i,raw)
+            self.assertEqual(r.status_code,200,r.text)
+            data=r.json();self.assertEqual(data["submission_status"],"accepted")
+            card=data["scorecard"];receipt=card["results"][-1]
+            self.assertEqual(receipt["answer"]["name"],name)
+            self.assertEqual(receipt["estimated_rarity"]["tier_id"],tier)
+            self.assertEqual(receipt["game_points"],points)
+            self.assertIsNone(receipt["rarity"]["points"])
+            if i<len(cases):
+                response=self.client.post(PREFIX+"/daily/next",headers=h,json={
+                    "challenge_id":card["challenge_id"],"position":i+1,"locale":"en"})
+                self.assertEqual(response.status_code,200,response.text);card=response.json()
+        self.assertEqual(card["game_score"],sum(c[4] for c in cases))
+        self.assertEqual(card["status"],"completed")
+
     def test_health_openapi_and_endpoint_allowlist(self):
         self.assertEqual(self.client.get("/health").json(),{"status":"ok","api_version":"v1"})
         spec=self.client.get("/openapi.json")
@@ -75,7 +175,7 @@ class ApiTests(unittest.TestCase):
         paths=spec.json()["paths"]
         self.assertEqual(set(paths),{"/health",*[PREFIX+p for p in (
             "/session","/daily","/tiers","/daily/start","/daily/answer","/daily/pass",
-            "/daily/next","/daily/report","/daily/scorecard","/streak","/practice/prompts","/practice/check")]})
+            "/daily/next","/daily/report","/daily/scorecard","/streak","/practice/prompts","/practice/check","/practice/report")]})
         self.assertIn("security",paths[PREFIX+"/daily/answer"]["post"])
         for path in ("/catalog","/admin","/rarity-stats","/reviews","/daily/publish","/answers"):
             self.assertEqual(self.client.get(PREFIX+path).status_code,404)
@@ -107,7 +207,7 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(self.records(self.game,"rarity_votes"),0)
         self.assertEqual(self.records(self.game,"daily_rounds"),0)
 
-    def test_practice_measured_rarity_takes_priority_over_estimate(self):
+    def test_practice_measured_rarity_gradually_calibrates_estimate(self):
         self.publish()
         qid="cinema-rajinikanth"
         for i in range(100):
@@ -117,8 +217,9 @@ class ApiTests(unittest.TestCase):
         response=self.client.post(PREFIX+"/practice/check",headers=h,json={"question_id":qid,"answer":"Bhagya Debata"})
         self.assertEqual(response.status_code,200,response.text)
         result=response.json()
-        self.assertEqual(result["points_basis"],"rarity")
-        self.assertEqual(result["game_points"],50)
+        self.assertEqual(result["points_basis"],"blended")
+        self.assertEqual(result["game_points"],75)
+        self.assertEqual(result["rarity"]["points"],500)
         self.assertIsNone(result["estimated_rarity"])
         self.assertEqual(self.records(self.game,"rarity_votes"),before)
 
@@ -305,6 +406,23 @@ class ApiTests(unittest.TestCase):
         report=reviews.list_reports(self.reviews)[0]
         self.assertEqual(report["question_id"],TN)
         self.assertEqual(self.start(h)["resolved"],0)
+
+    def test_practice_reports_share_moderation_queue_without_votes(self):
+        self.publish()
+        h=self.new()
+        url=PREFIX+"/practice/report"
+        body={"question_id":"casual-fruits","answer":"Imaginary missing fruit"}
+        self.assertEqual(self.client.post(url,json=body).status_code,401)
+        r=self.client.post(url,headers=h,json=body)
+        self.assertEqual(r.status_code,201,r.text)
+        self.assertEqual(r.json()["status"],"submitted")
+        self.assertNotIn("report_id",r.json())
+        self.assertEqual(reviews.list_reports(self.reviews)[0]["question_id"],"casual-fruits")
+        self.assertEqual(self.client.post(url,headers=h,json={**body,"answer":"Mango"}).status_code,400)
+        self.assertEqual(self.client.post(url,headers=h,json={**body,"question_id":TN}).status_code,409)
+        self.assertEqual(self.records(self.game,"rarity_votes"),0)
+        self.assertEqual(self.records(self.game,"daily_rounds"),0)
+        self.assertEqual(self.records(self.reviews,"reports"),1)
 
     def test_invalid_evidence_and_already_valid_report(self):
         self.publish()

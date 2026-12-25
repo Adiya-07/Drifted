@@ -1,8 +1,8 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {oceanPalette,depthFrame,depthDuration,createOcean,worldY} from "../frontend/ocean.mjs";
+import {oceanPalette,depthFrame,depthDuration,createOcean,worldY,depthAtmosphere,celebrationFrame} from "../frontend/ocean.mjs";
 test("depth motion is bounded, smooth, settles exactly at the earned score",()=>{
-  const duration=depthDuration(0,6000);assert.ok(duration<=2900);
+  const duration=depthDuration(0,6000);assert.ok(duration<=4200);assert.ok(depthDuration(0,100)>=2600);assert.ok(depthDuration(0,100)<depthDuration(0,1000));
   assert.equal(depthFrame(0,6000,0,duration),0);
   let previous=0;
   for(let t=0;t<duration;t+=25){const next=depthFrame(0,6000,t,duration);assert.ok(next>=previous&&next<=6000);previous=next}
@@ -41,7 +41,7 @@ test("canvas animation reaches the authoritative depth and reduced motion snaps 
       const scene=createOcean((label,zone,depth)=>{observed=depth});
       scene.setScreen("play");scene.setDepth(6000);scene.react([255,207,114]);
       assert.equal(observed,reduced?6000:0);assert.equal(scene.isSettled(),reduced);
-      for(now=40;now<=3200;now+=40)frame(now);
+      for(now=40;now<=4400;now+=40)frame(now);
       assert.equal(observed,6000);assert.equal(scene.isSettled(),true);assert.ok(draws>0);
       scene.reset();assert.equal(observed,0);frame(now);
       scene.setDepth(550);if(reduced)assert.equal(observed,550);
@@ -55,4 +55,20 @@ test("fish pass upward as depth increases and maintain fixed world positions",()
   assert.equal(worldY(200,0,300,2),700);
   assert.equal(worldY(200,150,300,2),400);
   assert.equal(worldY(200,300,300,2),100);
+});
+
+test("ocean atmosphere progressively loses surface light and introduces bioluminescence and deep walls",()=>{
+  const shallow=depthAtmosphere(0),middle=depthAtmosphere(1400),abyss=depthAtmosphere(4000),hadal=depthAtmosphere(6500);
+  assert.equal(shallow.sun,1);assert.equal(middle.sun,0);
+  assert.ok(middle.biolume>shallow.biolume);assert.ok(abyss.abyss>middle.abyss);
+  assert.ok(hadal.hadal>abyss.hadal);assert.equal(hadal.hadal,1);
+  assert.ok(oceanPalette(6500).water.reduce((a,b)=>a+b,0)<oceanPalette(100).water.reduce((a,b)=>a+b,0));
+});
+test("Rare and Trench have stronger and longer celebrations, without any delayed scoring",()=>{
+  const common=celebrationFrame("pearl",0),rare=celebrationFrame("bloom",0),trench=celebrationFrame("crown",0);
+  assert.ok(common.particles<rare.particles&&rare.particles<trench.particles);
+  assert.ok(common.duration<rare.duration&&rare.duration<trench.duration);
+  assert.equal(common.waves,0);assert.equal(rare.waves,2);assert.equal(trench.waves,3);
+  assert.ok(celebrationFrame("crown",900).fade<trench.fade);
+  assert.equal(celebrationFrame("crown",5000).fade,0);
 });

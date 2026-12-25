@@ -121,6 +121,11 @@ class PracticeBody(StrictBody):
     answer: str=Field(min_length=1,max_length=120)
 
 
+class PracticeReportBody(PracticeBody):
+    source: str=Field(default="",max_length=2048)
+    note: str=Field(default="",max_length=500)
+
+
 class ReportBody(PositionBody):
     answer: str=Field(min_length=1,max_length=120)
     source: str=Field(default="",max_length=2048)
@@ -222,7 +227,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         if participant is None:
             raise HTTPException(401)
         instant=now()
-        scope="report" if request.url.path==PREFIX+"/daily/report" else ("read" if request.method=="GET" else "write")
+        scope="report" if request.url.path in {PREFIX+"/daily/report",PREFIX+"/practice/report"} else ("read" if request.method=="GET" else "write")
         store.consume(participant,scope,int(instant.timestamp()))
         return participant,instant,token
 
@@ -252,7 +257,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         result=daily.today(game_db,now=instant)
         if result["status"]=="not_published":
             # Preview the planned length without publishing or disclosing IDs.
-            result["question_count"]=len(daily.default_questions(catalog,result["date"]))
+            result["question_count"]=len(daily.planned_questions(game_db,catalog,result["date"]))
             result["duration_seconds"]=None
             result["timer_mode"]="question"
             result["reveal_mode"]=True
@@ -309,6 +314,13 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     def practice_check(body:PracticeBody,player:Player):
         _,instant,_=player
         return decorate(practice.check_scored(game_db,catalog,body.question_id,body.answer,now=instant),instant)
+
+    @app.post(PREFIX+"/practice/report",status_code=201)
+    def practice_report(body:PracticeReportBody,player:Player):
+        _,instant,_=player
+        receipt=practice.report(game_db,review_db,catalog,body.question_id,body.answer,
+                                source=body.source,note=body.note,now=instant)
+        return decorate({"status":"submitted","question_version":receipt["question_version"]},instant)
 
     @app.get(PREFIX+"/streak")
     def streak(player:Player):

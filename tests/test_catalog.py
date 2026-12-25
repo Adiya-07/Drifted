@@ -31,13 +31,154 @@ class CatalogTests(unittest.TestCase):
                     "geo-indian-states":28,"geo-south-hill-stations":22,"geo-major-rivers":6,
                     "music-carnatic-instruments":8,"music-male-playback-award":37,
                     "music-female-playback-award":33,"food-kerala-sadya":22,
-                    "food-south-breakfast":20,"culture-classical-dance":8,
+                    "food-south-breakfast":21,"culture-classical-dance":8,
                     "culture-harvest-festivals":6,"religion-vishnu-avatars":11,
                     "religion-tamil-temples":20,"lifestyle-chennai-malls":23,
-                    "lifestyle-south-indian-restaurants":35}
+                    "lifestyle-south-indian-restaurants":40,
+                    "casual-asia":50,"casual-clothing":91,"casual-drinks":90,"casual-europe":52,
+                    "casual-film-crew":72,"casual-film-genres":57,"casual-flowers":86,
+                    "casual-footwear-types":61,"casual-fruits":83,"casual-indian-festivals":77,
+                    "casual-indian-snacks":101,"casual-indian-sweets":86,"casual-instruments":91,
+                    "casual-kitchen":85,"casual-pets":67,"casual-spices-herbs":69,
+                    "casual-sports":101,"casual-stationery-items":81,"casual-vegetables":78,
+                    "casual-vehicles":70,
+                    "p4-africa":54,"p4-bags":35,"p4-birds":52,"p4-board-games":39,
+                    "p4-breads":36,"p4-breakfast-india":46,"p4-card-games":37,"p4-cleaning":36,
+                    "p4-dairy":35,"p4-dog-breeds":43,"p4-dosa-types":35,"p4-egg-dishes":36,
+                    "p4-fish":61,"p4-furniture":36,"p4-game-genres":44,"p4-gemstones":39,
+                    "p4-grooming":37,"p4-hand-tools":37,"p4-headwear":37,"p4-ice-cream":38,
+                    "p4-indian-dances":44,"p4-indian-garments":39,"p4-indian-languages":49,"p4-indian-rivers":58,
+                    "p4-insects":40,"p4-jewellery":31,"p4-marine-animals":48,"p4-music-genres":48,
+                    "p4-north-america":23,"p4-nuts-seeds":30,"p4-pulses":32,"p4-reptiles":38,
+                    "p4-rice-dishes":37,"p4-sauces":37,"p4-south-districts":144,"p4-state-capitals":27,
+                    "p4-trees":41,"p4-tv-genres":41,"p4-wild-mammals":49,
+                    "p41-india-breads":50,"p41-india-cities":556,"p41-india-cricketers":191,
+                    "p41-india-deities":93,"p41-india-monuments":122,"p41-india-parks":98,
+                    "p41-south-actors":235,"p41-south-actresses":185,"p41-south-chutneys":35,
+                    "p41-south-cities":157,"p41-south-coast":58,"p41-south-composers":115,
+                    "p41-south-curries":62,"p41-south-dances":35,"p41-south-directors":229,
+                    "p41-south-festivals":56,"p41-south-games":28,"p41-south-rice":41,
+                    "p41-south-rivers":54,"p41-south-sarees":25,"p41-south-singers":147,
+                    "p41-south-snacks":61,"p41-south-sweets":55,"p41-south-temples":66,
+                    "p42-biryani":23,"p42-ipl-teams":15,"p42-south-airports":27,
+                    "p42-south-crafts":41,"p42-south-forts":27,"p42-south-idli":24,
+                    "p42-south-instruments":36,"p42-south-lakes":39,"p42-south-malls":42,
+                    "p42-south-payasam":20,"p42-south-pickles":26,"p42-south-waterfalls":62,
+                    "p42-t20-teams":25}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 1652)
+        self.assertEqual(audit(self.catalog)["total_answers"], 8036)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 4620)
+
+    def test_phase42_recognition_and_scope(self):
+        # Representative regression for each new prompt; not an accuracy benchmark.
+        samples = [
+            ("p42-south-waterfalls","Kutralam","Courtallam Falls"),
+            ("p42-south-forts","Senji","Gingee Fort"),
+            ("p42-south-lakes","Kodai Lake","Kodaikanal Lake"),
+            ("p42-south-airports","CJB","Coimbatore International Airport"),
+            ("p42-south-malls","Brookfields","Brookefields Mall"),
+            ("p42-south-instruments","Nadhaswaram","Nadaswaram"),
+            ("p42-south-pickles","Maavadu","Vadu mango pickle"),
+            ("p42-south-idli","Tatte idli","Thatte idli"),
+            ("p42-south-crafts","Tanjore painting","Thanjavur painting"),
+            ("p42-south-payasam","Javvarisi payasam","Sago payasam"),
+            ("p42-t20-teams","Afghanistan","Afghanistan"),
+            ("p42-ipl-teams","Kings XI Punjab","Punjab Kings"),
+            ("p42-biryani","Tellicherry biryani","Thalassery biryani"),
+            ("p41-south-cities","Kancheepuram","Kanchipuram"),
+            ("p41-india-cities","Hosapete","Hosapete"),
+            ("p41-india-cricketers","AB Dinda","Ashoke Dinda"),
+            ("lifestyle-south-indian-restaurants","Annapoorna","Sree Annapoorna"),
+            ("p41-south-actresses","Ansiba","Ansiba Hassan"),
+            ("p41-south-sweets","Bandar ladoo","Bandar laddu"),
+        ]
+        for qid, raw, expected in samples:
+            with self.subTest(qid=qid, raw=raw):
+                result = self.matcher.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],expected)
+        for qid,raw in [
+            ("p42-south-airports","DEL"),("p42-south-waterfalls","Niagara"),
+            ("p42-south-forts","Red Fort"),("p42-ipl-teams","India"),
+            ("p42-t20-teams","CSK"),("p42-south-idli","Pizza"),
+            ("p42-south-pickles","youtube"),("p42-south-payasam","payasam"),
+        ]:
+            with self.subTest(qid=qid, raw=raw):
+                self.assertNotEqual(self.matcher.validate(qid,raw)["status"],"accepted")
+
+    def test_phase42_native_and_tanglish(self):
+        for qid,raw,expected in [
+            ("p42-south-waterfalls","குற்றாலம்","Courtallam Falls"),
+            ("p42-south-airports","சென்னை","Chennai International Airport"),
+            ("p42-south-instruments","பறை","Parai"),
+            ("p42-south-idli","ఇడ్లీ","Plain idli"),
+            ("p42-south-idli","ಇಡ್ಲಿ","Plain idli"),
+            ("p42-south-crafts","ആറന്മുള കണ്ണാടി","Aranmula Kannadi"),
+            ("p41-south-cities","మిర్యాలగూడ","Miryalaguda"),
+            ("p41-south-cities","madhurai","Madurai"),
+            ("casual-vegetables","murungakai","Drumstick"),
+        ]:
+            with self.subTest(qid=qid,raw=raw):
+                result=self.matcher.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],expected)
+
+    def test_phase41_reported_answer_regressions(self):
+        for qid,raw,canonical in [
+           ("p4-breakfast-india","Ven pongal","Pongal"),
+           ("p4-breakfast-india","Ragi dosa","Ragi dosa"),
+           ("food-south-breakfast","Ragi dosa","Ragi dosa"),
+           ("p4-dosa-types","Ragi dosa","Ragi dosa"),
+           ("p4-birds","Parakeet","Parrot"),
+           ("casual-pets","Parakeet","Parrot"),
+           ("casual-clothing","T-shirts","T-shirt"),
+           ("casual-indian-snacks","முறுக்கு","Murukku"),
+           ("p41-south-cities","ಬೆಂಗಳೂರು","Bengaluru"),
+           ("p41-south-cities","കൊച്ചി","Kochi"),
+           ("p41-south-cities","హైదరాబాద్","Hyderabad"),
+           ("p41-south-cities","கோவை","Coimbatore"),
+           ("p41-south-actors","Thalapathy","Vijay"),
+           ("p4-breakfast-india","ఉప్మా","Upma"),
+           ("p4-breakfast-india","ಉಪ್ಪಿಟ್ಟು","Upma"),
+           ("casual-indian-snacks","సర్వపిండి","Sarva Pindi"),
+           ("casual-indian-sweets","ಮೈಸೂರು ಪಾಕ್","Mysore pak"),
+        ]:
+            with self.subTest(qid=qid,raw=raw):
+                result=self.strict.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],canonical)
+
+    def test_phase4_observed_rejections_and_native_scripts(self):
+        samples=[
+            ("casual-indian-snacks","peanut chikki","Peanut chikki"),
+            ("casual-indian-snacks","கடலை மிட்டாய்","Peanut chikki"),
+            ("casual-clothing","shirts","Shirt"),
+            ("casual-fruits","plantain","Plantain"),
+            ("casual-drinks","mooru","Buttermilk"),
+            ("geo-indian-states","orrisa","Odisha"),
+            ("p4-south-districts","Kovai","Coimbatore"),
+            ("casual-fruits","மாம்பழம்","Mango"),
+            ("casual-fruits","മാമ്പഴം","Mango"),
+            ("casual-fruits","మామిడి పండు","Mango"),
+            ("casual-fruits","ಮಾವಿನ ಹಣ್ಣು","Mango"),
+            ("p4-indian-languages","മലയാളം","Malayalam"),
+            ("p4-indian-languages","ಕನ್ನಡ","Kannada"),
+            ("p4-indian-languages","తెలుగు","Telugu"),
+            ("p4-state-capitals","Bangalore","Bengaluru"),
+            ("p4-birds","rooster","Chicken"),
+            ("p4-south-districts","Coimbatore","Coimbatore"),
+            ("p4-breads","சப்பாத்தி","Roti"),
+        ]
+        for qid,raw,name in samples:
+            with self.subTest(qid=qid,raw=raw):
+                result=self.strict.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],name)
+        for qid,raw in [("p4-insects","spider"),("p4-reptiles","frog"),
+                        ("p4-africa","Canada"),("p4-state-capitals","Delhi"),
+                        ("p4-hand-tools","coffee"),("p4-dosa-types","sambar")]:
+            self.assertNotEqual(self.strict.validate(qid,raw)["status"],"accepted")
 
     def test_every_canonical_name(self):
         for question in self.catalog["questions"]:
@@ -121,6 +262,155 @@ class CatalogTests(unittest.TestCase):
         result=self.matcher.validate("district-tn","Coimbatoree")
         self.assertEqual(result["status"],"confirm")
         self.assertEqual(result["candidates"][0]["name"],"Coimbatore")
+
+    def test_casual_answers_and_regional_synonyms(self):
+        examples = [
+            ("casual-fruits","nungu","Palmyra fruit"),
+            ("casual-vegetables","vendakkai","Okra"),
+            ("casual-kitchen","mixie","Mixer grinder"),
+            ("casual-clothing","veshti","Dhoti"),
+            ("casual-indian-sweets","ladoo","Laddu"),
+            ("casual-indian-snacks","golgappa","Pani puri"),
+            ("casual-drinks","neer mor","Buttermilk"),
+            ("casual-spices-herbs","hing","Asafoetida"),
+            ("casual-sports","soccer","Football"),
+            ("casual-instruments","nagaswaram","Nadaswaram"),
+            ("casual-stationery-items","rubber","Eraser"),
+            ("casual-vehicles","lorry","Truck"),
+        ]
+        for question,raw,name in examples:
+            with self.subTest(question=question,answer=raw):
+                result=self.strict.validate(question,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],name)
+
+    def test_unicycle_is_a_question_scoped_road_vehicle(self):
+        for raw in ("unicycle", "uni-cycle", "unicycles", "one-wheeled cycle", "one wheeled bicycle"):
+            with self.subTest(raw=raw):
+                match = self.strict.validate("casual-vehicles", raw)
+                self.assertEqual(match["status"], "accepted")
+                self.assertEqual(match["answer"]["id"], "casual-vehicles-unicycle")
+        typo = self.strict.validate("casual-vehicles", "unicyle")
+        self.assertEqual(typo["status"], "confirm")
+        self.assertIn("casual-vehicles-unicycle", [a["id"] for a in typo["candidates"]])
+        self.assertNotEqual(self.strict.validate("casual-kitchen", "unicycle")["status"], "accepted")
+
+    def test_everyday_expansion_representative_answers_and_aliases(self):
+        cases=[
+          ("casual-asia","Viet Nam","Vietnam"),
+          ("casual-europe","Swiss Confederation","Switzerland"),
+          ("geo-indian-states","Tamizh Nadu","Tamil Nadu"),
+          ("casual-clothing","Polo tshirt","Polo shirt"),
+          ("casual-drinks","Cortado","Cortado"),
+          ("casual-film-crew","1st AC","Focus puller"),
+          ("casual-film-genres","Spoof film","Parody film"),
+          ("casual-flowers","Christmas rose","Hellebore"),
+          ("casual-footwear-types","Monk straps","Monk strap shoes"),
+          ("casual-fruits","Eggfruit","Canistel"),
+          ("casual-indian-festivals","Panguni Uththiram","Panguni Uthiram"),
+          ("casual-indian-snacks","Kati roll","Kathi roll"),
+          ("casual-indian-sweets","Bihari khaja","Khaja"),
+          ("casual-instruments","Damru","Damaru"),
+          ("casual-kitchen","Basting brush","Pastry brush"),
+          ("casual-pets","Cory catfish","Corydoras"),
+          ("casual-spices-herbs","Melegueta pepper","Grains of paradise"),
+          ("casual-sports","Synchronized swimming","Artistic swimming"),
+          ("casual-stationery-items","Sheet protector","Sheet protector"),
+          ("casual-vegetables","Murungai keerai","Moringa leaves"),
+          ("casual-vehicles","Recumbent bike","Recumbent bicycle"),
+        ]
+        for qid,raw,name in cases:
+            with self.subTest(qid=qid,raw=raw):
+                result=self.strict.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],name)
+        self.assertEqual(self.strict.validate("casual-indian-sweets","Khaja")["answer"]["name"],"Khaja")
+        self.assertEqual(self.strict.validate("casual-indian-sweets","Kakinada kaja")["answer"]["name"],"Kakinada kaja")
+        self.assertNotEqual(self.strict.validate("casual-fruits","Cortado")["status"],"accepted")
+
+    def test_phase37_reviewed_aliases_accept_without_confirming(self):
+        for qid, raw, canonical in [
+            ("casual-fruits","nellikkai","Indian gooseberry"),
+            ("casual-vegetables","broad beans","Broad bean"),
+            ("casual-kitchen","kitchen shears","Kitchen scissors"),
+            ("casual-spices-herbs","thippili","Long pepper"),
+            ("casual-vehicles","concrete mixer truck","Cement mixer truck"),
+            ("casual-pets","axolotls","Axolotl"),
+        ]:
+            with self.subTest(qid=qid,raw=raw):
+                match=self.strict.validate(qid,raw)
+                self.assertEqual(match["status"],"accepted")
+                self.assertEqual(match["answer"]["name"],canonical)
+        self.assertEqual(self.strict.validate("casual-fruits","not a fruit")["status"],"not_found")
+
+    def test_feedback_regional_spellings_and_missing_answers(self):
+        examples=[
+            ("casual-indian-snacks","thattu vada set","Thattu Vadai Set"),
+            ("casual-indian-snacks","thattuvadai settu","Thattu Vadai Set"),
+            ("casual-indian-snacks","goli bajji","Goli Baje"),
+            ("casual-indian-snacks","sarvapindi","Sarva Pindi"),
+            ("casual-fruits","mosambi","Sweet lime"),
+            ("casual-fruits","jeedi pandu","Cashew apple"),
+            ("casual-fruits","mampazham","Mango"),       # Tamil
+            ("casual-fruits","nellikka","Indian gooseberry"), # Malayalam
+            ("casual-fruits","mamidi pandu","Mango"),    # Telugu
+            ("casual-fruits","mavina hannu","Mango"),     # Kannada
+            ("casual-vegetables","vankaya","Brinjal"),
+            ("casual-vegetables","nuggekayi","Drumstick"),
+            ("casual-vegetables","muringakka","Drumstick"),
+            ("casual-spices-herbs","kariveppilai","Curry leaves"),
+            ("casual-spices-herbs","kariveppila","Curry leaves"),
+            ("casual-spices-herbs","karivepaku","Curry leaves"),
+            ("casual-spices-herbs","kari bevu","Curry leaves"),
+        ]
+        for qid,raw,name in examples:
+            with self.subTest(qid=qid,raw=raw):
+                match=self.strict.validate(qid,raw)
+                self.assertEqual(match["status"],"accepted")
+                self.assertEqual(match["answer"]["name"],name)
+        self.assertNotEqual(self.strict.validate("casual-indian-snacks","mavina hannu")["status"],"accepted")
+        self.assertNotEqual(self.strict.validate("casual-fruits","thattu vada set")["status"],"accepted")
+
+    def test_short_and_long_typos_require_explicit_confirmation(self):
+        for question,raw,name in [
+            ("geo-indian-states","chattigar","Chhattisgarh"),
+            ("casual-fruits","mngo","Mango"),
+            ("casual-fruits","aple","Apple"),
+            ("casual-clothing","shrit","Shirt"),
+            ("casual-indian-sweets","jalbi","Jalebi"),
+        ]:
+            with self.subTest(question=question,answer=raw):
+                result=self.strict.validate(question,raw)
+                self.assertEqual(result["status"],"confirm")
+                self.assertEqual([a["name"] for a in result["candidates"]],[name])
+                self.assertEqual(self.strict.validate(question,name)["status"],"accepted")
+        synthetic=AnswerMatcher({"questions":[{"id":"test","answers":[
+            {"id":"honey","name":"Honey","aliases":[]}
+        ]}]})
+        self.assertEqual(synthetic.validate("test","hony")["status"],"confirm")
+        self.assertEqual(synthetic.validate("test","hony")["candidates"][0]["name"],"Honey")
+        self.assertEqual(synthetic.validate("test","hny")["status"],"not_found")
+        self.assertEqual(self.strict.validate("casual-fruits","zqxv")["status"],"not_found")
+
+    def test_missing_vowels_in_multiword_answer_require_confirmation(self):
+        synthetic=AnswerMatcher({"questions":[{"id":"test","answers":[
+            {"id":"river","name":"Kumari River","aliases":[]}
+        ]}]})
+        for raw in ("kmri river", "kmari river"):
+            with self.subTest(raw=raw):
+                result=synthetic.validate("test",raw)
+                self.assertEqual(result["status"],"confirm")
+                self.assertEqual([a["name"] for a in result["candidates"]],["Kumari River"])
+        self.assertEqual(synthetic.validate("test","Kumari River")["status"],"accepted")
+
+    def test_multiple_typo_candidates_are_not_accepted(self):
+        synthetic=AnswerMatcher({"questions":[{"id":"test","answers":[
+            {"id":"honey","name":"Honey","aliases":[]},
+            {"id":"pony","name":"Pony","aliases":[]}
+        ]}]})
+        result=synthetic.validate("test","hony")
+        self.assertEqual(result["status"],"confirm")
+        self.assertEqual({a["name"] for a in result["candidates"]},{"Honey","Pony"})
 
     def test_no_automatic_acceptance_of_unknown_answers(self):
         for answer in ["Pollachi", "Ooty", "Mars", "xyz", "Hyderabad"]:

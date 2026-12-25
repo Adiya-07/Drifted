@@ -14,7 +14,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
 
-from engine import daily, rarity, reviews
+from engine import daily, rarity, reviews, practice
 from engine.catalog import build_catalog
 
 DATA = Path(__file__).resolve().parents[1]/"data"
@@ -68,48 +68,87 @@ class DailyTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             daily.today(self.db,now=before.replace(tzinfo=None))
 
+    def assert_casual_dive(self, ids, lookup):
+        self.assertEqual(len(set(ids)),7)
+        questions=[lookup[qid] for qid in ids]
+        focus=Counter(daily.rotation_focus(q) for q in questions)
+        self.assertEqual(focus["south"],4)
+        self.assertEqual(focus["general"]+focus["international"],2)
+        self.assertLessEqual(focus["international"],1)
+        self.assertEqual(focus["india"],1)
+        self.assertTrue(all(daily.round_pool(q) for q in questions))
+        self.assertFalse(any(map(daily.specialist_question,questions)))
+        categories=Counter(daily.question_category(q) for q in questions)
+        self.assertLessEqual(max(categories.values()),2)
+        self.assertGreaterEqual(len(categories),4)
+        families=[daily.FAMILY[qid] for qid in ids if qid in daily.FAMILY]
+        self.assertEqual(len(families),len(set(families)))
+        self.assertEqual(daily.rotation_focus(questions[0]),"general")
+
     def test_default_rotation(self):
         lookup={q["id"]:q for q in self.catalog["questions"]}
         history=[]
-        special_count=0
-        food_pair=False
         seen=set()
         for offset in range(90):
             day=DAY+timedelta(days=offset)
             ids=daily.default_questions(self.catalog,day)
             self.assertEqual(ids,daily.default_questions(self.catalog,day))
-            self.assertEqual(len(set(ids)),7)
-            questions=[lookup[qid] for qid in ids]
-            counts=Counter(daily.question_category(q) for q in questions)
-            self.assertEqual((counts["geography"],counts["cinema"],counts["music"]),(2,2,1))
-            self.assertEqual(sum(counts[c] for c in daily.EXTRA_CATEGORIES),2)
-            specialist=sum(map(daily.specialist_question,questions))
-            self.assertLessEqual(specialist,1)
-            self.assertLessEqual(sum(qid.startswith("district-") for qid in ids),1)
-            special_count+=specialist
-            seen.update(counts)
-            food_pair |= counts["food"]==2
+            self.assert_casual_dive(ids,lookup)
+            self.assertLessEqual(len(set(ids) & daily.CHALLENGING),1)
+            self.assertFalse(set(ids).intersection(set().union(*map(set,history[-7:]))))
+            self.assertEqual(sum(daily.rotation_focus(lookup[q])=="international" for q in ids),
+                             int(day.toordinal()%daily.INTERNATIONAL_PERIOD==0))
+            seen.update(ids)
             history.append(tuple(ids))
-        self.assertEqual(seen,{"geography","cinema","music",*daily.EXTRA_CATEGORIES})
-        self.assertTrue(food_pair)
-        self.assertGreater(special_count,0)
-        self.assertLess(special_count,45)
-        self.assertGreater(len(set(history)),30)
+        # Exercise every accessible question; detailed legacy prompts remain
+        # explicitly selectable, but no longer intrude into default dives.
+        expected={q["id"] for q in lookup.values() if daily.round_pool(q)}
+        self.assertEqual(seen,expected)
+        self.assertGreater(len(set(history)),80)
+
+    def test_live_rotation_respects_curated_history_and_preview(self):
+        day = DAY + timedelta(days=1)
+        # Force yesterday's curated round to use today's reference prompts.
+        previous = daily.default_questions(self.catalog,day)
+        daily.publish(self.db,self.catalog,DAY,previous,now=NOW)
+        self.assertEqual(daily.planned_questions(self.db,self.catalog,DAY),previous)
+        lookup={q["id"]:q for q in self.catalog["questions"]}
+        self.assertEqual(self.count("daily_challenges"),1)
+        recent=[set(previous)]
+        for offset in range(1,16):
+            instant=NOW+timedelta(days=offset)
+            day=DAY+timedelta(days=offset)
+            planned=daily.planned_questions(self.db,self.catalog,day)
+            self.assert_casual_dive(planned,lookup)
+            self.assertFalse(set(planned).intersection(set().union(*recent[-7:])))
+            # Preview and practice must not publish; practice excludes the
+            # identical set that the atomic daily publication will choose.
+            self.assertEqual(self.count("daily_challenges"),offset)
+            choices={q["question_id"] for q in practice.prompts(self.db,self.catalog,now=instant)}
+            self.assertFalse(choices.intersection(planned))
+            self.assertEqual(self.count("daily_challenges"),offset)
+            daily.publish(self.db,self.catalog,day,now=instant)
+            with daily._connect(self.db) as connection:
+                challenge=daily._load_challenge(connection,day)
+            self.assertEqual([s["question_id"] for s in challenge["slots"]],planned)
+            recent.append(set(planned))
+
+    def test_cooldown_relaxes_for_small_catalog(self):
+        tiny={"questions":[q for q in self.catalog["questions"] if daily.round_pool(q)][:3]}
+        previous=daily.default_questions(tiny,DAY)
+        result=daily.default_questions(tiny,DAY+timedelta(days=1),recent={DAY:previous})
+        self.assertEqual(len(set(result)),3)
+        self.assertEqual(set(result),set(previous))
 
     def test_practice_balanced_when_daily_is_excluded(self):
         lookup={q["id"]:q for q in self.catalog["questions"]}
-        for offset in range(14):
+        for offset in range(21):
             today=set(daily.default_questions(self.catalog,DAY+timedelta(days=offset)))
             available=[q for q in lookup.values() if q["id"] not in today]
-            for seed in range(12):
+            for seed in range(25):
                 ids=daily.balanced_questions(available,seed)
-                self.assertEqual(len(set(ids)),7)
                 self.assertFalse(today.intersection(ids))
-                questions=[lookup[qid] for qid in ids]
-                counts=Counter(daily.question_category(q) for q in questions)
-                self.assertEqual((counts["geography"],counts["cinema"],counts["music"]),(2,2,1))
-                self.assertEqual(sum(counts[c] for c in daily.EXTRA_CATEGORIES),2)
-                self.assertLessEqual(sum(map(daily.specialist_question,questions)),1)
+                self.assert_casual_dive(ids,lookup)
 
     def test_today_does_not_publish(self):
         self.assertEqual(daily.today(self.db,now=NOW)["status"],"not_published")
@@ -598,12 +637,14 @@ class DailyTests(unittest.TestCase):
         daily.start(self.db,self.catalog,PLAYER,now=NOW)
         card=self.answer(raw="Ariyalur")["scorecard"]
         self.assertEqual(card["total_points"],500)
-        self.assertEqual(card["game_score"],50)
-        self.assertEqual(card["results"][0]["points_basis"],"rarity")
+        self.assertEqual(card["game_score"],75)
+        self.assertEqual(card["results"][0]["points_basis"],"blended")
+        self.assertEqual(card["results"][0]["game_rarity"]["measured_weight"],0)
+        self.assertEqual(card["blended_answers"],1)
         daily.advance(self.db,pub["challenge_id"],PLAYER,2,now=NOW)
         final=self.answer(2,"Thalapathi")["scorecard"]
         self.assertEqual(final["total_points"],500)
-        self.assertEqual(final["game_score"],60)
+        self.assertEqual(final["game_score"],85)
         self.assertEqual(final["starter_answers"],0)
         self.assertEqual(final["estimated_answers"],1)
 

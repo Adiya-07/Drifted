@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-24",
+  "snapshot_date": "2026-12-25",
   "sources": {
     "tn-government": {
       "url": "https://www.tn.gov.in/district_list.php",
@@ -423,6 +423,1176 @@
       "publisher": "Junior Kuppanna",
       "kind": "reference_directory",
       "note": "Factual names only, for a reviewable answer snapshot."
+    },
+    "casual-fruit-guide": {
+      "url": "https://archive.rhizome.org/artbase/53981/www.choosemyplate.gov/food-groups/fruits.html",
+      "publisher": "Archived USDA MyPlate",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-indian-fruit": {
+      "url": "https://www.nhb.gov.in/KnowledgeCenter/Expansion-of-HVCI/Theme1/Dr-B-N-S-Murthy.pdf",
+      "publisher": "National Horticulture Board",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-fruit-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_culinary_fruits",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-vegetable-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_vegetables",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-utensils": {
+      "url": "https://www.vedantu.com/english/kitchen-utensils-names",
+      "publisher": "Vedantu",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-kitchen-tools": {
+      "url": "https://en.wikipedia.org/wiki/Kitchen_utensil",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-clothes": {
+      "url": "https://en.wikipedia.org/wiki/Clothing",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-footwear": {
+      "url": "https://en.wikipedia.org/wiki/Footwear",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-instrument-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_musical_instruments",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-film-genre": {
+      "url": "https://en.wikipedia.org/wiki/Film_genre",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-crew": {
+      "url": "https://en.wikipedia.org/wiki/Film_crew",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-sweets-fssai": {
+      "url": "https://fssai.gov.in/upload/advisories/2021/07/60f6a6554438dDirection_Indian_Sweets_Snacks_20_07_2021.pdf",
+      "publisher": "FSSAI",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-sweets-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_sweets_and_desserts",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-snacks-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_snack_foods_from_the_Indian_subcontinent",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-south-snacks": {
+      "url": "https://en.wikipedia.org/wiki/South_Indian_snacks",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-drink-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_drinks",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-spice-board": {
+      "url": "https://www.indianspices.com/node/26.html",
+      "publisher": "Spices Board India",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-spices": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_spices",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-sports-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_sports",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-asian-sports": {
+      "url": "https://en.wikipedia.org/wiki/Sports_in_Asia",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-vehicle-list": {
+      "url": "https://en.wikipedia.org/wiki/Motor_vehicle",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-stationery": {
+      "url": "https://www.majesticbookhouse.com/blogs/school-college-guides/essential-stationery-items-for-every-student",
+      "publisher": "Majestic Book House",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-geography-un": {
+      "url": "https://unstats.un.org/unsd/methodology/M49",
+      "publisher": "UN Statistics Division",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-festivals": {
+      "url": "https://en.wikipedia.org/wiki/List_of_festivals_in_India",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-festival-culture": {
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/1711/AU5098.pdf?source=pqals",
+      "publisher": "Lok Sabha",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-flowers": {
+      "url": "https://www.agritech.tnau.ac.in/horticulture/horti_Landscaping_plant%20components.html",
+      "publisher": "Tamil Nadu Agricultural University",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "casual-pet-list": {
+      "url": "https://en.wikipedia.org/wiki/Pet",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Reference for category and examples. An editorial starter vocabulary, not a comprehensive list."
+    },
+    "regional-food-names-ignou": {
+      "url": "https://egyankosh.ac.in/bitstream/123456789/14684/1/Section-6.pdf",
+      "publisher": "IGNOU",
+      "kind": "reference_directory",
+      "note": "Appendix 3: names of foodstuffs across Indian languages; romanized forms and ordinary spelling variants."
+    },
+    "regional-amla-spi": {
+      "url": "https://pcimh.gov.in/showfile.php?lang=1&level=1&lid=608&ls_id=797",
+      "publisher": "Pharmacopoeia Commission for Indian Medicine and Homoeopathy",
+      "kind": "reference_directory",
+      "note": "Indian gooseberry entry and regional names."
+    },
+    "regional-curry-iisc": {
+      "url": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=8023",
+      "publisher": "IISc India Flora Online",
+      "kind": "reference_directory",
+      "note": "Curry leaf vernacular names."
+    },
+    "regional-moringa-enam": {
+      "url": "https://enam.gov.in/web/docs/Quality_Parameters_114_commodities.pdf",
+      "publisher": "National Agriculture Market",
+      "kind": "reference_directory",
+      "note": "Drumstick commodity and regional names."
+    },
+    "regional-salem-district": {
+      "url": "https://tamil.vkp-tnrtp.org/wp-content/uploads/2023/06/SALEM-FINAL.pdf",
+      "publisher": "Tamil Nadu Rural Transformation Project",
+      "kind": "reference_directory",
+      "note": "Salem District Diagnostic Report 2019, page 70: Thattu Vadai Set."
+    },
+    "regional-salem-tnm": {
+      "url": "https://www.thenewsminute.com/tamil-nadu/thattuvaddai-set-humble-dish-now-inextricably-linked-salem-s-identity-81105",
+      "publisher": "The News Minute",
+      "kind": "reference_directory",
+      "note": "Thattu vadai set as a distinct street snack."
+    },
+    "regional-karnataka-baje": {
+      "url": "https://karnatakatourism.org/en/experiences/goli-baje/",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference_directory",
+      "note": "Goli Baje and Mangaluru Bonda alternative name."
+    },
+    "regional-karnataka-cuisine": {
+      "url": "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru",
+      "publisher": "Incredible India",
+      "kind": "reference_directory",
+      "note": "Mangaluru banana bun and Goli Baje."
+    },
+    "regional-kerala-snacks": {
+      "url": "https://www.keralatourism.org/kerala-food/snacks/",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Regional sweet and savoury snacks."
+    },
+    "regional-kerala-desserts": {
+      "url": "https://www.keralatourism.org/faq/what-are-the-must-try-local-desserts-and-snacks",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Unniyappam, Kozhukatta, and Vattayappam."
+    },
+    "regional-telangana-food": {
+      "url": "https://tourism.telangana.gov.in/page/where-eat",
+      "publisher": "Telangana Tourism",
+      "kind": "reference_directory",
+      "note": "Traditional Telangana foods, including Sarva Pindi."
+    },
+    "regional-telangana-ncert": {
+      "url": "https://www.ncert.nic.in/pdf/publication/otherpublications/Unity_cultural.pdf",
+      "publisher": "NCERT",
+      "kind": "reference_directory",
+      "note": "Telangana cultural overview, Sarvapindi and festival names."
+    },
+    "regional-telangana-legacy": {
+      "url": "https://telangana.gov.in/wp-content/uploads/2023/05/Telangana-4-Glorious-years.pdf",
+      "publisher": "Government of Telangana",
+      "kind": "reference_directory",
+      "note": "Regional foods and Osmania biscuits."
+    },
+    "regional-dharwad-girmit": {
+      "url": "https://vanitascorner.com/girmit/",
+      "publisher": "Vanita’s Corner",
+      "kind": "reference_directory",
+      "note": "Description of Girmit as a North Karnataka street snack."
+    },
+    "iuf-road-unicycling": {
+      "url": "https://unicycling.org/rulebook/road-racing/",
+      "publisher": "International Unicycling Federation",
+      "kind": "official_rules",
+      "note": "Road race rules establish that unicycles are ridden on paved roads or cycle paths. This supports answer eligibility, not estimated player recall or blanket road legality."
+    },
+    "exp-aquatic-pets": {
+      "url": "https://extension.purdue.edu/county/allen/_docs/4h/project-manuals/aqautic-science-manual.pdf",
+      "publisher": "Purdue Extension",
+      "kind": "reference_directory",
+      "note": "Aquarium species and identification; does not advise on ownership."
+    },
+    "exp-car-types": {
+      "url": "https://www.carfax.com/buying/types-of-cars-a-complete-guide",
+      "publisher": "CARFAX",
+      "kind": "reference_directory",
+      "note": "Recognised car body styles."
+    },
+    "exp-clothing-ielts": {
+      "url": "https://ielts.idp.com/vietnam/about/news-and-articles/article-ielts-vocabulary-fashion/en-gb",
+      "publisher": "IDP IELTS",
+      "kind": "reference_directory",
+      "note": "English clothing vocabulary and garment examples."
+    },
+    "exp-coffee-guide": {
+      "url": "https://www.nescafe.com/gb/coffee-culture/knowledge/coffee-types",
+      "publisher": "Nescafé",
+      "kind": "reference_directory",
+      "note": "Different kinds of coffee drinks; eligibility only."
+    },
+    "exp-cycle-types": {
+      "url": "https://wheelsforwellbeing.org.uk/cycling-sessions/types-of-cycles/",
+      "publisher": "Wheels for Wellbeing",
+      "kind": "reference_directory",
+      "note": "Cycle types including adapted and recumbent cycles."
+    },
+    "exp-film-crew": {
+      "url": "https://www.filmbirmingham.org/community/crew-positions/",
+      "publisher": "Film Birmingham",
+      "kind": "reference_directory",
+      "note": "Film production departments and crew roles."
+    },
+    "exp-film-genres": {
+      "url": "https://www.filmsite.org/genres.html",
+      "publisher": "Filmsite",
+      "kind": "reference_directory",
+      "note": "Genre and subgenre vocabulary; ordinary combinations of genres are not automatically new genres."
+    },
+    "exp-footwear": {
+      "url": "https://www.lloyd.com/wd/en/shoe-types/",
+      "publisher": "LLOYD",
+      "kind": "reference_directory",
+      "note": "Footwear style guide, used alongside existing general reference."
+    },
+    "exp-footwear-vocab": {
+      "url": "https://www.woodwardenglish.com/lesson/shoes-boots/",
+      "publisher": "Woodward English",
+      "kind": "reference_directory",
+      "note": "Named footwear types and examples."
+    },
+    "exp-fruit-canistel": {
+      "url": "https://ask.ifas.ufl.edu/publication/HS299",
+      "publisher": "University of Florida IFAS Extension",
+      "kind": "reference_directory",
+      "note": "Canistel (eggfruit)."
+    },
+    "exp-fruit-mamey": {
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/mamey-sapote/",
+      "publisher": "University of Florida IFAS Extension",
+      "kind": "reference_directory",
+      "note": "Mamey sapote fruit."
+    },
+    "exp-hemis": {
+      "url": "https://www.incredibleindia.gov.in/en/rural-tourism/hemis",
+      "publisher": "Incredible India",
+      "kind": "reference_directory",
+      "note": "Hemis Festival."
+    },
+    "exp-india-festivals": {
+      "url": "https://nri.up.gov.in/en/page/fairs",
+      "publisher": "Government of Uttar Pradesh",
+      "kind": "reference_directory",
+      "note": "Festival and fair reference, used alongside regional references in the manifest."
+    },
+    "exp-indian-instruments": {
+      "url": "https://artsandculture.google.com/story/musical-instruments-of-india-indian-music-experience-museum/_gWhXoI7TR4fJw?hl=en",
+      "publisher": "Indian Music Experience Museum",
+      "kind": "reference_directory",
+      "note": "Indian classical and folk musical instrument examples."
+    },
+    "exp-ioc-sports": {
+      "url": "https://www.olympics.com/ioc/recognised-international-federations",
+      "publisher": "International Olympic Committee",
+      "kind": "reference_directory",
+      "note": "Recognised international sports federations; validates categories only."
+    },
+    "exp-kerala-munchies": {
+      "url": "https://www.keralatourism.org/kerala-article/2020/malabar-special-munchies/1007",
+      "publisher": "Kerala Tourism",
+      "kind": "reference_directory",
+      "note": "Malabar snacks and desserts including Chatti Pathiri and Muttamala."
+    },
+    "exp-khaja": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/sweets.html",
+      "publisher": "Incredible India",
+      "kind": "reference_directory",
+      "note": "Khaja as a Nalanda sweet, distinct from the Kakinada preparation."
+    },
+    "exp-kitchen-purdue": {
+      "url": "https://www.extension.purdue.edu/4-H/_docs/get-involved/state-programs/CDE/kitchen-skillathon/kitchen-tools-appliances-herbs-skillathon-photo-id-key.pdf",
+      "publisher": "Purdue Extension",
+      "kind": "reference_directory",
+      "note": "Kitchen tools and appliance identification guide."
+    },
+    "exp-kitchen-scert": {
+      "url": "https://scert.kerala.gov.in/wp-content/uploads/2020/06/travel.pdf",
+      "publisher": "SCERT Kerala",
+      "kind": "reference_directory",
+      "note": "Cooking and food preparation equipment vocabulary."
+    },
+    "exp-kumbh": {
+      "url": "https://ich.unesco.org/en/RL/kumbh-mela-01258",
+      "publisher": "UNESCO",
+      "kind": "reference_directory",
+      "note": "Kumbh Mela as Indian intangible cultural heritage."
+    },
+    "exp-lukhmi": {
+      "url": "https://www.newindianexpress.com/hyderabad/2018/Feb/09/lukhmi-the-mince-stuffed-hyderabadi-savoury-1770942.html",
+      "publisher": "New Indian Express",
+      "kind": "reference_directory",
+      "note": "Regional reporting on Hyderabadi Lukhmi."
+    },
+    "exp-manipur-festivals": {
+      "url": "https://manipurtourism.gov.in/festivals-of-manipur/",
+      "publisher": "Manipur Tourism",
+      "kind": "reference_directory",
+      "note": "Festival descriptions for Manipur."
+    },
+    "exp-mim-kut": {
+      "url": "https://utsav.gov.in/public/view-event/mim-kut-festival-1",
+      "publisher": "Ministry of Tourism",
+      "kind": "reference_directory",
+      "note": "Mim Kut Festival."
+    },
+    "exp-odisha-sweets": {
+      "url": "https://odishatourism.gov.in/en/cuisine-culinary-trails",
+      "publisher": "Odisha Tourism",
+      "kind": "reference_directory",
+      "note": "Regional cuisine and sweets."
+    },
+    "exp-orchestra": {
+      "url": "https://caverunsymphony.org/instruments-of-the-orchestra/",
+      "publisher": "Cave Run Symphony Orchestra",
+      "kind": "reference_directory",
+      "note": "Orchestral instrument vocabulary."
+    },
+    "exp-panguni": {
+      "url": "https://utsav.gov.in/public/view-event/panguni-uthiram-festival-palani-1",
+      "publisher": "Ministry of Tourism, India",
+      "kind": "reference_directory",
+      "note": "Panguni Uthiram festival."
+    },
+    "exp-pet-choices": {
+      "url": "https://agriculture.vic.gov.au/livestock-and-animals/animal-welfare-victoria/choosing-a-pet/what-type-of-pet",
+      "publisher": "Agriculture Victoria",
+      "kind": "reference_directory",
+      "note": "Pet categories; jurisdiction-specific suitability and ownership are outside the trivia question."
+    },
+    "exp-rhs": {
+      "url": "https://www.rhs.org.uk/plants",
+      "publisher": "Royal Horticultural Society",
+      "kind": "reference_directory",
+      "note": "Horticultural plant directory; common flowering plants."
+    },
+    "exp-rhs-ageratum": {
+      "url": "https://www.rhs.org.uk/plants/156125/ageratum/details",
+      "publisher": "Royal Horticultural Society",
+      "kind": "reference_directory",
+      "note": "Ageratum plant profile."
+    },
+    "exp-rhs-heliconia": {
+      "url": "https://www.rhs.org.uk/plants/8548/heliconia/details",
+      "publisher": "Royal Horticultural Society",
+      "kind": "reference_directory",
+      "note": "Heliconia plant profile."
+    },
+    "exp-rhs-lisianthus": {
+      "url": "https://www.rhs.org.uk/plants/57097/eustoma-grandiflorum/details",
+      "publisher": "Royal Horticultural Society",
+      "kind": "reference_directory",
+      "note": "Lisianthus plant profile."
+    },
+    "exp-road-vehicles": {
+      "url": "https://highways.fhwa.dot.gov/policy/policy-information/topics/vehicles/fhwa-vehicle-types",
+      "publisher": "Federal Highway Administration",
+      "kind": "reference_directory",
+      "note": "Road vehicle types; not a legal-road-use claim for each jurisdiction."
+    },
+    "exp-sangai": {
+      "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/manipur/sangai-festival",
+      "publisher": "Incredible India",
+      "kind": "reference_directory",
+      "note": "Sangai Festival."
+    },
+    "exp-screenwest-crew": {
+      "url": "https://www.screenwest.com.au/wp-content/uploads/2025/02/FFWA-2025-GOVERNMENT-WHOS-WHO-ON-A-FILM-CREW.pdf",
+      "publisher": "Screenwest",
+      "kind": "reference_directory",
+      "note": "Film industry role guide, listed alongside existing crew references."
+    },
+    "exp-spices-board": {
+      "url": "https://www.indianspices.com/sites/default/files/spices%2520list%2520under%2520purview%2520of%2520spices%2520board.pdf",
+      "publisher": "Spices Board India",
+      "kind": "reference_directory",
+      "note": "Official spice common names and culinary plant parts."
+    },
+    "exp-stationery-ignou": {
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/62354/1/Unit-14.pdf",
+      "publisher": "Indira Gandhi National Open University",
+      "kind": "reference_directory",
+      "note": "Office stationery vocabulary and functions."
+    },
+    "exp-stationery-office": {
+      "url": "https://www.moglix.com/buyer-guide/office",
+      "publisher": "Moglix",
+      "kind": "reference_directory",
+      "note": "Office supplies categories and examples."
+    },
+    "exp-street-food": {
+      "url": "https://www.travanya.com/blog/tourist-attractions/famous-street-foods-from-different-cities-of-india/",
+      "publisher": "Travanya",
+      "kind": "reference_directory",
+      "note": "Examples of street snacks eaten in India, including momos."
+    },
+    "exp-tilkut": {
+      "url": "https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/sweet/tilkut",
+      "publisher": "Bihar Tourism",
+      "kind": "reference_directory",
+      "note": "Tilkut, a regional sweet."
+    },
+    "exp-tnau-drinks": {
+      "url": "https://agritech.tnau.ac.in/nutrition/nutrition_summer_drinks.html",
+      "publisher": "Tamil Nadu Agricultural University",
+      "kind": "reference_directory",
+      "note": "Traditional Indian non-alcoholic drinks and names."
+    },
+    "exp-uf-tropical": {
+      "url": "https://ask.ifas.ufl.edu/publication/hs1387",
+      "publisher": "University of Florida IFAS Extension",
+      "kind": "reference_directory",
+      "note": "Subtropical and tropical fruit crops. Names are independently selected, not a frequency sample."
+    },
+    "exp-umn-chard": {
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard",
+      "publisher": "University of Minnesota Extension",
+      "kind": "reference_directory",
+      "note": "Swiss chard."
+    },
+    "exp-umn-collards": {
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+      "publisher": "University of Minnesota Extension",
+      "kind": "reference_directory",
+      "note": "Collard greens."
+    },
+    "exp-umn-endive": {
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-lettuce-endive-and-radicchio",
+      "publisher": "University of Minnesota Extension",
+      "kind": "reference_directory",
+      "note": "Endive and radicchio."
+    },
+    "exp-veg-cornell": {
+      "url": "https://vegvariety.cce.cornell.edu/promo/intro_powerpoint.pdf",
+      "publisher": "Cornell Cooperative Extension",
+      "kind": "reference_directory",
+      "note": "Vegetable variety reference."
+    },
+    "exp-veg-umn": {
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden",
+      "publisher": "University of Minnesota Extension",
+      "kind": "reference_directory",
+      "note": "Vegetable garden crops and examples."
+    },
+    "phase4-p4-breads": {
+      "url": "https://en.wikipedia.org/wiki/List_of_breads",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-rice-dishes": {
+      "url": "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-nuts-seeds": {
+      "url": "https://en.wikipedia.org/wiki/List_of_edible_seeds",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-dairy": {
+      "url": "https://en.wikipedia.org/wiki/List_of_dairy_products",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-ice-cream": {
+      "url": "https://en.wikipedia.org/wiki/List_of_ice_cream_flavors",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-egg-dishes": {
+      "url": "https://en.wikipedia.org/wiki/List_of_egg_dishes",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-pulses": {
+      "url": "https://en.wikipedia.org/wiki/Pulse_(legume)",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-sauces": {
+      "url": "https://en.wikipedia.org/wiki/List_of_sauces",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-furniture": {
+      "url": "https://en.wikipedia.org/wiki/List_of_furniture_types",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-jewellery": {
+      "url": "https://en.wikipedia.org/wiki/List_of_jewellery_types",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-hand-tools": {
+      "url": "https://en.wikipedia.org/wiki/Hand_tool",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-cleaning": {
+      "url": "https://en.wikipedia.org/wiki/Cleaning",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-grooming": {
+      "url": "https://en.wikipedia.org/wiki/Personal_grooming",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-bags": {
+      "url": "https://en.wikipedia.org/wiki/Bag",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-headwear": {
+      "url": "https://en.wikipedia.org/wiki/Headgear",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-birds": {
+      "url": "https://en.wikipedia.org/wiki/List_of_birds",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-marine-animals": {
+      "url": "https://en.wikipedia.org/wiki/Marine_life",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-insects": {
+      "url": "https://en.wikipedia.org/wiki/Insect",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-reptiles": {
+      "url": "https://en.wikipedia.org/wiki/Reptile",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-wild-mammals": {
+      "url": "https://en.wikipedia.org/wiki/Mammal",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-freshwater-fish": {
+      "url": "https://en.wikipedia.org/wiki/List_of_freshwater_fish",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-trees": {
+      "url": "https://en.wikipedia.org/wiki/List_of_trees",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-gemstones": {
+      "url": "https://en.wikipedia.org/wiki/List_of_gemstones_by_species",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-dog-breeds": {
+      "url": "https://en.wikipedia.org/wiki/List_of_dog_breeds",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-africa": {
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "publisher": "UN Statistics Division",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-north-america": {
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "publisher": "UN Statistics Division",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-state-capitals": {
+      "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-indian-rivers": {
+      "url": "https://en.wikipedia.org/wiki/List_of_rivers_of_India",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-board-games": {
+      "url": "https://en.wikipedia.org/wiki/List_of_board_games",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-card-games": {
+      "url": "https://en.wikipedia.org/wiki/List_of_card_games",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-music-genres": {
+      "url": "https://en.wikipedia.org/wiki/List_of_music_genres_and_styles",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-game-genres": {
+      "url": "https://en.wikipedia.org/wiki/List_of_video_game_genres",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-tv-genres": {
+      "url": "https://en.wikipedia.org/wiki/List_of_genres",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-dosa-types": {
+      "url": "https://en.wikipedia.org/wiki/Dosa_(food)",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-breakfast-india": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_dishes",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-indian-garments": {
+      "url": "https://en.wikipedia.org/wiki/Clothing_in_India",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-indian-languages": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+      "publisher": "Census of India",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-indian-dances": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_folk_dances",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial starter vocabulary, not exhaustive or individually independently verified."
+    },
+    "phase4-p4-fish": {
+      "url": "https://en.wikipedia.org/wiki/Fish",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "General category reference; curated starter list of freshwater and marine fish."
+    },
+    "p41-cities": {
+      "url": "https://en.wikipedia.org/wiki/List_of_cities_in_India_by_population",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-tourism": {
+      "url": "https://kstdc.co/blog/expert-tips-for-booking-south-india-tour-packages/",
+      "publisher": "Karnataka State Tourism Development Corporation",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-culture": {
+      "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/ebsb%20letter%2020.11.2020.pdf",
+      "publisher": "Ministry of Education, Government of India",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-textiles": {
+      "url": "https://ignca.gov.in/PDF_data/Report_Mapping_Indian_Textiles.pdf",
+      "publisher": "Indira Gandhi National Centre for the Arts",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-food": {
+      "url": "https://tnou.ac.in/wp-content/uploads/2023/01/BTTSS-31_merged_compressed.pdf",
+      "publisher": "Tamil Nadu Open University",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-temples": {
+      "url": "https://sansad.in/getFile/annex/262/AU2221.pdf?source=pqars",
+      "publisher": "Ministry of Tourism, Parliamentary answer",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-actors": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_male_film_actors",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-actresses": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_film_actresses",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-directors": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_film_directors",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-composers": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_film_music_directors",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-singers": {
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_playback_singers",
+      "publisher": "Wikipedia",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-cricket": {
+      "url": "https://www.mykhel.com/cricket/india-tm4/players/",
+      "publisher": "myKhel",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-deities": {
+      "url": "https://egyankosh.ac.in/bitstream/123456789/21708/1/Unit-19.pdf",
+      "publisher": "IGNOU",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-bread": {
+      "url": "https://www.cbse.gov.in/cbsenew/skill-education/books/Food%20Production%20XII%28735%29.pdf",
+      "publisher": "CBSE",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-monuments": {
+      "url": "https://www.asi.nic.in/pages/m_category/isTicketed/monument/HQ",
+      "publisher": "Archaeological Survey of India",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p41-parks": {
+      "url": "https://v1.wii.gov.in/nwdc_national_parks",
+      "publisher": "Wildlife Institute of India",
+      "kind": "reference_directory",
+      "note": "Category reference and editorial starter vocabulary; not exhaustive or item-level independent verification."
+    },
+    "p42-tn-falls": {
+      "url": "https://www.ttdcbooking.com/destinations/waterfalls",
+      "publisher": "Tamil Nadu Tourism Development Corporation",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-kl-falls": {
+      "url": "https://www.keralatourism.org/destination/waterfalls/",
+      "publisher": "Kerala Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-falls": {
+      "url": "https://karnatakatourism.org/documents/tourist-guide.pdf",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference",
+      "note": "See waterfalls section."
+    },
+    "p42-ap-falls": {
+      "url": "https://en.wikipedia.org/wiki/List_of_waterfalls_in_Andhra_Pradesh",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Factual names only; starter list cross-check, not a complete inventory."
+    },
+    "p42-tg-falls": {
+      "url": "https://www.tourism.telangana.gov.in/destinations/adilabad",
+      "publisher": "Telangana Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-falls-list": {
+      "url": "https://en.wikipedia.org/wiki/List_of_waterfalls_in_Karnataka",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Factual names only."
+    },
+    "p42-tn-forts": {
+      "url": "https://www.ttdcbooking.com/destinations/forts",
+      "publisher": "Tamil Nadu Tourism Development Corporation",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-kl-forts": {
+      "url": "https://www.keralatourism.org/destination/forts-palaces/",
+      "publisher": "Kerala Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tg-forts": {
+      "url": "https://www.tourism.telangana.gov.in/attractions/golconda-fort",
+      "publisher": "Telangana Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ap-forts": {
+      "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/konda-reddy-fort",
+      "publisher": "Incredible India",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-forts": {
+      "url": "https://karnatakatourism.org/en/attractions/chitradurga-fort/",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tn-lakes": {
+      "url": "https://www.ttdcbooking.com/destinations/lakes",
+      "publisher": "Tamil Nadu Tourism Development Corporation",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-lakes": {
+      "url": "https://karnatakatourism.org/wp-content/uploads/2020/05/Bangalore-Map-1.pdf",
+      "publisher": "Karnataka Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-kl-lakes": {
+      "url": "https://www.keralatourism.org/kerala-article/2023/sasthamkotta-lake/1317",
+      "publisher": "Kerala Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tg-lakes": {
+      "url": "https://tourism.telangana.gov.in/attractions/laknavaram-lake",
+      "publisher": "Telangana Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-lakes-ref": {
+      "url": "https://en.wikipedia.org/wiki/List_of_lakes_of_India",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Selected factual names, includes lake-like reservoirs and tanks."
+    },
+    "p42-aai": {
+      "url": "https://kalyanmayee.aai.aero/region-details/south",
+      "publisher": "Airports Authority of India",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-aai-dir": {
+      "url": "https://www.aai.aero/sites/default/files/rtidir/rtisrcpio1.pdf",
+      "publisher": "Airports Authority of India",
+      "kind": "reference",
+      "note": "Southern-region airport directory; city/airport names are factual, no staff details used."
+    },
+    "p42-airports-ref": {
+      "url": "https://en.wikipedia.org/wiki/List_of_airports_in_India",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Named civilian passenger airports, including those with limited service."
+    },
+    "p42-malls-ref": {
+      "url": "https://en.wikipedia.org/wiki/List_of_shopping_malls_in_India",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Names of malls; shared names count as one answer rather than guessing a branch."
+    },
+    "p42-malls-cross": {
+      "url": "https://wiseretail.in/malls",
+      "publisher": "WiseRetail",
+      "kind": "reference",
+      "note": "Regional directory, facts only; operating status may change."
+    },
+    "p42-instruments": {
+      "url": "https://stationeryprinting.tn.gov.in/extraordinary/2025/587_Ex_II_2_2025.pdf",
+      "publisher": "Government of Tamil Nadu",
+      "kind": "reference",
+      "note": "Gazette indigenous musical instruments list; regional eligibility curated separately."
+    },
+    "p42-instruments-ref": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/kanyakumari/art-and-crafts/musical-instruments.html",
+      "publisher": "Incredible India",
+      "kind": "reference",
+      "note": "Cross-check instrument names; source contains at least one apparent erroneous literary-title classification and is not imported wholesale."
+    },
+    "p42-pickle": {
+      "url": "https://consumeraffairs.nic.in/sites/default/files/file-uploads/comparative-test-by-consumers-association-of-india/Pickle-English.pdf",
+      "publisher": "Consumer Association of India / Department of Consumer Affairs",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-pickle-ref": {
+      "url": "https://www.sgr777foods.com/pickles/",
+      "publisher": "777 Foods",
+      "kind": "reference",
+      "note": "Regional pickle factual names/ingredients."
+    },
+    "p42-idli": {
+      "url": "https://bieap.apcfss.in/Uploads/Materials/II_HOTEL_OPERATIONS_compressed.pdf",
+      "publisher": "Board of Intermediate Education Andhra Pradesh",
+      "kind": "reference",
+      "note": "Food production educational material."
+    },
+    "p42-idli-ref": {
+      "url": "https://www.southindianfoods.in/idli-varieties.html",
+      "publisher": "South Indian Foods",
+      "kind": "reference",
+      "note": "Named idli variants; recipes and text not copied."
+    },
+    "p42-idli-cftri": {
+      "url": "https://www.cftri.res.in/sites/default/files/technologies/BP/BP-IRIM.pdf",
+      "publisher": "CSIR-CFTRI",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-crafts": {
+      "url": "https://ipindia.gov.in/geographical-indications-track-application-list-of-registered-geographical-indications-and-authorised-users-part-a-register-list-of-registered-gi-of-india",
+      "publisher": "Geographical Indications Registry, IP India",
+      "kind": "reference",
+      "note": "Regional crafts; names of craft traditions, not a requirement to hold GI status."
+    },
+    "p42-payasam": {
+      "url": "https://www.keralatourism.org/kerala-article/2021/payasam-onam-sadya/1106",
+      "publisher": "Kerala Tourism",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-t20": {
+      "url": "https://cricsheet.org/licensing/",
+      "publisher": "Cricsheet (Stephen Rushe); user-supplied T20 tournament CSV derivative",
+      "kind": "licensed_dataset",
+      "note": "ODC-By 1.0; data dictionary identifies Cricsheet match IDs. Only factual team names and curated player aliases are used; see docs/phase-4.2-dataset-integration.md."
+    },
+    "p42-icc": {
+      "url": "https://www.icc-cricket.com/media-releases/a-brief-history-of-the-icc-men-s-t20-world-cup",
+      "publisher": "International Cricket Council",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ipl": {
+      "url": "https://www.iplt20.com/teams",
+      "publisher": "Indian Premier League",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ipl-history": {
+      "url": "https://en.wikipedia.org/wiki/Indian_Premier_League",
+      "publisher": "Wikipedia",
+      "kind": "reference",
+      "note": "Historical franchise facts, checked against user-provided historical deliveries data; no delivery rows copied."
+    },
+    "p42-biryani": {
+      "url": "https://www.dsource.in/sites/default/files/course/artifact-temporal-and-spatial-mapping-visualization/case-studies/spread-biryani/file/The_Spread_of_Biryani.pdf",
+      "publisher": "Dsource, IDC School of Design IIT Bombay",
+      "kind": "reference",
+      "note": "Biryani geographical fact map; no reproduction of graphic or prose."
+    },
+    "p42-telangana-food": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states/telangana/experiences/food.html",
+      "publisher": "Incredible India",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tn-ulb": {
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/21381/1/1999tn9.pdf",
+      "publisher": "India Code / Tamil Nadu Government",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ap-ulb": {
+      "url": "https://www.pmay-urban.gov.in/list-ulb.pdf",
+      "publisher": "Ministry of Housing and Urban Affairs",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-ulb": {
+      "url": "https://cdn.s3waas.gov.in/s3c0f168ce8900fa56e57789e2a2f2c9d0/uploads/2024/08/2024080694.pdf",
+      "publisher": "Government of Karnataka municipal council register",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-ka-mandya": {
+      "url": "https://mandya.nic.in/en/urban-development/",
+      "publisher": "Mandya District",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tg-ulb": {
+      "url": "https://nalgonda.telangana.gov.in/public-utility-category/municipality/",
+      "publisher": "Nalgonda District",
+      "kind": "reference",
+      "note": ""
+    },
+    "p42-tanglish": {
+      "url": "https://doi.org/10.34740/KAGGLE/DSV/10467951",
+      "publisher": "Younus_Mohamed (2025), Tamil and Tanglish Transliterated Words Dataset",
+      "kind": "licensed_dataset",
+      "note": "CC0 1.0 as declared in included README; word frequency used only to check spelling candidates, never rarity."
+    },
+    "p42-rest-anjappar": {
+      "url": "https://anjappargrand.com/contact/",
+      "publisher": "Grand Anjappar",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-rest-sree-annapoorna": {
+      "url": "https://www.sreeannapoorna.com/pages/restaurants",
+      "publisher": "Sree Annapoorna",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-rest-dasaprakash": {
+      "url": "https://www.dasaprakash.in/",
+      "publisher": "Dasaprakash",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-rest-aasife-biriyani": {
+      "url": "https://aasifebiriyani.com/",
+      "publisher": "Aasife Biriyani",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-rest-donne-biriyani-mane": {
+      "url": "https://www.swiggy.com/city/bangalore/donne-biriyani-mane",
+      "publisher": "Swiggy outlet listing",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-kgf-credit": {
+      "url": "https://www.excelmovies.com/films/k-g-f/",
+      "publisher": "Excel Entertainment",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-drishyam-credit": {
+      "url": "https://b4uentertainment.com/b4u-plus-uae/drishyam-1",
+      "publisher": "B4U Entertainment",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-soorarai-credit": {
+      "url": "https://www.youtube.com/watch?v=nMjcTNVIhNw",
+      "publisher": "Prime Video India official trailer description (credits only)",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-bandar": {
+      "url": "https://krishna.ap.gov.in/culinary-delight/bandar-laddu/",
+      "publisher": "Krishna District, Government of Andhra Pradesh",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p42-obbattu": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/bengaluru/food-and-cuisine.html",
+      "publisher": "Incredible India",
+      "kind": "official_reference",
+      "note": "Factual names only, independently checked against a candidate from the uploaded data."
     }
   },
   "questions": [
@@ -871,8 +2041,8 @@
       "category": "geography",
       "scope": "India",
       "expected_answers": 28,
-      "as_of": "2026-12-24",
-      "version": 1,
+      "as_of": "2026-12-25",
+      "version": 3,
       "accepted_scope": "The 28 states; union territories do not count.",
       "source_ids": [
         "india-states"
@@ -1032,15 +2202,16 @@
       "prompt": "Name a traditional South Indian breakfast dish.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 20,
+      "expected_answers": 21,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 3,
       "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
       "source_ids": [
         "south-breakfast-study",
         "ncert-food",
         "karnataka-neer-dosa",
-        "karnataka-akki-rotti"
+        "karnataka-akki-rotti",
+        "p42-tanglish"
       ],
       "suffixes": []
     },
@@ -1129,9 +2300,9 @@
       "prompt": "Name a restaurant chain known for South Indian food.",
       "category": "lifestyle",
       "scope": "India",
-      "expected_answers": 35,
+      "expected_answers": 40,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Chains with multiple outlets serving South Indian cuisine; recognised brands and abbreviations count. The directory is not exhaustive; report missing chains.",
       "source_ids": [
         "saravanaa-restaurant",
@@ -1139,12 +2310,1643 @@
         "mtr-restaurant",
         "thalappakatti-restaurant",
         "kuppanna-restaurant",
-        "south-indian-restaurant-index"
+        "south-indian-restaurant-index",
+        "p42-rest-anjappar",
+        "p42-rest-sree-annapoorna",
+        "p42-rest-dasaprakash",
+        "p42-rest-aasife-biriyani",
+        "p42-rest-donne-biriyani-mane"
       ],
       "suffixes": [
         "restaurant",
         "restaurants"
       ]
+    },
+    {
+      "id": "casual-fruits",
+      "prompt": "Name a fruit.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 83,
+      "as_of": "2026-12-25",
+      "version": 7,
+      "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
+      "source_ids": [
+        "casual-fruit-guide",
+        "casual-indian-fruit",
+        "casual-fruit-list",
+        "regional-food-names-ignou",
+        "regional-amla-spi",
+        "exp-fruit-canistel",
+        "exp-fruit-mamey",
+        "exp-uf-tropical",
+        "p42-tanglish"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-vegetables",
+      "prompt": "Name a vegetable.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 78,
+      "as_of": "2026-12-25",
+      "version": 6,
+      "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
+      "source_ids": [
+        "casual-vegetable-list",
+        "regional-food-names-ignou",
+        "regional-moringa-enam",
+        "exp-veg-cornell",
+        "exp-veg-umn",
+        "exp-umn-chard",
+        "exp-umn-collards",
+        "exp-umn-endive",
+        "p42-tanglish"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-kitchen",
+      "prompt": "Name a kitchen utensil or appliance.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 85,
+      "as_of": "2026-12-24",
+      "version": 3,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-utensils",
+        "casual-kitchen-tools",
+        "exp-kitchen-purdue",
+        "exp-kitchen-scert"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-clothing",
+      "prompt": "Name a piece of clothing.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 91,
+      "as_of": "2026-12-25",
+      "version": 5,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-clothes",
+        "exp-clothing-ielts"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-footwear-types",
+      "prompt": "Name a type of footwear.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 61,
+      "as_of": "2026-12-24",
+      "version": 3,
+      "accepted_scope": "Footwear worn on the feet, including shoes, sandals, slippers, traditional footwear and socks.",
+      "source_ids": [
+        "casual-footwear",
+        "exp-footwear",
+        "exp-footwear-vocab"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-instruments",
+      "prompt": "Name a musical instrument.",
+      "category": "music",
+      "scope": "General",
+      "expected_answers": 91,
+      "as_of": "2026-12-24",
+      "version": 3,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-instrument-list",
+        "exp-indian-instruments",
+        "exp-orchestra"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "casual-film-genres",
+      "prompt": "Name a movie genre.",
+      "category": "cinema",
+      "scope": "General",
+      "expected_answers": 57,
+      "as_of": "2026-12-24",
+      "version": 3,
+      "accepted_scope": "Well-established film genres or subgenres count, not individual film titles.",
+      "source_ids": [
+        "casual-film-genre",
+        "exp-film-genres"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "casual-film-crew",
+      "prompt": "Name a job involved in making a movie.",
+      "category": "cinema",
+      "scope": "General",
+      "expected_answers": 72,
+      "as_of": "2026-12-24",
+      "version": 3,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-crew",
+        "exp-film-crew",
+        "exp-screenwest-crew"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "casual-indian-sweets",
+      "prompt": "Name an Indian sweet or dessert.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 86,
+      "as_of": "2026-12-24",
+      "version": 6,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-sweets-fssai",
+        "casual-sweets-list",
+        "regional-food-names-ignou",
+        "regional-kerala-desserts",
+        "exp-kerala-munchies",
+        "exp-tilkut",
+        "exp-odisha-sweets",
+        "exp-khaja",
+        "p42-bandar"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "casual-indian-snacks",
+      "prompt": "Name a snack eaten in India.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 101,
+      "as_of": "2026-12-25",
+      "version": 6,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-snacks-list",
+        "casual-south-snacks",
+        "regional-salem-district",
+        "regional-salem-tnm",
+        "regional-karnataka-baje",
+        "regional-karnataka-cuisine",
+        "regional-kerala-snacks",
+        "regional-kerala-desserts",
+        "regional-telangana-food",
+        "regional-telangana-ncert",
+        "regional-telangana-legacy",
+        "regional-dharwad-girmit",
+        "exp-kerala-munchies",
+        "exp-street-food",
+        "exp-lukhmi"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "casual-drinks",
+      "prompt": "Name a non-alcoholic drink.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 90,
+      "as_of": "2026-12-25",
+      "version": 5,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-drink-list",
+        "exp-coffee-guide",
+        "exp-tnau-drinks"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-spices-herbs",
+      "prompt": "Name a spice or herb used in cooking.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 69,
+      "as_of": "2026-12-24",
+      "version": 4,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-spice-board",
+        "casual-spices",
+        "regional-food-names-ignou",
+        "regional-curry-iisc",
+        "exp-spices-board"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-sports",
+      "prompt": "Name a sport.",
+      "category": "sports",
+      "scope": "General",
+      "expected_answers": 101,
+      "as_of": "2026-12-24",
+      "version": 3,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-sports-list",
+        "casual-asian-sports",
+        "exp-ioc-sports"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-vehicles",
+      "prompt": "Name a type of vehicle used on roads.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 70,
+      "as_of": "2026-12-24",
+      "version": 4,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-vehicle-list",
+        "iuf-road-unicycling",
+        "exp-car-types",
+        "exp-cycle-types",
+        "exp-road-vehicles"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-stationery-items",
+      "prompt": "Name a stationery item.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 81,
+      "as_of": "2026-12-24",
+      "version": 3,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-stationery",
+        "exp-stationery-ignou",
+        "exp-stationery-office"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-asia",
+      "prompt": "Name a country in Asia.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 50,
+      "as_of": "2026-12-24",
+      "version": 3,
+      "accepted_scope": "Countries and commonly identified geographic country-level entities in Asia, including transcontinental Russia and Turkey.",
+      "source_ids": [
+        "casual-geography-un"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "casual-europe",
+      "prompt": "Name a country in Europe.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 52,
+      "as_of": "2026-12-24",
+      "version": 2,
+      "accepted_scope": "European sovereign states, commonly identified European country-level territories and constituent countries of the UK; conventional transcontinental cases count.",
+      "source_ids": [
+        "casual-geography-un"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "casual-indian-festivals",
+      "prompt": "Name a festival celebrated in India.",
+      "category": "culture",
+      "scope": "General",
+      "expected_answers": 77,
+      "as_of": "2026-12-24",
+      "version": 4,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-festivals",
+        "casual-festival-culture",
+        "regional-telangana-ncert",
+        "exp-india-festivals",
+        "exp-kumbh",
+        "exp-panguni",
+        "exp-hemis",
+        "exp-mim-kut",
+        "exp-manipur-festivals",
+        "exp-sangai"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "casual-flowers",
+      "prompt": "Name a flower.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 86,
+      "as_of": "2026-12-24",
+      "version": 3,
+      "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
+      "source_ids": [
+        "casual-flowers",
+        "exp-rhs",
+        "exp-rhs-lisianthus",
+        "exp-rhs-heliconia",
+        "exp-rhs-ageratum"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "casual-pets",
+      "prompt": "Name an animal people keep as a pet.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 67,
+      "as_of": "2026-12-24",
+      "version": 3,
+      "accepted_scope": "Animals kept as pets anywhere in the world; this is trivia, not advice on legality or suitability of owning animals.",
+      "source_ids": [
+        "casual-pet-list",
+        "exp-aquatic-pets",
+        "exp-pet-choices"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-breads",
+      "prompt": "Name a type of bread.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 36,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named breads and flatbreads count; dishes simply containing bread do not.",
+      "source_ids": [
+        "phase4-p4-breads"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-rice-dishes",
+      "prompt": "Name a dish made with rice as a main ingredient.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-rice-dishes"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-nuts-seeds",
+      "prompt": "Name an edible nut or seed.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 30,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Culinary nuts and edible seeds count, including peanuts; unprocessed toxic seeds do not.",
+      "source_ids": [
+        "phase4-p4-nuts-seeds"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-dairy",
+      "prompt": "Name a dairy product.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 35,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Products made from animal milk count; plant-based alternatives do not.",
+      "source_ids": [
+        "phase4-p4-dairy"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-ice-cream",
+      "prompt": "Name an ice cream flavour.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 38,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-ice-cream"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-egg-dishes",
+      "prompt": "Name a dish made mainly with eggs.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 36,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-egg-dishes"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-pulses",
+      "prompt": "Name a pulse or legume used in cooking.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 32,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named edible beans, peas and lentils count; common names of split pulses count.",
+      "source_ids": [
+        "phase4-p4-pulses"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-sauces",
+      "prompt": "Name a sauce or chutney.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-sauces"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-furniture",
+      "prompt": "Name a piece of furniture.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 36,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-furniture"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-jewellery",
+      "prompt": "Name an item of jewellery.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 31,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-jewellery"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-hand-tools",
+      "prompt": "Name a hand tool used to repair or build things.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Manually operated tools count; powered machines and consumable materials do not.",
+      "source_ids": [
+        "phase4-p4-hand-tools"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-cleaning",
+      "prompt": "Name a tool or appliance used for cleaning.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 36,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Reusable tools and appliances count; cleaning chemicals and soaps do not.",
+      "source_ids": [
+        "phase4-p4-cleaning"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-grooming",
+      "prompt": "Name a tool or product used for personal grooming.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-grooming"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-bags",
+      "prompt": "Name a type of bag used to carry things.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 35,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-bags"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-headwear",
+      "prompt": "Name something designed to be worn on the head.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-headwear"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-birds",
+      "prompt": "Name a bird.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 52,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-birds"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-marine-animals",
+      "prompt": "Name an animal that lives in the sea.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 48,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-marine-animals"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-insects",
+      "prompt": "Name an insect.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 40,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Insects count; spiders, centipedes, worms and scorpions do not.",
+      "source_ids": [
+        "phase4-p4-insects"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-reptiles",
+      "prompt": "Name a reptile.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 38,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common reptile types and named species count; amphibians do not.",
+      "source_ids": [
+        "phase4-p4-reptiles"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-wild-mammals",
+      "prompt": "Name a wild mammal.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 49,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Wild species and common groups count; birds, reptiles and domesticated animals do not.",
+      "source_ids": [
+        "phase4-p4-wild-mammals"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-fish",
+      "prompt": "Name a fish.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 61,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common fish names and named species count, including freshwater and marine fish; shellfish and marine mammals do not.",
+      "source_ids": [
+        "phase4-p4-freshwater-fish",
+        "phase4-p4-fish"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-trees",
+      "prompt": "Name a type of tree.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 41,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-trees"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-gemstones",
+      "prompt": "Name a gemstone used in jewellery.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 39,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-gemstones"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-dog-breeds",
+      "prompt": "Name a breed of dog.",
+      "category": "nature",
+      "scope": "General",
+      "expected_answers": 43,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named dog breeds and established regional landraces count.",
+      "source_ids": [
+        "phase4-p4-dog-breeds"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday"
+    },
+    {
+      "id": "p4-africa",
+      "prompt": "Name a country in Africa.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 54,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "UN member states in Africa; common names and official alternatives count.",
+      "source_ids": [
+        "phase4-p4-africa"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "p4-north-america",
+      "prompt": "Name a country in North America.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 23,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Sovereign countries of North America, including Central America and the Caribbean; territories do not count.",
+      "source_ids": [
+        "phase4-p4-north-america"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "p4-state-capitals",
+      "prompt": "Name the capital of an Indian state.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 27,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Principal capitals of India's 28 states, excluding union territory-only capitals. Shared capitals count once; common former city names count.",
+      "source_ids": [
+        "phase4-p4-state-capitals"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "p4-indian-rivers",
+      "prompt": "Name a river that flows through India.",
+      "category": "geography",
+      "scope": "General",
+      "expected_answers": 58,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named rivers and tributaries that flow through India count; lakes and canals do not.",
+      "source_ids": [
+        "phase4-p4-indian-rivers"
+      ],
+      "suffixes": [],
+      "round_pool": "geography"
+    },
+    {
+      "id": "p4-south-districts",
+      "prompt": "Name a district in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 144,
+      "as_of": "2026-12-24",
+      "version": 1,
+      "accepted_scope": "District names in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh and Telangana, using the existing district snapshots. A shared district name counts once; districts added after the snapshots require review.",
+      "source_ids": [
+        "ap-directory-crosscheck",
+        "ap-markapuram",
+        "ap-nic",
+        "ap-polavaram",
+        "ap-portal",
+        "ap-reorganization",
+        "ka-directory-crosscheck",
+        "ka-nic",
+        "ka-portal",
+        "kl-nic",
+        "kl-tourism",
+        "tg-government",
+        "tn-government",
+        "tn-lokbhavan"
+      ],
+      "suffixes": [
+        "district"
+      ],
+      "round_pool": "geography"
+    },
+    {
+      "id": "p4-board-games",
+      "prompt": "Name a game played on a board.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 39,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-board-games"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "p4-card-games",
+      "prompt": "Name a card game.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 37,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-card-games"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "p4-music-genres",
+      "prompt": "Name a genre or style of music.",
+      "category": "music",
+      "scope": "General",
+      "expected_answers": 48,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Genres and established musical styles count; artists, instruments and song titles do not.",
+      "source_ids": [
+        "phase4-p4-music-genres"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "p4-game-genres",
+      "prompt": "Name a genre of video game.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 44,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Genres and established gameplay subgenres count, not specific titles.",
+      "source_ids": [
+        "phase4-p4-game-genres"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "p4-tv-genres",
+      "prompt": "Name a type of television programme.",
+      "category": "cinema",
+      "scope": "General",
+      "expected_answers": 41,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-tv-genres"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment"
+    },
+    {
+      "id": "p4-dosa-types",
+      "prompt": "Name a variety of dosa.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 35,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "An established dosa type, batter or filling variation counts; accompanying side dishes do not.",
+      "source_ids": [
+        "phase4-p4-dosa-types"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "p4-breakfast-india",
+      "prompt": "Name a breakfast dish commonly eaten in India.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 46,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-breakfast-india"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "p4-indian-garments",
+      "prompt": "Name a traditional Indian garment.",
+      "category": "culture",
+      "scope": "General",
+      "expected_answers": 39,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
+      "source_ids": [
+        "phase4-p4-indian-garments"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "p4-indian-languages",
+      "prompt": "Name a language spoken as a mother tongue in India.",
+      "category": "culture",
+      "scope": "General",
+      "expected_answers": 49,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Indian languages and established mother tongues recorded in the census count, including non-scheduled languages.",
+      "source_ids": [
+        "phase4-p4-indian-languages"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "p4-indian-dances",
+      "prompt": "Name an Indian classical or folk dance.",
+      "category": "culture",
+      "scope": "General",
+      "expected_answers": 44,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named Indian classical and folk dance traditions count.",
+      "source_ids": [
+        "phase4-p4-indian-dances"
+      ],
+      "suffixes": [],
+      "round_pool": "regional"
+    },
+    {
+      "id": "p41-south-cities",
+      "prompt": "Name a city or town in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 157,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Cities and towns in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana and Puducherry.",
+      "source_ids": [
+        "p41-cities",
+        "p41-tourism",
+        "p42-tn-ulb",
+        "p42-ka-ulb",
+        "p42-ka-mandya",
+        "p42-ap-ulb",
+        "p42-tg-ulb",
+        "p42-tanglish"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-rivers",
+      "prompt": "Name a river that flows through South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 54,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Rivers and named tributaries flowing through the five southern states or Puducherry.",
+      "source_ids": [
+        "phase4-p4-indian-rivers"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-coast",
+      "prompt": "Name a beach or coastal town in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 58,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named beaches and towns on the coastline of southern India; not inland cities.",
+      "source_ids": [
+        "p41-tourism"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-temples",
+      "prompt": "Name a Hindu temple in South India.",
+      "category": "religion",
+      "scope": "South India",
+      "expected_answers": 66,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named temple or unambiguous common name; multiple temples sharing a deity need a location.",
+      "source_ids": [
+        "p41-temples",
+        "p41-tourism",
+        "tn-tourism-hills"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-festivals",
+      "prompt": "Name a festival celebrated in South India.",
+      "category": "culture",
+      "scope": "South India",
+      "expected_answers": 56,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Festivals celebrated in southern India, including regional and shared festivals.",
+      "source_ids": [
+        "p41-culture"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-dances",
+      "prompt": "Name a dance form from South India.",
+      "category": "culture",
+      "scope": "South India",
+      "expected_answers": 35,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Classical and regional folk or ritual dance forms of southern India.",
+      "source_ids": [
+        "p41-culture",
+        "phase4-p4-indian-dances"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-games",
+      "prompt": "Name a traditional game played in South India.",
+      "category": "sports",
+      "scope": "South India",
+      "expected_answers": 28,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Traditional playground, board and sporting games played in the region.",
+      "source_ids": [
+        "p41-culture"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-sarees",
+      "prompt": "Name a traditional saree variety from South India.",
+      "category": "culture",
+      "scope": "South India",
+      "expected_answers": 25,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named regional weaves or distinct saree styles; not generic colours.",
+      "source_ids": [
+        "p41-textiles"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-actors",
+      "prompt": "Name a male actor from South Indian cinema.",
+      "category": "cinema",
+      "scope": "South India",
+      "expected_answers": 235,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Male actors with credited roles in Tamil, Telugu, Malayalam or Kannada film industries; stage names accepted.",
+      "source_ids": [
+        "p41-actors",
+        "p42-kgf-credit",
+        "p42-soorarai-credit"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-actresses",
+      "prompt": "Name a female actor from South Indian cinema.",
+      "category": "cinema",
+      "scope": "South India",
+      "expected_answers": 185,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Female actors with credited roles in Tamil, Telugu, Malayalam or Kannada film industries.",
+      "source_ids": [
+        "p41-actresses",
+        "p42-kgf-credit",
+        "p42-drishyam-credit"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-singers",
+      "prompt": "Name a singer who has sung in South Indian films.",
+      "category": "music",
+      "scope": "South India",
+      "expected_answers": 147,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Playback singers with a credited song in Tamil, Telugu, Malayalam or Kannada cinema.",
+      "source_ids": [
+        "p41-singers"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-composers",
+      "prompt": "Name a music composer who has worked in South Indian films.",
+      "category": "music",
+      "scope": "South India",
+      "expected_answers": 115,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Music directors and original score composers credited in South Indian cinema.",
+      "source_ids": [
+        "p41-composers"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-directors",
+      "prompt": "Name a director who has made South Indian films.",
+      "category": "cinema",
+      "scope": "South India",
+      "expected_answers": 229,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Directors of Tamil, Telugu, Kannada or Malayalam feature films.",
+      "source_ids": [
+        "p41-directors"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-sweets",
+      "prompt": "Name a traditional South Indian sweet.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 55,
+      "as_of": "2026-12-25",
+      "version": 3,
+      "accepted_scope": "Named sweets traditional to at least one southern state; shared preparations count.",
+      "source_ids": [
+        "p41-food",
+        "phase4-p4-breakfast-india",
+        "p42-bandar",
+        "p42-obbattu",
+        "p42-telangana-food"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-snacks",
+      "prompt": "Name a traditional South Indian snack.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 61,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Named snacks commonly eaten in southern India; regional names count.",
+      "source_ids": [
+        "p41-food",
+        "p42-tanglish"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-rice",
+      "prompt": "Name a South Indian rice dish.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 41,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named rice-based preparations traditionally served in South India, including biryani varieties and rice meals.",
+      "source_ids": [
+        "p41-food",
+        "phase4-p4-rice-dishes"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-chutneys",
+      "prompt": "Name a variety of chutney eaten in South India.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 35,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named traditional chutney, thogayal or pachadi varieties; ordinary non-chutney sauces do not count.",
+      "source_ids": [
+        "p41-food",
+        "phase4-p4-sauces"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-south-curries",
+      "prompt": "Name a South Indian curry or gravy.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 62,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Traditional named gravy, curry, sambar, kuzhambu, stew or similar cooked dish.",
+      "source_ids": [
+        "p41-food",
+        "p42-tanglish"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p41-india-cities",
+      "prompt": "Name a city or town in India.",
+      "category": "geography",
+      "scope": "India",
+      "expected_answers": 556,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Indian cities and towns, including Union Territories.",
+      "source_ids": [
+        "p41-cities",
+        "p42-tn-ulb",
+        "p42-ka-ulb",
+        "p42-ka-mandya",
+        "p42-ap-ulb",
+        "p42-tg-ulb",
+        "p42-tanglish"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p41-india-cricketers",
+      "prompt": "Name a cricketer who has represented India internationally.",
+      "category": "sports",
+      "scope": "India",
+      "expected_answers": 191,
+      "as_of": "2026-12-25",
+      "version": 2,
+      "accepted_scope": "Indian men and women with senior international appearances, across formats and eras.",
+      "source_ids": [
+        "p41-cricket",
+        "p42-t20"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p41-india-deities",
+      "prompt": "Name a Hindu deity.",
+      "category": "religion",
+      "scope": "India",
+      "expected_answers": 93,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Names of deities and distinct worshipped avatars or manifestations; alternate names for the same form count once. The tiers estimate name recall only, never religious significance.",
+      "source_ids": [
+        "p41-deities"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p41-india-breads",
+      "prompt": "Name an Indian flatbread or bun.",
+      "category": "food",
+      "scope": "India",
+      "expected_answers": 50,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Traditional Indian breads, rotis, parathas, puris and buns.",
+      "source_ids": [
+        "p41-bread"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p41-india-monuments",
+      "prompt": "Name a historic monument in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 122,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named monuments, forts, historic palaces, tombs, temples, archaeological sites and historic structures.",
+      "source_ids": [
+        "p41-monuments"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p41-india-parks",
+      "prompt": "Name a national park in India.",
+      "category": "nature",
+      "scope": "India",
+      "expected_answers": 98,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Formally designated national parks in India, not wildlife sanctuaries or zoos unless also a national park.",
+      "source_ids": [
+        "p41-parks"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p42-south-waterfalls",
+      "prompt": "Name a waterfall in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 62,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named waterfalls in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana or Puducherry. Alternate spellings of the same site count once; named falls within a complex may count separately.",
+      "source_ids": [
+        "p42-tn-falls",
+        "p42-kl-falls",
+        "p42-ka-falls",
+        "p42-ap-falls",
+        "p42-tg-falls",
+        "p42-ka-falls-list"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-forts",
+      "prompt": "Name a fort in South India.",
+      "category": "culture",
+      "scope": "South India",
+      "expected_answers": 27,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named historical forts in the five southern states or Puducherry; a palace without a fort does not count.",
+      "source_ids": [
+        "p42-tn-forts",
+        "p42-kl-forts",
+        "p42-tg-forts",
+        "p42-ap-forts",
+        "p42-ka-forts",
+        "p41-monuments"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-lakes",
+      "prompt": "Name a lake in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 39,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named lakes, tanks and reservoirs commonly referred to as lakes, in the five southern states or Puducherry.",
+      "source_ids": [
+        "p42-tn-lakes",
+        "p42-ka-lakes",
+        "p42-kl-lakes",
+        "p42-tg-lakes",
+        "p42-lakes-ref"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-airports",
+      "prompt": "Name an airport in South India.",
+      "category": "geography",
+      "scope": "South India",
+      "expected_answers": 27,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Civilian passenger airports in the five southern states or Puducherry. The city name, airport name or IATA code is accepted if unique.",
+      "source_ids": [
+        "p42-aai",
+        "p42-aai-dir",
+        "p42-airports-ref"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-malls",
+      "prompt": "Name a shopping mall in South India.",
+      "category": "lifestyle",
+      "scope": "South India",
+      "expected_answers": 42,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named shopping malls in the five southern states or Puducherry; shared mall names across branches count once. Individual stores are not malls.",
+      "source_ids": [
+        "p42-malls-ref",
+        "p42-malls-cross"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-instruments",
+      "prompt": "Name a traditional musical instrument used in South India.",
+      "category": "music",
+      "scope": "South India",
+      "expected_answers": 36,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Traditional and long-established instruments of southern classical, folk or devotional music. Generic flute, violin and harmonium are accepted where used in those traditions.",
+      "source_ids": [
+        "p42-instruments",
+        "p42-instruments-ref",
+        "ncert-carnatic"
+      ],
+      "suffixes": [],
+      "round_pool": "entertainment",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-pickles",
+      "prompt": "Name a type of pickle eaten in South India.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 26,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Recognizable varieties of oorugai, oorugaya, achar or uppinakaayi; distinct regional recipes and named main-ingredient variants count. Generic pickle alone does not.",
+      "source_ids": [
+        "p42-pickle",
+        "p42-pickle-ref"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-idli",
+      "prompt": "Name a variety of idli.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 24,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Recognizable idli styles, batter variations and prepared toppings; plain steamed idli counts.",
+      "source_ids": [
+        "p42-idli",
+        "p42-idli-ref",
+        "p42-idli-cftri"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-crafts",
+      "prompt": "Name a traditional craft from South India.",
+      "category": "culture",
+      "scope": "South India",
+      "expected_answers": 41,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named South Indian craft, textile, traditional craft product or painting style. Examples of a broader craft tradition count only when regionally identifiable.",
+      "source_ids": [
+        "p42-crafts"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-south-payasam",
+      "prompt": "Name a type of payasam.",
+      "category": "food",
+      "scope": "South India",
+      "expected_answers": 20,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named payasam, payasa or pradhaman varieties. Generic payasam alone is not a variety.",
+      "source_ids": [
+        "p42-payasam",
+        "p42-idli"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "south"
+    },
+    {
+      "id": "p42-t20-teams",
+      "prompt": "Name a team that has played in the men’s T20 World Cup.",
+      "category": "sports",
+      "scope": "India",
+      "expected_answers": 25,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "National or representative teams with an appearance from 2007 through 2026 (including West Indies and Hong Kong).",
+      "source_ids": [
+        "p42-t20",
+        "p42-icc"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p42-ipl-teams",
+      "prompt": "Name an IPL franchise, past or present.",
+      "category": "sports",
+      "scope": "India",
+      "expected_answers": 15,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Men’s IPL franchises that have played at least one season through 2026. Historical names of a renamed franchise count as aliases.",
+      "source_ids": [
+        "p42-ipl",
+        "p42-ipl-history"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p42-biryani",
+      "prompt": "Name a regional style of biryani from India.",
+      "category": "food",
+      "scope": "India",
+      "expected_answers": 23,
+      "as_of": "2026-12-25",
+      "version": 1,
+      "accepted_scope": "Named geographical and regional biryani styles, rather than only a meat or vegetable ingredient.",
+      "source_ids": [
+        "p42-biryani",
+        "p42-telangana-food"
+      ],
+      "suffixes": [],
+      "round_pool": "regional",
+      "rotation_focus": "india"
     }
   ]
 }

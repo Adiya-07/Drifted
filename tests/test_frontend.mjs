@@ -1,4 +1,5 @@
 import {test} from "node:test";
+import {EMBLEMS,paintEmblem} from "../frontend/emblems.mjs";
 import assert from "node:assert/strict";
 import {summary,metres,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS,promptProgress,driftWordPose} from "../frontend/result.mjs";
 
@@ -74,4 +75,42 @@ test("word sinks monotonically while swaying, settling without a tilt",()=>{
   let previous=a.y,xmin=0,xmax=0;
   for(let i=1;i<=100;i++){const p=driftWordPose(i/100);assert.ok(p.y>=previous);previous=p.y;xmin=Math.min(xmin,p.x);xmax=Math.max(xmax,p.x);assert.ok(Math.abs(p.tilt)<=5)}
   assert.ok(xmin<-5&&xmax>5);assert.ok(Math.abs(b.x)<.001&&Math.abs(b.tilt)<.001);
+});
+
+test("new provisional trench is playable without claiming measured rarity; old receipts still render",()=>{
+  const est={...accepted("unranked",null),game_points:100,points_basis:"estimate",estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"}};
+  const view=receiptView(est);assert.equal(view.name,"Trench");assert.equal(view.color,"var(--t5)");assert.equal(view.frequency,"Estimated rarity");assert.equal(view.ranked,false);
+  assert.throws(()=>receiptView({...est,estimated_rarity:{...est.estimated_rarity,policy_id:"unknown"}}),TypeError);
+});
+
+test("five original emblems have distinct silhouettes linked to validated tiers",()=>{
+  const tierList=Object.entries(TIERS);
+  assert.deepEqual(tierList.map(([key,t])=>receiptView(accepted(key,t.points*10)).emblem),["pearl","frond","lantern","bloom","crown"]);
+  assert.equal(new Set(Object.values(EMBLEMS).map(e=>e.name)).size,5);
+  const signatures=[];
+  for(const [,t] of tierList){
+    const calls=[],gradient={addColorStop(){}};
+    const ctx=new Proxy({},{get(obj,k){if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;return obj[k]??((...args)=>calls.push([k,...args]))}});
+    const canvas={getContext:()=>ctx};
+    assert.equal(paintEmblem(canvas,t.emblem,t.rgb),true);
+    assert.equal(canvas.width,360);assert.equal(canvas.height,360);
+    assert.ok(calls.length>10);
+    signatures.push(JSON.stringify(calls));
+  }
+  assert.equal(new Set(signatures).size,5);
+  assert.equal(paintEmblem(null,"pearl",[1,2,3]),false);
+  assert.equal(receiptView({...accepted("unranked",null),points_basis:"starter",game_points:10}).emblem,null);
+});
+
+test("calibrating rarity uses its reward color and depth without asserting measured rarity",()=>{
+  const r={...accepted("rare",500),points_basis:"blended",game_points:100,
+    game_rarity:{policy_id:"game-calibration-v1",tier_id:"kodi",points:1000,editorial_tier:"kodi",measured_weight:0.1}};
+  const v=receiptView(r);
+  assert.equal(v.name,"Trench");assert.equal(v.color,"var(--t5)");assert.equal(v.ranked,false);
+  assert.match(v.frequency,/Calibrating rarity/);
+  const card=makeCard({question_count:1,ranked_questions:1,total_points:500,accepted:1,results:[r],game_score:100,starter_answers:0,estimated_answers:0,blended_answers:1});
+  assert.equal(summary(card).depth,1000);assert.match(shareText(card),/calibrating rarity answers/);
+  assert.equal(promptProgress(1,[r])[0].color,"var(--t5)");
+  assert.throws(()=>receiptView({...r,game_points:50}),TypeError);
+  assert.throws(()=>summary({...card,blended_answers:0}),TypeError);
 });

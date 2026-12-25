@@ -2,9 +2,9 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 3.5 — Balanced South Indian trivia
+## Current milestone: Phase 4.2 — Dataset integration and regional discovery
 
-The catalog contains 35 date-versioned questions, 1,652 canonical answers and 1,319 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 131 date-versioned questions, 8,036 canonical answers and 4,620 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -28,6 +28,10 @@ These new questions use the lead feature director credit, or original music comp
 The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
 
 ## Everyday question bank
+
+Phase 4.2 expands the standard casual pool from 88 to 101 prompts (131 total), adding ten South India-focused questions and three India-wide questions. Four South India questions, one India-wide question and two broad prompts form a typical seven-prompt dive; every fourth day one broad slot becomes international. The new answer banks cover regional waterfalls, forts, lakes, airports, malls, instruments, pickles, idli, crafts, payasam, IPL and T20 teams, and biryani styles. The supplied Kaggle archives were audited; eligible factual names and spelling candidates were filtered and independently checked where necessary. Existing cinema, restaurant, food and city questions have additional entries. The reference simulation retains the seven-day cooldown. The source-backed starter banks are not exhaustive; native-script variants and estimated rarity require regional player review. See [Phase 4.2 dataset notes](docs/phase-4.2-dataset-integration.md), [Phase 4.1 notes](docs/phase-4.1-regional-calibration.md) and [Phase 4.0 report](docs/phase-4.0-content-rotation.md).
+
+Twenty accessible prompts added in Phase 3.6 cover familiar topics such as fruit, vegetables, clothing, vehicles, drinks, sports, snacks, festivals, countries and movie genres. They add 1,264 canonical answers and 548 aliases. These are curated starter lists with provisional rarity estimates, not exhaustive inventories. Previously published questions and specialist prompts remain available for historical rounds and curated schedules. Phase 3.7 originally kept hill stations and traditional South Indian breakfast out of ordinary rotation; Phase 4.1 re-enables them in moderation alongside broader regional prompts.
 
 The new snapshots cover 908 films released in 2024 across Tamil, Telugu, Malayalam and Kannada, Indian states, major peninsular rivers, South Indian hill stations, National Film Award playback singers, Carnatic instruments, breakfast dishes, Kerala sadya, classical dance, harvest festivals, Dashavatara traditions, Tamil Nadu temples, Chennai malls and South Indian restaurant chains. Original language and year boundaries are explicit. Open-ended categories are **initial, source-backed snapshots**, not exhaustive inventories: valid missing names and aliases can be submitted to the review queue. The year-based movie lists are not a claim of complete film-release coverage. All new titles start with provisional editorial recognition tiers; no observed popularity is fabricated. Generic franchise abbreviations and known alternate names are curated separately. New content does not change previously published daily snapshots.
 
@@ -54,16 +58,20 @@ so 75 points means 750 m and a perfect seven-prompt round is 7,000 m.
 
 Measured tiers use real frozen answer-frequency data. Before 100 accepted
 observations, the game uses explicitly labelled recognition estimates from
-`engine/rarity_estimates.json` (AI-assisted subjective game balancing, not
-surveyed popularity). All 1,652 current canonical answers have a provisional
-Obvious, Familiar, Uncommon or Rare tier; Trench is reserved for measured rarity.
-Uncovered/new-version answers earn 10 starter points. Newly published daily
-challenges freeze the estimate receipts alongside their question/count snapshots.
-Older published challenges keep their original score rules. The archived
-frequency-only `total_points` stays unchanged; `game_score` and per-answer
-`game_points` track gameplay rewards separately, with `points_basis` identifying
-measured, estimated or starter rewards. Practice reads current measured counts
-or estimates without changing daily scores, votes or streaks. The submitted
+`engine/rarity_estimates.json` (editorial game balancing, not surveyed popularity).
+All 8,036 current canonical answers have provisional estimates; all 101 ordinary
+prompts support all five reward tiers. From 100 through 699 observations new
+daily challenges and practice blend editorial and measured **game scores** using
+`game-calibration-v1`, moving linearly toward the measured value and rounding
+to the nearest of the five reward tiers (ties favor the higher tier). At 700
+observations, only the measured reward is used. Actual Wilson statistics remain
+unchanged and separately accessible in the resolved receipt; no counts are synthesized.
+Uncovered/new-version answers without an estimate earn 10 starter points when
+unmeasured. Daily slots freeze the policy and estimate alongside counts; older
+published challenges keep their original rewards. `total_points` remains the
+frequency-only score, `game_score` and `game_points` are gameplay rewards, and
+`points_basis` distinguishes measured, blended, estimated and starter rewards.
+Practice checks do not affect daily scores, observations or streaks. The submitted
 answer visibly sways and sinks in its tier color before the reward appears.
 
 To try the new daily format today if your existing daily was already published,
@@ -83,8 +91,46 @@ opening the root HTML directly: a static-only host cannot validate or score the
 daily game. The previous illustrative chart and retired tea artwork are
 available in Git history, not used by the live game.
 
+### Ocean exploration (Phase 3.9)
+
+The actual earned depth now drives five recognisable, continuously blended
+environments: sunlit kelp and coral, twilight jelly blooms, midnight
+lanternfish and solitary deep-sea life, abyssal hydrothermal vent fields and
+glass sponges, and a constricting hadal canyon with pale organisms and
+mineral ridges. Named depth boundaries are visible in the desktop scene.
+Fixed-depth geological features and nearby creatures pass the camera as it
+descends; distant silhouettes drift more slowly for parallax.
+
+Each daily challenge has a deterministic scene seed, so resuming the same
+daily preserves the environment. Practice uses a new seed per dive. Some
+seeds contain one optional ambient sighting, in the path of the dive if
+the player reaches that depth. Such encounters are purely visual; they do
+not unlock a journal entry, alter rarity, affect score or delay the next
+prompt. The original creatures and terrain are procedurally illustrated
+in Canvas: no outside art or network requests. This is a fictional game
+environment, not a scientific model of where particular species live.
+Reduced motion keeps the scene static and still depicts the earned depth.
+
+### Discovery Journal (Phase 3.8)
+
+The surface and results screens open a personal field journal of 12 original
+illustrated marine-life discoveries. Reaching depth milestones, finding
+Uncommon/Rare/Trench answers, and completing mastery challenges unlock specimens
+automatically when the answer reveal settles; no additional waiting or action
+is needed. Locked entries give the objective without naming the creature.
+New discoveries also appear in the results screen. Milestones are gameplay
+objectives, not claims about the organisms' actual habitat depths.
+
+Both practice and daily dives contribute to the same collection. Unlocks are
+cosmetic and use the displayed reward receipts (including labelled estimates);
+no score, timer, rarity count, streak or answer-bank changes are made. Each
+creature can be discovered once. The journal is saved locally in browser
+storage, not in a server account; clearing site data or changing browsers
+does not carry the collection over. It can also be used with old scorecards
+when they are opened. There is no new network or external asset dependency.
+
 Browser-controller and presentation tests:
-`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs`.
+`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs tests/test_world.mjs`.
 
 ## Quick start
 
@@ -211,7 +257,7 @@ The private store is `build/rarity.sqlite3` (override via global `--rarity-db PA
 
 ## Phase 2.2 — Daily rounds
 
-New default challenges rotate through seven distinct questions: two geography, two cinema, one music and two rotating food, culture, religion or lifestyle prompts. About one in three daily rounds has a specialist actor, director or composer prompt; no round has more than one by default. Practice uses the same category planner with a random seed, excluding today's daily prompts. Some rounds feature two food questions. The daily resets at midnight India Standard Time (UTC+05:30). A small custom catalog may produce a shorter round. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. Frozen `daily-v3` challenges retain automatic consecutive 25-second windows. New challenges use `daily-v4`: each question opens on explicit continuation after the prior reward reveal.
+New default challenges rotate through seven distinct questions: four South India-focused, one India-wide and two broad topics; every fourth day one broad slot becomes international. At most two prompts share a category, and overlapping question families cannot appear together. The planner prefers at most one more challenging editor-designated prompt per dive (not a measured difficulty claim). Specialist filmographies are kept out of the standard casual rotation. Phase 4.1 prioritizes questions not seen in the preceding seven days; the planner falls back to least-recently-used options if a category is too small. A deterministic reference calendar supports clean installs and simulations, while real published history overrides planned history whenever present. Publication and practice exclusions use the same read-only preview, and frozen challenges are never rewritten. Practice uses the same category planner with a random seed, excluding today's daily prompts. The daily resets at midnight India Standard Time (UTC+05:30). A small custom catalog may produce a shorter round. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. Frozen `daily-v3` challenges retain automatic consecutive 25-second windows. New challenges use `daily-v4`: each question opens on explicit continuation after the prior reward reveal.
 
 Try a curated local round using an isolated demo database (do this before starting that day's demo challenge):
 
@@ -229,7 +275,7 @@ python -m engine --rarity-db build/demo.sqlite3 daily-streak player001
 
 Replace `CHALLENGE_ID` with the returned ID, and use an opaque stable participant identifier rather than personal info. For a normal automatic challenge, omit the publish command and read the current prompt from `daily-start`. Use `daily-today` to inspect publication status, `daily-scorecard PLAYER --date YYYY-MM-DD` to view a historical round, and `--locale ml` (or any supported locale) to change reaction labels.
 
-Only the current prompt and the player's own resolved results are returned. A wrong, ambiguous or typo-confirmation response does not consume a question: the player can enter an answer again or explicitly pass. A valid accepted or passed pick is final. Identical retries are idempotent; a challenge ID prevents a stale submission crossing into a new day. Each new v4 question gets **25 seconds**, starting at round start or a server-persisted `daily-next` / `POST /api/v1/daily/next` request for that position. A resolved prompt enters `phase: reveal` without exposing the next question or starting its clock. Opening a window is idempotent, the API refuses answers and reports before opening it, and unresolved attempts never extend its deadline. A timed-out prompt also enters reveal; it cannot create a calibration vote. Midnight IST caps all windows and resolves any unreached questions, even when waiting at a reveal. Historical v3 rounds continue to open successive windows at resolution or timeout. A completed v4 scorecard contains `game_score`, `starter_answers`, `estimated_answers`, and each receipt's `game_points` and `points_basis`. Frequency-only `total_points` remains null for a wholly unranked round, while estimated and starter rewards count toward the visible game score. No synthetic player observations are created. A streak requires a completed daily round (including timeout completion) with at least one accepted answer; a player who has not finished today retains yesterday's streak until the day ends. A cold-start correct answer still qualifies.
+Only the current prompt and the player's own resolved results are returned. A wrong, ambiguous or typo-confirmation response does not consume a question: the player can enter an answer again or explicitly pass. When a submitted typo has exactly one suggested canonical answer, the input is filled with that answer and Enter confirms it; the player can still edit it. Multiple candidates remain explicit choices. No points are awarded before confirmation, and the original countdown continues. A valid accepted or passed pick is final. Identical retries are idempotent; a challenge ID prevents a stale submission crossing into a new day. Each new v4 question gets **25 seconds**, starting at round start or a server-persisted `daily-next` / `POST /api/v1/daily/next` request for that position. A resolved prompt enters `phase: reveal` without exposing the next question or starting its clock. Opening a window is idempotent, the API refuses answers and reports before opening it, and unresolved attempts never extend its deadline. A timed-out prompt also enters reveal; it cannot create a calibration vote. Midnight IST caps all windows and resolves any unreached questions, even when waiting at a reveal. Historical v3 rounds continue to open successive windows at resolution or timeout. A completed v4 scorecard contains `game_score`, `starter_answers`, `estimated_answers`, and each receipt's `game_points` and `points_basis`. Frequency-only `total_points` remains null for a wholly unranked round, while estimated and starter rewards count toward the visible game score. No synthetic player observations are created. A streak requires a completed daily round (including timeout completion) with at least one accepted answer; a player who has not finished today retains yesterday's streak until the day ends. A cold-start correct answer still qualifies.
 
 Use `daily-report CHALLENGE_ID PLAYER POSITION ANSWER --source URL --note NOTE` to submit an unresolved answer against the exact frozen question to the private review queue. In question-timed rounds, reports must target the currently unresolved question before its deadline. Historical round-timed challenges retain their previous report behavior. Reports never alter the active challenge or grant points automatically. Approved corrections affect future releases, subject to review and a new question fingerprint.
 
@@ -253,7 +299,8 @@ Open [interactive API docs](http://127.0.0.1:8000/docs). The CLI still works wit
 3. `POST /api/v1/daily/answer` with the returned `challenge_id`, integer `position`, answer text, and optional `locale`. Check `submission_status`: accepted, unresolved, duplicate, already_resolved or time_expired. The nested `scorecard` has the authoritative game state; unresolved answers include a `match` result with a suggestion only when appropriate.
 4. `POST /api/v1/daily/pass` uses the same challenge ID and position, without answer text.
 5. `GET /api/v1/daily/scorecard` reads the current or historical result, finalizing a timeout if needed. Resolved results include their frozen prompt and category.
-6. `GET /api/v1/practice/prompts` returns non-daily practice prompts without answer lists; `POST /api/v1/practice/check` with `question_id` and `answer` validates an answer without scoring or writing data. Both require a guest session.
+6. `GET /api/v1/practice/prompts` returns non-daily practice prompts without answer lists; `POST /api/v1/practice/check` with `question_id` and `answer` validates an answer and returns a read-only gameplay reward without writing data. Both require a guest session.
+7. `POST /api/v1/practice/report` accepts an unresolved non-daily practice answer (`question_id`, `answer`, optional `source` and `note`) and sends it to the same private moderation queue as daily reports. It requires a guest session, shares the report rate limit, and never grants points or records a vote.
 
 The client should render remaining time from `deadline_at` and `server_time` (UTC ISO timestamps), and refresh state when the current countdown reaches zero to advance to the next question. It must never send a player ID, clock, answer ID, score, snapshot ID or rarity count. A client changing its own clock cannot extend the server deadline.
 
