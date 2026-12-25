@@ -31,7 +31,10 @@
     <button class="btn" id="go" type="button" disabled>Cast off</button>
     <button class="btn ghost" id="practice" type="button" disabled>Practice dive</button>
   </div>
-  <button class="journal-entry" id="journal-open" type="button"><span aria-hidden="true" class="journal-entry-dot"></span> Discovery journal <span id="journal-count">0 / 12</span></button>
+  <div class="surface-links">
+    <button class="journal-entry" id="journal-open" type="button"><span aria-hidden="true" class="journal-entry-dot"></span> Discovery journal <span id="journal-count">0 / 12</span></button>
+    <button class="journal-entry" id="history-open" type="button">Dive log</button>
+  </div>
 </section>
 <section id="s-play" class="play" hidden>
   <div class="prompt-box">
@@ -90,7 +93,7 @@
   <div class="panel rows"><h3>What you said</h3><div id="rows"></div></div>
   <div class="panel share">
     <h3>Share your dive</h3><pre id="sharetxt"></pre>
-    <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><button class="textlink" id="back" type="button">Back to surface</button><small id="copymsg" role="status"></small></div>
+    <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><button class="textlink" id="history-from-end" type="button">Dive log</button><button class="textlink" id="back" type="button">Back to surface</button><small id="copymsg" role="status"></small></div>
   </div>
   <p class="fine" id="nextt"></p><p class="fine" id="result-fine"></p>
 </section>
@@ -103,6 +106,23 @@
   <div class="journal-progress" role="progressbar" aria-label="Species discovered" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="journal-progress"><div id="journal-fill"></div></div>
   <p id="journal-storage" class="fine">Saved in this browser only.</p>
   <div id="journal-groups"></div>
+</section>
+<section id="s-history" class="dive-log" hidden aria-labelledby="history-title">
+  <button class="journal-back" id="history-back" type="button">← Back to surface</button>
+  <h2 id="history-title" tabindex="-1">Dive log<span>.</span></h2>
+  <p id="history-status" class="log-status" role="status"></p>
+  <div id="history-content" hidden>
+    <dl class="log-stats" aria-label="Lifetime daily statistics">
+      <div><dt>Deepest dive</dt><dd id="history-deepest">—</dd><small id="history-best-date"></small></div>
+      <div><dt>Daily streak</dt><dd id="history-streak">0</dd><small id="history-best-streak"></small></div>
+      <div><dt>Trench answers</dt><dd id="history-trench">0</dd><small id="history-trench-basis"></small></div>
+      <div><dt>Daily dives</dt><dd id="history-completed">0</dd><small id="history-correct"></small></div>
+    </dl>
+    <div id="history-list-heading" class="log-heading" hidden><h3>Recent dives</h3><span>Depth · 0–10,000 m</span></div>
+    <div id="history-list" class="log-list"></div>
+    <button class="btn ghost log-more" id="history-more" type="button" hidden>Load older dives</button>
+    <p class="fine log-foot">Only completed daily dives. Trench totals include estimated and calibrating rewards. Your guest session keeps this history; practice stays separate.</p>
+  </div>
 </section>
 <div id="notice" class="notice panel" role="status" hidden><span id="notice-text"></span><button class="textlink" id="retry" type="button" hidden>Retry</button></div>
 </div>

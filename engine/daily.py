@@ -38,6 +38,7 @@ CREATE TABLE IF NOT EXISTS daily_rounds (
     completed_at TEXT,
     PRIMARY KEY(day,participant_key)
 );
+CREATE INDEX IF NOT EXISTS daily_rounds_participant_day ON daily_rounds(participant_key,day);
 CREATE TABLE IF NOT EXISTS daily_windows (
     day TEXT NOT NULL,
     participant_key TEXT NOT NULL,
@@ -776,23 +777,23 @@ def report(db,reviews_db,challenge_id,participant,position,raw,*,source="",note=
         _,payload,q=_slot(connection,challenge,position)
     return reviews.submit(reviews_db,payload["catalog"],q["id"],raw,source=source,note=note)
 
-def streak(db,participant,*,now=None):
-    key=rarity._participant(participant)
-    instant=_clock(now)
+def _completed_rounds(connection,key,instant):
+    """Finalize elapsed windows with the normal engine rules, then list own completed dives."""
     day=instant.date()
-    with _connect(db) as connection:
-        connection.execute("BEGIN IMMEDIATE")
-        pending=connection.execute("SELECT day FROM daily_rounds WHERE participant_key=? AND completed_at IS NULL AND day<=?",
-                                   (key,day.isoformat())).fetchall()
-        for row in pending:
-            round_day=date.fromisoformat(row["day"])
-            challenge=_load_challenge(connection,round_day)
-            _expire(connection,challenge,round_day,key,instant)
-        rows=connection.execute("""SELECT r.day, EXISTS(
-                SELECT 1 FROM daily_picks p WHERE p.day=r.day AND p.participant_key=r.participant_key
-                AND p.outcome='accepted') AS qualifies
-                FROM daily_rounds r WHERE r.participant_key=? AND r.completed_at IS NOT NULL AND r.day<=?
-                ORDER BY r.day""",(key,day.isoformat())).fetchall()
+    pending=connection.execute("SELECT day FROM daily_rounds WHERE participant_key=? AND completed_at IS NULL AND day<=?",
+                               (key,day.isoformat())).fetchall()
+    for row in pending:
+        round_day=date.fromisoformat(row["day"])
+        challenge=_load_challenge(connection,round_day)
+        _expire(connection,challenge,round_day,key,instant)
+    return connection.execute("""SELECT r.day, EXISTS(
+            SELECT 1 FROM daily_picks p WHERE p.day=r.day AND p.participant_key=r.participant_key
+            AND p.outcome='accepted') AS qualifies
+            FROM daily_rounds r WHERE r.participant_key=? AND r.completed_at IS NOT NULL AND r.day<=?
+            ORDER BY r.day""",(key,day.isoformat())).fetchall()
+
+
+def _streak_summary(rows,day):
     qualified=[date.fromisoformat(r["day"]) for r in rows if r["qualifies"]]
     best=run=0
     previous=None
@@ -809,3 +810,12 @@ def streak(db,participant,*,now=None):
     return {"date":day.isoformat(),"timezone":TIMEZONE_NAME,"current_streak":current,"best_streak":best,
             "completed_rounds":len(rows),"qualifying_days":len(qualified),
             "last_qualifying_day":qualified[-1].isoformat() if qualified else None}
+
+
+def streak(db,participant,*,now=None):
+    key=rarity._participant(participant)
+    instant=_clock(now)
+    with _connect(db) as connection:
+        connection.execute("BEGIN IMMEDIATE")
+        rows=_completed_rounds(connection,key,instant)
+    return _streak_summary(rows,instant.date())

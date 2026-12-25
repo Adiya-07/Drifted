@@ -20,7 +20,7 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from . import daily, practice, rarity
+from . import daily, history, practice, rarity
 from .catalog import build_catalog
 from .sessions import GuestStore, RateLimitExceeded
 
@@ -321,6 +321,13 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         receipt=practice.report(game_db,review_db,catalog,body.question_id,body.answer,
                                 source=body.source,note=body.note,now=instant)
         return decorate({"status":"submitted","question_version":receipt["question_version"]},instant)
+
+    @app.get(PREFIX+"/history")
+    def dive_history(player:Player,
+                     limit:Annotated[int,Query(ge=1,le=history.MAX_LIMIT)]=history.DEFAULT_LIMIT,
+                     before:Annotated[str|None,Query(pattern=r"^\d{4}-\d{2}-\d{2}$")]=None):
+        participant,instant,_=player
+        return decorate(history.history(game_db,participant,limit=limit,before=before,now=instant),instant)
 
     @app.get(PREFIX+"/streak")
     def streak(player:Player):
