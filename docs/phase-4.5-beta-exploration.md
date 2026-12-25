@@ -25,10 +25,7 @@ Examples are deterministic for a given daily snapshot. They may help with
 later repeated prompts, which is part of the learning loop. The endpoint
 cannot create votes, change points, or re-score a dive.
 
-Sound is opt-in per page load, with original locally synthesized filtered
-water noise and short non-musical effects. It does not gate any animation,
-timer, scoring, or network action. No downloaded music or external audio
-assets are used.
+Sound is opt-in per page load. Six original generated UI cues are trimmed, level-matched and bundled as compact MP3s: submit plus the five rarity tiers. There is no continuous noise or ambience loop. Playback adds a gentle depth-dependent filter and never gates animation, timers, scoring or network actions. The audio was created specifically for Drifted, not extracted from another game.
 
 The existing 12-specimen discovery journal already covers collection
 milestones. Do not add a second collection system.

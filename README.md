@@ -32,8 +32,7 @@ The film answer sets are bounded filmography snapshots, not claims that all real
 Five reported answer gaps are now covered, alongside further regional spellings.
 The Dive log offers examples from a guest's own expired daily dives, grouped by
 the original frozen rarity tier and marked estimated, calibrating or measured.
-The server rejects exploration of active or future dailies. Sound effects and
-ambient water noise are synthesized locally and start only when enabled.
+The server rejects exploration of active or future dailies. Six original prerecorded sound cues are loaded only when enabled. No continuous noise loop plays; rarity rewards have distinct short watery plucks and longer shimmering tails.
 The existing discovery journal remains unchanged.
 See [Phase 4.5 notes](docs/phase-4.5-beta-exploration.md) for the pilot checklist.
 

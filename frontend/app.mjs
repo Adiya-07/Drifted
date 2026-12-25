@@ -532,9 +532,11 @@ async function copy(){
 function surface(){if(S.busy||["play","reveal"].includes(S.screen))return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
 async function toggleSound(){
   for(const id of ["sound-intro","sound-top"])$(id).disabled=true;
+  const wasOn=sound.isEnabled();
   const on=await sound.toggle();
+  if(on)sound.effect("submit");
   for(const id of ["sound-intro","sound-top"]){
-    $(id).textContent=on?"Sound on":"Sound off";$(id).setAttribute("aria-pressed",String(on));$(id).disabled=false;
+    $(id).textContent=on?"Sound on":wasOn?"Sound off":"Sound unavailable";$(id).setAttribute("aria-pressed",String(on));$(id).disabled=false;
   }
 }
 $("sound-intro").addEventListener("click",toggleSound);$("sound-top").addEventListener("click",toggleSound);
