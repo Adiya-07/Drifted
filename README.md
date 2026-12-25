@@ -2,7 +2,7 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 4.2 — Dataset integration and regional discovery
+## Current milestone: Phase 4.3 — Private beta readiness
 
 The catalog contains 131 date-versioned questions, 8,036 canonical answers and 4,620 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
@@ -26,6 +26,25 @@ The catalog contains 131 date-versioned questions, 8,036 canonical answers and 4
 These new questions use the lead feature director credit, or original music composition (including guest song and background score credits). Producer/writer-only roles, singing-only credits and recycled tracks alone are not eligible. The date and original language filters are explicit. For example, Eega and Naan Ee share one film ID, while Yuva and Aayutha Ezhuthu are separately filmed productions. Kundapura Kannada is included for Ravi Basrur, and feature-length anthology segments are included for Anirudh.
 
 The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
+
+## Private beta diagnostics
+
+Phase 4.3 adds an operator-only, read-only audit of exact-snapshot rarity
+observations, opened daily-v4 question outcomes, correction queue pressure
+and strict native-script answer coverage. No real player data is seeded,
+no answers or player identifiers are printed, and missing databases are not
+created. Use separate pilot databases and follow the
+[private beta protocol](docs/phase-4.3-private-beta.md).
+
+```sh
+python -m engine playtest-audit --summary-only
+```
+
+For a dedicated pilot, provide the same database paths the server uses with
+`--rarity-db` and `--reviews-db` before the command. Omit `--summary-only`
+to inspect question-level statistics. Keep this report private; it is not
+an API endpoint or a measure of all rejected answers. Prompt selection, scoring
+and the visual interface are unchanged.
 
 ## Everyday question bank
 

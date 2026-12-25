@@ -24,6 +24,8 @@ def main() -> None:
     build = sub.add_parser("build")
     build.add_argument("--output", type=Path, default=Path("build/catalog.json"))
     sub.add_parser("audit")
+    playtest_audit = sub.add_parser("playtest-audit", help="Operator: private aggregate beta diagnostics (read-only).")
+    playtest_audit.add_argument("--summary-only", action="store_true", help="Omit per-question detail.")
     sub.add_parser("questions", help="List available question IDs and scope.")
     candidates = sub.add_parser("discover-films", help="Find Wikidata candidates for manual review.")
     candidates.add_argument("question")
@@ -104,6 +106,15 @@ def main() -> None:
         print(f"Built {len(catalog['questions'])} questions in {args.output}")
     elif args.command == "audit":
         print(json.dumps(audit(catalog), ensure_ascii=False, indent=2))
+    elif args.command == "playtest-audit":
+        from . import playtest
+        try:
+            result = playtest.audit(catalog, args.rarity_db, args.reviews_db)
+            if args.summary_only:
+                result.pop("questions")
+        except (OSError, ValueError, sqlite3.Error) as exc:
+            parser.error(f"Playtest audit failed: {exc}")
+        print(json.dumps(result, ensure_ascii=False, indent=2))
     elif args.command == "questions":
         for question in catalog["questions"]:
             print(f"{question['id']} ({len(question['answers'])} answers): {question['prompt']}")
