@@ -19,11 +19,11 @@ export function paintEmblem(canvas,kind,rgb){
   const tier=EMBLEMS[kind].intensity;
   c.translate(90,90);
   const g=c.createRadialGradient(0,0,0,0,0,88);
-  g.addColorStop(0,tint(rgb,.15+tier*.025));g.addColorStop(.5,tint(rgb,.07));g.addColorStop(1,tint(rgb,0));
+  g.addColorStop(0,tint(rgb,.15+tier*.06));g.addColorStop(.5,tint(rgb,.04+tier*.025));g.addColorStop(1,tint(rgb,0));
   c.fillStyle=g;c.fillRect(-90,-90,180,180);
   c.lineJoin="round";c.lineCap="round";
   const stroke=(width=1.4,alpha=.85,glow=9)=>{
-    c.lineWidth=width;c.strokeStyle=tint(rgb,alpha);c.shadowColor=tint(rgb,.9);c.shadowBlur=glow;c.stroke();c.shadowBlur=0;
+    c.lineWidth=width;c.strokeStyle=tint(rgb,alpha);c.shadowColor=tint(rgb,.95);c.shadowBlur=glow*(tier>=4?1.45:1.15);c.stroke();c.shadowBlur=0;
   };
   const dot=(x,y,r=2,alpha=1)=>{
     c.beginPath();c.arc(x,y,r,0,TAU);c.fillStyle=tint(rgb,alpha);c.shadowColor=tint(rgb,.75);c.shadowBlur=8;c.fill();c.shadowBlur=0;
@@ -70,7 +70,7 @@ export function paintEmblem(canvas,kind,rgb){
     for(let n=0;n<8;n++){
       const a=n*TAU/8;c.save();c.rotate(a);
       c.beginPath();c.moveTo(0,-15);c.bezierCurveTo(-22,-24,-13,-48,0,-64);c.bezierCurveTo(13,-48,22,-24,0,-15);c.closePath();
-      c.fillStyle=tint(rgb,.12);c.fill();stroke(1.5,.95,12);
+      const petal=c.createLinearGradient(0,-14,0,-64);petal.addColorStop(0,tint(white,.65));petal.addColorStop(.33,tint(rgb,.65));petal.addColorStop(1,tint(rgb,.22));c.fillStyle=petal;c.fill();stroke(2,1,15);
       c.beginPath();c.moveTo(0,-18);c.quadraticCurveTo(-9,-40,0,-57);stroke(.9,.7,8);
       dot(0,-64,2.2,.9);c.restore();
       const [x,y]=polar(47,a+TAU/16);dot(x,y,2.0,.65);
@@ -82,7 +82,7 @@ export function paintEmblem(canvas,kind,rgb){
     for(let n=0;n<3;n++){
       c.save();c.rotate(n*TAU/3);
       c.beginPath();c.moveTo(0,-13);c.bezierCurveTo(-40,-18,-57,-50,-31,-65);c.bezierCurveTo(-34,-39,-10,-40,0,-59);c.bezierCurveTo(10,-40,34,-39,31,-65);c.bezierCurveTo(57,-50,40,-18,0,-13);c.closePath();
-      c.fillStyle=tint(rgb,.17);c.fill();stroke(1.8,1,13);
+      const wing=c.createLinearGradient(0,-13,0,-65);wing.addColorStop(0,tint(white,.78));wing.addColorStop(.45,tint(rgb,.64));wing.addColorStop(1,tint(rgb,.21));c.fillStyle=wing;c.fill();stroke(2.2,1,16);
       c.beginPath();c.moveTo(-31,-65);c.quadraticCurveTo(-20,-32,0,-23);c.quadraticCurveTo(20,-32,31,-65);stroke(.9,.8,8);
       dot(0,-59,2.5,1);c.restore();
     }

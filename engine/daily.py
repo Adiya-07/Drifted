@@ -141,6 +141,7 @@ def rotation_focus(question):
 TOPIC_FAMILIES = (
     {"p41-south-cities", "p41-india-cities", "p4-south-districts", "p4-state-capitals", "p42-south-airports"},
     {"p41-south-rivers", "p4-indian-rivers"},
+    {"geo-south-hill-stations", "p5-india-hill-stations"},
     {"p41-south-festivals", "casual-indian-festivals"},
     {"p41-south-dances", "p4-indian-dances"},
     {"p41-south-sweets", "casual-indian-sweets", "p42-south-payasam"},
@@ -148,7 +149,7 @@ TOPIC_FAMILIES = (
     {"food-south-breakfast", "p4-breakfast-india", "p4-dosa-types", "p42-south-idli"},
     {"p41-south-rice", "p4-rice-dishes", "p42-biryani"},
     {"p41-south-chutneys", "p4-sauces", "p42-south-pickles"},
-    {"p41-south-sarees", "p4-indian-garments", "p42-south-crafts"},
+    {"p41-south-sarees", "p4-indian-garments", "p42-south-crafts", "casual-clothing", "p5-trousers-shorts"},
     {"p41-south-actors", "p41-south-actresses"},
     {"p41-south-games", "p4-board-games", "p4-card-games"},
     {"p41-india-cricketers", "p42-t20-teams", "p42-ipl-teams"},

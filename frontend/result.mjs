@@ -4,10 +4,10 @@ export const METRES_PER_POINT=10;
 export const ZONES=[{at:0,name:"Sunlight"},{at:200,name:"Twilight"},{at:1000,name:"Midnight"},{at:4000,name:"Abyssal"},{at:6000,name:"Hadal"}];
 export const TIERS=Object.freeze({
   common:{name:"Obvious",emblem:"pearl",color:"var(--t1)",rgb:[170,190,205],bar:"▁",points:10},
-  familiar:{name:"Familiar",emblem:"frond",color:"var(--t2)",rgb:[54,243,155],bar:"▂",points:25},
-  rare:{name:"Uncommon",emblem:"lantern",color:"var(--t3)",rgb:[54,207,255],bar:"▄",points:50},
-  deep_cut:{name:"Rare",emblem:"bloom",color:"var(--t4)",rgb:[255,96,217],bar:"▆",points:75},
-  kodi:{name:"Trench",emblem:"crown",color:"var(--t5)",rgb:[255,225,77],bar:"█",points:100}
+  familiar:{name:"Familiar",emblem:"frond",color:"var(--t2)",rgb:[45,255,129],bar:"▂",points:25},
+  rare:{name:"Uncommon",emblem:"lantern",color:"var(--t3)",rgb:[36,211,255],bar:"▄",points:50},
+  deep_cut:{name:"Rare",emblem:"bloom",color:"var(--t4)",rgb:[255,53,175],bar:"▆",points:75},
+  kodi:{name:"Trench",emblem:"crown",color:"var(--t5)",rgb:[255,215,61],bar:"█",points:100}
 });
 export const fmt=n=>Math.round(n).toLocaleString("en-US");
 export function zoneOf(depth){return ZONES.reduce((zone,next)=>depth>=next.at?next:zone,ZONES[0])}
@@ -65,17 +65,28 @@ export function summary(card){
   }
   return {count:n,ranked,points,maximum:n*100,available:ranked*100,depth:metres(points??0),accepted:card.accepted,unranked:points===null,starter,estimated,blended};
 }
-export function shareText(card,{practice=false,demo=false}={}){
-  const s=summary(card),bars=card.results.map(r=>receiptView(r).bar).join("");
-  return "Drifted · "+(demo?"layout demo":practice?"practice dive":card.date)+"\n"+
-    (s.unranked?s.accepted+"/"+s.count+" correct · unranked":fmt(s.depth)+" m · "+s.points+"/"+s.maximum+" points")+
-    "\n"+bars+(s.starter?"\n"+s.starter+" starter answers (rarity unmeasured)":"")+(s.estimated?"\n"+s.estimated+" estimated rarity answers":"")+(s.blended?"\n"+s.blended+" calibrating rarity answers":"")+(practice?"\nPractice only":"");
+export function diveHighlights(card){
+  const views=card.results.map(receiptView),ranked=views.filter(v=>v.emblem);
+  const best=ranked.reduce((a,v)=>!a||v.points>a.points?v:a,null);
+  const groups=Object.values(TIERS).map(t=>({...t,count:ranked.filter(v=>v.emblem===t.emblem).length})).filter(t=>t.count>0);
+  return {best,groups};
 }
-export function profileMarkup(card){
-  const s=summary(card),W=720,H=320,L=52,R=118,T=12,B=32,pw=W-L-R,ph=H-T-B;
+const SHARE_MARKS={pearl:"⬜",frond:"🟩",lantern:"🟦",bloom:"🟪",crown:"🟨"};
+export function shareText(card,{practice=false,demo=false}={}){
+  const s=summary(card),bars=card.results.map(r=>{
+    const v=receiptView(r);
+    return r.outcome==="timed_out"?"✕":r.outcome==="passed"?"–":SHARE_MARKS[v.emblem]??"○";
+  }).join(" ");
+  const tiers=diveHighlights(card).groups.map(t=>t.name+" ×"+t.count).join(" · ");
+  return "Drifted · "+(demo?"layout demo":card.archive_source?"archive "+card.date+(card.archive_source==="reconstructed"?" (reconstructed)":""):practice?"practice dive":card.date)+"\n"+
+    (s.unranked?s.accepted+"/"+s.count+" correct · unranked":fmt(s.depth)+" m · "+s.points+"/"+s.maximum+" points")+
+    "\n"+bars+(tiers?"\n"+tiers:"")+(s.starter?"\n"+s.starter+" starter answers (rarity unmeasured)":"")+(s.estimated?"\n"+s.estimated+" estimated rarity answers":"")+(s.blended?"\n"+s.blended+" calibrating rarity answers":"")+(card.archive_source?"\nArchive replay · not a daily score":practice?"\nPractice only":"");
+}
+export function profileMarkup(card,{compact=false}={}){
+  const s=summary(card),W=compact?360:720,H=compact?250:320,L=compact?40:52,R=compact?65:118,T=12,B=28,pw=W-L-R,ph=H-T-B;
   const maxDepth=metres(s.maximum),X=j=>L+j*pw/s.count,Y=d=>T+d/maxDepth*ph;
   let svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Depth in metres after each prompt">';
-  for(const z of ZONES.slice(1).filter(z=>z.at<maxDepth)){const y=Y(z.at);svg+='<line class="zl" x1="'+L+'" x2="'+(L+pw)+'" y1="'+y+'" y2="'+y+'"/><text class="zt" x="'+(L+pw+8)+'" y="'+(y+3)+'">'+z.name+' '+fmt(z.at)+'</text>'}
+  for(const z of ZONES.slice(1).filter(z=>z.at<maxDepth)){const y=Y(z.at);svg+='<line class="zl" x1="'+L+'" x2="'+(L+pw)+'" y1="'+y+'" y2="'+y+'"/><text class="zt" x="'+(L+pw+8)+'" y="'+(y+3)+'">'+(compact?fmt(z.at)+' m':z.name+' '+fmt(z.at))+'</text>'}
   svg+='<line class="ax" x1="'+L+'" x2="'+L+'" y1="'+T+'" y2="'+(T+ph)+'"/><text class="zt" x="'+(L-8)+'" y="'+(T+4)+'" text-anchor="end">0</text><text class="zt" x="'+(L-8)+'" y="'+(T+ph+4)+'" text-anchor="end">'+fmt(maxDepth)+'</text>';
   let pts=0;const path=[[X(0),Y(0)]];
   for(const r of card.results){pts+=receiptView(r).points;path.push([X(r.position),Y(metres(pts))])}

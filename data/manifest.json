@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-25",
+  "snapshot_date": "2026-12-26",
   "sources": {
     "tn-government": {
       "url": "https://www.tn.gov.in/district_list.php",
@@ -1390,6 +1390,18 @@
       "kind": "reference",
       "note": "Southern-region airport directory; city/airport names are factual, no staff details used."
     },
+    "p46-cjb-sitra-address": {
+      "url": "https://csrbox.org/media/AAI%20Solid.pdf#page=30",
+      "publisher": "Airports Authority of India (tender hosted by CSRBOX)",
+      "kind": "reference",
+      "note": "The tender addresses the director of Coimbatore International Airport at SITRA, Coimbatore. Local expressions Sitra Airport and Sitra International Airport are accepted as aliases based on playtest feedback, not official alternate airport names."
+    },
+    "p46-cjb-short-name": {
+      "url": "https://aim-india.aai.aero/eaip-v2-6-2023/pdf/Official%20AIC/AIC2019/AIC_2019_09.pdf#page=5",
+      "publisher": "Airports Authority of India / Airports Economic Regulatory Authority",
+      "kind": "reference",
+      "note": "Official tariff determination identifies Coimbatore International Airport as Coimbatore Airport, in Peelamedu."
+    },
     "p42-airports-ref": {
       "url": "https://en.wikipedia.org/wiki/List_of_airports_in_India",
       "publisher": "Wikipedia",
@@ -1593,6 +1605,139 @@
       "publisher": "Incredible India",
       "kind": "official_reference",
       "note": "Factual names only, independently checked against a candidate from the uploaded data."
+    },
+    "p45-udumalpet": {
+      "url": "https://www.tnurbantree.tn.gov.in/udumalpettai/",
+      "publisher": "Udumalpettai Municipality",
+      "kind": "official_directory"
+    },
+    "p45-ramassery": {
+      "url": "https://www.keralatourism.org/destination/ramassery-palakkad/574/",
+      "publisher": "Kerala Tourism",
+      "kind": "official_tourism"
+    },
+    "p45-kovai-falls": {
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/coimbatore/kovai-kutralam-falls",
+      "publisher": "Incredible India",
+      "kind": "official_tourism"
+    },
+    "p45-kushboo": {
+      "url": "https://www.onmanorama.com/food/recipe/2019/01/28/kushboo-idli-recipe.html",
+      "publisher": "Onmanorama",
+      "kind": "secondary_reference"
+    },
+    "p45-citron": {
+      "url": "https://dhanyam.in/all-products/pickles-preserves/pickles/organic-narthangai-pickle-organic-citron-pickle/",
+      "publisher": "Dhanyam",
+      "kind": "commercial_food_reference"
+    },
+    "p5-nios-hills": {
+      "url": "https://digital.nios.ac.in/content/337en/337_Tourism_Eng_L12.pdf",
+      "publisher": "National Institute of Open Schooling",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-iupac": {
+      "url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "publisher": "IUPAC",
+      "kind": "official_reference",
+      "note": "Official periodic table; element names and symbols. Rarity estimates are editorial."
+    },
+    "p5-cbse-fashion": {
+      "url": "https://cbseacademic.nic.in/web_material/doc/fashion_studies/3_XII_Text_Book.pdf",
+      "publisher": "CBSE Fashion Studies XII",
+      "kind": "reference_directory",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-ajio": {
+      "url": "https://www.ajio.com/shop/explore-more-brands",
+      "publisher": "AJIO",
+      "kind": "commercial_reference",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-abfrl": {
+      "url": "https://www.abfrl.com/our-business-overview/",
+      "publisher": "Aditya Birla Fashion and Retail",
+      "kind": "commercial_reference",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-ablbl": {
+      "url": "https://www.adityabirla.com/en/businesses/companies/aditya-birla-lifestyle-brands-limited/",
+      "publisher": "Aditya Birla Lifestyle Brands",
+      "kind": "commercial_reference",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-trent": {
+      "url": "https://trentlimited.com/pages/fashion-lifestyle",
+      "publisher": "Trent Limited",
+      "kind": "commercial_reference",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-myntra": {
+      "url": "https://www.myntra.com/indian-clothing?src=desc",
+      "publisher": "Myntra",
+      "kind": "commercial_reference",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-pib-dance": {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223733&lang=2&reg=48",
+      "publisher": "Press Information Bureau, Government of India",
+      "kind": "official_reference",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-dhibu": {
+      "url": "https://www.moviebuff.com/dhibu-ninan-thomas",
+      "publisher": "Moviebuff",
+      "kind": "credit_reference",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-shakthi": {
+      "url": "https://www.moviebuff.com/fidaa",
+      "publisher": "Moviebuff",
+      "kind": "credit_reference",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-vivek-mervin": {
+      "url": "https://www.moviebuff.com/jinn-the-pet",
+      "publisher": "Moviebuff",
+      "kind": "credit_reference",
+      "note": "Category reference and examples; editorial vocabulary, not a claim of item-level independent verification."
+    },
+    "p5-ignou-regional": {
+      "url": "https://egyankosh.ac.in/bitstream/123456789/41991/1/CNCC-01-E-Practical%20Manual-Part-%20I-Section-6.pdf",
+      "publisher": "IGNOU, food names appendix",
+      "kind": "reference_directory",
+      "note": "Regional names and ordinary transliteration variants; editorial review, not native speaker certification."
+    },
+    "p5-tnau-names": {
+      "url": "https://agritech.tnau.ac.in/ta/pdf/HORTICULTURE.pdf",
+      "publisher": "Tamil Nadu Agricultural University, vernacular crop names",
+      "kind": "reference_directory",
+      "note": "Regional names and ordinary transliteration variants; editorial review, not native speaker certification."
+    },
+    "p5-kerala-crop-names": {
+      "url": "https://slna.kerala.gov.in/sites/default/files/files/dpr_pulikeezhu.pdf",
+      "publisher": "Kerala State Level Nodal Agency, crop names",
+      "kind": "reference_directory",
+      "note": "Regional names and ordinary transliteration variants; editorial review, not native speaker certification."
+    },
+    "p5-tawa": {
+      "url": "https://www.dsource.in/resource/kitchen-products/utensils-cooking/tawa",
+      "publisher": "D’Source design resource",
+      "kind": "reference_directory",
+      "note": "Regional names and ordinary transliteration variants; editorial review, not native speaker certification."
+    },
+    "p5-coconut-scraper": {
+      "url": "https://twinpalmyra.com/products/teak-wood-tabletop-coconut-scraper",
+      "publisher": "Twin Palmyra (commercial terminology)",
+      "kind": "reference_directory",
+      "note": "Regional names and ordinary transliteration variants; editorial review, not native speaker certification."
+    },
+    "p5-mortar": {
+      "url": "https://caias.in/library/museum/mortar-and-pestle/",
+      "publisher": "CAIAS Museum",
+      "kind": "reference_directory",
+      "note": "Regional names and ordinary transliteration variants; editorial review, not native speaker certification."
     }
   },
   "questions": [
@@ -2328,8 +2473,8 @@
       "category": "food",
       "scope": "General",
       "expected_answers": 83,
-      "as_of": "2026-12-25",
-      "version": 7,
+      "as_of": "2026-12-26",
+      "version": 9,
       "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
       "source_ids": [
         "casual-fruit-guide",
@@ -2340,7 +2485,10 @@
         "exp-fruit-canistel",
         "exp-fruit-mamey",
         "exp-uf-tropical",
-        "p42-tanglish"
+        "p42-tanglish",
+        "p5-ignou-regional",
+        "p5-tnau-names",
+        "p5-kerala-crop-names"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2351,8 +2499,8 @@
       "category": "food",
       "scope": "General",
       "expected_answers": 78,
-      "as_of": "2026-12-25",
-      "version": 6,
+      "as_of": "2026-12-26",
+      "version": 7,
       "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
       "source_ids": [
         "casual-vegetable-list",
@@ -2363,7 +2511,10 @@
         "exp-umn-chard",
         "exp-umn-collards",
         "exp-umn-endive",
-        "p42-tanglish"
+        "p42-tanglish",
+        "p5-ignou-regional",
+        "p5-tnau-names",
+        "p5-kerala-crop-names"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2374,14 +2525,17 @@
       "category": "lifestyle",
       "scope": "General",
       "expected_answers": 85,
-      "as_of": "2026-12-24",
-      "version": 3,
+      "as_of": "2026-12-26",
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-utensils",
         "casual-kitchen-tools",
         "exp-kitchen-purdue",
-        "exp-kitchen-scert"
+        "exp-kitchen-scert",
+        "p5-tawa",
+        "p5-coconut-scraper",
+        "p5-mortar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2391,13 +2545,14 @@
       "prompt": "Name a piece of clothing.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 91,
-      "as_of": "2026-12-25",
-      "version": 5,
+      "expected_answers": 124,
+      "as_of": "2026-12-26",
+      "version": 6,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-clothes",
-        "exp-clothing-ielts"
+        "exp-clothing-ielts",
+        "p5-cbse-fashion"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3261,12 +3416,14 @@
       "prompt": "Name a traditional Indian garment.",
       "category": "culture",
       "scope": "General",
-      "expected_answers": 39,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 57,
+      "as_of": "2026-12-26",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-indian-garments"
+        "phase4-p4-indian-garments",
+        "p5-cbse-fashion",
+        "p41-textiles"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3291,12 +3448,13 @@
       "prompt": "Name an Indian classical or folk dance.",
       "category": "culture",
       "scope": "General",
-      "expected_answers": 44,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 93,
+      "as_of": "2026-12-26",
+      "version": 2,
       "accepted_scope": "Named Indian classical and folk dance traditions count.",
       "source_ids": [
-        "phase4-p4-indian-dances"
+        "phase4-p4-indian-dances",
+        "p5-pib-dance"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3306,9 +3464,9 @@
       "prompt": "Name a city or town in South India.",
       "category": "geography",
       "scope": "South India",
-      "expected_answers": 157,
+      "expected_answers": 158,
       "as_of": "2026-12-25",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Cities and towns in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana and Puducherry.",
       "source_ids": [
         "p41-cities",
@@ -3318,7 +3476,8 @@
         "p42-ka-mandya",
         "p42-ap-ulb",
         "p42-tg-ulb",
-        "p42-tanglish"
+        "p42-tanglish",
+        "p45-udumalpet"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3395,13 +3554,14 @@
       "prompt": "Name a dance form from South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 35,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 58,
+      "as_of": "2026-12-26",
+      "version": 2,
       "accepted_scope": "Classical and regional folk or ritual dance forms of southern India.",
       "source_ids": [
         "p41-culture",
-        "phase4-p4-indian-dances"
+        "phase4-p4-indian-dances",
+        "p5-pib-dance"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3496,12 +3656,15 @@
       "prompt": "Name a music composer who has worked in South Indian films.",
       "category": "music",
       "scope": "South India",
-      "expected_answers": 115,
-      "as_of": "2026-12-25",
-      "version": 2,
+      "expected_answers": 118,
+      "as_of": "2026-12-26",
+      "version": 3,
       "accepted_scope": "Music directors and original score composers credited in South Indian cinema.",
       "source_ids": [
-        "p41-composers"
+        "p41-composers",
+        "p5-dhibu",
+        "p5-shakthi",
+        "p5-vivek-mervin"
       ],
       "suffixes": [],
       "round_pool": "entertainment",
@@ -3616,9 +3779,9 @@
       "prompt": "Name a city or town in India.",
       "category": "geography",
       "scope": "India",
-      "expected_answers": 556,
+      "expected_answers": 557,
       "as_of": "2026-12-25",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Indian cities and towns, including Union Territories.",
       "source_ids": [
         "p41-cities",
@@ -3627,7 +3790,8 @@
         "p42-ka-mandya",
         "p42-ap-ulb",
         "p42-tg-ulb",
-        "p42-tanglish"
+        "p42-tanglish",
+        "p45-udumalpet"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3719,9 +3883,9 @@
       "prompt": "Name a waterfall in South India.",
       "category": "geography",
       "scope": "South India",
-      "expected_answers": 62,
+      "expected_answers": 63,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Named waterfalls in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana or Puducherry. Alternate spellings of the same site count once; named falls within a complex may count separately.",
       "source_ids": [
         "p42-tn-falls",
@@ -3729,7 +3893,8 @@
         "p42-ka-falls",
         "p42-ap-falls",
         "p42-tg-falls",
-        "p42-ka-falls-list"
+        "p42-ka-falls-list",
+        "p45-kovai-falls"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3783,12 +3948,14 @@
       "scope": "South India",
       "expected_answers": 27,
       "as_of": "2026-12-25",
-      "version": 1,
-      "accepted_scope": "Civilian passenger airports in the five southern states or Puducherry. The city name, airport name or IATA code is accepted if unique.",
+      "version": 2,
+      "accepted_scope": "Civilian passenger airports in the five southern states or Puducherry. The city name, airport name, a recognized local airport name or IATA code is accepted if unique.",
       "source_ids": [
         "p42-aai",
         "p42-aai-dir",
-        "p42-airports-ref"
+        "p42-airports-ref",
+        "p46-cjb-sitra-address",
+        "p46-cjb-short-name"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3836,11 +4003,12 @@
       "scope": "South India",
       "expected_answers": 26,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Recognizable varieties of oorugai, oorugaya, achar or uppinakaayi; distinct regional recipes and named main-ingredient variants count. Generic pickle alone does not.",
       "source_ids": [
         "p42-pickle",
-        "p42-pickle-ref"
+        "p42-pickle-ref",
+        "p45-citron"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3851,14 +4019,16 @@
       "prompt": "Name a variety of idli.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 24,
+      "expected_answers": 25,
       "as_of": "2026-12-25",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Recognizable idli styles, batter variations and prepared toppings; plain steamed idli counts.",
       "source_ids": [
         "p42-idli",
         "p42-idli-ref",
-        "p42-idli-cftri"
+        "p42-idli-cftri",
+        "p45-ramassery",
+        "p45-kushboo"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3947,6 +4117,82 @@
       "suffixes": [],
       "round_pool": "regional",
       "rotation_focus": "india"
+    },
+    {
+      "id": "p5-india-hill-stations",
+      "prompt": "Name a hill station in India.",
+      "category": "geography",
+      "scope": "India",
+      "expected_answers": 53,
+      "as_of": "2026-12-26",
+      "version": 1,
+      "accepted_scope": "Established hill stations and named hill resort towns in India; common spellings accepted.",
+      "source_ids": [
+        "p5-nios-hills",
+        "tn-hill-tourism",
+        "tn-tourism-hills",
+        "kerala-hill-tourism",
+        "coorg-tourism",
+        "hyderabad-hills",
+        "nandi-hills"
+      ],
+      "suffixes": [],
+      "round_pool": "geography",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p5-trousers-shorts",
+      "prompt": "Name a type of trousers or shorts.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 43,
+      "as_of": "2026-12-26",
+      "version": 1,
+      "accepted_scope": "Recognized styles of trousers, jeans, shorts and traditional bifurcated legwear. Excludes skirts, underwear and dresses.",
+      "source_ids": [
+        "p5-cbse-fashion",
+        "casual-clothes",
+        "exp-clothing-ielts"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p5-clothing-brands",
+      "prompt": "Name a clothing brand or fashion retailer available in India.",
+      "category": "lifestyle",
+      "scope": "India",
+      "expected_answers": 96,
+      "as_of": "2026-12-26",
+      "version": 1,
+      "accepted_scope": "Clothing labels or retailers with an apparel range available in India. Brand spelling variants count; not general online marketplaces.",
+      "source_ids": [
+        "p5-ajio",
+        "p5-abfrl",
+        "p5-ablbl",
+        "p5-trent",
+        "p5-myntra"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "india"
+    },
+    {
+      "id": "p5-elements",
+      "prompt": "Name a chemical element.",
+      "category": "science",
+      "scope": "General",
+      "expected_answers": 118,
+      "as_of": "2026-12-26",
+      "version": 1,
+      "accepted_scope": "Recognized elements on the IUPAC periodic table; element symbols and standard alternate English spellings count. Not compounds or alloys.",
+      "source_ids": [
+        "p5-iupac"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
     }
   ]
 }

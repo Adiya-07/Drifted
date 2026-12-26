@@ -44,9 +44,9 @@ class PlaytestAuditTests(unittest.TestCase):
     def test_fresh_audit_does_not_create_any_database(self):
         result = self.audit()
         self.assertEqual(result["stores"], {"rarity_present": False, "reviews_present": False})
-        self.assertEqual(result["summary"]["ordinary_questions"], 101)
+        self.assertEqual(result["summary"]["ordinary_questions"], 105)
         self.assertEqual(result["summary"]["ordinary_without_trench_option"], 0)
-        self.assertEqual(result["summary"]["ordinary_without_observations"], 101)
+        self.assertEqual(result["summary"]["ordinary_without_observations"], 105)
         self.assertIsNone(self.row(result)["daily"]["acceptance_among_resolved"])
         self.assertEqual(list(self.root.iterdir()), [])
 

@@ -1,6 +1,7 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {oceanPalette,depthFrame,depthDuration,createOcean,worldY,depthAtmosphere,celebrationFrame} from "../frontend/ocean.mjs";
+import {oceanPalette,depthFrame,depthDuration,createOcean,worldY,depthAtmosphere,celebrationFrame,pressureFrame,pressureReleaseFrame,trenchProcessionFrame,trenchProcessionPoses,mantaMotion} from "../frontend/ocean.mjs";
+import {trenchLightFrame,trenchGlowAtY,TRENCH_LIGHT_DURATION} from "../frontend/world.mjs";
 test("depth motion is bounded, smooth, settles exactly at the earned score",()=>{
   const duration=depthDuration(0,6000);assert.ok(duration<=4200);assert.ok(depthDuration(0,100)>=2600);assert.ok(depthDuration(0,100)<depthDuration(0,1000));
   assert.equal(depthFrame(0,6000,0,duration),0);
@@ -66,9 +67,182 @@ test("ocean atmosphere progressively loses surface light and introduces biolumin
 });
 test("Rare and Trench have stronger and longer celebrations, without any delayed scoring",()=>{
   const common=celebrationFrame("pearl",0),rare=celebrationFrame("bloom",0),trench=celebrationFrame("crown",0);
-  assert.ok(common.particles<rare.particles&&rare.particles<trench.particles);
+  assert.ok(common.particles<rare.particles);assert.equal(trench.particles,0);
   assert.ok(common.duration<rare.duration&&rare.duration<trench.duration);
-  assert.equal(common.waves,0);assert.equal(rare.waves,2);assert.equal(trench.waves,3);
+  assert.equal(common.waves,0);assert.equal(rare.waves,2);assert.equal(trench.waves,0);
   assert.ok(celebrationFrame("crown",900).fade<trench.fade);
   assert.equal(celebrationFrame("crown",5000).fade,0);
+});
+
+
+test("Rare alone builds a full pressure blackout and opens only on arrival",()=>{
+  for(const kind of ["pearl","frond","lantern","crown",null]){
+    assert.deepEqual(pressureFrame(kind,1),{dim:0,closure:0});
+  }
+  assert.deepEqual(pressureFrame("bloom",0),{dim:0,closure:0});
+  const middle=pressureFrame("bloom",.26),landed=pressureFrame("bloom",1);
+  assert.ok(middle.dim>0&&middle.dim<landed.dim);
+  assert.ok(landed.dim>.75&&landed.closure>.36&&landed.closure<.5);
+  assert.deepEqual(pressureFrame("bloom",.8),landed);
+  assert.deepEqual(pressureReleaseFrame(landed,0),landed);
+  assert.ok(pressureReleaseFrame(landed,360).dim<landed.dim*.2);
+  assert.deepEqual(pressureReleaseFrame(landed,720),{dim:0,closure:0});
+});
+test("pressure holds at earned depth until explicit reveal, then releases; reduced motion skips it",()=>{
+  const keys=["document","innerWidth","innerHeight","devicePixelRatio","addEventListener","matchMedia","requestAnimationFrame","performance"],saved=keys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]);
+  try{
+    for(const reduced of [false,true]){
+      let now=0,frame;const fills=[];
+      const gradient={addColorStop(){}},ctx=new Proxy({},{
+        get(obj,k){if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;
+          if(k==="fillRect")return()=>{if(typeof obj.fillStyle==="string"&&obj.fillStyle.startsWith("rgba(1,3,10,"))fills.push(Number(obj.fillStyle.slice("rgba(1,3,10,".length,-1)))};
+          return obj[k]??(()=>{})}
+      });
+      const globals={document:{getElementById:()=>({getContext:()=>ctx}),hidden:false},innerWidth:1280,innerHeight:800,devicePixelRatio:1,addEventListener:()=>{},matchMedia:()=>({matches:reduced}),requestAnimationFrame:f=>{frame=f},performance:{now:()=>now}};
+      for(const [k,v] of Object.entries(globals))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
+      const scene=createOcean(()=>{});scene.setScreen("reveal");scene.beginPressure("bloom");scene.setDepth(750);
+      now=1600;frame(now);
+      if(reduced){assert.equal(fills.length,0);continue}
+      assert.equal(scene.isSettled(),false);assert.ok(fills.at(-1)>0);
+      scene.releasePressure(); // Early request is ignored.
+      now=3600;frame(now);assert.ok(fills.at(-1)>.75);assert.equal(scene.isSettled(),false);
+      now=3700;frame(now);assert.ok(fills.at(-1)>.75);assert.equal(scene.isSettled(),true);
+      now=3900;frame(now);assert.ok(fills.at(-1)>.75); // No premature reopening
+      scene.releasePressure();now=4260;frame(now);assert.ok(fills.at(-1)<.2);
+      const before=fills.length;now=4650;frame(now);assert.equal(fills.length,before);
+      scene.setScreen("play");now=4800;frame(now);assert.equal(fills.length,before);
+    }
+  }finally{
+    for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}
+  }
+});
+
+test("Trench light grows outward from earned depth and fades without flashing",()=>{
+  const start=trenchLightFrame(0),early=trenchLightFrame(250),peak=trenchLightFrame(1300),end=trenchLightFrame(TRENCH_LIGHT_DURATION);
+  assert.equal(start.strength,0);assert.equal(end.strength,0);
+  assert.ok(early.strength>0&&early.strength<1);
+  assert.equal(peak.strength,1);assert.equal(peak.reach,1);
+  for(const h of [320,768,844,1080]){
+    const anchor=h*.34;
+    assert.ok(trenchGlowAtY(early,anchor,anchor,h)>trenchGlowAtY(early,h,anchor,h));
+    assert.equal(trenchGlowAtY(peak,0,anchor,h),1);
+    assert.equal(trenchGlowAtY(peak,h,anchor,h),1);
+    assert.equal(trenchGlowAtY(end,anchor,anchor,h),0);
+    let previous=0;
+    for(let t=0;t<=1150;t+=20){
+      const g=trenchGlowAtY(trenchLightFrame(t),h*.8,anchor,h);
+      assert.ok(g>=previous-.000001&&g<=1);previous=g;
+    }
+  }
+});
+
+test("Golden canyon renders only on settled Trench rewards, ends cleanly, and respects reduced motion",()=>{
+  const keys=["document","innerWidth","innerHeight","devicePixelRatio","addEventListener","matchMedia","requestAnimationFrame","performance"],saved=keys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]);
+  try{
+    for(const reduced of [false,true])for(const [width,height] of [[1280,800],[390,844]]){
+      let now=0,frame,veins=0,rayBodies=0;
+      const gradient={addColorStop(){}};
+      const ctx=new Proxy({},{get(obj,k){
+        if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;
+        if(k==="stroke")return()=>{if(typeof obj.strokeStyle==="string"&&obj.strokeStyle.startsWith("rgba(255,219,112,"))veins++};
+        if(k==="fill")return()=>{if(obj.fillStyle==="#e5a14c")rayBodies++};
+        return obj[k]??(()=>{});
+      }});
+      const globals={document:{getElementById:()=>({getContext:()=>ctx}),hidden:false},innerWidth:width,innerHeight:height,devicePixelRatio:1,addEventListener:()=>{},matchMedia:()=>({matches:reduced}),requestAnimationFrame:f=>{frame=f},performance:{now:()=>now}};
+      for(const [k,v] of Object.entries(globals))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
+      let reported=0;const ocean=createOcean((_d,_z,d)=>{reported=d});
+      ocean.setScreen("reveal");ocean.setDepth(4500);now=4500;frame(now);
+      assert.equal(reported,4500);assert.equal(ocean.isSettled(),true);
+      ocean.react([255,53,175],true,"bloom");now=5900;frame(now);assert.equal(veins,0);
+      ocean.react([255,215,61],true,"crown");const rays=rayBodies;
+      now=7200;frame(now);assert.equal(reported,4500);
+      if(!reduced){assert.ok(veins>0);assert.equal(rayBodies-rays,1)}else assert.equal(veins,0);
+      const lit=veins;now=9200;frame(now);assert.equal(veins,lit);
+      ocean.react([255,215,61],true,"crown");now=10500;frame(now);
+      if(!reduced)assert.ok(veins>lit);
+      const before=veins;ocean.setScreen("play");now=10600;frame(now);assert.equal(veins,before);
+    }
+  }finally{
+    for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}
+  }
+});
+
+test("Trench procession gathers from all sides and disperses with the golden illumination",()=>{
+  for(const [w,h,count] of [[1280,800,10],[390,844,8]]){
+    const anchor=h*.34,poses=(p,light=null)=>trenchProcessionPoses(p,light,w,h,anchor);
+    assert.equal(poses(0).length,0);
+    const early=poses(.3),gathered=poses(1);
+    assert.ok(early.length>0&&early.length<gathered.length);
+    assert.equal(gathered.length,count);
+    assert.ok(gathered.some(p=>p.x<w*.25));
+    assert.ok(gathered.some(p=>p.x>w*.75));
+    assert.ok(gathered.some(p=>p.y<h*.2));
+    assert.ok(gathered.some(p=>p.y>h*.8));
+    const partial=poses(1,trenchLightFrame(430));
+    assert.ok(partial.length>0);
+    assert.ok(partial.length<gathered.length||partial.some(p=>p.opacity<gathered.find(q=>q.x===p.x&&q.y===p.y).opacity));
+    assert.equal(poses(1,trenchLightFrame(1300)).length,0);
+    assert.equal(trenchProcessionFrame(0).dim,0);
+    assert.ok(trenchProcessionFrame(.4).dim>0);
+    assert.equal(trenchProcessionFrame(1).dim,.36);
+    assert.equal(trenchProcessionFrame(1,trenchLightFrame(1300)).dim,0);
+  }
+});
+
+test("Trench procession holds until arrival, disappears permanently, and cancels on navigation",()=>{
+  const keys=["document","innerWidth","innerHeight","devicePixelRatio","addEventListener","matchMedia","requestAnimationFrame","performance"],saved=keys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]);
+  try{
+    for(const reduced of [false,true]){
+      let now=0,frame,silhouettes=0,mascots=0;
+      const gradient={addColorStop(){}},ctx=new Proxy({},{
+        get(obj,k){
+          if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;
+          if(k==="stroke")return()=>{if(obj.strokeStyle==="rgba(154,207,226,.54)")silhouettes++};
+          if(k==="fill")return()=>{if(obj.fillStyle==="#e5a14c")mascots++};
+          return obj[k]??(()=>{});
+        }
+      });
+      const globals={document:{getElementById:()=>({getContext:()=>ctx}),hidden:false},innerWidth:1280,innerHeight:800,devicePixelRatio:1,addEventListener:()=>{},matchMedia:()=>({matches:reduced}),requestAnimationFrame:f=>{frame=f},performance:{now:()=>now}};
+      for(const [k,v] of Object.entries(globals))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
+      const ocean=createOcean(()=>{});
+      ocean.setScreen("reveal");ocean.reset(3000);
+      ocean.beginTrenchGather(true);ocean.setDepth(4000);
+      now=2000;frame(now);
+      if(reduced){assert.equal(silhouettes,0);assert.equal(ocean.isSettled(),true);continue}
+      assert.ok(silhouettes>0);assert.equal(ocean.isSettled(),false);
+      let before=silhouettes,priorMascots=mascots;
+      now=4200;frame(now);assert.equal(ocean.isSettled(),true);
+      assert.equal(silhouettes-before,10);assert.equal(mascots-priorMascots,1);
+      before=silhouettes;now=4400;frame(now);assert.equal(silhouettes-before,10);
+      ocean.react([255,215,61],true,"crown");
+      before=silhouettes;
+      now=5700;frame(now);assert.equal(silhouettes,before);
+      now=6700;frame(now);assert.equal(silhouettes,before);
+      now=7700;frame(now);assert.equal(silhouettes,before);
+      ocean.reset(4000);ocean.beginTrenchGather(true);ocean.setDepth(5000);
+      now=9700;frame(now);assert.ok(silhouettes>before);
+      before=silhouettes;ocean.setScreen("play");now=9800;frame(now);
+      assert.equal(silhouettes,before);
+    }
+  }finally{
+    for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}
+  }
+});
+
+test("tier pacing gives higher rarities longer descents without changing depth",()=>{
+  for(const [index,kind] of ["pearl","frond","lantern","bloom","crown"].entries()){
+    const ms=depthDuration(1000,2000,kind);
+    assert.equal(ms,[1800,2250,2800,3750,4650][index]);
+    assert.equal(depthFrame(1000,2000,ms,ms),2000);
+    assert.ok(depthFrame(1000,2000,ms-50,ms)<2000);
+    assert.equal(depthDuration(1000,1000,kind),0);
+  }
+});
+test("manta glide eases into and out of movement with a continuous bank",()=>{
+  const start=mantaMotion(0,1000),mid=mantaMotion(.5,1000),end=mantaMotion(1,1000);
+  assert.equal(start.glide,0);assert.equal(mid.glide,1);
+  assert.ok(end.glide<.000001);assert.equal(start.bank,end.bank);
+  assert.ok(mid.bank>start.bank);
+  const reduced=mantaMotion(.5,1000,true);
+  assert.equal(reduced.glide,0);assert.equal(reduced.flap,0);assert.equal(reduced.bob,0);
 });

@@ -43,7 +43,7 @@ export function parseJournal(raw){
     const parsed=JSON.parse(raw);
     if(parsed?.version!==1||!parsed.entries||typeof parsed.entries!=="object")return entries;
     for(const [id,entry] of Object.entries(parsed.entries)){
-      if(!BY_ID.has(id)||!entry||!["daily","practice"].includes(entry.mode)||!validDate(entry.date)||
+      if(!BY_ID.has(id)||!entry||!["daily","practice","archive"].includes(entry.mode)||!validDate(entry.date)||
           !Number.isInteger(entry.depth)||entry.depth<0||entry.depth>10000)continue;
       entries[id]={date:entry.date,mode:entry.mode,depth:entry.depth};
     }
@@ -63,7 +63,7 @@ export function createJournal(storage){
     const fresh=SPECIMENS.filter(s=>s.eligible(stats)&&!Object.hasOwn(entries,s.id));
     if(fresh.length){
       const date=validDate(card.date)?card.date:new Date().toISOString().slice(0,10);
-      for(const s of fresh)entries[s.id]={date,mode:practice?"practice":"daily",depth:stats.depth};
+      for(const s of fresh)entries[s.id]={date,mode:card.archive_source?"archive":practice?"practice":"daily",depth:stats.depth};
       try{
         storage.setItem(JOURNAL_KEY,JSON.stringify({version:1,entries}));
         persistent=true;

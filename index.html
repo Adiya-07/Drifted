@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <title>Drifted — The rarer the answer, the deeper you sink.</title>
 <meta name="description" content="Drifted is a daily South Indian rarity trivia game. Seven prompts, 25 seconds each.">
 <meta name="theme-color" content="#0d2031">
@@ -14,7 +14,7 @@
 <div class="stage" id="stage" data-screen="intro">
 <noscript><p>Drifted needs JavaScript to run.</p></noscript>
 <header class="top" id="top" hidden>
-  <button type="button" id="home" class="brand-home" disabled>drifted.</button>
+  <div class="brand-tools"><button type="button" id="home" class="brand-home" disabled>drifted.</button><button type="button" id="sound-top" class="sound-switch" aria-pressed="true">Sound on</button></div>
   <div class="progress-hud" id="progress-hud" hidden>
     <span id="pcount"></span>
     <ol class="prompt-track" id="prompt-track" aria-label="Prompt progress"></ol>
@@ -31,9 +31,11 @@
     <button class="btn" id="go" type="button" disabled>Cast off</button>
     <button class="btn ghost" id="practice" type="button" disabled>Practice dive</button>
   </div>
+  <button type="button" id="sound-intro" class="sound-switch surface-sound" aria-pressed="true">Sound on</button>
   <div class="surface-links">
     <button class="journal-entry" id="journal-open" type="button"><span aria-hidden="true" class="journal-entry-dot"></span> Discovery journal <span id="journal-count">0 / 12</span></button>
     <button class="journal-entry" id="history-open" type="button">Dive log</button>
+    <button class="journal-entry" id="archive-open" type="button">Archive</button>
   </div>
 </section>
 <section id="s-play" class="play" hidden>
@@ -80,9 +82,18 @@
 </section>
 <section id="s-end" class="end" hidden>
   <p class="kick" id="e-kick">Descent complete</p>
-  <h2 id="e-head" tabindex="-1"></h2>
-  <p class="sub" id="e-sub"></p>
-  <ol class="prompt-track result-track" id="result-track" aria-label="Answer rarity progression"></ol>
+  <div class="result-hero">
+    <h2 id="e-head" tabindex="-1"></h2>
+    <p id="e-zone"></p>
+    <dl class="result-stats"><div><dt>Score</dt><dd id="e-score"></dd></div><div><dt>Correct</dt><dd id="e-correct"></dd></div><div><dt>Best rarity</dt><dd id="e-best"></dd></div></dl>
+    <ol class="prompt-track result-track" id="result-track" aria-label="Answer rarity progression"></ol>
+    <div id="rarity-breakdown" class="rarity-breakdown"></div>
+    <p class="sub" id="e-sub"></p>
+  </div>
+  <div class="panel share">
+    <h3>Share your dive</h3><pre id="sharetxt"></pre>
+    <div class="acts"><button class="btn" id="share-native" type="button" hidden>Share</button><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><small id="copymsg" role="status"></small></div>
+  </div>
   <section class="dive-discoveries" aria-labelledby="discoveries-heading">
     <div class="discovery-head"><h3 id="discoveries-heading">Discovery journal</h3><span id="end-journal-count"></span></div>
     <p id="discovery-summary"></p>
@@ -91,10 +102,7 @@
   </section>
   <div class="panel prof"><h3>Your descent, prompt by prompt</h3><div id="prof"></div></div>
   <div class="panel rows"><h3>What you said</h3><div id="rows"></div></div>
-  <div class="panel share">
-    <h3>Share your dive</h3><pre id="sharetxt"></pre>
-    <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><button class="textlink" id="history-from-end" type="button">Dive log</button><button class="textlink" id="back" type="button">Back to surface</button><small id="copymsg" role="status"></small></div>
-  </div>
+  <nav class="result-nav" aria-label="Dive navigation"><button class="textlink" id="history-from-end" type="button">Dive log</button><button class="textlink" id="archive-from-end" type="button">Archive</button><button class="textlink" id="back" type="button">Back to surface</button></nav>
   <p class="fine" id="nextt"></p><p class="fine" id="result-fine"></p>
 </section>
 <section id="s-journal" class="journal" hidden aria-labelledby="journal-title">
@@ -106,6 +114,19 @@
   <div class="journal-progress" role="progressbar" aria-label="Species discovered" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="journal-progress"><div id="journal-fill"></div></div>
   <p id="journal-storage" class="fine">Saved in this browser only.</p>
   <div id="journal-groups"></div>
+</section>
+<section id="s-archive" class="archive" hidden aria-labelledby="archive-title">
+  <button class="journal-back" id="archive-back" type="button">← Back to surface</button>
+  <h2 id="archive-title" tabindex="-1">Archive<span>.</span></h2>
+  <p class="archive-intro">Replay past dives for free, as often as you like. Archive replays never change daily scores or streaks.</p>
+  <form id="archive-date-form" class="archive-date-form" hidden>
+    <label for="archive-date">Jump to a date</label>
+    <div class="archive-picker"><input id="archive-date" type="date" required><button id="archive-play-date" class="btn" type="submit">Play date</button></div>
+  </form>
+  <p id="archive-status" class="log-status" role="status"></p>
+  <div id="archive-list" class="archive-list" aria-label="Past dives"></div>
+  <button id="archive-more" class="btn ghost archive-more" type="button" hidden>Load earlier dates</button>
+  <p class="archive-note">Original dailies retain their frozen prompts and rarity. Dates not published on this server are reconstructed from the current catalog and clearly marked.</p>
 </section>
 <section id="s-history" class="dive-log" hidden aria-labelledby="history-title">
   <button class="journal-back" id="history-back" type="button">← Back to surface</button>

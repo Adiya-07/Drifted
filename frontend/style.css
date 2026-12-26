@@ -243,3 +243,159 @@ button:disabled{cursor:default;opacity:.56}
 @media(max-width:640px){.log-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.log-stats>div{padding:13px}.surface-links{margin-top:15px}.log-row-depth small{display:block}.log-row-depth{flex-direction:column;align-items:flex-end;gap:0}}
 
 .stage[data-screen="history"]{background:linear-gradient(180deg,#07131ee8,#091b27b8)}
+
+.log-explore-button{margin-top:.7rem;align-self:flex-start}
+.log-explore-lock{display:block;color:var(--muted);margin-top:.6rem}
+.log-explore{margin-top:.8rem;border-top:1px solid #b9d6de30;padding-top:.7rem}
+.log-explore-question{padding:.7rem 0}
+.log-explore-question+ .log-explore-question{border-top:1px solid #b9d6de20}
+.log-explore-question h4{margin:0 0 .35rem;font-size:1rem}
+.log-explore-list{list-style:none;padding:0;margin:.5rem 0 0}
+.log-explore-example{display:flex;justify-content:space-between;align-items:baseline;gap:.7rem;padding:.25rem 0}
+.log-explore-example span:last-child{font-size:.78rem;text-align:right;flex-shrink:0}
+.log-explore-example span:first-child{overflow-wrap:anywhere;min-width:0}
+
+
+/* Bioluminescent expedition: high-contrast interactive ink; rewards radiate
+   out into the sea instead of sitting in a floating interface panel. */
+:root{
+  --bone:#f1fcff;--foam:#5ef4ec;--flare:#ffbf65;
+  --t1:#aabecd;--t2:#2dff81;--t3:#24d3ff;--t4:#ff35af;--t5:#ffd73d;
+  --depth-glow:#54e3ff;--score-glow:#ffc650;
+}
+.brand-tools{grid-column:1;grid-row:1;justify-self:start;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.sound-switch{min-height:32px;padding:4px 9px;border:1px solid #55dada72;border-radius:16px;background:#071c30be;color:#8feef3;font:600 11px/1.3 var(--sans);white-space:nowrap}
+.sound-switch[aria-pressed="false"]{color:#aab9c7;border-color:#8eabbe66}
+.sound-switch:hover{border-color:var(--foam);color:white}
+.surface-sound{margin:14px auto 0;min-height:36px}
+.btn:not(.ghost):not(.next-dive){background:linear-gradient(125deg,#ffd47c,#ffae4d);color:#142234;border-color:#ffe6ab;box-shadow:0 3px 18px #ffb44335}
+.btn:not(.ghost):not(.next-dive):hover:not(:disabled){background:#ffe198}
+.depth-stat b{text-shadow:0 0 9px #38dfff96,0 0 26px #149cfa83}
+.score-stat b{text-shadow:0 0 9px #ffc03788,0 0 22px #e8812588}
+.progress-hud .prompt-track li.ranked{box-shadow:0 0 4px var(--slot),0 0 14px color-mix(in srgb,var(--slot) 72%,transparent)}
+.prompt-box{background:linear-gradient(130deg,#09233cf2,#0b162be9);border-color:#43c6e550;box-shadow:0 12px 36px #020b20a0,inset 0 1px #a0f5ff26}
+.q,.q.long{color:#f4fcff;text-shadow:0 2px 12px #0007}
+.answer-dock{border-color:#40d5e45c;background:#071a2df2}
+.ansrow input{border-color:#3a96b39c;background:#0d2842}
+.ansrow input:focus{border-color:#65f7ed;outline-color:#65f7ed;box-shadow:0 0 15px #26ddf32e}
+.timer{color:#56f4e4;text-shadow:0 0 12px #1decd089}
+.timer.low{color:#ff7e9b;text-shadow:0 0 12px #ff467069}
+.sline .fill{background:linear-gradient(90deg,#22badc,#67ffdc);box-shadow:0 0 8px #2affda}
+.sline.low .fill{background:#ff7e9b}
+.correction-panel{background:#0b2940f7;border-color:#4ae9f1;border-left:3px solid #5effd7;box-shadow:0 0 19px #30dfee38}
+.suggestions .suggestion-primary{color:#b3ffe5;background:#0f3e40;border-color:#4cffc6;box-shadow:0 0 18px #25ffc638}
+.dive-word{font-weight:700;text-shadow:0 0 6px var(--answer-ink),0 0 24px var(--answer-ink),0 3px 15px #010a15;padding:9px 18px}
+.stage[data-screen="reveal"][data-celebration="bloom"]::before,.stage[data-screen="reveal"][data-celebration="crown"]::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 45%,color-mix(in srgb,var(--reward-ink) 31%,transparent) 0,transparent 54%);
+  animation:reward-light 1.6s ease-out both;
+}
+.stage[data-screen="reveal"][data-celebration="crown"]::before{background:radial-gradient(ellipse at 50% 45%,#ffdd594f 0,#c386fa1f 30%,transparent 69%);animation-duration:2.2s}
+@keyframes reward-light{0%{opacity:0;transform:scale(.75)}20%{opacity:1;transform:scale(1.03)}100%{opacity:.57;transform:scale(1)}}
+.reveal-result .stamp{letter-spacing:-.035em;text-shadow:0 0 9px color-mix(in srgb,var(--answer-ink) 65%,transparent),0 0 28px color-mix(in srgb,var(--answer-ink) 48%,transparent)}
+.reveal-result[data-impact="rare"] .stamp,.reveal-result[data-impact="trench"] .stamp{
+  color:var(--answer-ink);text-shadow:0 0 10px color-mix(in srgb,var(--answer-ink) 85%,transparent),0 0 32px color-mix(in srgb,var(--answer-ink) 75%,transparent),0 0 70px color-mix(in srgb,var(--answer-ink) 32%,transparent);
+}
+.reveal-result[data-impact="rare"] .rarity-emblem,.reveal-result[data-impact="trench"] .rarity-emblem{filter:drop-shadow(0 0 10px color-mix(in srgb,var(--answer-ink) 70%,transparent)) drop-shadow(0 0 30px color-mix(in srgb,var(--answer-ink) 47%,transparent))}
+.reveal-result[data-impact="rare"].fresh .rarity-emblem,.reveal-result[data-impact="trench"].fresh .rarity-emblem{animation:emblem-bloom .92s cubic-bezier(.15,.7,.2,1) both}
+.reveal-result[data-impact="trench"].fresh .rarity-emblem{animation-duration:1.3s}
+.reveal-result[data-impact="rare"].fresh .stamp,.reveal-result[data-impact="trench"].fresh .stamp{animation:rarity-land .62s .08s cubic-bezier(.15,.7,.25,1) both}
+@keyframes emblem-bloom{0%{opacity:0;transform:scale(.40) rotate(-13deg)}55%{opacity:1;transform:scale(1.13) rotate(3deg)}100%{opacity:1;transform:none}}
+@keyframes rarity-land{0%{opacity:0;transform:scale(.84) translateY(10px)}65%{opacity:1;transform:scale(1.045)}100%{opacity:1;transform:none}}
+.reveal-result .pts{font-size:clamp(18px,2.35vw,25px);text-shadow:0 0 12px color-mix(in srgb,var(--answer-ink) 65%,transparent)}
+.next-dive{background:#09283c;color:#e0fcff;border:1px solid #5ff1e6;box-shadow:0 0 20px #2deade27;letter-spacing:.02em}
+.next-dive:hover:not(:disabled){border-color:#affff7;background:#14465b}
+@media(max-width:650px){.brand-tools{gap:2px}.sound-switch:not(.surface-sound){min-height:28px;padding:4px 8px}.surface-sound{min-height:36px}.reveal-result .pts{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.stage[data-screen="reveal"]::before{animation:none!important;opacity:.5}}
+
+/* Archive is intentionally a lightweight date selector, separate from the
+   personal dive log. Keep text readable over either surface or trench. */
+.archive{max-width:640px;width:100%;margin:18px auto 44px;display:flex;flex-direction:column;gap:14px}
+.archive h2{font:700 clamp(44px,7vw,68px)/1.05 var(--display);letter-spacing:-.045em;margin:5px 0 0;text-shadow:0 4px 24px #0008}
+.archive h2 span{color:var(--foam)}
+.archive-intro{color:#d4e7ef;font-size:15px;margin:0;max-width:56ch}
+.archive-date-form{padding:15px 17px;border:1px solid #54d4ed60;border-radius:12px;background:#0a2134eb;display:grid;gap:9px}
+.archive-date-form label{color:#ceeff4;font-size:13px;font-weight:700}
+.archive-picker{display:flex;gap:10px;align-items:center}
+.archive-picker input{min-width:0;flex:1;min-height:44px;border:1px solid #69cfd491;background:#102c42;color:#f2fbff;padding:8px 10px;border-radius:7px;font-size:16px}
+.archive-list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.archive-row{display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;border:1px solid #9bdbec42;border-radius:10px;background:linear-gradient(120deg,#0e263de8,#071a2ee8);padding:12px 14px;min-height:66px}
+.archive-row:hover:not(:disabled){border-color:var(--foam);background:#12364ae8}
+.archive-row-date{display:grid;gap:2px;min-width:0}
+.archive-date-label{font-weight:700;color:#e7f9fa;font-size:15px}
+.archive-source{font-size:11px;color:#9db7c8}
+.archive-play{font-weight:700;color:var(--foam);font-size:13px;white-space:nowrap}
+.archive-more{align-self:center}
+.archive-note{color:#b3c8d5;font-size:12px;margin:0}
+@media(max-width:500px){.archive{margin:12px auto 28px}.archive-list{grid-template-columns:1fr}.archive-date-form{padding:12px}.archive-picker .btn{padding:9px 12px}.archive-row{min-height:60px}}
+
+/* Rare pressure surge: keep the sinking answer bright even when the
+   water closes in; dim the HUD modestly rather than hiding information. */
+.stage[data-screen="reveal"][data-pressure="rare"] .top{opacity:.72;transition:opacity .55s ease}
+.stage[data-screen="reveal"][data-pressure="rare"] .dive-word{
+  color:#fff0fa;text-shadow:0 0 8px var(--answer-ink),0 0 24px var(--answer-ink),0 0 45px color-mix(in srgb,var(--answer-ink) 65%,transparent),0 3px 15px #000;
+}
+.stage[data-screen="reveal"][data-pressure="none"] .top{opacity:1;transition:opacity .55s ease-out}
+@media(prefers-reduced-motion:reduce){
+  .stage[data-screen="reveal"][data-pressure="rare"] .top{opacity:1}
+}
+
+/* The Trench procession leaves the falling word luminous and legible. */
+.stage[data-screen="reveal"][data-trench-gather="approach"] .dive-word{
+  color:#fff0bc;text-shadow:0 0 10px #ffd73d,0 0 28px #ffad25,0 3px 15px #010a15
+}
+
+/* Results: the earned depth is the headline, with private detail below the
+   immediately usable spoiler-free share. The existing journal/log remain. */
+.stage[data-screen="end"] .hud{display:none}
+.result-hero{padding:8px 0 16px;display:grid;gap:12px;min-width:0}
+.result-hero #e-head{font:700 clamp(52px,10vw,96px)/.98 var(--display);color:var(--depth-glow);letter-spacing:-.045em;text-shadow:0 0 25px #58ddf348}
+#e-zone{font-size:17px;color:#cee6ec;margin:0}
+.result-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:6px 0 4px;padding:12px 0;border-block:1px solid #a9d6e335}
+.result-stats dt{font-size:12px;color:#b9cfdb}
+.result-stats dd{font:700 clamp(17px,3vw,26px)/1.2 var(--sans);margin:6px 0 0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#e-score{color:var(--score-glow)}
+#e-best{color:var(--best-ink);text-shadow:0 0 15px color-mix(in srgb,var(--best-ink) 40%,transparent)}
+.result-track{gap:7px}.result-track li{flex:1;max-width:44px;height:10px;border-radius:8px}.result-track li.passed,.result-track li.timed_out{height:18px}
+.rarity-breakdown{display:flex;flex-wrap:wrap;gap:7px 12px}
+.rarity-count{color:var(--chip-ink);font-size:12px;font-weight:700}
+.result-nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+.result-nav button{min-height:44px}
+.end .share pre{margin:0 0 12px;font-size:14px;line-height:1.6}
+.stage{padding-left:max(clamp(16px,5vw,76px),env(safe-area-inset-left));padding-right:max(clamp(16px,5vw,76px),env(safe-area-inset-right));padding-bottom:max(26px,env(safe-area-inset-bottom))}
+@media(max-width:650px){
+  .stage{padding: max(10px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+  .stage[data-screen="intro"]{padding:20px 16px}
+  .stage[data-screen="play"]{min-height:100dvh}
+  .play{padding-top:16px}.play-space{min-height:24px}
+  .answer-dock{padding:8px}.ansrow{grid-template-columns:38px minmax(0,1fr) auto;gap:5px}
+  .ansrow .btn{min-height:46px;max-width:95px;white-space:normal;line-height:1.2}
+  .skip{grid-column:1/-1;justify-self:end;min-height:44px;padding:8px 12px}
+  .correction-panel{max-width:100%;margin-bottom:7px}
+  .answer-dock .textlink{min-height:44px}
+  .end{margin-top:10px;gap:12px}
+  .result-hero{gap:9px;padding-bottom:3px}
+  .end .acts .btn{flex:1;padding-inline:10px}
+  .end .prof .zt{font-size:11px}
+  .stage[data-keyboard="open"][data-screen="play"]{min-height:var(--keyboard-height,100dvh)}
+  .stage[data-keyboard="open"] .top{gap:6px}
+  .stage[data-keyboard="open"] .play{padding-top:8px}
+  .stage[data-keyboard="open"] .play-space{min-height:6px}
+  .stage[data-keyboard="open"] .prompt-box{padding:10px 12px}
+  .stage[data-keyboard="open"] .q{font-size:18px}
+  .stage[data-keyboard="open"] .correction-panel{padding:5px 9px}
+}
+@media(max-width:360px){
+  .brand-home{font-size:18px}.hud{gap:7px}.stat b{font-size:19px}
+  .stat>span,.stat small{font-size:10px}
+  .result-stats{gap:5px}
+}
+@media(max-height:460px){
+  .stage[data-screen="play"] .play-space{min-height:6px}
+  .stage[data-screen="play"] .play{padding-top:8px}
+  .stage[data-screen="play"] .prompt-box{padding:8px 12px}
+}
+
+@media(min-width:1000px){
+  .stage[data-screen="play"]{padding-bottom:max(clamp(25px,5vh,60px),env(safe-area-inset-bottom))}
+}

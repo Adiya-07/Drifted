@@ -2,9 +2,9 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 4.4 — Personal dive log
+## Current milestone: Phase 4.5 — Beta corrections and answer exploration
 
-The catalog contains 131 date-versioned questions, 8,036 canonical answers and 4,620 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 131 date-versioned questions, 8,040 canonical answers and 4,646 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -26,6 +26,15 @@ The catalog contains 131 date-versioned questions, 8,036 canonical answers and 4
 These new questions use the lead feature director credit, or original music composition (including guest song and background score credits). Producer/writer-only roles, singing-only credits and recycled tracks alone are not eligible. The date and original language filters are explicit. For example, Eega and Naan Ee share one film ID, while Yuva and Aayutha Ezhuthu are separately filmed productions. Kundapura Kannada is included for Ravi Basrur, and feature-length anthology segments are included for Anirudh.
 
 The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
+
+## Phase 4.5 — Beta corrections and answer exploration
+
+Five reported answer gaps are now covered, alongside further regional spellings.
+The Dive log offers examples from a guest's own expired daily dives, grouped by
+the original frozen rarity tier and marked estimated, calibrating or measured.
+The server rejects exploration of active or future dailies. The game now has optional original event-driven sound effects and brighter tier-specific reveal lighting; there is no background audio. Use Sound on/off to change the locally saved preference.
+The existing discovery journal remains unchanged.
+See [Phase 4.5 notes](docs/phase-4.5-beta-exploration.md) for the pilot checklist.
 
 ## Personal dive log
 
@@ -88,7 +97,7 @@ so 75 points means 750 m and a perfect seven-prompt round is 7,000 m.
 Measured tiers use real frozen answer-frequency data. Before 100 accepted
 observations, the game uses explicitly labelled recognition estimates from
 `engine/rarity_estimates.json` (editorial game balancing, not surveyed popularity).
-All 8,036 current canonical answers have provisional estimates; all 101 ordinary
+All 8,040 current canonical answers have provisional estimates; all 101 ordinary
 prompts support all five reward tiers. From 100 through 699 observations new
 daily challenges and practice blend editorial and measured **game scores** using
 `game-calibration-v1`, moving linearly toward the measured value and rounding
@@ -120,25 +129,36 @@ opening the root HTML directly: a static-only host cannot validate or score the
 daily game. The previous illustrative chart and retired tea artwork are
 available in Git history, not used by the live game.
 
-### Ocean exploration (Phase 3.9)
+### Mariana-inspired trench
 
-The actual earned depth now drives five recognisable, continuously blended
-environments: sunlit kelp and coral, twilight jelly blooms, midnight
-lanternfish and solitary deep-sea life, abyssal hydrothermal vent fields and
-glass sponges, and a constricting hadal canyon with pale organisms and
-mineral ridges. Named depth boundaries are visible in the desktop scene.
-Fixed-depth geological features and nearby creatures pass the camera as it
-descends; distant silhouettes drift more slowly for parallax.
+The upper kilometre keeps the shallow fish schools and occasional distant
+ray; geometric plant, jelly, vent and deep-animal scenery is no longer
+generated. As earned depth increases, world-anchored cliff walls narrow
+into a dark canyon. Layered rock profiles, mineral seams, sparse marine
+snow and the original amber player ray replace dense creature renderings.
+The ray stays within the visible water channel. Zone boundaries and the
+five-tier rarity celebrations remain intact. The geometry is a fictional,
+Mariana-inspired game environment, not a scientific bathymetric map.
+Reduced motion depicts the same depth without the animated descent.
 
-Each daily challenge has a deterministic scene seed, so resuming the same
-daily preserves the environment. Practice uses a new seed per dive. Some
-seeds contain one optional ambient sighting, in the path of the dive if
-the player reaches that depth. Such encounters are purely visual; they do
-not unlock a journal entry, alter rarity, affect score or delay the next
-prompt. The original creatures and terrain are procedurally illustrated
-in Canvas: no outside art or network requests. This is a fictional game
-environment, not a scientific model of where particular species live.
-Reduced motion keeps the scene static and still depicts the earned depth.
+### Free archive
+
+Choose **Archive** from the surface or a result screen. A date picker
+and a paginated list offer unlimited replays of closed dates, with
+25 seconds per prompt, the same answer matching, and the normal descent.
+Actual published dates use their immutable original questions, matching
+rules and rarity snapshots. Missing dates since 1 December 2026 (the
+existing dive-number origin) are marked as reconstructions and separately
+frozen when first opened using the then-current catalog and recognition
+estimates. They are not backdated daily publications.
+
+Archive replays are free and separate from daily scores, player votes,
+streaks and competitive history. They use the practice-style local
+prompt countdown; validation and rarity scoring remain server-side,
+but no authoritative replay scorecard is stored. They can unlock local
+cosmetic journal discoveries, labelled as archive. Today's and future
+dates are rejected by the server using the IST boundary. See
+[archive and trench notes](docs/phase-4.6-archive-trench.md).
 
 ### Discovery Journal (Phase 3.8)
 
@@ -159,7 +179,7 @@ does not carry the collection over. It can also be used with old scorecards
 when they are opened. There is no new network or external asset dependency.
 
 Browser-controller and presentation tests:
-`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs tests/test_world.mjs`.
+`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs tests/test_world.mjs tests/test_sound.mjs`.
 
 ## Quick start
 
@@ -347,7 +367,7 @@ The client should render remaining time from `deadline_at` and `server_time` (UT
 | GET | /streak | Yes | Current and longest streak |
 | GET | /history?limit=14&before=YYYY-MM-DD | Yes | Own lifetime daily stats and completed dive summaries; optional exclusive date cursor |
 
-`GET /health` verifies the HTTP process is responding. Guest requests use the `Authorization: Bearer TOKEN` header. Do not put tokens in URLs or logs. Validation errors are 422, missing/invalid tokens 401, stale/out-of-order submissions 409, invalid report/date requests 400, oversized bodies 413, non-JSON request bodies 415, and exhausted request budgets 429 with `Retry-After`. The API never exposes the private correction queue, answer catalog, publishing controls, session identifiers or full rarity snapshot counts. A successful report returns an acknowledgment, not other players' report details. The matcher and review rules are unchanged: aliases marked pending native-speaker review remain unresolved in strict play.
+`GET /health` verifies the HTTP process is responding. Guest requests use the `Authorization: Bearer TOKEN` header. Do not put tokens in URLs or logs. Validation errors are 422, missing/invalid tokens 401, stale/out-of-order submissions 409, invalid report/date requests 400, oversized bodies 413, non-JSON request bodies 415, and exhausted request budgets 429 with `Retry-After`. The API never exposes the private correction queue, full answer catalog, publishing controls, session identifiers or full rarity snapshot counts. Expired personal dives can expose a bounded set of examples through the authenticated exploration endpoint. A successful report returns an acknowledgment, not other players' report details. The matcher and review rules are unchanged: aliases marked pending native-speaker review remain unresolved in strict play.
 
 ### Server configuration and limits
 

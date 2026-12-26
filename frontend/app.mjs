@@ -1,13 +1,17 @@
-import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,driftWordPose,TIERS} from "./result.mjs";
-import {createOcean} from "./ocean.mjs";
+import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,driftWordPose,TIERS,diveHighlights} from "./result.mjs";
+import {createOcean,depthDuration} from "./ocean.mjs";
+import {createSound,rewardCue} from "./sound.mjs";
 import {paintEmblem} from "./emblems.mjs";
 import {createJournal,SPECIMENS,GROUPS} from "./journal.mjs";
 import {paintSpecimen} from "./specimens.mjs";
 
 const $=id=>document.getElementById(id);
 const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
+const sound=createSound({storage});
+function soundLabel(){for(const id of ["sound-intro","sound-top"]){$(id).textContent=sound.enabled?"Sound on":"Sound off";$(id).setAttribute("aria-pressed",String(sound.enabled))}}
+function soundToggle(){sound.setEnabled(!sound.enabled);soundLabel()}
 const journal=createJournal({getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)});
-const S={journalReturn:"intro",historyReturn:"intro",historyCursor:null,diveDiscoveries:new Set(),token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0};
+const S={archiveReturn:"intro",archiveCursor:null,archiveBounds:null,journalReturn:"intro",historyReturn:"intro",historyCursor:null,diveDiscoveries:new Set(),token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0,clockWarned:false};
 function paintDepth(text,zone,depth){
   S.visibleDepth=depth;
   $("depth").textContent=text+" m";$("zone").textContent=zone;
@@ -26,11 +30,11 @@ function positionWord(progress){
 const ocean=createOcean(paintDepth);
 let practiceWorld=0;
 const diveNumber=date=>Math.round((Date.parse(date+"T00:00:00Z")-Date.UTC(2026,11,1))/864e5)+1;
-function updateDepth(card,{deferScore=false}={}){
+function updateDepth(card,{deferScore=false,kind=null}={}){
   const v=summary(card);
-  $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="practice"?"Practice score":"Score";
+  $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="archive"?"Archive score":S.mode==="practice"?"Practice score":"Score";
   if(!deferScore)$("score").textContent=String(v.points??0);
-  ocean.setDepth(v.depth);
+  ocean.setDepth(v.depth,kind);
 }
 function storeToken(token){S.token=token;storage.set("drifted-guest",token);storage.set("niche-guest",null)}
 async function api(path,{method="GET",body,auth=true}={}){
@@ -42,7 +46,7 @@ async function api(path,{method="GET",body,auth=true}={}){
   return data;
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
-function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
+function show(screen){if(screen!=="reveal"){$("stage").setAttribute("data-pressure","none");$("stage").setAttribute("data-trench-gather","none")}if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history","archive"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history","archive"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){
   $("hint").textContent=text;$("hint").classList.toggle("err",err);
@@ -50,7 +54,7 @@ function hint(text="",err=false){
 }
 function clearAnswer(clear=true){$("sub").textContent="Drop it";S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();$("correction-from").hidden=true;$("correction-from").textContent="";hint();if(clear)$("ans").value=""}
 function remaining(){
-  if(S.mode==="practice"&&S.practice)return S.practice.deadline===null?null:Math.max(0,S.practice.deadline-performance.now());
+  if(S.mode!=="daily"&&S.practice)return S.practice.deadline===null?null:Math.max(0,S.practice.deadline-performance.now());
   if(!S.clock)return null;return remainingMilliseconds(S.clock.deadline,S.clock.server,S.clock.received,performance.now());
 }
 function controls(){
@@ -59,7 +63,9 @@ function controls(){
   for(const btn of $("suggestions").children)btn.disabled=!active;
   $("go").disabled=S.busy||!S.daily;$("practice").disabled=S.busy||!S.daily;
   $("again").disabled=S.busy;$("home").disabled=["play","reveal"].includes(S.screen)||S.busy;$("back").disabled=S.busy;$("next").disabled=S.busy||!S.pending?.ready;
-  for(const id of ["journal-open","journal-from-end","journal-back","history-open","history-from-end","history-back","history-more"])$(id).disabled=S.busy;
+  for(const id of ["journal-open","journal-from-end","journal-back","history-open","history-from-end","history-back","history-more","archive-open","archive-from-end","archive-back","archive-more","archive-date","archive-play-date"])$(id).disabled=S.busy;
+  for(const button of $("archive-list").children)button.disabled=S.busy;
+  $("archive-play-date").disabled=S.busy||!S.archiveBounds?.latest_date;
 }
 async function run(task,retry=null){
   if(S.busy)return;
@@ -67,6 +73,7 @@ async function run(task,retry=null){
   try{await task()}
   catch(err){
     if(err.status===401){storeToken(null);S.card=null;S.practice=null;S.mode="daily";renderIntro();notice("Guest session expired. Cast off again.")}
+    else if(err.code?.startsWith("archive_"))notice(err.message,retry);
     else if(err.status===409&&S.mode==="daily"){notice(err.message+" Refresh to continue.",()=>refresh())}
     else if(err.code==="practice_unavailable"){S.practice=null;renderIntro();notice(err.message,()=>startPractice())}
     else notice(err.message||"Connection lost. Try again.",retry||(()=>refresh()));
@@ -77,6 +84,7 @@ function updateDay(daily){
   S.dayClock={deadline:daily.ends_at,server:daily.server_time,received:performance.now()};
 }
 function renderIntro(){
+  sound.stopAll();
   S.diveDiscoveries.clear();S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.setSeed("surface");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
   const done=S.card?.status==="completed"&&S.card.date===S.daily?.date;
   $("go").textContent=done?"See today's descent":"Cast off";
@@ -94,7 +102,7 @@ function renderTrack(target,count,results,current=null){
   }
 }
 function receiptKey(r){
-  return [S.mode,S.mode==="practice"?"practice":S.card?.challenge_id,r.position,r.outcome,(r.game_rarity??r.estimated_rarity??r.rarity)?.tier_id].join(":");
+  return [S.mode,S.mode==="archive"?S.practice?.challenge_id:S.mode==="practice"?"practice":S.card?.challenge_id,r.position,r.outcome,(r.game_rarity??r.estimated_rarity??r.rarity)?.tier_id].join(":");
 }
 function reactToReceipt(r,view){
   const key=receiptKey(r);
@@ -108,7 +116,11 @@ function finishReveal(){
   S.pending.ready=true;
   // The visual payoff lands with the score reveal, not before it.
   const last=S.pending.card.results.at(-1),view=receiptView(last);
-  reactToReceipt(last,view);
+  sound.stop("descent");
+  ocean.releasePressure();
+  $("stage").setAttribute("data-pressure","none");
+  $("stage").setAttribute("data-trench-gather","none");
+  if(reactToReceipt(last,view)){const cue=rewardCue(view,last.outcome);if(cue)void sound.play(cue);}
   const fresh=logDiscoveries(S.pending.card,S.pending.practice);
   $("encounter-notice").hidden=!fresh.length;
   if(fresh.length){
@@ -118,6 +130,8 @@ function finishReveal(){
   }else $("encounter-text").textContent="";
   const score=$("score");score.textContent=String(summary(S.pending.card).points??0);
   $("stage").setAttribute("data-descent","settled");
+  $("stage").setAttribute("data-celebration",view.emblem||"none");
+  $("stage").style.setProperty("--reward-ink",view.color);
   if(view.points>0){score.classList.toggle("score-bump",false);void score.offsetWidth;score.classList.toggle("score-bump",true)}
   renderTrack($("prompt-track"),S.pending.card.question_count,S.pending.card.results);
   $("dive-progress").hidden=true;$("reveal").hidden=false;$("next").hidden=false;
@@ -129,9 +143,20 @@ function showReveal(card,{practice=false}={}){
   if(!r){renderEnd(card,{practice});return}
   const view=receiptView(r),key=receiptKey(r);
   if(S.screen==="reveal"&&S.pending?.key===key){S.pending.card=card;finishReveal();return}
-  S.pending={card,practice,key,ready:false,startDepth:S.visibleDepth,endDepth:summary(card).depth};
-  show("reveal");clearAnswer();$("dive-progress").hidden=false;
+  // A restored reveal starts at the actual depth before this answer, not
+  // at the surface or an intermediate animation frame after a reload.
+  const endDepth=summary(card).depth,startDepth=Math.max(0,endDepth-metres(view.points));
+  if(Math.abs(S.visibleDepth-startDepth)>.001)ocean.reset(startDepth);
+  S.pending={card,practice,key,ready:false,startDepth,endDepth};
+  show("reveal");$("ans").blur?.();clearAnswer();$("dive-progress").hidden=false;
   $("stage").setAttribute("data-descent","moving");
+  const pressure=r.outcome==="accepted"&&view.emblem==="bloom"&&S.pending.endDepth>S.pending.startDepth;
+  $("stage").setAttribute("data-pressure",pressure?"rare":"none");
+  ocean.beginPressure(pressure?"bloom":null);
+  const gathering=r.outcome==="accepted"&&view.emblem==="crown"&&S.pending.endDepth>S.pending.startDepth;
+  $("stage").setAttribute("data-trench-gather",gathering?"approach":"none");
+  ocean.beginTrenchGather(gathering);
+  $("stage").setAttribute("data-celebration","none");
   $("score").classList.toggle("score-bump",false);
   $("score").textContent=String(Math.max(0,(summary(card).points??0)-view.points));
   $("pcount").textContent="Prompt "+r.position+" of "+card.question_count;
@@ -150,10 +175,13 @@ function showReveal(card,{practice=false}={}){
   $("rpts").textContent="+"+view.points+" points · +"+fmt(metres(view.points))+" m";
   $("rdeep").textContent=view.frequency;
   $("next").textContent=card.status==="completed"?"View results":"Next prompt";
-  updateDepth(card,{deferScore:true});finishReveal();controls();
+  updateDepth(card,{deferScore:true,kind:view.emblem||(view.points>0?"pearl":null)});
+  if(!ocean.isSettled()&&view.points>0)void sound.play("descent",{duration:depthDuration(S.pending.startDepth,S.pending.endDepth,view.emblem||"pearl")});
+  finishReveal();controls();
 }
 async function nextPrompt(){
   const pending=S.pending;if(S.busy||S.screen!=="reveal"||!pending?.ready)return;
+  sound.stopAll();void sound.play("launch");
   if(pending.card.status==="completed"){S.pending=null;renderEnd(pending.card,{practice:pending.practice});return}
   if(pending.practice){S.pending=null;practiceQuestion();return}
   await run(async()=>{
@@ -162,15 +190,15 @@ async function nextPrompt(){
   },()=>nextPrompt());
 }
 function question(q,n,ranked,receipt){
-  S.pending=null;show("play");$("stage").setAttribute("data-descent","settled");$("pcount").textContent="Prompt "+q.position+" of "+n;
-  $("pprac").hidden=S.mode!=="practice";$("pprac").textContent="Practice";
-  const qel=$("q"),key=[S.mode,S.card?.challenge_id,q.position,q.question_id].join(":");
+  S.pending=null;show("play");$("stage").setAttribute("data-celebration","none");$("stage").setAttribute("data-descent","settled");$("pcount").textContent="Prompt "+q.position+" of "+n;
+  $("pprac").hidden=S.mode==="daily";$("pprac").textContent=S.mode==="archive"?"Archive · "+historyDate(S.practice.date)+(S.practice.source==="reconstructed"?" · Reconstructed":""):"Practice";
+  const qel=$("q"),key=[S.mode,S.mode==="archive"?S.practice?.challenge_id:S.card?.challenge_id,q.position,q.question_id].join(":");
   qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";$("scope-details").hidden=!q.accepted_scope;$("scope-details").open=false;
-  if(key!==S.lastPromptKey){S.lastPromptKey=key;qel.classList.toggle("fresh",false);void qel.offsetWidth;qel.classList.toggle("fresh",true)}
-  const results=S.mode==="practice"?S.practice.results:S.card.results;
+  if(key!==S.lastPromptKey){S.clockWarned=false;S.lastPromptKey=key;qel.classList.toggle("fresh",false);void qel.offsetWidth;qel.classList.toggle("fresh",true)}
+  const results=S.mode!=="daily"?S.practice.results:S.card.results;
   const trackKey=key+":"+results.map(r=>r.outcome+":"+(r.game_rarity??r.estimated_rarity??r.rarity)?.tier_id).join(",");
   if(trackKey!==S.trackKey){S.trackKey=trackKey;renderTrack($("prompt-track"),n,results,q.position)}
-  const feedback=$("legacy-feedback");feedback.hidden=!receipt||S.mode==="practice"||S.card?.reveal_mode;
+  const feedback=$("legacy-feedback");feedback.hidden=!receipt||S.mode!=="daily"||S.card?.reveal_mode;
   if(!feedback.hidden){const v=receiptView(receipt);feedback.textContent=v.name+(v.answer?" · "+v.answer:"")+" · +"+v.points+" points"}
   updateClock();controls();
 }
@@ -203,12 +231,14 @@ async function refresh(){
   },()=>refresh());
 }
 async function startDaily(){
+  void sound.prepare();void sound.play("launch");
   await run(async()=>{
     S.mode="daily";await guest();const card=await api("/daily/start",{method:"POST",body:{locale:"en"}});
     S.diveDiscoveries.clear();ocean.reset();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;applyCard(card,card.server_time,{clear:true});
   },()=>refresh());
 }
 function unresolved(match,raw,body){
+  void sound.play(match.status==="confirm"||match.status==="ambiguous"?"correction":"invalid");
   clearAnswer(false);
   const candidates=match.candidates||[];
   if(match.status==="confirm"&&candidates.length===1){
@@ -248,7 +278,7 @@ function unresolved(match,raw,body){
     }
   }
   if(["not_found","confirm","ambiguous"].includes(match.status)){
-    S.report=S.mode==="daily"?{challenge_id:body.challenge_id,position:body.position,answer:raw}:{question_id:body.question_id,answer:raw};
+    S.report=S.mode==="daily"?{challenge_id:body.challenge_id,position:body.position,answer:raw}:S.mode==="archive"?{date:body.date,challenge_id:body.challenge_id,position:body.position,answer:raw}:{question_id:body.question_id,answer:raw};
     $("report").hidden=false;
   }
 }
@@ -256,7 +286,7 @@ function unresolved(match,raw,body){
 async function submit(skip=false){
   if(S.busy||S.screen!=="play"||remaining()===0)return;
   const raw=$("ans").value.trim();if(!skip&&!raw)return;
-  if(S.mode==="practice")return practiceSubmit(skip,raw);
+  if(S.mode!=="daily")return practiceSubmit(skip,raw);
   if(S.card?.status!=="in_progress")return;
   const body={challenge_id:S.card.challenge_id,position:S.card.current_question.position,locale:"en"};
   if(!skip)body.answer=raw;
@@ -269,18 +299,19 @@ async function submit(skip=false){
 async function report(){
   if(S.busy||!S.report||remaining()===0)return;
   const body=S.report;await run(async()=>{
-    await api(S.mode==="practice"?"/practice/report":"/daily/report",{method:"POST",body});clearAnswer(false);hint("Thanks! We’ll review this answer. Try another or skip.");
+    await api(S.mode==="archive"?"/archive/report":S.mode==="practice"?"/practice/report":"/daily/report",{method:"POST",body});clearAnswer(false);hint("Thanks! We’ll review this answer. Try another or skip.");
   },()=>report());
 }
 function updateClock(){
   if(S.screen==="play"){
     const ms=remaining(),seconds=ms===null?null:Math.ceil(ms/1000);
-    const duration=S.mode==="practice"?25000:S.card.timer_mode==="round"?S.card.duration_seconds*1000:(S.card.question_duration_seconds??25)*1000;
+    const duration=S.mode!=="daily"?(S.practice?.duration??25000):S.card.timer_mode==="round"?S.card.duration_seconds*1000:(S.card.question_duration_seconds??25)*1000;
     const f=ms===null?1:Math.max(0,Math.min(1,ms/duration));
     $("sfill").style.transform="scaleX("+f+")";$("secs").textContent=seconds===null?"Untimed":seconds+"s";
     const low=seconds!==null&&seconds<=(S.card?.timer_mode==="round"&&S.mode==="daily"?30:5);$("sline").classList.toggle("low",low);$("timer").classList.toggle("low",low);
+    if(seconds!==null&&seconds>0&&low&&!S.clockWarned){S.clockWarned=true;void sound.play("warning")}
     if(ms===0&&!S.busy){
-      if(S.mode==="practice")expirePractice();
+      if(S.mode!=="daily")expirePractice();
       else if(!S.expiry){S.expiry=true;void refresh()}
     }
   }
@@ -291,6 +322,7 @@ function updateClock(){
   }
 }
 async function startPractice(){
+  void sound.prepare();void sound.play("launch");
   await run(async()=>{
     await guest();const data=await api("/practice/prompts");
     if(!data.questions.length){notice("No spare practice prompts are available today.");return}
@@ -300,13 +332,13 @@ async function startPractice(){
 function practiceQuestion(){
   const p=S.practice,q=p.questions[p.results.length];clearAnswer();
   if(!q){renderEnd(practiceCard(),{practice:true});return}
-  p.deadline=performance.now()+25000;updateDepth(practiceCard());
+  p.deadline=performance.now()+(p.duration??25000);updateDepth(practiceCard());
   question({...q,position:p.results.length+1},p.questions.length,false,null);
   $("ans").focus({preventScroll:true});
 }
 function practiceCard(){
   const p=S.practice,ranked=p.results.filter(r=>r.rarity?.points!=null);
-  return {date:S.daily?.date,question_count:p.questions.length,ranked_questions:ranked.length,
+  return {date:p.date??S.daily?.date,...(S.mode==="archive"?{archive_source:p.source,challenge_id:p.challenge_id}:{}),question_count:p.questions.length,ranked_questions:ranked.length,
     total_points:ranked.length?ranked.reduce((n,r)=>n+r.rarity.points,0):null,
     game_score:p.results.reduce((n,r)=>n+r.game_points,0),starter_answers:p.results.filter(r=>r.points_basis==="starter").length,estimated_answers:p.results.filter(r=>r.points_basis==="estimate").length,blended_answers:p.results.filter(r=>r.points_basis==="blended").length,
     accepted:p.results.filter(r=>r.outcome==="accepted").length,results:p.results,status:p.results.length===p.questions.length?"completed":"in_progress"};
@@ -322,11 +354,13 @@ async function practiceSubmit(skip,raw){
   const p=S.practice,q=p.questions[p.results.length],position=p.results.length;
   if(skip){recordPractice("passed");return}
   await run(async()=>{
-    const data=await api("/practice/check",{method:"POST",body:{question_id:q.question_id,answer:raw}});
+    const archived=S.mode==="archive";
+    const body=archived?{date:p.date,challenge_id:p.challenge_id,position:position+1,answer:raw,locale:"en"}:{question_id:q.question_id,answer:raw};
+    const data=await api(archived?"/archive/check":"/practice/check",{method:"POST",body});
     if(p!==S.practice||position!==p.results.length)return;
     if(performance.now()>=p.deadline){expirePractice();return}
     if(data.match.status==="accepted"){recordPractice("accepted",data)}
-    else unresolved(data.match,raw,{question_id:q.question_id});
+    else unresolved(data.match,raw,body);
   },()=>{if(remaining()===0)expirePractice();else void practiceSubmit(false,raw)});
 }
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
@@ -386,6 +420,62 @@ function closeJournal(){
 }
 const historyNumber=(value)=>value===null?"—":fmt(value);
 const historyDate=(day)=>new Intl.DateTimeFormat("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(day+"T00:00:00Z"));
+function renderArchive(data,{append=false}={}){
+  S.archiveBounds=data;S.archiveCursor=data.next_before??null;
+  const list=$("archive-list");if(!append)list.replaceChildren();
+  const input=$("archive-date");input.setAttribute("min",data.earliest_date);
+  input.setAttribute("max",data.latest_date??data.earliest_date);
+  if(!append)input.value=data.latest_date??"";
+  $("archive-date-form").hidden=!data.latest_date;
+  for(const entry of data.dates){
+    const button=node("button","archive-row");button.type="button";
+    const dateLabel=node("span","archive-date-label",historyDate(entry.date));
+    const status=node("small","archive-source",entry.source==="published"?"Original daily":entry.source==="reconstructed"?"Reconstructed": "Reconstruct on play");
+    const detail=node("span","archive-row-date");detail.append(dateLabel,status);
+    button.append(detail,node("span","archive-play","Play →"));
+    button.addEventListener("click",()=>startArchive(entry.date));
+    list.append(button);
+  }
+  $("archive-status").textContent=list.children.length?"":"No past dives are available yet.";
+  $("archive-more").hidden=!S.archiveCursor;
+}
+async function loadArchive(before=null){
+  if(S.screen!=="archive"||S.busy)return;
+  $("archive-status").textContent="Loading past dives…";
+  await run(async()=>{
+    await guest();
+    const data=await api("/archive"+(before?"?before="+encodeURIComponent(before):""));
+    renderArchive(data,{append:before!==null});
+  },()=>loadArchive(before));
+  if(S.screen==="archive"&&$("archive-status").textContent==="Loading past dives…")$("archive-status").textContent="Could not load the archive.";
+}
+function openArchive(){
+  if(S.busy||!["intro","end"].includes(S.screen))return;
+  S.archiveReturn=S.screen;S.archiveCursor=null;S.archiveBounds=null;
+  $("archive-list").replaceChildren();$("archive-more").hidden=true;$("archive-date-form").hidden=true;
+  $("archive-back").textContent=S.archiveReturn==="end"?"← Back to dive results":"← Back to surface";
+  show("archive");$("archive-title").focus({preventScroll:true});controls();
+  return loadArchive();
+}
+function closeArchive(){
+  if(S.busy||S.screen!=="archive")return;
+  show(S.archiveReturn==="end"?"end":"intro");controls();
+  $(S.archiveReturn==="end"?"archive-from-end":"archive-open").focus({preventScroll:true});
+}
+async function startArchive(date){
+  if(S.busy||!/^\d{4}-\d{2}-\d{2}$/.test(date??""))return;
+  void sound.prepare();void sound.play("launch");
+  await run(async()=>{
+    await guest();
+    const data=await api("/archive/start",{method:"POST",body:{date}});
+    if(!data.questions.length)throw Error("No prompts for this archive dive.");
+    S.diveDiscoveries.clear();S.mode="archive";
+    S.practice={questions:data.questions,results:[],deadline:null,date:data.date,source:data.source,
+        challenge_id:data.challenge_id,duration:data.question_duration_seconds*1000};
+    S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
+    ocean.setSeed("archive:"+data.challenge_id);ocean.reset();practiceQuestion();
+  },()=>startArchive(date));
+}
 function historySlot(slot){
   const tier=Object.hasOwn(TIERS,slot.tier)?TIERS[slot.tier]:null;
   let name,color,state,symbol;
@@ -402,7 +492,8 @@ function historySlot(slot){
   item.style.setProperty("--slot",color);item.title=name;item.setAttribute("aria-label",name);
   return item;
 }
-function historyRow(dive){
+function historyRow(dive,today){
+
   const item=node("article","log-row"),main=node("div","log-row-main"),identity=node("div","log-row-identity"),depth=node("div","log-row-depth");
   const time=node("time","",historyDate(dive.date));time.setAttribute("datetime",dive.date);
   identity.append(time,node("small","",dive.accepted+"/"+dive.question_count+" correct"));
@@ -414,7 +505,43 @@ function historyRow(dive){
   track.append(fill);item.append(track);
   const slots=node("ol","prompt-track log-tier-track");slots.setAttribute("aria-label","Answer rarity progression");
   for(const slot of dive.slots)slots.append(historySlot(slot));
-  item.append(slots);return item;
+  item.append(slots);
+  if(dive.date>=today){
+    item.append(node("small","log-explore-lock","Answer exploration opens after midnight IST."));
+  }else{
+    const button=node("button","textlink log-explore-button","Explore answers");
+    button.type="button";button.setAttribute("aria-expanded","false");
+    const panel=node("div","log-explore");panel.hidden=true;
+    let loaded=false;
+    button.addEventListener("click",async()=>{
+      if(!panel.hidden){panel.hidden=true;button.setAttribute("aria-expanded","false");return}
+      panel.hidden=false;button.setAttribute("aria-expanded","true");
+      if(loaded)return;
+      button.disabled=true;panel.textContent="Loading examples…";
+      try{
+        const data=await api("/history/explore?date="+encodeURIComponent(dive.date));
+        panel.replaceChildren();
+        for(const q of data.questions){
+          const section=node("section","log-explore-question");
+          section.append(node("h4","",q.prompt),node("small","",q.your_answer?"Your answer: "+q.your_answer:"No accepted answer"));
+          const list=node("ul","log-explore-list");
+          for(const example of q.examples){
+            const tier=TIERS[example.tier],row=node("li","log-explore-example");
+            const basis={estimate:"Estimated",blended:"Calibrating",rarity:"Measured",unranked:"Unranked"}[example.basis];
+            const label=node("span","",(tier?tier.name+" · ":"")+basis);
+            if(tier)label.style.color=tier.color;
+            row.append(node("span","",example.name),label);list.append(row);
+          }
+          if(!q.examples.length)section.append(node("small","","No alternative examples."));
+          section.append(list);panel.append(section);
+        }
+        loaded=true;
+      }catch(err){panel.textContent=err.message||"Could not load examples.";panel.append(node("small",""," Close and reopen to retry."))}
+      finally{button.disabled=false}
+    });
+    item.append(button,panel);
+  }
+  return item;
 }
 function showHistoryData(data,{append=false}={}){
   const stats=data.stats;
@@ -427,7 +554,7 @@ function showHistoryData(data,{append=false}={}){
   $("history-completed").textContent=historyNumber(stats.completed_rounds);
   $("history-correct").textContent=fmt(stats.accepted_answers)+" correct answers";
   const list=$("history-list");if(!append)list.replaceChildren();
-  for(const dive of data.dives)list.append(historyRow(dive));
+  for(const dive of data.dives)list.append(historyRow(dive,data.date));
   $("history-content").hidden=false;
   $("history-list-heading").hidden=!list.children.length;
   $("history-status").textContent=list.children.length?"":"Complete a daily dive to start your log.";
@@ -468,22 +595,41 @@ function renderDiveDiscoveries(card,practice){
   }
 }
 function renderEnd(card,{practice=false}={}){
-  const s=summary(card);S.pending=null;show("end");updateDepth(card);
+  const s=summary(card),archived=Boolean(card.archive_source);S.pending=null;show("end");updateDepth(card);
   const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
   renderTrack($("result-track"),s.count,card.results);renderDiveDiscoveries(card,practice);
-  $("e-kick").textContent=practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
-  $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
-  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct · historical unranked round.":fmt(s.depth)+" m · "+s.points+" of "+s.maximum+" points · "+s.accepted+"/"+s.count+" correct."+(s.starter?" "+s.starter+" starter answers (rarity unmeasured).":"")+(s.estimated?" "+s.estimated+" estimated rarity answers.":"")+(s.blended?" "+s.blended+" calibrating rarity answers.":"");
-  $("prof").parentElement.hidden=s.unranked;$("prof").innerHTML=s.unranked?"":profileMarkup(card);
+  $("e-kick").textContent=archived?"Archive · "+historyDate(card.date)+" · "+(card.archive_source==="published"?"Original daily":"Reconstructed"):practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
+  $("e-head").textContent=s.unranked?"Descent logged":fmt(s.depth)+" m";
+  $("e-zone").textContent=s.unranked?"Historical unranked round":zoneOf(s.depth).name+" zone";
+  $("e-score").textContent=s.unranked?"—":s.points+" / "+s.maximum;
+  $("e-correct").textContent=s.accepted+" / "+s.count;
+  const highlights=diveHighlights(card);
+  $("e-best").textContent=highlights.best?.name??"—";
+  $("e-best").style.setProperty("--best-ink",highlights.best?.color??"var(--muted)");
+  const breakdown=$("rarity-breakdown");breakdown.replaceChildren();
+  for(const group of highlights.groups){
+    const chip=node("span","rarity-count",group.name+" ×"+group.count);
+    chip.style.setProperty("--chip-ink",group.color);breakdown.append(chip);
+  }
+  breakdown.hidden=!highlights.groups.length;
+  $("share-native").hidden=typeof navigator.share!=="function";
+  $("e-sub").textContent=s.unranked?"No measured depth is available for this round.":(s.starter?" "+s.starter+" starter "+(s.starter===1?"answer":"answers")+" (rarity unmeasured).":"")+(s.estimated?" "+s.estimated+" estimated rarity "+(s.estimated===1?"answer.":"answers."):"")+(s.blended?" "+s.blended+" calibrating rarity "+(s.blended===1?"answer.":"answers."):"");
+  $("e-sub").hidden=!$("e-sub").textContent;
+  $("prof").parentElement.hidden=s.unranked;$("prof").innerHTML=s.unranked?"":profileMarkup(card,{compact:window.innerWidth<=650});
   const rows=$("rows");rows.replaceChildren();
   for(const r of card.results){
     const v=receiptView(r),row=node("div","row"),details=node("div","t"),chip=node("span","chip",v.name);
     chip.style.color=v.color;details.append(node("small","",r.prompt||"Prompt "+r.position),node("span","",r.outcome==="accepted"?v.answer:"No answer logged"));
     if(v.frequency)details.append(node("small","",v.frequency));row.append(node("span","n",String(r.position).padStart(2,"0")),details,chip,node("span","p","+"+v.points));rows.append(row);
   }
-  $("sharetxt").textContent=shareText(card,{practice});$("copymsg").textContent="";$("nextt").hidden=practice;
-  $("result-fine").textContent=practice?"Practice does not affect daily scores, counts or streaks. Estimated and calibrating tiers are provisional.":"Measured tiers use player responses; estimated and calibrating tiers are provisional.";
+  $("sharetxt").textContent=shareText(card,{practice});$("again").textContent=archived?"Replay this date":"Practice dive";$("copymsg").textContent="";$("nextt").hidden=practice;
+  $("result-fine").textContent=archived?"Archive replay does not affect daily scores, votes or streaks. "+(card.archive_source==="reconstructed"?"This date was reconstructed from the catalog at first replay. ":"")+"Estimated and calibrating tiers are provisional.":practice?"Practice does not affect daily scores, counts or streaks. Estimated and calibrating tiers are provisional.":"Measured tiers use player responses; estimated and calibrating tiers are provisional.";
   $("e-head").focus({preventScroll:true});controls();
+}
+async function share(){
+  if(typeof navigator.share!=="function")return copy();
+  try{await navigator.share({title:"Drifted",text:$("sharetxt").textContent});$("copymsg").textContent="Shared."}
+  catch(err){if(err?.name!=="AbortError")await copy()}
 }
 async function copy(){
   const text=$("sharetxt").textContent;
@@ -491,13 +637,31 @@ async function copy(){
   catch{const range=document.createRange();range.selectNodeContents($("sharetxt"));const sel=getSelection();sel.removeAllRanges();sel.addRange(range);$("copymsg").textContent="Selected. Copy it with your keyboard."}
 }
 function surface(){if(S.busy||["play","reveal"].includes(S.screen))return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
-$("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",startPractice);
+soundLabel();
+for(const id of ["sound-intro","sound-top"])$(id).addEventListener("click",soundToggle);
+document.addEventListener("pointerdown",()=>{void sound.prepare()},{passive:true});
+document.addEventListener("keydown",()=>{void sound.prepare()});
+$("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",()=>S.mode==="archive"?startArchive(S.practice?.date):startPractice());
 $("journal-open").addEventListener("click",openJournal);$("journal-from-end").addEventListener("click",openJournal);$("journal-back").addEventListener("click",closeJournal);
+$("archive-open").addEventListener("click",openArchive);$("archive-from-end").addEventListener("click",openArchive);$("archive-back").addEventListener("click",closeArchive);
+$("archive-more").addEventListener("click",()=>S.archiveCursor&&loadArchive(S.archiveCursor));
+$("archive-date-form").addEventListener("submit",e=>{e.preventDefault();void startArchive($("archive-date").value)});
 $("history-open").addEventListener("click",openHistory);$("history-from-end").addEventListener("click",openHistory);$("history-back").addEventListener("click",closeHistory);$("history-more").addEventListener("click",()=>S.historyCursor&&loadHistory(S.historyCursor));
 $("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
 $("ans").addEventListener("input",()=>clearAnswer(false));
 $("f").addEventListener("submit",e=>{e.preventDefault();void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
-$("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);
+$("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);$("share-native").addEventListener("click",share);
+// On mobile, the software keyboard can shrink only the visual viewport.
+const viewport=window.visualViewport;
+function fitKeyboard(){
+  const height=viewport?.height,layoutHeight=window.innerHeight;
+  const keyboard=Number.isFinite(height)&&viewport.scale===1&&layoutHeight-height>100;
+  $("stage").setAttribute("data-keyboard",keyboard?"open":"closed");
+  if(keyboard)$("stage").style.setProperty("--keyboard-height",Math.round(height)+"px");
+}
+viewport?.addEventListener?.("resize",fitKeyboard);
+viewport?.addEventListener?.("scroll",fitKeyboard,{passive:true});
+fitKeyboard();
 setInterval(updateClock,100);
-document.addEventListener("visibilitychange",()=>{if(!document.hidden&&["play","reveal"].includes(S.screen)&&S.mode==="daily"&&!S.busy)void refresh();else if(!document.hidden)updateClock()});
+document.addEventListener("visibilitychange",()=>{if(document.hidden){sound.stopAll();return}if(!document.hidden&&["play","reveal"].includes(S.screen)&&S.mode==="daily"&&!S.busy)void refresh();else if(!document.hidden)updateClock()});
 updateJournalCount();void refresh();

@@ -35,7 +35,7 @@ class CatalogTests(unittest.TestCase):
                     "culture-harvest-festivals":6,"religion-vishnu-avatars":11,
                     "religion-tamil-temples":20,"lifestyle-chennai-malls":23,
                     "lifestyle-south-indian-restaurants":40,
-                    "casual-asia":50,"casual-clothing":91,"casual-drinks":90,"casual-europe":52,
+                    "casual-asia":50,"casual-clothing":124,"casual-drinks":90,"casual-europe":52,
                     "casual-film-crew":72,"casual-film-genres":57,"casual-flowers":86,
                     "casual-footwear-types":61,"casual-fruits":83,"casual-indian-festivals":77,
                     "casual-indian-snacks":101,"casual-indian-sweets":86,"casual-instruments":91,
@@ -47,36 +47,110 @@ class CatalogTests(unittest.TestCase):
                     "p4-dairy":35,"p4-dog-breeds":43,"p4-dosa-types":35,"p4-egg-dishes":36,
                     "p4-fish":61,"p4-furniture":36,"p4-game-genres":44,"p4-gemstones":39,
                     "p4-grooming":37,"p4-hand-tools":37,"p4-headwear":37,"p4-ice-cream":38,
-                    "p4-indian-dances":44,"p4-indian-garments":39,"p4-indian-languages":49,"p4-indian-rivers":58,
+                    "p4-indian-dances":93,"p4-indian-garments":57,"p4-indian-languages":49,"p4-indian-rivers":58,
                     "p4-insects":40,"p4-jewellery":31,"p4-marine-animals":48,"p4-music-genres":48,
                     "p4-north-america":23,"p4-nuts-seeds":30,"p4-pulses":32,"p4-reptiles":38,
                     "p4-rice-dishes":37,"p4-sauces":37,"p4-south-districts":144,"p4-state-capitals":27,
                     "p4-trees":41,"p4-tv-genres":41,"p4-wild-mammals":49,
-                    "p41-india-breads":50,"p41-india-cities":556,"p41-india-cricketers":191,
+                    "p41-india-breads":50,"p41-india-cities":557,"p41-india-cricketers":191,
                     "p41-india-deities":93,"p41-india-monuments":122,"p41-india-parks":98,
                     "p41-south-actors":235,"p41-south-actresses":185,"p41-south-chutneys":35,
-                    "p41-south-cities":157,"p41-south-coast":58,"p41-south-composers":115,
-                    "p41-south-curries":62,"p41-south-dances":35,"p41-south-directors":229,
+                    "p41-south-cities":158,"p41-south-coast":58,"p41-south-composers":118,
+                    "p41-south-curries":62,"p41-south-dances":58,"p41-south-directors":229,
                     "p41-south-festivals":56,"p41-south-games":28,"p41-south-rice":41,
                     "p41-south-rivers":54,"p41-south-sarees":25,"p41-south-singers":147,
                     "p41-south-snacks":61,"p41-south-sweets":55,"p41-south-temples":66,
                     "p42-biryani":23,"p42-ipl-teams":15,"p42-south-airports":27,
-                    "p42-south-crafts":41,"p42-south-forts":27,"p42-south-idli":24,
+                    "p42-south-crafts":41,"p42-south-forts":27,"p42-south-idli":25,
                     "p42-south-instruments":36,"p42-south-lakes":39,"p42-south-malls":42,
-                    "p42-south-payasam":20,"p42-south-pickles":26,"p42-south-waterfalls":62,
-                    "p42-t20-teams":25}
+                    "p42-south-payasam":20,"p42-south-pickles":26,"p42-south-waterfalls":63,
+                    "p42-t20-teams":25, "p5-clothing-brands":96, "p5-elements":118,
+                    "p5-india-hill-stations":53, "p5-trousers-shorts":43}
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 8036)
-        self.assertEqual(audit(self.catalog)["total_aliases"], 4620)
+        self.assertEqual(audit(self.catalog)["total_answers"], 8476)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 4865)
+
+    def test_phase5_new_catalog_regressions(self):
+        from engine.estimates import for_question
+        lookup={q["id"]:q for q in self.catalog["questions"]}
+        for qid, raw, canonical in [
+            ("p5-elements","H","Hydrogen"),
+            ("p5-elements","Og","Oganesson"),
+            ("p5-elements","Sulphur","Sulfur"),
+            ("p5-elements","Aluminum","Aluminium"),
+            ("p5-clothing-brands","Reliance Trends","Trends"),
+            ("p5-clothing-brands","USPA","U.S. Polo Assn."),
+            ("p5-india-hill-stations","Ootacamund","Ooty"),
+            ("p5-india-hill-stations","Sohra","Cherrapunji"),
+            ("p5-trousers-shorts","Palazzos","Palazzo pants"),
+            ("p4-indian-dances","Parai Attam","Thappattam"),
+            ("p41-south-dances","Pooja Kunitha","Puja Kunitha"),
+            ("p4-indian-garments","Pavadai dhavani","Half sari"),
+            ("p41-south-composers","Shaktikanth Karthik","Shakthikanth Karthick"),
+        ]:
+            with self.subTest(qid=qid,raw=raw):
+                result=self.strict.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],canonical)
+                direct=self.strict.validate(qid,canonical)
+                self.assertEqual(direct["answer"]["id"],result["answer"]["id"])
+                self.assertIn(result["answer"]["id"],for_question(lookup[qid]))
+        for qid,raw in [
+            ("p5-elements","Water"),("p5-elements","Steel"),
+            ("p5-india-hill-stations","Mount Everest"),
+            ("p5-clothing-brands","Flipkart"),("p5-trousers-shorts","Saree"),
+        ]:
+            with self.subTest(qid=qid,raw=raw):
+                self.assertNotEqual(self.strict.validate(qid,raw)["status"],"accepted")
+
+    def test_phase5_regional_aliases_and_review_boundary(self):
+        for qid,raw,canonical in [
+            ("casual-fruits","mambazham","Mango"),
+            ("casual-fruits","chakkapazham","Jackfruit"),
+            ("casual-vegetables","kathirikkai","Brinjal"),
+            ("casual-vegetables","vendakai","Okra"),
+            ("casual-kitchen","thengai thuruvi","Coconut scraper"),
+            ("casual-kitchen","dosa penam","Tawa"),
+        ]:
+            with self.subTest(qid=qid,raw=raw):
+                result=self.strict.validate(qid,raw)
+                self.assertEqual(result["status"],"accepted")
+                self.assertEqual(result["answer"]["name"],canonical)
+        self.assertEqual(self.matcher.validate("casual-kitchen","garite")["status"],"accepted")
+        self.assertNotEqual(self.strict.validate("casual-kitchen","garite")["status"],"accepted")
+
+    def test_coimbatore_airport_aliases_share_one_answer(self):
+        from engine.estimates import for_question
+        q = next(q for q in self.catalog["questions"] if q["id"] == "p42-south-airports")
+        self.assertEqual(q["version"], 2)
+        ids = set()
+        for alias in ("Sitra Airport", "Sitra International Airport", "Coimbatore Airport", "CJB"):
+            result = self.strict.validate(q["id"], alias)
+            self.assertEqual(result["status"], "accepted")
+            ids.add(result["answer"]["id"])
+        self.assertEqual(len(ids), 1)
+        self.assertEqual(for_question(q)[ids.pop()], "familiar")
+        self.assertNotEqual(self.strict.validate(q["id"], "SITRA")["status"], "accepted")
 
     def test_phase42_recognition_and_scope(self):
         # Representative regression for each new prompt; not an accuracy benchmark.
         samples = [
+            ("p41-south-cities","Udumalpet","Udumalpet"),
+            ("p41-india-cities","Udumalpettai","Udumalpet"),
+            ("p42-south-waterfalls","Siruvani Falls","Kovai Kutralam Falls"),
+            ("p42-south-idli","Kushboo idli","Mallige idli"),
+            ("p42-south-idli","Ramassery idli","Ramassery idli"),
+            ("p42-south-pickles","Narthangai pickle","Citron pickle"),
+            ("casual-fruits","മാങ്ങ","Mango"),
+            ("casual-fruits","మామిడి","Mango"),
             ("p42-south-waterfalls","Kutralam","Courtallam Falls"),
             ("p42-south-forts","Senji","Gingee Fort"),
             ("p42-south-lakes","Kodai Lake","Kodaikanal Lake"),
             ("p42-south-airports","CJB","Coimbatore International Airport"),
+            ("p42-south-airports","sitra airport","Coimbatore International Airport"),
+            ("p42-south-airports","Sitra International Airport","Coimbatore International Airport"),
+            ("p42-south-airports","Coimbatore Airport","Coimbatore International Airport"),
             ("p42-south-malls","Brookfields","Brookefields Mall"),
             ("p42-south-instruments","Nadhaswaram","Nadaswaram"),
             ("p42-south-pickles","Maavadu","Vadu mango pickle"),
@@ -353,9 +427,9 @@ class CatalogTests(unittest.TestCase):
             ("casual-fruits","jeedi pandu","Cashew apple"),
             ("casual-fruits","mampazham","Mango"),       # Tamil
             ("casual-fruits","nellikka","Indian gooseberry"), # Malayalam
-            ("casual-fruits","mamidi pandu","Mango"),    # Telugu
+            ("casual-fruits","mambazham","Mango"),    # Telugu
             ("casual-fruits","mavina hannu","Mango"),     # Kannada
-            ("casual-vegetables","vankaya","Brinjal"),
+            ("casual-vegetables","kathirikkai","Brinjal"),
             ("casual-vegetables","nuggekayi","Drumstick"),
             ("casual-vegetables","muringakka","Drumstick"),
             ("casual-spices-herbs","kariveppilai","Curry leaves"),

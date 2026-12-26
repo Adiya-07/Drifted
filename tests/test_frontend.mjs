@@ -1,7 +1,7 @@
 import {test} from "node:test";
 import {EMBLEMS,paintEmblem} from "../frontend/emblems.mjs";
 import assert from "node:assert/strict";
-import {summary,metres,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS,promptProgress,driftWordPose} from "../frontend/result.mjs";
+import {summary,metres,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS,promptProgress,driftWordPose,diveHighlights} from "../frontend/result.mjs";
 
 const accepted=(tier,points,position=1)=>({position,outcome:"accepted",answer:{name:"SECRET"},rarity:{tier_id:tier,points,count:1,sample_size:500}});
 const makeCard=overrides=>({date:"2026-12-24",total_points:3850,ranked_questions:7,question_count:7,accepted:5,results:[],...overrides});
@@ -113,4 +113,12 @@ test("calibrating rarity uses its reward color and depth without asserting measu
   assert.equal(promptProgress(1,[r])[0].color,"var(--t5)");
   assert.throws(()=>receiptView({...r,game_points:50}),TypeError);
   assert.throws(()=>summary({...card,blended_answers:0}),TypeError);
+});
+
+test("compact depth graph keeps its own readable coordinate system and shares no answer text",()=>{
+  const card=makeCard({results:[accepted("deep_cut",750),{position:2,outcome:"passed"}],total_points:750});
+  const compact=profileMarkup(card,{compact:true});
+  assert.match(compact,/viewBox="0 0 360 250"/);assert.match(compact,/200 m/);assert.doesNotMatch(compact,/SECRET/);
+  const highlights=diveHighlights(card);assert.equal(highlights.best.name,"Rare");
+  assert.equal(highlights.groups[0].count,1);assert.deepEqual(diveHighlights({results:[]}),{best:null,groups:[]});
 });
