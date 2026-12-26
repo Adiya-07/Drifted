@@ -467,6 +467,32 @@ test("sound events follow correction, warning, accepted descent, settled reward,
   },{animated:true,audio:true});
 });
 
+test("Trench arrival starts the manta celebration and reward audio without blocking the next prompt",async()=>{
+  await withApp("trench-manta-arrival",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"s1",prompt:"Name a fruit."},{question_id:"s2",prompt:"Name an instrument."}]};
+    if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Wood apple"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"},game_points:100,points_basis:"estimate"};
+    throw Error(path);
+  },async({$,clock,sounds})=>{
+    await $("practice").listeners.click();$("ans").value="Wood apple";
+    $("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("stage").attributes["data-celebration"],"none");
+    assert.equal($("stage").attributes["data-pressure"],"none");
+    assert.equal($("reveal").hidden,true);
+    assert.equal($("next").hidden,true);
+    clock(2000);assert.ok(!sounds.some(c=>c.offset===19));assert.equal($("score").textContent,"0");
+    clock(4200);
+    assert.equal($("stage").attributes["data-celebration"],"crown");
+    assert.equal($("stamp").textContent,"Trench");assert.equal($("score").textContent,"100");
+    assert.equal($("depth").textContent,"1,000 m");
+    assert.equal(sounds.filter(c=>c.offset===19).length,1);
+    assert.equal($("next").disabled,false);
+    await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");
+    clock(7400);assert.equal(sounds.filter(c=>c.offset===19).length,1);
+  },{animated:true,audio:true});
+});
+
 test("free archive date picker, published replay, correction, result and repeat stay outside daily routes",async()=>{
   const past="2026-12-23",old="2026-12-22",challenge="b".repeat(64);
   let checks=0;

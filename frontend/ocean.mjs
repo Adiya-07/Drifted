@@ -38,6 +38,53 @@ export function celebrationFrame(kind,elapsed){
     particles:intensity===5?96:intensity===4?58:intensity===3?22:intensity===2?10:4,
     waves:intensity===5?3:intensity===4?2:0};
 }
+// The Trench's original manta splits into luminous echoes, then reunites.
+const smoothstep=v=>{const x=clamp(v,0,1);return x*x*(3-2*x)};
+export const MANTA_BURST_DURATION=2800;
+export function mantaBurstFrame(elapsed){
+  const t=clamp(Number.isFinite(elapsed)?elapsed:0,0,MANTA_BURST_DURATION);
+  const charge=smoothstep(t/720),split=smoothstep((t-720)/300),
+    out=smoothstep((t-720)/720),home=smoothstep((t-1440)/1360),
+    reform=smoothstep((t-2070)/730);
+  return {
+    charge:charge*(1-split),scale:1+1.55*charge*(1-split)-.35*split*(1-reform),
+    opacity:1-split*(1-reform),
+    out,home,echoOpacity:smoothstep((t-720)/180)*(1-reform),
+    glow:charge*(1-smoothstep((t-900)/1900)),
+    pulse:smoothstep((t-660)/240)*(1-smoothstep((t-900)/740))
+  };
+}
+function fitManta(x,y,size,{width,depth,anchor,px}){
+  const channel=trenchChannel(depth+(y-anchor)/px,width);
+  const s=Math.min(size,(channel.right-channel.left)/4.5);
+  return {x:clamp(x,channel.left+s*1.9,channel.right-s*1.9),y,size:s};
+}
+// Lay out echoes in the actual open water at their own projected depths.
+// Peak growth is intentionally limited by the canyon width on small screens.
+export function mantaBurstPoses(home,frame,scene){
+  const {width,height,depth,anchor,px}=scene;
+  const peak=fitManta(home.x,home.y,home.size*2.55,scene);
+  const primary=fitManta(home.x+(peak.x-home.x)*frame.charge,home.y,home.size*frame.scale,scene);
+  const ghosts=[];
+  if(frame.echoOpacity>0){
+    const count=width<650?8:10;
+    for(let i=0;i<count;i++){
+      const a=i*Math.PI*2/count+.33;
+      const endY=clamp(home.y+Math.sin(a)*Math.min(185,height*.23)*(i%2?.86:1),height*.07,height*.78);
+      const channel=trenchChannel(depth+(endY-anchor)/px,width),mid=(channel.left+channel.right)/2;
+      const endX=mid+Math.cos(a)*Math.min(width*.32,(channel.right-channel.left)*.38);
+      const arc=Math.min(26,width*.05,height*.04),sweep=Math.sin(Math.PI*frame.out)*arc;
+      const outX=peak.x+(endX-peak.x)*frame.out+Math.sin(a)*sweep,
+        outY=peak.y+(endY-peak.y)*frame.out-Math.cos(a)*sweep;
+      const returnSweep=Math.sin(Math.PI*frame.home)*arc*.65;
+      const pose=fitManta(outX+(home.x-outX)*frame.home-Math.sin(a)*returnSweep,
+        outY+(home.y-outY)*frame.home+Math.cos(a)*returnSweep,
+        home.size*(.37+.12*(i%3)/2)*(1-.35*frame.home),scene);
+      ghosts.push({...pose,angle:.20+Math.cos(a)*.26*(1-frame.home),opacity:frame.echoOpacity*(.78+i%3*.10)});
+    }
+  }
+  return {primary:{...primary,opacity:frame.opacity},ghosts,origin:peak};
+}
 // Rare's pressure surge is coupled to earned-depth progress, never a
 // parallel timeout. Keep a narrow readable channel until the word lands.
 export function pressureFrame(kind,progress){
@@ -169,36 +216,66 @@ export function createOcean(onDepth){
       }
     }
   }
-  // A small amber ray is Drifted's original protagonist. It banks and tucks
-  // its wings while the world scrolls upward with each earned depth change.
+  // A small amber ray is Drifted's original protagonist. The same drawing
+  // routine also paints its spectral Trench echoes, not extra wildlife.
+  function paintRay(x,y,s,flap,angle,{charge=0,opacity=1,echo=false}={}){
+    if(opacity<=.001||s<=0)return;
+    const body=echo?[255,222,106]:mix([229,161,76],[255,229,133],charge);
+    const belly=echo?[255,248,204]:mix([255,209,125],[255,247,196],charge);
+    const edge=echo?[255,235,156]:mix([255,223,157],[255,251,214],charge);
+    cx.save();cx.globalAlpha=opacity;cx.translate(x,y);cx.rotate(angle);cx.lineWidth=echo?.8:1.25;
+    // Tapering whip tail and a forked diamond-shaped body, seen from above.
+    cx.strokeStyle=echo?rgba(edge,.80):"#b7774d";cx.beginPath();cx.moveTo(-s*.35,s*.50);cx.quadraticCurveTo(-s*.65,s*1.15,-s*.25,s*1.85);cx.quadraticCurveTo(s*.1,s*2.2,-s*.14,s*2.55);cx.stroke();
+    cx.fillStyle=rgb(body);cx.beginPath();cx.moveTo(0,-s*.70);cx.quadraticCurveTo(s*.47,-s*.9,s*1.7,-s*.02+flap);cx.quadraticCurveTo(s*.85,s*.03,s*.36,s*.64);cx.quadraticCurveTo(0,s*.79,-s*.36,s*.64);cx.quadraticCurveTo(-s*.85,s*.03,-s*1.7,-s*.02+flap);cx.quadraticCurveTo(-s*.47,-s*.9,0,-s*.70);cx.closePath();cx.fill();
+    cx.strokeStyle=rgb(edge);cx.stroke();cx.fillStyle=rgb(belly);cx.beginPath();cx.ellipse(0,-s*.04,s*.43,s*.60,0,0,Math.PI*2);cx.fill();
+    if(!echo){cx.fillStyle="#492f2e";for(const dir of [-1,1]){cx.beginPath();cx.arc(dir*s*.24,-s*.34,s*.08,0,Math.PI*2);cx.fill()}}
+    cx.strokeStyle=!echo&&!charge?"#f7d9a5a0":rgba(edge,.63);cx.beginPath();cx.moveTo(-s*1.28,flap);cx.quadraticCurveTo(-s*.66,-s*.1,0,s*.35);cx.quadraticCurveTo(s*.66,-s*.1,s*1.28,flap);cx.stroke();cx.restore();
+  }
   function ray(t){
     if(screen==="intro")return;
     const moving=clamp(Math.abs(velocity)/700,0,1),baseY=H*horizon+15;
     const age=signal?clamp((t-signal.at)/1100,0,1):1;
-    const kick=signal?Math.sin(age*Math.PI)*20:0;
+    const trench=signal?.kind==="crown"&&screen==="reveal"&&depth===target&&t-signal.at<MANTA_BURST_DURATION;
+    const kick=signal&&!trench?Math.sin(age*Math.PI)*20:0;
     const y=baseY+Math.sin(t/1400)*4+moving*60+kick;
     const channel=trenchChannel(depth+(y-H*horizon)/PX,W);
     const s=Math.min(W<650?12:19,(channel.right-channel.left)/5.2);
     const preferred=W*(W<650?.76:.77)-moving*W*.11;
     const x=clamp(preferred,channel.left+s*1.9,channel.right-s*1.9);
-    const flap=(RM?0:Math.sin(t/(moving>0.1?125:230)))*s*.22;
+    const motion=RM?0:Math.sin(t/(moving>0.1?125:230));
+    if(trench){
+      const f=mantaBurstFrame(t-signal.at),layout=mantaBurstPoses({x,y,size:s},f,{width:W,height:H,depth,anchor:H*horizon,px:PX});
+      const golden=[255,220,91],r=Math.min(W,H);
+      signal.mantaOrigin={x:layout.origin.x,y:layout.origin.y};
+      // One soft pulse illuminates the walls at the moment of splitting.
+      halo(layout.origin.x,layout.origin.y,r*(.22+.36*f.out),golden,.29*f.pulse);
+      for(const [i,g] of layout.ghosts.entries()){
+        halo(g.x,g.y,g.size*4.5,golden,.30*g.opacity);
+        paintRay(g.x,g.y,g.size,Math.sin(t/160+i*.6)*g.size*.23,g.angle,{opacity:g.opacity,echo:true});
+      }
+      const p=layout.primary;
+      if(p.opacity>.001){
+        halo(p.x,p.y,p.size*4.5,golden,(.22+.26*f.glow)*p.opacity);
+        paintRay(p.x,p.y,p.size,motion*p.size*.22,.20+moving*.37,{charge:f.glow,opacity:p.opacity});
+      }
+      return;
+    }
     if(signal&&age<1)halo(x,y,90,signal.color,.24*(1-age));
     halo(x,y,s*4.3,[255,174,78],.22);
-    cx.save();cx.translate(x,y);cx.rotate(.20+moving*.37);cx.lineWidth=1.25;
-    // Tapering whip tail and a forked diamond-shaped body, seen from above.
-    cx.strokeStyle="#b7774d";cx.beginPath();cx.moveTo(-s*.35,s*.50);cx.quadraticCurveTo(-s*.65,s*1.15,-s*.25,s*1.85);cx.quadraticCurveTo(s*.1,s*2.2,-s*.14,s*2.55);cx.stroke();
-    cx.fillStyle="#e5a14c";cx.beginPath();cx.moveTo(0,-s*.70);cx.quadraticCurveTo(s*.47,-s*.9,s*1.7,-s*.02+flap);cx.quadraticCurveTo(s*.85,s*.03,s*.36,s*.64);cx.quadraticCurveTo(0,s*.79,-s*.36,s*.64);cx.quadraticCurveTo(-s*.85,s*.03,-s*1.7,-s*.02+flap);cx.quadraticCurveTo(-s*.47,-s*.9,0,-s*.70);cx.closePath();cx.fill();
-    cx.strokeStyle="#ffdf9d";cx.stroke();cx.fillStyle="#ffd17d";cx.beginPath();cx.ellipse(0,-s*.04,s*.43,s*.60,0,0,Math.PI*2);cx.fill();
-    cx.fillStyle="#492f2e";for(const dir of [-1,1]){cx.beginPath();cx.arc(dir*s*.24,-s*.34,s*.08,0,Math.PI*2);cx.fill()}
-    cx.strokeStyle="#f7d9a5a0";cx.beginPath();cx.moveTo(-s*1.28,flap);cx.quadraticCurveTo(-s*.66,-s*.1,0,s*.35);cx.quadraticCurveTo(s*.66,-s*.1,s*1.28,flap);cx.stroke();cx.restore();
-
+    paintRay(x,y,s,motion*s*.22,.20+moving*.37);
   }
   function celebration(t){
     if(!signal)return;
-    const f=celebrationFrame(signal.kind,t-signal.at);
-    if(f.progress>=1){signal=null;return}
-    // A brief current of light through the water, no solid flash or card.
-    const x=W*.5,y=H*.46,r=Math.min(W,H),p=f.progress,col=signal.color;
+    const elapsed=t-signal.at,trench=signal.kind==="crown",normal=celebrationFrame(signal.kind,elapsed);
+    if(normal.progress>=1){signal=null;return}
+    // The Trench's shockwave comes from the manta at the instant it
+    // splits. All other rewards retain their original center and timing.
+    if(trench&&elapsed<720)return;
+    const f=trench?celebrationFrame(signal.kind,(elapsed-720)*normal.duration/(normal.duration-720)):normal;
+    const onset=trench?smoothstep((elapsed-720)/180):1;
+    f.fade*=onset;
+    const origin=trench?signal.mantaOrigin:null;
+    const x=origin?.x??W*.5,y=origin?.y??H*.46,r=Math.min(W,H),p=f.progress,col=signal.color;
     const power=f.intensity===5?.48:f.intensity===4?.36:f.intensity===3?.20:f.intensity===2?.11:.035;
     halo(x,y,r*(.37+p*.70),col,power*f.fade);
     if(f.intensity>=4){
@@ -209,7 +286,7 @@ export function createOcean(onDepth){
       cx.lineWidth=f.intensity===5?2.1:1.65;
       for(let n=0;n<f.waves;n++){
         const q=clamp(p*1.35-n*.16,0,1);if(q<=0||q>=1)continue;
-        cx.strokeStyle=rgba(col,.86*(1-q)*(1-q));
+        cx.strokeStyle=rgba(col,.86*(1-q)*(1-q)*onset);
         cx.beginPath();cx.ellipse(x,y,Math.max(2,r*(.10+q*.78)),Math.max(2,r*(.075+q*.54)),0,0,Math.PI*2);cx.stroke();
       }
     }
@@ -218,7 +295,7 @@ export function createOcean(onDepth){
       const a=i*Math.PI*2/f.particles+noise(i*11)*.18,
         speed=.45+noise(i*7+21)*.55,dist=r*(.09+p*speed*.61),
         xx=x+Math.cos(a)*dist,yy=y+Math.sin(a)*dist*.72,
-        opacity=(.48+noise(i*19)*.52)*Math.pow(1-p,1.4);
+        opacity=(.48+noise(i*19)*.52)*Math.pow(1-p,1.4)*onset;
       cx.strokeStyle=rgba(col,opacity*.76);cx.lineWidth=1+noise(i*3)*(f.intensity>=4?2.7:1.5);
       cx.beginPath();cx.moveTo(xx,yy);cx.lineTo(xx-Math.cos(a)*(8+20*p),yy-Math.sin(a)*(8+20*p));cx.stroke();
       cx.fillStyle=rgba([241,254,255],opacity);cx.beginPath();cx.arc(xx,yy,1+noise(i*9)*(f.intensity>=4?2.3:1.5),0,Math.PI*2);cx.fill();

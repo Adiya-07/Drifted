@@ -21,6 +21,19 @@ The answer remains luminous, then the shadow opens over 720 ms as the
 arrival celebration begins. Other rarity tiers retain their existing
 effects. Reduced-motion mode bypasses the pressure surge.
 
+## Trench's golden manta burst
+
+After a Trench answer arrives at its earned depth, the original amber manta
+charges to up to 2.55 times its resting size. It releases a golden shockwave
+and temporarily splits into ten luminous manta echoes (eight on narrow
+screens). They fan out, curve back to the player ray and reform at its
+original size and resting position in 2.8 seconds. The rock channel constrains
+their positions and the expansion on narrow screens. The score, depth,
+reveal text, existing reward audio and Next prompt button appear immediately
+on arrival; the burst does not force players to wait. Only the Trench tier
+uses this signature animation, which is cancelled on leaving the reveal and
+bypassed in reduced-motion mode.
+
 ## Playtest fixes
 
 - The prompt-launch and invalid-answer cues use short, synthesized
