@@ -81,9 +81,23 @@ export function terrainWidth(worldDepth,side,layer){
 export function trenchChannel(worldDepth,width){
   return {left:width*terrainWidth(worldDepth,0,0),right:width*(1-terrainWidth(worldDepth,1,0))};
 }
-export function paintTerrain(c,{width:W,height:H,depth,anchor,px,palette}){
+// Trench light radiates outward along the existing rock surfaces. The
+// reveal has one smooth rise and decay, with no strobe or creature clones.
+export const TRENCH_LIGHT_DURATION=3200;
+export function trenchLightFrame(elapsed){
+  const t=clamp(Number.isFinite(elapsed)?elapsed:0,0,TRENCH_LIGHT_DURATION);
+  return {strength:smooth(t/420)*(1-smooth((t-1900)/1300)),reach:smooth(t/1150)};
+}
+export function trenchGlowAtY(frame,y,anchor,height){
+  if(!frame||frame.strength<=0)return 0;
+  const feather=Math.max(18,height*.13),extent=Math.max(anchor,height-anchor);
+  return frame.strength*smooth((frame.reach*(extent+feather)+feather-Math.abs(y-anchor))/feather);
+}
+export function paintTerrain(c,{width:W,height:H,depth,anchor,px,palette,trenchLight=null}){
   const top=-18,bottom=H+24;
   const deep=smooth((depth-450)/1450),abyss=smooth((depth-2900)/3000);
+  const gold=y=>trenchGlowAtY(trenchLight,y,anchor,H);
+  const lit=trenchLight?.strength>0;
   for(const side of [0,1]){
     c.save();if(side){c.translate(W,0);c.scale(-1,1)}
     const edge=(y,layer=0)=>W*terrainWidth(depth+(y-anchor)/px,side,layer);
@@ -103,6 +117,18 @@ export function paintTerrain(c,{width:W,height:H,depth,anchor,px,palette}){
         c.strokeStyle=rgba(palette.light,(layer===0?.12:.06)*(.35+.65*deep));c.lineWidth=layer===0?1.4:1;c.stroke();
       }
     }
+    if(lit){
+      // Wash only the actual rock silhouette. The water is independently
+      // lit by the ocean renderer, leaving the center clear for the answer.
+      c.save();c.beginPath();c.moveTo(0,top);
+      for(let y=top;y<=bottom;y+=10)c.lineTo(edge(y,0),y);
+      c.lineTo(edge(bottom,0),bottom);c.lineTo(0,bottom);c.closePath();c.clip();
+      const wash=c.createLinearGradient(0,0,0,H);
+      for(let n=0;n<=24;n++){
+        const y=H*n/24;wash.addColorStop(n/24,rgba([184,112,24],gold(y)*.30));
+      }
+      c.fillStyle=wash;c.fillRect(0,0,W,H);c.restore();
+    }
     // Long, shaded facets run inside the cliffs. Their uneven world-depth
     // vertices make the rock read as a canyon face rather than a smooth tube.
     if(depth>450){
@@ -116,11 +142,12 @@ export function paintTerrain(c,{width:W,height:H,depth,anchor,px,palette}){
         c.lineTo(edge(y+52*px,0)*(.22+r*.18),y+52*px);
         c.lineTo(edge(next,0)*(.80-r*.19),next);
         c.lineTo(edge(y+55*px,0)*.95,y+55*px);c.closePath();
-        c.fillStyle=rgba(mix(palette.light,[12,21,38],.64),(.14+.10*r)*deep);c.fill();
+        const gleam=gold(y+41*px);
+        c.fillStyle=rgba(mix(mix(palette.light,[12,21,38],.64),[243,175,53],gleam*.85),(.14+.10*r)*deep+gleam*.15);c.fill();
         c.beginPath();c.moveTo(edge(y,0)*.91,y);
         c.lineTo(edge(y+21*px,0)*q,y+21*px);
         c.lineTo(edge(y+52*px,0)*(.22+r*.18),y+52*px);
-        c.strokeStyle=rgba([0,3,10],.38*deep);c.lineWidth=1.2;c.stroke();
+        c.strokeStyle=rgba(mix([0,3,10],[255,183,55],gleam),.38*deep+gleam*.30);c.lineWidth=1.2+gleam*.7;c.stroke();
       }
     }
     // A restrained series of sloping mineral bands reveals the scale of
@@ -134,10 +161,35 @@ export function paintTerrain(c,{width:W,height:H,depth,anchor,px,palette}){
       c.beginPath();c.moveTo(0,y+drift+5);
       c.bezierCurveTo(w*.24,y-22+drift,w*.54,y+18-drift,w*.88,y-4);
       c.strokeStyle=rgba(palette.light,.05+.08*deep);c.lineWidth=.85;c.stroke();
+      const g=gold(y);
+      if(g>.002){
+        // Illuminate the existing mineral bands, rather than spawning
+        // unrelated geometry. Broad amber bloom plus narrow hot core.
+        c.strokeStyle=rgba([255,166,34],g*.27);c.lineWidth=7;c.stroke();
+        c.strokeStyle=rgba([255,219,112],g*.92);c.lineWidth=1.65;c.stroke();
+        if(Math.round(d/58)%2===0&&w>45){
+          const r=worldRandom(918+side*27,Math.round(d/58));
+          c.beginPath();c.moveTo(w*.54,y+5-drift*.3);
+          c.lineTo(w*(.58+r*.06),y-15);c.lineTo(w*(.70+r*.07),y-25);
+          c.lineTo(w*(.73+r*.12),y-43);
+          c.strokeStyle=rgba([255,184,58],g*.74);c.lineWidth=1.1;c.stroke();
+        }
+      }
       if(Math.round(d/58)%3===0){
         c.beginPath();c.moveTo(w*.32,y-11);c.lineTo(w*.44,y+10);c.lineTo(w*.65,y+17);
         c.strokeStyle=rgba([1,4,13],.56);c.lineWidth=1.5;c.stroke();
       }
+    }
+    if(lit){
+      // A smooth golden seam follows the canyon's actual silhouette.
+      const glow=c.createLinearGradient(0,0,0,H),core=c.createLinearGradient(0,0,0,H);
+      for(let n=0;n<=24;n++){
+        const a=gold(H*n/24);glow.addColorStop(n/24,rgba([255,173,36],a*.24));
+        core.addColorStop(n/24,rgba([255,224,135],a*.87));
+      }
+      c.beginPath();for(let y=top;y<=bottom;y+=10){const x=edge(y,0);y===top?c.moveTo(x,y):c.lineTo(x,y)}
+      c.strokeStyle=glow;c.lineWidth=11;c.stroke();
+      c.strokeStyle=core;c.lineWidth=2.2;c.stroke();
     }
     c.restore();
   }

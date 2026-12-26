@@ -1,7 +1,7 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {oceanPalette,depthFrame,depthDuration,createOcean,worldY,depthAtmosphere,celebrationFrame,pressureFrame,pressureReleaseFrame,mantaBurstFrame,mantaBurstPoses,MANTA_BURST_DURATION} from "../frontend/ocean.mjs";
-import {trenchChannel} from "../frontend/world.mjs";
+import {oceanPalette,depthFrame,depthDuration,createOcean,worldY,depthAtmosphere,celebrationFrame,pressureFrame,pressureReleaseFrame} from "../frontend/ocean.mjs";
+import {trenchLightFrame,trenchGlowAtY,TRENCH_LIGHT_DURATION} from "../frontend/world.mjs";
 test("depth motion is bounded, smooth, settles exactly at the earned score",()=>{
   const duration=depthDuration(0,6000);assert.ok(duration<=4200);assert.ok(depthDuration(0,100)>=2600);assert.ok(depthDuration(0,100)<depthDuration(0,1000));
   assert.equal(depthFrame(0,6000,0,duration),0);
@@ -67,9 +67,9 @@ test("ocean atmosphere progressively loses surface light and introduces biolumin
 });
 test("Rare and Trench have stronger and longer celebrations, without any delayed scoring",()=>{
   const common=celebrationFrame("pearl",0),rare=celebrationFrame("bloom",0),trench=celebrationFrame("crown",0);
-  assert.ok(common.particles<rare.particles&&rare.particles<trench.particles);
+  assert.ok(common.particles<rare.particles);assert.equal(trench.particles,0);
   assert.ok(common.duration<rare.duration&&rare.duration<trench.duration);
-  assert.equal(common.waves,0);assert.equal(rare.waves,2);assert.equal(trench.waves,3);
+  assert.equal(common.waves,0);assert.equal(rare.waves,2);assert.equal(trench.waves,0);
   assert.ok(celebrationFrame("crown",900).fade<trench.fade);
   assert.equal(celebrationFrame("crown",5000).fade,0);
 });
@@ -117,63 +117,50 @@ test("pressure holds at earned depth until explicit reveal, then releases; reduc
   }
 });
 
-test("Trench manta charges, breaks into golden echoes, and reforms with exact resting size",()=>{
-  const start=mantaBurstFrame(0),charged=mantaBurstFrame(720),split=mantaBurstFrame(1440),gather=mantaBurstFrame(2350),end=mantaBurstFrame(MANTA_BURST_DURATION);
-  assert.equal(start.scale,1);assert.equal(start.opacity,1);assert.equal(start.echoOpacity,0);
-  assert.equal(charged.scale,2.55);assert.equal(charged.opacity,1);
-  assert.equal(split.opacity,0);assert.equal(split.out,1);assert.equal(split.echoOpacity,1);
-  assert.ok(gather.home>.5&&gather.home<1);assert.ok(gather.opacity>0&&gather.opacity<1);
-  assert.equal(end.scale,1);assert.equal(end.opacity,1);assert.equal(end.echoOpacity,0);assert.equal(end.home,1);assert.equal(end.glow,0);
-  for(const [width,height] of [[360,640],[390,844],[1366,768],[1920,1080]])for(const depth of [1000,3500,6500,7000]){
-    const anchor=height*.34,px=Math.max(1.5,Math.min(3,height/310)),y=anchor+15;
-    const channel=trenchChannel(depth+15/px,width),size=Math.min(width<650?12:19,(channel.right-channel.left)/5.2);
-    const x=Math.max(channel.left+size*1.9,Math.min(channel.right-size*1.9,width*(width<650?.76:.77)));
-    const home={x,y,size},scene={width,height,depth,anchor,px};
-    const rest=mantaBurstPoses(home,start,scene),final=mantaBurstPoses(home,end,scene);
-    assert.deepEqual(rest.primary,{...home,opacity:1});assert.deepEqual(final.primary,rest.primary);
-    const expanded=mantaBurstPoses(home,charged,scene);assert.ok(expanded.primary.size>size);
-    const burst=mantaBurstPoses(home,split,scene);assert.equal(burst.ghosts.length,width<650?8:10);
-    assert.ok(new Set(burst.ghosts.map(g=>g.x.toFixed(2)+","+g.y.toFixed(2))).size===burst.ghosts.length);
-    assert.equal(final.ghosts.length,0);
-    for(let t=0;t<=MANTA_BURST_DURATION;t+=40){
-      const poses=mantaBurstPoses(home,mantaBurstFrame(t),scene);
-      for(const p of [poses.primary,...poses.ghosts]){
-        const local=trenchChannel(depth+(p.y-anchor)/px,width);
-        assert.ok(p.x-p.size*1.7>=local.left-.001);
-        assert.ok(p.x+p.size*1.7<=local.right+.001);
-        assert.ok(p.y>=0&&p.y<=height);assert.ok(p.opacity>=0&&p.opacity<=1.001);
-      }
+test("Trench light grows outward from earned depth and fades without flashing",()=>{
+  const start=trenchLightFrame(0),early=trenchLightFrame(250),peak=trenchLightFrame(1300),end=trenchLightFrame(TRENCH_LIGHT_DURATION);
+  assert.equal(start.strength,0);assert.equal(end.strength,0);
+  assert.ok(early.strength>0&&early.strength<1);
+  assert.equal(peak.strength,1);assert.equal(peak.reach,1);
+  for(const h of [320,768,844,1080]){
+    const anchor=h*.34;
+    assert.ok(trenchGlowAtY(early,anchor,anchor,h)>trenchGlowAtY(early,h,anchor,h));
+    assert.equal(trenchGlowAtY(peak,0,anchor,h),1);
+    assert.equal(trenchGlowAtY(peak,h,anchor,h),1);
+    assert.equal(trenchGlowAtY(end,anchor,anchor,h),0);
+    let previous=0;
+    for(let t=0;t<=1150;t+=20){
+      const g=trenchGlowAtY(trenchLightFrame(t),h*.8,anchor,h);
+      assert.ok(g>=previous-.000001&&g<=1);previous=g;
     }
   }
 });
 
-test("Trench echoes appear only in a settled Trench reveal and clear on continue or reduced motion",()=>{
+test("Golden canyon renders only on settled Trench rewards, ends cleanly, and respects reduced motion",()=>{
   const keys=["document","innerWidth","innerHeight","devicePixelRatio","addEventListener","matchMedia","requestAnimationFrame","performance"],saved=keys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]);
   try{
-    for(const reduced of [false,true]){
-      let now=0,frame,echoes=0;
+    for(const reduced of [false,true])for(const [width,height] of [[1280,800],[390,844]]){
+      let now=0,frame,veins=0,rayBodies=0;
       const gradient={addColorStop(){}};
       const ctx=new Proxy({},{get(obj,k){
         if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;
-        if(k==="fill")return()=>{if(obj.fillStyle==="rgb(255,222,106)")echoes++};
+        if(k==="stroke")return()=>{if(typeof obj.strokeStyle==="string"&&obj.strokeStyle.startsWith("rgba(255,219,112,"))veins++};
+        if(k==="fill")return()=>{if(obj.fillStyle==="#e5a14c")rayBodies++};
         return obj[k]??(()=>{});
       }});
-      const globals={document:{getElementById:()=>({getContext:()=>ctx}),hidden:false},innerWidth:1280,innerHeight:800,devicePixelRatio:1,addEventListener:()=>{},matchMedia:()=>({matches:reduced}),requestAnimationFrame:f=>{frame=f},performance:{now:()=>now}};
+      const globals={document:{getElementById:()=>({getContext:()=>ctx}),hidden:false},innerWidth:width,innerHeight:height,devicePixelRatio:1,addEventListener:()=>{},matchMedia:()=>({matches:reduced}),requestAnimationFrame:f=>{frame=f},performance:{now:()=>now}};
       for(const [k,v] of Object.entries(globals))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
-      let reported=0;
-      const ocean=createOcean((_d,_z,d)=>{reported=d});
-      ocean.setScreen("reveal");ocean.setDepth(4500);
-      now=4500;frame(now);assert.equal(reported,4500);assert.equal(ocean.isSettled(),true);
-      ocean.react([255,53,175],true,"bloom");now=5900;frame(now);assert.equal(echoes,0);
-      ocean.react([255,215,61],true,"crown");now=7350;frame(now);
-      assert.equal(reported,4500);
-      assert.equal(echoes,reduced?0:10);
-      ocean.setScreen("play");now=7400;frame(now);
-      assert.equal(echoes,reduced?0:10);
-      ocean.setScreen("reveal");ocean.react([255,215,61],true,"crown");
-      now=8900;frame(now);assert.equal(echoes,reduced?0:20);
-      now=10300;frame(now);assert.equal(echoes,reduced?0:20);
-      assert.equal(reported,4500);
+      let reported=0;const ocean=createOcean((_d,_z,d)=>{reported=d});
+      ocean.setScreen("reveal");ocean.setDepth(4500);now=4500;frame(now);
+      assert.equal(reported,4500);assert.equal(ocean.isSettled(),true);
+      ocean.react([255,53,175],true,"bloom");now=5900;frame(now);assert.equal(veins,0);
+      ocean.react([255,215,61],true,"crown");const rays=rayBodies;
+      now=7200;frame(now);assert.equal(reported,4500);
+      if(!reduced){assert.ok(veins>0);assert.equal(rayBodies-rays,1)}else assert.equal(veins,0);
+      const lit=veins;now=9200;frame(now);assert.equal(veins,lit);
+      ocean.react([255,215,61],true,"crown");now=10500;frame(now);
+      if(!reduced)assert.ok(veins>lit);
+      const before=veins;ocean.setScreen("play");now=10600;frame(now);assert.equal(veins,before);
     }
   }finally{
     for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}

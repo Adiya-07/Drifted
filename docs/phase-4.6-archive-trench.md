@@ -21,22 +21,22 @@ The answer remains luminous, then the shadow opens over 720 ms as the
 arrival celebration begins. Other rarity tiers retain their existing
 effects. Reduced-motion mode bypasses the pressure surge.
 
-## Trench's golden manta burst
+## Trench's golden canyon illumination
 
-After a Trench answer arrives at its earned depth, the original amber manta
-charges to up to 2.55 times its resting size. It releases a golden shockwave
-and temporarily splits into ten luminous manta echoes (eight on narrow
-screens). They fan out, curve back to the player ray and reform at its
-original size and resting position in 2.8 seconds. The rock channel constrains
-their positions and the expansion on narrow screens. The score, depth,
-reveal text, existing reward audio and Next prompt button appear immediately
-on arrival; the burst does not force players to wait. Only the Trench tier
-uses this signature animation, which is cancelled on leaving the reveal and
-bypassed in reduced-motion mode.
+The earlier enlarged-manta/miniature-echo animation was removed after playtest
+feedback. After a Trench answer arrives at its earned depth, a golden light
+spreads outward along both rock walls. Existing mineral bands, cliff facets
+and the canyon rim glow, and two soft current fronts travel through the water.
+The scene returns to its original ocean palette within 3.2 seconds. The
+single manta remains its normal size and position, with a brief warm halo.
+There are no cloned rays, shockwave rings, or generic confetti particles for
+this reward. The score, depth, audio and Next prompt appear immediately on
+arrival. Continuing cancels the effect, and reduced-motion mode bypasses it.
+Rare and all other tiers retain their visual effects.
 
 ## Playtest fixes
 
-- The prompt-launch and invalid-answer cues use short, synthesized
+- The prompt-launch, invalid-answer and correction cues use short, synthesized
   non-vocal tones instead of the reported speech-like sprite segments.
   Timeout shares the same gentle rejection tone. Other effects, their
   timings and levels are unchanged; no original sprite file was modified.

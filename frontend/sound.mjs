@@ -1,15 +1,15 @@
 // Original Drifted effects, with no music or idle noise. Audio never controls
 // the clock, scoring, API requests, or the ability to advance to a new prompt.
 export const CUES=Object.freeze({
-  correction:[2,2.9,.42],
   descent:[6,8.8,.58],pearl:[10,10.8,.44],frond:[12,13.0,.52],
   lantern:[14,15.2,.65],bloom:[16,17.7,.88],crown:[19,21.2,.95],
   warning:[22,22.7,.28]
 });
-// The old launch/rejection sprite slices sounded like speech in playtesting.
+// The old launch/rejection/correction sprite slices sounded like speech in playtesting.
 // Replace just those with deterministic, voice-free percussive audio buffers.
 const UI_CUES=Object.freeze({
   launch:{duration:.17,from:450,to:790,level:.34},
+  correction:{duration:.115,from:1040,to:940,level:.27},
   invalid:{duration:.20,from:290,to:155,level:.32}
 });
 export function uiCueSamples(name,sampleRate=22050){

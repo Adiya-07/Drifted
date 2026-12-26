@@ -36,18 +36,22 @@ test("sound starts only after a gesture prepares the context and glide matches d
   assert.equal(await sound.play("bloom"),true);
   assert.equal(starts.at(-1).offset,CUES.bloom[0]);
 });
-test("launch and rejection use short generated buffers, not the old speech-like sprite slices",async()=>{
+test("launch, rejection and correction use short generated buffers, not the old speech-like sprite slices",async()=>{
   const h=harness({deferred:true}),{sound,starts}=h;
   const pending=sound.prepare();
   assert.equal(await sound.play("launch"),true);
   assert.equal(await sound.play("invalid"),true);
-  const [launch,invalid]=starts;
+  assert.equal(await sound.play("correction"),true);
+  const [launch,invalid,correction]=starts;
   assert.equal(launch.synthetic,true);assert.equal(invalid.synthetic,true);
   assert.equal(launch.offset,0);assert.equal(invalid.offset,0);
   assert.ok(Math.abs(launch.length-.17)<.0001);
   assert.ok(Math.abs(invalid.length-.20)<.0001);
+  assert.equal(correction.synthetic,true);assert.equal(correction.offset,0);
+  assert.ok(Math.abs(correction.length-.115)<.0001);
   assert.ok(!Object.hasOwn(CUES,"launch"));assert.ok(!Object.hasOwn(CUES,"invalid"));
-  for(const name of ["launch","invalid"]){
+  assert.ok(!Object.hasOwn(CUES,"correction"));
+  for(const name of ["launch","invalid","correction"]){
     const pcm=uiCueSamples(name);
     assert.equal(pcm[0],0);assert.ok(Math.abs(pcm.at(-1))<1e-8);
     assert.ok(pcm.every(Number.isFinite));
@@ -56,8 +60,8 @@ test("launch and rejection use short generated buffers, not the old speech-like 
   }
   assert.equal(uiCueSamples("bloom"),null);
   await new Promise(r=>setImmediate(r));h.resolve();await pending;
-  assert.equal(await sound.play("correction"),true);
-  assert.equal(starts.at(-1).synthetic,false);assert.equal(starts.at(-1).offset,2);
+  assert.equal(await sound.play("warning"),true);
+  assert.equal(starts.at(-1).synthetic,false);assert.equal(starts.at(-1).offset,22);
   assert.equal(await sound.play("bloom"),true);assert.equal(starts.at(-1).offset,16);
 });
 test("mute persists, cancels existing voices and never changes gameplay",async()=>{

@@ -454,7 +454,7 @@ test("sound events follow correction, warning, accepted descent, settled reward,
     assert.ok(sounds.some(c=>c.synthetic&&c.length>.19));
     assert.ok(!sounds.some(c=>!c.synthetic&&c.offset===4));
     $("ans").value="Jalr";$("f").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("ans").value,"Jailer");assert.ok(sounds.some(c=>c.offset===2));
+    assert.equal($("ans").value,"Jailer");assert.ok(sounds.some(c=>c.synthetic&&Math.abs(c.length-.115)<.0001));assert.ok(!sounds.some(c=>!c.synthetic&&c.offset===2));
     clock(20200);clock(20300);assert.equal(sounds.filter(c=>c.offset===22).length,1);
     $("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("reveal").hidden,true);assert.equal($("stage").attributes["data-pressure"],"rare");assert.equal(sounds.at(-1).offset,6);
@@ -467,8 +467,8 @@ test("sound events follow correction, warning, accepted descent, settled reward,
   },{animated:true,audio:true});
 });
 
-test("Trench arrival starts the manta celebration and reward audio without blocking the next prompt",async()=>{
-  await withApp("trench-manta-arrival",async(path)=>{
+test("Trench arrival starts the canyon celebration and reward audio without blocking the next prompt",async()=>{
+  await withApp("trench-canyon-arrival",async(path)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
     if(path==="/practice/prompts")return {questions:[{question_id:"s1",prompt:"Name a fruit."},{question_id:"s2",prompt:"Name an instrument."}]};
