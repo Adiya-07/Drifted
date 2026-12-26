@@ -43,8 +43,9 @@ async function withApp(testName,respond,fn,{animated=false,audio=false}={}){
     class AudioMock {
       state="running";destination={};
       decodeAudioData(){return Promise.resolve({duration:24})}
+      createBuffer(channels,length,rate){const data=new Float32Array(length);return {duration:length/rate,getChannelData:()=>data,synthetic:true}}
       createGain(){return {gain:{},connect(){},disconnect(){}}}
-      createBufferSource(){return {playbackRate:{value:1},connect(){},disconnect(){},start(_,offset,length){sounds.push({offset,length})},stop(){this.onended?.()}}}
+      createBufferSource(){return {playbackRate:{value:1},connect(){},disconnect(){},start(_,offset,length){sounds.push({offset,length,synthetic:!!this.buffer.synthetic})},stop(){this.onended?.()}}}
     }
     Object.defineProperty(globalThis,"AudioContext",{configurable:true,writable:true,value:AudioMock});
   }
@@ -442,12 +443,16 @@ test("sound events follow correction, warning, accepted descent, settled reward,
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
     if(path==="/practice/prompts")return {questions:[{question_id:"s1",prompt:"Name a title."},{question_id:"s2",prompt:"Name a city."}]};
-    if(path==="/practice/check"&&++tries===1)return {match:{status:"confirm",candidates:[{name:"Jailer"}]}};
+    if(path==="/practice/check"&&++tries===1)return {match:{status:"not_found",message:"Not in this answer bank yet."}};
+    if(path==="/practice/check"&&tries===2)return {match:{status:"confirm",candidates:[{name:"Jailer"}]}};
     if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Jailer"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"deep_cut",points:750,policy_id:"editorial-recognition-v2"},game_points:75,points_basis:"estimate"};
     throw Error(path);
   },async({$,clock,sounds})=>{
     await $("practice").listeners.click();await tick();
-    assert.ok(sounds.some(c=>c.offset===0));
+    assert.ok(sounds.some(c=>c.synthetic&&c.length<.18));
+    $("ans").value="not a title";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.ok(sounds.some(c=>c.synthetic&&c.length>.19));
+    assert.ok(!sounds.some(c=>!c.synthetic&&c.offset===4));
     $("ans").value="Jalr";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("ans").value,"Jailer");assert.ok(sounds.some(c=>c.offset===2));
     clock(20200);clock(20300);assert.equal(sounds.filter(c=>c.offset===22).length,1);

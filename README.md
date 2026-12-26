@@ -4,7 +4,7 @@ Drifted is a daily rarity trivia game built around South Indian knowledge and cu
 
 ## Current milestone: Phase 4.5 — Beta corrections and answer exploration
 
-The catalog contains 131 date-versioned questions, 8,040 canonical answers and 4,643 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 131 date-versioned questions, 8,040 canonical answers and 4,646 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |

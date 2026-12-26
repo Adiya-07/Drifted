@@ -21,6 +21,19 @@ The answer remains luminous, then the shadow opens over 720 ms as the
 arrival celebration begins. Other rarity tiers retain their existing
 effects. Reduced-motion mode bypasses the pressure surge.
 
+## Playtest fixes
+
+- The prompt-launch and invalid-answer cues use short, synthesized
+  non-vocal tones instead of the reported speech-like sprite segments.
+  Timeout shares the same gentle rejection tone. Other effects, their
+  timings and levels are unchanged; no original sprite file was modified.
+- The airport question is version 2. Sitra Airport and Sitra International
+  Airport are accepted playtester local-name aliases for Coimbatore
+  International Airport, corroborated by its SITRA postal locality;
+  Coimbatore Airport is also an explicit short-name alias. The three
+  aliases share the same existing canonical ID and Familiar estimate.
+  Published or reconstructed frozen challenges retain their original rules.
+
 ## Archive
 
 - Archive is reachable from the surface and results. Choose a listed date,

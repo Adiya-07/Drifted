@@ -8368,7 +8368,7 @@
       }
     },
     "p42-south-airports": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p42-south-airports-chennai-international-airport": "common",
         "p42-south-airports-kempegowda-international-airport": "common",

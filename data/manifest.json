@@ -1390,6 +1390,18 @@
       "kind": "reference",
       "note": "Southern-region airport directory; city/airport names are factual, no staff details used."
     },
+    "p46-cjb-sitra-address": {
+      "url": "https://csrbox.org/media/AAI%20Solid.pdf#page=30",
+      "publisher": "Airports Authority of India (tender hosted by CSRBOX)",
+      "kind": "reference",
+      "note": "The tender addresses the director of Coimbatore International Airport at SITRA, Coimbatore. Local expressions Sitra Airport and Sitra International Airport are accepted as aliases based on playtest feedback, not official alternate airport names."
+    },
+    "p46-cjb-short-name": {
+      "url": "https://aim-india.aai.aero/eaip-v2-6-2023/pdf/Official%20AIC/AIC2019/AIC_2019_09.pdf#page=5",
+      "publisher": "Airports Authority of India / Airports Economic Regulatory Authority",
+      "kind": "reference",
+      "note": "Official tariff determination identifies Coimbatore International Airport as Coimbatore Airport, in Peelamedu."
+    },
     "p42-airports-ref": {
       "url": "https://en.wikipedia.org/wiki/List_of_airports_in_India",
       "publisher": "Wikipedia",
@@ -3811,12 +3823,14 @@
       "scope": "South India",
       "expected_answers": 27,
       "as_of": "2026-12-25",
-      "version": 1,
-      "accepted_scope": "Civilian passenger airports in the five southern states or Puducherry. The city name, airport name or IATA code is accepted if unique.",
+      "version": 2,
+      "accepted_scope": "Civilian passenger airports in the five southern states or Puducherry. The city name, airport name, a recognized local airport name or IATA code is accepted if unique.",
       "source_ids": [
         "p42-aai",
         "p42-aai-dir",
-        "p42-airports-ref"
+        "p42-airports-ref",
+        "p46-cjb-sitra-address",
+        "p46-cjb-short-name"
       ],
       "suffixes": [],
       "round_pool": "geography",

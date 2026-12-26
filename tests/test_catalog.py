@@ -68,7 +68,20 @@ class CatalogTests(unittest.TestCase):
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
         self.assertEqual(audit(self.catalog)["total_answers"], 8040)
-        self.assertEqual(audit(self.catalog)["total_aliases"], 4643)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 4646)
+
+    def test_coimbatore_airport_aliases_share_one_answer(self):
+        from engine.estimates import for_question
+        q = next(q for q in self.catalog["questions"] if q["id"] == "p42-south-airports")
+        self.assertEqual(q["version"], 2)
+        ids = set()
+        for alias in ("Sitra Airport", "Sitra International Airport", "Coimbatore Airport", "CJB"):
+            result = self.strict.validate(q["id"], alias)
+            self.assertEqual(result["status"], "accepted")
+            ids.add(result["answer"]["id"])
+        self.assertEqual(len(ids), 1)
+        self.assertEqual(for_question(q)[ids.pop()], "familiar")
+        self.assertNotEqual(self.strict.validate(q["id"], "SITRA")["status"], "accepted")
 
     def test_phase42_recognition_and_scope(self):
         # Representative regression for each new prompt; not an accuracy benchmark.
@@ -85,6 +98,9 @@ class CatalogTests(unittest.TestCase):
             ("p42-south-forts","Senji","Gingee Fort"),
             ("p42-south-lakes","Kodai Lake","Kodaikanal Lake"),
             ("p42-south-airports","CJB","Coimbatore International Airport"),
+            ("p42-south-airports","sitra airport","Coimbatore International Airport"),
+            ("p42-south-airports","Sitra International Airport","Coimbatore International Airport"),
+            ("p42-south-airports","Coimbatore Airport","Coimbatore International Airport"),
             ("p42-south-malls","Brookfields","Brookefields Mall"),
             ("p42-south-instruments","Nadhaswaram","Nadaswaram"),
             ("p42-south-pickles","Maavadu","Vadu mango pickle"),
