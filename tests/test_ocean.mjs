@@ -1,6 +1,6 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {oceanPalette,depthFrame,depthDuration,createOcean,worldY,depthAtmosphere,celebrationFrame,pressureFrame,pressureReleaseFrame,trenchProcessionFrame,trenchProcessionPoses} from "../frontend/ocean.mjs";
+import {oceanPalette,depthFrame,depthDuration,createOcean,worldY,depthAtmosphere,celebrationFrame,pressureFrame,pressureReleaseFrame,trenchProcessionFrame,trenchProcessionPoses,mantaMotion} from "../frontend/ocean.mjs";
 import {trenchLightFrame,trenchGlowAtY,TRENCH_LIGHT_DURATION} from "../frontend/world.mjs";
 test("depth motion is bounded, smooth, settles exactly at the earned score",()=>{
   const duration=depthDuration(0,6000);assert.ok(duration<=4200);assert.ok(depthDuration(0,100)>=2600);assert.ok(depthDuration(0,100)<depthDuration(0,1000));
@@ -227,4 +227,22 @@ test("Trench procession holds until arrival, disappears permanently, and cancels
   }finally{
     for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}
   }
+});
+
+test("tier pacing gives higher rarities longer descents without changing depth",()=>{
+  for(const [index,kind] of ["pearl","frond","lantern","bloom","crown"].entries()){
+    const ms=depthDuration(1000,2000,kind);
+    assert.equal(ms,[1800,2250,2800,3750,4650][index]);
+    assert.equal(depthFrame(1000,2000,ms,ms),2000);
+    assert.ok(depthFrame(1000,2000,ms-50,ms)<2000);
+    assert.equal(depthDuration(1000,1000,kind),0);
+  }
+});
+test("manta glide eases into and out of movement with a continuous bank",()=>{
+  const start=mantaMotion(0,1000),mid=mantaMotion(.5,1000),end=mantaMotion(1,1000);
+  assert.equal(start.glide,0);assert.equal(mid.glide,1);
+  assert.ok(end.glide<.000001);assert.equal(start.bank,end.bank);
+  assert.ok(mid.bank>start.bank);
+  const reduced=mantaMotion(.5,1000,true);
+  assert.equal(reduced.glide,0);assert.equal(reduced.flap,0);assert.equal(reduced.bob,0);
 });

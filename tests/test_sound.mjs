@@ -33,6 +33,11 @@ test("sound starts only after a gesture prepares the context and glide matches d
   assert.equal(starts.length,1);assert.equal(starts[0].offset,CUES.descent[0]);
   assert.ok(Math.abs(starts[0].length/starts[0].rate-3.8)<.05);
   sound.stop("descent");assert.equal(stops.length,1);
+  for(const ms of [1800,2250,2800,3750,4650]){
+    assert.equal(await sound.play("descent",{duration:ms}),true);
+    const clip=starts.at(-1);assert.ok(Math.abs(clip.length/clip.rate-ms/1000)<.05);
+    sound.stop("descent");
+  }
   assert.equal(await sound.play("bloom"),true);
   assert.equal(starts.at(-1).offset,CUES.bloom[0]);
 });

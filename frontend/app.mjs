@@ -1,4 +1,4 @@
-import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,driftWordPose,TIERS} from "./result.mjs";
+import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,driftWordPose,TIERS,diveHighlights} from "./result.mjs";
 import {createOcean,depthDuration} from "./ocean.mjs";
 import {createSound,rewardCue} from "./sound.mjs";
 import {paintEmblem} from "./emblems.mjs";
@@ -30,11 +30,11 @@ function positionWord(progress){
 const ocean=createOcean(paintDepth);
 let practiceWorld=0;
 const diveNumber=date=>Math.round((Date.parse(date+"T00:00:00Z")-Date.UTC(2026,11,1))/864e5)+1;
-function updateDepth(card,{deferScore=false}={}){
+function updateDepth(card,{deferScore=false,kind=null}={}){
   const v=summary(card);
   $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="archive"?"Archive score":S.mode==="practice"?"Practice score":"Score";
   if(!deferScore)$("score").textContent=String(v.points??0);
-  ocean.setDepth(v.depth);
+  ocean.setDepth(v.depth,kind);
 }
 function storeToken(token){S.token=token;storage.set("drifted-guest",token);storage.set("niche-guest",null)}
 async function api(path,{method="GET",body,auth=true}={}){
@@ -143,8 +143,12 @@ function showReveal(card,{practice=false}={}){
   if(!r){renderEnd(card,{practice});return}
   const view=receiptView(r),key=receiptKey(r);
   if(S.screen==="reveal"&&S.pending?.key===key){S.pending.card=card;finishReveal();return}
-  S.pending={card,practice,key,ready:false,startDepth:S.visibleDepth,endDepth:summary(card).depth};
-  show("reveal");clearAnswer();$("dive-progress").hidden=false;
+  // A restored reveal starts at the actual depth before this answer, not
+  // at the surface or an intermediate animation frame after a reload.
+  const endDepth=summary(card).depth,startDepth=Math.max(0,endDepth-metres(view.points));
+  if(Math.abs(S.visibleDepth-startDepth)>.001)ocean.reset(startDepth);
+  S.pending={card,practice,key,ready:false,startDepth,endDepth};
+  show("reveal");$("ans").blur?.();clearAnswer();$("dive-progress").hidden=false;
   $("stage").setAttribute("data-descent","moving");
   const pressure=r.outcome==="accepted"&&view.emblem==="bloom"&&S.pending.endDepth>S.pending.startDepth;
   $("stage").setAttribute("data-pressure",pressure?"rare":"none");
@@ -171,8 +175,8 @@ function showReveal(card,{practice=false}={}){
   $("rpts").textContent="+"+view.points+" points · +"+fmt(metres(view.points))+" m";
   $("rdeep").textContent=view.frequency;
   $("next").textContent=card.status==="completed"?"View results":"Next prompt";
-  updateDepth(card,{deferScore:true});
-  if(!ocean.isSettled()&&view.points>0)void sound.play("descent",{duration:depthDuration(S.pending.startDepth,S.pending.endDepth)});
+  updateDepth(card,{deferScore:true,kind:view.emblem||(view.points>0?"pearl":null)});
+  if(!ocean.isSettled()&&view.points>0)void sound.play("descent",{duration:depthDuration(S.pending.startDepth,S.pending.endDepth,view.emblem||"pearl")});
   finishReveal();controls();
 }
 async function nextPrompt(){
@@ -595,9 +599,23 @@ function renderEnd(card,{practice=false}={}){
   const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
   renderTrack($("result-track"),s.count,card.results);renderDiveDiscoveries(card,practice);
   $("e-kick").textContent=archived?"Archive · "+historyDate(card.date)+" · "+(card.archive_source==="published"?"Original daily":"Reconstructed"):practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
-  $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
-  $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct · historical unranked round.":fmt(s.depth)+" m · "+s.points+" of "+s.maximum+" points · "+s.accepted+"/"+s.count+" correct."+(s.starter?" "+s.starter+" starter answers (rarity unmeasured).":"")+(s.estimated?" "+s.estimated+" estimated rarity answers.":"")+(s.blended?" "+s.blended+" calibrating rarity answers.":"");
-  $("prof").parentElement.hidden=s.unranked;$("prof").innerHTML=s.unranked?"":profileMarkup(card);
+  $("e-head").textContent=s.unranked?"Descent logged":fmt(s.depth)+" m";
+  $("e-zone").textContent=s.unranked?"Historical unranked round":zoneOf(s.depth).name+" zone";
+  $("e-score").textContent=s.unranked?"—":s.points+" / "+s.maximum;
+  $("e-correct").textContent=s.accepted+" / "+s.count;
+  const highlights=diveHighlights(card);
+  $("e-best").textContent=highlights.best?.name??"—";
+  $("e-best").style.setProperty("--best-ink",highlights.best?.color??"var(--muted)");
+  const breakdown=$("rarity-breakdown");breakdown.replaceChildren();
+  for(const group of highlights.groups){
+    const chip=node("span","rarity-count",group.name+" ×"+group.count);
+    chip.style.setProperty("--chip-ink",group.color);breakdown.append(chip);
+  }
+  breakdown.hidden=!highlights.groups.length;
+  $("share-native").hidden=typeof navigator.share!=="function";
+  $("e-sub").textContent=s.unranked?"No measured depth is available for this round.":(s.starter?" "+s.starter+" starter "+(s.starter===1?"answer":"answers")+" (rarity unmeasured).":"")+(s.estimated?" "+s.estimated+" estimated rarity "+(s.estimated===1?"answer.":"answers."):"")+(s.blended?" "+s.blended+" calibrating rarity "+(s.blended===1?"answer.":"answers."):"");
+  $("e-sub").hidden=!$("e-sub").textContent;
+  $("prof").parentElement.hidden=s.unranked;$("prof").innerHTML=s.unranked?"":profileMarkup(card,{compact:window.innerWidth<=650});
   const rows=$("rows");rows.replaceChildren();
   for(const r of card.results){
     const v=receiptView(r),row=node("div","row"),details=node("div","t"),chip=node("span","chip",v.name);
@@ -607,6 +625,11 @@ function renderEnd(card,{practice=false}={}){
   $("sharetxt").textContent=shareText(card,{practice});$("again").textContent=archived?"Replay this date":"Practice dive";$("copymsg").textContent="";$("nextt").hidden=practice;
   $("result-fine").textContent=archived?"Archive replay does not affect daily scores, votes or streaks. "+(card.archive_source==="reconstructed"?"This date was reconstructed from the catalog at first replay. ":"")+"Estimated and calibrating tiers are provisional.":practice?"Practice does not affect daily scores, counts or streaks. Estimated and calibrating tiers are provisional.":"Measured tiers use player responses; estimated and calibrating tiers are provisional.";
   $("e-head").focus({preventScroll:true});controls();
+}
+async function share(){
+  if(typeof navigator.share!=="function")return copy();
+  try{await navigator.share({title:"Drifted",text:$("sharetxt").textContent});$("copymsg").textContent="Shared."}
+  catch(err){if(err?.name!=="AbortError")await copy()}
 }
 async function copy(){
   const text=$("sharetxt").textContent;
@@ -627,7 +650,18 @@ $("history-open").addEventListener("click",openHistory);$("history-from-end").ad
 $("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
 $("ans").addEventListener("input",()=>clearAnswer(false));
 $("f").addEventListener("submit",e=>{e.preventDefault();void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
-$("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);
+$("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);$("share-native").addEventListener("click",share);
+// On mobile, the software keyboard can shrink only the visual viewport.
+const viewport=window.visualViewport;
+function fitKeyboard(){
+  const height=viewport?.height,layoutHeight=window.innerHeight;
+  const keyboard=Number.isFinite(height)&&viewport.scale===1&&layoutHeight-height>100;
+  $("stage").setAttribute("data-keyboard",keyboard?"open":"closed");
+  if(keyboard)$("stage").style.setProperty("--keyboard-height",Math.round(height)+"px");
+}
+viewport?.addEventListener?.("resize",fitKeyboard);
+viewport?.addEventListener?.("scroll",fitKeyboard,{passive:true});
+fitKeyboard();
 setInterval(updateClock,100);
 document.addEventListener("visibilitychange",()=>{if(document.hidden){sound.stopAll();return}if(!document.hidden&&["play","reveal"].includes(S.screen)&&S.mode==="daily"&&!S.busy)void refresh();else if(!document.hidden)updateClock()});
 updateJournalCount();void refresh();

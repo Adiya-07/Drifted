@@ -89,3 +89,44 @@ Canvas tests verify monotonically narrowing canyon envelope, visible water
 channel, no deep creature paths and compatibility with varied viewport sizes.
 The normal browser-controller mock covers browsing, date selection, replay,
 correction, timeout, share result and restart without daily write routes.
+
+
+## Final dive polish
+
+Reward-specific travel timings, shared by the camera, sinking answer and
+existing descent cue:
+
+| Rarity | Descent |
+| --- | ---: |
+| Obvious (and starter points) | 1.8 s |
+| Familiar | 2.25 s |
+| Uncommon | 2.8 s |
+| Rare | 3.75 s |
+| Trench | 4.65 s |
+
+Skip and timeout do not invent depth or force an animation. Reduced motion
+still lands immediately. The reward and Continue button become available
+when the earned depth is reached, not when the afterglow finishes. A resumed
+daily reveal starts at the depth before the last receipt so only that earned
+distance is replayed. Answer deadlines, archive isolation and scoring are
+unchanged. The existing audio asset and reward cues are unchanged; only the
+descent cue's playback rate is matched to its new travel duration.
+
+The protagonist now banks and relaxes continuously with descent progress.
+Depth-linked haze and subtle edge shadows deepen the canyon without adding
+ambient wildlife below the upper kilometre; Rare pressure and the Trench
+gathering/golden canyon retain their independent effects.
+
+The result screen leads with earned depth, zone, score, correct-answer count,
+highest displayed tier and a breakdown. Its share preview contains only scores,
+rarity marks, tier counts and the existing provisional/archive/practice labels,
+never the prompts or canonical answers. Native sharing is offered when
+supported; Copy remains available. Private per-answer details, the discovery
+journal, the depth chart and navigation remain accessible.
+
+Narrow screens have safe-area padding, larger secondary touch targets, a
+compact results chart and a keyboard-aware input layout. Browser viewport
+changes have no impact on the countdown. The five-tier controller sequence,
+restored reveal, native-share mock, keyboard viewport mock, and canvas motion
+checks cover these changes. A real phone and audible playback remain manual
+playtest items.

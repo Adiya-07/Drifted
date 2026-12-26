@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <title>Drifted — The rarer the answer, the deeper you sink.</title>
 <meta name="description" content="Drifted is a daily South Indian rarity trivia game. Seven prompts, 25 seconds each.">
 <meta name="theme-color" content="#0d2031">
@@ -82,9 +82,18 @@
 </section>
 <section id="s-end" class="end" hidden>
   <p class="kick" id="e-kick">Descent complete</p>
-  <h2 id="e-head" tabindex="-1"></h2>
-  <p class="sub" id="e-sub"></p>
-  <ol class="prompt-track result-track" id="result-track" aria-label="Answer rarity progression"></ol>
+  <div class="result-hero">
+    <h2 id="e-head" tabindex="-1"></h2>
+    <p id="e-zone"></p>
+    <dl class="result-stats"><div><dt>Score</dt><dd id="e-score"></dd></div><div><dt>Correct</dt><dd id="e-correct"></dd></div><div><dt>Best rarity</dt><dd id="e-best"></dd></div></dl>
+    <ol class="prompt-track result-track" id="result-track" aria-label="Answer rarity progression"></ol>
+    <div id="rarity-breakdown" class="rarity-breakdown"></div>
+    <p class="sub" id="e-sub"></p>
+  </div>
+  <div class="panel share">
+    <h3>Share your dive</h3><pre id="sharetxt"></pre>
+    <div class="acts"><button class="btn" id="share-native" type="button" hidden>Share</button><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><small id="copymsg" role="status"></small></div>
+  </div>
   <section class="dive-discoveries" aria-labelledby="discoveries-heading">
     <div class="discovery-head"><h3 id="discoveries-heading">Discovery journal</h3><span id="end-journal-count"></span></div>
     <p id="discovery-summary"></p>
@@ -93,10 +102,7 @@
   </section>
   <div class="panel prof"><h3>Your descent, prompt by prompt</h3><div id="prof"></div></div>
   <div class="panel rows"><h3>What you said</h3><div id="rows"></div></div>
-  <div class="panel share">
-    <h3>Share your dive</h3><pre id="sharetxt"></pre>
-    <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><button class="textlink" id="history-from-end" type="button">Dive log</button><button class="textlink" id="archive-from-end" type="button">Archive</button><button class="textlink" id="back" type="button">Back to surface</button><small id="copymsg" role="status"></small></div>
-  </div>
+  <nav class="result-nav" aria-label="Dive navigation"><button class="textlink" id="history-from-end" type="button">Dive log</button><button class="textlink" id="archive-from-end" type="button">Archive</button><button class="textlink" id="back" type="button">Back to surface</button></nav>
   <p class="fine" id="nextt"></p><p class="fine" id="result-fine"></p>
 </section>
 <section id="s-journal" class="journal" hidden aria-labelledby="journal-title">

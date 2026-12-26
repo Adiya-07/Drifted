@@ -82,7 +82,21 @@ export function pressureReleaseFrame(atLanding,elapsed,duration=720){
   const p=clamp(elapsed/duration,0,1),ease=1-(1-p)*(1-p)*(1-p);
   return {dim:atLanding.dim*(1-ease),closure:atLanding.closure*(1-ease)};
 }
-export function depthDuration(from,to){return from===to?0:clamp(2400+Math.abs(to-from)*1.65,2600,4200)}
+// Reward pacing is a presentation choice, not part of scoring. Restoring a
+// saved depth still uses the bounded travel animation without a rarity cue.
+const TIER_DIVE_MS=Object.freeze({pearl:1800,frond:2250,lantern:2800,bloom:3750,crown:4650});
+export function depthDuration(from,to,kind=null){
+  if(from===to)return 0;
+  if(Object.hasOwn(TIER_DIVE_MS,kind))return TIER_DIVE_MS[kind];
+  return clamp(2400+Math.abs(to-from)*1.65,2600,4200);
+}
+export function mantaMotion(progress,time,reduced=false){
+  const p=clamp(Number.isFinite(progress)?progress:1,0,1),t=reduced?0:time;
+  const glide=reduced?0:Math.sin(Math.PI*p)**2;
+  // Wing beats accelerate smoothly rather than switching frequencies mid-frame.
+  const phase=t/490+glide*Math.sin(p*Math.PI*2)*1.6;
+  return {glide,bob:reduced?0:Math.sin(t/1400)*4,flap:reduced?0:Math.sin(phase)*(.18+.14*glide),bank:.20+.37*glide};
+}
 export function depthFrame(from,to,elapsed,duration){
   if(!duration||elapsed>=duration)return to;
   const p=clamp(elapsed/duration,0,1),ease=p*p*(3-2*p);
@@ -102,9 +116,9 @@ export function createOcean(onDepth){
     if(force||reported?.text!==text||reported?.zone!==zone||(depth===target&&reported?.depth!==depth)){reported={text,zone,depth};onDepth(text,zone,depth)}
   }
   function reset(value=0){clearPressure();trenchGather=false;target=depth=from=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);duration=velocity=0;signal=null;emit(true);dirty=true}
-  function setDepth(value){
+  function setDepth(value,kind=null){
     const next=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);if(next===target)return;
-    from=depth;target=next;start=performance.now();duration=RM||!cx?0:depthDuration(from,target);dirty=true;
+    from=depth;target=next;start=performance.now();duration=RM||!cx?0:depthDuration(from,target,kind);dirty=true;
     if(!duration){depth=target;emit(true)}
   }
   function setScreen(next){
@@ -208,19 +222,20 @@ export function createOcean(onDepth){
   // its wings while the world scrolls upward with each earned depth change.
   function ray(t,trenchLight){
     if(screen==="intro")return;
-    const moving=clamp(Math.abs(velocity)/700,0,1),baseY=H*horizon+15;
+    const progress=target!==from&&duration?clamp((depth-from)/(target-from),0,1):1;
+    const motion=mantaMotion(progress,t,RM),moving=motion.glide,baseY=H*horizon+15;
     const age=signal?clamp((t-signal.at)/1100,0,1):1;
     const kick=signal&&signal.kind!=="crown"?Math.sin(age*Math.PI)*20:0;
-    const y=baseY+Math.sin(t/1400)*4+moving*60+kick;
+    const y=baseY+motion.bob+moving*48+kick;
     const channel=trenchChannel(depth+(y-H*horizon)/PX,W);
     const s=Math.min(W<650?12:19,(channel.right-channel.left)/5.2);
     const preferred=W*(W<650?.76:.77)-moving*W*.11;
     const x=clamp(preferred,channel.left+s*1.9,channel.right-s*1.9);
-    const flap=(RM?0:Math.sin(t/(moving>0.1?125:230)))*s*.22;
+    const flap=motion.flap*s;
     if(signal&&age<1&&signal.kind!=="crown")halo(x,y,90,signal.color,.24*(1-age));
     if(trenchLight?.strength>0)halo(x,y,s*6,[255,216,104],.32*trenchLight.strength);
     halo(x,y,s*4.3,[255,174,78],.22);
-    cx.save();cx.translate(x,y);cx.rotate(.20+moving*.37);cx.lineWidth=1.25;
+    cx.save();cx.translate(x,y);cx.rotate(motion.bank);cx.lineWidth=1.25;
     // Tapering whip tail and a forked diamond-shaped body, seen from above.
     cx.strokeStyle="#b7774d";cx.beginPath();cx.moveTo(-s*.35,s*.50);cx.quadraticCurveTo(-s*.65,s*1.15,-s*.25,s*1.85);cx.quadraticCurveTo(s*.1,s*2.2,-s*.14,s*2.55);cx.stroke();
     cx.fillStyle="#e5a14c";cx.beginPath();cx.moveTo(0,-s*.70);cx.quadraticCurveTo(s*.47,-s*.9,s*1.7,-s*.02+flap);cx.quadraticCurveTo(s*.85,s*.03,s*.36,s*.64);cx.quadraticCurveTo(0,s*.79,-s*.36,s*.64);cx.quadraticCurveTo(-s*.85,s*.03,-s*1.7,-s*.02+flap);cx.quadraticCurveTo(-s*.47,-s*.9,0,-s*.70);cx.closePath();cx.fill();
@@ -335,6 +350,14 @@ export function createOcean(onDepth){
     const trenchLight=!RM&&screen==="reveal"&&signal?.kind==="crown"&&depth===target?trenchLightFrame(t-signal.at):null;
     const grad=cx.createLinearGradient(0,0,0,H);grad.addColorStop(0,rgb(mix(pal.water,[5,16,32],.30)));grad.addColorStop(.62,rgb(pal.water));grad.addColorStop(1,rgb(mix(pal.water,[3,10,25],.52)));cx.fillStyle=grad;cx.fillRect(0,0,W,H);
     halo(W*.52,H*.32,Math.max(W,H)*.68,pal.light,.19-.10*atmo.abyss);
+    // Depth-linked water layers replace decorative wildlife below the surface.
+    // Keep the central corridor legible and leave the gold reveal unmuted.
+    const haze=atmo.biolume*(1-.68*atmo.hadal);
+    if(haze>.01){
+      const r=Math.min(W,H),offset=Math.sin(tt/8500)*W*.035;
+      halo(W*.33+offset,H*.74,r*.8,pal.light,.085*haze);
+      halo(W*.71-offset,H*.13,r*.65,pal.light,.06*haze);
+    }
     const weights=biomeWeights(depth);
     // Zone-specific light washes travel softly at the edges; the central
     // answer/reveal area remains quiet and readable.
@@ -394,6 +417,18 @@ export function createOcean(onDepth){
       cx.beginPath();cx.moveTo(RX,Math.max(0,surface));cx.lineTo(RX,Math.min(H,bottom));cx.stroke();
       for(let f=fmin;f<=fmax;f+=25){const y=worldY(f,depth,anchor,PX),major=f%100===0;cx.beginPath();cx.moveTo(RX,y);cx.lineTo(RX+(major?10:4),y);cx.stroke();if(major&&W>=650)cx.fillText(fmt(f)+" m",RX+15,y+4)}
       cx.fillStyle="#f3b66d";cx.beginPath();cx.moveTo(RX-7,anchor);cx.lineTo(RX-14,anchor-5);cx.lineTo(RX-14,anchor+5);cx.closePath();cx.fill();
+      // A cool pressure gradient deepens with the water column; use no
+      // global dimming during the gold payoff or Rare's own pressure effect.
+      const shade=atmo.abyss*.14+atmo.hadal*.10;
+      if(shade>.01&&!pressureKind&&!trenchGather&&!trenchLight?.strength){
+        const edge=cx.createLinearGradient(0,0,W,0);
+        edge.addColorStop(0,rgba([0,4,14],shade));
+        edge.addColorStop(.26,rgba([0,4,14],shade*.12));
+        edge.addColorStop(.5,rgba([0,4,14],0));
+        edge.addColorStop(.74,rgba([0,4,14],shade*.12));
+        edge.addColorStop(1,rgba([0,4,14],shade));
+        cx.fillStyle=edge;cx.fillRect(0,0,W,H);
+      }
       drawTrenchProcession(t,trenchLight,anchor);
       ray(tt,trenchLight);
       drawPressure(t);

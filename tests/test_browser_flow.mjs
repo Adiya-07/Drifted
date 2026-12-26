@@ -20,12 +20,12 @@ const second={...base,server_time:date+"T12:00:05Z",deadline_at:date+"T12:00:30Z
 const done={...second,status:"completed",current_question:null,deadline_at:null,resolved:2,results:[receipt,{position:2,prompt:second.current_question.prompt,outcome:"passed",points:0}]};
 
 
-async function withApp(testName,respond,fn,{animated=false,audio=false}={}){
+async function withApp(testName,respond,fn,{animated=false,audio=false,nativeShare=false,mobile=false}={}){
   const ids=[...readFileSync(new URL("../index.html",import.meta.url),"utf8").matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   const elements=new Map(ids.map(id=>[id,new Element()]));const $=id=>elements.get(id);
   const old={document:globalThis.document,window:globalThis.window,localStorage:globalThis.localStorage,fetch:globalThis.fetch,setInterval:globalThis.setInterval};
   const timeDesc=Object.getOwnPropertyDescriptor(globalThis,"performance"),navDesc=Object.getOwnPropertyDescriptor(globalThis,"navigator"),audioDesc=Object.getOwnPropertyDescriptor(globalThis,"AudioContext");
-  let now=0,clockTick,shared="",frame;
+  let now=0,clockTick,shared="",nativeShared=null,frame;
   const canvasKeys=["innerWidth","innerHeight","devicePixelRatio","addEventListener","matchMedia","requestAnimationFrame"],saved=canvasKeys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]);
   const gradient={addColorStop(){}},ctx=new Proxy({},{get(obj,k){if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;return obj[k]??(()=>{})}});
   $("rarity-emblem").getContext=()=>ctx;
@@ -34,10 +34,12 @@ async function withApp(testName,respond,fn,{animated=false,audio=false}={}){
     for(const [k,v] of Object.entries({innerWidth:1280,innerHeight:800,devicePixelRatio:1,addEventListener(){},matchMedia:()=>({matches:false}),requestAnimationFrame:f=>{frame=f}}))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
   }
   globalThis.document={getElementById:$,createElement:()=>new Element(),addEventListener(){}};
-  globalThis.window={scrollTo(){}};globalThis.localStorage={getItem:()=>null,setItem(){},removeItem(){}};
+  const viewportListeners={};
+  const visualViewport={height:844,scale:1,addEventListener:(event,fn)=>{viewportListeners[event]=fn}};
+  globalThis.window={scrollTo(){},...(mobile?{innerWidth:390,innerHeight:844,visualViewport}:{})};globalThis.localStorage={getItem:()=>null,setItem(){},removeItem(){}};
   globalThis.setInterval=cb=>{clockTick=cb;return 1};
   Object.defineProperty(globalThis,"performance",{configurable:true,value:{now:()=>now}});
-  Object.defineProperty(globalThis,"navigator",{configurable:true,value:{clipboard:{writeText:async s=>{shared=s}}}});
+  Object.defineProperty(globalThis,"navigator",{configurable:true,value:{clipboard:{writeText:async s=>{shared=s}},...(nativeShare?{share:async payload=>{nativeShared=payload}}:{})}});
   const calls=[],sounds=[];
   if(audio){
     class AudioMock {
@@ -56,7 +58,7 @@ async function withApp(testName,respond,fn,{animated=false,audio=false}={}){
     const data=await respond(path,body);
     return {ok:true,json:async()=>data};
   };
-  try{await import("../frontend/app.mjs?"+testName);await tick();await fn({$,calls,clock:ms=>{now=ms;if(animated)frame(now);clockTick()},shared:()=>shared,sounds})}
+  try{await import("../frontend/app.mjs?"+testName);await tick();await fn({$,calls,clock:ms=>{now=ms;if(animated)frame(now);clockTick()},shared:()=>shared,nativeShared:()=>nativeShared,viewportResize:(height,scale=1)=>{visualViewport.height=height;visualViewport.scale=scale;viewportListeners.resize?.()},sounds})}
   finally{
     Object.assign(globalThis,old);
     if(animated)for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}
@@ -145,7 +147,7 @@ test("practice uses verified rewards and shows reveal before the next prompt",as
     clock(120000);assert.equal($("s-reveal").hidden,false);
     await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
     await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"750 m");assert.equal($("rarity-emblem").hidden,true);assert.equal($("prompt-track").children[1].className,"passed");
-    await $("next").listeners.click();assert.equal($("s-end").hidden,false);assert.match($("e-sub").textContent,/750 m · 75 of 200 points/);
+    await $("next").listeners.click();assert.equal($("s-end").hidden,false);assert.equal($("e-head").textContent,"750 m");assert.equal($("e-score").textContent,"75 / 200");assert.equal($("e-best").textContent,"Rare");assert.equal($("e-correct").textContent,"1 / 2");
     assert.ok(!calls.some(c=>c.path==="/daily/start"||c.path==="/daily/answer"));
   });
 });
@@ -191,11 +193,11 @@ test("animated accepted word sinks and sways in its tier color before revealing"
     assert.equal($("progress-hud").hidden,false);assert.equal($("prompt-track").children[0].className,"current");
     assert.equal($("score").textContent,"0");assert.equal($("stage").attributes["data-descent"],"moving");
     const heights=[],swings=[];
-    for(let ms=400;ms<=2400;ms+=400){
+    for(let ms=225;ms<1800;ms+=225){
       clock(ms);heights.push(parseFloat($("dive-progress").style["--word-y"]));swings.push(parseFloat($("dive-progress").style["--word-x"]));assert.equal($("reveal").hidden,true);
     }
     assert.ok(heights.at(-1)>heights[0]+40);assert.ok(swings.some(x=>x< -2)&&swings.some(x=>x>2));
-    clock(2800);
+    clock(1800);
     assert.equal($("dive-progress").hidden,true);assert.equal($("reveal").hidden,false);
     assert.equal($("stamp").textContent,"Obvious");assert.equal($("stamp").style.color,"var(--t1)");
     assert.equal($("progress-hud").hidden,false);assert.equal($("prompt-track").children[0].className,"ranked");
@@ -306,7 +308,7 @@ test("Trench reveal has a distinct emblem, completes without waiting on celebrat
     assert.equal($("progress-hud").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");
     assert.equal($("prompt-track").children[0].className,"current");assert.equal($("score").textContent,"0");assert.equal($("stage").attributes["data-pressure"],"none");
     clock(3500);assert.equal($("next").hidden,true);
-    clock(4200);assert.equal($("next").hidden,false);assert.equal($("next").disabled,false);
+    clock(4700);assert.equal($("next").hidden,false);assert.equal($("next").disabled,false);
     assert.equal($("reveal").attributes["data-impact"],"trench");assert.equal($("reveal").attributes["data-emblem"],"crown");
     assert.equal($("rarity-emblem").hidden,false);assert.equal($("score").textContent,"100");assert.equal($("depth").textContent,"1,000 m");
     assert.equal($("prompt-track").children[0].style["--slot"],"var(--t5)");
@@ -338,7 +340,7 @@ test("journal opens at the surface, shows unlocked finds only after reveal, and 
     $("journal-back").listeners.click();assert.equal($("s-intro").hidden,false);
     await $("practice").listeners.click();$("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("encounter-notice").hidden,true);assert.equal($("journal-count").textContent,"0 / 12");
-    clock(4200);assert.equal($("encounter-notice").hidden,false);assert.match($("encounter-text").textContent,/Siphonophore/);
+    clock(4700);assert.equal($("encounter-notice").hidden,false);assert.match($("encounter-text").textContent,/Siphonophore/);
     assert.equal($("score").textContent,"100");assert.equal($("journal-count").textContent,"6 / 12");
     await $("next").listeners.click();assert.equal($("s-end").hidden,false);
     assert.equal($("dive-discovery-list").children.length,6);
@@ -349,7 +351,7 @@ test("journal opens at the surface, shows unlocked finds only after reveal, and 
     assert.ok(!calls.some(c=>c.path==="/daily/answer"||c.path==="/daily/start"));
     // A second identical dive cannot award the same creature again.
     await $("again").listeners.click();$("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
-    clock(8400);assert.equal($("encounter-notice").hidden,true);
+    clock(9400);assert.equal($("encounter-notice").hidden,true);
     await $("next").listeners.click();assert.equal($("dive-discovery-list").children.length,0);assert.match($("discovery-summary").textContent,/No new species/);
   },{animated:true});
 });
@@ -483,7 +485,7 @@ test("Trench arrival starts the canyon celebration and reward audio without bloc
     assert.equal($("reveal").hidden,true);
     assert.equal($("next").hidden,true);
     clock(2000);assert.ok(!sounds.some(c=>c.offset===19));assert.equal($("score").textContent,"0");
-    clock(4200);
+    clock(4700);
     assert.equal($("stage").attributes["data-celebration"],"crown");
     assert.equal($("stage").attributes["data-trench-gather"],"none");
     assert.equal($("stamp").textContent,"Trench");assert.equal($("score").textContent,"100");
@@ -491,7 +493,7 @@ test("Trench arrival starts the canyon celebration and reward audio without bloc
     assert.equal(sounds.filter(c=>c.offset===19).length,1);
     assert.equal($("next").disabled,false);
     await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");
-    clock(7400);assert.equal(sounds.filter(c=>c.offset===19).length,1);
+    clock(8000);assert.equal(sounds.filter(c=>c.offset===19).length,1);
   },{animated:true,audio:true});
 });
 
@@ -528,4 +530,91 @@ test("free archive date picker, published replay, correction, result and repeat 
     await $("again").listeners.click();assert.equal($("s-play").hidden,false);assert.equal($("score").textContent,"0");
     assert.ok(calls.every(c=>!c.path.startsWith("/daily/")&&!c.path.startsWith("/practice/")));
   });
+});
+
+test("results hero displays actual points and best rarity; native share contains no answer spoilers",async()=>{
+  await withApp("results-share",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"fruit",prompt:"Name a fruit."}]};
+    if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Wood apple"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"},game_points:100,points_basis:"estimate"};
+    throw Error(path);
+  },async({$,nativeShared,shared})=>{
+    await $("practice").listeners.click();$("ans").value="Wood apple";
+    $("f").listeners.submit({preventDefault(){}});await tick();
+    await $("next").listeners.click();
+    assert.equal($("e-head").textContent,"1,000 m");
+    assert.equal($("e-zone").textContent,"Midnight zone");
+    assert.equal($("e-score").textContent,"100 / 100");
+    assert.equal($("e-best").textContent,"Trench");
+    assert.equal($("rarity-breakdown").children[0].textContent,"Trench ×1");
+    assert.equal($("share-native").hidden,false);
+    await $("share-native").listeners.click();
+    assert.match(nativeShared().text,/🟨/);assert.match(nativeShared().text,/Trench ×1/);
+    assert.doesNotMatch(nativeShared().text,/Wood apple|Name a fruit/);
+    assert.match(nativeShared().text,/Practice only/);
+    await $("copy").listeners.click();assert.equal(shared(),nativeShared().text);
+  },{nativeShare:true});
+});
+
+test("all five animations settle exactly once and the next prompt receives its full local timer",async()=>{
+  const tiers=[["common",10,1800],["familiar",25,2250],["rare",50,2800],["deep_cut",75,3750],["kodi",100,4650]];
+  let i=0;
+  await withApp("all-five-dive",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:tiers.map((_,j)=>({question_id:"q"+j,prompt:"Name an answer."}))};
+    if(path==="/practice/check"){
+      const [tier,points]=tiers[i++];
+      return {match:{status:"accepted",answer:{name:"Answer "+i}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:tier,points:points*10,policy_id:"editorial-recognition-v2"},game_points:points,points_basis:"estimate"};
+    }
+    throw Error(path);
+  },async({$,clock,calls})=>{
+    await $("practice").listeners.click();let now=0,total=0;
+    for(const [tier,points,ms] of tiers){
+      assert.equal($("secs").textContent,"25s");
+      $("ans").value="Answer";$("f").listeners.submit({preventDefault(){}});await tick();
+      clock(now+ms-100);assert.equal($("next").hidden,true);
+      assert.equal($("score").textContent,String(total));
+      assert.equal($("stage").attributes["data-trench-gather"],tier==="kodi"?"approach":"none");
+      now+=ms;total+=points;clock(now);
+      assert.equal($("score").textContent,String(total));assert.equal($("next").disabled,false);
+      await $("next").listeners.click();
+    }
+    assert.equal($("e-head").textContent,"2,600 m");assert.equal($("e-score").textContent,"260 / 500");
+    assert.equal($("e-best").textContent,"Trench");assert.equal($("rarity-breakdown").children.length,5);
+    assert.equal(calls.filter(c=>c.path==="/practice/check").length,5);
+  },{animated:true});
+});
+test("keyboard viewport changes keep correction visible and never reset the timer",async()=>{
+  await withApp("mobile-keyboard",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"fruit",prompt:"Name a fruit."}]};
+    if(path==="/practice/check")return {match:{status:"confirm",candidates:[{name:"Apple"}]}};
+    throw Error(path);
+  },async({$,viewportResize,clock})=>{
+    await $("practice").listeners.click();clock(5000);
+    viewportResize(365);assert.equal($("stage").attributes["data-keyboard"],"open");assert.equal($("stage").style["--keyboard-height"],"365px");
+    $("ans").value="aple";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("correction-panel").hidden,false);assert.equal($("ans").value,"Apple");assert.equal($("secs").textContent,"20s");
+    viewportResize(344,2);assert.equal($("stage").attributes["data-keyboard"],"closed");
+    viewportResize(844);clock(6000);assert.equal($("secs").textContent,"19s");
+    assert.equal($("correction-panel").hidden,false);
+  },{mobile:true});
+});
+test("restored daily reveal starts from the score before the last answer",async()=>{
+  const initial={...base,reveal_mode:true,phase:"reveal",next_position:2,deadline_at:null,current_question:null,accepted:1,resolved:1,total_points:750,results:[receipt]};
+  const previous={...receipt,position:1},last={...receipt,position:2};
+  const restored={...initial,question_count:3,ranked_questions:3,next_position:3,accepted:2,resolved:2,total_points:1500,results:[previous,last]};
+  await withApp("restore-earned-depth",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/daily/start")return restored;
+    throw Error(path);
+  },async({$,clock})=>{
+    await $("go").listeners.click();
+    assert.equal($("depth").textContent,"750 m");assert.equal($("score").textContent,"75");
+    clock(3750);assert.equal($("depth").textContent,"1,500 m");assert.equal($("score").textContent,"150");
+  },{animated:true});
 });

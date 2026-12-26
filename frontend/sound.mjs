@@ -81,7 +81,7 @@ export function createSound({storage,Audio=globalThis.AudioContext??globalThis.w
       const source=ctx.createBufferSource(),gain=ctx.createGain();
       source.buffer=playback;
       // Fit only the glide to the animation; its pitch changes slightly as it sinks.
-      if(name==="descent"&&Number.isFinite(duration)&&duration>0)source.playbackRate.value=Math.max(.65,Math.min(1.2,length/(duration/1000)));
+      if(name==="descent"&&Number.isFinite(duration)&&duration>0)source.playbackRate.value=Math.max(.6,Math.min(1.6,length/(duration/1000)));
       gain.gain.value=level*.55;
       source.connect(gain);gain.connect(ctx.destination);
       const active={source,gain};voices.set(name,active);
