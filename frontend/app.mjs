@@ -11,7 +11,7 @@ const sound=createSound({storage});
 function soundLabel(){for(const id of ["sound-intro","sound-top"]){$(id).textContent=sound.enabled?"Sound on":"Sound off";$(id).setAttribute("aria-pressed",String(sound.enabled))}}
 function soundToggle(){sound.setEnabled(!sound.enabled);soundLabel()}
 const journal=createJournal({getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)});
-const S={journalReturn:"intro",historyReturn:"intro",historyCursor:null,diveDiscoveries:new Set(),token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0,clockWarned:false};
+const S={archiveReturn:"intro",archiveCursor:null,archiveBounds:null,journalReturn:"intro",historyReturn:"intro",historyCursor:null,diveDiscoveries:new Set(),token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0,clockWarned:false};
 function paintDepth(text,zone,depth){
   S.visibleDepth=depth;
   $("depth").textContent=text+" m";$("zone").textContent=zone;
@@ -32,7 +32,7 @@ let practiceWorld=0;
 const diveNumber=date=>Math.round((Date.parse(date+"T00:00:00Z")-Date.UTC(2026,11,1))/864e5)+1;
 function updateDepth(card,{deferScore=false}={}){
   const v=summary(card);
-  $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="practice"?"Practice score":"Score";
+  $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="archive"?"Archive score":S.mode==="practice"?"Practice score":"Score";
   if(!deferScore)$("score").textContent=String(v.points??0);
   ocean.setDepth(v.depth);
 }
@@ -46,7 +46,7 @@ async function api(path,{method="GET",body,auth=true}={}){
   return data;
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
-function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
+function show(screen){if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history","archive"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history","archive"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){
   $("hint").textContent=text;$("hint").classList.toggle("err",err);
@@ -54,7 +54,7 @@ function hint(text="",err=false){
 }
 function clearAnswer(clear=true){$("sub").textContent="Drop it";S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();$("correction-from").hidden=true;$("correction-from").textContent="";hint();if(clear)$("ans").value=""}
 function remaining(){
-  if(S.mode==="practice"&&S.practice)return S.practice.deadline===null?null:Math.max(0,S.practice.deadline-performance.now());
+  if(S.mode!=="daily"&&S.practice)return S.practice.deadline===null?null:Math.max(0,S.practice.deadline-performance.now());
   if(!S.clock)return null;return remainingMilliseconds(S.clock.deadline,S.clock.server,S.clock.received,performance.now());
 }
 function controls(){
@@ -63,7 +63,9 @@ function controls(){
   for(const btn of $("suggestions").children)btn.disabled=!active;
   $("go").disabled=S.busy||!S.daily;$("practice").disabled=S.busy||!S.daily;
   $("again").disabled=S.busy;$("home").disabled=["play","reveal"].includes(S.screen)||S.busy;$("back").disabled=S.busy;$("next").disabled=S.busy||!S.pending?.ready;
-  for(const id of ["journal-open","journal-from-end","journal-back","history-open","history-from-end","history-back","history-more"])$(id).disabled=S.busy;
+  for(const id of ["journal-open","journal-from-end","journal-back","history-open","history-from-end","history-back","history-more","archive-open","archive-from-end","archive-back","archive-more","archive-date","archive-play-date"])$(id).disabled=S.busy;
+  for(const button of $("archive-list").children)button.disabled=S.busy;
+  $("archive-play-date").disabled=S.busy||!S.archiveBounds?.latest_date;
 }
 async function run(task,retry=null){
   if(S.busy)return;
@@ -71,6 +73,7 @@ async function run(task,retry=null){
   try{await task()}
   catch(err){
     if(err.status===401){storeToken(null);S.card=null;S.practice=null;S.mode="daily";renderIntro();notice("Guest session expired. Cast off again.")}
+    else if(err.code?.startsWith("archive_"))notice(err.message,retry);
     else if(err.status===409&&S.mode==="daily"){notice(err.message+" Refresh to continue.",()=>refresh())}
     else if(err.code==="practice_unavailable"){S.practice=null;renderIntro();notice(err.message,()=>startPractice())}
     else notice(err.message||"Connection lost. Try again.",retry||(()=>refresh()));
@@ -99,7 +102,7 @@ function renderTrack(target,count,results,current=null){
   }
 }
 function receiptKey(r){
-  return [S.mode,S.mode==="practice"?"practice":S.card?.challenge_id,r.position,r.outcome,(r.game_rarity??r.estimated_rarity??r.rarity)?.tier_id].join(":");
+  return [S.mode,S.mode==="archive"?S.practice?.challenge_id:S.mode==="practice"?"practice":S.card?.challenge_id,r.position,r.outcome,(r.game_rarity??r.estimated_rarity??r.rarity)?.tier_id].join(":");
 }
 function reactToReceipt(r,view){
   const key=receiptKey(r);
@@ -175,14 +178,14 @@ async function nextPrompt(){
 }
 function question(q,n,ranked,receipt){
   S.pending=null;show("play");$("stage").setAttribute("data-celebration","none");$("stage").setAttribute("data-descent","settled");$("pcount").textContent="Prompt "+q.position+" of "+n;
-  $("pprac").hidden=S.mode!=="practice";$("pprac").textContent="Practice";
-  const qel=$("q"),key=[S.mode,S.card?.challenge_id,q.position,q.question_id].join(":");
+  $("pprac").hidden=S.mode==="daily";$("pprac").textContent=S.mode==="archive"?"Archive · "+historyDate(S.practice.date)+(S.practice.source==="reconstructed"?" · Reconstructed":""):"Practice";
+  const qel=$("q"),key=[S.mode,S.mode==="archive"?S.practice?.challenge_id:S.card?.challenge_id,q.position,q.question_id].join(":");
   qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";$("scope-details").hidden=!q.accepted_scope;$("scope-details").open=false;
   if(key!==S.lastPromptKey){S.clockWarned=false;S.lastPromptKey=key;qel.classList.toggle("fresh",false);void qel.offsetWidth;qel.classList.toggle("fresh",true)}
-  const results=S.mode==="practice"?S.practice.results:S.card.results;
+  const results=S.mode!=="daily"?S.practice.results:S.card.results;
   const trackKey=key+":"+results.map(r=>r.outcome+":"+(r.game_rarity??r.estimated_rarity??r.rarity)?.tier_id).join(",");
   if(trackKey!==S.trackKey){S.trackKey=trackKey;renderTrack($("prompt-track"),n,results,q.position)}
-  const feedback=$("legacy-feedback");feedback.hidden=!receipt||S.mode==="practice"||S.card?.reveal_mode;
+  const feedback=$("legacy-feedback");feedback.hidden=!receipt||S.mode!=="daily"||S.card?.reveal_mode;
   if(!feedback.hidden){const v=receiptView(receipt);feedback.textContent=v.name+(v.answer?" · "+v.answer:"")+" · +"+v.points+" points"}
   updateClock();controls();
 }
@@ -262,7 +265,7 @@ function unresolved(match,raw,body){
     }
   }
   if(["not_found","confirm","ambiguous"].includes(match.status)){
-    S.report=S.mode==="daily"?{challenge_id:body.challenge_id,position:body.position,answer:raw}:{question_id:body.question_id,answer:raw};
+    S.report=S.mode==="daily"?{challenge_id:body.challenge_id,position:body.position,answer:raw}:S.mode==="archive"?{date:body.date,challenge_id:body.challenge_id,position:body.position,answer:raw}:{question_id:body.question_id,answer:raw};
     $("report").hidden=false;
   }
 }
@@ -270,7 +273,7 @@ function unresolved(match,raw,body){
 async function submit(skip=false){
   if(S.busy||S.screen!=="play"||remaining()===0)return;
   const raw=$("ans").value.trim();if(!skip&&!raw)return;
-  if(S.mode==="practice")return practiceSubmit(skip,raw);
+  if(S.mode!=="daily")return practiceSubmit(skip,raw);
   if(S.card?.status!=="in_progress")return;
   const body={challenge_id:S.card.challenge_id,position:S.card.current_question.position,locale:"en"};
   if(!skip)body.answer=raw;
@@ -283,19 +286,19 @@ async function submit(skip=false){
 async function report(){
   if(S.busy||!S.report||remaining()===0)return;
   const body=S.report;await run(async()=>{
-    await api(S.mode==="practice"?"/practice/report":"/daily/report",{method:"POST",body});clearAnswer(false);hint("Thanks! We’ll review this answer. Try another or skip.");
+    await api(S.mode==="archive"?"/archive/report":S.mode==="practice"?"/practice/report":"/daily/report",{method:"POST",body});clearAnswer(false);hint("Thanks! We’ll review this answer. Try another or skip.");
   },()=>report());
 }
 function updateClock(){
   if(S.screen==="play"){
     const ms=remaining(),seconds=ms===null?null:Math.ceil(ms/1000);
-    const duration=S.mode==="practice"?25000:S.card.timer_mode==="round"?S.card.duration_seconds*1000:(S.card.question_duration_seconds??25)*1000;
+    const duration=S.mode!=="daily"?(S.practice?.duration??25000):S.card.timer_mode==="round"?S.card.duration_seconds*1000:(S.card.question_duration_seconds??25)*1000;
     const f=ms===null?1:Math.max(0,Math.min(1,ms/duration));
     $("sfill").style.transform="scaleX("+f+")";$("secs").textContent=seconds===null?"Untimed":seconds+"s";
     const low=seconds!==null&&seconds<=(S.card?.timer_mode==="round"&&S.mode==="daily"?30:5);$("sline").classList.toggle("low",low);$("timer").classList.toggle("low",low);
     if(seconds!==null&&seconds>0&&low&&!S.clockWarned){S.clockWarned=true;void sound.play("warning")}
     if(ms===0&&!S.busy){
-      if(S.mode==="practice")expirePractice();
+      if(S.mode!=="daily")expirePractice();
       else if(!S.expiry){S.expiry=true;void refresh()}
     }
   }
@@ -316,13 +319,13 @@ async function startPractice(){
 function practiceQuestion(){
   const p=S.practice,q=p.questions[p.results.length];clearAnswer();
   if(!q){renderEnd(practiceCard(),{practice:true});return}
-  p.deadline=performance.now()+25000;updateDepth(practiceCard());
+  p.deadline=performance.now()+(p.duration??25000);updateDepth(practiceCard());
   question({...q,position:p.results.length+1},p.questions.length,false,null);
   $("ans").focus({preventScroll:true});
 }
 function practiceCard(){
   const p=S.practice,ranked=p.results.filter(r=>r.rarity?.points!=null);
-  return {date:S.daily?.date,question_count:p.questions.length,ranked_questions:ranked.length,
+  return {date:p.date??S.daily?.date,...(S.mode==="archive"?{archive_source:p.source,challenge_id:p.challenge_id}:{}),question_count:p.questions.length,ranked_questions:ranked.length,
     total_points:ranked.length?ranked.reduce((n,r)=>n+r.rarity.points,0):null,
     game_score:p.results.reduce((n,r)=>n+r.game_points,0),starter_answers:p.results.filter(r=>r.points_basis==="starter").length,estimated_answers:p.results.filter(r=>r.points_basis==="estimate").length,blended_answers:p.results.filter(r=>r.points_basis==="blended").length,
     accepted:p.results.filter(r=>r.outcome==="accepted").length,results:p.results,status:p.results.length===p.questions.length?"completed":"in_progress"};
@@ -338,11 +341,13 @@ async function practiceSubmit(skip,raw){
   const p=S.practice,q=p.questions[p.results.length],position=p.results.length;
   if(skip){recordPractice("passed");return}
   await run(async()=>{
-    const data=await api("/practice/check",{method:"POST",body:{question_id:q.question_id,answer:raw}});
+    const archived=S.mode==="archive";
+    const body=archived?{date:p.date,challenge_id:p.challenge_id,position:position+1,answer:raw,locale:"en"}:{question_id:q.question_id,answer:raw};
+    const data=await api(archived?"/archive/check":"/practice/check",{method:"POST",body});
     if(p!==S.practice||position!==p.results.length)return;
     if(performance.now()>=p.deadline){expirePractice();return}
     if(data.match.status==="accepted"){recordPractice("accepted",data)}
-    else unresolved(data.match,raw,{question_id:q.question_id});
+    else unresolved(data.match,raw,body);
   },()=>{if(remaining()===0)expirePractice();else void practiceSubmit(false,raw)});
 }
 function node(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
@@ -402,6 +407,62 @@ function closeJournal(){
 }
 const historyNumber=(value)=>value===null?"—":fmt(value);
 const historyDate=(day)=>new Intl.DateTimeFormat("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(day+"T00:00:00Z"));
+function renderArchive(data,{append=false}={}){
+  S.archiveBounds=data;S.archiveCursor=data.next_before??null;
+  const list=$("archive-list");if(!append)list.replaceChildren();
+  const input=$("archive-date");input.setAttribute("min",data.earliest_date);
+  input.setAttribute("max",data.latest_date??data.earliest_date);
+  if(!append)input.value=data.latest_date??"";
+  $("archive-date-form").hidden=!data.latest_date;
+  for(const entry of data.dates){
+    const button=node("button","archive-row");button.type="button";
+    const dateLabel=node("span","archive-date-label",historyDate(entry.date));
+    const status=node("small","archive-source",entry.source==="published"?"Original daily":entry.source==="reconstructed"?"Reconstructed": "Reconstruct on play");
+    const detail=node("span","archive-row-date");detail.append(dateLabel,status);
+    button.append(detail,node("span","archive-play","Play →"));
+    button.addEventListener("click",()=>startArchive(entry.date));
+    list.append(button);
+  }
+  $("archive-status").textContent=list.children.length?"":"No past dives are available yet.";
+  $("archive-more").hidden=!S.archiveCursor;
+}
+async function loadArchive(before=null){
+  if(S.screen!=="archive"||S.busy)return;
+  $("archive-status").textContent="Loading past dives…";
+  await run(async()=>{
+    await guest();
+    const data=await api("/archive"+(before?"?before="+encodeURIComponent(before):""));
+    renderArchive(data,{append:before!==null});
+  },()=>loadArchive(before));
+  if(S.screen==="archive"&&$("archive-status").textContent==="Loading past dives…")$("archive-status").textContent="Could not load the archive.";
+}
+function openArchive(){
+  if(S.busy||!["intro","end"].includes(S.screen))return;
+  S.archiveReturn=S.screen;S.archiveCursor=null;S.archiveBounds=null;
+  $("archive-list").replaceChildren();$("archive-more").hidden=true;$("archive-date-form").hidden=true;
+  $("archive-back").textContent=S.archiveReturn==="end"?"← Back to dive results":"← Back to surface";
+  show("archive");$("archive-title").focus({preventScroll:true});controls();
+  return loadArchive();
+}
+function closeArchive(){
+  if(S.busy||S.screen!=="archive")return;
+  show(S.archiveReturn==="end"?"end":"intro");controls();
+  $(S.archiveReturn==="end"?"archive-from-end":"archive-open").focus({preventScroll:true});
+}
+async function startArchive(date){
+  if(S.busy||!/^\d{4}-\d{2}-\d{2}$/.test(date??""))return;
+  void sound.prepare();void sound.play("launch");
+  await run(async()=>{
+    await guest();
+    const data=await api("/archive/start",{method:"POST",body:{date}});
+    if(!data.questions.length)throw Error("No prompts for this archive dive.");
+    S.diveDiscoveries.clear();S.mode="archive";
+    S.practice={questions:data.questions,results:[],deadline:null,date:data.date,source:data.source,
+        challenge_id:data.challenge_id,duration:data.question_duration_seconds*1000};
+    S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
+    ocean.setSeed("archive:"+data.challenge_id);ocean.reset();practiceQuestion();
+  },()=>startArchive(date));
+}
 function historySlot(slot){
   const tier=Object.hasOwn(TIERS,slot.tier)?TIERS[slot.tier]:null;
   let name,color,state,symbol;
@@ -521,10 +582,10 @@ function renderDiveDiscoveries(card,practice){
   }
 }
 function renderEnd(card,{practice=false}={}){
-  const s=summary(card);S.pending=null;show("end");updateDepth(card);
+  const s=summary(card),archived=Boolean(card.archive_source);S.pending=null;show("end");updateDepth(card);
   const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
   renderTrack($("result-track"),s.count,card.results);renderDiveDiscoveries(card,practice);
-  $("e-kick").textContent=practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
+  $("e-kick").textContent=archived?"Archive · "+historyDate(card.date)+" · "+(card.archive_source==="published"?"Original daily":"Reconstructed"):practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
   $("e-head").textContent=s.unranked?"Descent logged.":s.depth<1?"You never left the surface.":"You reached the "+zoneOf(s.depth).name+" zone.";
   $("e-sub").textContent=s.unranked?s.accepted+" of "+s.count+" correct · historical unranked round.":fmt(s.depth)+" m · "+s.points+" of "+s.maximum+" points · "+s.accepted+"/"+s.count+" correct."+(s.starter?" "+s.starter+" starter answers (rarity unmeasured).":"")+(s.estimated?" "+s.estimated+" estimated rarity answers.":"")+(s.blended?" "+s.blended+" calibrating rarity answers.":"");
   $("prof").parentElement.hidden=s.unranked;$("prof").innerHTML=s.unranked?"":profileMarkup(card);
@@ -534,8 +595,8 @@ function renderEnd(card,{practice=false}={}){
     chip.style.color=v.color;details.append(node("small","",r.prompt||"Prompt "+r.position),node("span","",r.outcome==="accepted"?v.answer:"No answer logged"));
     if(v.frequency)details.append(node("small","",v.frequency));row.append(node("span","n",String(r.position).padStart(2,"0")),details,chip,node("span","p","+"+v.points));rows.append(row);
   }
-  $("sharetxt").textContent=shareText(card,{practice});$("copymsg").textContent="";$("nextt").hidden=practice;
-  $("result-fine").textContent=practice?"Practice does not affect daily scores, counts or streaks. Estimated and calibrating tiers are provisional.":"Measured tiers use player responses; estimated and calibrating tiers are provisional.";
+  $("sharetxt").textContent=shareText(card,{practice});$("again").textContent=archived?"Replay this date":"Practice dive";$("copymsg").textContent="";$("nextt").hidden=practice;
+  $("result-fine").textContent=archived?"Archive replay does not affect daily scores, votes or streaks. "+(card.archive_source==="reconstructed"?"This date was reconstructed from the catalog at first replay. ":"")+"Estimated and calibrating tiers are provisional.":practice?"Practice does not affect daily scores, counts or streaks. Estimated and calibrating tiers are provisional.":"Measured tiers use player responses; estimated and calibrating tiers are provisional.";
   $("e-head").focus({preventScroll:true});controls();
 }
 async function copy(){
@@ -548,8 +609,11 @@ soundLabel();
 for(const id of ["sound-intro","sound-top"])$(id).addEventListener("click",soundToggle);
 document.addEventListener("pointerdown",()=>{void sound.prepare()},{passive:true});
 document.addEventListener("keydown",()=>{void sound.prepare()});
-$("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",startPractice);
+$("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",()=>S.mode==="archive"?startArchive(S.practice?.date):startPractice());
 $("journal-open").addEventListener("click",openJournal);$("journal-from-end").addEventListener("click",openJournal);$("journal-back").addEventListener("click",closeJournal);
+$("archive-open").addEventListener("click",openArchive);$("archive-from-end").addEventListener("click",openArchive);$("archive-back").addEventListener("click",closeArchive);
+$("archive-more").addEventListener("click",()=>S.archiveCursor&&loadArchive(S.archiveCursor));
+$("archive-date-form").addEventListener("submit",e=>{e.preventDefault();void startArchive($("archive-date").value)});
 $("history-open").addEventListener("click",openHistory);$("history-from-end").addEventListener("click",openHistory);$("history-back").addEventListener("click",closeHistory);$("history-more").addEventListener("click",()=>S.historyCursor&&loadHistory(S.historyCursor));
 $("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
 $("ans").addEventListener("input",()=>clearAnswer(false));

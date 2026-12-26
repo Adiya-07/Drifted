@@ -67,9 +67,9 @@ export function summary(card){
 }
 export function shareText(card,{practice=false,demo=false}={}){
   const s=summary(card),bars=card.results.map(r=>receiptView(r).bar).join("");
-  return "Drifted · "+(demo?"layout demo":practice?"practice dive":card.date)+"\n"+
+  return "Drifted · "+(demo?"layout demo":card.archive_source?"archive "+card.date+(card.archive_source==="reconstructed"?" (reconstructed)":""):practice?"practice dive":card.date)+"\n"+
     (s.unranked?s.accepted+"/"+s.count+" correct · unranked":fmt(s.depth)+" m · "+s.points+"/"+s.maximum+" points")+
-    "\n"+bars+(s.starter?"\n"+s.starter+" starter answers (rarity unmeasured)":"")+(s.estimated?"\n"+s.estimated+" estimated rarity answers":"")+(s.blended?"\n"+s.blended+" calibrating rarity answers":"")+(practice?"\nPractice only":"");
+    "\n"+bars+(s.starter?"\n"+s.starter+" starter answers (rarity unmeasured)":"")+(s.estimated?"\n"+s.estimated+" estimated rarity answers":"")+(s.blended?"\n"+s.blended+" calibrating rarity answers":"")+(card.archive_source?"\nArchive replay · not a daily score":practice?"\nPractice only":"");
 }
 export function profileMarkup(card){
   const s=summary(card),W=720,H=320,L=52,R=118,T=12,B=32,pw=W-L-R,ph=H-T-B;

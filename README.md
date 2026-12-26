@@ -129,25 +129,36 @@ opening the root HTML directly: a static-only host cannot validate or score the
 daily game. The previous illustrative chart and retired tea artwork are
 available in Git history, not used by the live game.
 
-### Ocean exploration (Phase 3.9)
+### Mariana-inspired trench
 
-The actual earned depth now drives five recognisable, continuously blended
-environments: sunlit kelp and coral, twilight jelly blooms, midnight
-lanternfish and solitary deep-sea life, abyssal hydrothermal vent fields and
-glass sponges, and a constricting hadal canyon with pale organisms and
-mineral ridges. Named depth boundaries are visible in the desktop scene.
-Fixed-depth geological features and nearby creatures pass the camera as it
-descends; distant silhouettes drift more slowly for parallax.
+The upper kilometre keeps the shallow fish schools and occasional distant
+ray; geometric plant, jelly, vent and deep-animal scenery is no longer
+generated. As earned depth increases, world-anchored cliff walls narrow
+into a dark canyon. Layered rock profiles, mineral seams, sparse marine
+snow and the original amber player ray replace dense creature renderings.
+The ray stays within the visible water channel. Zone boundaries and the
+five-tier rarity celebrations remain intact. The geometry is a fictional,
+Mariana-inspired game environment, not a scientific bathymetric map.
+Reduced motion depicts the same depth without the animated descent.
 
-Each daily challenge has a deterministic scene seed, so resuming the same
-daily preserves the environment. Practice uses a new seed per dive. Some
-seeds contain one optional ambient sighting, in the path of the dive if
-the player reaches that depth. Such encounters are purely visual; they do
-not unlock a journal entry, alter rarity, affect score or delay the next
-prompt. The original creatures and terrain are procedurally illustrated
-in Canvas: no outside art or network requests. This is a fictional game
-environment, not a scientific model of where particular species live.
-Reduced motion keeps the scene static and still depicts the earned depth.
+### Free archive
+
+Choose **Archive** from the surface or a result screen. A date picker
+and a paginated list offer unlimited replays of closed dates, with
+25 seconds per prompt, the same answer matching, and the normal descent.
+Actual published dates use their immutable original questions, matching
+rules and rarity snapshots. Missing dates since 1 December 2026 (the
+existing dive-number origin) are marked as reconstructions and separately
+frozen when first opened using the then-current catalog and recognition
+estimates. They are not backdated daily publications.
+
+Archive replays are free and separate from daily scores, player votes,
+streaks and competitive history. They use the practice-style local
+prompt countdown; validation and rarity scoring remain server-side,
+but no authoritative replay scorecard is stored. They can unlock local
+cosmetic journal discoveries, labelled as archive. Today's and future
+dates are rejected by the server using the IST boundary. See
+[archive and trench notes](docs/phase-4.6-archive-trench.md).
 
 ### Discovery Journal (Phase 3.8)
 
@@ -168,7 +179,7 @@ does not carry the collection over. It can also be used with old scorecards
 when they are opened. There is no new network or external asset dependency.
 
 Browser-controller and presentation tests:
-`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs tests/test_world.mjs`.
+`node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs tests/test_world.mjs tests/test_sound.mjs`.
 
 ## Quick start
 

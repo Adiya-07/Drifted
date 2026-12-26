@@ -35,6 +35,7 @@
   <div class="surface-links">
     <button class="journal-entry" id="journal-open" type="button"><span aria-hidden="true" class="journal-entry-dot"></span> Discovery journal <span id="journal-count">0 / 12</span></button>
     <button class="journal-entry" id="history-open" type="button">Dive log</button>
+    <button class="journal-entry" id="archive-open" type="button">Archive</button>
   </div>
 </section>
 <section id="s-play" class="play" hidden>
@@ -94,7 +95,7 @@
   <div class="panel rows"><h3>What you said</h3><div id="rows"></div></div>
   <div class="panel share">
     <h3>Share your dive</h3><pre id="sharetxt"></pre>
-    <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><button class="textlink" id="history-from-end" type="button">Dive log</button><button class="textlink" id="back" type="button">Back to surface</button><small id="copymsg" role="status"></small></div>
+    <div class="acts"><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><button class="textlink" id="history-from-end" type="button">Dive log</button><button class="textlink" id="archive-from-end" type="button">Archive</button><button class="textlink" id="back" type="button">Back to surface</button><small id="copymsg" role="status"></small></div>
   </div>
   <p class="fine" id="nextt"></p><p class="fine" id="result-fine"></p>
 </section>
@@ -107,6 +108,19 @@
   <div class="journal-progress" role="progressbar" aria-label="Species discovered" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="journal-progress"><div id="journal-fill"></div></div>
   <p id="journal-storage" class="fine">Saved in this browser only.</p>
   <div id="journal-groups"></div>
+</section>
+<section id="s-archive" class="archive" hidden aria-labelledby="archive-title">
+  <button class="journal-back" id="archive-back" type="button">← Back to surface</button>
+  <h2 id="archive-title" tabindex="-1">Archive<span>.</span></h2>
+  <p class="archive-intro">Replay past dives for free, as often as you like. Archive replays never change daily scores or streaks.</p>
+  <form id="archive-date-form" class="archive-date-form" hidden>
+    <label for="archive-date">Jump to a date</label>
+    <div class="archive-picker"><input id="archive-date" type="date" required><button id="archive-play-date" class="btn" type="submit">Play date</button></div>
+  </form>
+  <p id="archive-status" class="log-status" role="status"></p>
+  <div id="archive-list" class="archive-list" aria-label="Past dives"></div>
+  <button id="archive-more" class="btn ghost archive-more" type="button" hidden>Load earlier dates</button>
+  <p class="archive-note">Original dailies retain their frozen prompts and rarity. Dates not published on this server are reconstructed from the current catalog and clearly marked.</p>
 </section>
 <section id="s-history" class="dive-log" hidden aria-labelledby="history-title">
   <button class="journal-back" id="history-back" type="button">← Back to surface</button>

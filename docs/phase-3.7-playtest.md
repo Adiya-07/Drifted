@@ -235,7 +235,7 @@ competitive leaderboards. The UI uses stylized illustrations, not biological
 identification plates.
 
 
-## Phase 3.9: ocean exploration
+## Phase 3.9: ocean exploration (historical; superseded by the trench scene)
 
 Five distinct, continuously blended biomes now have unique world-space
 flora, fauna, landmarks and terrain. Sunlight features a kelp garden and

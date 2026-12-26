@@ -2,7 +2,7 @@
 // while fish occupy world coordinates (rather than being stuck to the screen).
 import {MAX_DEPTH,zoneOf,fmt} from "./result.mjs";
 import {EMBLEMS} from "./emblems.mjs";
-import {worldSeed,biomeWeights,BIOMES,paintTerrain,paintWorld,paintBoundaries} from "./world.mjs";
+import {worldSeed,biomeWeights,BIOMES,paintTerrain,paintWorld,paintBoundaries,trenchChannel} from "./world.mjs";
 const STOPS=[
   [0,[11,105,137],[115,249,237]],
   [200,[10,57,109],[68,204,255]],
@@ -120,20 +120,19 @@ export function createOcean(onDepth){
     const first=Math.max(0,Math.floor(min/42)-1),last=Math.ceil(max/42);
     for(let band=first;band<=last;band++){
       const d=band*42+10+noise(band*3+3)*22,dir=noise(band*3+5)>.5?1:-1;
-      const deep=d>=1000;
-      // Shoals become sparse at depth. Seeded decisions are fixed in world space.
-      if(d>=4000)continue;
-      if(d>=1000&&noise(band*13+7)<.83)continue;
-      const group=deep?1+band%2:3+band%5;
-      const travel=(RM?0:t/1000)*(deep?10:18)+noise(band*3+7)*(W+120);
+      // Open-water shoals remain in the upper kilometre only.
+      if(d>=1000)continue;
+      const fade=clamp((1000-d)/250,0,1);
+      const group=3+band%5;
+      const travel=(RM?0:t/1000)*18+noise(band*3+7)*(W+120);
       const leader=((travel%(W+160))+W+160)%(W+160)-80;
-      const color=deep?mix(pal.light,[31,52,70],.38):mix(pal.water,[4,19,30],.79);
+      const color=mix(pal.water,[4,19,30],.79);
       for(let j=0;j<group;j++){
         const x=dir===1?leader-j*33:W-leader+j*33;
         const y=worldY(d+j*4+Math.sin((RM?0:t)/1700+j)*2,depth,anchor,PX);
         if(x<-35||x>W+35||y<0||y>H+30)continue;
         const sz=(W<650?6:10)+noise(band*7+j)*8;
-        fish(x,y,sz,dir,j+band,t,color,deep?.67:.83,deep);
+        fish(x,y,sz,dir,j+band,t,color,.83*fade);
       }
     }
   }
@@ -141,11 +140,15 @@ export function createOcean(onDepth){
   // its wings while the world scrolls upward with each earned depth change.
   function ray(t){
     if(screen==="intro")return;
-    const moving=clamp(Math.abs(velocity)/700,0,1),x=W*(W<650?.76:.77)-moving*W*.11,baseY=H*horizon+15;
+    const moving=clamp(Math.abs(velocity)/700,0,1),baseY=H*horizon+15;
     const age=signal?clamp((t-signal.at)/1100,0,1):1;
     const kick=signal?Math.sin(age*Math.PI)*20:0;
     const y=baseY+Math.sin(t/1400)*4+moving*60+kick;
-    const s=W<650?12:19,flap=(RM?0:Math.sin(t/(moving>0.1?125:230)))*s*.22;
+    const channel=trenchChannel(depth+(y-H*horizon)/PX,W);
+    const s=Math.min(W<650?12:19,(channel.right-channel.left)/5.2);
+    const preferred=W*(W<650?.76:.77)-moving*W*.11;
+    const x=clamp(preferred,channel.left+s*1.9,channel.right-s*1.9);
+    const flap=(RM?0:Math.sin(t/(moving>0.1?125:230)))*s*.22;
     if(signal&&age<1)halo(x,y,90,signal.color,.24*(1-age));
     halo(x,y,s*4.3,[255,174,78],.22);
     cx.save();cx.translate(x,y);cx.rotate(.20+moving*.37);cx.lineWidth=1.25;
@@ -214,6 +217,7 @@ export function createOcean(onDepth){
     for(const p of snow){
       p.y-=((RM?0:5)+speed*.34)*p.z*dt;if(p.y<-24){p.y+=H+48;p.x=(p.x+W*.37)%W}
       if(p.y<surface)continue;
+      const channel=trenchChannel(depth+(p.y-anchor)/PX,W);if(p.x<channel.left||p.x>channel.right)continue;
       const len=Math.min(45,speed*p.z*.028),a=(.18+p.z*.28)*(1-atmo.abyss*.42);cx.strokeStyle=rgba(pal.light,a);cx.fillStyle=rgba([203,229,233],a);
       cx.beginPath();if(len>3){cx.moveTo(p.x,p.y);cx.lineTo(p.x,p.y+len);cx.lineWidth=p.r*.8;cx.stroke()}else{cx.arc(p.x,p.y,p.r*p.z+.35,0,Math.PI*2);cx.fill()}
     }

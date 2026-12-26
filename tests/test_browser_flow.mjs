@@ -461,3 +461,38 @@ test("sound events follow correction, warning, accepted descent, settled reward,
     assert.equal($("pcount").textContent,"Prompt 2 of 2");
   },{animated:true,audio:true});
 });
+
+test("free archive date picker, published replay, correction, result and repeat stay outside daily routes",async()=>{
+  const past="2026-12-23",old="2026-12-22",challenge="b".repeat(64);
+  let checks=0;
+  await withApp("free-archive",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/archive")return {dates:[{date:past,source:"published"}],earliest_date:"2026-12-01",latest_date:past,next_before:past};
+    if(path==="/archive?before="+past)return {dates:[{date:old,source:"planned"}],earliest_date:"2026-12-01",latest_date:past,next_before:null};
+    if(path==="/archive/start"){assert.equal(body.date,past);return {date:past,source:"published",challenge_id:challenge,question_duration_seconds:25,questions:[{question_id:"archive-fruit",prompt:"Name a fruit.",category:"food",position:1},{question_id:"archive-pet",prompt:"Name a pet.",category:"nature",position:2}]}}
+    if(path==="/archive/check"){
+      assert.equal(body.date,past);assert.equal(body.challenge_id,challenge);assert.equal(body.position,1);
+      if(++checks===1)return {match:{status:"confirm",candidates:[{name:"Mango"}]}};
+      return {match:{status:"accepted",answer:{name:"Mango"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"common",points:100,policy_id:"editorial-recognition-v2"},game_points:10,points_basis:"estimate"};
+    }
+    throw Error(path);
+  },async({$,calls,clock})=>{
+    await $("archive-open").listeners.click();
+    assert.equal($("s-archive").hidden,false);assert.equal($("archive-date").value,past);
+    assert.equal($("archive-date").attributes.max,past);assert.equal($("archive-list").children.length,1);
+    await $("archive-more").listeners.click();assert.equal($("archive-list").children.length,2);assert.equal($("archive-more").hidden,true);
+    $("archive-date-form").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("s-play").hidden,false);assert.equal($("score-label").textContent,"Archive score");assert.equal($("secs").textContent,"25s");
+    assert.match($("pprac").textContent,/Archive/);
+    $("ans").value="mngo";$("f").listeners.submit({preventDefault(){}});await tick();assert.equal($("ans").value,"Mango");
+    $("f").listeners.submit({preventDefault(){}});await tick();assert.equal($("score").textContent,"10");
+    await $("next").listeners.click();assert.equal($("q").textContent,"Name a pet.");assert.equal($("secs").textContent,"25s");
+    clock(25100);assert.equal($("stamp").textContent,"Time’s up");
+    await $("next").listeners.click();
+    assert.equal($("s-end").hidden,false);assert.match($("e-kick").textContent,/Archive.*Original daily/);
+    assert.match($("sharetxt").textContent,/Archive replay · not a daily score/);assert.equal($("again").textContent,"Replay this date");
+    await $("again").listeners.click();assert.equal($("s-play").hidden,false);assert.equal($("score").textContent,"0");
+    assert.ok(calls.every(c=>!c.path.startsWith("/daily/")&&!c.path.startsWith("/practice/")));
+  });
+});

@@ -48,7 +48,7 @@ class FrontendTests(unittest.TestCase):
         html=self.client.get("/").text
         for word in ("Cast off","Drop it","Skip","Practice dive","The rarer the answer, the deeper you sink."):
             self.assertIn(word,html)
-        for element in ("sea","sline","q","ans","skip","report","reveal","prof","rows","sharetxt","s-journal","journal-open","journal-from-end","journal-groups","encounter-notice","s-history","history-open","history-from-end","history-list","history-more"):
+        for element in ("sea","sline","q","ans","skip","report","reveal","prof","rows","sharetxt","s-journal","journal-open","journal-from-end","journal-groups","encounter-notice","s-history","s-archive","archive-open","archive-date","archive-list","archive-from-end","history-open","history-from-end","history-list","history-more"):
             self.assertIn('id="'+element+'"',html)
         for removed in ("dive-map","ladder","intro-fine"):
             self.assertNotIn('id="'+removed+'"',html)

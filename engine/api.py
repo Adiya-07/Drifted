@@ -20,7 +20,7 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from . import daily, explore, history, practice, rarity
+from . import archive, daily, explore, history, practice, rarity
 from .catalog import build_catalog
 from .sessions import GuestStore, RateLimitExceeded
 
@@ -116,6 +116,19 @@ class AnswerBody(PassBody):
     answer: str=Field(min_length=1,max_length=120)
 
 
+class ArchiveStartBody(StrictBody):
+    date: str=Field(pattern=r"^\d{4}-\d{2}-\d{2}$")
+
+
+class ArchiveAnswerBody(AnswerBody):
+    date: str=Field(pattern=r"^\d{4}-\d{2}-\d{2}$")
+
+
+class ArchiveReportBody(ArchiveAnswerBody):
+    source: str=Field(default="",max_length=2048)
+    note: str=Field(default="",max_length=500)
+
+
 class PracticeBody(StrictBody):
     question_id: str=Field(min_length=1,max_length=120)
     answer: str=Field(min_length=1,max_length=120)
@@ -206,6 +219,9 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
             "Practice prompt is unavailable":("practice_unavailable",409,"This practice prompt is unavailable. Start a new practice dive."),
             "Answer exploration opens after the daily closes":("exploration_locked",409,"Answer exploration opens after the daily closes."),
             "Completed dive not found":("dive_not_found",404,"Completed dive not found."),
+            "Archive opens only after a daily closes":("archive_locked",409,"Only past dates can be replayed."),
+            "Archive date is unavailable":("archive_unavailable",404,"No dive exists for this date."),
+            "Open this archive dive first":("archive_stale",409,"Open this archive dive again."),
             "Future scorecards are unavailable":("future_scorecard",400,"Future scorecards are unavailable."),
             "Use a date in YYYY-MM-DD format":("invalid_date",400,"Use a date in YYYY-MM-DD format."),
         }
@@ -229,7 +245,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         if participant is None:
             raise HTTPException(401)
         instant=now()
-        scope="report" if request.url.path in {PREFIX+"/daily/report",PREFIX+"/practice/report"} else ("read" if request.method=="GET" else "write")
+        scope="report" if request.url.path in {PREFIX+"/daily/report",PREFIX+"/practice/report",PREFIX+"/archive/report"} else ("read" if request.method=="GET" else "write")
         store.consume(participant,scope,int(instant.timestamp()))
         return participant,instant,token
 
@@ -322,6 +338,29 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         _,instant,_=player
         receipt=practice.report(game_db,review_db,catalog,body.question_id,body.answer,
                                 source=body.source,note=body.note,now=instant)
+        return decorate({"status":"submitted","question_version":receipt["question_version"]},instant)
+
+    @app.get(PREFIX+"/archive")
+    def archive_dates(player:Player, before:Annotated[str|None,Query(pattern=r"^\d{4}-\d{2}-\d{2}$")]=None):
+        _,instant,_=player
+        return decorate(archive.list_dates(game_db,before=before,now=instant),instant)
+
+    @app.post(PREFIX+"/archive/start")
+    def archive_start(body:ArchiveStartBody,player:Player):
+        _,instant,_=player
+        return decorate(archive.start(game_db,catalog,body.date,now=instant),instant)
+
+    @app.post(PREFIX+"/archive/check")
+    def archive_check(body:ArchiveAnswerBody,player:Player):
+        _,instant,_=player
+        return decorate(archive.check(game_db,body.date,body.challenge_id,body.position,body.answer,
+                                      locale=body.locale,now=instant),instant)
+
+    @app.post(PREFIX+"/archive/report",status_code=201)
+    def archive_report(body:ArchiveReportBody,player:Player):
+        _,instant,_=player
+        receipt=archive.report(game_db,review_db,body.date,body.challenge_id,body.position,body.answer,
+                               source=body.source,note=body.note,now=instant)
         return decorate({"status":"submitted","question_version":receipt["question_version"]},instant)
 
     @app.get(PREFIX+"/history/explore")
