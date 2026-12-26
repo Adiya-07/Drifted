@@ -339,3 +339,8 @@ button:disabled{cursor:default;opacity:.56}
 @media(prefers-reduced-motion:reduce){
   .stage[data-screen="reveal"][data-pressure="rare"] .top{opacity:1}
 }
+
+/* The Trench procession leaves the falling word luminous and legible. */
+.stage[data-screen="reveal"][data-trench-gather="approach"] .dive-word{
+  color:#fff0bc;text-shadow:0 0 10px #ffd73d,0 0 28px #ffad25,0 3px 15px #010a15
+}

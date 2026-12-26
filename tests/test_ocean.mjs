@@ -1,6 +1,6 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {oceanPalette,depthFrame,depthDuration,createOcean,worldY,depthAtmosphere,celebrationFrame,pressureFrame,pressureReleaseFrame} from "../frontend/ocean.mjs";
+import {oceanPalette,depthFrame,depthDuration,createOcean,worldY,depthAtmosphere,celebrationFrame,pressureFrame,pressureReleaseFrame,trenchProcessionFrame,trenchProcessionPoses} from "../frontend/ocean.mjs";
 import {trenchLightFrame,trenchGlowAtY,TRENCH_LIGHT_DURATION} from "../frontend/world.mjs";
 test("depth motion is bounded, smooth, settles exactly at the earned score",()=>{
   const duration=depthDuration(0,6000);assert.ok(duration<=4200);assert.ok(depthDuration(0,100)>=2600);assert.ok(depthDuration(0,100)<depthDuration(0,1000));
@@ -161,6 +161,68 @@ test("Golden canyon renders only on settled Trench rewards, ends cleanly, and re
       ocean.react([255,215,61],true,"crown");now=10500;frame(now);
       if(!reduced)assert.ok(veins>lit);
       const before=veins;ocean.setScreen("play");now=10600;frame(now);assert.equal(veins,before);
+    }
+  }finally{
+    for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}
+  }
+});
+
+test("Trench procession gathers from all sides and disperses with the golden illumination",()=>{
+  for(const [w,h,count] of [[1280,800,10],[390,844,8]]){
+    const anchor=h*.34,poses=(p,light=null)=>trenchProcessionPoses(p,light,w,h,anchor);
+    assert.equal(poses(0).length,0);
+    const early=poses(.3),gathered=poses(1);
+    assert.ok(early.length>0&&early.length<gathered.length);
+    assert.equal(gathered.length,count);
+    assert.ok(gathered.some(p=>p.x<w*.25));
+    assert.ok(gathered.some(p=>p.x>w*.75));
+    assert.ok(gathered.some(p=>p.y<h*.2));
+    assert.ok(gathered.some(p=>p.y>h*.8));
+    const partial=poses(1,trenchLightFrame(430));
+    assert.ok(partial.length>0);
+    assert.ok(partial.length<gathered.length||partial.some(p=>p.opacity<gathered.find(q=>q.x===p.x&&q.y===p.y).opacity));
+    assert.equal(poses(1,trenchLightFrame(1300)).length,0);
+    assert.equal(trenchProcessionFrame(0).dim,0);
+    assert.ok(trenchProcessionFrame(.4).dim>0);
+    assert.equal(trenchProcessionFrame(1).dim,.36);
+    assert.equal(trenchProcessionFrame(1,trenchLightFrame(1300)).dim,0);
+  }
+});
+
+test("Trench procession holds until arrival, disappears permanently, and cancels on navigation",()=>{
+  const keys=["document","innerWidth","innerHeight","devicePixelRatio","addEventListener","matchMedia","requestAnimationFrame","performance"],saved=keys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]);
+  try{
+    for(const reduced of [false,true]){
+      let now=0,frame,silhouettes=0,mascots=0;
+      const gradient={addColorStop(){}},ctx=new Proxy({},{
+        get(obj,k){
+          if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;
+          if(k==="stroke")return()=>{if(obj.strokeStyle==="rgba(154,207,226,.54)")silhouettes++};
+          if(k==="fill")return()=>{if(obj.fillStyle==="#e5a14c")mascots++};
+          return obj[k]??(()=>{});
+        }
+      });
+      const globals={document:{getElementById:()=>({getContext:()=>ctx}),hidden:false},innerWidth:1280,innerHeight:800,devicePixelRatio:1,addEventListener:()=>{},matchMedia:()=>({matches:reduced}),requestAnimationFrame:f=>{frame=f},performance:{now:()=>now}};
+      for(const [k,v] of Object.entries(globals))Object.defineProperty(globalThis,k,{configurable:true,writable:true,value:v});
+      const ocean=createOcean(()=>{});
+      ocean.setScreen("reveal");ocean.reset(3000);
+      ocean.beginTrenchGather(true);ocean.setDepth(4000);
+      now=2000;frame(now);
+      if(reduced){assert.equal(silhouettes,0);assert.equal(ocean.isSettled(),true);continue}
+      assert.ok(silhouettes>0);assert.equal(ocean.isSettled(),false);
+      let before=silhouettes,priorMascots=mascots;
+      now=4200;frame(now);assert.equal(ocean.isSettled(),true);
+      assert.equal(silhouettes-before,10);assert.equal(mascots-priorMascots,1);
+      before=silhouettes;now=4400;frame(now);assert.equal(silhouettes-before,10);
+      ocean.react([255,215,61],true,"crown");
+      before=silhouettes;
+      now=5700;frame(now);assert.equal(silhouettes,before);
+      now=6700;frame(now);assert.equal(silhouettes,before);
+      now=7700;frame(now);assert.equal(silhouettes,before);
+      ocean.reset(4000);ocean.beginTrenchGather(true);ocean.setDepth(5000);
+      now=9700;frame(now);assert.ok(silhouettes>before);
+      before=silhouettes;ocean.setScreen("play");now=9800;frame(now);
+      assert.equal(silhouettes,before);
     }
   }finally{
     for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}

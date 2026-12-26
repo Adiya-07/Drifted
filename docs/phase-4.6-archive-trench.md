@@ -29,8 +29,14 @@ spreads outward along both rock walls. Existing mineral bands, cliff facets
 and the canyon rim glow, and two soft current fronts travel through the water.
 The scene returns to its original ocean palette within 3.2 seconds. The
 single manta remains its normal size and position, with a brief warm halo.
-There are no cloned rays, shockwave rings, or generic confetti particles for
-this reward. The score, depth, audio and Next prompt appear immediately on
+During a Trench descent, a temporary procession of ten spectral mantas
+(eight on narrow screens) drifts in from all sides with a restrained dimming
+of the water. These are large original silhouettes, not clones of the amber
+mascot; the central answer remains clear. The gathering follows actual
+descent progress and holds at the earned depth. As the golden light spreads,
+each silhouette dissolves where the light reaches it, disappearing completely
+within the first 1.15 seconds of the illumination and never reappearing as the
+gold fades. No extra waiting period, shockwave rings or confetti are added. The score, depth, audio and Next prompt appear immediately on
 arrival. Continuing cancels the effect, and reduced-motion mode bypasses it.
 Rare and all other tiers retain their visual effects.
 

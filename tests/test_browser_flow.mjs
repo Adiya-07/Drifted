@@ -457,7 +457,7 @@ test("sound events follow correction, warning, accepted descent, settled reward,
     assert.equal($("ans").value,"Jailer");assert.ok(sounds.some(c=>c.synthetic&&Math.abs(c.length-.115)<.0001));assert.ok(!sounds.some(c=>!c.synthetic&&c.offset===2));
     clock(20200);clock(20300);assert.equal(sounds.filter(c=>c.offset===22).length,1);
     $("f").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("reveal").hidden,true);assert.equal($("stage").attributes["data-pressure"],"rare");assert.equal(sounds.at(-1).offset,6);
+    assert.equal($("reveal").hidden,true);assert.equal($("stage").attributes["data-pressure"],"rare");assert.equal($("stage").attributes["data-trench-gather"],"none");assert.equal(sounds.at(-1).offset,6);
     clock(22500);assert.equal($("reveal").hidden,true);assert.equal($("stage").attributes["data-pressure"],"rare");assert.ok(!sounds.some(c=>c.offset===16));
     clock(24500);assert.equal($("reveal").hidden,false);assert.equal($("stage").attributes["data-pressure"],"none");assert.equal(sounds.at(-1).offset,16);
     assert.equal($("score").textContent,"75");
@@ -479,11 +479,13 @@ test("Trench arrival starts the canyon celebration and reward audio without bloc
     $("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("stage").attributes["data-celebration"],"none");
     assert.equal($("stage").attributes["data-pressure"],"none");
+    assert.equal($("stage").attributes["data-trench-gather"],"approach");
     assert.equal($("reveal").hidden,true);
     assert.equal($("next").hidden,true);
     clock(2000);assert.ok(!sounds.some(c=>c.offset===19));assert.equal($("score").textContent,"0");
     clock(4200);
     assert.equal($("stage").attributes["data-celebration"],"crown");
+    assert.equal($("stage").attributes["data-trench-gather"],"none");
     assert.equal($("stamp").textContent,"Trench");assert.equal($("score").textContent,"100");
     assert.equal($("depth").textContent,"1,000 m");
     assert.equal(sounds.filter(c=>c.offset===19).length,1);

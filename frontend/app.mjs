@@ -46,7 +46,7 @@ async function api(path,{method="GET",body,auth=true}={}){
   return data;
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
-function show(screen){if(screen!=="reveal")$("stage").setAttribute("data-pressure","none");if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history","archive"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history","archive"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
+function show(screen){if(screen!=="reveal"){$("stage").setAttribute("data-pressure","none");$("stage").setAttribute("data-trench-gather","none")}if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history","archive"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history","archive"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){
   $("hint").textContent=text;$("hint").classList.toggle("err",err);
@@ -119,6 +119,7 @@ function finishReveal(){
   sound.stop("descent");
   ocean.releasePressure();
   $("stage").setAttribute("data-pressure","none");
+  $("stage").setAttribute("data-trench-gather","none");
   if(reactToReceipt(last,view)){const cue=rewardCue(view,last.outcome);if(cue)void sound.play(cue);}
   const fresh=logDiscoveries(S.pending.card,S.pending.practice);
   $("encounter-notice").hidden=!fresh.length;
@@ -148,6 +149,9 @@ function showReveal(card,{practice=false}={}){
   const pressure=r.outcome==="accepted"&&view.emblem==="bloom"&&S.pending.endDepth>S.pending.startDepth;
   $("stage").setAttribute("data-pressure",pressure?"rare":"none");
   ocean.beginPressure(pressure?"bloom":null);
+  const gathering=r.outcome==="accepted"&&view.emblem==="crown"&&S.pending.endDepth>S.pending.startDepth;
+  $("stage").setAttribute("data-trench-gather",gathering?"approach":"none");
+  ocean.beginTrenchGather(gathering);
   $("stage").setAttribute("data-celebration","none");
   $("score").classList.toggle("score-bump",false);
   $("score").textContent=String(Math.max(0,(summary(card).points??0)-view.points));

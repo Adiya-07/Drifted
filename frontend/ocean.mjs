@@ -2,7 +2,7 @@
 // while fish occupy world coordinates (rather than being stuck to the screen).
 import {MAX_DEPTH,zoneOf,fmt} from "./result.mjs";
 import {EMBLEMS} from "./emblems.mjs";
-import {worldSeed,biomeWeights,BIOMES,paintTerrain,paintWorld,paintBoundaries,trenchChannel,trenchLightFrame} from "./world.mjs";
+import {worldSeed,biomeWeights,BIOMES,paintTerrain,paintWorld,paintBoundaries,trenchChannel,trenchLightFrame,trenchGlowAtY} from "./world.mjs";
 const STOPS=[
   [0,[11,105,137],[115,249,237]],
   [200,[10,57,109],[68,204,255]],
@@ -38,6 +38,38 @@ export function celebrationFrame(kind,elapsed){
     particles:intensity===5?0:intensity===4?58:intensity===3?22:intensity===2?10:4,
     waves:intensity===4?2:0};
 }
+// Trench's approach is a brief gathering of spectral manta silhouettes.
+// They are atmospheric apparitions, never extra player mascots or wildlife.
+const smoothstep=v=>{const p=clamp(v,0,1);return p*p*(3-2*p)};
+const PROCESSION=Object.freeze([
+  {x:.13,y:.17,size:.105,angle:.38,dx:-.24,dy:-.09,delay:.10},
+  {x:.12,y:.50,size:.155,angle:.62,dx:-.24,dy:.04,delay:.18},
+  {x:.18,y:.80,size:.105,angle:-.45,dx:-.28,dy:.15,delay:.29},
+  {x:.87,y:.22,size:.125,angle:-.42,dx:.24,dy:-.09,delay:.16},
+  {x:.88,y:.55,size:.145,angle:-.58,dx:.25,dy:.0,delay:.09},
+  {x:.84,y:.81,size:.115,angle:.39,dx:.27,dy:.15,delay:.35},
+  {x:.35,y:.095,size:.095,angle:.19,dx:-.02,dy:-.20,delay:.25},
+  {x:.65,y:.105,size:.085,angle:-.18,dx:.04,dy:-.21,delay:.39},
+  {x:.37,y:.91,size:.12,angle:2.84,dx:-.09,dy:.22,delay:.32},
+  {x:.64,y:.91,size:.105,angle:-2.95,dx:.08,dy:.24,delay:.21}
+]);
+export function trenchProcessionFrame(progress,light=null){
+  const p=clamp(Number.isFinite(progress)?progress:0,0,1);
+  return {progress:p,dim:.36*smoothstep((p-.06)/.75)*(1-(light?.strength??0))};
+}
+export function trenchProcessionPoses(progress,light,width,height,anchor){
+  const p=clamp(Number.isFinite(progress)?progress:0,0,1),r=Math.min(width,height);
+  const fleet=width<650?PROCESSION.filter((_,i)=>i!==7&&i!==8):PROCESSION;
+  return fleet.flatMap((slot,i)=>{
+    // Stagger the approach without a second timer: if the dive slows,
+    // the silhouettes slow with it. Full strength is held until arrival.
+    const travel=smoothstep((p-slot.delay)/(.91-slot.delay));
+    const x=(slot.x+slot.dx*(1-travel))*width,y=(slot.y+slot.dy*(1-travel))*height;
+    const fade=light?1-trenchGlowAtY(light,y,anchor,height):1;
+    const opacity=smoothstep((p-slot.delay)/.24)*fade*(.68+.10*(i%3));
+    return opacity>.001?[{x,y,size:r*slot.size,angle:slot.angle+.12*(1-travel),opacity,index:i}]:[];
+  });
+}
 // Rare's pressure surge is coupled to earned-depth progress, never a
 // parallel timeout. Keep a narrow readable channel until the word lands.
 export function pressureFrame(kind,progress){
@@ -63,26 +95,29 @@ export function createOcean(onDepth){
   const cv=document.getElementById("sea"),cx=cv?.getContext?.("2d");
   let depth=0,target=0,from=0,start=0,duration=0,velocity=0,signal=null,reported=null,dirty=true,screen="intro";
   let horizon=.72,horizonFrom=.72,horizonTo=.72,horizonStart=0,seed=worldSeed("surface");
-  let pressureKind=null,pressureRelease=null;
+  let pressureKind=null,pressureRelease=null,trenchGather=false;
   function setSeed(value){const next=worldSeed(value);if(next!==seed){seed=next;dirty=true}}
   function emit(force=false){
     const text=fmt(depth),zone=zoneOf(depth).name+" zone";
     if(force||reported?.text!==text||reported?.zone!==zone||(depth===target&&reported?.depth!==depth)){reported={text,zone,depth};onDepth(text,zone,depth)}
   }
-  function reset(value=0){clearPressure();target=depth=from=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);duration=velocity=0;signal=null;emit(true);dirty=true}
+  function reset(value=0){clearPressure();trenchGather=false;target=depth=from=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);duration=velocity=0;signal=null;emit(true);dirty=true}
   function setDepth(value){
     const next=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);if(next===target)return;
     from=depth;target=next;start=performance.now();duration=RM||!cx?0:depthDuration(from,target);dirty=true;
     if(!duration){depth=target;emit(true)}
   }
   function setScreen(next){
-    if(screen===next)return;if(screen==="reveal"){signal=null;clearPressure();}screen=next;horizonFrom=horizon;horizonTo=next==="intro"?.72:.34;horizonStart=performance.now();
+    if(screen===next)return;if(screen==="reveal"){signal=null;clearPressure();trenchGather=false;}screen=next;horizonFrom=horizon;horizonTo=next==="intro"?.72:.34;horizonStart=performance.now();
     if(RM||!cx)horizon=horizonTo;dirty=true;
   }
   function clearPressure(){pressureKind=null;pressureRelease=null;dirty=true}
   function beginPressure(kind){
     clearPressure();
     if(!RM&&cx&&kind==="bloom")pressureKind=kind;
+  }
+  function beginTrenchGather(active){
+    trenchGather=Boolean(active&&!RM&&cx);dirty=true;
   }
   function pressureState(t){
     if(!pressureKind)return {dim:0,closure:0};
@@ -105,7 +140,7 @@ export function createOcean(onDepth){
   }
   let W=0,H=0,DPR=1,PX=2.1,RX=30,snow=[];
   emit(true);
-  if(!cx)return {setDepth,reset,react,setScreen,setSeed,beginPressure,releasePressure,isSettled:()=>depth===target};
+  if(!cx)return {setDepth,reset,react,setScreen,setSeed,beginPressure,releasePressure,beginTrenchGather,isSettled:()=>depth===target};
   function resize(){
     W=Math.max(1,innerWidth);H=Math.max(1,innerHeight);DPR=Math.min(1.6,devicePixelRatio||1);
     cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);cx.setTransform(DPR,0,0,DPR,0,0);
@@ -227,6 +262,40 @@ export function createOcean(onDepth){
       if(f.intensity>=4&&i%5===0){cx.strokeStyle=rgba(col,opacity*.9);cx.lineWidth=1;cx.beginPath();cx.moveTo(xx-5,yy);cx.lineTo(xx+5,yy);cx.moveTo(xx,yy-5);cx.lineTo(xx,yy+5);cx.stroke()}
     }
   }
+  function drawTrenchProcession(t,light,anchor){
+    if(!trenchGather||screen!=="reveal")return;
+    // After the illumination reaches every edge, discard the apparition
+    // permanently, rather than making it reappear as the gold fades.
+    if(light&&light.reach>=1){trenchGather=false;return}
+    const p=target>from&&duration?clamp((depth-from)/(target-from),0,1):0;
+    const state=trenchProcessionFrame(p,light);
+    if(state.dim>0){cx.fillStyle=rgba([2,6,17],state.dim);cx.fillRect(0,0,W,H)}
+    for(const pose of trenchProcessionPoses(p,light,W,H,anchor)){
+      const {x,y,size:s,angle,opacity,index}=pose;
+      const flap=Math.sin(t/900+index*.9)*s*.12;
+      // Backlit sea shadows, broad organic wings and long tapering tails.
+      // The clear central corridor remains reserved for the answer text.
+      halo(x,y,s*1.65,[114,166,193],.15*opacity);
+      cx.save();cx.translate(x,y);cx.rotate(angle);cx.globalAlpha=opacity;
+      const skin=cx.createLinearGradient(0,-s*.65,0,s*.65);
+      skin.addColorStop(0,"#344c61");skin.addColorStop(.45,"#142c43");skin.addColorStop(1,"#050d1b");
+      cx.fillStyle=skin;cx.beginPath();cx.moveTo(0,-s*.44);
+      cx.bezierCurveTo(s*.15,-s*.67,s*.54,-s*.40,s*1.12,-s*.08+flap);
+      cx.bezierCurveTo(s*.76,s*.04,s*.52,s*.24,s*.21,s*.43);
+      cx.quadraticCurveTo(0,s*.59,-s*.21,s*.43);
+      cx.bezierCurveTo(-s*.52,s*.24,-s*.76,s*.04,-s*1.12,-s*.08+flap);
+      cx.bezierCurveTo(-s*.54,-s*.40,-s*.15,-s*.67,0,-s*.44);
+      cx.closePath();cx.fill();
+      cx.strokeStyle="rgba(154,207,226,.54)";cx.lineWidth=Math.max(1,s*.022);cx.stroke();
+      // Restrained wing highlights distinguish them from the amber mascot.
+      cx.strokeStyle="rgba(110,160,191,.28)";cx.lineWidth=Math.max(.75,s*.013);
+      cx.beginPath();cx.moveTo(-s*.18,-s*.22);cx.quadraticCurveTo(-s*.54,-s*.11,-s*.91,-s*.06+flap);
+      cx.moveTo(s*.18,-s*.22);cx.quadraticCurveTo(s*.54,-s*.11,s*.91,-s*.06+flap);cx.stroke();
+      cx.strokeStyle="rgba(125,181,207,.48)";cx.lineWidth=Math.max(.9,s*.015);
+      cx.beginPath();cx.moveTo(0,s*.50);cx.bezierCurveTo(-s*.13,s*.78,s*.16,s*.92,-s*.04,s*1.21);cx.stroke();
+      cx.restore();
+    }
+  }
   function drawPressure(t){
     const {dim,closure}=pressureState(t);
     if(dim<=0)return;
@@ -325,6 +394,7 @@ export function createOcean(onDepth){
       cx.beginPath();cx.moveTo(RX,Math.max(0,surface));cx.lineTo(RX,Math.min(H,bottom));cx.stroke();
       for(let f=fmin;f<=fmax;f+=25){const y=worldY(f,depth,anchor,PX),major=f%100===0;cx.beginPath();cx.moveTo(RX,y);cx.lineTo(RX+(major?10:4),y);cx.stroke();if(major&&W>=650)cx.fillText(fmt(f)+" m",RX+15,y+4)}
       cx.fillStyle="#f3b66d";cx.beginPath();cx.moveTo(RX-7,anchor);cx.lineTo(RX-14,anchor-5);cx.lineTo(RX-14,anchor+5);cx.closePath();cx.fill();
+      drawTrenchProcession(t,trenchLight,anchor);
       ray(tt,trenchLight);
       drawPressure(t);
       celebration(t);
@@ -339,5 +409,5 @@ export function createOcean(onDepth){
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
-  return {setDepth,reset,react,setScreen,setSeed,beginPressure,releasePressure,isSettled:()=>depth===target};
+  return {setDepth,reset,react,setScreen,setSeed,beginPressure,releasePressure,beginTrenchGather,isSettled:()=>depth===target};
 }
