@@ -38,6 +38,18 @@ export function celebrationFrame(kind,elapsed){
     particles:intensity===5?96:intensity===4?58:intensity===3?22:intensity===2?10:4,
     waves:intensity===5?3:intensity===4?2:0};
 }
+// Rare's pressure surge is coupled to earned-depth progress, never a
+// parallel timeout. Keep a narrow readable channel until the word lands.
+export function pressureFrame(kind,progress){
+  if(kind!=="bloom")return {dim:0,closure:0};
+  const p=clamp(Number.isFinite(progress)?progress:0,0,1);
+  const rise=clamp(p/.56,0,1),ease=rise*rise*(3-2*rise);
+  return {dim:.79*ease,closure:.39*ease};
+}
+export function pressureReleaseFrame(atLanding,elapsed,duration=720){
+  const p=clamp(elapsed/duration,0,1),ease=1-(1-p)*(1-p)*(1-p);
+  return {dim:atLanding.dim*(1-ease),closure:atLanding.closure*(1-ease)};
+}
 export function depthDuration(from,to){return from===to?0:clamp(2400+Math.abs(to-from)*1.65,2600,4200)}
 export function depthFrame(from,to,elapsed,duration){
   if(!duration||elapsed>=duration)return to;
@@ -51,20 +63,41 @@ export function createOcean(onDepth){
   const cv=document.getElementById("sea"),cx=cv?.getContext?.("2d");
   let depth=0,target=0,from=0,start=0,duration=0,velocity=0,signal=null,reported=null,dirty=true,screen="intro";
   let horizon=.72,horizonFrom=.72,horizonTo=.72,horizonStart=0,seed=worldSeed("surface");
+  let pressureKind=null,pressureRelease=null;
   function setSeed(value){const next=worldSeed(value);if(next!==seed){seed=next;dirty=true}}
   function emit(force=false){
     const text=fmt(depth),zone=zoneOf(depth).name+" zone";
     if(force||reported?.text!==text||reported?.zone!==zone||(depth===target&&reported?.depth!==depth)){reported={text,zone,depth};onDepth(text,zone,depth)}
   }
-  function reset(value=0){target=depth=from=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);duration=velocity=0;signal=null;emit(true);dirty=true}
+  function reset(value=0){clearPressure();target=depth=from=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);duration=velocity=0;signal=null;emit(true);dirty=true}
   function setDepth(value){
     const next=clamp(Number.isFinite(value)?value:0,0,MAX_DEPTH);if(next===target)return;
     from=depth;target=next;start=performance.now();duration=RM||!cx?0:depthDuration(from,target);dirty=true;
     if(!duration){depth=target;emit(true)}
   }
   function setScreen(next){
-    if(screen===next)return;if(screen==="reveal")signal=null;screen=next;horizonFrom=horizon;horizonTo=next==="intro"?.72:.34;horizonStart=performance.now();
+    if(screen===next)return;if(screen==="reveal"){signal=null;clearPressure();}screen=next;horizonFrom=horizon;horizonTo=next==="intro"?.72:.34;horizonStart=performance.now();
     if(RM||!cx)horizon=horizonTo;dirty=true;
+  }
+  function clearPressure(){pressureKind=null;pressureRelease=null;dirty=true}
+  function beginPressure(kind){
+    clearPressure();
+    if(!RM&&cx&&kind==="bloom")pressureKind=kind;
+  }
+  function pressureState(t){
+    if(!pressureKind)return {dim:0,closure:0};
+    if(pressureRelease){
+      const f=pressureReleaseFrame(pressureRelease.frame,t-pressureRelease.at);
+      if(f.dim===0&&f.closure===0)clearPressure();
+      return f;
+    }
+    return pressureFrame(pressureKind,target>from&&duration?(depth-from)/(target-from):0);
+  }
+  function releasePressure(){
+    if(!pressureKind||pressureRelease||depth!==target)return;
+    const at=performance.now(),frame=pressureState(at);
+    if(frame.dim===0){clearPressure();return}
+    pressureRelease={at,frame};dirty=true;
   }
   function react(color,ranked=true,kind=null){
     if(RM||!cx||!Array.isArray(color)||color.length!==3||!color.every(v=>Number.isFinite(v)&&v>=0&&v<=255))return;
@@ -72,7 +105,7 @@ export function createOcean(onDepth){
   }
   let W=0,H=0,DPR=1,PX=2.1,RX=30,snow=[];
   emit(true);
-  if(!cx)return {setDepth,reset,react,setScreen,setSeed,isSettled:()=>depth===target};
+  if(!cx)return {setDepth,reset,react,setScreen,setSeed,beginPressure,releasePressure,isSettled:()=>depth===target};
   function resize(){
     W=Math.max(1,innerWidth);H=Math.max(1,innerHeight);DPR=Math.min(1.6,devicePixelRatio||1);
     cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);cx.setTransform(DPR,0,0,DPR,0,0);
@@ -192,6 +225,40 @@ export function createOcean(onDepth){
       if(f.intensity>=4&&i%5===0){cx.strokeStyle=rgba(col,opacity*.9);cx.lineWidth=1;cx.beginPath();cx.moveTo(xx-5,yy);cx.lineTo(xx+5,yy);cx.moveTo(xx,yy-5);cx.lineTo(xx,yy+5);cx.stroke()}
     }
   }
+  function drawPressure(t){
+    const {dim,closure}=pressureState(t);
+    if(dim<=0)return;
+    // Darken the whole water column; the answer and accessible HUD are
+    // drawn above the canvas so meaning and progress remain readable.
+    cx.fillStyle=rgba([1,3,10],dim);cx.fillRect(0,0,W,H);
+    const strength=closure/.39;
+    for(const side of [0,1]){
+      cx.save();if(side){cx.translate(W,0);cx.scale(-1,1)}
+      // Two layered banks of darkness converge, following the irregular
+      // silhouettes of Drifted's rock canyon rather than a solid shutter.
+      for(const layer of [0,1]){
+        const extent=W*closure*(layer===0?1.16:.92);
+        const edge=y=>{
+          const f=y/H;
+          const bend=.96+.10*Math.sin(f*5.5+side*1.7+layer*.6)+.055*Math.sin(f*13.1+side*2.6);
+          return Math.min(W*.445,extent*bend);
+        };
+        const g=cx.createLinearGradient(0,0,Math.max(1,extent),0);
+        g.addColorStop(0,rgba([1,2,8],strength*(layer===0?.91:.99)));
+        g.addColorStop(.78,rgba([2,4,13],strength*(layer===0?.70:.98)));
+        g.addColorStop(1,rgba([5,6,18],strength*(layer===0?.16:.72)));
+        cx.fillStyle=g;cx.beginPath();cx.moveTo(0,-12);
+        for(let y=-12;y<=H+24;y+=20)cx.lineTo(edge(y),y);
+        cx.lineTo(edge(H+24),H+24);cx.lineTo(0,H+24);cx.closePath();cx.fill();
+        if(layer===1){
+          cx.beginPath();
+          for(let y=-12;y<=H+24;y+=20){const x=edge(y);y===-12?cx.moveTo(x,y):cx.lineTo(x,y)}
+          cx.strokeStyle=rgba([98,69,122],strength*.20);cx.lineWidth=1;cx.stroke();
+        }
+      }
+      cx.restore();
+    }
+  }
   function draw(t,dt){
     const pal=oceanPalette(depth),atmo=depthAtmosphere(depth),anchor=H*horizon,surface=worldY(0,depth,anchor,PX),bottom=worldY(MAX_DEPTH,depth,anchor,PX)+H*.30,tt=RM?0:t;
     const grad=cx.createLinearGradient(0,0,0,H);grad.addColorStop(0,rgb(mix(pal.water,[5,16,32],.30)));grad.addColorStop(.62,rgb(pal.water));grad.addColorStop(1,rgb(mix(pal.water,[3,10,25],.52)));cx.fillStyle=grad;cx.fillRect(0,0,W,H);
@@ -227,7 +294,6 @@ export function createOcean(onDepth){
     }
     if(screen!=="intro"){
       paintBoundaries(cx,{width:W,height:H,depth,anchor,px:PX});
-      celebration(t);
       // One quiet scale on the left, not a separate sidebar.
       cx.strokeStyle="#d5e7e654";cx.fillStyle="#c4dbddaa";cx.lineWidth=1;cx.font='11px ui-monospace,monospace';cx.textAlign="left";
       const fmin=Math.max(0,Math.ceil((depth-anchor/PX)/25)*25),fmax=Math.min(MAX_DEPTH,depth+(H-anchor)/PX);
@@ -235,6 +301,8 @@ export function createOcean(onDepth){
       for(let f=fmin;f<=fmax;f+=25){const y=worldY(f,depth,anchor,PX),major=f%100===0;cx.beginPath();cx.moveTo(RX,y);cx.lineTo(RX+(major?10:4),y);cx.stroke();if(major&&W>=650)cx.fillText(fmt(f)+" m",RX+15,y+4)}
       cx.fillStyle="#f3b66d";cx.beginPath();cx.moveTo(RX-7,anchor);cx.lineTo(RX-14,anchor-5);cx.lineTo(RX-14,anchor+5);cx.closePath();cx.fill();
       ray(tt);
+      drawPressure(t);
+      celebration(t);
     }
   }
   let last=performance.now(),lastDraw=0;
@@ -246,5 +314,5 @@ export function createOcean(onDepth){
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
-  return {setDepth,reset,react,setScreen,setSeed,isSettled:()=>depth===target};
+  return {setDepth,reset,react,setScreen,setSeed,beginPressure,releasePressure,isSettled:()=>depth===target};
 }

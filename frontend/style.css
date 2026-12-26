@@ -328,3 +328,14 @@ button:disabled{cursor:default;opacity:.56}
 .archive-more{align-self:center}
 .archive-note{color:#b3c8d5;font-size:12px;margin:0}
 @media(max-width:500px){.archive{margin:12px auto 28px}.archive-list{grid-template-columns:1fr}.archive-date-form{padding:12px}.archive-picker .btn{padding:9px 12px}.archive-row{min-height:60px}}
+
+/* Rare pressure surge: keep the sinking answer bright even when the
+   water closes in; dim the HUD modestly rather than hiding information. */
+.stage[data-screen="reveal"][data-pressure="rare"] .top{opacity:.72;transition:opacity .55s ease}
+.stage[data-screen="reveal"][data-pressure="rare"] .dive-word{
+  color:#fff0fa;text-shadow:0 0 8px var(--answer-ink),0 0 24px var(--answer-ink),0 0 45px color-mix(in srgb,var(--answer-ink) 65%,transparent),0 3px 15px #000;
+}
+.stage[data-screen="reveal"][data-pressure="none"] .top{opacity:1;transition:opacity .55s ease-out}
+@media(prefers-reduced-motion:reduce){
+  .stage[data-screen="reveal"][data-pressure="rare"] .top{opacity:1}
+}

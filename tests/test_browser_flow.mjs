@@ -186,7 +186,7 @@ test("animated accepted word sinks and sways in its tier color before revealing"
     await $("practice").listeners.click();$("ans").value="Jailer";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("dive-word").textContent,"Jailer");
     assert.equal($("dive-progress").hidden,false);assert.equal($("reveal").hidden,true);assert.equal($("next").hidden,true);
-    assert.equal($("dive-progress").style["--answer-ink"],"var(--t1)");
+    assert.equal($("dive-progress").style["--answer-ink"],"var(--t1)");assert.equal($("stage").attributes["data-pressure"],"none");
     assert.equal($("progress-hud").hidden,false);assert.equal($("prompt-track").children[0].className,"current");
     assert.equal($("score").textContent,"0");assert.equal($("stage").attributes["data-descent"],"moving");
     const heights=[],swings=[];
@@ -303,7 +303,7 @@ test("Trench reveal has a distinct emblem, completes without waiting on celebrat
   },async({$,clock})=>{
     await $("practice").listeners.click();$("ans").value="A valid answer";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("progress-hud").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");
-    assert.equal($("prompt-track").children[0].className,"current");assert.equal($("score").textContent,"0");
+    assert.equal($("prompt-track").children[0].className,"current");assert.equal($("score").textContent,"0");assert.equal($("stage").attributes["data-pressure"],"none");
     clock(3500);assert.equal($("next").hidden,true);
     clock(4200);assert.equal($("next").hidden,false);assert.equal($("next").disabled,false);
     assert.equal($("reveal").attributes["data-impact"],"trench");assert.equal($("reveal").attributes["data-emblem"],"crown");
@@ -452,9 +452,9 @@ test("sound events follow correction, warning, accepted descent, settled reward,
     assert.equal($("ans").value,"Jailer");assert.ok(sounds.some(c=>c.offset===2));
     clock(20200);clock(20300);assert.equal(sounds.filter(c=>c.offset===22).length,1);
     $("f").listeners.submit({preventDefault(){}});await tick();
-    assert.equal($("reveal").hidden,true);assert.equal(sounds.at(-1).offset,6);
-    clock(22500);assert.equal($("reveal").hidden,true);assert.ok(!sounds.some(c=>c.offset===16));
-    clock(24500);assert.equal($("reveal").hidden,false);assert.equal(sounds.at(-1).offset,16);
+    assert.equal($("reveal").hidden,true);assert.equal($("stage").attributes["data-pressure"],"rare");assert.equal(sounds.at(-1).offset,6);
+    clock(22500);assert.equal($("reveal").hidden,true);assert.equal($("stage").attributes["data-pressure"],"rare");assert.ok(!sounds.some(c=>c.offset===16));
+    clock(24500);assert.equal($("reveal").hidden,false);assert.equal($("stage").attributes["data-pressure"],"none");assert.equal(sounds.at(-1).offset,16);
     assert.equal($("score").textContent,"75");
     $("sound-top").listeners.click();assert.equal($("sound-top").attributes["aria-pressed"],"false");
     const before=sounds.length;await $("next").listeners.click();assert.equal(sounds.length,before);

@@ -12,6 +12,15 @@ player earns depth; relief varies locally, and the central channel never
 closes. The ray stays inside the remaining water. The scale is visual, not a
 geographically accurate representation of the Mariana Trench.
 
+## Rare pressure descent
+
+Rare (the bloom emblem) now triggers an irregular canyon-shaped pressure
+shadow. Darkness and wall closure follow the actual descent progress and
+hold at the destination until the reveal controller confirms arrival.
+The answer remains luminous, then the shadow opens over 720 ms as the
+arrival celebration begins. Other rarity tiers retain their existing
+effects. Reduced-motion mode bypasses the pressure surge.
+
 ## Archive
 
 - Archive is reachable from the surface and results. Choose a listed date,
