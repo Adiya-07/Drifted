@@ -32,7 +32,7 @@ The film answer sets are bounded filmography snapshots, not claims that all real
 Five reported answer gaps are now covered, alongside further regional spellings.
 The Dive log offers examples from a guest's own expired daily dives, grouped by
 the original frozen rarity tier and marked estimated, calibrating or measured.
-The server rejects exploration of active or future dailies. The game is silent while sound design is deferred.
+The server rejects exploration of active or future dailies. The game now has optional original event-driven sound effects and brighter tier-specific reveal lighting; there is no background audio. Use Sound on/off to change the locally saved preference.
 The existing discovery journal remains unchanged.
 See [Phase 4.5 notes](docs/phase-4.5-beta-exploration.md) for the pilot checklist.
 

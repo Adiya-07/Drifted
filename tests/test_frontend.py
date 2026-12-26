@@ -23,7 +23,7 @@ class FrontendTests(unittest.TestCase):
         self.assertIn("text/html", response.headers["content-type"])
         self.assertIn("Drifted", response.text)
         self.assertIn("frontend/app.mjs", response.text)
-        for name in ("style.css", "app.mjs", "result.mjs", "ocean.mjs", "world.mjs", "emblems.mjs", "journal.mjs", "specimens.mjs", "fonts/space-grotesk-regular.woff2", "fonts/space-grotesk-bold.woff2", "fonts/cormorant-garamond-bold.woff2", "fonts/space-grotesk-OFL.txt", "fonts/cormorant-garamond-OFL.txt"):
+        for name in ("style.css", "app.mjs", "result.mjs", "ocean.mjs", "world.mjs", "emblems.mjs", "journal.mjs", "specimens.mjs", "sound.mjs", "fonts/space-grotesk-regular.woff2", "fonts/space-grotesk-bold.woff2", "fonts/cormorant-garamond-bold.woff2", "fonts/space-grotesk-OFL.txt", "fonts/cormorant-garamond-OFL.txt"):
             for prefix in ("/frontend/", "/static/"):
                 with self.subTest(name=name,prefix=prefix):
                     asset = self.client.get(prefix + name)
@@ -31,15 +31,18 @@ class FrontendTests(unittest.TestCase):
                     if name.endswith(".mjs"):
                         self.assertIn("javascript", asset.headers["content-type"])
 
-    def test_no_audio_assets_or_controls(self):
-        html=self.client.get("/").text
-        script=self.client.get("/frontend/app.mjs").text
-        for obsolete in ("sound-intro", "sound-top", "sound-toggle"):
-            self.assertNotIn(obsolete, html)
-        self.assertNotIn("sound.mjs", script)
-        self.assertEqual(self.client.get("/frontend/sound.mjs").status_code,404)
-        for name in ("submit","pearl","frond","lantern","bloom","crown"):
-            self.assertEqual(self.client.get("/frontend/audio/"+name+".mp3").status_code,404)
+    def test_optional_audio_assets_and_controls(self):
+        html = self.client.get("/").text
+        self.assertIn('id="sound-intro"', html)
+        self.assertIn('id="sound-top"', html)
+        self.assertIn('aria-pressed="true"', html)
+        self.assertIn("sound.mjs", self.client.get("/frontend/app.mjs").text)
+        audio = self.client.get("/frontend/audio/drifted-effects.mp3")
+        self.assertEqual(audio.status_code, 200)
+        self.assertIn("audio", audio.headers["content-type"])
+        self.assertLess(len(audio.content), 500_000)
+        self.assertGreater(len(audio.content), 1000)
+        self.assertEqual(self.client.get("/frontend/audio/drifted-effects.dat").status_code, 404)
 
     def test_design_vocabulary_and_real_controls(self):
         html=self.client.get("/").text

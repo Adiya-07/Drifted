@@ -25,7 +25,17 @@ Examples are deterministic for a given daily snapshot. They may help with
 later repeated prompts, which is part of the learning loop. The endpoint
 cannot create votes, change points, or re-score a dive.
 
-Sound is deliberately removed from the current game until the next audio-design decision.
+## Audio and visual payoff
+
+Original generated sound effects play only on user interaction and gameplay
+events: casting off or continuing, correction, rejection, descent, final
+seconds, and the five rarity reveals. There is no music or ambient noise.
+Sound can be disabled at the surface or in the dive, with a saved local
+preference. It never blocks the API, timer, or score. The result retains
+Drifted's open-water emblem and typography; increasingly luminous ocean
+currents and saturated outlines make the highest tiers distinctive.
+These cues and timing need subjective device playtesting; the audio assets
+are original and do not use recordings from another game.
 
 The existing 12-specimen discovery journal already covers collection
 milestones. Do not add a second collection system.

@@ -4,11 +4,11 @@ import {MAX_DEPTH,zoneOf,fmt} from "./result.mjs";
 import {EMBLEMS} from "./emblems.mjs";
 import {worldSeed,biomeWeights,BIOMES,paintTerrain,paintWorld,paintBoundaries} from "./world.mjs";
 const STOPS=[
-  [0,[17,78,97],[128,235,199]],
-  [200,[12,43,74],[83,173,240]],
-  [1000,[8,20,44],[76,140,223]],
-  [4000,[5,11,23],[120,107,181]],
-  [6000,[7,8,17],[148,178,206]],
+  [0,[11,105,137],[115,249,237]],
+  [200,[10,57,109],[68,204,255]],
+  [1000,[9,24,63],[82,151,255]],
+  [4000,[6,9,30],[148,101,245]],
+  [6000,[8,7,21],[191,107,255]],
   [10000,[8,7,15],[171,182,202]]
 ];
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
@@ -32,10 +32,10 @@ export function depthAtmosphere(depth){
 }
 export function celebrationFrame(kind,elapsed){
   const intensity=Object.hasOwn(EMBLEMS,kind)?EMBLEMS[kind].intensity:0;
-  const duration=intensity===5?2800:intensity===4?1900:intensity===3?1250:850;
+  const duration=intensity===5?3200:intensity===4?2400:intensity===3?1450:850;
   const p=clamp(elapsed/duration,0,1);
   return {intensity,duration,progress:p,fade:(1-p)*(1-p),
-    particles:intensity===5?64:intensity===4?36:intensity===3?15:intensity===2?8:4,
+    particles:intensity===5?96:intensity===4?58:intensity===3?22:intensity===2?10:4,
     waves:intensity===5?3:intensity===4?2:0};
 }
 export function depthDuration(from,to){return from===to?0:clamp(2400+Math.abs(to-from)*1.65,2600,4200)}
@@ -85,7 +85,7 @@ export function createOcean(onDepth){
   }
   function sky(y,t){
     if(y<=0)return;
-    const g=cx.createLinearGradient(0,0,0,Math.max(y,1));g.addColorStop(0,"#102537");g.addColorStop(.8,"#345b6b");g.addColorStop(1,"#597c84");
+    const g=cx.createLinearGradient(0,0,0,Math.max(y,1));g.addColorStop(0,"#10385c");g.addColorStop(.72,"#216d9b");g.addColorStop(1,"#5cb4c7");
     cx.fillStyle=g;cx.beginPath();cx.moveTo(0,0);cx.lineTo(W,0);
     for(let x=W;x>=0;x-=12)cx.lineTo(x,y+Math.sin(x/120+t/1800)*3);
     cx.lineTo(0,y);cx.closePath();cx.fill();
@@ -147,12 +147,12 @@ export function createOcean(onDepth){
     const y=baseY+Math.sin(t/1400)*4+moving*60+kick;
     const s=W<650?12:19,flap=(RM?0:Math.sin(t/(moving>0.1?125:230)))*s*.22;
     if(signal&&age<1)halo(x,y,90,signal.color,.24*(1-age));
-    halo(x,y,s*3.5,[246,174,93],.11);
+    halo(x,y,s*4.3,[255,174,78],.22);
     cx.save();cx.translate(x,y);cx.rotate(.20+moving*.37);cx.lineWidth=1.25;
     // Tapering whip tail and a forked diamond-shaped body, seen from above.
     cx.strokeStyle="#b7774d";cx.beginPath();cx.moveTo(-s*.35,s*.50);cx.quadraticCurveTo(-s*.65,s*1.15,-s*.25,s*1.85);cx.quadraticCurveTo(s*.1,s*2.2,-s*.14,s*2.55);cx.stroke();
-    cx.fillStyle="#d28a51";cx.beginPath();cx.moveTo(0,-s*.70);cx.quadraticCurveTo(s*.47,-s*.9,s*1.7,-s*.02+flap);cx.quadraticCurveTo(s*.85,s*.03,s*.36,s*.64);cx.quadraticCurveTo(0,s*.79,-s*.36,s*.64);cx.quadraticCurveTo(-s*.85,s*.03,-s*1.7,-s*.02+flap);cx.quadraticCurveTo(-s*.47,-s*.9,0,-s*.70);cx.closePath();cx.fill();
-    cx.strokeStyle="#f3ca98";cx.stroke();cx.fillStyle="#f0b978";cx.beginPath();cx.ellipse(0,-s*.04,s*.43,s*.60,0,0,Math.PI*2);cx.fill();
+    cx.fillStyle="#e5a14c";cx.beginPath();cx.moveTo(0,-s*.70);cx.quadraticCurveTo(s*.47,-s*.9,s*1.7,-s*.02+flap);cx.quadraticCurveTo(s*.85,s*.03,s*.36,s*.64);cx.quadraticCurveTo(0,s*.79,-s*.36,s*.64);cx.quadraticCurveTo(-s*.85,s*.03,-s*1.7,-s*.02+flap);cx.quadraticCurveTo(-s*.47,-s*.9,0,-s*.70);cx.closePath();cx.fill();
+    cx.strokeStyle="#ffdf9d";cx.stroke();cx.fillStyle="#ffd17d";cx.beginPath();cx.ellipse(0,-s*.04,s*.43,s*.60,0,0,Math.PI*2);cx.fill();
     cx.fillStyle="#492f2e";for(const dir of [-1,1]){cx.beginPath();cx.arc(dir*s*.24,-s*.34,s*.08,0,Math.PI*2);cx.fill()}
     cx.strokeStyle="#f7d9a5a0";cx.beginPath();cx.moveTo(-s*1.28,flap);cx.quadraticCurveTo(-s*.66,-s*.1,0,s*.35);cx.quadraticCurveTo(s*.66,-s*.1,s*1.28,flap);cx.stroke();cx.restore();
 
@@ -163,12 +163,17 @@ export function createOcean(onDepth){
     if(f.progress>=1){signal=null;return}
     // A brief current of light through the water, no solid flash or card.
     const x=W*.5,y=H*.46,r=Math.min(W,H),p=f.progress,col=signal.color;
-    halo(x,y,r*(.31+p*.70),col,(f.intensity>=4?.16:.065)*f.fade);
+    const power=f.intensity===5?.48:f.intensity===4?.36:f.intensity===3?.20:f.intensity===2?.11:.035;
+    halo(x,y,r*(.37+p*.70),col,power*f.fade);
+    if(f.intensity>=4){
+      halo(x,y,r*(.10+p*.46),col,power*.8*f.fade);
+      halo(x,y,r*.24,[235,248,255],.09*f.fade);
+    }
     if(f.waves){
-      cx.lineWidth=1.2;
+      cx.lineWidth=f.intensity===5?2.1:1.65;
       for(let n=0;n<f.waves;n++){
         const q=clamp(p*1.35-n*.16,0,1);if(q<=0||q>=1)continue;
-        cx.strokeStyle=rgba(col,.48*(1-q)*(1-q));
+        cx.strokeStyle=rgba(col,.86*(1-q)*(1-q));
         cx.beginPath();cx.ellipse(x,y,Math.max(2,r*(.10+q*.78)),Math.max(2,r*(.075+q*.54)),0,0,Math.PI*2);cx.stroke();
       }
     }
@@ -177,23 +182,24 @@ export function createOcean(onDepth){
       const a=i*Math.PI*2/f.particles+noise(i*11)*.18,
         speed=.45+noise(i*7+21)*.55,dist=r*(.09+p*speed*.61),
         xx=x+Math.cos(a)*dist,yy=y+Math.sin(a)*dist*.72,
-        opacity=(.35+noise(i*19)*.55)*f.fade;
-      cx.strokeStyle=rgba(col,opacity*.76);cx.lineWidth=1+noise(i*3)*1.5;
+        opacity=(.48+noise(i*19)*.52)*Math.pow(1-p,1.4);
+      cx.strokeStyle=rgba(col,opacity*.76);cx.lineWidth=1+noise(i*3)*(f.intensity>=4?2.7:1.5);
       cx.beginPath();cx.moveTo(xx,yy);cx.lineTo(xx-Math.cos(a)*(8+20*p),yy-Math.sin(a)*(8+20*p));cx.stroke();
-      cx.fillStyle=rgba([241,254,255],opacity);cx.beginPath();cx.arc(xx,yy,1+noise(i*9)*1.5,0,Math.PI*2);cx.fill();
+      cx.fillStyle=rgba([241,254,255],opacity);cx.beginPath();cx.arc(xx,yy,1+noise(i*9)*(f.intensity>=4?2.3:1.5),0,Math.PI*2);cx.fill();
+      if(f.intensity>=4&&i%5===0){cx.strokeStyle=rgba(col,opacity*.9);cx.lineWidth=1;cx.beginPath();cx.moveTo(xx-5,yy);cx.lineTo(xx+5,yy);cx.moveTo(xx,yy-5);cx.lineTo(xx,yy+5);cx.stroke()}
     }
   }
   function draw(t,dt){
     const pal=oceanPalette(depth),atmo=depthAtmosphere(depth),anchor=H*horizon,surface=worldY(0,depth,anchor,PX),bottom=worldY(MAX_DEPTH,depth,anchor,PX)+H*.30,tt=RM?0:t;
     const grad=cx.createLinearGradient(0,0,0,H);grad.addColorStop(0,rgb(mix(pal.water,[5,16,32],.30)));grad.addColorStop(.62,rgb(pal.water));grad.addColorStop(1,rgb(mix(pal.water,[3,10,25],.52)));cx.fillStyle=grad;cx.fillRect(0,0,W,H);
-    halo(W*.52,H*.32,Math.max(W,H)*.68,pal.light,.09-.04*atmo.abyss);
+    halo(W*.52,H*.32,Math.max(W,H)*.68,pal.light,.19-.10*atmo.abyss);
     const weights=biomeWeights(depth);
     // Zone-specific light washes travel softly at the edges; the central
     // answer/reveal area remains quiet and readable.
     for(let i=0;i<weights.length;i++)if(weights[i]>.01){
       const tint=BIOMES[i].light;
-      halo(W*.15,H*.66,Math.min(W,H)*.53,tint,.10*weights[i]);
-      halo(W*.84,H*.30,Math.min(W,H)*.46,tint,.065*weights[i]);
+      halo(W*.15,H*.66,Math.min(W,H)*.53,tint,.19*weights[i]);
+      halo(W*.84,H*.30,Math.min(W,H)*.46,tint,.12*weights[i]);
     }
     const light=atmo.sun;
     if(light>.01){cx.save();cx.globalCompositeOperation="screen";for(let i=0;i<6;i++){

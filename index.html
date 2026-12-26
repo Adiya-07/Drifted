@@ -14,7 +14,7 @@
 <div class="stage" id="stage" data-screen="intro">
 <noscript><p>Drifted needs JavaScript to run.</p></noscript>
 <header class="top" id="top" hidden>
-  <button type="button" id="home" class="brand-home" disabled>drifted.</button>
+  <div class="brand-tools"><button type="button" id="home" class="brand-home" disabled>drifted.</button><button type="button" id="sound-top" class="sound-switch" aria-pressed="true">Sound on</button></div>
   <div class="progress-hud" id="progress-hud" hidden>
     <span id="pcount"></span>
     <ol class="prompt-track" id="prompt-track" aria-label="Prompt progress"></ol>
@@ -31,6 +31,7 @@
     <button class="btn" id="go" type="button" disabled>Cast off</button>
     <button class="btn ghost" id="practice" type="button" disabled>Practice dive</button>
   </div>
+  <button type="button" id="sound-intro" class="sound-switch surface-sound" aria-pressed="true">Sound on</button>
   <div class="surface-links">
     <button class="journal-entry" id="journal-open" type="button"><span aria-hidden="true" class="journal-entry-dot"></span> Discovery journal <span id="journal-count">0 / 12</span></button>
     <button class="journal-entry" id="history-open" type="button">Dive log</button>

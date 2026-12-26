@@ -47,4 +47,5 @@ jobs:
           node --check frontend/result.mjs
           node --check frontend/journal.mjs
           node --check frontend/specimens.mjs
-          node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs tests/test_world.mjs
+          node --check frontend/sound.mjs
+          node --test tests/test_frontend.mjs tests/test_browser_flow.mjs tests/test_ocean.mjs tests/test_journal.mjs tests/test_world.mjs tests/test_sound.mjs

@@ -20,11 +20,11 @@ const second={...base,server_time:date+"T12:00:05Z",deadline_at:date+"T12:00:30Z
 const done={...second,status:"completed",current_question:null,deadline_at:null,resolved:2,results:[receipt,{position:2,prompt:second.current_question.prompt,outcome:"passed",points:0}]};
 
 
-async function withApp(testName,respond,fn,{animated=false}={}){
+async function withApp(testName,respond,fn,{animated=false,audio=false}={}){
   const ids=[...readFileSync(new URL("../index.html",import.meta.url),"utf8").matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   const elements=new Map(ids.map(id=>[id,new Element()]));const $=id=>elements.get(id);
   const old={document:globalThis.document,window:globalThis.window,localStorage:globalThis.localStorage,fetch:globalThis.fetch,setInterval:globalThis.setInterval};
-  const timeDesc=Object.getOwnPropertyDescriptor(globalThis,"performance"),navDesc=Object.getOwnPropertyDescriptor(globalThis,"navigator");
+  const timeDesc=Object.getOwnPropertyDescriptor(globalThis,"performance"),navDesc=Object.getOwnPropertyDescriptor(globalThis,"navigator"),audioDesc=Object.getOwnPropertyDescriptor(globalThis,"AudioContext");
   let now=0,clockTick,shared="",frame;
   const canvasKeys=["innerWidth","innerHeight","devicePixelRatio","addEventListener","matchMedia","requestAnimationFrame"],saved=canvasKeys.map(k=>[k,Object.getOwnPropertyDescriptor(globalThis,k)]);
   const gradient={addColorStop(){}},ctx=new Proxy({},{get(obj,k){if(k==="createLinearGradient"||k==="createRadialGradient")return()=>gradient;return obj[k]??(()=>{})}});
@@ -38,19 +38,30 @@ async function withApp(testName,respond,fn,{animated=false}={}){
   globalThis.setInterval=cb=>{clockTick=cb;return 1};
   Object.defineProperty(globalThis,"performance",{configurable:true,value:{now:()=>now}});
   Object.defineProperty(globalThis,"navigator",{configurable:true,value:{clipboard:{writeText:async s=>{shared=s}}}});
-  const calls=[];
+  const calls=[],sounds=[];
+  if(audio){
+    class AudioMock {
+      state="running";destination={};
+      decodeAudioData(){return Promise.resolve({duration:24})}
+      createGain(){return {gain:{},connect(){},disconnect(){}}}
+      createBufferSource(){return {playbackRate:{value:1},connect(){},disconnect(){},start(_,offset,length){sounds.push({offset,length})},stop(){this.onended?.()}}}
+    }
+    Object.defineProperty(globalThis,"AudioContext",{configurable:true,writable:true,value:AudioMock});
+  }
   globalThis.fetch=async(url,options)=>{
+    if(audio&&url.endsWith("/audio/drifted-effects.mp3"))return {ok:true,arrayBuffer:async()=>new ArrayBuffer(1)};
     const path=url.slice("/api/v1".length),body=options.body?JSON.parse(options.body):undefined;
     calls.push({path,body,headers:options.headers});
     const data=await respond(path,body);
     return {ok:true,json:async()=>data};
   };
-  try{await import("../frontend/app.mjs?"+testName);await tick();await fn({$,calls,clock:ms=>{now=ms;if(animated)frame(now);clockTick()},shared:()=>shared})}
+  try{await import("../frontend/app.mjs?"+testName);await tick();await fn({$,calls,clock:ms=>{now=ms;if(animated)frame(now);clockTick()},shared:()=>shared,sounds})}
   finally{
     Object.assign(globalThis,old);
     if(animated)for(const [k,d] of saved){if(d)Object.defineProperty(globalThis,k,d);else delete globalThis[k]}
     if(timeDesc)Object.defineProperty(globalThis,"performance",timeDesc);else delete globalThis.performance;
     if(navDesc)Object.defineProperty(globalThis,"navigator",navDesc);else delete globalThis.navigator;
+    if(audioDesc)Object.defineProperty(globalThis,"AudioContext",audioDesc);else delete globalThis.AudioContext;
   }
 }
 test("daily controller: autofill a single correction, confirm by Enter, skip, share",async()=>{
@@ -422,4 +433,31 @@ test("dive log uses authenticated history, pages older dives, and returns to the
     assert.equal($("e-sub").textContent,originalResult);
     assert.equal(calls.filter(c=>c.path==="/daily/start").length,1);
   });
+});
+
+
+test("sound events follow correction, warning, accepted descent, settled reward, and mute",async()=>{
+  let tries=0;
+  await withApp("sound-timing",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts")return {questions:[{question_id:"s1",prompt:"Name a title."},{question_id:"s2",prompt:"Name a city."}]};
+    if(path==="/practice/check"&&++tries===1)return {match:{status:"confirm",candidates:[{name:"Jailer"}]}};
+    if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Jailer"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"deep_cut",points:750,policy_id:"editorial-recognition-v2"},game_points:75,points_basis:"estimate"};
+    throw Error(path);
+  },async({$,clock,sounds})=>{
+    await $("practice").listeners.click();await tick();
+    assert.ok(sounds.some(c=>c.offset===0));
+    $("ans").value="Jalr";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("ans").value,"Jailer");assert.ok(sounds.some(c=>c.offset===2));
+    clock(20200);clock(20300);assert.equal(sounds.filter(c=>c.offset===22).length,1);
+    $("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("reveal").hidden,true);assert.equal(sounds.at(-1).offset,6);
+    clock(22500);assert.equal($("reveal").hidden,true);assert.ok(!sounds.some(c=>c.offset===16));
+    clock(24500);assert.equal($("reveal").hidden,false);assert.equal(sounds.at(-1).offset,16);
+    assert.equal($("score").textContent,"75");
+    $("sound-top").listeners.click();assert.equal($("sound-top").attributes["aria-pressed"],"false");
+    const before=sounds.length;await $("next").listeners.click();assert.equal(sounds.length,before);
+    assert.equal($("pcount").textContent,"Prompt 2 of 2");
+  },{animated:true,audio:true});
 });

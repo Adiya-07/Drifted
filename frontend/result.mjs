@@ -4,10 +4,10 @@ export const METRES_PER_POINT=10;
 export const ZONES=[{at:0,name:"Sunlight"},{at:200,name:"Twilight"},{at:1000,name:"Midnight"},{at:4000,name:"Abyssal"},{at:6000,name:"Hadal"}];
 export const TIERS=Object.freeze({
   common:{name:"Obvious",emblem:"pearl",color:"var(--t1)",rgb:[170,190,205],bar:"▁",points:10},
-  familiar:{name:"Familiar",emblem:"frond",color:"var(--t2)",rgb:[54,243,155],bar:"▂",points:25},
-  rare:{name:"Uncommon",emblem:"lantern",color:"var(--t3)",rgb:[54,207,255],bar:"▄",points:50},
-  deep_cut:{name:"Rare",emblem:"bloom",color:"var(--t4)",rgb:[255,96,217],bar:"▆",points:75},
-  kodi:{name:"Trench",emblem:"crown",color:"var(--t5)",rgb:[255,225,77],bar:"█",points:100}
+  familiar:{name:"Familiar",emblem:"frond",color:"var(--t2)",rgb:[45,255,129],bar:"▂",points:25},
+  rare:{name:"Uncommon",emblem:"lantern",color:"var(--t3)",rgb:[36,211,255],bar:"▄",points:50},
+  deep_cut:{name:"Rare",emblem:"bloom",color:"var(--t4)",rgb:[255,53,175],bar:"▆",points:75},
+  kodi:{name:"Trench",emblem:"crown",color:"var(--t5)",rgb:[255,215,61],bar:"█",points:100}
 });
 export const fmt=n=>Math.round(n).toLocaleString("en-US");
 export function zoneOf(depth){return ZONES.reduce((zone,next)=>depth>=next.at?next:zone,ZONES[0])}
