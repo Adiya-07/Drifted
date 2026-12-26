@@ -3,8 +3,6 @@ import {createOcean} from "./ocean.mjs";
 import {paintEmblem} from "./emblems.mjs";
 import {createJournal,SPECIMENS,GROUPS} from "./journal.mjs";
 import {paintSpecimen} from "./specimens.mjs";
-import {createSound} from "./sound.mjs";
-const sound=createSound();
 
 const $=id=>document.getElementById(id);
 const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
@@ -32,7 +30,7 @@ function updateDepth(card,{deferScore=false}={}){
   const v=summary(card);
   $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="practice"?"Practice score":"Score";
   if(!deferScore)$("score").textContent=String(v.points??0);
-  ocean.setDepth(v.depth);sound.depth(v.depth);
+  ocean.setDepth(v.depth);
 }
 function storeToken(token){S.token=token;storage.set("drifted-guest",token);storage.set("niche-guest",null)}
 async function api(path,{method="GET",body,auth=true}={}){
@@ -79,7 +77,7 @@ function updateDay(daily){
   S.dayClock={deadline:daily.ends_at,server:daily.server_time,received:performance.now()};
 }
 function renderIntro(){
-  S.diveDiscoveries.clear();S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.setSeed("surface");ocean.reset();sound.depth(0);clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
+  S.diveDiscoveries.clear();S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.setSeed("surface");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
   const done=S.card?.status==="completed"&&S.card.date===S.daily?.date;
   $("go").textContent=done?"See today's descent":"Cast off";
   updateJournalCount();controls();
@@ -110,7 +108,7 @@ function finishReveal(){
   S.pending.ready=true;
   // The visual payoff lands with the score reveal, not before it.
   const last=S.pending.card.results.at(-1),view=receiptView(last);
-  if(reactToReceipt(last,view)&&last.outcome==="accepted")sound.effect(view.emblem);
+  reactToReceipt(last,view);
   const fresh=logDiscoveries(S.pending.card,S.pending.practice);
   $("encounter-notice").hidden=!fresh.length;
   if(fresh.length){
@@ -530,22 +528,12 @@ async function copy(){
   catch{const range=document.createRange();range.selectNodeContents($("sharetxt"));const sel=getSelection();sel.removeAllRanges();sel.addRange(range);$("copymsg").textContent="Selected. Copy it with your keyboard."}
 }
 function surface(){if(S.busy||["play","reveal"].includes(S.screen))return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
-async function toggleSound(){
-  for(const id of ["sound-intro","sound-top"])$(id).disabled=true;
-  const wasOn=sound.isEnabled();
-  const on=await sound.toggle();
-  if(on)sound.effect("submit");
-  for(const id of ["sound-intro","sound-top"]){
-    $(id).textContent=on?"Sound on":wasOn?"Sound off":"Sound unavailable";$(id).setAttribute("aria-pressed",String(on));$(id).disabled=false;
-  }
-}
-$("sound-intro").addEventListener("click",toggleSound);$("sound-top").addEventListener("click",toggleSound);
 $("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",startPractice);
 $("journal-open").addEventListener("click",openJournal);$("journal-from-end").addEventListener("click",openJournal);$("journal-back").addEventListener("click",closeJournal);
 $("history-open").addEventListener("click",openHistory);$("history-from-end").addEventListener("click",openHistory);$("history-back").addEventListener("click",closeHistory);$("history-more").addEventListener("click",()=>S.historyCursor&&loadHistory(S.historyCursor));
 $("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
 $("ans").addEventListener("input",()=>clearAnswer(false));
-$("f").addEventListener("submit",e=>{e.preventDefault();if(!S.busy&&S.screen==="play")sound.effect("submit");void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
+$("f").addEventListener("submit",e=>{e.preventDefault();void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
 $("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);
 setInterval(updateClock,100);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden&&["play","reveal"].includes(S.screen)&&S.mode==="daily"&&!S.busy)void refresh();else if(!document.hidden)updateClock()});

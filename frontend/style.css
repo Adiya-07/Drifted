@@ -255,6 +255,3 @@ button:disabled{cursor:default;opacity:.56}
 .log-explore-example span:last-child{font-size:.78rem;text-align:right;flex-shrink:0}
 .log-explore-example span:first-child{overflow-wrap:anywhere;min-width:0}
 
-.brand-controls{display:flex;flex-direction:column;align-items:flex-start;gap:5px;justify-self:start}
-.sound-toggle{border:1px solid #a0bcce55;background:#142e4066;color:var(--muted);font-size:.75rem;border-radius:5px;padding:5px 9px}
-.sound-toggle[aria-pressed="true"]{color:var(--foam);border-color:var(--foam)}

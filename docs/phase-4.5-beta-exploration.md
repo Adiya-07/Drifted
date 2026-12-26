@@ -25,7 +25,7 @@ Examples are deterministic for a given daily snapshot. They may help with
 later repeated prompts, which is part of the learning loop. The endpoint
 cannot create votes, change points, or re-score a dive.
 
-Sound is opt-in per page load. Six original generated UI cues are trimmed, level-matched and bundled as compact MP3s: submit plus the five rarity tiers. There is no continuous noise or ambience loop. Playback adds a gentle depth-dependent filter and never gates animation, timers, scoring or network actions. The audio was created specifically for Drifted, not extracted from another game.
+Sound is deliberately removed from the current game until the next audio-design decision.
 
 The existing 12-specimen discovery journal already covers collection
 milestones. Do not add a second collection system.
@@ -40,7 +40,7 @@ information. A localhost URL is not a remotely accessible beta deployment.
 1. Ask each person to try daily mode without hints or answer lists.
 2. Record only anonymous aggregate feedback: completion, correct out of seven,
    skip/timeouts, rejected legitimate answers, perceived rarity fairness,
-   sound/reveal experience, and intent to return.
+   reveal experience, and intent to return.
 3. Use the built-in report link to submit questionable answers; review the
    reports with source evidence and native speakers.
 4. Audit after the session; distinguish unresolved from resolved windows and
@@ -49,7 +49,7 @@ information. A localhost URL is not a remotely accessible beta deployment.
    gaps. Aim for most players reaching at least five correct of seven.
 6. Do not adjust measured rarity or claim a representative distribution on
    the strength of this small pilot. The current calibration stays intact.
-7. Test portrait mobile layout and sound on actual devices before broadening
+7. Test portrait mobile layout on actual devices before broadening
    distribution; a public remote deployment requires its own review.
 
 No real beta participants, measured rarity calibration results, or production

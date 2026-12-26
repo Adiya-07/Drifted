@@ -27,12 +27,12 @@ These new questions use the lead feature director credit, or original music comp
 
 The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
 
-## Phase 4.5 — Beta corrections, answer exploration and sound
+## Phase 4.5 — Beta corrections and answer exploration
 
 Five reported answer gaps are now covered, alongside further regional spellings.
 The Dive log offers examples from a guest's own expired daily dives, grouped by
 the original frozen rarity tier and marked estimated, calibrating or measured.
-The server rejects exploration of active or future dailies. Six original prerecorded sound cues are loaded only when enabled. No continuous noise loop plays; rarity rewards have distinct short watery plucks and longer shimmering tails.
+The server rejects exploration of active or future dailies. The game is silent while sound design is deferred.
 The existing discovery journal remains unchanged.
 See [Phase 4.5 notes](docs/phase-4.5-beta-exploration.md) for the pilot checklist.
 

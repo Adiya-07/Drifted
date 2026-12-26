@@ -23,7 +23,7 @@ class FrontendTests(unittest.TestCase):
         self.assertIn("text/html", response.headers["content-type"])
         self.assertIn("Drifted", response.text)
         self.assertIn("frontend/app.mjs", response.text)
-        for name in ("style.css", "sound.mjs", "app.mjs", "result.mjs", "ocean.mjs", "world.mjs", "emblems.mjs", "journal.mjs", "specimens.mjs", "fonts/space-grotesk-regular.woff2", "fonts/space-grotesk-bold.woff2", "fonts/cormorant-garamond-bold.woff2", "fonts/space-grotesk-OFL.txt", "fonts/cormorant-garamond-OFL.txt"):
+        for name in ("style.css", "app.mjs", "result.mjs", "ocean.mjs", "world.mjs", "emblems.mjs", "journal.mjs", "specimens.mjs", "fonts/space-grotesk-regular.woff2", "fonts/space-grotesk-bold.woff2", "fonts/cormorant-garamond-bold.woff2", "fonts/space-grotesk-OFL.txt", "fonts/cormorant-garamond-OFL.txt"):
             for prefix in ("/frontend/", "/static/"):
                 with self.subTest(name=name,prefix=prefix):
                     asset = self.client.get(prefix + name)
@@ -31,13 +31,15 @@ class FrontendTests(unittest.TestCase):
                     if name.endswith(".mjs"):
                         self.assertIn("javascript", asset.headers["content-type"])
 
-    def test_sound_assets_served_as_audio(self):
+    def test_no_audio_assets_or_controls(self):
+        html=self.client.get("/").text
+        script=self.client.get("/frontend/app.mjs").text
+        for obsolete in ("sound-intro", "sound-top", "sound-toggle"):
+            self.assertNotIn(obsolete, html)
+        self.assertNotIn("sound.mjs", script)
+        self.assertEqual(self.client.get("/frontend/sound.mjs").status_code,404)
         for name in ("submit","pearl","frond","lantern","bloom","crown"):
-            response=self.client.get("/frontend/audio/"+name+".mp3")
-            self.assertEqual(response.status_code,200)
-            self.assertIn("audio",response.headers["content-type"])
-            self.assertGreater(len(response.content),1000)
-            self.assertLess(len(response.content),64000)
+            self.assertEqual(self.client.get("/frontend/audio/"+name+".mp3").status_code,404)
 
     def test_design_vocabulary_and_real_controls(self):
         html=self.client.get("/").text
