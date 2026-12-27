@@ -4,7 +4,7 @@ Drifted is a daily rarity trivia game built around South Indian knowledge and cu
 
 ## Current milestone: Phase 7 — Regional vocabulary and everyday prompts
 
-The catalog contains 148 date-versioned questions, 10,408 canonical answers and 5,588 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 148 date-versioned questions, 10,409 canonical answers and 5,734 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -26,6 +26,15 @@ The catalog contains 148 date-versioned questions, 10,408 canonical answers and 
 These new questions use the lead feature director credit, or original music composition (including guest song and background score credits). Producer/writer-only roles, singing-only credits and recycled tracks alone are not eligible. The date and original language filters are explicit. For example, Eega and Naan Ee share one film ID, while Yuva and Aayutha Ezhuthu are separately filmed productions. Kundapura Kannada is included for Ravi Basrur, and feature-length anthology segments are included for Anirudh.
 
 The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
+
+## Phase 7.1 — Player-reported regional answer fixes
+
+"Kollu parupu" now resolves to Horse gram; "paasi parupu" resolves to
+Parippu payasam in the payasam question and to Moong dal in the pulse question.
+146 selected aliases and one distinct chana dal payasam answer are added,
+with explicit question-scoped short forms and source references.
+Previously frozen challenges are unchanged. See
+[Phase 7.1 playtest review](docs/phase-7.1-playtest-aliases.md).
 
 ## Phase 7 — Regional vocabulary and everyday prompts
 
