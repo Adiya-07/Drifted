@@ -11,7 +11,7 @@ const sound=createSound({storage});
 function soundLabel(){for(const id of ["sound-intro","sound-top"]){$(id).textContent=sound.enabled?"Sound on":"Sound off";$(id).setAttribute("aria-pressed",String(sound.enabled))}}
 function soundToggle(){sound.setEnabled(!sound.enabled);soundLabel()}
 const journal=createJournal({getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)});
-const S={archiveReturn:"intro",archiveCursor:null,archiveBounds:null,journalReturn:"intro",historyReturn:"intro",historyCursor:null,diveDiscoveries:new Set(),token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0,clockWarned:false};
+const S={exploreReturn:"intro",archiveReturn:"intro",archiveCursor:null,archiveBounds:null,journalReturn:"intro",historyReturn:"intro",historyCursor:null,diveDiscoveries:new Set(),token:storage.get("drifted-guest")||storage.get("niche-guest"),daily:null,card:null,clock:null,busy:false,mode:"daily",screen:"intro",report:null,retry:null,expiry:false,practice:null,dayClock:null,lastReceiptKey:null,lastPromptKey:null,trackKey:null,pending:null,visibleDepth:0,clockWarned:false};
 function paintDepth(text,zone,depth){
   S.visibleDepth=depth;
   $("depth").textContent=text+" m";$("zone").textContent=zone;
@@ -32,7 +32,7 @@ let practiceWorld=0;
 const diveNumber=date=>Math.round((Date.parse(date+"T00:00:00Z")-Date.UTC(2026,11,1))/864e5)+1;
 function updateDepth(card,{deferScore=false,kind=null}={}){
   const v=summary(card);
-  $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="archive"?"Archive score":S.mode==="practice"?"Practice score":"Score";
+  $("depth-label").textContent="Depth";$("score-label").textContent=S.mode==="archive"?"Archive score":S.mode==="practice"?(S.practice?.theme?"Explore score":"Practice score"):"Score";
   if(!deferScore)$("score").textContent=String(v.points??0);
   ocean.setDepth(v.depth,kind);
 }
@@ -46,7 +46,8 @@ async function api(path,{method="GET",body,auth=true}={}){
   return data;
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
-function show(screen){if(screen!=="reveal"){$("stage").setAttribute("data-pressure","none");$("stage").setAttribute("data-trench-gather","none")}if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history","archive"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history","archive"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
+function closeMenu(focus=false){$("menu-panel").hidden=true;$("menu-toggle").setAttribute("aria-expanded","false");$("menu-toggle").setAttribute("aria-label","Open navigation");if(focus)$("menu-toggle").focus()}
+function show(screen){closeMenu();$("surface-menu").hidden=!["intro","end"].includes(screen);if(screen!=="reveal"){$("stage").setAttribute("data-pressure","none");$("stage").setAttribute("data-trench-gather","none")}if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history","archive","explore"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history","archive","explore"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){
   $("hint").textContent=text;$("hint").classList.toggle("err",err);
@@ -66,6 +67,9 @@ function controls(){
   for(const id of ["journal-open","journal-from-end","journal-back","history-open","history-from-end","history-back","history-more","archive-open","archive-from-end","archive-back","archive-more","archive-date","archive-play-date"])$(id).disabled=S.busy;
   for(const button of $("archive-list").children)button.disabled=S.busy;
   $("archive-play-date").disabled=S.busy||!S.archiveBounds?.latest_date;
+  for(const id of ["menu-toggle","explore-open","explore-back","explore-random"])$(id).disabled=S.busy;
+  $("menu-today").disabled=S.busy||!S.daily;
+  for(const button of $("theme-list").children)button.disabled=S.busy||!button.available;
 }
 async function run(task,retry=null){
   if(S.busy)return;
@@ -75,7 +79,7 @@ async function run(task,retry=null){
     if(err.status===401){storeToken(null);S.card=null;S.practice=null;S.mode="daily";renderIntro();notice("Guest session expired. Cast off again.")}
     else if(err.code?.startsWith("archive_"))notice(err.message,retry);
     else if(err.status===409&&S.mode==="daily"){notice(err.message+" Refresh to continue.",()=>refresh())}
-    else if(err.code==="practice_unavailable"){S.practice=null;renderIntro();notice(err.message,()=>startPractice())}
+    else if(err.code==="practice_unavailable"){const theme=S.practice?.theme??null;S.practice=null;renderIntro();notice(err.message,()=>startPractice(theme))}
     else notice(err.message||"Connection lost. Try again.",retry||(()=>refresh()));
   }finally{S.busy=false;controls();if(S.screen==="play"&&remaining()!==0&&!$("ans").disabled)$("ans").focus({preventScroll:true})}
 }
@@ -191,7 +195,7 @@ async function nextPrompt(){
 }
 function question(q,n,ranked,receipt){
   S.pending=null;show("play");$("stage").setAttribute("data-celebration","none");$("stage").setAttribute("data-descent","settled");$("pcount").textContent="Prompt "+q.position+" of "+n;
-  $("pprac").hidden=S.mode==="daily";$("pprac").textContent=S.mode==="archive"?"Archive · "+historyDate(S.practice.date)+(S.practice.source==="reconstructed"?" · Reconstructed":""):"Practice";
+  $("pprac").hidden=S.mode==="daily";$("pprac").textContent=S.mode==="archive"?"Archive · "+historyDate(S.practice.date)+(S.practice.source==="reconstructed"?" · Reconstructed":""):S.practice?.theme?"Explore · "+S.practice.theme.name:"Practice";
   const qel=$("q"),key=[S.mode,S.mode==="archive"?S.practice?.challenge_id:S.card?.challenge_id,q.position,q.question_id].join(":");
   qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";$("scope-details").hidden=!q.accepted_scope;$("scope-details").open=false;
   if(key!==S.lastPromptKey){S.clockWarned=false;S.lastPromptKey=key;qel.classList.toggle("fresh",false);void qel.offsetWidth;qel.classList.toggle("fresh",true)}
@@ -321,13 +325,41 @@ function updateClock(){
     if(ms!==null){const sec=Math.ceil(ms/1000),h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;$("nextt").textContent="Next dive opens in "+[h,m,s].map(v=>String(v).padStart(2,"0")).join(":")+" (midnight IST)"}
   }
 }
-async function startPractice(){
+async function openExplore(){
+  if(S.busy||!["intro","end"].includes(S.screen))return;
+  S.exploreReturn=S.screen;show("explore");$("explore-title").focus();
+  $("explore-back").textContent=S.exploreReturn==="end"?"← Back to dive results":"← Back to surface";
+  return loadThemes();
+}
+async function loadThemes(){
+  $("theme-list").replaceChildren();$("explore-status").textContent="Loading themes…";
+  await run(async()=>{
+    await guest();const data=await api("/practice/themes");
+    for(const theme of data.themes){
+      const button=node("button","theme-card");button.type="button";
+      button.setAttribute("data-theme",theme.id);button.available=theme.question_count>0;button.setAttribute("data-available",String(theme.question_count));
+      button.append(node("strong","theme-name",theme.name),
+        node("span","theme-detail",theme.question_count?theme.question_count+" available · "+theme.dive_length+" per dive":"No spare prompts today"),
+        node("span","theme-arrow",theme.question_count?"Dive →":"Unavailable"));
+      button.disabled=!theme.question_count;
+      button.addEventListener("click",()=>startPractice(theme));
+      $("theme-list").append(button);
+    }
+    $("explore-status").textContent="";
+  },()=>loadThemes());
+  if($("explore-status").textContent==="Loading themes…")$("explore-status").textContent="Could not load themes.";
+}
+function closeExplore(){
+  if(S.busy||S.screen!=="explore")return;
+  show(S.exploreReturn==="end"?"end":"intro");controls();$("menu-toggle").focus();
+}
+async function startPractice(theme=null){
   void sound.prepare();void sound.play("launch");
   await run(async()=>{
-    await guest();const data=await api("/practice/prompts");
+    await guest();const data=await api("/practice/prompts"+(theme?"?theme="+encodeURIComponent(theme.id):""));
     if(!data.questions.length){notice("No spare practice prompts are available today.");return}
-    S.diveDiscoveries.clear();S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.setSeed("practice:"+Date.now()+":"+(++practiceWorld));ocean.reset();practiceQuestion();
-  },()=>startPractice());
+    S.diveDiscoveries.clear();S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null,theme};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.setSeed("practice:"+Date.now()+":"+(++practiceWorld));ocean.reset();practiceQuestion();
+  },()=>startPractice(theme));
 }
 function practiceQuestion(){
   const p=S.practice,q=p.questions[p.results.length];clearAnswer();
@@ -338,7 +370,7 @@ function practiceQuestion(){
 }
 function practiceCard(){
   const p=S.practice,ranked=p.results.filter(r=>r.rarity?.points!=null);
-  return {date:p.date??S.daily?.date,...(S.mode==="archive"?{archive_source:p.source,challenge_id:p.challenge_id}:{}),question_count:p.questions.length,ranked_questions:ranked.length,
+  return {date:p.date??S.daily?.date,...(p.theme?{theme:p.theme.name}:{}),...(S.mode==="archive"?{archive_source:p.source,challenge_id:p.challenge_id}:{}),question_count:p.questions.length,ranked_questions:ranked.length,
     total_points:ranked.length?ranked.reduce((n,r)=>n+r.rarity.points,0):null,
     game_score:p.results.reduce((n,r)=>n+r.game_points,0),starter_answers:p.results.filter(r=>r.points_basis==="starter").length,estimated_answers:p.results.filter(r=>r.points_basis==="estimate").length,blended_answers:p.results.filter(r=>r.points_basis==="blended").length,
     accepted:p.results.filter(r=>r.outcome==="accepted").length,results:p.results,status:p.results.length===p.questions.length?"completed":"in_progress"};
@@ -416,7 +448,7 @@ function closeJournal(){
   if(S.busy||S.screen!=="journal")return;
   const back=S.journalReturn==="end"?"end":"intro";
   show(back);updateJournalCount();controls();
-  $(back==="end"?"journal-from-end":"journal-open").focus({preventScroll:true});
+  $(back==="end"?"journal-from-end":"menu-toggle").focus({preventScroll:true});
 }
 const historyNumber=(value)=>value===null?"—":fmt(value);
 const historyDate=(day)=>new Intl.DateTimeFormat("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(day+"T00:00:00Z"));
@@ -460,7 +492,7 @@ function openArchive(){
 function closeArchive(){
   if(S.busy||S.screen!=="archive")return;
   show(S.archiveReturn==="end"?"end":"intro");controls();
-  $(S.archiveReturn==="end"?"archive-from-end":"archive-open").focus({preventScroll:true});
+  $(S.archiveReturn==="end"?"archive-from-end":"menu-toggle").focus({preventScroll:true});
 }
 async function startArchive(date){
   if(S.busy||!/^\d{4}-\d{2}-\d{2}$/.test(date??""))return;
@@ -582,7 +614,7 @@ function openHistory(){
 function closeHistory(){
   if(S.busy||S.screen!=="history")return;
   const back=S.historyReturn==="end"?"end":"intro";
-  show(back);controls();$(back==="end"?"history-from-end":"history-open").focus({preventScroll:true});
+  show(back);controls();$(back==="end"?"history-from-end":"menu-toggle").focus({preventScroll:true});
 }
 function renderDiveDiscoveries(card,practice){
   logDiscoveries(card,practice);
@@ -598,7 +630,7 @@ function renderEnd(card,{practice=false}={}){
   const s=summary(card),archived=Boolean(card.archive_source);S.pending=null;show("end");updateDepth(card);
   const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
   renderTrack($("result-track"),s.count,card.results);renderDiveDiscoveries(card,practice);
-  $("e-kick").textContent=archived?"Archive · "+historyDate(card.date)+" · "+(card.archive_source==="published"?"Original daily":"Reconstructed"):practice?"Practice dive · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
+  $("e-kick").textContent=archived?"Archive · "+historyDate(card.date)+" · "+(card.archive_source==="published"?"Original daily":"Reconstructed"):practice?(card.theme?card.theme+" · Explore dive":"Practice dive")+" · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
   $("e-head").textContent=s.unranked?"Descent logged":fmt(s.depth)+" m";
   $("e-zone").textContent=s.unranked?"Historical unranked round":zoneOf(s.depth).name+" zone";
   $("e-score").textContent=s.unranked?"—":s.points+" / "+s.maximum;
@@ -622,7 +654,7 @@ function renderEnd(card,{practice=false}={}){
     chip.style.color=v.color;details.append(node("small","",r.prompt||"Prompt "+r.position),node("span","",r.outcome==="accepted"?v.answer:"No answer logged"));
     if(v.frequency)details.append(node("small","",v.frequency));row.append(node("span","n",String(r.position).padStart(2,"0")),details,chip,node("span","p","+"+v.points));rows.append(row);
   }
-  $("sharetxt").textContent=shareText(card,{practice});$("again").textContent=archived?"Replay this date":"Practice dive";$("copymsg").textContent="";$("nextt").hidden=practice;
+  $("sharetxt").textContent=shareText(card,{practice});$("again").textContent=archived?"Replay this date":card.theme?"Dive again":"Practice dive";$("copymsg").textContent="";$("nextt").hidden=practice;
   $("result-fine").textContent=archived?"Archive replay does not affect daily scores, votes or streaks. "+(card.archive_source==="reconstructed"?"This date is a reconstructed dive. New replays may use corrected answer banks. ":"")+"Estimated and calibrating tiers are provisional.":practice?"Practice does not affect daily scores, counts or streaks. Estimated and calibrating tiers are provisional.":"Measured tiers use player responses; estimated and calibrating tiers are provisional.";
   $("e-head").focus({preventScroll:true});controls();
 }
@@ -641,7 +673,18 @@ soundLabel();
 for(const id of ["sound-intro","sound-top"])$(id).addEventListener("click",soundToggle);
 document.addEventListener("pointerdown",()=>{void sound.prepare()},{passive:true});
 document.addEventListener("keydown",()=>{void sound.prepare()});
-$("go").addEventListener("click",startDaily);$("practice").addEventListener("click",startPractice);$("again").addEventListener("click",()=>S.mode==="archive"?startArchive(S.practice?.date):startPractice());
+$("go").addEventListener("click",startDaily); $("practice").addEventListener("click",()=>startPractice());$("again").addEventListener("click",()=>S.mode==="archive"?startArchive(S.practice?.date):startPractice(S.practice?.theme??null));
+$("menu-toggle").addEventListener("click",()=>{
+  if(S.busy)return;
+  if(!$("menu-panel").hidden){closeMenu(true);return}
+  $("menu-panel").hidden=false;$("menu-toggle").setAttribute("aria-expanded","true");$("menu-toggle").setAttribute("aria-label","Close navigation");
+  $("menu-today").focus();
+});
+$("menu-today").addEventListener("click",()=>{closeMenu();void startDaily()});
+$("explore-open").addEventListener("click",openExplore);$("explore-back").addEventListener("click",closeExplore);
+$("explore-random").addEventListener("click",()=>startPractice());
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("menu-panel").hidden)closeMenu(true)});
+document.addEventListener("pointerdown",e=>{if(!$("menu-panel").hidden&&!$("surface-menu").contains(e.target))closeMenu()});
 $("journal-open").addEventListener("click",openJournal);$("journal-from-end").addEventListener("click",openJournal);$("journal-back").addEventListener("click",closeJournal);
 $("archive-open").addEventListener("click",openArchive);$("archive-from-end").addEventListener("click",openArchive);$("archive-back").addEventListener("click",closeArchive);
 $("archive-more").addEventListener("click",()=>S.archiveCursor&&loadArchive(S.archiveCursor));

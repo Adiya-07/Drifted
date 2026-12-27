@@ -433,3 +433,33 @@ Preserve established IDs when names or spellings change. When a released challen
 The audit and unit tests check five district counts, twelve cinema counts, each canonical name and alias, question scope, film credits, duplicate rows, missing references, unknown answers, year disambiguation, Unicode, and the candidate review pipeline. The live-query parser and HTTP transport are tested offline with synthetic result rows. Correction tests cover persistence, concurrent duplicate submissions, scope checks, approval, rejection, evidence validation, stale versions, staged aliases and new answers, privacy and the CLI. Rarity tests check the Wilson calculation, multilingual labels, cold-start behavior, vote deduplication, concurrency, exact question isolation and frozen scoring receipts. Daily round tests cover IST date boundaries, scheduling, immutability, retries, transaction rollback, concurrency, scorecards, streaks, expired rounds, frozen correction reports and Unicode CLI output. Timed-round coverage includes legacy compatibility, per-player deadlines, resume, microsecond deadline boundaries, timeout completion, midnight cutoff, and streak accounting. HTTP integration tests cover guest isolation, persistence, token revocation, request validation and rate limits, no operator endpoints, CORS, timer enforcement and private error responses. GitHub Actions runs on Ubuntu and Windows with Python 3.12, plus Windows with Python 3.13. The CLI regression suite explicitly checks native script output with UTF-8 mode disabled and a legacy Windows cp1252 output encoding.
 
 The current catalog is an initial playtest bank with twelve filmographies. More actors, directors, composers and other categories will require source-backed additions and player feedback. Filmography reference lists can be incomplete or incorrect, and the year windows are intentional. Native-language aliases still require native-speaker review. No player frequency or popularity scores are invented. Calibration recruitment, authenticated online moderation, database hosting and the game interface are future milestones.
+
+### Explore and local Dataset Lab
+
+The surface hamburger menu opens **Explore**, the free Archive, journal, dive log and sound control. Explore
+uses the existing practice engine: choose one of nine themes and play up to seven distinct questions, excluding
+today's planned or published daily prompts. A smaller theme gives a shorter dive; an empty theme is disabled.
+The mixed Practice dive remains available. Explore results, including their shared cards, are unranked
+and never change daily results, streaks or rarity vote counts. The menu is available at the surface and results,
+not while a timed prompt is active.
+
+To investigate missing answers, enable the optional local-only Dataset Lab in PowerShell:
+
+```powershell
+$env:DRIFTED_DATASET_LAB_TOKEN = python -c "import secrets; print(secrets.token_urlsafe(24))"
+$env:DRIFTED_DATASET_LAB_TOKEN
+python -m uvicorn engine.api:create_app --factory --host 127.0.0.1 --port 8000 --no-proxy-headers
+```
+
+Open http://127.0.0.1:8000/lab and paste the token printed in your terminal. The Lab defaults to disabled,
+requires a local socket peer and loopback Host, and requires the token on every API request. Never enable
+it on a public deployment or share the operator token. To disable it, stop the server with Ctrl+C, run
+`Remove-Item Env:DRIFTED_DATASET_LAB_TOKEN`, then start the normal server.
+
+Choose a theme or search for one prompt, test unlimited answers without a game timer, inspect
+accepted/correction/ambiguous/not-found outcomes, and optionally queue a suspected gap with evidence.
+Lab checks do not create rounds, votes or scores. Tests are held only in the current tab; explicit reports
+enter the same private moderation queue as gameplay reports. Counts distinguish pending reports for the
+current catalog snapshot from pending reports for older snapshots. Neither report counts nor answer-bank sizes
+measure real coverage: use independently verified positive and negative test cases. No Lab report automatically
+adds an answer. The game menu and Explore work without enabling the Lab.

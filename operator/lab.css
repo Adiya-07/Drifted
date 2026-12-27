@@ -1,0 +1,23 @@
+.lab-body{background:radial-gradient(ellipse at 25% 0,#123948 0,transparent 44%),#081723;min-height:100vh}
+.lab{max-width:1200px;margin:auto;padding:24px clamp(16px,4vw,48px) 48px}
+.lab-header{display:flex;justify-content:space-between;gap:12px;color:#b0c4cf;font-size:13px}.lab-header a{color:var(--foam)}
+.lab h1{font:700 clamp(46px,7vw,76px)/1 var(--display);margin:30px 0 8px}.lab h1 span{color:var(--foam)}
+.lab>p{max-width:80ch;color:#c6d5df;font-size:15px}
+.lab h2{font-size:20px;line-height:1.25;margin:0 0 8px}.lab h3{font-size:15px;margin:24px 0 8px}
+.lab label{display:block;font-size:12px;font-weight:700;color:#c4dbe5;margin-bottom:5px}
+.lab input,.lab select{width:100%;min-width:0;min-height:44px;padding:8px 10px;border-radius:7px;background:#0e2636;color:#ebf6f7;border:1px solid #527a8e;font:inherit}
+.lab-panel{border:1px solid #6890a35c;border-radius:12px;background:#0a1e2fea;padding:18px;min-width:0}
+#lab-login{max-width:540px}.lab-form-row{display:flex;align-items:center;gap:8px}.lab-form-row input{flex:1}
+.lab-status{min-height:1.4em;color:var(--foam)!important}.lab-toolbar{display:grid;grid-template-columns:1fr 2fr 1fr auto;gap:10px;align-items:end}
+.lab-totals{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0;color:var(--foam);font-size:13px}
+.lab-columns{display:grid;grid-template-columns:1fr 1.25fr;gap:16px;align-items:start}
+.lab-questions{display:grid;gap:6px;max-height:65vh;overflow:auto;padding:3px}
+.lab-question{min-height:54px;border:1px solid #6489a049;background:#102b3b;border-radius:7px;text-align:left;padding:10px;display:grid;gap:5px}
+.lab-question small{color:#bed1dc;font-size:11px}.lab-question[aria-pressed="true"]{border-color:var(--foam);background:#154054}
+#lab-scope{font-size:13px;color:#bfd1dc;overflow-wrap:anywhere}
+#lab-result{margin:14px 0;font-size:15px;overflow-wrap:anywhere}
+#lab-result[data-status="accepted"]{color:#75f6b0}#lab-result[data-status="not_found"]{color:#ffb39f}#lab-result[data-status="confirm"],#lab-result[data-status="ambiguous"]{color:#ffd47b}
+#lab-report{display:grid;gap:8px}
+.lab-attempts{display:grid;gap:6px;max-height:30vh;overflow:auto}
+.lab-attempt{padding:8px;border-bottom:1px solid #56788551;font-size:13px;overflow-wrap:anywhere}
+@media(max-width:760px){.lab-toolbar{grid-template-columns:1fr 1fr}.lab-columns{grid-template-columns:1fr}.lab-questions{max-height:27vh}.lab-panel{padding:14px}}

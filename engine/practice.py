@@ -3,10 +3,38 @@
 Practice never creates a rarity snapshot, daily round, streak, or observation.
 Its game points are local to practice, and never count toward daily results.
 """
+from collections import Counter
 from random import SystemRandom
 
 from . import daily, rarity, estimates
 from .match import AnswerMatcher
+
+# Every catalog question belongs to exactly one theme, including specialist prompts.
+THEMES = (
+    ("food", "Food & drink", ("food",)),
+    ("cinema", "Cinema & TV", ("cinema",)),
+    ("music", "Music", ("music",)),
+    ("geography", "Geography", ("geography",)),
+    ("nature", "Animals & nature", ("nature",)),
+    ("sports", "Sports", ("sports",)),
+    ("science", "Science", ("science",)),
+    ("lifestyle", "Everyday life", ("lifestyle",)),
+    ("culture", "Indian culture", ("culture", "religion")),
+)
+THEME_CATEGORIES = {key: categories for key, _, categories in THEMES}
+
+def theme_for(question):
+    category = daily.question_category(question)
+    return next((key for key, _, categories in THEMES if category in categories), None)
+
+def themes(db, catalog, *, now=None):
+    available = _available(db, catalog, now)
+    counts = Counter(theme_for(q) for q in available)
+    return [{"id": key, "name": name,
+             "question_count": counts[key],
+             "dive_length": min(7, counts[key])}
+            for key, name, _ in THEMES]
+
 
 
 def _available(db, catalog, now):
@@ -18,20 +46,26 @@ def _available(db, catalog, now):
     return [q for q in catalog["questions"] if q["id"] not in excluded]
 
 
-def prompts(db, catalog, *, now=None):
+def prompts(db, catalog, *, now=None, theme=None):
     available = _available(db, catalog, now)
     by_id = {q["id"]: q for q in available}
-    ids = daily.balanced_questions(available, SystemRandom().randrange(1 << 30))
+    if theme is None:
+        ids = daily.balanced_questions(available, SystemRandom().randrange(1 << 30))
+    else:
+        if theme not in THEME_CATEGORIES:
+            raise ValueError("Unknown practice theme")
+        pool = [q["id"] for q in available if theme_for(q) == theme]
+        ids = SystemRandom().sample(pool, min(7, len(pool)))
     return [{"question_id":q["id"], "prompt":q["prompt"], "category":daily.question_category(q),
              "accepted_scope":q.get("accepted_scope",""), "ranked":False}
             for q in (by_id[qid] for qid in ids)]
 
 
 def check(db, catalog, question_id, answer, *, now=None):
-    questions = _available(db, catalog, now)
-    if question_id not in {q["id"] for q in questions}:
+    question = next((q for q in _available(db, catalog, now) if q["id"] == question_id), None)
+    if question is None:
         raise ValueError("Practice prompt is unavailable")
-    return AnswerMatcher({"questions":questions}).validate(question_id,answer)
+    return AnswerMatcher({"questions":[question]}).validate(question_id,answer)
 
 
 def check_scored(db, catalog, question_id, answer, *, now=None):

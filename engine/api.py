@@ -3,6 +3,7 @@
 Launch with: python -m uvicorn engine.api:create_app --factory --host 127.0.0.1 --port 8000 --no-proxy-headers
 The engine and SQLite stores remain the sole scoring authority.
 """
+import hmac
 import logging
 import mimetypes
 import os
@@ -20,7 +21,7 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from . import archive, daily, explore, history, practice, rarity
+from . import archive, daily, explore, history, practice, rarity, dataset_lab
 from .catalog import build_catalog
 from .sessions import GuestStore, RateLimitExceeded
 
@@ -150,13 +151,16 @@ def _setting(value,env,default):
 
 
 def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
-               allowed_origins=None,clock=None,limits=None):
+               allowed_origins=None,clock=None,limits=None,lab_token=None):
     """Configure private stores on the server, never through request fields."""
     data=_setting(data_dir,"TEAKADAI_DATA",Path(__file__).resolve().parent.parent/"data")
     game_db=_setting(rarity_db,"TEAKADAI_RARITY_DB","build/rarity.sqlite3")
     review_db=_setting(reviews_db,"TEAKADAI_REVIEWS_DB","build/reviews.sqlite3")
     session_path=_setting(sessions_db,"TEAKADAI_SESSIONS_DB","build/sessions.sqlite3")
     catalog=build_catalog(data)
+    lab_secret = lab_token if lab_token is not None else os.environ.get("DRIFTED_DATASET_LAB_TOKEN", "")
+    if lab_secret and (not isinstance(lab_secret, str) or len(lab_secret) < 24 or not lab_secret.isascii()):
+        raise ValueError("Dataset Lab token must contain at least 24 ASCII characters")
     store=GuestStore(session_path,limits)
     app=FastAPI(title="Drifted API",version="1.0.0",docs_url="/docs",redoc_url=None)
     app.add_middleware(RequestGuard)
@@ -216,6 +220,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
             "Question position is outside this challenge":("invalid_position",400,"Question position is outside this challenge."),
             "Reports must target the unresolved current question":("invalid_report",409,"Report the unresolved current question."),
             "Only unresolved, valid answers can be reported":("invalid_report",400,"Only unresolved, valid answers can be reported."),
+            "Unknown practice theme":("unknown_theme",400,"Unknown practice theme."),
             "Practice prompt is unavailable":("practice_unavailable",409,"This practice prompt is unavailable. Start a new practice dive."),
             "Answer exploration opens after the daily closes":("exploration_locked",409,"Answer exploration opens after the daily closes."),
             "Completed dive not found":("dive_not_found",404,"Completed dive not found."),
@@ -225,6 +230,8 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
             "Future scorecards are unavailable":("future_scorecard",400,"Future scorecards are unavailable."),
             "Use a date in YYYY-MM-DD format":("invalid_date",400,"Use a date in YYYY-MM-DD format."),
         }
+        if str(exc) == "Unknown lab question":
+            return error_response(404,"not_found","Question not found.")
         if str(exc) in known:
             code,status,message=known[str(exc)]
             return error_response(status,code,message)
@@ -323,10 +330,15 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         participant,instant,_=player
         return decorate(daily.scorecard(game_db,participant,date,locale=locale,now=instant),instant)
 
-    @app.get(PREFIX+"/practice/prompts")
-    def practice_prompts(player:Player):
+    @app.get(PREFIX+"/practice/themes")
+    def practice_themes(player:Player):
         _,instant,_=player
-        return decorate({"questions":practice.prompts(game_db,catalog,now=instant)},instant)
+        return decorate({"themes":practice.themes(game_db,catalog,now=instant)},instant)
+
+    @app.get(PREFIX+"/practice/prompts")
+    def practice_prompts(player:Player,theme:Annotated[str|None,Query(max_length=32)]=None):
+        _,instant,_=player
+        return decorate({"questions":practice.prompts(game_db,catalog,now=instant,theme=theme)},instant)
 
     @app.post(PREFIX+"/practice/check")
     def practice_check(body:PracticeBody,player:Player):
@@ -386,6 +398,50 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     frontend = Path(__file__).resolve().parent.parent / "frontend"
     app.mount("/static", StaticFiles(directory=frontend), name="static")
     app.mount("/frontend", StaticFiles(directory=frontend), name="frontend")
+
+    # Operator-only surface. The public guest token cannot authorize it.
+    # Require an explicit secret, actual loopback peer and local Host header.
+    # Never enable on a public deployment or run behind a proxy.
+    if lab_secret:
+        lab = dataset_lab.Lab(catalog, review_db)
+        operator_dir = frontend.parent / "operator"
+
+        def local_request(request: Request):
+            if (not request.client or request.client.host not in {"127.0.0.1", "::1"}
+                    or request.url.hostname not in {"localhost", "127.0.0.1", "::1"}):
+                raise HTTPException(404)
+
+        def operator(request: Request, credentials: Annotated[HTTPAuthorizationCredentials|None, Security(bearer)]):
+            local_request(request)
+            token = credentials.credentials if credentials else ""
+            if not hmac.compare_digest(token.encode("utf-8"), lab_secret.encode("ascii")):
+                raise HTTPException(401)
+
+        Operator = Annotated[None, Depends(operator)]
+
+        @app.get("/lab", include_in_schema=False)
+        def lab_page(request: Request):
+            local_request(request)
+            return FileResponse(operator_dir / "lab.html")
+
+        @app.get("/lab-assets/{asset}", include_in_schema=False)
+        def lab_asset(asset: str, request: Request):
+            local_request(request)
+            if asset not in {"lab.css", "lab.mjs"}:
+                raise HTTPException(404)
+            return FileResponse(operator_dir / asset)
+
+        @app.get(PREFIX+"/lab/questions", include_in_schema=False)
+        def lab_questions(_: Operator):
+            return lab.questions()
+
+        @app.post(PREFIX+"/lab/check", include_in_schema=False)
+        def lab_check(body: PracticeBody, _: Operator):
+            return lab.check(body.question_id, body.answer)
+
+        @app.post(PREFIX+"/lab/report", status_code=201, include_in_schema=False)
+        def lab_report(body: PracticeReportBody, _: Operator):
+            return lab.report(body.question_id, body.answer, source=body.source, note=body.note)
 
     @app.get("/", include_in_schema=False)
     def game_page():
