@@ -4944,3 +4944,204 @@ p42-south-payasam-appe-payasa,Appe,reviewed
 p42-south-payasam-avarekalu-payasa,Avarekalu,reviewed
 p42-south-payasam-kavuni-arisi-payasam,Kavuni arisi,reviewed
 p42-south-payasam-nungu-payasam,Nungu,reviewed
+p7-fabrics-jute,Jute fabric,reviewed
+p7-fabrics-jute,Jute cloth,reviewed
+p7-fabrics-hessian,Burlap,reviewed
+p7-fabrics-hessian,Hessian cloth,reviewed
+p7-fabrics-hessian,Burlap fabric,reviewed
+p7-fabrics-hessian,Jute hessian,reviewed
+p7-fabrics-sacking-cloth,Sacking fabric,reviewed
+p7-fabrics-sacking-cloth,Jute sacking,reviewed
+p7-fabrics-synthetic-fabric,Synthetic,reviewed
+p7-fabrics-synthetic-fabric,Synthetic cloth,reviewed
+p7-fabrics-synthetic-fabric,Synthetic textile,reviewed
+p7-fabrics-synthetic-fabric,Synthetic fibre,reviewed
+p7-fabrics-synthetic-fabric,Synthetic fiber,reviewed
+p7-fabrics-synthetic-fabric,Synthetic fibres,reviewed
+p7-fabrics-synthetic-fabric,Synthetic fibers,reviewed
+p7-fabrics-mixed-fabric,Mixed,reviewed
+p7-fabrics-mixed-fabric,Mixed cloth,reviewed
+p7-fabrics-mixed-fabric,Mixed fibre,reviewed
+p7-fabrics-mixed-fabric,Mixed fiber,reviewed
+p7-fabrics-mixed-fabric,Blended fabric,reviewed
+p7-fabrics-mixed-fabric,Blended cloth,reviewed
+p7-fabrics-mixed-fabric,Blend,reviewed
+p7-fabrics-mixed-fabric,Blended,reviewed
+p7-fabrics-mixed-fabric,Fabric blend,reviewed
+p7-fabrics-mixed-fabric,Fibre blend,reviewed
+p7-fabrics-mixed-fabric,Fiber blend,reviewed
+p7-fabrics-mixed-fabric,Mixed textile,reviewed
+p7-fabrics-natural-fabric,Natural fibre,reviewed
+p7-fabrics-natural-fabric,Natural fiber,reviewed
+p7-fabrics-natural-fabric,Natural cloth,reviewed
+p7-fabrics-natural-fabric,Natural textile,reviewed
+p7-fabrics-natural-fabric,Natural fibres,reviewed
+p7-fabrics-natural-fabric,Natural fibers,reviewed
+p7-fabrics-acrylic,Acrylic fabric,reviewed
+p7-fabrics-acrylic,Acrylic cloth,reviewed
+p7-fabrics-acrylic,Acrylic fibre,reviewed
+p7-fabrics-acrylic,Acrylic fiber,reviewed
+p7-fabrics-polypropylene,Polypropylene fabric,reviewed
+p7-fabrics-polypropylene,Polypropylene fibre,reviewed
+p7-fabrics-polypropylene,Polypropylene fiber,reviewed
+p7-fabrics-polycotton,Polyester cotton,reviewed
+p7-fabrics-polycotton,Cotton polyester,reviewed
+p7-fabrics-polycotton,Polyester cotton blend,reviewed
+p7-fabrics-polycotton,Cotton polyester blend,reviewed
+p7-fabrics-polycotton,Terry cotton,reviewed
+p7-fabrics-polycotton,Terycot,reviewed
+p7-fabrics-polycotton,Terrycot,reviewed
+p7-fabrics-polycotton,Terycotton,reviewed
+p7-fabrics-polyviscose,Polyester viscose,reviewed
+p7-fabrics-polyviscose,Polyester viscose blend,reviewed
+p7-fabrics-polyviscose,Viscose polyester blend,reviewed
+p7-fabrics-hemp,Hemp cloth,reviewed
+p7-fabrics-hemp,Hemp fabric,reviewed
+p7-fabrics-hemp,Hemp fibre,reviewed
+p7-fabrics-hemp,Hemp fiber,reviewed
+p7-fabrics-modal,Modal fabric,reviewed
+p7-fabrics-modal,Modal cloth,reviewed
+p7-fabrics-lyocell,Lyocell fabric,reviewed
+p7-fabrics-lyocell,Lyocell cloth,reviewed
+p7-fabrics-acetate,Acetate fabric,reviewed
+p7-fabrics-acetate,Cellulose acetate fabric,reviewed
+p7-fabrics-acetate,Cellulose acetate,reviewed
+p7-fabrics-cupro,Cupro fabric,reviewed
+p7-fabrics-cupro,Cupro cloth,reviewed
+p7-fabrics-pique,Piqué,reviewed
+p7-fabrics-pique,Pique fabric,reviewed
+p7-fabrics-quilted-fabric,Quilted cloth,reviewed
+p7-fabrics-quilted-fabric,Quilted textile,reviewed
+p7-fabrics-tapestry-fabric,Tapestry cloth,reviewed
+p7-fabrics-tapestry-fabric,Tapestry,reviewed
+p7-fabrics-tissue-fabric,Tissue cloth,reviewed
+p7-fabrics-tissue-fabric,Tissue silk,reviewed
+p7-fabrics-velveteen,Velveteen cloth,reviewed
+p7-fabrics-velveteen,Velveteen fabric,reviewed
+p7-fabrics-voile,Voile cloth,reviewed
+p7-fabrics-voile,Voile fabric,reviewed
+p7-fabrics-herringbone,Herringbone fabric,reviewed
+p7-fabrics-herringbone,Herringbone cloth,reviewed
+p7-fabrics-ikat,Ikat fabric,reviewed
+p7-fabrics-ikat,Ikkat,reviewed
+p7-fabrics-ikat,Ikkat fabric,reviewed
+p7-fabrics-gauze,Gauze cloth,reviewed
+p7-fabrics-gauze,Gauze fabric,reviewed
+p7-fabrics-net-fabric,Net cloth,reviewed
+p7-fabrics-net-fabric,Mesh fabric,reviewed
+p7-fabrics-net-fabric,Mesh cloth,reviewed
+p7-fabrics-nainsook,Nainsook fabric,reviewed
+p7-fabrics-nainsook,Nainsook cloth,reviewed
+p7-fabrics-serge,Serge cloth,reviewed
+p7-fabrics-serge,Serge fabric,reviewed
+p7-fabrics-shantung,Shantung silk,reviewed
+p7-fabrics-shantung,Shantung fabric,reviewed
+p7-fabrics-silesia,Silesia cloth,reviewed
+p7-fabrics-silesia,Silesia fabric,reviewed
+p7-fabrics-broadcloth,Broadcloth fabric,reviewed
+p7-fabrics-knitted-fabric,Knit fabric,reviewed
+p7-fabrics-knitted-fabric,Knit cloth,reviewed
+p7-fabrics-knitted-fabric,Knitted cloth,reviewed
+p7-fabrics-rayon,Viscose,reviewed
+p7-fabrics-rayon,Viscose rayon,reviewed
+p7-fabrics-rayon,Rayon fabric,reviewed
+p7-fabrics-rayon,Viscose fabric,reviewed
+p7-fabrics-spandex,Elastane,reviewed
+p7-fabrics-spandex,Lycra,reviewed
+p7-fabrics-spandex,Spandex fabric,reviewed
+p7-fabrics-spandex,Elastane fabric,reviewed
+p7-fabrics-jersey,Jersey knit,reviewed
+p7-fabrics-jersey,Jersey fabric,reviewed
+p7-fabrics-linen,Flax fabric,reviewed
+p7-fabrics-linen,Linen fabric,reviewed
+p7-fabrics-terry-cloth,Terry fabric,reviewed
+p7-fabrics-terry-cloth,Towelling fabric,reviewed
+p7-fabrics-terry-cloth,Toweling fabric,reviewed
+p7-fabrics-cotton,Cotton fabric,reviewed
+p7-fabrics-cotton,Cotton cloth,reviewed
+p7-fabrics-silk,Silk fabric,reviewed
+p7-fabrics-silk,Silk cloth,reviewed
+p7-fabrics-denim,Denim fabric,reviewed
+p7-fabrics-denim,Denim cloth,reviewed
+p7-fabrics-polyester,Polyester fabric,reviewed
+p7-fabrics-polyester,Polyester cloth,reviewed
+p7-fabrics-nylon,Nylon fabric,reviewed
+p7-fabrics-nylon,Nylon cloth,reviewed
+p7-fabrics-linen,Linen cloth,reviewed
+p7-fabrics-satin,Satin fabric,reviewed
+p7-fabrics-satin,Satin cloth,reviewed
+p7-fabrics-velvet,Velvet fabric,reviewed
+p7-fabrics-velvet,Velvet cloth,reviewed
+p7-fabrics-rayon,Rayon cloth,reviewed
+p7-fabrics-chiffon,Chiffon fabric,reviewed
+p7-fabrics-chiffon,Chiffon cloth,reviewed
+p7-fabrics-khadi,Khadi fabric,reviewed
+p7-fabrics-khadi,Khadi cloth,reviewed
+p7-fabrics-lace,Lace fabric,reviewed
+p7-fabrics-lace,Lace cloth,reviewed
+p7-fabrics-flannel,Flannel fabric,reviewed
+p7-fabrics-flannel,Flannel cloth,reviewed
+p7-fabrics-fleece,Fleece fabric,reviewed
+p7-fabrics-fleece,Fleece cloth,reviewed
+p7-fabrics-georgette,Georgette fabric,reviewed
+p7-fabrics-georgette,Georgette cloth,reviewed
+p7-fabrics-corduroy,Corduroy fabric,reviewed
+p7-fabrics-corduroy,Corduroy cloth,reviewed
+p7-fabrics-muslin,Muslin fabric,reviewed
+p7-fabrics-muslin,Muslin cloth,reviewed
+p7-fabrics-organza,Organza fabric,reviewed
+p7-fabrics-organza,Organza cloth,reviewed
+p7-fabrics-brocade,Brocade fabric,reviewed
+p7-fabrics-brocade,Brocade cloth,reviewed
+p7-fabrics-canvas,Canvas fabric,reviewed
+p7-fabrics-canvas,Canvas cloth,reviewed
+p7-fabrics-tweed,Tweed fabric,reviewed
+p7-fabrics-tweed,Tweed cloth,reviewed
+p7-fabrics-crepe,Crepe fabric,reviewed
+p7-fabrics-crepe,Crepe cloth,reviewed
+p7-fabrics-poplin,Poplin fabric,reviewed
+p7-fabrics-poplin,Poplin cloth,reviewed
+p7-fabrics-cashmere,Cashmere fabric,reviewed
+p7-fabrics-cashmere,Cashmere cloth,reviewed
+p7-fabrics-felt,Felt fabric,reviewed
+p7-fabrics-felt,Felt cloth,reviewed
+p7-fabrics-jersey,Jersey cloth,reviewed
+p7-fabrics-chambray,Chambray fabric,reviewed
+p7-fabrics-chambray,Chambray cloth,reviewed
+p7-fabrics-gingham,Gingham fabric,reviewed
+p7-fabrics-gingham,Gingham cloth,reviewed
+p7-fabrics-taffeta,Taffeta fabric,reviewed
+p7-fabrics-taffeta,Taffeta cloth,reviewed
+p7-fabrics-jacquard,Jacquard fabric,reviewed
+p7-fabrics-jacquard,Jacquard cloth,reviewed
+p7-fabrics-twill,Twill fabric,reviewed
+p7-fabrics-twill,Twill cloth,reviewed
+p7-fabrics-chintz,Chintz fabric,reviewed
+p7-fabrics-chintz,Chintz cloth,reviewed
+p7-fabrics-calico,Calico fabric,reviewed
+p7-fabrics-calico,Calico cloth,reviewed
+p7-fabrics-sateen,Sateen fabric,reviewed
+p7-fabrics-sateen,Sateen cloth,reviewed
+p7-fabrics-seersucker,Seersucker fabric,reviewed
+p7-fabrics-seersucker,Seersucker cloth,reviewed
+p7-fabrics-spandex,Spandex cloth,reviewed
+p7-fabrics-chenille,Chenille fabric,reviewed
+p7-fabrics-chenille,Chenille cloth,reviewed
+p7-fabrics-batiste,Batiste fabric,reviewed
+p7-fabrics-batiste,Batiste cloth,reviewed
+p7-fabrics-dimity,Dimity fabric,reviewed
+p7-fabrics-dimity,Dimity cloth,reviewed
+p7-fabrics-faille,Faille fabric,reviewed
+p7-fabrics-faille,Faille cloth,reviewed
+p7-fabrics-foulard,Foulard fabric,reviewed
+p7-fabrics-foulard,Foulard cloth,reviewed
+p7-fabrics-gabardine,Gabardine fabric,reviewed
+p7-fabrics-gabardine,Gabardine cloth,reviewed
+p7-fabrics-pongee,Pongee fabric,reviewed
+p7-fabrics-pongee,Pongee cloth,reviewed
+p7-fabrics-baize,Baize fabric,reviewed
+p7-fabrics-baize,Baize cloth,reviewed
+p7-fabrics-buckram,Buckram fabric,reviewed
+p7-fabrics-buckram,Buckram cloth,reviewed
+p7-fabrics-wool,Wool fabric,reviewed
+p7-fabrics-wool,Wool cloth,reviewed

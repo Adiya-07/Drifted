@@ -10087,3 +10087,34 @@ p7-south-crops-gerbera,p7-south-crops,Gerbera,p7-tnau-horti
 p7-south-crops-gladiolus,p7-south-crops,Gladiolus,p7-tnau-horti
 p7-south-crops-anthurium,p7-south-crops,Anthurium,p7-tnau-horti
 p42-south-payasam-chana-dal-payasam,p42-south-payasam,Chana dal payasam,p71-chana-payasam
+p7-fabrics-jute,p7-fabrics,Jute,p72-jute
+p7-fabrics-hessian,p7-fabrics,Hessian,p72-jute
+p7-fabrics-sacking-cloth,p7-fabrics,Sacking cloth,p72-jute
+p7-fabrics-synthetic-fabric,p7-fabrics,Synthetic fabric,p72-synthetics
+p7-fabrics-mixed-fabric,p7-fabrics,Mixed fabric,p72-blends
+p7-fabrics-natural-fabric,p7-fabrics,Natural fabric,p72-sdsu
+p7-fabrics-acrylic,p7-fabrics,Acrylic,p72-synthetics
+p7-fabrics-polypropylene,p7-fabrics,Polypropylene,p72-synthetics
+p7-fabrics-polycotton,p7-fabrics,Polycotton,p72-blend-types
+p7-fabrics-polyviscose,p7-fabrics,Polyviscose,p72-blend-types
+p7-fabrics-hemp,p7-fabrics,Hemp,p72-sdsu
+p7-fabrics-modal,p7-fabrics,Modal,p72-cellulosics
+p7-fabrics-lyocell,p7-fabrics,Lyocell,p72-cellulosics
+p7-fabrics-acetate,p7-fabrics,Acetate,p72-cellulosics
+p7-fabrics-cupro,p7-fabrics,Cupro,p72-cellulosics
+p7-fabrics-pique,p7-fabrics,Pique,p72-woven
+p7-fabrics-quilted-fabric,p7-fabrics,Quilted fabric,p72-woven
+p7-fabrics-tapestry-fabric,p7-fabrics,Tapestry fabric,p72-woven
+p7-fabrics-tissue-fabric,p7-fabrics,Tissue fabric,p72-woven
+p7-fabrics-velveteen,p7-fabrics,Velveteen,p72-woven
+p7-fabrics-voile,p7-fabrics,Voile,p72-woven
+p7-fabrics-herringbone,p7-fabrics,Herringbone,p72-woven
+p7-fabrics-ikat,p7-fabrics,Ikat,p72-woven
+p7-fabrics-gauze,p7-fabrics,Gauze,p72-woven
+p7-fabrics-net-fabric,p7-fabrics,Net fabric,p72-bis
+p7-fabrics-nainsook,p7-fabrics,Nainsook,p72-bis
+p7-fabrics-serge,p7-fabrics,Serge,p72-bis
+p7-fabrics-shantung,p7-fabrics,Shantung,p72-bis
+p7-fabrics-silesia,p7-fabrics,Silesia,p72-bis
+p7-fabrics-broadcloth,p7-fabrics,Broadcloth,p72-sdsu
+p7-fabrics-knitted-fabric,p7-fabrics,Knitted fabric,p72-sdsu
