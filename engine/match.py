@@ -25,11 +25,37 @@ def one_edit_apart(left: str, right: str) -> bool:
     return left[i:]==right[i+1:]
 
 
+def suffix_forms(key: str, endings: tuple[str, ...]) -> list[str]:
+    """Keep the full key, plus nonempty question-scoped suffix removals."""
+    return list(dict.fromkeys([key] + [
+        key[:-len(ending)] for ending in endings
+        if key.endswith(ending) and len(key) > len(ending)
+    ]))
+
+
+def suggestion_score(query: str, existing: str) -> float | None:
+    """Keep existing typo thresholds; short stems must not match loosely."""
+    if len(query) < 4 or len(existing) < 3 or abs(len(existing)-len(query)) > max(2, len(query)//4):
+        return None
+    if query == existing:
+        return 1.0
+    score = SequenceMatcher(None, query, existing, autojunk=False).ratio()
+    short = min(len(query), len(existing)) < 5
+    qualifies = one_edit_apart(query, existing) if short else (
+        score >= 0.84 or one_edit_apart(query, existing))
+    return score if qualifies else None
+
+
 class AnswerMatcher:
     def __init__(self, catalog: dict, *, allow_unreviewed_aliases: bool = False):
         self.catalog = catalog
         self.questions = {q["id"]: q for q in catalog["questions"]}
         self.index: dict[str, dict] = {}
+        self.suffixes = {
+            qid: tuple(dict.fromkeys(ending for suffix in question.get("suffixes", [])
+                                      if (ending := normalize(suffix))))
+            for qid, question in self.questions.items()
+        }
         for qid, question in self.questions.items():
             index = defaultdict(dict)
             for answer in question["answers"]:
@@ -53,12 +79,9 @@ class AnswerMatcher:
             return {"status":"invalid_input","message":"Enter an answer of 1–120 characters."}
         key = normalize(raw)
         index = self.index[question_id]
-        keys = [key]
-        # Suffix support is specific to question configuration, not global.
-        for suffix in self.questions[question_id].get("suffixes", []):
-            ending = normalize(suffix)
-            if ending and key.endswith(ending) and len(key) > len(ending):
-                keys.append(key[:-len(ending)])
+        # Preserve existing exact and reviewed-alias acceptance behaviour.
+        endings = self.suffixes[question_id]
+        keys = suffix_forms(key, endings)
         for candidate in keys:
             if candidate in index:
                 matches = sorted(index[candidate].values(), key=lambda a: a["id"])
@@ -68,24 +91,32 @@ class AnswerMatcher:
                         "message":"Choose which answer you mean."}
 
         # Suggestions are advisory; only a subsequent explicit exact/alias
-        # submission can accept them. Do not guess very short submissions.
-        query = keys[-1]
-        if len(query) >= 4:
+        # submission can accept them. Compare like with like: the old matcher
+        # stripped an input suffix, but never stripped the stored labels.
+        # With suffixes on both sides, use the meaningful stems, not the
+        # shared generic suffix (e.g. Temple) to inflate the similarity.
+        if key not in endings:
             scores: dict[str, tuple[float,dict]] = {}
-            for existing, entities in index.items():
-                if len(existing) < 3 or abs(len(existing)-len(query)) > max(2, len(query)//4):
-                    continue
-                score = SequenceMatcher(None, query, existing, autojunk=False).ratio()
-                # For short words require a single real typo (hony → honey,
-                # or an adjacent swap), not a loose similarity guess. The
-                # player must still submit the corrected canonical name.
-                short = min(len(query),len(existing)) < 5
-                qualifies = one_edit_apart(query,existing) if short else (
-                    score >= 0.84 or one_edit_apart(query,existing))
-                if qualifies:
+            query_stems = keys[1:] or keys
+            if any(len(stem) >= 4 for stem in query_stems):
+                for existing, entities in index.items():
+                    existing_keys = suffix_forms(existing, endings)
+                    existing_stems = existing_keys[1:] or existing_keys
+                    pairs = [(q, e) for q in query_stems for e in existing_stems]
+                    # If just one side has a recognised suffix, compare the
+                    # original forms too to allow a typo within the suffix.
+                    if (len(keys) > 1) != (len(existing_keys) > 1):
+                        pairs.append((key, existing))
+                    qualified = [
+                        score for q, e in pairs
+                        if (score := suggestion_score(q, e)) is not None
+                    ]
+                    if not qualified:
+                        continue
+                    best = max(qualified)
                     for aid, answer in entities.items():
-                        if aid not in scores or score > scores[aid][0]:
-                            scores[aid] = (score, answer)
+                        if aid not in scores or best > scores[aid][0]:
+                            scores[aid] = (best, answer)
             if scores:
                 ranked = sorted(scores.values(), key=lambda item: (-item[0], item[1]["id"]))
                 return {"status":"confirm", "candidates":[
