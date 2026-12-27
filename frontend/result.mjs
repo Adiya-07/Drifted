@@ -78,9 +78,9 @@ export function shareText(card,{practice=false,demo=false}={}){
     return r.outcome==="timed_out"?"✕":r.outcome==="passed"?"–":SHARE_MARKS[v.emblem]??"○";
   }).join(" ");
   const tiers=diveHighlights(card).groups.map(t=>t.name+" ×"+t.count).join(" · ");
-  return "Drifted · "+(demo?"layout demo":card.archive_source?"archive "+card.date+(card.archive_source==="reconstructed"?" (reconstructed)":""):practice?"practice dive":card.date)+"\n"+
+  return "Drifted · "+(demo?"layout demo":card.archive_source?"archive "+card.date+(card.archive_source==="reconstructed"?" (reconstructed)":""):practice?(card.theme?"Explore · "+card.theme:"practice dive"):card.date)+"\n"+
     (s.unranked?s.accepted+"/"+s.count+" correct · unranked":fmt(s.depth)+" m · "+s.points+"/"+s.maximum+" points")+
-    "\n"+bars+(tiers?"\n"+tiers:"")+(s.starter?"\n"+s.starter+" starter answers (rarity unmeasured)":"")+(s.estimated?"\n"+s.estimated+" estimated rarity answers":"")+(s.blended?"\n"+s.blended+" calibrating rarity answers":"")+(card.archive_source?"\nArchive replay · not a daily score":practice?"\nPractice only":"");
+    "\n"+bars+(tiers?"\n"+tiers:"")+(s.starter?"\n"+s.starter+" starter answers (rarity unmeasured)":"")+(s.estimated?"\n"+s.estimated+" estimated rarity answers":"")+(s.blended?"\n"+s.blended+" calibrating rarity answers":"")+(card.archive_source?"\nArchive replay · not a daily score":practice?(card.theme?"\nExplore only · not a daily score":"\nPractice only"):"");
 }
 export function profileMarkup(card,{compact=false}={}){
   const s=summary(card),W=compact?360:720,H=compact?250:320,L=compact?40:52,R=compact?65:118,T=12,B=28,pw=W-L-R,ph=H-T-B;

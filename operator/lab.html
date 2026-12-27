@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Drifted — Dataset Lab</title>
+<link rel="stylesheet" href="/frontend/style.css">
+<link rel="stylesheet" href="/lab-assets/lab.css">
+<script type="module" src="/lab-assets/lab.mjs"></script>
+</head>
+<body class="lab-body">
+<main class="lab">
+  <header class="lab-header"><a href="/">← Drifted</a><span>Local operator tools</span></header>
+  <h1>Dataset Lab<span>.</span></h1>
+  <p>Test any prompt against the live catalog without a timer, score or rarity vote. Report suspected gaps for review.</p>
+  <form id="lab-login" class="lab-panel">
+    <label for="lab-token">Local access token</label>
+    <div class="lab-form-row"><input type="password" id="lab-token" required autocomplete="off"><button class="btn" type="submit">Unlock</button></div>
+    <p class="fine">The token is held in memory for this tab only.</p>
+  </form>
+  <p id="lab-notice" role="status" class="lab-status"></p>
+  <section id="lab-workspace" hidden>
+    <div class="lab-toolbar">
+      <div><label for="lab-theme">Theme</label><select id="lab-theme"></select></div>
+      <div><label for="lab-search">Find a prompt</label><input type="search" id="lab-search" placeholder="Singer, fruit, fabric…"></div>
+      <div><label for="lab-sort">Sort</label><select id="lab-sort"><option value="reports">Pending reports</option><option value="smallest">Smallest answer bank</option><option value="prompt">Prompt A–Z</option></select></div>
+      <button id="lab-refresh" class="btn ghost" type="button">Refresh counts</button>
+    </div>
+    <div class="lab-totals" id="lab-totals"></div>
+    <div class="lab-columns">
+      <section class="lab-panel lab-queue" aria-labelledby="lab-list-title">
+        <h2 id="lab-list-title">Question coverage</h2>
+        <p class="fine">Counts are not measured answer coverage. Pending reports are unverified.</p>
+        <div id="lab-questions" class="lab-questions"></div>
+      </section>
+      <section class="lab-panel" aria-labelledby="lab-selected-title">
+        <h2 id="lab-selected-title">Choose a prompt</h2>
+        <p id="lab-scope"></p><p id="lab-meta" class="fine"></p>
+        <form id="lab-test" hidden autocomplete="off">
+          <label for="lab-answer">Answer to test</label>
+          <div class="lab-form-row"><input id="lab-answer" maxlength="120" required spellcheck="false" autocomplete="off"><button class="btn" type="submit">Check</button></div>
+        </form>
+        <div id="lab-result" role="status"></div>
+        <form id="lab-report" hidden>
+          <label for="lab-source">Evidence URL (optional)</label><input id="lab-source" type="url" maxlength="2048" placeholder="https://…">
+          <label for="lab-note">Note (optional)</label><input id="lab-note" maxlength="500">
+          <button class="btn ghost" type="submit">Queue for review</button>
+        </form>
+        <h3>Tests this session</h3>
+        <p id="lab-session" class="fine">No attempts yet.</p>
+        <div id="lab-attempts" class="lab-attempts"></div>
+      </section>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -618,3 +618,75 @@ test("restored daily reveal starts from the score before the last answer",async(
     clock(3750);assert.equal($("depth").textContent,"1,500 m");assert.equal($("score").textContent,"150");
   },{animated:true});
 });
+
+test("hamburger Explore chooses one theme, reuses practice and labels replay/share",async()=>{
+  const theme={id:"science",name:"Science",question_count:1,dive_length:1};
+  await withApp("theme-dive",async(path,body)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest-test"};
+    if(path==="/practice/themes")return {themes:[theme,{id:"sports",name:"Sports",question_count:0,dive_length:0}]};
+    if(path==="/practice/prompts?theme=science")return {questions:[{question_id:"bone",prompt:"Name a bone.",category:"science"}]};
+    if(path==="/practice/check"){assert.equal(body.question_id,"bone");return {match:{status:"accepted",answer:{name:"Femur"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"deep_cut",points:750,policy_id:"editorial-recognition-v2"},game_points:75,points_basis:"estimate"}}
+    throw Error(path);
+  },async({$,calls})=>{
+    $("menu-toggle").listeners.click();
+    assert.equal($("menu-panel").hidden,false);
+    assert.equal($("menu-toggle").attributes["aria-expanded"],"true");
+    await $("explore-open").listeners.click();
+    assert.equal($("menu-panel").hidden,true);
+    assert.equal($("s-explore").hidden,false);
+    assert.equal($("theme-list").children.length,2);
+    assert.equal($("theme-list").children[1].disabled,true);
+    await $("theme-list").children[0].listeners.click();
+    assert.equal($("s-play").hidden,false);
+    assert.equal($("surface-menu").hidden,true);
+    assert.equal($("pprac").textContent,"Explore · Science");
+    assert.equal($("score-label").textContent,"Explore score");
+    $("ans").value="Femur";$("f").listeners.submit({preventDefault(){}});await tick();
+    await $("next").listeners.click();
+    assert.equal($("s-end").hidden,false);
+    assert.match($("sharetxt").textContent,/Explore · Science/);
+    assert.equal($("again").textContent,"Dive again");
+    await $("again").listeners.click();
+    assert.equal(calls.filter(c=>c.path==="/practice/prompts?theme=science").length,2);
+    assert.ok(calls.every(c=>!c.path.startsWith("/daily/")));
+  });
+});
+
+test("Dataset Lab keeps the token in memory, tests without scoring, and queues only explicit reports",async()=>{
+  const ids=[...readFileSync(new URL("../operator/lab.html",import.meta.url),"utf8").matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+  const elements=new Map(ids.map(id=>[id,new Element()])),$=id=>elements.get(id);
+  for(const el of elements.values())el.removeAttribute=k=>delete el.attributes[k];
+  const old={document:globalThis.document,fetch:globalThis.fetch,Option:globalThis.Option,localStorage:globalThis.localStorage};
+  globalThis.document={getElementById:$,createElement:()=>new Element()};
+  globalThis.Option=class {constructor(text,value){this.textContent=text;this.value=value}};
+  globalThis.localStorage={setItem(){throw Error("Lab must not store token")},getItem(){throw Error("Lab must not use storage")}};
+  const calls=[];let reported=0;
+  globalThis.fetch=async(url,opts)=>{
+    const path=url.replace("/api/v1/lab/",""),body=opts.body?JSON.parse(opts.body):null;
+    calls.push({path,body,headers:opts.headers});
+    assert.equal(opts.headers.Authorization,"Bearer test-secret");
+    if(path==="questions")return {ok:true,json:async()=>({themes:[{id:"food",name:"Food"}],questions:[{question_id:"pulse",prompt:"Name a pulse",theme:"food",version:1,answer_count:10,reviewed_alias_count:3,pending_reports:reported,historical_pending:0,report_occurrences:reported}]})};
+    if(path==="check")return {ok:true,json:async()=>({match:body.answer==="Lentil"?{status:"accepted",answer:{name:"Lentil"}}:{status:"not_found",message:"Missing"}})};
+    if(path==="report"){reported++;assert.equal(body.answer,"Missing pulse");return {ok:true,json:async()=>({status:"submitted"})}}
+    throw Error(path);
+  };
+  try{
+    await import("../operator/lab.mjs?test");
+    $("lab-token").value="test-secret";$("lab-login").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("lab-workspace").hidden,false);assert.equal($("lab-token").value,"");
+    assert.equal($("lab-questions").children.length,1);
+    $("lab-questions").children[0].listeners.click();
+    $("lab-answer").value="Lentil";$("lab-test").listeners.submit({preventDefault(){}});await tick();
+    assert.match($("lab-result").textContent,/ACCEPTED · Lentil/);
+    assert.equal($("lab-report").hidden,true);
+    $("lab-answer").value="Missing pulse";$("lab-test").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("lab-report").hidden,false);
+    assert.equal(reported,0);
+    $("lab-report").listeners.submit({preventDefault(){}});await tick();
+    assert.equal(reported,1);assert.equal($("lab-report").hidden,true);
+    assert.match($("lab-meta").textContent,/1 pending/);
+    assert.match($("lab-session").textContent,/2 attempts/);
+    assert.ok(calls.every(c=>["questions","check","report"].includes(c.path)));
+  }finally{Object.assign(globalThis,old)}
+});

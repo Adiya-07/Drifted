@@ -24,18 +24,23 @@
     <div class="stat score-stat"><span id="score-label">Score</span><b id="score">—</b></div>
   </div>
 </header>
+<div class="surface-menu" id="surface-menu">
+  <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="menu-panel"><span aria-hidden="true" class="menu-lines"></span><span>Menu</span></button>
+  <nav class="menu-panel" id="menu-panel" aria-label="Dive navigation" hidden>
+    <button id="menu-today" type="button">Today’s dive</button>
+    <button id="explore-open" type="button">Explore <small>Choose a theme</small></button>
+    <button id="archive-open" type="button">Archive <small>Replay past dates</small></button>
+    <button id="journal-open" type="button">Discovery journal <span id="journal-count">0 / 12</span></button>
+    <button id="history-open" type="button">Dive log</button>
+    <button id="sound-intro" type="button" aria-pressed="true">Sound on</button>
+  </nav>
+</div>
 <section id="s-intro" class="intro">
   <h1>drifted<span>.</span></h1>
   <p class="tagline">The rarer the answer, the deeper you sink.</p>
   <div class="cta">
     <button class="btn" id="go" type="button" disabled>Cast off</button>
     <button class="btn ghost" id="practice" type="button" disabled>Practice dive</button>
-  </div>
-  <button type="button" id="sound-intro" class="sound-switch surface-sound" aria-pressed="true">Sound on</button>
-  <div class="surface-links">
-    <button class="journal-entry" id="journal-open" type="button"><span aria-hidden="true" class="journal-entry-dot"></span> Discovery journal <span id="journal-count">0 / 12</span></button>
-    <button class="journal-entry" id="history-open" type="button">Dive log</button>
-    <button class="journal-entry" id="archive-open" type="button">Archive</button>
   </div>
 </section>
 <section id="s-play" class="play" hidden>
@@ -127,6 +132,15 @@
   <div id="archive-list" class="archive-list" aria-label="Past dives"></div>
   <button id="archive-more" class="btn ghost archive-more" type="button" hidden>Load earlier dates</button>
   <p class="archive-note">Original dailies retain their frozen prompts and rarity. Dates not published on this server are reconstructed from the current catalog and clearly marked.</p>
+</section>
+<section id="s-explore" class="explore" hidden aria-labelledby="explore-title">
+  <button class="journal-back" id="explore-back" type="button">← Back to surface</button>
+  <h2 id="explore-title" tabindex="-1">Explore<span>.</span></h2>
+  <p class="archive-intro">Pick a theme and dive as often as you like. These dives never affect your daily score or streak.</p>
+  <p id="explore-status" class="log-status" role="status"></p>
+  <div id="theme-list" class="theme-list" aria-label="Dive themes"></div>
+  <button class="btn ghost explore-random" id="explore-random" type="button">Random dive</button>
+  <p class="archive-note">Today's prompts are excluded. Smaller themes have shorter dives.</p>
 </section>
 <section id="s-history" class="dive-log" hidden aria-labelledby="history-title">
   <button class="journal-back" id="history-back" type="button">← Back to surface</button>
