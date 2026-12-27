@@ -1,0 +1,177 @@
+{
+  "categories": {
+    "birds": {
+      "sha256": "4bb6eeba1dd87a9eb16221ecafe0d6b5bfb58ef7a3af8df6793fa307c9b2827d",
+      "records": 11349,
+      "ambiguous_exact_keys": 250,
+      "ambiguous_romanised_keys": 68,
+      "native_records": {
+        "hi": 4000,
+        "ta": 1543,
+        "ml": 822,
+        "te": 135,
+        "kn": 152,
+        "bn": 712,
+        "mr": 242,
+        "gu": 175,
+        "pa": 114
+      },
+      "records_used_for_editorial_decisions": 64,
+      "records_held_out": 11285,
+      "approved_answer_rows": 58,
+      "approved_alias_rows": 48
+    },
+    "mammals": {
+      "sha256": "02218d5bd5edf1cc370b459f05ae0b82dabb42833b7664b380cffa0c5a5e0723",
+      "records": 6366,
+      "ambiguous_exact_keys": 292,
+      "ambiguous_romanised_keys": 33,
+      "native_records": {
+        "hi": 2411,
+        "ta": 704,
+        "ml": 321,
+        "te": 59,
+        "kn": 83,
+        "bn": 207,
+        "mr": 68,
+        "gu": 31,
+        "pa": 42
+      },
+      "records_used_for_editorial_decisions": 77,
+      "records_held_out": 6289,
+      "approved_answer_rows": 66,
+      "approved_alias_rows": 60
+    },
+    "fish": {
+      "sha256": "a76e58e311cea17c013199e8d3e0669e4c5e25e4f6b6e5fafbbc347239ccdea6",
+      "records": 14,
+      "ambiguous_exact_keys": 0,
+      "ambiguous_romanised_keys": 0,
+      "native_records": {
+        "hi": 2,
+        "ta": 0,
+        "ml": 0,
+        "te": 0,
+        "kn": 0,
+        "bn": 0,
+        "mr": 0,
+        "gu": 0,
+        "pa": 0
+      },
+      "records_used_for_editorial_decisions": 10,
+      "records_held_out": 4,
+      "approved_answer_rows": 10,
+      "approved_alias_rows": 3
+    },
+    "fruits": {
+      "sha256": "b9c944dcd4d063f631145055a745be48d7060c965bd451fd55539f5d26917019",
+      "records": 1063,
+      "ambiguous_exact_keys": 41,
+      "ambiguous_romanised_keys": 14,
+      "native_records": {
+        "hi": 75,
+        "ta": 62,
+        "ml": 66,
+        "te": 43,
+        "kn": 29,
+        "bn": 62,
+        "mr": 29,
+        "gu": 19,
+        "pa": 26
+      },
+      "records_used_for_editorial_decisions": 36,
+      "records_held_out": 1027,
+      "approved_answer_rows": 11,
+      "approved_alias_rows": 111
+    },
+    "vegetables": {
+      "sha256": "3913dd7d8652a6bdc17214b34e39d2eb0a1925828764be00293bfe8966c18ec4",
+      "records": 324,
+      "ambiguous_exact_keys": 26,
+      "ambiguous_romanised_keys": 13,
+      "native_records": {
+        "hi": 66,
+        "ta": 55,
+        "ml": 37,
+        "te": 21,
+        "kn": 23,
+        "bn": 48,
+        "mr": 20,
+        "gu": 11,
+        "pa": 21
+      },
+      "records_used_for_editorial_decisions": 33,
+      "records_held_out": 291,
+      "approved_answer_rows": 15,
+      "approved_alias_rows": 92
+    },
+    "spices": {
+      "sha256": "425daf9bf5a60a1fe3b16ab17938088aec1e90ca7dcf1fabdca9ef13e509e6e9",
+      "records": 261,
+      "ambiguous_exact_keys": 5,
+      "ambiguous_romanised_keys": 2,
+      "native_records": {
+        "hi": 50,
+        "ta": 28,
+        "ml": 30,
+        "te": 15,
+        "kn": 20,
+        "bn": 35,
+        "mr": 16,
+        "gu": 13,
+        "pa": 16
+      },
+      "records_used_for_editorial_decisions": 33,
+      "records_held_out": 228,
+      "approved_answer_rows": 19,
+      "approved_alias_rows": 77
+    },
+    "furniture": {
+      "sha256": "b65d99d848600bea64444d5dd5d23c25bd75bb8318d9a46bd60a2dd9ce8d9cd3",
+      "records": 1265,
+      "ambiguous_exact_keys": 65,
+      "ambiguous_romanised_keys": 5,
+      "native_records": {
+        "hi": 84,
+        "ta": 41,
+        "ml": 35,
+        "te": 15,
+        "kn": 17,
+        "bn": 51,
+        "mr": 9,
+        "gu": 3,
+        "pa": 14
+      },
+      "records_used_for_editorial_decisions": 28,
+      "records_held_out": 1237,
+      "approved_answer_rows": 21,
+      "approved_alias_rows": 49
+    },
+    "dishes": {
+      "sha256": "12599fc95702b00a87b6af1890bc029a3ea8b9996187c0d78171d93858f3f9b3",
+      "records": 10082,
+      "ambiguous_exact_keys": 367,
+      "ambiguous_romanised_keys": 76,
+      "native_records": {
+        "hi": 2227,
+        "ta": 354,
+        "ml": 345,
+        "te": 144,
+        "kn": 290,
+        "bn": 862,
+        "mr": 123,
+        "gu": 79,
+        "pa": 515
+      },
+      "records_used_for_editorial_decisions": 159,
+      "records_held_out": 9923,
+      "approved_answer_rows": 138,
+      "approved_alias_rows": 188
+    }
+  },
+  "category_records_total": 30724,
+  "unique_wikidata_ids_across_categories": 30610,
+  "note": "The review file is an editorial selection, not a validated exhaustive corpus. Native labels and aliases may be wrong or overly broad; automatic romanisations are never imported in bulk. Popularity is not player frequency.",
+  "dish_seed_records": 16,
+  "dish_seed_in_full_export": 16
+}
