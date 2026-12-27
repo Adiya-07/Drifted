@@ -338,9 +338,12 @@ async function loadThemes(){
     for(const theme of data.themes){
       const button=node("button","theme-card");button.type="button";
       button.setAttribute("data-theme",theme.id);button.available=theme.question_count>0;button.setAttribute("data-available",String(theme.question_count));
-      button.append(node("strong","theme-name",theme.name),
-        node("span","theme-detail",theme.question_count?theme.question_count+" available · "+theme.dive_length+" per dive":"No spare prompts today"),
-        node("span","theme-arrow",theme.question_count?"Dive →":"Unavailable"));
+      const art=node("span","theme-art");art.setAttribute("aria-hidden","true");
+      const info=node("span","theme-info"),details=node("span","theme-copy");
+      details.append(node("strong","theme-name",theme.name),
+        node("span","theme-detail",theme.question_count?theme.question_count+" available · "+theme.dive_length+" per dive":"No spare prompts today"));
+      info.append(details,node("span","theme-arrow",theme.question_count?"Dive ↗":"Unavailable"));
+      button.append(art,info);
       button.disabled=!theme.question_count;
       button.addEventListener("click",()=>startPractice(theme));
       $("theme-list").append(button);

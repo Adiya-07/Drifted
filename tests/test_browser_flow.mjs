@@ -636,7 +636,15 @@ test("hamburger Explore chooses one theme, reuses practice and labels replay/sha
     assert.equal($("menu-panel").hidden,true);
     assert.equal($("s-explore").hidden,false);
     assert.equal($("theme-list").children.length,2);
-    assert.equal($("theme-list").children[1].disabled,true);
+    const [science,sports]=$("theme-list").children;
+    assert.equal(science.attributes["data-theme"],"science");
+    assert.equal(science.children[0].className,"theme-art");
+    assert.equal(science.children[0].attributes["aria-hidden"],"true");
+    assert.equal(science.children[1].children[0].children[0].textContent,"Science");
+    assert.equal(science.children[1].children[0].children[1].textContent,"1 available · 1 per dive");
+    assert.equal(sports.attributes["data-theme"],"sports");
+    assert.equal(sports.children[1].children[0].children[1].textContent,"No spare prompts today");
+    assert.equal(sports.disabled,true);
     await $("theme-list").children[0].listeners.click();
     assert.equal($("s-play").hidden,false);
     assert.equal($("surface-menu").hidden,true);

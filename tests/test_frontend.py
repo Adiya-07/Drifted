@@ -31,6 +31,32 @@ class FrontendTests(unittest.TestCase):
                     if name.endswith(".mjs"):
                         self.assertIn("javascript", asset.headers["content-type"])
 
+    def test_explore_illustration_for_every_theme(self):
+        from engine.practice import THEMES
+        css = self.client.get("/frontend/style.css").text
+        self.assertIn('grid-template-columns:repeat(2,minmax(0,1fr))', css)
+        expected = {
+            "food": "0 0", "lifestyle": "50% 0", "geography": "100% 0",
+            "cinema": "0 50%", "culture": "50% 50%", "nature": "100% 50%",
+            "music": "0 100%", "sports": "50% 100%", "science": "100% 100%",
+        }
+        self.assertEqual(set(expected), {key for key, _, _ in THEMES})
+        self.assertEqual(len(set(expected.values())), len(expected))
+        for theme, position in expected.items():
+            with self.subTest(theme=theme):
+                self.assertIn(
+                    f'.theme-card[data-theme="{theme}"] .theme-art'
+                    '{background-image:url("art/explore-atlas.webp");'
+                    f'background-position:{position}}}', css)
+        for prefix in ("/frontend/", "/static/"):
+            image = self.client.get(prefix + "art/explore-atlas.webp")
+            self.assertEqual(image.status_code, 200)
+            self.assertEqual(image.headers["content-type"], "image/webp")
+            self.assertEqual(image.content[:4], b"RIFF")
+            self.assertEqual(image.content[8:12], b"WEBP")
+            self.assertGreater(len(image.content), 10_000)
+            self.assertLess(len(image.content), 750_000)
+
     def test_optional_audio_assets_and_controls(self):
         html = self.client.get("/").text
         self.assertIn('id="sound-intro"', html)
