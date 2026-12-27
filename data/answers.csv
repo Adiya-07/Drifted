@@ -10456,3 +10456,596 @@ p7-cakes-wd-q1189138,p7-cakes,Butter cake,p73-wikidata-dishes
 p7-cakes-wd-q867610,p7-cakes,Dundee cake,p73-wikidata-dishes
 p7-cakes-wd-q5941057,p7-cakes,Hummingbird cake,p73-wikidata-dishes
 p7-cakes-wd-q16548795,p7-cakes,Chocotorta,p73-wikidata-dishes
+p4-indian-languages-adi,p4-indian-languages,Adi,culture-census-2011
+p4-indian-languages-pashto,p4-indian-languages,Pashto,culture-census-2011
+p4-indian-languages-anal,p4-indian-languages,Anal,culture-census-2011
+p4-indian-languages-angami,p4-indian-languages,Angami,culture-census-2011
+p4-indian-languages-arabic,p4-indian-languages,Arabic,culture-census-2011
+p4-indian-languages-balti,p4-indian-languages,Balti,culture-census-2011
+p4-indian-languages-bhotia,p4-indian-languages,Bhotia,culture-census-2011
+p4-indian-languages-bhumij,p4-indian-languages,Bhumij,culture-census-2011
+p4-indian-languages-bishnupriya-manipuri,p4-indian-languages,Bishnupriya Manipuri,culture-census-2011
+p4-indian-languages-chakhesang,p4-indian-languages,Chakhesang,culture-census-2011
+p4-indian-languages-chokri,p4-indian-languages,Chokri,culture-census-2011
+p4-indian-languages-chang,p4-indian-languages,Chang,culture-census-2011
+p4-indian-languages-deori,p4-indian-languages,Deori,culture-census-2011
+p4-indian-languages-gadaba,p4-indian-languages,Gadaba,culture-census-2011
+p4-indian-languages-gangte,p4-indian-languages,Gangte,culture-census-2011
+p4-indian-languages-garo,p4-indian-languages,Garo,culture-census-2011
+p4-indian-languages-halabi,p4-indian-languages,Halabi,culture-census-2011
+p4-indian-languages-halam,p4-indian-languages,Halam,culture-census-2011
+p4-indian-languages-hmar,p4-indian-languages,Hmar,culture-census-2011
+p4-indian-languages-jatapu,p4-indian-languages,Jatapu,culture-census-2011
+p4-indian-languages-juang,p4-indian-languages,Juang,culture-census-2011
+p4-indian-languages-kabui,p4-indian-languages,Kabui,culture-census-2011
+p4-indian-languages-karbi,p4-indian-languages,Karbi,culture-census-2011
+p4-indian-languages-khandeshi,p4-indian-languages,Khandeshi,culture-census-2011
+p4-indian-languages-kharia,p4-indian-languages,Kharia,culture-census-2011
+p4-indian-languages-khezha,p4-indian-languages,Khezha,culture-census-2011
+p4-indian-languages-khiemnungan,p4-indian-languages,Khiemnungan,culture-census-2011
+p4-indian-languages-kondh,p4-indian-languages,Kondh,culture-census-2011
+p4-indian-languages-kinnauri,p4-indian-languages,Kinnauri,culture-census-2011
+p4-indian-languages-kisan,p4-indian-languages,Kisan,culture-census-2011
+p4-indian-languages-koch,p4-indian-languages,Koch,culture-census-2011
+p4-indian-languages-koda,p4-indian-languages,Koda,culture-census-2011
+p4-indian-languages-kolami,p4-indian-languages,Kolami,culture-census-2011
+p4-indian-languages-kom,p4-indian-languages,Kom,culture-census-2011
+p4-indian-languages-konda,p4-indian-languages,Konda,culture-census-2011
+p4-indian-languages-korku,p4-indian-languages,Korku,culture-census-2011
+p4-indian-languages-koya,p4-indian-languages,Koya,culture-census-2011
+p4-indian-languages-kui,p4-indian-languages,Kui,culture-census-2011
+p4-indian-languages-kuki,p4-indian-languages,Kuki,culture-census-2011
+p4-indian-languages-ladakhi,p4-indian-languages,Ladakhi,culture-census-2011
+p4-indian-languages-lahauli,p4-indian-languages,Lahauli,culture-census-2011
+p4-indian-languages-lahnda,p4-indian-languages,Lahnda,culture-census-2011
+p4-indian-languages-mara,p4-indian-languages,Mara,culture-census-2011
+p4-indian-languages-tiwa,p4-indian-languages,Tiwa,culture-census-2011
+p4-indian-languages-liangmei,p4-indian-languages,Liangmei,culture-census-2011
+p4-indian-languages-limbu,p4-indian-languages,Limbu,culture-census-2011
+p4-indian-languages-lotha,p4-indian-languages,Lotha,culture-census-2011
+p4-indian-languages-malto,p4-indian-languages,Malto,culture-census-2011
+p4-indian-languages-mao,p4-indian-languages,Mao,culture-census-2011
+p4-indian-languages-maram,p4-indian-languages,Maram,culture-census-2011
+p4-indian-languages-maring,p4-indian-languages,Maring,culture-census-2011
+p4-indian-languages-mising,p4-indian-languages,Mising,culture-census-2011
+p4-indian-languages-mishmi,p4-indian-languages,Mishmi,culture-census-2011
+p4-indian-languages-mogh,p4-indian-languages,Mogh,culture-census-2011
+p4-indian-languages-monpa,p4-indian-languages,Monpa,culture-census-2011
+p4-indian-languages-munda,p4-indian-languages,Munda,culture-census-2011
+p4-indian-languages-nicobarese,p4-indian-languages,Nicobarese,culture-census-2011
+p4-indian-languages-nyishi,p4-indian-languages,Nyishi,culture-census-2011
+p4-indian-languages-nocte,p4-indian-languages,Nocte,culture-census-2011
+p4-indian-languages-paite,p4-indian-languages,Paite,culture-census-2011
+p4-indian-languages-parji,p4-indian-languages,Parji,culture-census-2011
+p4-indian-languages-lai,p4-indian-languages,Lai,culture-census-2011
+p4-indian-languages-phom,p4-indian-languages,Phom,culture-census-2011
+p4-indian-languages-pochury,p4-indian-languages,Pochury,culture-census-2011
+p4-indian-languages-rabha,p4-indian-languages,Rabha,culture-census-2011
+p4-indian-languages-rai,p4-indian-languages,Rai,culture-census-2011
+p4-indian-languages-rengma,p4-indian-languages,Rengma,culture-census-2011
+p4-indian-languages-sangtam,p4-indian-languages,Sangtam,culture-census-2011
+p4-indian-languages-savara,p4-indian-languages,Savara,culture-census-2011
+p4-indian-languages-sumi,p4-indian-languages,Sumi,culture-census-2011
+p4-indian-languages-sherpa,p4-indian-languages,Sherpa,culture-census-2011
+p4-indian-languages-shina,p4-indian-languages,Shina,culture-census-2011
+p4-indian-languages-tamang,p4-indian-languages,Tamang,culture-census-2011
+p4-indian-languages-tangkhul,p4-indian-languages,Tangkhul,culture-census-2011
+p4-indian-languages-tangsa,p4-indian-languages,Tangsa,culture-census-2011
+p4-indian-languages-thadou,p4-indian-languages,Thadou,culture-census-2011
+p4-indian-languages-tibetan,p4-indian-languages,Tibetan,culture-census-2011
+p4-indian-languages-vaiphei,p4-indian-languages,Vaiphei,culture-census-2011
+p4-indian-languages-wancho,p4-indian-languages,Wancho,culture-census-2011
+p4-indian-languages-yimchungre,p4-indian-languages,Yimchungre,culture-census-2011
+p4-indian-languages-zeliang,p4-indian-languages,Zeliang,culture-census-2011
+p4-indian-languages-zemi,p4-indian-languages,Zemi,culture-census-2011
+p4-indian-languages-zou,p4-indian-languages,Zou,culture-census-2011
+p4-indian-languages-chakma,p4-indian-languages,Chakma,culture-census-2011
+p4-indian-languages-haijong,p4-indian-languages,Haijong,culture-census-2011
+p4-indian-languages-rajbangsi,p4-indian-languages,Rajbangsi,culture-census-2011
+p4-indian-languages-awadhi,p4-indian-languages,Awadhi,culture-census-2011
+p4-indian-languages-bagheli,p4-indian-languages,Bagheli,culture-census-2011
+p4-indian-languages-banjari,p4-indian-languages,Banjari,culture-census-2011
+p4-indian-languages-bhadrawahi,p4-indian-languages,Bhadrawahi,culture-census-2011
+p4-indian-languages-gaddi,p4-indian-languages,Gaddi,culture-census-2011
+p4-indian-languages-brajbhasha,p4-indian-languages,Brajbhasha,culture-census-2011
+p4-indian-languages-bundeli,p4-indian-languages,Bundeli,culture-census-2011
+p4-indian-languages-dhundhari,p4-indian-languages,Dhundhari,culture-census-2011
+p4-indian-languages-gojri,p4-indian-languages,Gojri,culture-census-2011
+p4-indian-languages-harauti,p4-indian-languages,Harauti,culture-census-2011
+p4-indian-languages-haryanvi,p4-indian-languages,Haryanvi,culture-census-2011
+p4-indian-languages-jaunpuri,p4-indian-languages,Jaunpuri,culture-census-2011
+p4-indian-languages-kangri,p4-indian-languages,Kangri,culture-census-2011
+p4-indian-languages-khari-boli,p4-indian-languages,Khari Boli,culture-census-2011
+p4-indian-languages-khortha,p4-indian-languages,Khortha,culture-census-2011
+p4-indian-languages-kulvi,p4-indian-languages,Kulvi,culture-census-2011
+p4-indian-languages-kurmali-thar,p4-indian-languages,Kurmali Thar,culture-census-2011
+p4-indian-languages-lambadi,p4-indian-languages,Lambadi,culture-census-2011
+p4-indian-languages-malvi,p4-indian-languages,Malvi,culture-census-2011
+p4-indian-languages-mandeali,p4-indian-languages,Mandeali,culture-census-2011
+p4-indian-languages-mewari,p4-indian-languages,Mewari,culture-census-2011
+p4-indian-languages-mewati,p4-indian-languages,Mewati,culture-census-2011
+p4-indian-languages-nagpuria,p4-indian-languages,Nagpuria,culture-census-2011
+p4-indian-languages-nimadi,p4-indian-languages,Nimadi,culture-census-2011
+p4-indian-languages-panch-pargania,p4-indian-languages,Panch Pargania,culture-census-2011
+p4-indian-languages-rajasthani,p4-indian-languages,Rajasthani,culture-census-2011
+p4-indian-languages-sadri,p4-indian-languages,Sadri,culture-census-2011
+p4-indian-languages-sirmauri,p4-indian-languages,Sirmauri,culture-census-2011
+p4-indian-languages-surgujia,p4-indian-languages,Surgujia,culture-census-2011
+p4-indian-languages-surjapuri,p4-indian-languages,Surjapuri,culture-census-2011
+p4-indian-languages-kishtwari,p4-indian-languages,Kishtwari,culture-census-2011
+p4-indian-languages-dardi,p4-indian-languages,Dardi,culture-census-2011
+p4-indian-languages-malwani,p4-indian-languages,Malwani,culture-census-2011
+p4-indian-languages-tharu,p4-indian-languages,Tharu,culture-census-2011
+p4-indian-languages-pania,p4-indian-languages,Pania,culture-census-2011
+p4-indian-languages-yerava,p4-indian-languages,Yerava,culture-census-2011
+p4-indian-languages-koli,p4-indian-languages,Koli,culture-census-2011
+p4-indian-languages-desia,p4-indian-languages,Desia,culture-census-2011
+p4-indian-languages-relli,p4-indian-languages,Relli,culture-census-2011
+p4-indian-languages-sambalpuri,p4-indian-languages,Sambalpuri,culture-census-2011
+p4-indian-languages-bagri,p4-indian-languages,Bagri,culture-census-2011
+p4-indian-languages-bilaspuri-kahluri,p4-indian-languages,Bilaspuri Kahluri,culture-census-2011
+p4-indian-languages-kachchhi,p4-indian-languages,Kachchhi,culture-census-2011
+p4-indian-languages-kaikadi,p4-indian-languages,Kaikadi,culture-census-2011
+p4-indian-languages-korava,p4-indian-languages,Korava,culture-census-2011
+p4-indian-languages-yerukala,p4-indian-languages,Yerukala,culture-census-2011
+p4-indian-languages-vadari,p4-indian-languages,Vadari,culture-census-2011
+p4-indian-languages-chungli,p4-indian-languages,Chungli,culture-census-2011
+p4-indian-languages-mongsen,p4-indian-languages,Mongsen,culture-census-2011
+p4-indian-languages-bhilali,p4-indian-languages,Bhilali,culture-census-2011
+p4-indian-languages-dhodia,p4-indian-languages,Dhodia,culture-census-2011
+p4-indian-languages-garasia,p4-indian-languages,Garasia,culture-census-2011
+p4-indian-languages-warli,p4-indian-languages,Warli,culture-census-2011
+p4-indian-languages-wagdi,p4-indian-languages,Wagdi,culture-census-2011
+p4-indian-languages-rongmei,p4-indian-languages,Rongmei,culture-census-2011
+p4-indian-languages-ahirani,p4-indian-languages,Ahirani,culture-census-2011
+p4-indian-languages-pnar,p4-indian-languages,Pnar,culture-census-2011
+p4-indian-languages-kuvi,p4-indian-languages,Kuvi,culture-census-2011
+p4-indian-languages-apatani,p4-indian-languages,Apatani,culture-census-2011
+p4-indian-languages-tagin,p4-indian-languages,Tagin,culture-census-2011
+p4-indian-languages-purkhi,p4-indian-languages,Purkhi,culture-census-2011
+p4-indian-languages-reang,p4-indian-languages,Reang,culture-census-2011
+p4-indian-languages-tikhir,p4-indian-languages,Tikhir,culture-census-2011
+p42-south-forts-gooty-fort,p42-south-forts,Gooty Fort,culture-asi-2024
+p42-south-forts-madakasira-fort,p42-south-forts,Madakasira Fort,culture-asi-2024
+p42-south-forts-penukonda-fort,p42-south-forts,Penukonda Fort,culture-asi-2024
+p42-south-forts-rayadurg-fort,p42-south-forts,Rayadurg Fort,culture-asi-2024
+p42-south-forts-gurramkonda-fort,p42-south-forts,Gurramkonda Fort,culture-asi-2024
+p42-south-forts-dharanikota-fort,p42-south-forts,Dharanikota Fort,culture-asi-2024
+p42-south-forts-gandikota-fort,p42-south-forts,Gandikota Fort,culture-asi-2024
+p42-south-forts-sidhout-fort,p42-south-forts,Sidhout Fort,culture-asi-2024
+p42-south-forts-bandar-fort,p42-south-forts,Bandar Fort,culture-asi-2024
+p42-south-forts-adoni-fort,p42-south-forts,Adoni Fort,culture-asi-2024
+p42-south-forts-udayagiri-fort-andhra-pradesh,p42-south-forts,Udayagiri Fort Andhra Pradesh,culture-asi-2024
+p42-south-forts-devanahalli-fort,p42-south-forts,Devanahalli Fort,culture-asi-2024
+p42-south-forts-madikeri-fort,p42-south-forts,Madikeri Fort,culture-asi-2024
+p42-south-forts-channagiri-fort,p42-south-forts,Channagiri Fort,culture-asi-2024
+p42-south-forts-chandragutti-fort,p42-south-forts,Chandragutti Fort,culture-asi-2024
+p42-south-forts-kavaledurga-fort,p42-south-forts,Kavaledurga Fort,culture-asi-2024
+p42-south-forts-nagara-fort,p42-south-forts,Nagara Fort,culture-asi-2024
+p42-south-forts-jamalabad-fort,p42-south-forts,Jamalabad Fort,culture-asi-2024
+p42-south-forts-madhugiri-fort,p42-south-forts,Madhugiri Fort,culture-asi-2024
+p42-south-forts-badami-fort,p42-south-forts,Badami Fort,culture-asi-2024
+p42-south-forts-bellary-fort,p42-south-forts,Bellary Fort,culture-asi-2024
+p42-south-forts-gulbarga-fort,p42-south-forts,Gulbarga Fort,culture-asi-2024
+p42-south-forts-uchchangidurga-fort,p42-south-forts,Uchchangidurga Fort,culture-asi-2024
+p42-south-forts-thangassery-fort,p42-south-forts,Thangassery Fort,culture-asi-2024
+p42-south-forts-krishnagiri-fort,p42-south-forts,Krishnagiri Fort,culture-asi-2024
+p42-south-forts-rayakottai-fort,p42-south-forts,Rayakottai Fort,culture-asi-2024
+p42-south-forts-ranjankudi-fort,p42-south-forts,Ranjankudi Fort,culture-asi-2024
+p42-south-forts-attur-fort,p42-south-forts,Attur Fort,culture-asi-2024
+p41-india-monuments-gooty-fort,p41-india-monuments,Gooty Fort,culture-asi-2024
+p41-india-monuments-madakasira-fort,p41-india-monuments,Madakasira Fort,culture-asi-2024
+p41-india-monuments-penukonda-fort,p41-india-monuments,Penukonda Fort,culture-asi-2024
+p41-india-monuments-rayadurg-fort,p41-india-monuments,Rayadurg Fort,culture-asi-2024
+p41-india-monuments-gurramkonda-fort,p41-india-monuments,Gurramkonda Fort,culture-asi-2024
+p41-india-monuments-dharanikota-fort,p41-india-monuments,Dharanikota Fort,culture-asi-2024
+p41-india-monuments-gandikota-fort,p41-india-monuments,Gandikota Fort,culture-asi-2024
+p41-india-monuments-sidhout-fort,p41-india-monuments,Sidhout Fort,culture-asi-2024
+p41-india-monuments-bandar-fort,p41-india-monuments,Bandar Fort,culture-asi-2024
+p41-india-monuments-adoni-fort,p41-india-monuments,Adoni Fort,culture-asi-2024
+p41-india-monuments-udayagiri-fort-andhra-pradesh,p41-india-monuments,Udayagiri Fort Andhra Pradesh,culture-asi-2024
+p41-india-monuments-devanahalli-fort,p41-india-monuments,Devanahalli Fort,culture-asi-2024
+p41-india-monuments-madikeri-fort,p41-india-monuments,Madikeri Fort,culture-asi-2024
+p41-india-monuments-channagiri-fort,p41-india-monuments,Channagiri Fort,culture-asi-2024
+p41-india-monuments-chandragutti-fort,p41-india-monuments,Chandragutti Fort,culture-asi-2024
+p41-india-monuments-kavaledurga-fort,p41-india-monuments,Kavaledurga Fort,culture-asi-2024
+p41-india-monuments-nagara-fort,p41-india-monuments,Nagara Fort,culture-asi-2024
+p41-india-monuments-jamalabad-fort,p41-india-monuments,Jamalabad Fort,culture-asi-2024
+p41-india-monuments-madhugiri-fort,p41-india-monuments,Madhugiri Fort,culture-asi-2024
+p41-india-monuments-badami-fort,p41-india-monuments,Badami Fort,culture-asi-2024
+p41-india-monuments-bellary-fort,p41-india-monuments,Bellary Fort,culture-asi-2024
+p41-india-monuments-gulbarga-fort,p41-india-monuments,Gulbarga Fort,culture-asi-2024
+p41-india-monuments-uchchangidurga-fort,p41-india-monuments,Uchchangidurga Fort,culture-asi-2024
+p41-india-monuments-thangassery-fort,p41-india-monuments,Thangassery Fort,culture-asi-2024
+p41-india-monuments-krishnagiri-fort,p41-india-monuments,Krishnagiri Fort,culture-asi-2024
+p41-india-monuments-rayakottai-fort,p41-india-monuments,Rayakottai Fort,culture-asi-2024
+p41-india-monuments-ranjankudi-fort,p41-india-monuments,Ranjankudi Fort,culture-asi-2024
+p41-india-monuments-attur-fort,p41-india-monuments,Attur Fort,culture-asi-2024
+religion-tamil-temples-nitiswaraswami-temple-srimushnam,religion-tamil-temples,Nitiswaraswami Temple Srimushnam,culture-asi-2024
+religion-tamil-temples-chennaraya-perumal-temple-adiyamankottai,religion-tamil-temples,Chennaraya Perumal Temple Adiyamankottai,culture-asi-2024
+religion-tamil-temples-iravatanesvara-temple-kanchipuram,religion-tamil-temples,Iravatanesvara Temple Kanchipuram,culture-asi-2024
+religion-tamil-temples-jvarahareswara-temple-kanchipuram,religion-tamil-temples,Jvarahareswara Temple Kanchipuram,culture-asi-2024
+religion-tamil-temples-piravatanesvara-temple-kanchipuram,religion-tamil-temples,Piravatanesvara Temple Kanchipuram,culture-asi-2024
+religion-tamil-temples-mathangeswarar-temple-kanchipuram,religion-tamil-temples,Mathangeswarar Temple Kanchipuram,culture-asi-2024
+religion-tamil-temples-vaikunta-perumal-temple-kanchipuram,religion-tamil-temples,Vaikunta Perumal Temple Kanchipuram,culture-asi-2024
+religion-tamil-temples-mukundanayanar-temple-mamallapuram,religion-tamil-temples,Mukundanayanar Temple Mamallapuram,culture-asi-2024
+religion-tamil-temples-ganesha-ratha-mamallapuram,religion-tamil-temples,Ganesha Ratha Mamallapuram,culture-asi-2024
+religion-tamil-temples-varaha-cave-temple-mamallapuram,religion-tamil-temples,Varaha Cave Temple Mamallapuram,culture-asi-2024
+religion-tamil-temples-venkatesa-perumal-temple-tirumukkudal,religion-tamil-temples,Venkatesa Perumal Temple Tirumukkudal,culture-asi-2024
+religion-tamil-temples-nithya-kalyana-perumal-temple-thiruvidanthai,religion-tamil-temples,Nithya Kalyana Perumal Temple Thiruvidanthai,culture-asi-2024
+religion-tamil-temples-vaikunta-perumal-temple-uthiramerur,religion-tamil-temples,Vaikunta Perumal Temple Uthiramerur,culture-asi-2024
+religion-tamil-temples-tirupuleswarar-temple-vayalur,religion-tamil-temples,Tirupuleswarar Temple Vayalur,culture-asi-2024
+religion-tamil-temples-swayambunatha-temple-kilputhur,religion-tamil-temples,Swayambunatha Temple Kilputhur,culture-asi-2024
+religion-tamil-temples-chandramoulisvarar-temple-nattery,religion-tamil-temples,Chandramoulisvarar Temple Nattery,culture-asi-2024
+religion-tamil-temples-ranganatha-temple-erukkampattu,religion-tamil-temples,Ranganatha Temple Erukkampattu,culture-asi-2024
+religion-tamil-temples-choleswara-temple-melpadi,religion-tamil-temples,Choleswara Temple Melpadi,culture-asi-2024
+religion-tamil-temples-somanatha-temple-melpadi,religion-tamil-temples,Somanatha Temple Melpadi,culture-asi-2024
+religion-tamil-temples-vallimalai-subramanya-temple,religion-tamil-temples,Vallimalai Subramanya Temple,culture-asi-2024
+religion-tamil-temples-jalakandeswarar-temple-vellore,religion-tamil-temples,Jalakandeswarar Temple Vellore,culture-asi-2024
+religion-tamil-temples-brahmapuriswara-temple-brahmadesam,religion-tamil-temples,Brahmapuriswara Temple Brahmadesam,culture-asi-2024
+religion-tamil-temples-pathaleswara-temple-brahmadesam,religion-tamil-temples,Pathaleswara Temple Brahmadesam,culture-asi-2024
+religion-tamil-temples-azhagiya-narasimha-perumal-temple-ennayiram,religion-tamil-temples,Azhagiya Narasimha Perumal Temple Ennayiram,culture-asi-2024
+religion-tamil-temples-venkataramana-temple-gingee,religion-tamil-temples,Venkataramana Temple Gingee,culture-asi-2024
+religion-tamil-temples-mandagapattu-rock-cut-temple,religion-tamil-temples,Mandagapattu Rock Cut Temple,culture-asi-2024
+religion-tamil-temples-talagirisvara-temple-panamalai,religion-tamil-temples,Talagirisvara Temple Panamalai,culture-asi-2024
+religion-tamil-temples-parthasarathy-temple-parthivapuram,religion-tamil-temples,Parthasarathy Temple Parthivapuram,culture-asi-2024
+religion-tamil-temples-muchukundeswara-temple-kodumbalur,religion-tamil-temples,Muchukundeswara Temple Kodumbalur,culture-asi-2024
+religion-tamil-temples-sikhanathaswamy-temple-kudumiyanmalai,religion-tamil-temples,Sikhanathaswamy Temple Kudumiyanmalai,culture-asi-2024
+religion-tamil-temples-malayadipatti-shiva-cave-temple,religion-tamil-temples,Malayadipatti Shiva Cave Temple,culture-asi-2024
+religion-tamil-temples-malayadipatti-vishnu-cave-temple,religion-tamil-temples,Malayadipatti Vishnu Cave Temple,culture-asi-2024
+religion-tamil-temples-paliyili-iswaram-narthamalai,religion-tamil-temples,Paliyili Iswaram Narthamalai,culture-asi-2024
+religion-tamil-temples-rajendracholisvaram-temple-ponnamaravathi,religion-tamil-temples,Rajendracholisvaram Temple Ponnamaravathi,culture-asi-2024
+religion-tamil-temples-sundareswara-temple-tirukkattalai,religion-tamil-temples,Sundareswara Temple Tirukkattalai,culture-asi-2024
+religion-tamil-temples-satyagiriswara-temple-thirumayam,religion-tamil-temples,Satyagiriswara Temple Thirumayam,culture-asi-2024
+religion-tamil-temples-satyamurthy-perumal-temple-thirumayam,religion-tamil-temples,Satyamurthy Perumal Temple Thirumayam,culture-asi-2024
+religion-tamil-temples-valliswara-temple-tiruvaliswaram,religion-tamil-temples,Valliswara Temple Tiruvaliswaram,culture-asi-2024
+religion-tamil-temples-erumbeeswarar-temple-tiruverumbur,religion-tamil-temples,Erumbeeswarar Temple Tiruverumbur,culture-asi-2024
+religion-tamil-temples-sugrivesvara-temple-tiruppur,religion-tamil-temples,Sugrivesvara Temple Tiruppur,culture-asi-2024
+religion-tamil-temples-tirumuruganpoondi-muruganatha-temple,religion-tamil-temples,Tirumuruganpoondi Muruganatha Temple,culture-asi-2024
+p41-south-temples-nitiswaraswami-temple-srimushnam,p41-south-temples,Nitiswaraswami Temple Srimushnam,culture-asi-2024
+p41-south-temples-chennaraya-perumal-temple-adiyamankottai,p41-south-temples,Chennaraya Perumal Temple Adiyamankottai,culture-asi-2024
+p41-south-temples-iravatanesvara-temple-kanchipuram,p41-south-temples,Iravatanesvara Temple Kanchipuram,culture-asi-2024
+p41-south-temples-jvarahareswara-temple-kanchipuram,p41-south-temples,Jvarahareswara Temple Kanchipuram,culture-asi-2024
+p41-south-temples-piravatanesvara-temple-kanchipuram,p41-south-temples,Piravatanesvara Temple Kanchipuram,culture-asi-2024
+p41-south-temples-mathangeswarar-temple-kanchipuram,p41-south-temples,Mathangeswarar Temple Kanchipuram,culture-asi-2024
+p41-south-temples-vaikunta-perumal-temple-kanchipuram,p41-south-temples,Vaikunta Perumal Temple Kanchipuram,culture-asi-2024
+p41-south-temples-mukundanayanar-temple-mamallapuram,p41-south-temples,Mukundanayanar Temple Mamallapuram,culture-asi-2024
+p41-south-temples-ganesha-ratha-mamallapuram,p41-south-temples,Ganesha Ratha Mamallapuram,culture-asi-2024
+p41-south-temples-varaha-cave-temple-mamallapuram,p41-south-temples,Varaha Cave Temple Mamallapuram,culture-asi-2024
+p41-south-temples-venkatesa-perumal-temple-tirumukkudal,p41-south-temples,Venkatesa Perumal Temple Tirumukkudal,culture-asi-2024
+p41-south-temples-nithya-kalyana-perumal-temple-thiruvidanthai,p41-south-temples,Nithya Kalyana Perumal Temple Thiruvidanthai,culture-asi-2024
+p41-south-temples-vaikunta-perumal-temple-uthiramerur,p41-south-temples,Vaikunta Perumal Temple Uthiramerur,culture-asi-2024
+p41-south-temples-tirupuleswarar-temple-vayalur,p41-south-temples,Tirupuleswarar Temple Vayalur,culture-asi-2024
+p41-south-temples-swayambunatha-temple-kilputhur,p41-south-temples,Swayambunatha Temple Kilputhur,culture-asi-2024
+p41-south-temples-chandramoulisvarar-temple-nattery,p41-south-temples,Chandramoulisvarar Temple Nattery,culture-asi-2024
+p41-south-temples-ranganatha-temple-erukkampattu,p41-south-temples,Ranganatha Temple Erukkampattu,culture-asi-2024
+p41-south-temples-choleswara-temple-melpadi,p41-south-temples,Choleswara Temple Melpadi,culture-asi-2024
+p41-south-temples-somanatha-temple-melpadi,p41-south-temples,Somanatha Temple Melpadi,culture-asi-2024
+p41-south-temples-vallimalai-subramanya-temple,p41-south-temples,Vallimalai Subramanya Temple,culture-asi-2024
+p41-south-temples-jalakandeswarar-temple-vellore,p41-south-temples,Jalakandeswarar Temple Vellore,culture-asi-2024
+p41-south-temples-brahmapuriswara-temple-brahmadesam,p41-south-temples,Brahmapuriswara Temple Brahmadesam,culture-asi-2024
+p41-south-temples-pathaleswara-temple-brahmadesam,p41-south-temples,Pathaleswara Temple Brahmadesam,culture-asi-2024
+p41-south-temples-azhagiya-narasimha-perumal-temple-ennayiram,p41-south-temples,Azhagiya Narasimha Perumal Temple Ennayiram,culture-asi-2024
+p41-south-temples-venkataramana-temple-gingee,p41-south-temples,Venkataramana Temple Gingee,culture-asi-2024
+p41-south-temples-mandagapattu-rock-cut-temple,p41-south-temples,Mandagapattu Rock Cut Temple,culture-asi-2024
+p41-south-temples-talagirisvara-temple-panamalai,p41-south-temples,Talagirisvara Temple Panamalai,culture-asi-2024
+p41-south-temples-parthasarathy-temple-parthivapuram,p41-south-temples,Parthasarathy Temple Parthivapuram,culture-asi-2024
+p41-south-temples-muchukundeswara-temple-kodumbalur,p41-south-temples,Muchukundeswara Temple Kodumbalur,culture-asi-2024
+p41-south-temples-sikhanathaswamy-temple-kudumiyanmalai,p41-south-temples,Sikhanathaswamy Temple Kudumiyanmalai,culture-asi-2024
+p41-south-temples-malayadipatti-shiva-cave-temple,p41-south-temples,Malayadipatti Shiva Cave Temple,culture-asi-2024
+p41-south-temples-malayadipatti-vishnu-cave-temple,p41-south-temples,Malayadipatti Vishnu Cave Temple,culture-asi-2024
+p41-south-temples-paliyili-iswaram-narthamalai,p41-south-temples,Paliyili Iswaram Narthamalai,culture-asi-2024
+p41-south-temples-rajendracholisvaram-temple-ponnamaravathi,p41-south-temples,Rajendracholisvaram Temple Ponnamaravathi,culture-asi-2024
+p41-south-temples-sundareswara-temple-tirukkattalai,p41-south-temples,Sundareswara Temple Tirukkattalai,culture-asi-2024
+p41-south-temples-satyagiriswara-temple-thirumayam,p41-south-temples,Satyagiriswara Temple Thirumayam,culture-asi-2024
+p41-south-temples-satyamurthy-perumal-temple-thirumayam,p41-south-temples,Satyamurthy Perumal Temple Thirumayam,culture-asi-2024
+p41-south-temples-valliswara-temple-tiruvaliswaram,p41-south-temples,Valliswara Temple Tiruvaliswaram,culture-asi-2024
+p41-south-temples-erumbeeswarar-temple-tiruverumbur,p41-south-temples,Erumbeeswarar Temple Tiruverumbur,culture-asi-2024
+p41-south-temples-sugrivesvara-temple-tiruppur,p41-south-temples,Sugrivesvara Temple Tiruppur,culture-asi-2024
+p41-south-temples-tirumuruganpoondi-muruganatha-temple,p41-south-temples,Tirumuruganpoondi Muruganatha Temple,culture-asi-2024
+p41-india-monuments-nitiswaraswami-temple-srimushnam,p41-india-monuments,Nitiswaraswami Temple Srimushnam,culture-asi-2024
+p41-india-monuments-chennaraya-perumal-temple-adiyamankottai,p41-india-monuments,Chennaraya Perumal Temple Adiyamankottai,culture-asi-2024
+p41-india-monuments-iravatanesvara-temple-kanchipuram,p41-india-monuments,Iravatanesvara Temple Kanchipuram,culture-asi-2024
+p41-india-monuments-jvarahareswara-temple-kanchipuram,p41-india-monuments,Jvarahareswara Temple Kanchipuram,culture-asi-2024
+p41-india-monuments-piravatanesvara-temple-kanchipuram,p41-india-monuments,Piravatanesvara Temple Kanchipuram,culture-asi-2024
+p41-india-monuments-mathangeswarar-temple-kanchipuram,p41-india-monuments,Mathangeswarar Temple Kanchipuram,culture-asi-2024
+p41-india-monuments-vaikunta-perumal-temple-kanchipuram,p41-india-monuments,Vaikunta Perumal Temple Kanchipuram,culture-asi-2024
+p41-india-monuments-mukundanayanar-temple-mamallapuram,p41-india-monuments,Mukundanayanar Temple Mamallapuram,culture-asi-2024
+p41-india-monuments-ganesha-ratha-mamallapuram,p41-india-monuments,Ganesha Ratha Mamallapuram,culture-asi-2024
+p41-india-monuments-varaha-cave-temple-mamallapuram,p41-india-monuments,Varaha Cave Temple Mamallapuram,culture-asi-2024
+p41-india-monuments-venkatesa-perumal-temple-tirumukkudal,p41-india-monuments,Venkatesa Perumal Temple Tirumukkudal,culture-asi-2024
+p41-india-monuments-nithya-kalyana-perumal-temple-thiruvidanthai,p41-india-monuments,Nithya Kalyana Perumal Temple Thiruvidanthai,culture-asi-2024
+p41-india-monuments-vaikunta-perumal-temple-uthiramerur,p41-india-monuments,Vaikunta Perumal Temple Uthiramerur,culture-asi-2024
+p41-india-monuments-tirupuleswarar-temple-vayalur,p41-india-monuments,Tirupuleswarar Temple Vayalur,culture-asi-2024
+p41-india-monuments-swayambunatha-temple-kilputhur,p41-india-monuments,Swayambunatha Temple Kilputhur,culture-asi-2024
+p41-india-monuments-chandramoulisvarar-temple-nattery,p41-india-monuments,Chandramoulisvarar Temple Nattery,culture-asi-2024
+p41-india-monuments-ranganatha-temple-erukkampattu,p41-india-monuments,Ranganatha Temple Erukkampattu,culture-asi-2024
+p41-india-monuments-choleswara-temple-melpadi,p41-india-monuments,Choleswara Temple Melpadi,culture-asi-2024
+p41-india-monuments-somanatha-temple-melpadi,p41-india-monuments,Somanatha Temple Melpadi,culture-asi-2024
+p41-india-monuments-vallimalai-subramanya-temple,p41-india-monuments,Vallimalai Subramanya Temple,culture-asi-2024
+p41-india-monuments-jalakandeswarar-temple-vellore,p41-india-monuments,Jalakandeswarar Temple Vellore,culture-asi-2024
+p41-india-monuments-brahmapuriswara-temple-brahmadesam,p41-india-monuments,Brahmapuriswara Temple Brahmadesam,culture-asi-2024
+p41-india-monuments-pathaleswara-temple-brahmadesam,p41-india-monuments,Pathaleswara Temple Brahmadesam,culture-asi-2024
+p41-india-monuments-azhagiya-narasimha-perumal-temple-ennayiram,p41-india-monuments,Azhagiya Narasimha Perumal Temple Ennayiram,culture-asi-2024
+p41-india-monuments-venkataramana-temple-gingee,p41-india-monuments,Venkataramana Temple Gingee,culture-asi-2024
+p41-india-monuments-mandagapattu-rock-cut-temple,p41-india-monuments,Mandagapattu Rock Cut Temple,culture-asi-2024
+p41-india-monuments-talagirisvara-temple-panamalai,p41-india-monuments,Talagirisvara Temple Panamalai,culture-asi-2024
+p41-india-monuments-parthasarathy-temple-parthivapuram,p41-india-monuments,Parthasarathy Temple Parthivapuram,culture-asi-2024
+p41-india-monuments-muchukundeswara-temple-kodumbalur,p41-india-monuments,Muchukundeswara Temple Kodumbalur,culture-asi-2024
+p41-india-monuments-sikhanathaswamy-temple-kudumiyanmalai,p41-india-monuments,Sikhanathaswamy Temple Kudumiyanmalai,culture-asi-2024
+p41-india-monuments-malayadipatti-shiva-cave-temple,p41-india-monuments,Malayadipatti Shiva Cave Temple,culture-asi-2024
+p41-india-monuments-malayadipatti-vishnu-cave-temple,p41-india-monuments,Malayadipatti Vishnu Cave Temple,culture-asi-2024
+p41-india-monuments-paliyili-iswaram-narthamalai,p41-india-monuments,Paliyili Iswaram Narthamalai,culture-asi-2024
+p41-india-monuments-rajendracholisvaram-temple-ponnamaravathi,p41-india-monuments,Rajendracholisvaram Temple Ponnamaravathi,culture-asi-2024
+p41-india-monuments-sundareswara-temple-tirukkattalai,p41-india-monuments,Sundareswara Temple Tirukkattalai,culture-asi-2024
+p41-india-monuments-satyagiriswara-temple-thirumayam,p41-india-monuments,Satyagiriswara Temple Thirumayam,culture-asi-2024
+p41-india-monuments-satyamurthy-perumal-temple-thirumayam,p41-india-monuments,Satyamurthy Perumal Temple Thirumayam,culture-asi-2024
+p41-india-monuments-valliswara-temple-tiruvaliswaram,p41-india-monuments,Valliswara Temple Tiruvaliswaram,culture-asi-2024
+p41-india-monuments-erumbeeswarar-temple-tiruverumbur,p41-india-monuments,Erumbeeswarar Temple Tiruverumbur,culture-asi-2024
+p41-india-monuments-sugrivesvara-temple-tiruppur,p41-india-monuments,Sugrivesvara Temple Tiruppur,culture-asi-2024
+p41-india-monuments-tirumuruganpoondi-muruganatha-temple,p41-india-monuments,Tirumuruganpoondi Muruganatha Temple,culture-asi-2024
+p41-south-temples-madhavaraya-temple-gorantla,p41-south-temples,Madhavaraya Temple Gorantla,culture-asi-2024
+p41-south-temples-mallikarjuna-temple-kambaduru,p41-south-temples,Mallikarjuna Temple Kambaduru,culture-asi-2024
+p41-south-temples-basavanna-temple-lepakshi,p41-south-temples,Basavanna Temple Lepakshi,culture-asi-2024
+p41-south-temples-chintalarayaswami-temple-tadipatri,p41-south-temples,Chintalarayaswami Temple Tadipatri,culture-asi-2024
+p41-south-temples-parasurameswara-temple-gudimallam,p41-south-temples,Parasurameswara Temple Gudimallam,culture-asi-2024
+p41-south-temples-chennakesava-temple-sompalle,p41-south-temples,Chennakesava Temple Sompalle,culture-asi-2024
+p41-south-temples-gollingeswara-temples-biccavolu,p41-south-temples,Gollingeswara Temples Biccavolu,culture-asi-2024
+p41-south-temples-kumararama-bhimeswara-temple-samalkot,p41-south-temples,Kumararama Bhimeswara Temple Samalkot,culture-asi-2024
+p41-south-temples-bhavanarayana-swamy-temple-bapatla,p41-south-temples,Bhavanarayana Swamy Temple Bapatla,culture-asi-2024
+p41-south-temples-kapoteswara-temple-chejerla,p41-south-temples,Kapoteswara Temple Chejerla,culture-asi-2024
+p41-south-temples-vigneswara-swami-temple-chilamakuru,p41-south-temples,Vigneswara Swami Temple Chilamakuru,culture-asi-2024
+p41-south-temples-agastyeswara-temple-chilamkuru,p41-south-temples,Agastyeswara Temple Chilamkuru,culture-asi-2024
+p41-india-monuments-madhavaraya-temple-gorantla,p41-india-monuments,Madhavaraya Temple Gorantla,culture-asi-2024
+p41-india-monuments-mallikarjuna-temple-kambaduru,p41-india-monuments,Mallikarjuna Temple Kambaduru,culture-asi-2024
+p41-india-monuments-basavanna-temple-lepakshi,p41-india-monuments,Basavanna Temple Lepakshi,culture-asi-2024
+p41-india-monuments-chintalarayaswami-temple-tadipatri,p41-india-monuments,Chintalarayaswami Temple Tadipatri,culture-asi-2024
+p41-india-monuments-parasurameswara-temple-gudimallam,p41-india-monuments,Parasurameswara Temple Gudimallam,culture-asi-2024
+p41-india-monuments-chennakesava-temple-sompalle,p41-india-monuments,Chennakesava Temple Sompalle,culture-asi-2024
+p41-india-monuments-gollingeswara-temples-biccavolu,p41-india-monuments,Gollingeswara Temples Biccavolu,culture-asi-2024
+p41-india-monuments-kumararama-bhimeswara-temple-samalkot,p41-india-monuments,Kumararama Bhimeswara Temple Samalkot,culture-asi-2024
+p41-india-monuments-bhavanarayana-swamy-temple-bapatla,p41-india-monuments,Bhavanarayana Swamy Temple Bapatla,culture-asi-2024
+p41-india-monuments-kapoteswara-temple-chejerla,p41-india-monuments,Kapoteswara Temple Chejerla,culture-asi-2024
+p41-india-monuments-vigneswara-swami-temple-chilamakuru,p41-india-monuments,Vigneswara Swami Temple Chilamakuru,culture-asi-2024
+p41-india-monuments-agastyeswara-temple-chilamkuru,p41-india-monuments,Agastyeswara Temple Chilamkuru,culture-asi-2024
+p41-south-sarees-udupi-saree,p41-south-sarees,Udupi saree,culture-gi-2025
+p41-south-sarees-kasaragod-saree,p41-south-sarees,Kasaragod saree,culture-gi-2025
+p41-south-sarees-thirubuvanam-silk-saree,p41-south-sarees,Thirubuvanam silk saree,culture-gi-2025
+p41-south-sarees-negamam-cotton-saree,p41-south-sarees,Negamam cotton saree,culture-gi-2025
+p41-south-sarees-chedibutta-saree,p41-south-sarees,Chedibutta saree,culture-gi-2025
+p41-south-sarees-woraiyur-cotton-saree,p41-south-sarees,Woraiyur cotton saree,culture-gi-2025
+p41-south-sarees-madurai-sungudi-saree,p41-south-sarees,Madurai Sungudi saree,culture-gi-2025
+p42-south-crafts-andhra-pradesh-leather-puppetry,p42-south-crafts,Andhra Pradesh leather puppetry,culture-gi-2025
+p42-south-crafts-durgi-stone-carving,p42-south-crafts,Durgi stone carving,culture-gi-2025
+p42-south-crafts-allagadda-stone-carving,p42-south-crafts,Allagadda stone carving,culture-gi-2025
+p42-south-crafts-ponduru-khadi,p42-south-crafts,Ponduru khadi,culture-gi-2025
+p42-south-crafts-kasuti-embroidery,p42-south-crafts,Kasuti embroidery,culture-gi-2025
+p42-south-crafts-mysore-ganjifa-cards,p42-south-crafts,Mysore Ganjifa cards,culture-gi-2025
+p42-south-crafts-navalgund-durries,p42-south-crafts,Navalgund durries,culture-gi-2025
+p42-south-crafts-karnataka-bronzeware,p42-south-crafts,Karnataka bronzeware,culture-gi-2025
+p42-south-crafts-guledgudd-khana,p42-south-crafts,Guledgudd khana,culture-gi-2025
+p42-south-crafts-udupi-saree,p42-south-crafts,Udupi saree,culture-gi-2025
+p42-south-crafts-payyannur-pavithra-ring,p42-south-crafts,Payyannur Pavithra ring,culture-gi-2025
+p42-south-crafts-alleppey-coir,p42-south-crafts,Alleppey coir,culture-gi-2025
+p42-south-crafts-palakkad-maddalam,p42-south-crafts,Palakkad maddalam,culture-gi-2025
+p42-south-crafts-cannanore-home-furnishings,p42-south-crafts,Cannanore home furnishings,culture-gi-2025
+p42-south-crafts-kannadippaya-bamboo-mat,p42-south-crafts,Kannadippaya bamboo mat,culture-gi-2025
+p42-south-crafts-salem-fabric,p42-south-crafts,Salem fabric,culture-gi-2025
+p42-south-crafts-bhavani-jamakkalam,p42-south-crafts,Bhavani jamakkalam,culture-gi-2025
+p42-south-crafts-nagercoil-temple-jewellery,p42-south-crafts,Nagercoil temple jewellery,culture-gi-2025
+p42-south-crafts-arani-silk,p42-south-crafts,Arani silk,culture-gi-2025
+p42-south-crafts-salem-venpattu-silk,p42-south-crafts,Salem Venpattu silk,culture-gi-2025
+p42-south-crafts-nachiarkoil-kuthuvilakku,p42-south-crafts,Nachiarkoil Kuthuvilakku,culture-gi-2025
+p42-south-crafts-chettinad-kottan,p42-south-crafts,Chettinad Kottan,culture-gi-2025
+p42-south-crafts-kandangi-saree,p42-south-crafts,Kandangi saree,culture-gi-2025
+p42-south-crafts-thanjavur-netti-works,p42-south-crafts,Thanjavur Netti works,culture-gi-2025
+p42-south-crafts-mahabalipuram-stone-sculpture,p42-south-crafts,Mahabalipuram stone sculpture,culture-gi-2025
+p42-south-crafts-arumbavur-wood-carving,p42-south-crafts,Arumbavur wood carving,culture-gi-2025
+p42-south-crafts-thirubuvanam-silk-saree,p42-south-crafts,Thirubuvanam silk saree,culture-gi-2025
+p42-south-crafts-karuppur-kalamkari-painting,p42-south-crafts,Karuppur Kalamkari painting,culture-gi-2025
+p42-south-crafts-kallakurichi-wood-carving,p42-south-crafts,Kallakurichi wood carving,culture-gi-2025
+p42-south-crafts-narasinghapettai-nagaswaram,p42-south-crafts,Narasinghapettai nagaswaram,culture-gi-2025
+p42-south-crafts-dindigul-locks,p42-south-crafts,Dindigul locks,culture-gi-2025
+p42-south-crafts-myladi-stone-carving,p42-south-crafts,Myladi stone carving,culture-gi-2025
+p42-south-crafts-manamadurai-pottery,p42-south-crafts,Manamadurai pottery,culture-gi-2025
+p42-south-crafts-thaikkal-rattan-craft,p42-south-crafts,Thaikkal rattan craft,culture-gi-2025
+p42-south-crafts-negamam-cotton-saree,p42-south-crafts,Negamam cotton saree,culture-gi-2025
+p42-south-crafts-chedibutta-saree,p42-south-crafts,Chedibutta saree,culture-gi-2025
+p42-south-crafts-vilachery-clay-toys,p42-south-crafts,Vilachery clay toys,culture-gi-2025
+p42-south-crafts-ambasamudram-wooden-toys,p42-south-crafts,Ambasamudram wooden toys,culture-gi-2025
+p42-south-crafts-woraiyur-cotton-saree,p42-south-crafts,Woraiyur cotton saree,culture-gi-2025
+p42-south-crafts-karimnagar-silver-filigree,p42-south-crafts,Karimnagar silver filigree,culture-gi-2025
+p42-south-crafts-nirmal-furniture,p42-south-crafts,Nirmal furniture,culture-gi-2025
+p42-south-crafts-warangal-durries,p42-south-crafts,Warangal durries,culture-gi-2025
+p42-south-crafts-telia-rumal,p42-south-crafts,Telia rumal,culture-gi-2025
+p42-south-crafts-hyderabad-lac-bangles,p42-south-crafts,Hyderabad lac bangles,culture-gi-2025
+p42-south-crafts-villianur-terracotta,p42-south-crafts,Villianur terracotta,culture-gi-2025
+p42-south-crafts-tirukanur-papier-mache,p42-south-crafts,Tirukanur papier mache,culture-gi-2025
+culture-indian-painting-madhubani,culture-indian-painting,Madhubani,culture-gi-2025
+culture-indian-painting-warli,culture-indian-painting,Warli,culture-gi-2025
+culture-indian-painting-thanjavur-painting,culture-indian-painting,Thanjavur painting,culture-gi-2025
+culture-indian-painting-mysore-painting,culture-indian-painting,Mysore painting,culture-gi-2025
+culture-indian-painting-odisha-pattachitra,culture-indian-painting,Odisha Pattachitra,culture-gi-2025
+culture-indian-painting-gond-painting,culture-indian-painting,Gond painting,culture-gi-2025
+culture-indian-painting-kalamkari,culture-indian-painting,Kalamkari,culture-gi-2025
+culture-indian-painting-kangra-painting,culture-indian-painting,Kangra painting,culture-gi-2025
+culture-indian-painting-basohli-painting,culture-indian-painting,Basohli painting,culture-gi-2025
+culture-indian-painting-pichhwai-painting,culture-indian-painting,Pichhwai painting,culture-gi-2025
+culture-indian-painting-nirmal-painting,culture-indian-painting,Nirmal painting,culture-gi-2025
+culture-indian-painting-cheriyal-painting,culture-indian-painting,Cheriyal painting,culture-gi-2025
+culture-indian-painting-pithora-painting,culture-indian-painting,Pithora painting,culture-gi-2025
+culture-indian-painting-rogan-painting,culture-indian-painting,Rogan painting,culture-gi-2025
+culture-indian-painting-sohrai-khovar-painting,culture-indian-painting,Sohrai-Khovar painting,culture-gi-2025
+culture-indian-painting-bengal-patachitra,culture-indian-painting,Bengal Patachitra,culture-gi-2025
+culture-indian-painting-manjusha-art,culture-indian-painting,Manjusha art,culture-gi-2025
+culture-indian-painting-mata-ni-pachhedi,culture-indian-painting,Mata ni Pachhedi,culture-gi-2025
+culture-indian-painting-lanjia-saura-painting,culture-indian-painting,Lanjia Saura painting,culture-gi-2025
+culture-indian-painting-majuli-manuscript-painting,culture-indian-painting,Majuli manuscript painting,culture-gi-2025
+culture-indian-painting-banaras-mural-painting,culture-indian-painting,Banaras mural painting,culture-gi-2025
+culture-indian-painting-aipan,culture-indian-painting,Aipan,culture-gi-2025
+culture-indian-embroidery-phulkari,culture-indian-embroidery,Phulkari,culture-gi-2025
+culture-indian-embroidery-chikankari,culture-indian-embroidery,Chikankari,culture-gi-2025
+culture-indian-embroidery-zardozi,culture-indian-embroidery,Zardozi,culture-gi-2025
+culture-indian-embroidery-nakshi-kantha,culture-indian-embroidery,Nakshi Kantha,culture-gi-2025
+culture-indian-embroidery-kutch-embroidery,culture-indian-embroidery,Kutch embroidery,culture-gi-2025
+culture-indian-embroidery-kasuti-embroidery,culture-indian-embroidery,Kasuti embroidery,culture-gi-2025
+culture-indian-embroidery-sujini-embroidery,culture-indian-embroidery,Sujini embroidery,culture-gi-2025
+culture-indian-embroidery-chamba-rumal,culture-indian-embroidery,Chamba Rumal,culture-gi-2025
+culture-indian-embroidery-kashmir-sozani,culture-indian-embroidery,Kashmir Sozani,culture-gi-2025
+culture-indian-embroidery-kashmir-crewel,culture-indian-embroidery,Kashmir crewel,culture-gi-2025
+culture-indian-embroidery-kashmir-chain-stitch,culture-indian-embroidery,Kashmir chain stitch,culture-gi-2025
+culture-indian-embroidery-toda-embroidery,culture-indian-embroidery,Toda embroidery,culture-gi-2025
+culture-indian-embroidery-sandur-lambani-embroidery,culture-indian-embroidery,Sandur Lambani embroidery,culture-gi-2025
+culture-indian-embroidery-pipli-applique,culture-indian-embroidery,Pipli applique,culture-gi-2025
+culture-indian-embroidery-khatwa-applique,culture-indian-embroidery,Khatwa applique,culture-gi-2025
+culture-indian-embroidery-suf-embroidery,culture-indian-embroidery,Suf embroidery,culture-gi-2025
+culture-indian-embroidery-bikaner-kashidakari,culture-indian-embroidery,Bikaner Kashidakari,culture-gi-2025
+culture-indian-embroidery-tharu-embroidery,culture-indian-embroidery,Tharu embroidery,culture-gi-2025
+culture-indian-pottery-jaipur-blue-pottery,culture-indian-pottery,Jaipur blue pottery,culture-gi-2025
+culture-indian-pottery-khurja-pottery,culture-indian-pottery,Khurja pottery,culture-gi-2025
+culture-indian-pottery-bankura-panchmura-terracotta,culture-indian-pottery,Bankura Panchmura terracotta,culture-gi-2025
+culture-indian-pottery-manamadurai-pottery,culture-indian-pottery,Manamadurai pottery,culture-gi-2025
+culture-indian-pottery-nizamabad-black-pottery,culture-indian-pottery,Nizamabad black pottery,culture-gi-2025
+culture-indian-pottery-gorakhpur-terracotta,culture-indian-pottery,Gorakhpur terracotta,culture-gi-2025
+culture-indian-pottery-asharikandi-terracotta,culture-indian-pottery,Asharikandi terracotta,culture-gi-2025
+culture-indian-pottery-molela-clay-work,culture-indian-pottery,Molela clay work,culture-gi-2025
+culture-indian-pottery-pokaran-pottery,culture-indian-pottery,Pokaran pottery,culture-gi-2025
+culture-indian-pottery-villianur-terracotta,culture-indian-pottery,Villianur terracotta,culture-gi-2025
+culture-indian-pottery-vilachery-clay-toys,culture-indian-pottery,Vilachery clay toys,culture-gi-2025
+culture-indian-pottery-chunar-glazed-pottery,culture-indian-pottery,Chunar glazed pottery,culture-gi-2025
+culture-indian-pottery-bareilly-terracotta,culture-indian-pottery,Bareilly terracotta,culture-gi-2025
+culture-indian-pottery-lyrnai-pottery,culture-indian-pottery,Lyrnai pottery,culture-gi-2025
+culture-indian-palaces-mysore-palace,culture-indian-palaces,Mysore Palace,p41-monuments
+culture-indian-palaces-udaipur-city-palace,culture-indian-palaces,Udaipur City Palace,p41-monuments
+culture-indian-palaces-padmanabhapuram-palace,culture-indian-palaces,Padmanabhapuram Palace,p41-monuments
+culture-indian-palaces-mattancherry-palace,culture-indian-palaces,Mattancherry Palace,p41-monuments
+culture-indian-palaces-hawa-mahal,culture-indian-palaces,Hawa Mahal,p41-monuments
+culture-indian-palaces-tipu-sultan-s-summer-palace-bengaluru,culture-indian-palaces,Tipu Sultan's Summer Palace Bengaluru,culture-asi-2024
+culture-indian-palaces-tipu-s-palace-nandi-hills,culture-indian-palaces,Tipu's Palace Nandi Hills,culture-asi-2024
+culture-indian-palaces-aga-khan-palace,culture-indian-palaces,Aga Khan Palace,culture-asi-2024
+culture-indian-palaces-cooch-behar-palace,culture-indian-palaces,Cooch Behar Palace,culture-asi-2024
+culture-indian-palaces-hazarduari-palace,culture-indian-palaces,Hazarduari Palace,culture-asi-2024
+culture-indian-palaces-leh-palace,culture-indian-palaces,Leh Palace,culture-asi-2024
+culture-indian-palaces-shey-palace,culture-indian-palaces,Shey Palace,culture-asi-2024
+culture-indian-palaces-deeg-palace,culture-indian-palaces,Deeg Palace,culture-asi-2024
+culture-indian-palaces-garhgaon-raja-s-palace,culture-indian-palaces,Garhgaon Raja's Palace,culture-asi-2024
+culture-indian-palaces-feroz-shah-s-palace-hisar,culture-indian-palaces,Feroz Shah's Palace Hisar,culture-asi-2024
+culture-indian-palaces-gujari-mahal-hisar,culture-indian-palaces,Gujari Mahal Hisar,culture-asi-2024
+culture-indian-palaces-jal-mahal-narnaul,culture-indian-palaces,Jal Mahal Narnaul,culture-asi-2024
+culture-indian-palaces-koshak-mahal,culture-indian-palaces,Koshak Mahal,culture-asi-2024
+culture-indian-palaces-kamlapati-palace,culture-indian-palaces,Kamlapati Palace,culture-asi-2024
+culture-indian-palaces-bir-singh-palace-datia,culture-indian-palaces,Bir Singh Palace Datia,culture-asi-2024
+culture-indian-palaces-baz-bahadur-palace,culture-indian-palaces,Baz Bahadur Palace,culture-asi-2024
+culture-indian-palaces-gada-shah-palace,culture-indian-palaces,Gada Shah Palace,culture-asi-2024
+culture-indian-palaces-hindola-mahal,culture-indian-palaces,Hindola Mahal,culture-asi-2024
+culture-indian-palaces-jahaz-mahal-mandu,culture-indian-palaces,Jahaz Mahal Mandu,culture-asi-2024
+culture-indian-palaces-ram-bagh-palace-amritsar,culture-indian-palaces,Ram Bagh Palace Amritsar,culture-asi-2024
+culture-indian-palaces-tirumal-nayak-s-palace-srivilliputhur,culture-indian-palaces,Tirumal Nayak's Palace Srivilliputhur,culture-asi-2024
+culture-indian-palaces-rani-mahal-jhansi,culture-indian-palaces,Rani Mahal Jhansi,culture-asi-2024
+culture-indian-palaces-dilkusha-palace-lucknow,culture-indian-palaces,Dilkusha Palace Lucknow,culture-asi-2024
+culture-indian-palaces-begum-s-palace-sardhana,culture-indian-palaces,Begum's Palace Sardhana,culture-asi-2024
+culture-indian-palaces-dupleix-palace-chandannagar,culture-indian-palaces,Dupleix Palace Chandannagar,culture-asi-2024
+culture-indian-palaces-rangmahal-palace-hatta,culture-indian-palaces,Rangmahal Palace Hatta,culture-asi-2024
+culture-indian-buddhist-sites-mahabodhi-temple,culture-indian-buddhist-sites,Mahabodhi Temple,p41-monuments
+culture-indian-buddhist-sites-sanchi-stupa,culture-indian-buddhist-sites,Sanchi Stupa,culture-asi-2024
+culture-indian-buddhist-sites-sarnath,culture-indian-buddhist-sites,Sarnath,culture-asi-2024
+culture-indian-buddhist-sites-ajanta-caves,culture-indian-buddhist-sites,Ajanta Caves,culture-asi-2024
+culture-indian-buddhist-sites-amaravati-stupa,culture-indian-buddhist-sites,Amaravati Stupa,culture-asi-2024
+culture-indian-buddhist-sites-adurru-buddhist-site,culture-indian-buddhist-sites,Adurru Buddhist site,culture-asi-2024
+culture-indian-buddhist-sites-bhattiprolu-stupa,culture-indian-buddhist-sites,Bhattiprolu Stupa,culture-asi-2024
+culture-indian-buddhist-sites-ghantasala-buddhist-site,culture-indian-buddhist-sites,Ghantasala Buddhist site,culture-asi-2024
+culture-indian-buddhist-sites-jaggayyapeta-stupa,culture-indian-buddhist-sites,Jaggayyapeta Stupa,culture-asi-2024
+culture-indian-buddhist-sites-salihundam,culture-indian-buddhist-sites,Salihundam,culture-asi-2024
+culture-indian-buddhist-sites-sankaram-buddhist-site,culture-indian-buddhist-sites,Sankaram Buddhist site,culture-asi-2024
+culture-indian-buddhist-sites-ramatheertham-buddhist-monastery,culture-indian-buddhist-sites,Ramatheertham Buddhist monastery,culture-asi-2024
+culture-indian-buddhist-sites-guntupalli-buddhist-caves,culture-indian-buddhist-sites,Guntupalli Buddhist caves,culture-asi-2024
+culture-indian-buddhist-sites-sujata-stupa,culture-indian-buddhist-sites,Sujata Stupa,culture-asi-2024
+culture-indian-buddhist-sites-vaishali-relic-stupa,culture-indian-buddhist-sites,Vaishali Relic Stupa,culture-asi-2024
+culture-indian-buddhist-sites-tabo-monastery,culture-indian-buddhist-sites,Tabo Monastery,culture-asi-2024
+culture-indian-buddhist-sites-lamayuru-monastery,culture-indian-buddhist-sites,Lamayuru Monastery,culture-asi-2024
+culture-indian-buddhist-sites-likir-monastery,culture-indian-buddhist-sites,Likir Monastery,culture-asi-2024
+culture-indian-buddhist-sites-alchi-monastery,culture-indian-buddhist-sites,Alchi Monastery,culture-asi-2024
+culture-indian-buddhist-sites-phyang-monastery,culture-indian-buddhist-sites,Phyang Monastery,culture-asi-2024
+culture-indian-buddhist-sites-bagh-caves,culture-indian-buddhist-sites,Bagh Caves,culture-asi-2024
+culture-indian-buddhist-sites-dhamnar-caves,culture-indian-buddhist-sites,Dhamnar Caves,culture-asi-2024
+culture-indian-buddhist-sites-andher-stupas,culture-indian-buddhist-sites,Andher Stupas,culture-asi-2024
+culture-indian-buddhist-sites-sonari-stupas,culture-indian-buddhist-sites,Sonari Stupas,culture-asi-2024
+culture-indian-buddhist-sites-kanheri-caves,culture-indian-buddhist-sites,Kanheri Caves,culture-asi-2024
+culture-indian-buddhist-sites-lalitgiri,culture-indian-buddhist-sites,Lalitgiri,culture-asi-2024
+culture-indian-buddhist-sites-langudi-hill,culture-indian-buddhist-sites,Langudi Hill,culture-asi-2024
+culture-indian-buddhist-sites-sanghol-stupa,culture-indian-buddhist-sites,Sanghol Stupa,culture-asi-2024
+culture-indian-buddhist-sites-kolvi-caves,culture-indian-buddhist-sites,Kolvi Caves,culture-asi-2024
+culture-indian-buddhist-sites-piprahwa-stupa,culture-indian-buddhist-sites,Piprahwa Stupa,culture-asi-2024
+culture-indian-buddhist-sites-kushinagar-buddhist-site,culture-indian-buddhist-sites,Kushinagar Buddhist site,culture-asi-2024
+culture-indian-buddhist-sites-melaiyur-buddhist-vihara,culture-indian-buddhist-sites,Melaiyur Buddhist Vihara,culture-asi-2024
+culture-indian-rock-cut-caves-ajanta-caves,culture-indian-rock-cut-caves,Ajanta Caves,culture-asi-2024
+culture-indian-rock-cut-caves-ellora-caves,culture-indian-rock-cut-caves,Ellora Caves,culture-asi-2024
+culture-indian-rock-cut-caves-elephanta-caves,culture-indian-rock-cut-caves,Elephanta Caves,culture-asi-2024
+culture-indian-rock-cut-caves-badami-cave-temples,culture-indian-rock-cut-caves,Badami Cave Temples,culture-asi-2024
+culture-indian-rock-cut-caves-kanheri-caves,culture-indian-rock-cut-caves,Kanheri Caves,culture-asi-2024
+culture-indian-rock-cut-caves-barabar-caves,culture-indian-rock-cut-caves,Barabar Caves,culture-asi-2024
+culture-indian-rock-cut-caves-karla-caves,culture-indian-rock-cut-caves,Karla Caves,culture-asi-2024
+culture-indian-rock-cut-caves-bhaja-caves,culture-indian-rock-cut-caves,Bhaja Caves,culture-asi-2024
+culture-indian-rock-cut-caves-bedse-caves,culture-indian-rock-cut-caves,Bedse Caves,culture-asi-2024
+culture-indian-rock-cut-caves-aurangabad-caves,culture-indian-rock-cut-caves,Aurangabad Caves,culture-asi-2024
+culture-indian-rock-cut-caves-pitalkhora-caves,culture-indian-rock-cut-caves,Pitalkhora Caves,culture-asi-2024
+culture-indian-rock-cut-caves-jogeshwari-caves,culture-indian-rock-cut-caves,Jogeshwari Caves,culture-asi-2024
+culture-indian-rock-cut-caves-mandapeshwar-caves,culture-indian-rock-cut-caves,Mandapeshwar Caves,culture-asi-2024
+culture-indian-rock-cut-caves-naneghat-caves,culture-indian-rock-cut-caves,Naneghat Caves,culture-asi-2024
+culture-indian-rock-cut-caves-junnar-caves,culture-indian-rock-cut-caves,Junnar Caves,culture-asi-2024
+culture-indian-rock-cut-caves-pataleshwar-cave-temple,culture-indian-rock-cut-caves,Pataleshwar Cave Temple,culture-asi-2024
+culture-indian-rock-cut-caves-kondane-caves,culture-indian-rock-cut-caves,Kondane Caves,culture-asi-2024
+culture-indian-rock-cut-caves-kuda-caves,culture-indian-rock-cut-caves,Kuda Caves,culture-asi-2024
+culture-indian-rock-cut-caves-thanale-caves,culture-indian-rock-cut-caves,Thanale Caves,culture-asi-2024
+culture-indian-rock-cut-caves-ravana-phadi-cave,culture-indian-rock-cut-caves,Ravana Phadi Cave,culture-asi-2024
+culture-indian-rock-cut-caves-bagh-caves,culture-indian-rock-cut-caves,Bagh Caves,culture-asi-2024
+culture-indian-rock-cut-caves-dhamnar-caves,culture-indian-rock-cut-caves,Dhamnar Caves,culture-asi-2024
+culture-indian-rock-cut-caves-udayagiri-caves-madhya-pradesh,culture-indian-rock-cut-caves,Udayagiri Caves Madhya Pradesh,culture-asi-2024
+culture-indian-rock-cut-caves-talaja-caves,culture-indian-rock-cut-caves,Talaja Caves,culture-asi-2024
+culture-indian-rock-cut-caves-dhank-caves,culture-indian-rock-cut-caves,Dhank Caves,culture-asi-2024
+culture-indian-rock-cut-caves-sita-bengra-and-jogimara-caves,culture-indian-rock-cut-caves,Sita Bengra and Jogimara Caves,culture-asi-2024
+culture-indian-rock-cut-caves-arvalem-caves,culture-indian-rock-cut-caves,Arvalem Caves,culture-asi-2024
+culture-indian-rock-cut-caves-mogalarajapuram-caves,culture-indian-rock-cut-caves,Mogalarajapuram Caves,culture-asi-2024
+culture-indian-rock-cut-caves-khadsamla-caves,culture-indian-rock-cut-caves,Khadsamla Caves,culture-asi-2024
+culture-indian-rock-cut-caves-udayagiri-and-khandagiri-caves-odisha,culture-indian-rock-cut-caves,Udayagiri and Khandagiri Caves Odisha,culture-asi-2024
+culture-indian-rock-cut-caves-undavalli-caves,culture-indian-rock-cut-caves,Undavalli Caves,p41-monuments
+culture-indian-buddhist-sites-nalanda-ruins,culture-indian-buddhist-sites,Nalanda ruins,p41-monuments
+culture-indian-buddhist-sites-vikramshila-ruins,culture-indian-buddhist-sites,Vikramshila ruins,p41-monuments
+culture-indian-buddhist-sites-ratnagiri-buddhist-site,culture-indian-buddhist-sites,Ratnagiri Buddhist site,p41-monuments
+culture-indian-palaces-bangalore-palace,culture-indian-palaces,Bangalore Palace,culture-gap-bangalore-palace
+p41-india-monuments-bangalore-palace,p41-india-monuments,Bangalore Palace,culture-gap-bangalore-palace
+culture-indian-palaces-city-palace-jaipur,culture-indian-palaces,City Palace Jaipur,culture-gap-jaipur-city-palace
+p41-india-monuments-city-palace-jaipur,p41-india-monuments,City Palace Jaipur,culture-gap-jaipur-city-palace
+culture-indian-palaces-umaid-bhawan-palace,culture-indian-palaces,Umaid Bhawan Palace,culture-gap-umaid-bhawan
+p41-india-monuments-umaid-bhawan-palace,p41-india-monuments,Umaid Bhawan Palace,culture-gap-umaid-bhawan
+culture-indian-palaces-laxmi-vilas-palace,culture-indian-palaces,Laxmi Vilas Palace,culture-gap-laxmi-vilas
+p41-india-monuments-laxmi-vilas-palace,p41-india-monuments,Laxmi Vilas Palace,culture-gap-laxmi-vilas
+culture-indian-palaces-falaknuma-palace,culture-indian-palaces,Falaknuma Palace,culture-gap-falaknuma
+p41-india-monuments-falaknuma-palace,p41-india-monuments,Falaknuma Palace,culture-gap-falaknuma
+culture-indian-palaces-chowmahalla-palace,culture-indian-palaces,Chowmahalla Palace,culture-gap-chowmahalla
+p41-india-monuments-chowmahalla-palace,p41-india-monuments,Chowmahalla Palace,culture-gap-chowmahalla
+culture-indian-palaces-thirumalai-nayak-palace-madurai,culture-indian-palaces,Thirumalai Nayak Palace Madurai,culture-gap-nayak-mahal
+p41-india-monuments-thirumalai-nayak-palace-madurai,p41-india-monuments,Thirumalai Nayak Palace Madurai,culture-gap-nayak-mahal
+culture-indian-palaces-rambagh-palace-jaipur,culture-indian-palaces,Rambagh Palace Jaipur,culture-gap-rambagh
+p41-india-monuments-rambagh-palace-jaipur,p41-india-monuments,Rambagh Palace Jaipur,culture-gap-rambagh
+culture-indian-palaces-krishnapuram-palace,culture-indian-palaces,Krishnapuram Palace,culture-gap-krishnapuram
+p41-india-monuments-krishnapuram-palace,p41-india-monuments,Krishnapuram Palace,culture-gap-krishnapuram
+culture-indian-buddhist-sites-tawang-monastery,culture-indian-buddhist-sites,Tawang Monastery,culture-gap-tawang
+p41-india-monuments-tawang-monastery,p41-india-monuments,Tawang Monastery,culture-gap-tawang
+culture-indian-buddhist-sites-rumtek-monastery,culture-indian-buddhist-sites,Rumtek Monastery,culture-gap-rumtek
+p41-india-monuments-rumtek-monastery,p41-india-monuments,Rumtek Monastery,culture-gap-rumtek
+culture-indian-buddhist-sites-vishwa-shanti-stupa-rajgir,culture-indian-buddhist-sites,Vishwa Shanti Stupa Rajgir,culture-gap-rajgir-stupa
+p41-india-monuments-vishwa-shanti-stupa-rajgir,p41-india-monuments,Vishwa Shanti Stupa Rajgir,culture-gap-rajgir-stupa
+culture-indian-buddhist-sites-shanti-stupa-leh,culture-indian-buddhist-sites,Shanti Stupa Leh,culture-gap-leh-shanti
+p41-india-monuments-shanti-stupa-leh,p41-india-monuments,Shanti Stupa Leh,culture-gap-leh-shanti
+culture-indian-buddhist-sites-dhauli-shanti-stupa,culture-indian-buddhist-sites,Dhauli Shanti Stupa,culture-gap-dhauli
+p41-india-monuments-dhauli-shanti-stupa,p41-india-monuments,Dhauli Shanti Stupa,culture-gap-dhauli
+culture-indian-rock-cut-caves-sittanavasal-cave-temple,culture-indian-rock-cut-caves,Sittanavasal Cave Temple,culture-gap-sittanavasal
+p41-india-monuments-sittanavasal-cave-temple,p41-india-monuments,Sittanavasal Cave Temple,culture-gap-sittanavasal
+culture-indian-painting-phad-painting,culture-indian-painting,Phad painting,culture-gap-phad
+culture-indian-painting-kalighat-painting,culture-indian-painting,Kalighat painting,culture-gap-kalighat
+culture-indian-painting-pahari-painting,culture-indian-painting,Pahari painting,culture-gap-pahari
+culture-indian-painting-kerala-mural-painting,culture-indian-painting,Kerala mural painting,culture-gap-kerala-mural
+culture-indian-embroidery-aari-embroidery,culture-indian-embroidery,Aari embroidery,culture-gap-aari
+culture-indian-embroidery-kashida-embroidery,culture-indian-embroidery,Kashida embroidery,culture-gap-kashida
+culture-indian-pottery-longpi-pottery,culture-indian-pottery,Longpi pottery,culture-gap-longpi

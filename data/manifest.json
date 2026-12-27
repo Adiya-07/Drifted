@@ -1982,6 +1982,156 @@
       "publisher": "Wikidata contributors",
       "kind": "curated_cc0_structured_data",
       "note": "User-supplied Wikidata export; individual QIDs and editorial decisions in data/candidates/phase73-wikidata-reviewed.csv. Labels and selected spelling variants only; source-generated romanisations not automatically approved."
+    },
+    "culture-census-2011": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "kind": "official_census",
+      "note": "C-16 India 2011: national named mother tongues and language categories, not speaker populations or a complete linguistic taxonomy."
+    },
+    "culture-asi-2024": {
+      "url": "https://asi.nic.in/admin/whatsnew/download/585",
+      "publisher": "Archaeological Survey of India, Government of India",
+      "kind": "official_directory",
+      "note": "January 2024 centrally protected sites. Selected factual identities independently normalized and grouped by named site; not a reproduction of the register."
+    },
+    "culture-gi-2025": {
+      "url": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf",
+      "publisher": "Office of the Controller General of Patents, Designs and Trade Marks, Government of India (ipindia.gov.in)",
+      "kind": "official_register",
+      "note": "Registered GIs as of 31 December 2025. Selected craft facts only; no logos, registration dates or entire register."
+    },
+    "culture-gap-bangalore-palace": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/bengaluru/bangalore-palace.html",
+      "publisher": "Ministry of Tourism, Government of India",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-jaipur-city-palace": {
+      "url": "https://www.tourism.rajasthan.gov.in/city-palace.html",
+      "publisher": "Rajasthan Tourism",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-umaid-bhawan": {
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/jodhpur/umaid-bhawan",
+      "publisher": "Ministry of Tourism, Government of India",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-laxmi-vilas": {
+      "url": "https://vadodara.nic.in/tourist-place/the-lakshmi-vilas-palace/",
+      "publisher": "Vadodara District, Government of Gujarat",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-falaknuma": {
+      "url": "https://www.tourism.telangana.gov.in/attractions/falaknuma-palace",
+      "publisher": "Telangana Tourism",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-chowmahalla": {
+      "url": "https://hyderabad.telangana.gov.in/tourist-place/chowmahalla-palace/",
+      "publisher": "Hyderabad District, Government of Telangana",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-nayak-mahal": {
+      "url": "https://madurai.nic.in/tourist-place/thirumalai-nayak-palace/",
+      "publisher": "Madurai District, Government of Tamil Nadu",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-rambagh": {
+      "url": "https://foundation.rajasthan.gov.in/WeddingsandEvents.aspx",
+      "publisher": "Rajasthan Foundation",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-krishnapuram": {
+      "url": "https://www.keralatourism.org/destination/krishnapuram-palace-kayamkulam/69/",
+      "publisher": "Kerala Tourism",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-tawang": {
+      "url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh/tawang/tawang-monastery",
+      "publisher": "Ministry of Tourism, Government of India",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-rumtek": {
+      "url": "https://gangtokdistrict.nic.in/tourist-place/rumtek-monastery/",
+      "publisher": "Gangtok District, Government of Sikkim",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-rajgir-stupa": {
+      "url": "https://tourism.bihar.gov.in/in/en/home/destinations/nalanda/vishwa-shanti-stupa",
+      "publisher": "Bihar Tourism",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-leh-shanti": {
+      "url": "https://www.incredibleindia.gov.in/en/ladakh/leh/shanti-stupa",
+      "publisher": "Ministry of Tourism, Government of India",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-dhauli": {
+      "url": "https://odishatourism.gov.in/en/places/dhauli-shanti-stupa-dhauli-hills",
+      "publisher": "Odisha Tourism",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-sittanavasal": {
+      "url": "https://www.tnurbantree.tn.gov.in/pudukottai/places-of-interest/",
+      "publisher": "Pudukkottai City Municipal Corporation",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-phad": {
+      "url": "https://www.sangeetnatak.gov.in/public/uploads/events/16478870533957.pdf",
+      "publisher": "Sangeet Natak Akademi",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-kalighat": {
+      "url": "https://www.museumsofindia.gov.in/repository/record/vmh_kol-R4628-16678",
+      "publisher": "Museums of India, Ministry of Culture",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-pahari": {
+      "url": "https://ekbharat.gov.in/images/InstituteActivities/Documents/855820210727185336/REPORT%20%20PAHARI%20PAINTING.pdf",
+      "publisher": "Ek Bharat Shreshtha Bharat",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-kerala-mural": {
+      "url": "https://www.keralatourism.org/shopping-options/shop-mural-paintings-kerala/8/",
+      "publisher": "Kerala Tourism",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-aari": {
+      "url": "https://ignca.gov.in/PDF_data/Report_Mapping_Indian_Textiles.pdf#page=164",
+      "publisher": "Indira Gandhi National Centre for the Arts",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-kashida": {
+      "url": "https://rajshaladarpan.rajasthan.gov.in/SD3/Home/Public2/VocationalSchool/Textbook/12th_Apparel.pdf#page=115",
+      "publisher": "Rajasthan vocational education textbook",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-gap-longpi": {
+      "url": "https://trifed.tribal.gov.in/en/node/576",
+      "publisher": "TRIFED, Ministry of Tribal Affairs",
+      "kind": "official_reference",
+      "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
     }
   },
   "questions": [
@@ -2672,14 +2822,15 @@
       "prompt": "Name a Hindu temple in Tamil Nadu.",
       "category": "religion",
       "scope": "Tamil Nadu",
-      "expected_answers": 20,
-      "as_of": "2026-12-24",
-      "version": 1,
+      "expected_answers": 61,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named Hindu temples in the initial tourism snapshot; report missing eligible temples.",
       "source_ids": [
         "tn-tourism-hills",
         "murugan-six-abodes",
-        "srirangam-tourism"
+        "srirangam-tourism",
+        "culture-asi-2024"
       ],
       "suffixes": [
         "temple",
@@ -3771,13 +3922,14 @@
       "prompt": "Name a language spoken as a mother tongue in India.",
       "category": "culture",
       "scope": "General",
-      "expected_answers": 49,
+      "expected_answers": 198,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Indian languages and established mother tongues recorded in the census count, including non-scheduled languages.",
       "source_ids": [
         "phase4-p4-indian-languages",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "culture-census-2011"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3868,14 +4020,15 @@
       "prompt": "Name a Hindu temple in South India.",
       "category": "religion",
       "scope": "South India",
-      "expected_answers": 66,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 119,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named temple or unambiguous common name; multiple temples sharing a deity need a location.",
       "source_ids": [
         "p41-temples",
         "p41-tourism",
-        "tn-tourism-hills"
+        "tn-tourism-hills",
+        "culture-asi-2024"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3939,12 +4092,13 @@
       "prompt": "Name a traditional saree variety from South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 25,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 32,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named regional weaves or distinct saree styles; not generic colours.",
       "source_ids": [
-        "p41-textiles"
+        "p41-textiles",
+        "culture-gi-2025"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4223,12 +4377,28 @@
       "prompt": "Name a historic monument in India.",
       "category": "culture",
       "scope": "India",
-      "expected_answers": 122,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 218,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named monuments, forts, historic palaces, tombs, temples, archaeological sites and historic structures.",
       "source_ids": [
-        "p41-monuments"
+        "p41-monuments",
+        "culture-asi-2024",
+        "culture-gap-bangalore-palace",
+        "culture-gap-jaipur-city-palace",
+        "culture-gap-umaid-bhawan",
+        "culture-gap-laxmi-vilas",
+        "culture-gap-falaknuma",
+        "culture-gap-chowmahalla",
+        "culture-gap-nayak-mahal",
+        "culture-gap-rambagh",
+        "culture-gap-krishnapuram",
+        "culture-gap-tawang",
+        "culture-gap-rumtek",
+        "culture-gap-rajgir-stupa",
+        "culture-gap-leh-shanti",
+        "culture-gap-dhauli",
+        "culture-gap-sittanavasal"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4277,9 +4447,9 @@
       "prompt": "Name a fort in South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 27,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 55,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named historical forts in the five southern states or Puducherry; a palace without a fort does not count.",
       "source_ids": [
         "p42-tn-forts",
@@ -4287,7 +4457,8 @@
         "p42-tg-forts",
         "p42-ap-forts",
         "p42-ka-forts",
-        "p41-monuments"
+        "p41-monuments",
+        "culture-asi-2024"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4415,12 +4586,13 @@
       "prompt": "Name a traditional craft from South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 41,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 87,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named South Indian craft, textile, traditional craft product or painting style. Examples of a broader craft tradition count only when regionally identifiable.",
       "source_ids": [
-        "p42-crafts"
+        "p42-crafts",
+        "culture-gi-2025"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4803,6 +4975,121 @@
       "suffixes": [],
       "round_pool": "everyday",
       "rotation_focus": "south"
+    },
+    {
+      "id": "culture-indian-painting",
+      "prompt": "Name a traditional Indian painting style.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 26,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Traditional named Indian painting traditions, not individual painters, generic media or modern art movements.",
+      "source_ids": [
+        "culture-gi-2025",
+        "culture-gap-phad",
+        "culture-gap-kalighat",
+        "culture-gap-pahari",
+        "culture-gap-kerala-mural"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-indian-embroidery",
+      "prompt": "Name a traditional Indian embroidery or applique style.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 20,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named embroidery or applique traditions in India; not generic fabrics, garments, or stitch names without a recognized regional tradition.",
+      "source_ids": [
+        "culture-gi-2025",
+        "culture-gap-aari",
+        "culture-gap-kashida"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-indian-pottery",
+      "prompt": "Name a regional Indian pottery or terracotta craft.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 15,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "A named regional tradition of pottery, clay work or terracotta; generic ceramics and unnamed clay objects do not count.",
+      "source_ids": [
+        "culture-gi-2025",
+        "culture-gap-longpi"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-indian-palaces",
+      "prompt": "Name a historic palace in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 40,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named royal or historic residential palace complexes in India, not forts merely because a palace once stood there. Disambiguate identical palace names by locality.",
+      "source_ids": [
+        "culture-asi-2024",
+        "p41-monuments",
+        "culture-gap-bangalore-palace",
+        "culture-gap-jaipur-city-palace",
+        "culture-gap-umaid-bhawan",
+        "culture-gap-laxmi-vilas",
+        "culture-gap-falaknuma",
+        "culture-gap-chowmahalla",
+        "culture-gap-nayak-mahal",
+        "culture-gap-rambagh",
+        "culture-gap-krishnapuram"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-indian-buddhist-sites",
+      "prompt": "Name a historic Buddhist site in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 40,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named historic Buddhist monasteries, stupas, cave complexes and archaeological sites in India. Do not count multiple generic structures within one site as separate entities.",
+      "source_ids": [
+        "culture-asi-2024",
+        "p41-monuments",
+        "culture-gap-tawang",
+        "culture-gap-rumtek",
+        "culture-gap-rajgir-stupa",
+        "culture-gap-leh-shanti",
+        "culture-gap-dhauli"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-indian-rock-cut-caves",
+      "prompt": "Name a historic rock-cut cave complex in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 32,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named historical excavated cave sites and cave temples; not natural caves, and individual caves of a named complex map to that complex only when unambiguous.",
+      "source_ids": [
+        "culture-asi-2024",
+        "p41-monuments",
+        "culture-gap-sittanavasal"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
     }
   ]
 }
