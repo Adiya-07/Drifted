@@ -469,6 +469,38 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual([a["name"] for a in result["candidates"]],["Kumari River"])
         self.assertEqual(synthetic.validate("test","Kumari River")["status"],"accepted")
 
+    def test_temple_suffix_typo_regression(self):
+        qid = "religion-tamil-temples"
+        for raw in ("meenachi amman temple", "meenatchi amman temple",
+                    "meenatchi amman kovil", "meenakshi amman tempe"):
+            with self.subTest(raw=raw):
+                result = self.strict.validate(qid, raw)
+                self.assertEqual(result["status"], "confirm")
+                self.assertEqual(result["candidates"][0]["name"], "Meenakshi Amman Temple")
+        self.assertEqual(self.strict.validate(qid, "Meenakshi Amman Temple")["status"], "accepted")
+        for raw in ("temple", "abcd temple", "taj mahal temple", "ab temple"):
+            with self.subTest(raw=raw):
+                self.assertEqual(self.strict.validate(qid, raw)["status"], "not_found")
+
+    def test_suffix_suggestions_are_scoped_and_conservative(self):
+        answer = {"id": "temple", "name": "Meenakshi Amman Temple",
+                  "aliases": [{"text": "unreviewed alternate temple", "basis": "provisional"}]}
+        synthetic = AnswerMatcher({"questions": [
+            {"id": "temples", "suffixes": ["temple", "kovil"], "answers": [answer]},
+            {"id": "other", "answers": [answer]},
+            {"id": "rivers", "suffixes": ["river"], "answers": [
+                {"id": "kaveri", "name": "Kaveri", "aliases": []}]}]})
+        for raw in ("Meenakshi Amman", "Meenachi Amman kovil"):
+            with self.subTest(raw=raw):
+                result = synthetic.validate("temples", raw)
+                self.assertEqual(result["status"], "confirm")
+                self.assertEqual(result["candidates"][0]["id"], "temple")
+        self.assertEqual(synthetic.validate("other", "Meenakshi Amman")["status"], "not_found")
+        self.assertEqual(synthetic.validate("temples", "unreviewed alternate temple")["status"], "not_found")
+        self.assertEqual(synthetic.validate("rivers", "Kaveri River")["status"], "accepted")
+        self.assertEqual(synthetic.validate("rivers", "Kaverii River")["status"], "confirm")
+        self.assertEqual(synthetic.validate("rivers", "Amazon River")["status"], "not_found")
+
     def test_multiple_typo_candidates_are_not_accepted(self):
         synthetic=AnswerMatcher({"questions":[{"id":"test","answers":[
             {"id":"honey","name":"Honey","aliases":[]},
