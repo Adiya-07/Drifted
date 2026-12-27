@@ -2,7 +2,9 @@
 
 Published dates use their actual frozen challenge. Unpublished dates since the
 numbering origin have an explicitly labelled, separately frozen reconstruction
-from the current planner and catalog. No reconstruction backdates publication.
+from the current planner and catalog. New replays of reconstructed dates may
+use newer question versions while preserving the original question order and
+all previously issued challenge IDs. Published dates are never revised.
 """
 from datetime import date, timedelta
 import json
@@ -19,6 +21,15 @@ CREATE TABLE IF NOT EXISTS archive_reconstructions (
     payload TEXT NOT NULL,
     created_at TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS archive_revisions (
+    revision INTEGER PRIMARY KEY AUTOINCREMENT,
+    day TEXT NOT NULL,
+    digest TEXT NOT NULL UNIQUE,
+    payload TEXT NOT NULL,
+    created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS archive_revisions_day ON archive_revisions(day, revision);
 """
 
 
@@ -68,13 +79,26 @@ def list_dates(db, *, before=None, now=None):
             "next_before": next_before, "timezone": daily.TIMEZONE_NAME}
 
 
-def _load(connection, day):
+def _load(connection, day, challenge_id=None):
     challenge = daily._load_challenge(connection, day)
     if challenge:
         return challenge, "published"
-    row = connection.execute("SELECT * FROM archive_reconstructions WHERE day=?",
-                             (day.isoformat(),)).fetchone()
+    # A replay without a challenge ID opens the latest revision. An existing
+    # replay continues to use its own exact frozen rules and rewards.
+    if challenge_id is None:
+        row = connection.execute(
+            "SELECT * FROM archive_revisions WHERE day=? ORDER BY revision DESC LIMIT 1",
+            (day.isoformat(),)).fetchone()
+    else:
+        row = connection.execute(
+            "SELECT * FROM archive_revisions WHERE day=? AND digest=?",
+            (day.isoformat(), challenge_id)).fetchone()
+    if row is None:
+        row = connection.execute("SELECT * FROM archive_reconstructions WHERE day=?",
+                                 (day.isoformat(),)).fetchone()
     if row:
+        if challenge_id is not None and row["digest"] != challenge_id:
+            return None, None
         if rarity._digest(row["payload"]) != row["digest"]:
             raise ValueError("Archive integrity check failed")
         payload = json.loads(row["payload"])
@@ -84,23 +108,25 @@ def _load(connection, day):
     return None, None
 
 
+def _freeze_slot(connection, catalog, qid):
+    q = rarity._question(catalog, qid)
+    frozen = rarity._freeze(connection, catalog, qid)
+    slot = {"question_id": qid, "question_version": q["version"],
+            "snapshot_id": frozen["snapshot_id"], "ranked": frozen["ranked"],
+            "prompt": q["prompt"], "category": daily.question_category(q)}
+    if frozen["sample_size"] < estimates.FULL_MEASURED_SAMPLE:
+        tiers = estimates.for_question(q)
+        if tiers:
+            slot["recognition_estimates"] = {aid: estimates.receipt(tiers, aid) for aid in tiers}
+            slot["reward_policy"] = estimates.CALIBRATION_POLICY
+    return slot
+
+
 def _reconstruct(connection, catalog, day, instant):
     if day < ORIGIN:
         raise ValueError("Archive date is unavailable")
     ids = daily._planned_questions(connection, catalog, day)
-    slots = []
-    for qid in ids:
-        q = rarity._question(catalog, qid)
-        frozen = rarity._freeze(connection, catalog, qid)
-        slot = {"question_id": qid, "question_version": q["version"],
-                "snapshot_id": frozen["snapshot_id"], "ranked": frozen["ranked"],
-                "prompt": q["prompt"], "category": daily.question_category(q)}
-        if frozen["sample_size"] < estimates.FULL_MEASURED_SAMPLE:
-            tiers = estimates.for_question(q)
-            if tiers:
-                slot["recognition_estimates"] = {aid: estimates.receipt(tiers, aid) for aid in tiers}
-                slot["reward_policy"] = estimates.CALIBRATION_POLICY
-        slots.append(slot)
+    slots = [_freeze_slot(connection, catalog, qid) for qid in ids]
     payload = {"day": day.isoformat(), "policy": daily.DAILY_POLICY,
                "timezone": daily.TIMEZONE_NAME, "question_duration_seconds": daily.QUESTION_DURATION,
                "slots": slots}
@@ -108,6 +134,34 @@ def _reconstruct(connection, catalog, day, instant):
     digest = rarity._digest(encoded)
     connection.execute("INSERT INTO archive_reconstructions VALUES(?,?,?,?)",
                        (day.isoformat(), digest, encoded, daily._stamp(instant)))
+    return {**payload, "challenge_id": digest}
+
+
+def _refresh_reconstruction(connection, catalog, challenge, instant):
+    """Freeze a new revision only when a same-prompt catalog version increases.
+
+    Leave the original base row, prior revisions and unchanged slot snapshots
+    intact; a deployment rollback does not downgrade previously frozen replays.
+    """
+    questions = {q["id"]: q for q in catalog["questions"]}
+    slots = []
+    changed = False
+    for slot in challenge["slots"]:
+        q = questions.get(slot["question_id"])
+        if q and q["version"] > slot["question_version"] and q["prompt"] == slot["prompt"]:
+            slots.append(_freeze_slot(connection, catalog, q["id"]))
+            changed = True
+        else:
+            slots.append(slot)
+    if not changed:
+        return challenge
+    payload = {k: v for k, v in challenge.items() if k != "challenge_id"}
+    payload["slots"] = slots
+    encoded = rarity._json(payload)
+    digest = rarity._digest(encoded)
+    connection.execute(
+        "INSERT INTO archive_revisions(day,digest,payload,created_at) VALUES(?,?,?,?)",
+        (payload["day"], digest, encoded, daily._stamp(instant)))
     return {**payload, "challenge_id": digest}
 
 
@@ -121,6 +175,8 @@ def start(db, catalog, day, *, now=None):
         if challenge is None:
             challenge = _reconstruct(connection, catalog, day, instant)
             source = "reconstructed"
+        elif source == "reconstructed":
+            challenge = _refresh_reconstruction(connection, catalog, challenge, instant)
         questions = [daily._active_question(connection, challenge, position)
                      for position in range(1, len(challenge["slots"])+1)]
     return {"date": day.isoformat(), "source": source, "challenge_id": challenge["challenge_id"],
@@ -128,7 +184,7 @@ def start(db, catalog, day, *, now=None):
 
 
 def _slot(connection, day, challenge_id, position):
-    challenge, _ = _load(connection, day)
+    challenge, _ = _load(connection, day, challenge_id)
     if challenge is None or challenge["challenge_id"] != challenge_id:
         raise ValueError("Open this archive dive first")
     if type(position) is not int or not 1 <= position <= len(challenge["slots"]):

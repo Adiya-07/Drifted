@@ -10868,7 +10868,7 @@
       }
     },
     "p7-fabrics": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p7-fabrics-cotton": "common",
         "p7-fabrics-silk": "common",
@@ -10917,7 +10917,38 @@
         "p7-fabrics-pongee": "kodi",
         "p7-fabrics-baize": "kodi",
         "p7-fabrics-buckram": "kodi",
-        "p7-fabrics-wool": "common"
+        "p7-fabrics-wool": "common",
+        "p7-fabrics-jute": "familiar",
+        "p7-fabrics-hessian": "deep_cut",
+        "p7-fabrics-sacking-cloth": "deep_cut",
+        "p7-fabrics-synthetic-fabric": "common",
+        "p7-fabrics-mixed-fabric": "common",
+        "p7-fabrics-natural-fabric": "common",
+        "p7-fabrics-acrylic": "familiar",
+        "p7-fabrics-polypropylene": "deep_cut",
+        "p7-fabrics-polycotton": "familiar",
+        "p7-fabrics-polyviscose": "deep_cut",
+        "p7-fabrics-hemp": "rare",
+        "p7-fabrics-modal": "rare",
+        "p7-fabrics-lyocell": "deep_cut",
+        "p7-fabrics-acetate": "deep_cut",
+        "p7-fabrics-cupro": "kodi",
+        "p7-fabrics-pique": "deep_cut",
+        "p7-fabrics-quilted-fabric": "rare",
+        "p7-fabrics-tapestry-fabric": "deep_cut",
+        "p7-fabrics-tissue-fabric": "rare",
+        "p7-fabrics-velveteen": "deep_cut",
+        "p7-fabrics-voile": "deep_cut",
+        "p7-fabrics-herringbone": "deep_cut",
+        "p7-fabrics-ikat": "rare",
+        "p7-fabrics-gauze": "rare",
+        "p7-fabrics-net-fabric": "familiar",
+        "p7-fabrics-nainsook": "kodi",
+        "p7-fabrics-serge": "deep_cut",
+        "p7-fabrics-shantung": "kodi",
+        "p7-fabrics-silesia": "kodi",
+        "p7-fabrics-broadcloth": "deep_cut",
+        "p7-fabrics-knitted-fabric": "common"
       }
     },
     "p7-rooms": {

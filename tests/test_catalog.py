@@ -55,13 +55,13 @@ class CatalogTests(unittest.TestCase):
             "p42-t20-teams":25, "p5-clothing-brands":96, "p5-elements":118, "p5-india-hill-stations":53,
             "p5-trousers-shorts":52, "p6-cheeses":35, "p6-containers":52, "p6-household-appliances":44,
             "p6-human-bones":52, "p6-jobs":73, "p6-pasta-shapes":22, "p6-sports-equipment":59,
-            "p7-cakes":43, "p7-fabrics":48, "p7-paper":36, "p7-rooms":45, "p7-south-crops":87,
+            "p7-cakes":43, "p7-fabrics":79, "p7-paper":36, "p7-rooms":45, "p7-south-crops":87,
             "p6-toys":33, "religion-tamil-temples":20, "religion-vishnu-avatars":11,
         }
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 10409)
-        self.assertEqual(audit(self.catalog)["total_aliases"], 5734)
+        self.assertEqual(audit(self.catalog)["total_answers"], 10440)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 5935)
 
     def test_phase5_new_catalog_regressions(self):
         from engine.estimates import for_question

@@ -1894,6 +1894,46 @@
       "publisher": "Hema Raghavendra, Vegetarian Recipes",
       "kind": "reference_directory",
       "note": "Distinct chana dal payasam; Tamil, Telugu and Kannada names."
+    },
+    "p72-jute": {
+      "url": "https://www.technotex.gov.in/technotex/Domestic%20Technical%20Textile%20Industry.pdf",
+      "publisher": "Ministry of Textiles, Government of India",
+      "kind": "technical_textile_report"
+    },
+    "p72-synthetics": {
+      "url": "https://textileexchange.org/glossary/synthetic-fiber/",
+      "publisher": "Textile Exchange",
+      "kind": "industry_glossary"
+    },
+    "p72-blends": {
+      "url": "https://www.textileschool.com/314/blended-fiber-analysis/",
+      "publisher": "Textile School",
+      "kind": "textile_education"
+    },
+    "p72-blend-types": {
+      "url": "https://www.textileschool.com/159/advantages-of-blended-fabrics/",
+      "publisher": "Textile School",
+      "kind": "textile_education"
+    },
+    "p72-cellulosics": {
+      "url": "https://textileexchange.org/glossary/manmade-cellulosic-fibers-mmcs/",
+      "publisher": "Textile Exchange",
+      "kind": "industry_glossary"
+    },
+    "p72-woven": {
+      "url": "https://cbseacademic.nic.in/web_material/publication/cbse/35WovenTextileTeacherXI.pdf",
+      "publisher": "CBSE",
+      "kind": "textile_education"
+    },
+    "p72-bis": {
+      "url": "https://law.resource.org/pub/in/bis/S12/is.2364.1987.pdf",
+      "publisher": "Bureau of Indian Standards",
+      "kind": "textile_glossary"
+    },
+    "p72-sdsu": {
+      "url": "https://extension.sdstate.edu/sites/default/files/2026-03/S-0031-01-03-05-2026.pdf",
+      "publisher": "South Dakota State University Extension",
+      "kind": "textile_education"
     }
   },
   "questions": [
@@ -4601,12 +4641,20 @@
       "prompt": "Name a type of fabric.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 48,
+      "expected_answers": 79,
       "as_of": "2026-12-27",
-      "version": 1,
-      "accepted_scope": "Recognized textile fabrics and materials used as cloth; not clothing items or a colour.",
+      "version": 2,
+      "accepted_scope": "Recognized cloth, textile fibre/material, fabric construction or broad material category (such as synthetic or blended fabric); not a clothing item, colour or generic word for cloth.",
       "source_ids": [
-        "p6-wordnet"
+        "p6-wordnet",
+        "p72-jute",
+        "p72-synthetics",
+        "p72-blends",
+        "p72-blend-types",
+        "p72-cellulosics",
+        "p72-woven",
+        "p72-bis",
+        "p72-sdsu"
       ],
       "suffixes": [],
       "round_pool": "everyday",
