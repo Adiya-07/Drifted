@@ -1,0 +1,86 @@
+{
+  "airports.csv": {
+    "source_url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+    "status": "downloaded",
+    "bytes": 12794777,
+    "sha256": "ee6189b7f993f706271d5b12b9b8fd867c5676bb1d9d33b992a04985a71e909a",
+    "content_type": "text/csv; charset=utf-8"
+  },
+  "regions.csv": {
+    "source_url": "https://davidmegginson.github.io/ourairports-data/regions.csv",
+    "status": "downloaded",
+    "bytes": 485515,
+    "sha256": "bc2847233583793e987545674407e44bf898d7b1baaeea798cb07dd37da4a503",
+    "content_type": "text/csv; charset=utf-8"
+  },
+  "wordnet.zip": {
+    "source_url": "https://en-word.net/static/english-wordnet-2026-json.zip",
+    "status": "downloaded",
+    "bytes": 9392609,
+    "sha256": "126d271824ccfb57a991bbdfdf4d73b2662bda54b461a010b1aed83eb2a04597",
+    "content_type": "application/zip"
+  },
+  "food101.zip": {
+    "source_url": "https://www.kaggle.com/api/v1/datasets/download/nehaprabhavalkar/indian-food-101",
+    "status": "downloaded",
+    "bytes": 6951,
+    "sha256": "faf5c9e4e1095e6e66ed7ea6f1fe1f9da220aaa7efd263b7981f8f2137373cb2",
+    "content_type": "application/zip"
+  },
+  "indian-recipes.zip": {
+    "source_url": "https://www.kaggle.com/api/v1/datasets/download/sukhmandeepsinghbrar/indian-food-dataset",
+    "status": "downloaded",
+    "bytes": 4422488,
+    "sha256": "34147ac4a947c93e658428d33f9e071a502a31ff271afbedcdfc2f2709569fc2",
+    "content_type": "application/zip"
+  },
+  "mendeley-recipes.csv": {
+    "source_url": "https://data.mendeley.com/public-files/datasets/xsphgmmh7b/files/6fb5ae32-a815-4b8f-9d68-8d512227eac8/file_downloaded",
+    "status": "downloaded",
+    "bytes": 24151935,
+    "sha256": "273f8d45f41aca9af0396dda07af137c68c7387a1506992904144b944c4346be",
+    "content_type": "application/vnd.ms-excel"
+  },
+  "tam.zip": {
+    "source_url": "https://huggingface.co/datasets/ai4bharat/Aksharantar/resolve/main/tam.zip",
+    "status": "downloaded",
+    "bytes": 97129851,
+    "sha256": "d019cffcdc2264870a96b8ffaea0b66a3b175c8c7d56c095d9f6dd4bbeb313a2",
+    "content_type": "application/zip"
+  },
+  "mal.zip": {
+    "source_url": "https://huggingface.co/datasets/ai4bharat/Aksharantar/resolve/main/mal.zip",
+    "status": "downloaded",
+    "bytes": 130628425,
+    "sha256": "182a7c4e30cb6144e35accdddb5669c6001bc18d68184dec2ec34cdc8a6cce09",
+    "content_type": "application/zip"
+  },
+  "tel.zip": {
+    "source_url": "https://huggingface.co/datasets/ai4bharat/Aksharantar/resolve/main/tel.zip",
+    "status": "downloaded",
+    "bytes": 72402915,
+    "sha256": "08f1c2841f4d02fcc2a56362f7760ec16fc52d8a199029c68d44024ab0d22c1a",
+    "content_type": "application/zip"
+  },
+  "kan.zip": {
+    "source_url": "https://huggingface.co/datasets/ai4bharat/Aksharantar/resolve/main/kan.zip",
+    "status": "downloaded",
+    "bytes": 87634360,
+    "sha256": "a0c18fa0a8bf06b34d413b09c3e7b9505b74ba3f7f1fa2ae724793fc3fc7d650",
+    "content_type": "application/zip"
+  },
+  "houseobj-train.parquet": {
+    "source_url": "https://huggingface.co/datasets/chandrabhuma/HouseObj_VQA/resolve/d2a5f98d3b0660e5c770a820f293e31df8adcae3/data/train-00000-of-00001.parquet",
+    "status": "downloaded",
+    "bytes": 22400729,
+    "sha256": "605c4bb5abaf592b1366f897ce1388b421b6fac531c6a2e06a9e39cf41e4dbc0",
+    "content_type": "application/octet-stream"
+  },
+  "houseobj-test.parquet": {
+    "source_url": "https://huggingface.co/datasets/chandrabhuma/HouseObj_VQA/resolve/d2a5f98d3b0660e5c770a820f293e31df8adcae3/data/test-00000-of-00001.parquet",
+    "status": "downloaded",
+    "bytes": 5957931,
+    "sha256": "2cbe5c8d0049feb9edfeec5a8397428d8f652e8292bf99bd5f458c37c87cef5e",
+    "content_type": "application/octet-stream"
+  }
+}

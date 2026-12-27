@@ -2,9 +2,9 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 4.5 — Beta corrections and answer exploration
+## Current milestone: Phase 6 — Reviewed public dataset expansion
 
-The catalog contains 131 date-versioned questions, 8,040 canonical answers and 4,646 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 143 date-versioned questions, 9,434 canonical answers and 5,347 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -26,6 +26,16 @@ The catalog contains 131 date-versioned questions, 8,040 canonical answers and 4
 These new questions use the lead feature director credit, or original music composition (including guest song and background score credits). Producer/writer-only roles, singing-only credits and recycled tracks alone are not eligible. The date and original language filters are explicit. For example, Eega and Naan Ee share one film ID, while Yuva and Aayutha Ezhuthu are separately filmed productions. Kundapura Kannada is included for Ravi Basrur, and feature-length anthology segments are included for Anirudh.
 
 The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
+
+## Phase 6 — Public dataset expansion
+
+Eight new broad question types (pasta, cheese, human bones, professions, household
+appliances, toys, sports equipment and storage containers), 958 new canonical
+entries, and 482 aliases, including 226 selective Tamil, Malayalam, Telugu and
+Kannada romanizations. Existing answers keep their stable identity; alternative
+spellings earn the same rarity as the canonical answer. Only approved entries
+from the candidate pack are active. Estimated rarity is editorial and remains
+separate from measured player statistics. See [Phase 6 review and attribution](docs/phase-6-public-datasets.md).
 
 ## Phase 4.5 — Beta corrections and answer exploration
 

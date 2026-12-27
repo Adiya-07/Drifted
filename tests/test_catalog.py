@@ -19,57 +19,48 @@ class CatalogTests(unittest.TestCase):
         cls.strict = AnswerMatcher(cls.catalog)
 
     def test_counts(self):
-        expected = {"district-tn":38,"district-kl":14,"district-ka":31,"district-ap":28,"district-tg":33,
-                    "cinema-rajinikanth":47,"cinema-dulquer-salmaan":28,
-                    "cinema-puneeth-rajkumar":34,"cinema-allu-arjun":24,
-                    "cinema-mani-ratnam":29,"cinema-ss-rajamouli":12,
-                    "cinema-jeethu-joseph":19,"cinema-upendra":11,
-                    "cinema-anirudh-ravichander":39,"cinema-sushin-shyam":27,
-                    "cinema-ravi-basrur":27,"cinema-devi-sri-prasad":24,
-                    "cinema-tamil-2024":218,"cinema-telugu-2024":253,
-                    "cinema-malayalam-2024":229,"cinema-kannada-2024":208,
-                    "geo-indian-states":28,"geo-south-hill-stations":22,"geo-major-rivers":6,
-                    "music-carnatic-instruments":8,"music-male-playback-award":37,
-                    "music-female-playback-award":33,"food-kerala-sadya":22,
-                    "food-south-breakfast":21,"culture-classical-dance":8,
-                    "culture-harvest-festivals":6,"religion-vishnu-avatars":11,
-                    "religion-tamil-temples":20,"lifestyle-chennai-malls":23,
-                    "lifestyle-south-indian-restaurants":40,
-                    "casual-asia":50,"casual-clothing":124,"casual-drinks":90,"casual-europe":52,
-                    "casual-film-crew":72,"casual-film-genres":57,"casual-flowers":86,
-                    "casual-footwear-types":61,"casual-fruits":83,"casual-indian-festivals":77,
-                    "casual-indian-snacks":101,"casual-indian-sweets":86,"casual-instruments":91,
-                    "casual-kitchen":85,"casual-pets":67,"casual-spices-herbs":69,
-                    "casual-sports":101,"casual-stationery-items":81,"casual-vegetables":78,
-                    "casual-vehicles":70,
-                    "p4-africa":54,"p4-bags":35,"p4-birds":52,"p4-board-games":39,
-                    "p4-breads":36,"p4-breakfast-india":46,"p4-card-games":37,"p4-cleaning":36,
-                    "p4-dairy":35,"p4-dog-breeds":43,"p4-dosa-types":35,"p4-egg-dishes":36,
-                    "p4-fish":61,"p4-furniture":36,"p4-game-genres":44,"p4-gemstones":39,
-                    "p4-grooming":37,"p4-hand-tools":37,"p4-headwear":37,"p4-ice-cream":38,
-                    "p4-indian-dances":93,"p4-indian-garments":57,"p4-indian-languages":49,"p4-indian-rivers":58,
-                    "p4-insects":40,"p4-jewellery":31,"p4-marine-animals":48,"p4-music-genres":48,
-                    "p4-north-america":23,"p4-nuts-seeds":30,"p4-pulses":32,"p4-reptiles":38,
-                    "p4-rice-dishes":37,"p4-sauces":37,"p4-south-districts":144,"p4-state-capitals":27,
-                    "p4-trees":41,"p4-tv-genres":41,"p4-wild-mammals":49,
-                    "p41-india-breads":50,"p41-india-cities":557,"p41-india-cricketers":191,
-                    "p41-india-deities":93,"p41-india-monuments":122,"p41-india-parks":98,
-                    "p41-south-actors":235,"p41-south-actresses":185,"p41-south-chutneys":35,
-                    "p41-south-cities":158,"p41-south-coast":58,"p41-south-composers":118,
-                    "p41-south-curries":62,"p41-south-dances":58,"p41-south-directors":229,
-                    "p41-south-festivals":56,"p41-south-games":28,"p41-south-rice":41,
-                    "p41-south-rivers":54,"p41-south-sarees":25,"p41-south-singers":147,
-                    "p41-south-snacks":61,"p41-south-sweets":55,"p41-south-temples":66,
-                    "p42-biryani":23,"p42-ipl-teams":15,"p42-south-airports":27,
-                    "p42-south-crafts":41,"p42-south-forts":27,"p42-south-idli":25,
-                    "p42-south-instruments":36,"p42-south-lakes":39,"p42-south-malls":42,
-                    "p42-south-payasam":20,"p42-south-pickles":26,"p42-south-waterfalls":63,
-                    "p42-t20-teams":25, "p5-clothing-brands":96, "p5-elements":118,
-                    "p5-india-hill-stations":53, "p5-trousers-shorts":43}
+        expected = {
+            "casual-asia":50, "casual-clothing":132, "casual-drinks":105, "casual-europe":52,
+            "casual-film-crew":72, "casual-film-genres":57, "casual-flowers":100, "casual-footwear-types":69,
+            "casual-fruits":100, "casual-indian-festivals":77, "casual-indian-snacks":120, "casual-indian-sweets":110,
+            "casual-instruments":103, "casual-kitchen":110, "casual-pets":67, "casual-spices-herbs":74,
+            "casual-sports":107, "casual-stationery-items":95, "casual-vegetables":90, "casual-vehicles":77,
+            "cinema-allu-arjun":24, "cinema-anirudh-ravichander":39, "cinema-devi-sri-prasad":24, "cinema-dulquer-salmaan":28,
+            "cinema-jeethu-joseph":19, "cinema-kannada-2024":208, "cinema-malayalam-2024":229, "cinema-mani-ratnam":29,
+            "cinema-puneeth-rajkumar":34, "cinema-rajinikanth":47, "cinema-ravi-basrur":27, "cinema-ss-rajamouli":12,
+            "cinema-sushin-shyam":27, "cinema-tamil-2024":218, "cinema-telugu-2024":253, "cinema-upendra":11,
+            "culture-classical-dance":8, "culture-harvest-festivals":6, "district-ap":28, "district-ka":31,
+            "district-kl":14, "district-tg":33, "district-tn":38, "food-kerala-sadya":22,
+            "food-south-breakfast":38, "geo-indian-states":28, "geo-major-rivers":6, "geo-south-hill-stations":22,
+            "lifestyle-chennai-malls":23, "lifestyle-south-indian-restaurants":40, "music-carnatic-instruments":8, "music-female-playback-award":33,
+            "music-male-playback-award":37, "p4-africa":54, "p4-bags":45, "p4-birds":65,
+            "p4-board-games":42, "p4-breads":65, "p4-breakfast-india":66, "p4-card-games":48,
+            "p4-cleaning":43, "p4-dairy":52, "p4-dog-breeds":49, "p4-dosa-types":42,
+            "p4-egg-dishes":36, "p4-fish":77, "p4-furniture":46, "p4-game-genres":44,
+            "p4-gemstones":54, "p4-grooming":40, "p4-hand-tools":57, "p4-headwear":52,
+            "p4-ice-cream":38, "p4-indian-dances":93, "p4-indian-garments":57, "p4-indian-languages":49,
+            "p4-indian-rivers":58, "p4-insects":43, "p4-jewellery":40, "p4-marine-animals":48,
+            "p4-music-genres":48, "p4-north-america":23, "p4-nuts-seeds":37, "p4-pulses":35,
+            "p4-reptiles":47, "p4-rice-dishes":51, "p4-sauces":53, "p4-south-districts":144,
+            "p4-state-capitals":27, "p4-trees":51, "p4-tv-genres":41, "p4-wild-mammals":49,
+            "p41-india-breads":61, "p41-india-cities":557, "p41-india-cricketers":191, "p41-india-deities":93,
+            "p41-india-monuments":122, "p41-india-parks":98, "p41-south-actors":235, "p41-south-actresses":185,
+            "p41-south-chutneys":49, "p41-south-cities":158, "p41-south-coast":58, "p41-south-composers":118,
+            "p41-south-curries":92, "p41-south-dances":58, "p41-south-directors":229, "p41-south-festivals":56,
+            "p41-south-games":28, "p41-south-rice":45, "p41-south-rivers":54, "p41-south-sarees":25,
+            "p41-south-singers":147, "p41-south-snacks":76, "p41-south-sweets":68, "p41-south-temples":66,
+            "p42-biryani":23, "p42-ipl-teams":15, "p42-south-airports":27, "p42-south-crafts":41,
+            "p42-south-forts":27, "p42-south-idli":35, "p42-south-instruments":36, "p42-south-lakes":39,
+            "p42-south-malls":42, "p42-south-payasam":24, "p42-south-pickles":28, "p42-south-waterfalls":63,
+            "p42-t20-teams":25, "p5-clothing-brands":96, "p5-elements":118, "p5-india-hill-stations":53,
+            "p5-trousers-shorts":52, "p6-cheeses":35, "p6-containers":52, "p6-household-appliances":44,
+            "p6-human-bones":52, "p6-jobs":73, "p6-pasta-shapes":22, "p6-sports-equipment":59,
+            "p6-toys":33, "religion-tamil-temples":20, "religion-vishnu-avatars":11,
+        }
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 8476)
-        self.assertEqual(audit(self.catalog)["total_aliases"], 4865)
+        self.assertEqual(audit(self.catalog)["total_answers"], 9434)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 5347)
 
     def test_phase5_new_catalog_regressions(self):
         from engine.estimates import for_question
@@ -123,7 +114,7 @@ class CatalogTests(unittest.TestCase):
     def test_coimbatore_airport_aliases_share_one_answer(self):
         from engine.estimates import for_question
         q = next(q for q in self.catalog["questions"] if q["id"] == "p42-south-airports")
-        self.assertEqual(q["version"], 2)
+        self.assertEqual(q["version"], 3)
         ids = set()
         for alias in ("Sitra Airport", "Sitra International Airport", "Coimbatore Airport", "CJB"):
             result = self.strict.validate(q["id"], alias)
