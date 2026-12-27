@@ -5145,3 +5145,631 @@ p7-fabrics-buckram,Buckram fabric,reviewed
 p7-fabrics-buckram,Buckram cloth,reviewed
 p7-fabrics-wool,Wool fabric,reviewed
 p7-fabrics-wool,Wool cloth,reviewed
+casual-fruits-mango,आम,reviewed
+casual-fruits-mango,maavina hannu,reviewed
+casual-fruits-apple,सेब,reviewed
+casual-fruits-apple,seb,reviewed
+casual-fruits-banana,केला,reviewed
+casual-fruits-orange,संतरा,reviewed
+casual-fruits-orange,ஆரஞ்சுப் பழம்,reviewed
+casual-fruits-orange,ഓറഞ്ച്,reviewed
+casual-fruits-orange,నారింజ,reviewed
+casual-fruits-orange,ಕಿತ್ತಳೆ,reviewed
+casual-fruits-orange,santra,reviewed
+casual-fruits-orange,kittale,reviewed
+casual-fruits-orange,narinja,reviewed
+casual-fruits-grape,திராட்சை,reviewed
+casual-fruits-grape,മുന്തിരിങ്ങ,reviewed
+casual-fruits-grape,ద్రాక్ష,reviewed
+casual-fruits-grape,ದ್ರಾಕ್ಷಿ,reviewed
+casual-fruits-grape,thiratchai,reviewed
+casual-fruits-watermelon,तरबूज,reviewed
+casual-fruits-watermelon,தர்ப்பூசணி,reviewed
+casual-fruits-watermelon,തണ്ണിമത്തൻ,reviewed
+casual-fruits-watermelon,పుచ్చకాయ,reviewed
+casual-fruits-watermelon,ಕಲ್ಲಂಗಡಿ,reviewed
+casual-fruits-watermelon,tharpoosani,reviewed
+casual-fruits-watermelon,thannimathan,reviewed
+casual-fruits-watermelon,puchakaya,reviewed
+casual-fruits-pineapple,अनानास,reviewed
+casual-fruits-pineapple,அன்னாசிப்பழம்,reviewed
+casual-fruits-pineapple,കൈതച്ചക്ക,reviewed
+casual-fruits-pineapple,అనాసపండు,reviewed
+casual-fruits-pineapple,ಅನಾನಸ್,reviewed
+casual-fruits-pineapple,kaithachakka,reviewed
+casual-fruits-pineapple,anasa pandu,reviewed
+casual-fruits-guava,अमरूद,reviewed
+casual-fruits-guava,கொய்யாப்பழம்,reviewed
+casual-fruits-guava,പേരക്ക,reviewed
+casual-fruits-guava,జామపండు,reviewed
+casual-fruits-guava,ಸೀಬೆಹಣ್ಣು,reviewed
+casual-fruits-papaya,पपीता,reviewed
+casual-fruits-papaya,பப்பாளிப்பழம்,reviewed
+casual-fruits-papaya,പപ്പായ,reviewed
+casual-fruits-papaya,బొప్పాయి,reviewed
+casual-fruits-papaya,ಪರಂಗಿ ಹಣ್ಣು,reviewed
+casual-fruits-papaya,boppayi,reviewed
+casual-fruits-pomegranate,अनार,reviewed
+casual-fruits-pomegranate,மாதுளை,reviewed
+casual-fruits-pomegranate,മാതളനാരങ്ങ,reviewed
+casual-fruits-pomegranate,దానిమ్మ,reviewed
+casual-fruits-pomegranate,ದಾಳಿಂಬೆ,reviewed
+casual-fruits-pomegranate,mathulai,reviewed
+casual-fruits-pomegranate,mathulai pazham,reviewed
+casual-fruits-pomegranate,dalimbe,reviewed
+casual-fruits-jackfruit,कटहल,reviewed
+casual-fruits-coconut,नारियल,reviewed
+casual-fruits-coconut,தேங்காய்,reviewed
+casual-fruits-coconut,തേങ്ങ,reviewed
+casual-fruits-coconut,కొబ్బరికాయ,reviewed
+casual-fruits-coconut,ತೆಂಗಿನಕಾಯಿ,reviewed
+casual-fruits-coconut,kobbarikaya,reviewed
+casual-fruits-coconut,tenginakayi,reviewed
+casual-fruits-pear,नाशपाती,reviewed
+casual-fruits-pear,பேரிக்காய்,reviewed
+casual-fruits-pear,പിയർ,reviewed
+casual-fruits-pear,nashpati,reviewed
+casual-fruits-pear,perikkai,reviewed
+casual-fruits-kiwi,कीवी फल,reviewed
+casual-fruits-kiwi,கிவி பழம்,reviewed
+casual-fruits-kiwi,കിവി പഴം,reviewed
+casual-fruits-kiwi,కివీ పండు,reviewed
+casual-fruits-kiwi,ಕೀವಿಹಣ್ಣು,reviewed
+casual-fruits-strawberry,ஸ்ட்ராபெர்ரி,reviewed
+casual-fruits-strawberry,സ്ട്രോബെറി,reviewed
+casual-fruits-strawberry,స్ట్రాబెర్రీ,reviewed
+casual-fruits-strawberry,ಸ್ಟ್ರಾಬೆರಿ,reviewed
+casual-fruits-custard-apple,சீத்தாப்பழம்,reviewed
+casual-fruits-custard-apple,സീതപ്പഴം,reviewed
+casual-fruits-date,பேரீச்சம்பழம்,reviewed
+casual-fruits-date,ഈന്തപ്പഴം,reviewed
+casual-fruits-date,ಖರ್ಜೂರದ ಹಣ್ಣು,reviewed
+casual-fruits-date,eenthapazham,reviewed
+casual-fruits-date,kharjoora,reviewed
+casual-fruits-dragon-fruit,டிராகன் பழம்,reviewed
+casual-fruits-dragon-fruit,ഡ്രാഗൺ പഴം,reviewed
+casual-fruits-dragon-fruit,డ్రాగన్ పండు,reviewed
+casual-fruits-dragon-fruit,ಡ್ರ್ಯಾಗನ್ ಹಣ್ಣು,reviewed
+casual-fruits-apricot,खुबानी,reviewed
+casual-fruits-apricot,kubani,reviewed
+casual-fruits-apricot,khubani,reviewed
+casual-fruits-rambutan,റമ്പൂട്ടാൻ,reviewed
+casual-fruits-rambutan,రేంబుటాన్,reviewed
+casual-fruits-star-fruit,விளிம்பிப்பழம்,reviewed
+casual-fruits-star-fruit,kamrak,reviewed
+casual-fruits-tamarind,इमली,reviewed
+casual-fruits-tamarind,புளி,reviewed
+casual-fruits-tamarind,പുളി,reviewed
+casual-fruits-tamarind,చింతకాయ,reviewed
+casual-fruits-tamarind,ಹುಣಸೆಹಣ್ಣು,reviewed
+casual-fruits-tamarind,chintakaya,reviewed
+casual-fruits-tamarind,hunase hannu,reviewed
+casual-fruits-pomelo,பம்ப்ளிமாஸ்,reviewed
+casual-fruits-pomelo,pambalimas,reviewed
+casual-fruits-soursop,முள் சீத்தா,reviewed
+casual-fruits-soursop,മുള്ളൻച്ചക്ക,reviewed
+casual-fruits-soursop,lakshmana phalam,reviewed
+casual-fruits-soursop,mullu seetha,reviewed
+casual-fruits-durian,டுரியான்,reviewed
+casual-fruits-durian,ഡുറിയാൻ,reviewed
+casual-fruits-durian,రాజపనస,reviewed
+casual-fruits-wd-q379747,tree tomato,reviewed
+casual-fruits-wd-q2617260,goji,reviewed
+casual-fruits-wd-q2617260,wolfberry,reviewed
+casual-vegetables-potato,आलू,reviewed
+casual-vegetables-potato,bangaladumpa,reviewed
+casual-vegetables-tomato,टमाटर,reviewed
+casual-vegetables-tomato,takkali,reviewed
+casual-vegetables-carrot,गाजर,reviewed
+casual-vegetables-carrot,കാരറ്റ്,reviewed
+casual-vegetables-carrot,క్యారట్,reviewed
+casual-vegetables-carrot,ಗಜ್ಜರಿ,reviewed
+casual-vegetables-carrot,gajar,reviewed
+casual-vegetables-carrot,gajjari,reviewed
+casual-vegetables-onion,प्याज,reviewed
+casual-vegetables-onion,ഉള്ളി,reviewed
+casual-vegetables-beetroot,चुकंदर,reviewed
+casual-vegetables-beetroot,பீட்ரூட்,reviewed
+casual-vegetables-beetroot,ബീറ്റ്റൂട്ട്,reviewed
+casual-vegetables-beetroot,బీటుదుంప,reviewed
+casual-vegetables-beetroot,ಬೀಟ್ರೂಟ್,reviewed
+casual-vegetables-beetroot,chukandar,reviewed
+casual-vegetables-beetroot,beet dumpa,reviewed
+casual-vegetables-broccoli,ப்ரோக்கோலி,reviewed
+casual-vegetables-broccoli,ബ്രോക്കോളി,reviewed
+casual-vegetables-broccoli,బ్రొక్కొలి,reviewed
+casual-vegetables-okra,भिंडी,reviewed
+casual-vegetables-okra,வெண்டைக்காய்,reviewed
+casual-vegetables-okra,വെണ്ടയ്ക്ക,reviewed
+casual-vegetables-okra,బెండకాయ,reviewed
+casual-vegetables-okra,ಬೆಂಡೆಕಾಯಿ,reviewed
+casual-vegetables-spinach,पालक,reviewed
+casual-vegetables-spinach,பசலைக்கீரை,reviewed
+casual-vegetables-spinach,పాలకూర,reviewed
+casual-vegetables-spinach,ಪಾಲಕ್,reviewed
+casual-vegetables-spinach,pasalai keerai,reviewed
+casual-vegetables-spinach,palakura,reviewed
+casual-vegetables-pumpkin,कद्दू,reviewed
+casual-vegetables-pumpkin,பரங்கிக்காய்,reviewed
+casual-vegetables-pumpkin,മത്തങ്ങ,reviewed
+casual-vegetables-pumpkin,గుమ్మడికాయ,reviewed
+casual-vegetables-pumpkin,ಕುಂಬಳಕಾಯಿ,reviewed
+casual-vegetables-pumpkin,parangikai,reviewed
+casual-vegetables-pumpkin,mathanga,reviewed
+casual-vegetables-sweet-potato,சர்க்கரைவள்ளிக்கிழங்கு,reviewed
+casual-vegetables-sweet-potato,മധുരക്കിഴങ്ങ്,reviewed
+casual-vegetables-sweet-potato,చిలగడదుంప,reviewed
+casual-vegetables-sweet-potato,ಸಿಹಿ ಗೆಣಸು,reviewed
+casual-vegetables-sweet-potato,sarkaraivalli kizhangu,reviewed
+casual-vegetables-sweet-potato,chilagada dumpa,reviewed
+casual-vegetables-sweet-potato,sihi genasu,reviewed
+casual-vegetables-sweet-potato,madhura kizhangu,reviewed
+casual-vegetables-garlic,लहसुन,reviewed
+casual-vegetables-garlic,பூண்டு,reviewed
+casual-vegetables-garlic,വെള്ളുള്ളി,reviewed
+casual-vegetables-garlic,వెల్లుల్లి,reviewed
+casual-vegetables-garlic,ಬೆಳ್ಳುಳ್ಳಿ,reviewed
+casual-vegetables-garlic,vellullipayalu,reviewed
+casual-vegetables-ginger,अदरक,reviewed
+casual-vegetables-ginger,இஞ்சி,reviewed
+casual-vegetables-ginger,ഇഞ്ചി,reviewed
+casual-vegetables-ginger,అల్లం,reviewed
+casual-vegetables-ginger,ಶುಂಠಿ,reviewed
+casual-vegetables-bottle-gourd,लौकी,reviewed
+casual-vegetables-bottle-gourd,சுரைக்காய்,reviewed
+casual-vegetables-bottle-gourd,ചുരക്ക,reviewed
+casual-vegetables-bottle-gourd,సొరకాయ,reviewed
+casual-vegetables-bottle-gourd,ಸೋರೆಕಾಯಿ,reviewed
+casual-vegetables-bottle-gourd,churakka,reviewed
+casual-vegetables-bitter-gourd,करेला,reviewed
+casual-vegetables-bitter-gourd,பாகற்காய்,reviewed
+casual-vegetables-bitter-gourd,പാവയ്ക്ക,reviewed
+casual-vegetables-bitter-gourd,కాకరకాయ,reviewed
+casual-vegetables-bitter-gourd,ಹಾಗಲಕಾಯಿ,reviewed
+casual-vegetables-bitter-gourd,pavakka,reviewed
+casual-vegetables-bitter-gourd,hagalakayi,reviewed
+casual-vegetables-taro,சேப்பங்கிழங்கு,reviewed
+casual-vegetables-taro,ചേമ്പ്,reviewed
+casual-vegetables-taro,చామదుంప,reviewed
+casual-vegetables-taro,ಕೆಸುವಿನ ಗೆಡ್ಡೆ,reviewed
+casual-vegetables-taro,chamadumpa,reviewed
+casual-vegetables-taro,kesuvina gadde,reviewed
+casual-vegetables-zucchini,ज़ुकिनी,reviewed
+casual-vegetables-bamboo-shoot,bamboo shoots,reviewed
+casual-vegetables-bamboo-shoot,ಕಳಲೆ,reviewed
+casual-vegetables-bamboo-shoot,kalale,reviewed
+casual-vegetables-wd-q13360268,Chinese leaf,reviewed
+casual-vegetables-wd-q7635866,mung bean sprout,reviewed
+casual-vegetables-wd-q3546960,fiddleheads,reviewed
+casual-vegetables-wd-q4169287,butternut pumpkin,reviewed
+casual-vegetables-wd-q2229726,tenderstem broccoli,reviewed
+casual-vegetables-wd-q3191670,kabocha squash,reviewed
+casual-vegetables-wd-q3367716,cactus paddle,reviewed
+casual-vegetables-wd-q1036741,soybean sprout,reviewed
+casual-vegetables-wd-q622350,purple onion,reviewed
+casual-vegetables-lotus-stem,lotus rhizome,reviewed
+casual-spices-herbs-turmeric,हल्दी,reviewed
+casual-spices-herbs-turmeric,மஞ்சள்,reviewed
+casual-spices-herbs-turmeric,മഞ്ഞൾ,reviewed
+casual-spices-herbs-turmeric,పసుపు,reviewed
+casual-spices-herbs-turmeric,ಅರಿಶಿನ,reviewed
+casual-spices-herbs-turmeric,manjhal,reviewed
+casual-spices-herbs-black-pepper,काली मिर्च,reviewed
+casual-spices-herbs-black-pepper,மிளகு,reviewed
+casual-spices-herbs-black-pepper,കുരുമുളക്,reviewed
+casual-spices-herbs-black-pepper,మిరియాలు,reviewed
+casual-spices-herbs-black-pepper,ಕರಿಮೆಣಸು,reviewed
+casual-spices-herbs-chilli,मिर्च,reviewed
+casual-spices-herbs-chilli,மிளகாய்,reviewed
+casual-spices-herbs-chilli,മുളക്,reviewed
+casual-spices-herbs-chilli,మిరపకాయ,reviewed
+casual-spices-herbs-chilli,ಮೆಣಸಿನಕಾಯಿ,reviewed
+casual-spices-herbs-ginger,अदरक,reviewed
+casual-spices-herbs-ginger,இஞ்சி,reviewed
+casual-spices-herbs-ginger,ഇഞ്ചി,reviewed
+casual-spices-herbs-ginger,అల్లం,reviewed
+casual-spices-herbs-ginger,ಶುಂಠಿ,reviewed
+casual-spices-herbs-garlic,लहसुन,reviewed
+casual-spices-herbs-garlic,பூண்டு,reviewed
+casual-spices-herbs-garlic,വെളുത്തുള്ളി,reviewed
+casual-spices-herbs-garlic,వెల్లుల్లి,reviewed
+casual-spices-herbs-garlic,ಬೆಳ್ಳುಳ್ಳಿ,reviewed
+casual-spices-herbs-cardamom,इलायची,reviewed
+casual-spices-herbs-cardamom,ஏலக்காய்,reviewed
+casual-spices-herbs-cardamom,ഏലക്ക,reviewed
+casual-spices-herbs-cardamom,ఏలకులు,reviewed
+casual-spices-herbs-cardamom,ಏಲಕ್ಕಿ,reviewed
+casual-spices-herbs-cardamom,elakulu,reviewed
+casual-spices-herbs-cardamom,elakki,reviewed
+casual-spices-herbs-cinnamon,दालचीनी,reviewed
+casual-spices-herbs-cinnamon,பட்டை,reviewed
+casual-spices-herbs-cinnamon,കറുവപ്പട്ട,reviewed
+casual-spices-herbs-cinnamon,దాల్చినచెక్క,reviewed
+casual-spices-herbs-cinnamon,ದಾಲ್ಚಿನ್ನಿ,reviewed
+casual-spices-herbs-cinnamon,karuvapatta,reviewed
+casual-spices-herbs-cinnamon,dalchina chekka,reviewed
+casual-spices-herbs-clove,लौंग,reviewed
+casual-spices-herbs-clove,கிராம்பு,reviewed
+casual-spices-herbs-clove,ഗ്രാമ്പൂ,reviewed
+casual-spices-herbs-clove,లవంగం,reviewed
+casual-spices-herbs-clove,ಲವಂಗ,reviewed
+casual-spices-herbs-asafoetida,हींग,reviewed
+casual-spices-herbs-asafoetida,பெருங்காயம்,reviewed
+casual-spices-herbs-asafoetida,കായം,reviewed
+casual-spices-herbs-asafoetida,ఇంగువ,reviewed
+casual-spices-herbs-asafoetida,ಇಂಗು,reviewed
+casual-spices-herbs-saffron,केसर,reviewed
+casual-spices-herbs-saffron,குங்குமப்பூ,reviewed
+casual-spices-herbs-saffron,കുങ്കുമപ്പൂ,reviewed
+casual-spices-herbs-saffron,కుంకుమ పువ్వు,reviewed
+casual-spices-herbs-saffron,ಕೇಸರಿ,reviewed
+casual-spices-herbs-saffron,kungumapoo,reviewed
+casual-spices-herbs-saffron,kesar,reviewed
+casual-spices-herbs-nutmeg,जायफल,reviewed
+casual-spices-herbs-nutmeg,ஜாதிக்காய்,reviewed
+casual-spices-herbs-nutmeg,ജാതിക്ക,reviewed
+casual-spices-herbs-nutmeg,జాజికాయ,reviewed
+casual-spices-herbs-nutmeg,jathikai,reviewed
+casual-spices-herbs-amchur,अमचूर,reviewed
+casual-spices-herbs-mustard-seeds,கடுகு,reviewed
+casual-spices-herbs-mustard-seeds,കടുക്,reviewed
+casual-spices-herbs-mustard-seeds,ఆవాలు,reviewed
+casual-spices-herbs-mustard-seeds,ಸಾಸಿವೆ,reviewed
+casual-spices-herbs-mustard-seeds,kaduku,reviewed
+casual-spices-herbs-sesame-seed,எள்ளு,reviewed
+casual-spices-herbs-sesame-seed,എള്ള്,reviewed
+casual-spices-herbs-sesame-seed,నువ్వులు,reviewed
+casual-spices-herbs-sesame-seed,ಎಳ್ಳು,reviewed
+casual-spices-herbs-wd-q241933,panch phoran,reviewed
+casual-spices-herbs-wd-q465554,mahlab,reviewed
+casual-spices-herbs-wd-q1148919,shichimi togarashi,reviewed
+casual-spices-herbs-wd-q68065,idly podi,reviewed
+casual-spices-herbs-wd-q68065,milagai podi,reviewed
+p4-furniture-chair,कुर्सी,reviewed
+p4-furniture-chair,കസേര,reviewed
+p4-furniture-chair,కుర్చీ,reviewed
+p4-furniture-chair,ಕುರ್ಚಿ,reviewed
+p4-furniture-chair,naarkali,reviewed
+p4-furniture-chair,narkali,reviewed
+p4-furniture-chair,kasera,reviewed
+p4-furniture-chair,kurchi,reviewed
+p4-furniture-chair,kursi,reviewed
+p4-furniture-table,मेज़,reviewed
+p4-furniture-table,മേശ,reviewed
+p4-furniture-table,మేజా,reviewed
+p4-furniture-table,ಮೇಜು,reviewed
+p4-furniture-table,mesha,reviewed
+p4-furniture-table,meju,reviewed
+p4-furniture-bed,पलंग,reviewed
+p4-furniture-bed,കട്ടിൽ,reviewed
+p4-furniture-bed,మంచం,reviewed
+p4-furniture-bed,ಹಾಸಿಗೆ,reviewed
+p4-furniture-bed,mancham,reviewed
+p4-furniture-bed,hasige,reviewed
+p4-furniture-sofa,सोफा,reviewed
+p4-furniture-sofa,சோபா,reviewed
+p4-furniture-sofa,സോഫ,reviewed
+p4-furniture-sofa,సోఫా,reviewed
+p4-furniture-sofa,ಸೋಫಾ,reviewed
+p4-furniture-wardrobe,അലമാര,reviewed
+p4-furniture-wardrobe,alamara,reviewed
+p4-furniture-cupboard,அலமாரி,reviewed
+p4-furniture-bench,பெஞ்ச்,reviewed
+p4-furniture-bench,ബെഞ്ച്,reviewed
+p4-furniture-bench,బెంచి,reviewed
+p4-furniture-bench,ಬೆಂಚು,reviewed
+p4-furniture-wd-q188688,swing seat,reviewed
+p4-furniture-wd-q188688,ஊஞ்சல்,reviewed
+p4-furniture-wd-q188688,ഊഞ്ഞാൽ,reviewed
+p4-furniture-wd-q188688,oonjal,reviewed
+p4-furniture-wd-q188688,unjal,reviewed
+p4-furniture-wd-q366134,storage chest,reviewed
+p4-furniture-wd-q1144689,room divider,reviewed
+p4-furniture-wd-q1164918,drawing table,reviewed
+p4-furniture-wd-q3561331,display cabinet,reviewed
+p4-furniture-wd-q4858753,coat stand,reviewed
+p4-furniture-wd-q1067686,charpai,reviewed
+p4-furniture-wd-q1067686,manjaa,reviewed
+p4-furniture-wd-q1067686,khat,reviewed
+p4-furniture-wd-q1847455,wingback chair,reviewed
+p4-furniture-wd-q2637814,rack with shelves,reviewed
+p4-furniture-wd-q3500725,pool table,reviewed
+p4-birds-ostrich,Struthio camelus,reviewed
+p4-birds-ostrich,தீக்கோழி,reviewed
+p4-birds-ostrich,ഒട്ടകപ്പക്ഷി,reviewed
+p4-birds-ostrich,నిప్పుకోడి,reviewed
+p4-birds-ostrich,ಉಷ್ಟ್ರ,reviewed
+p4-birds-ostrich,theekozhi,reviewed
+p4-birds-ostrich,ottakapakshi,reviewed
+p4-birds-ostrich,nippukodi,reviewed
+p4-birds-peacock,Indian peafowl,reviewed
+p4-birds-peacock,മയിൽ,reviewed
+p4-birds-peacock,నెమలి,reviewed
+p4-birds-peacock,ನವಿಲು,reviewed
+p4-birds-peacock,nemali,reviewed
+p4-birds-peacock,navilu,reviewed
+p4-birds-kingfisher,Common kingfisher,reviewed
+p4-birds-pigeon,rock pigeon,reviewed
+p4-birds-pigeon,പ്രാവ്,reviewed
+p4-birds-pigeon,పావురం,reviewed
+p4-birds-pigeon,ಪಾರಿವಾಳ,reviewed
+p4-birds-pigeon,pravu,reviewed
+p4-birds-pigeon,pavuram,reviewed
+p4-birds-pigeon,parivala,reviewed
+p4-birds-emu,ஈமு,reviewed
+p4-birds-emu,എമു,reviewed
+p4-birds-emu,ఈము,reviewed
+p4-birds-kakapo,kākāpō,reviewed
+p4-birds-wd-q25234,common blackbird,reviewed
+p4-birds-wd-q25388,Eurasian golden oriole,reviewed
+p4-birds-wd-q25469,common starling,reviewed
+p4-birds-wd-q25354,Eurasian jay,reviewed
+p4-birds-wd-q25345384,western jackdaw,reviewed
+p4-birds-wd-q25440,great cormorant,reviewed
+p4-birds-wd-q30535,peregrine,reviewed
+p4-birds-wd-q26490,common kestrel,reviewed
+p4-birds-wd-q25376,common coot,reviewed
+p4-birds-wd-q25418,European goldfinch,reviewed
+p4-birds-wd-q25450,northern pintail,reviewed
+p4-birds-wd-q25393,common nightingale,reviewed
+p4-birds-wd-q126167,lammergeier,reviewed
+p4-birds-wd-q25961,Eurasian skylark,reviewed
+p4-birds-wd-q170723,Brahminy duck,reviewed
+p4-birds-wd-q25709,Eurasian bittern,reviewed
+p4-birds-wd-q121221,budgie,reviewed
+p4-birds-wd-q170598,condor,reviewed
+p4-birds-wd-q18850,sandpiper,reviewed
+p4-birds-wd-q18851,plover,reviewed
+p4-birds-wd-q26147,avocet,reviewed
+p4-birds-wd-q26349,thrush,reviewed
+p4-wild-mammals-lion,सिंह,reviewed
+p4-wild-mammals-lion,സിംഹം,reviewed
+p4-wild-mammals-lion,సింహం,reviewed
+p4-wild-mammals-lion,ಸಿಂಹ,reviewed
+p4-wild-mammals-lion,simham,reviewed
+p4-wild-mammals-lion,simha,reviewed
+p4-wild-mammals-tiger,बाघ,reviewed
+p4-wild-mammals-tiger,കടുവ,reviewed
+p4-wild-mammals-tiger,పులి,reviewed
+p4-wild-mammals-tiger,ಹುಲಿ,reviewed
+p4-wild-mammals-tiger,kaduva,reviewed
+p4-wild-mammals-tiger,huli,reviewed
+p4-wild-mammals-leopard,तेंदुआ,reviewed
+p4-wild-mammals-leopard,சிறுத்தை,reviewed
+p4-wild-mammals-leopard,ചിരുത,reviewed
+p4-wild-mammals-leopard,చిరుతపులి,reviewed
+p4-wild-mammals-leopard,ಚಿರತೆ,reviewed
+p4-wild-mammals-leopard,siruthai,reviewed
+p4-wild-mammals-leopard,chirutha,reviewed
+p4-wild-mammals-leopard,chiruthapuli,reviewed
+p4-wild-mammals-leopard,chirate,reviewed
+p4-wild-mammals-wild-boar,காட்டுப்பன்றி,reviewed
+p4-wild-mammals-wild-boar,കാട്ടുപന്നി,reviewed
+p4-wild-mammals-wild-boar,అడవిపంది,reviewed
+p4-wild-mammals-wild-boar,ಕಾಡುಹಂದಿ,reviewed
+p4-wild-mammals-wild-boar,kaattu pandri,reviewed
+p4-wild-mammals-wild-boar,kattu panni,reviewed
+p4-wild-mammals-wild-boar,adavi pandi,reviewed
+p4-wild-mammals-wild-boar,kadu handi,reviewed
+p4-wild-mammals-cheetah,चीता,reviewed
+p4-wild-mammals-cheetah,சீட்டா,reviewed
+p4-wild-mammals-cheetah,ചീറ്റ,reviewed
+p4-wild-mammals-cheetah,చీతా,reviewed
+p4-wild-mammals-cheetah,ಚೀತಾ,reviewed
+p4-wild-mammals-panda,giant panda,reviewed
+p4-wild-mammals-koala,koala bear,reviewed
+p4-wild-mammals-snow-leopard,ounce,reviewed
+p4-wild-mammals-red-panda,lesser panda,reviewed
+p4-wild-mammals-dhole,Asian wild dog,reviewed
+p4-wild-mammals-wd-q33609,ice bear,reviewed
+p4-wild-mammals-wd-q35255,puma,reviewed
+p4-wild-mammals-wd-q35255,mountain lion,reviewed
+p4-wild-mammals-wd-q27066,Eurasian badger,reviewed
+p4-wild-mammals-wd-q25311,least weasel,reviewed
+p4-wild-mammals-wd-q39624,caribou,reviewed
+p4-wild-mammals-wd-q15343,duck-billed platypus,reviewed
+p4-wild-mammals-wd-q43375,Eurasian lynx,reviewed
+p4-wild-mammals-wd-q25345,ermine,reviewed
+p4-wild-mammals-wd-q173128,ratel,reviewed
+p4-wild-mammals-wd-q173651,African painted dog,reviewed
+p4-wild-mammals-wd-q166794,manul,reviewed
+p4-wild-mammals-wd-q131564,fennec,reviewed
+p4-wild-mammals-wd-q181191,Eurasian beaver,reviewed
+p4-wild-mammals-wd-q26582,European polecat,reviewed
+p4-wild-mammals-wd-q167797,vicuna,reviewed
+p4-wild-mammals-wd-q174296,Indian bison,reviewed
+p4-wild-mammals-wd-q183339,Indian antelope,reviewed
+p4-wild-mammals-wd-q180960,onager,reviewed
+p4-marine-animals-wd-q26913,harbor seal,reviewed
+p4-marine-animals-orca,killer whale,reviewed
+p4-fish-wd-q549760,ropefish,reviewed
+p4-fish-wd-q1515914,grey bichir,reviewed
+p4-fish-wd-q1515914,Senegal bichir,reviewed
+food-south-breakfast-idli,इडली,reviewed
+food-south-breakfast-idli,இட்லி,reviewed
+food-south-breakfast-idli,ഇഡലി,reviewed
+food-south-breakfast-idli,ఇడ్లీ,reviewed
+food-south-breakfast-idli,ಇಡ್ಲಿ,reviewed
+food-south-breakfast-dosa,दोसा,reviewed
+food-south-breakfast-dosa,தோசை,reviewed
+food-south-breakfast-dosa,ദോശ,reviewed
+food-south-breakfast-dosa,దోసె,reviewed
+food-south-breakfast-dosa,ದೋಸೆ,reviewed
+food-south-breakfast-dosa,thosai,reviewed
+food-south-breakfast-vada,वड़ा,reviewed
+food-south-breakfast-vada,வடை,reviewed
+food-south-breakfast-vada,വട,reviewed
+food-south-breakfast-vada,వడ,reviewed
+food-south-breakfast-vada,ವಡೆ,reviewed
+food-south-breakfast-vada,vade,reviewed
+food-south-breakfast-vada,wada,reviewed
+food-south-breakfast-pongal,பொங்கல்,reviewed
+food-south-breakfast-pongal,പൊങ്കൽ,reviewed
+food-south-breakfast-pongal,పొంగలి,reviewed
+food-south-breakfast-pongal,ಪೊಂಗಲ್,reviewed
+food-south-breakfast-upma,உப்புமா,reviewed
+food-south-breakfast-upma,ഉപ്പുമാവ്,reviewed
+food-south-breakfast-upma,ఉప్మా,reviewed
+food-south-breakfast-upma,ಉಪ್ಪಿಟ್ಟು,reviewed
+food-south-breakfast-upma,uppumavu,reviewed
+food-south-breakfast-poori,पूरी,reviewed
+food-south-breakfast-poori,பூரி,reviewed
+food-south-breakfast-poori,പൂരി,reviewed
+food-south-breakfast-poori,పూరి,reviewed
+food-south-breakfast-poori,ಪೂರಿ,reviewed
+food-south-breakfast-appam,அப்பம்,reviewed
+food-south-breakfast-appam,അപ്പം,reviewed
+food-south-breakfast-appam,అప్పం,reviewed
+food-south-breakfast-puttu,புட்டு,reviewed
+food-south-breakfast-puttu,പുട്ട്,reviewed
+food-south-breakfast-puttu,పుట్టు,reviewed
+food-south-breakfast-rava-idli,ரவா இட்லி,reviewed
+food-south-breakfast-rava-idli,റവ ഇഡലി,reviewed
+food-south-breakfast-rava-idli,రవ్వ ఇడ్లీ,reviewed
+food-south-breakfast-rava-idli,ರವ ಇಡ್ಲಿ,reviewed
+food-south-breakfast-parotta,பரோட்டா,reviewed
+food-south-breakfast-parotta,പൊറോട്ട,reviewed
+food-south-breakfast-neer-dosa,ನೀರು ದೋಸೆ,reviewed
+food-south-breakfast-neer-dosa,neeru dose,reviewed
+food-south-breakfast-wd-q2119414,குழி பணியாரம்,reviewed
+food-south-breakfast-wd-q2119414,பணியாரம்,reviewed
+food-south-breakfast-wd-q2119414,kuzhi paniyaram,reviewed
+food-south-breakfast-wd-q2119414,paddu,reviewed
+food-south-breakfast-wd-q2119414,guliyappa,reviewed
+food-south-breakfast-wd-q2119414,gunta ponganalu,reviewed
+food-south-breakfast-wd-q7171328,పెసరట్టు,reviewed
+food-south-breakfast-wd-q7171328,pesaratu,reviewed
+food-south-breakfast-wd-q3595628,പത്തിരി,reviewed
+p4-breakfast-india-idli,इडली,reviewed
+p4-breakfast-india-dosa,दोसा,reviewed
+p4-breakfast-india-upma,uppumavu,reviewed
+p4-breakfast-india-pongal,பொங்கல்,reviewed
+p4-breakfast-india-pongal,పొంగలి,reviewed
+p4-breakfast-india-appam,அப்பம்,reviewed
+p4-breakfast-india-kuzhi-paniyaram,பணியாரம்,reviewed
+p4-breakfast-india-kuzhi-paniyaram,guliyappa,reviewed
+p4-breakfast-india-kuzhi-paniyaram,gunta ponganalu,reviewed
+p4-dosa-types-plain-dosa,plain dose,reviewed
+p4-dosa-types-plain-dosa,சாதா தோசை,reviewed
+p4-dosa-types-plain-dosa,sada dosa,reviewed
+p4-dosa-types-masala-dosa,மசாலா தோசை,reviewed
+p4-dosa-types-masala-dosa,മസാല ദോശ,reviewed
+p4-dosa-types-masala-dosa,మసాలా దోసె,reviewed
+p4-dosa-types-masala-dosa,ಮಸಾಲೆ ದೋಸೆ,reviewed
+p4-dosa-types-masala-dosa,masale dose,reviewed
+p4-dosa-types-neer-dosa,ನೀರು ದೋಸೆ,reviewed
+p4-dosa-types-neer-dosa,neeru dose,reviewed
+p4-dosa-types-pesarattu,పెసరట్టు,reviewed
+p4-dosa-types-pesarattu,pesaratu,reviewed
+p42-south-idli-plain-idli,சாதா இட்லி,reviewed
+p42-south-idli-plain-idli,plain idly,reviewed
+p42-south-idli-rava-idli,ரவா இட்லி,reviewed
+p42-south-idli-rava-idli,ರವ ಇಡ್ಲಿ,reviewed
+p42-south-idli-rava-idli,రవ్వ ఇడ్లీ,reviewed
+p42-south-idli-rava-idli,റവ ഇഡലി,reviewed
+p42-south-idli-rava-idli,rava idly,reviewed
+p42-south-payasam-semiya-payasam,സേമിയ പായസം,reviewed
+p42-south-payasam-semiya-payasam,semiya payasa,reviewed
+p42-south-payasam-semiya-payasam,seviyan kheer,reviewed
+p42-south-payasam-ada-pradhaman,ada prathaman,reviewed
+p42-south-payasam-pazham-pradhaman,പഴംപ്രഥമൻ,reviewed
+p42-south-payasam-pazham-pradhaman,banana pradhaman,reviewed
+casual-indian-snacks-pakora,पकौड़ा,reviewed
+casual-indian-snacks-appalam,അപ്പളം,reviewed
+casual-indian-snacks-pani-puri,पानी पूरी,reviewed
+casual-indian-snacks-medu-vada,మెదు వడ,reviewed
+casual-indian-snacks-medu-vada,ಮೆದು ವಡೆ,reviewed
+casual-indian-snacks-medu-vada,மெது வடை,reviewed
+casual-indian-snacks-medu-vada,ഉഴുന്നുവട,reviewed
+casual-indian-snacks-paniyaram,guliyappa,reviewed
+casual-indian-snacks-peanut-chikki,chikki,reviewed
+casual-indian-snacks-wd-q2839295,alu chat,reviewed
+casual-indian-snacks-wd-q7487537,shammi kebab,reviewed
+casual-indian-snacks-wd-q65041957,aloo chop,reviewed
+casual-indian-snacks-wd-q13113101,paripuvada,reviewed
+p41-south-snacks-vada,வடை,reviewed
+p41-south-snacks-vada,వడ,reviewed
+p41-south-snacks-vada,ವಡೆ,reviewed
+p41-south-snacks-appalam,அப்பளம்,reviewed
+p41-south-snacks-paniyaram,பணியாரம்,reviewed
+p41-south-snacks-paniyaram,guliyappa,reviewed
+p41-south-snacks-medu-vada,மெது வடை,reviewed
+p41-south-snacks-medu-vada,ഉഴുന്നുവട,reviewed
+p41-south-snacks-wd-q13113101,paripuvada,reviewed
+p41-south-snacks-wd-q13113101,പരിപ്പുവട,reviewed
+casual-indian-sweets-gulab-jamun,गुलाब जामुन,reviewed
+casual-indian-sweets-gulab-jamun,குலாப் ஜாமுன்,reviewed
+casual-indian-sweets-gulab-jamun,ഗുലാബ് ജാമുൻ,reviewed
+casual-indian-sweets-laddu,लड्डू,reviewed
+casual-indian-sweets-barfi,बर्फी,reviewed
+casual-indian-sweets-malpua,malapua,reviewed
+casual-indian-sweets-payasam,பாயசம்,reviewed
+casual-indian-sweets-wd-q137217603,asoka halwa,reviewed
+p41-south-sweets-payasam,పాయసం,reviewed
+p41-south-sweets-payasam,ಪಾಯಸ,reviewed
+p41-south-sweets-payasam,payasa,reviewed
+p41-south-sweets-laddu,ലഡ്ഡു,reviewed
+p41-south-sweets-laddu,లడ్డు,reviewed
+p41-south-sweets-laddu,ಲಡ್ಡು,reviewed
+p41-south-sweets-ada-pradhaman,അടപ്രഥമൻ,reviewed
+p41-south-sweets-wd-q137217603,asoka halwa,reviewed
+p41-south-curries-sambar,സാമ്പാർ,reviewed
+p41-south-curries-sambar,సాంబారు,reviewed
+p41-south-curries-sambar,ಸಾಂಬಾರ್,reviewed
+p41-south-curries-sambar,sambaar,reviewed
+p41-south-curries-rasam,രസം,reviewed
+p41-south-curries-rasam,రసం,reviewed
+p41-south-curries-rasam,ರಸ,reviewed
+p41-south-curries-avial,அவியல்,reviewed
+p41-south-curries-avial,അവിയൽ,reviewed
+p41-south-curries-olan,ഓലൻ,reviewed
+p41-south-curries-kaalan,കാളൻ,reviewed
+p41-south-curries-pulissery,പുളിശ്ശേരി,reviewed
+p41-south-curries-pulissery,pulisseri,reviewed
+p41-south-curries-theeyal,തീയൽ,reviewed
+p41-south-curries-erissery,എരിശ്ശേരി,reviewed
+p41-south-curries-wd-q6740762,mathi curry,reviewed
+p41-south-curries-wd-q17071807,molagootal,reviewed
+p41-south-curries-wd-q28154305,kori sukka,reviewed
+food-kerala-sadya-thoran,തോരൻ,reviewed
+food-kerala-sadya-avial,അവിയൽ,reviewed
+food-kerala-sadya-olan,ഓലൻ,reviewed
+food-kerala-sadya-kaalan,കാളൻ,reviewed
+food-kerala-sadya-sambar,സാമ്പാർ,reviewed
+food-kerala-sadya-pulissery,പുളിശ്ശേരി,reviewed
+food-kerala-sadya-wd-q13110689,എരിശ്ശേരി,reviewed
+food-kerala-sadya-ada-pradhaman,അടപ്രഥമൻ,reviewed
+food-kerala-sadya-kichadi,കിച്ചടി,reviewed
+p41-south-rice-curd-rice,തൈര് സാദം,reviewed
+p41-south-rice-curd-rice,పెరుగన్నం,reviewed
+p41-south-rice-curd-rice,ಮೊಸರನ್ನ,reviewed
+p41-south-rice-curd-rice,perugannam,reviewed
+p41-south-rice-curd-rice,mosaranna,reviewed
+p41-south-rice-vangi-bath,ವಾಂಗಿಬಾತ್,reviewed
+p41-south-rice-lemon-rice,ಚಿತ್ರಾನ್ನ,reviewed
+p41-south-rice-wd-q65067382,erachi choru,reviewed
+p41-south-rice-wd-q134238835,Travancore biryani,reviewed
+p42-biryani-wd-q134238835,Trivandrum biryani,reviewed
+p42-biryani-thalassery-biryani,തലശ്ശേരി ബിരിയാണി,reviewed
+p4-rice-dishes-wd-q564567,bánh chưng,reviewed
+p4-rice-dishes-curd-rice,పెరుగన్నం,reviewed
+p4-rice-dishes-curd-rice,ಮೊಸರನ್ನ,reviewed
+p4-rice-dishes-curd-rice,perugannam,reviewed
+p4-rice-dishes-curd-rice,mosaranna,reviewed
+p4-rice-dishes-vangi-bath,ವಾಂಗಿಬಾತ್,reviewed
+p4-rice-dishes-lemon-rice,chitranna,reviewed
+p4-rice-dishes-lemon-rice,ಚಿತ್ರಾನ್ನ,reviewed
+p4-breads-wd-q2065278,pão de queijo,reviewed
+p4-breads-wd-q3302944,rugbrød,reviewed
+p4-breads-parotta,porotta,reviewed
+p4-breads-parotta,பரோட்டா,reviewed
+p4-breads-parotta,പൊറോട്ട,reviewed
+p4-breads-puri,പൂരി,reviewed
+p41-india-breads-wd-q108532355,Goan poi,reviewed
+p41-india-breads-malabar-parotta,malabar porotta,reviewed
+p41-india-breads-malabar-parotta,മലബാർ പൊറോട്ട,reviewed
+p4-egg-dishes-wd-q3678059,çılbır,reviewed
+p4-egg-dishes-wd-q3678059,Turkish eggs,reviewed
+p6-pasta-shapes-wd-q19962,shell pasta,reviewed
+p6-pasta-shapes-wd-q20029,angel hair pasta,reviewed
+p6-pasta-shapes-wd-q869366,wagon wheel pasta,reviewed

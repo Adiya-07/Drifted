@@ -1934,6 +1934,54 @@
       "url": "https://extension.sdstate.edu/sites/default/files/2026-03/S-0031-01-03-05-2026.pdf",
       "publisher": "South Dakota State University Extension",
       "kind": "textile_education"
+    },
+    "p73-wikidata-fruits": {
+      "url": "https://www.wikidata.org/",
+      "publisher": "Wikidata contributors",
+      "kind": "curated_cc0_structured_data",
+      "note": "User-supplied Wikidata export; individual QIDs and editorial decisions in data/candidates/phase73-wikidata-reviewed.csv. Labels and selected spelling variants only; source-generated romanisations not automatically approved."
+    },
+    "p73-wikidata-vegetables": {
+      "url": "https://www.wikidata.org/",
+      "publisher": "Wikidata contributors",
+      "kind": "curated_cc0_structured_data",
+      "note": "User-supplied Wikidata export; individual QIDs and editorial decisions in data/candidates/phase73-wikidata-reviewed.csv. Labels and selected spelling variants only; source-generated romanisations not automatically approved."
+    },
+    "p73-wikidata-spices": {
+      "url": "https://www.wikidata.org/",
+      "publisher": "Wikidata contributors",
+      "kind": "curated_cc0_structured_data",
+      "note": "User-supplied Wikidata export; individual QIDs and editorial decisions in data/candidates/phase73-wikidata-reviewed.csv. Labels and selected spelling variants only; source-generated romanisations not automatically approved."
+    },
+    "p73-wikidata-furniture": {
+      "url": "https://www.wikidata.org/",
+      "publisher": "Wikidata contributors",
+      "kind": "curated_cc0_structured_data",
+      "note": "User-supplied Wikidata export; individual QIDs and editorial decisions in data/candidates/phase73-wikidata-reviewed.csv. Labels and selected spelling variants only; source-generated romanisations not automatically approved."
+    },
+    "p73-wikidata-birds": {
+      "url": "https://www.wikidata.org/",
+      "publisher": "Wikidata contributors",
+      "kind": "curated_cc0_structured_data",
+      "note": "User-supplied Wikidata export; individual QIDs and editorial decisions in data/candidates/phase73-wikidata-reviewed.csv. Labels and selected spelling variants only; source-generated romanisations not automatically approved."
+    },
+    "p73-wikidata-mammals": {
+      "url": "https://www.wikidata.org/",
+      "publisher": "Wikidata contributors",
+      "kind": "curated_cc0_structured_data",
+      "note": "User-supplied Wikidata export; individual QIDs and editorial decisions in data/candidates/phase73-wikidata-reviewed.csv. Labels and selected spelling variants only; source-generated romanisations not automatically approved."
+    },
+    "p73-wikidata-fish": {
+      "url": "https://www.wikidata.org/",
+      "publisher": "Wikidata contributors",
+      "kind": "curated_cc0_structured_data",
+      "note": "User-supplied Wikidata export; individual QIDs and editorial decisions in data/candidates/phase73-wikidata-reviewed.csv. Labels and selected spelling variants only; source-generated romanisations not automatically approved."
+    },
+    "p73-wikidata-dishes": {
+      "url": "https://www.wikidata.org/",
+      "publisher": "Wikidata contributors",
+      "kind": "curated_cc0_structured_data",
+      "note": "User-supplied Wikidata export; individual QIDs and editorial decisions in data/candidates/phase73-wikidata-reviewed.csv. Labels and selected spelling variants only; source-generated romanisations not automatically approved."
     }
   },
   "questions": [
@@ -2528,13 +2576,14 @@
       "prompt": "Name something served as part of a Kerala sadya.",
       "category": "food",
       "scope": "Kerala",
-      "expected_answers": 22,
-      "as_of": "2026-12-24",
-      "version": 1,
+      "expected_answers": 23,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
       "source_ids": [
         "kerala-sadya",
-        "kerala-sadya-vegetarian"
+        "kerala-sadya-vegetarian",
+        "p73-wikidata-dishes"
       ],
       "suffixes": []
     },
@@ -2543,9 +2592,9 @@
       "prompt": "Name a traditional South Indian breakfast dish.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 38,
+      "expected_answers": 44,
       "as_of": "2026-12-27",
-      "version": 4,
+      "version": 5,
       "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
       "source_ids": [
         "south-breakfast-study",
@@ -2553,7 +2602,8 @@
         "karnataka-neer-dosa",
         "karnataka-akki-rotti",
         "p42-tanglish",
-        "p6-recipes"
+        "p6-recipes",
+        "p73-wikidata-dishes"
       ],
       "suffixes": []
     },
@@ -2669,9 +2719,9 @@
       "prompt": "Name a fruit.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 100,
+      "expected_answers": 111,
       "as_of": "2026-12-27",
-      "version": 11,
+      "version": 12,
       "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
       "source_ids": [
         "casual-fruit-guide",
@@ -2688,7 +2738,8 @@
         "p5-kerala-crop-names",
         "p6-wordnet",
         "p6-aksharantar",
-        "p7-tnau-horti"
+        "p7-tnau-horti",
+        "p73-wikidata-fruits"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2698,9 +2749,9 @@
       "prompt": "Name a vegetable.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 92,
+      "expected_answers": 107,
       "as_of": "2026-12-27",
-      "version": 9,
+      "version": 10,
       "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
       "source_ids": [
         "casual-vegetable-list",
@@ -2717,7 +2768,8 @@
         "p5-kerala-crop-names",
         "p6-wordnet",
         "p6-aksharantar",
-        "p7-tnau-horti"
+        "p7-tnau-horti",
+        "p73-wikidata-vegetables"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2838,9 +2890,9 @@
       "prompt": "Name an Indian sweet or dessert.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 110,
+      "expected_answers": 135,
       "as_of": "2026-12-27",
-      "version": 7,
+      "version": 8,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-sweets-fssai",
@@ -2853,7 +2905,8 @@
         "exp-khaja",
         "p42-bandar",
         "p6-recipes",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -2863,9 +2916,9 @@
       "prompt": "Name a snack eaten in India.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 120,
+      "expected_answers": 131,
       "as_of": "2026-12-27",
-      "version": 7,
+      "version": 8,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-snacks-list",
@@ -2884,7 +2937,8 @@
         "exp-street-food",
         "exp-lukhmi",
         "p6-recipes",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -2913,9 +2967,9 @@
       "prompt": "Name a spice or herb used in cooking.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 74,
+      "expected_answers": 93,
       "as_of": "2026-12-27",
-      "version": 6,
+      "version": 7,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-spice-board",
@@ -2924,7 +2978,8 @@
         "regional-curry-iisc",
         "exp-spices-board",
         "p6-wordnet",
-        "p7-tnau-horti"
+        "p7-tnau-horti",
+        "p73-wikidata-spices"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3082,15 +3137,16 @@
       "prompt": "Name a type of bread.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 65,
+      "expected_answers": 83,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Named breads and flatbreads count; dishes simply containing bread do not.",
       "source_ids": [
         "phase4-p4-breads",
         "p6-wordnet",
         "p6-recipes",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3100,13 +3156,14 @@
       "prompt": "Name a dish made with rice as a main ingredient.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 51,
+      "expected_answers": 67,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
         "phase4-p4-rice-dishes",
-        "p6-recipes"
+        "p6-recipes",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3165,12 +3222,13 @@
       "prompt": "Name a dish made mainly with eggs.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 36,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 44,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-egg-dishes"
+        "phase4-p4-egg-dishes",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3219,15 +3277,16 @@
       "prompt": "Name a piece of furniture.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 46,
+      "expected_answers": 67,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
         "phase4-p4-furniture",
         "p6-houseobj",
         "p6-wordnet",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p73-wikidata-furniture"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3339,14 +3398,15 @@
       "prompt": "Name a bird.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 65,
+      "expected_answers": 123,
       "as_of": "2026-12-27",
-      "version": 3,
+      "version": 4,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
         "phase4-p4-birds",
         "p6-wordnet",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p73-wikidata-birds"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3356,12 +3416,13 @@
       "prompt": "Name an animal that lives in the sea.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 48,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 56,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-marine-animals"
+        "phase4-p4-marine-animals",
+        "p73-wikidata-mammals"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3404,12 +3465,13 @@
       "prompt": "Name a wild mammal.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 49,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 107,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Wild species and common groups count; birds, reptiles and domesticated animals do not.",
       "source_ids": [
-        "phase4-p4-wild-mammals"
+        "phase4-p4-wild-mammals",
+        "p73-wikidata-mammals"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3419,14 +3481,15 @@
       "prompt": "Name a fish.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 77,
+      "expected_answers": 87,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Common fish names and named species count, including freshwater and marine fish; shellfish and marine mammals do not.",
       "source_ids": [
         "phase4-p4-freshwater-fish",
         "phase4-p4-fish",
-        "p6-wordnet"
+        "p6-wordnet",
+        "p73-wikidata-fish"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3656,12 +3719,13 @@
       "scope": "General",
       "expected_answers": 42,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "An established dosa type, batter or filling variation counts; accompanying side dishes do not.",
       "source_ids": [
         "phase4-p4-dosa-types",
         "p6-recipes",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3671,14 +3735,15 @@
       "prompt": "Name a breakfast dish commonly eaten in India.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 66,
+      "expected_answers": 70,
       "as_of": "2026-12-27",
-      "version": 3,
+      "version": 4,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
         "phase4-p4-breakfast-india",
         "p6-recipes",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3979,9 +4044,9 @@
       "prompt": "Name a traditional South Indian sweet.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 68,
+      "expected_answers": 72,
       "as_of": "2026-12-27",
-      "version": 4,
+      "version": 5,
       "accepted_scope": "Named sweets traditional to at least one southern state; shared preparations count.",
       "source_ids": [
         "p41-food",
@@ -3989,7 +4054,8 @@
         "p42-bandar",
         "p42-obbattu",
         "p42-telangana-food",
-        "p6-recipes"
+        "p6-recipes",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4000,14 +4066,15 @@
       "prompt": "Name a traditional South Indian snack.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 76,
+      "expected_answers": 79,
       "as_of": "2026-12-27",
-      "version": 3,
+      "version": 4,
       "accepted_scope": "Named snacks commonly eaten in southern India; regional names count.",
       "source_ids": [
         "p41-food",
         "p42-tanglish",
-        "p6-recipes"
+        "p6-recipes",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4018,14 +4085,15 @@
       "prompt": "Name a South Indian rice dish.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 45,
+      "expected_answers": 47,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Named rice-based preparations traditionally served in South India, including biryani varieties and rice meals.",
       "source_ids": [
         "p41-food",
         "phase4-p4-rice-dishes",
-        "p6-recipes"
+        "p6-recipes",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4054,14 +4122,15 @@
       "prompt": "Name a South Indian curry or gravy.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 92,
+      "expected_answers": 95,
       "as_of": "2026-12-27",
-      "version": 3,
+      "version": 4,
       "accepted_scope": "Traditional named gravy, curry, sambar, kuzhambu, stew or similar cooked dish.",
       "source_ids": [
         "p41-food",
         "p42-tanglish",
-        "p6-recipes"
+        "p6-recipes",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4136,13 +4205,14 @@
       "prompt": "Name an Indian flatbread or bun.",
       "category": "food",
       "scope": "India",
-      "expected_answers": 61,
+      "expected_answers": 63,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Traditional Indian breads, rotis, parathas, puris and buns.",
       "source_ids": [
         "p41-bread",
-        "p6-recipes"
+        "p6-recipes",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4325,7 +4395,7 @@
       "scope": "South India",
       "expected_answers": 35,
       "as_of": "2026-12-27",
-      "version": 3,
+      "version": 4,
       "accepted_scope": "Recognizable idli styles, batter variations and prepared toppings; plain steamed idli counts.",
       "source_ids": [
         "p42-idli",
@@ -4333,7 +4403,8 @@
         "p42-idli-cftri",
         "p45-ramassery",
         "p45-kushboo",
-        "p6-recipes"
+        "p6-recipes",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4362,7 +4433,7 @@
       "scope": "South India",
       "expected_answers": 25,
       "as_of": "2026-12-27",
-      "version": 3,
+      "version": 4,
       "accepted_scope": "Named payasam, payasa or pradhaman varieties. A recognized, unambiguous short variety name also counts. Generic payasam alone is not a variety.",
       "source_ids": [
         "p42-payasam",
@@ -4370,7 +4441,8 @@
         "p6-recipes",
         "p71-moong-payasam",
         "p71-moong-regional",
-        "p71-chana-payasam"
+        "p71-chana-payasam",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4415,13 +4487,14 @@
       "prompt": "Name a regional style of biryani from India.",
       "category": "food",
       "scope": "India",
-      "expected_answers": 23,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 24,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named geographical and regional biryani styles, rather than only a meat or vegetable ingredient.",
       "source_ids": [
         "p42-biryani",
-        "p42-telangana-food"
+        "p42-telangana-food",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4509,13 +4582,14 @@
       "prompt": "Name a shape or type of pasta.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 22,
+      "expected_answers": 43,
       "as_of": "2026-12-27",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Recognized named pasta shapes or types, including noodles; excludes sauces and prepared pasta dishes.",
       "source_ids": [
         "p6-wordnet",
-        "p6-fusilli"
+        "p6-fusilli",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "everyday",
@@ -4682,14 +4756,15 @@
       "prompt": "Name a type of cake.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 43,
+      "expected_answers": 56,
       "as_of": "2026-12-27",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Named baked cake varieties, styles and recognizable flavours. Excludes biscuits, cookies and bread.",
       "source_ids": [
         "p6-wordnet",
         "p6-recipes",
-        "p7-vanilla-cake"
+        "p7-vanilla-cake",
+        "p73-wikidata-dishes"
       ],
       "suffixes": [],
       "round_pool": "everyday",

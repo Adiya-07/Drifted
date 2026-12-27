@@ -1,0 +1,967 @@
+question_id,answer_id,label,kind,source_id,source_record,evidence_url,estimate_tier,status
+casual-fruits,casual-fruits-mango,आम,alias,p73-wikidata-fruits,Q169,https://www.wikidata.org/wiki/Q169,,editorial_alias_review
+casual-fruits,casual-fruits-mango,maavina hannu,alias,p73-wikidata-fruits,Q169,https://www.wikidata.org/wiki/Q169,,editorial_alias_review
+casual-fruits,casual-fruits-apple,सेब,alias,p73-wikidata-fruits,Q89,https://www.wikidata.org/wiki/Q89,,editorial_alias_review
+casual-fruits,casual-fruits-apple,seb,alias,p73-wikidata-fruits,Q89,https://www.wikidata.org/wiki/Q89,,editorial_alias_review
+casual-fruits,casual-fruits-banana,केला,alias,p73-wikidata-fruits,Q503,https://www.wikidata.org/wiki/Q503,,editorial_alias_review
+casual-fruits,casual-fruits-orange,संतरा,alias,p73-wikidata-fruits,Q13191,https://www.wikidata.org/wiki/Q13191,,editorial_alias_review
+casual-fruits,casual-fruits-orange,ஆரஞ்சுப் பழம்,alias,p73-wikidata-fruits,Q13191,https://www.wikidata.org/wiki/Q13191,,editorial_alias_review
+casual-fruits,casual-fruits-orange,ഓറഞ്ച്,alias,p73-wikidata-fruits,Q13191,https://www.wikidata.org/wiki/Q13191,,editorial_alias_review
+casual-fruits,casual-fruits-orange,నారింజ,alias,p73-wikidata-fruits,Q13191,https://www.wikidata.org/wiki/Q13191,,editorial_alias_review
+casual-fruits,casual-fruits-orange,ಕಿತ್ತಳೆ,alias,p73-wikidata-fruits,Q13191,https://www.wikidata.org/wiki/Q13191,,editorial_alias_review
+casual-fruits,casual-fruits-orange,santra,alias,p73-wikidata-fruits,Q13191,https://www.wikidata.org/wiki/Q13191,,editorial_alias_review
+casual-fruits,casual-fruits-orange,kittale,alias,p73-wikidata-fruits,Q13191,https://www.wikidata.org/wiki/Q13191,,editorial_alias_review
+casual-fruits,casual-fruits-orange,narinja,alias,p73-wikidata-fruits,Q13191,https://www.wikidata.org/wiki/Q13191,,editorial_alias_review
+casual-fruits,casual-fruits-grape,திராட்சை,alias,p73-wikidata-fruits,Q10978,https://www.wikidata.org/wiki/Q10978,,editorial_alias_review
+casual-fruits,casual-fruits-grape,മുന്തിരിങ്ങ,alias,p73-wikidata-fruits,Q10978,https://www.wikidata.org/wiki/Q10978,,editorial_alias_review
+casual-fruits,casual-fruits-grape,ద్రాక్ష,alias,p73-wikidata-fruits,Q10978,https://www.wikidata.org/wiki/Q10978,,editorial_alias_review
+casual-fruits,casual-fruits-grape,ದ್ರಾಕ್ಷಿ,alias,p73-wikidata-fruits,Q10978,https://www.wikidata.org/wiki/Q10978,,editorial_alias_review
+casual-fruits,casual-fruits-grape,thiratchai,alias,p73-wikidata-fruits,Q10978,https://www.wikidata.org/wiki/Q10978,,editorial_alias_review
+casual-fruits,casual-fruits-watermelon,तरबूज,alias,p73-wikidata-fruits,Q38645,https://www.wikidata.org/wiki/Q38645,,editorial_alias_review
+casual-fruits,casual-fruits-watermelon,தர்ப்பூசணி,alias,p73-wikidata-fruits,Q38645,https://www.wikidata.org/wiki/Q38645,,editorial_alias_review
+casual-fruits,casual-fruits-watermelon,തണ്ണിമത്തൻ,alias,p73-wikidata-fruits,Q38645,https://www.wikidata.org/wiki/Q38645,,editorial_alias_review
+casual-fruits,casual-fruits-watermelon,పుచ్చకాయ,alias,p73-wikidata-fruits,Q38645,https://www.wikidata.org/wiki/Q38645,,editorial_alias_review
+casual-fruits,casual-fruits-watermelon,ಕಲ್ಲಂಗಡಿ,alias,p73-wikidata-fruits,Q38645,https://www.wikidata.org/wiki/Q38645,,editorial_alias_review
+casual-fruits,casual-fruits-watermelon,tharpoosani,alias,p73-wikidata-fruits,Q38645,https://www.wikidata.org/wiki/Q38645,,editorial_alias_review
+casual-fruits,casual-fruits-watermelon,thannimathan,alias,p73-wikidata-fruits,Q38645,https://www.wikidata.org/wiki/Q38645,,editorial_alias_review
+casual-fruits,casual-fruits-watermelon,puchakaya,alias,p73-wikidata-fruits,Q38645,https://www.wikidata.org/wiki/Q38645,,editorial_alias_review
+casual-fruits,casual-fruits-pineapple,अनानास,alias,p73-wikidata-fruits,Q10817602,https://www.wikidata.org/wiki/Q10817602,,editorial_alias_review
+casual-fruits,casual-fruits-pineapple,அன்னாசிப்பழம்,alias,p73-wikidata-fruits,Q10817602,https://www.wikidata.org/wiki/Q10817602,,editorial_alias_review
+casual-fruits,casual-fruits-pineapple,കൈതച്ചക്ക,alias,p73-wikidata-fruits,Q10817602,https://www.wikidata.org/wiki/Q10817602,,editorial_alias_review
+casual-fruits,casual-fruits-pineapple,అనాసపండు,alias,p73-wikidata-fruits,Q10817602,https://www.wikidata.org/wiki/Q10817602,,editorial_alias_review
+casual-fruits,casual-fruits-pineapple,ಅನಾನಸ್,alias,p73-wikidata-fruits,Q10817602,https://www.wikidata.org/wiki/Q10817602,,editorial_alias_review
+casual-fruits,casual-fruits-pineapple,kaithachakka,alias,p73-wikidata-fruits,Q10817602,https://www.wikidata.org/wiki/Q10817602,,editorial_alias_review
+casual-fruits,casual-fruits-pineapple,anasa pandu,alias,p73-wikidata-fruits,Q10817602,https://www.wikidata.org/wiki/Q10817602,,editorial_alias_review
+casual-fruits,casual-fruits-guava,अमरूद,alias,p73-wikidata-fruits,Q3181909,https://www.wikidata.org/wiki/Q3181909,,editorial_alias_review
+casual-fruits,casual-fruits-guava,கொய்யாப்பழம்,alias,p73-wikidata-fruits,Q3181909,https://www.wikidata.org/wiki/Q3181909,,editorial_alias_review
+casual-fruits,casual-fruits-guava,പേരക്ക,alias,p73-wikidata-fruits,Q3181909,https://www.wikidata.org/wiki/Q3181909,,editorial_alias_review
+casual-fruits,casual-fruits-guava,జామపండు,alias,p73-wikidata-fruits,Q3181909,https://www.wikidata.org/wiki/Q3181909,,editorial_alias_review
+casual-fruits,casual-fruits-guava,ಸೀಬೆಹಣ್ಣು,alias,p73-wikidata-fruits,Q3181909,https://www.wikidata.org/wiki/Q3181909,,editorial_alias_review
+casual-fruits,casual-fruits-papaya,पपीता,alias,p73-wikidata-fruits,Q12330939,https://www.wikidata.org/wiki/Q12330939,,editorial_alias_review
+casual-fruits,casual-fruits-papaya,பப்பாளிப்பழம்,alias,p73-wikidata-fruits,Q12330939,https://www.wikidata.org/wiki/Q12330939,,editorial_alias_review
+casual-fruits,casual-fruits-papaya,പപ്പായ,alias,p73-wikidata-fruits,Q12330939,https://www.wikidata.org/wiki/Q12330939,,editorial_alias_review
+casual-fruits,casual-fruits-papaya,బొప్పాయి,alias,p73-wikidata-fruits,Q12330939,https://www.wikidata.org/wiki/Q12330939,,editorial_alias_review
+casual-fruits,casual-fruits-papaya,ಪರಂಗಿ ಹಣ್ಣು,alias,p73-wikidata-fruits,Q12330939,https://www.wikidata.org/wiki/Q12330939,,editorial_alias_review
+casual-fruits,casual-fruits-papaya,boppayi,alias,p73-wikidata-fruits,Q12330939,https://www.wikidata.org/wiki/Q12330939,,editorial_alias_review
+casual-fruits,casual-fruits-pomegranate,अनार,alias,p73-wikidata-fruits,Q13222088,https://www.wikidata.org/wiki/Q13222088,,editorial_alias_review
+casual-fruits,casual-fruits-pomegranate,மாதுளை,alias,p73-wikidata-fruits,Q13222088,https://www.wikidata.org/wiki/Q13222088,,editorial_alias_review
+casual-fruits,casual-fruits-pomegranate,മാതളനാരങ്ങ,alias,p73-wikidata-fruits,Q13222088,https://www.wikidata.org/wiki/Q13222088,,editorial_alias_review
+casual-fruits,casual-fruits-pomegranate,దానిమ్మ,alias,p73-wikidata-fruits,Q13222088,https://www.wikidata.org/wiki/Q13222088,,editorial_alias_review
+casual-fruits,casual-fruits-pomegranate,ದಾಳಿಂಬೆ,alias,p73-wikidata-fruits,Q13222088,https://www.wikidata.org/wiki/Q13222088,,editorial_alias_review
+casual-fruits,casual-fruits-pomegranate,mathulai,alias,p73-wikidata-fruits,Q13222088,https://www.wikidata.org/wiki/Q13222088,,editorial_alias_review
+casual-fruits,casual-fruits-pomegranate,mathulai pazham,alias,p73-wikidata-fruits,Q13222088,https://www.wikidata.org/wiki/Q13222088,,editorial_alias_review
+casual-fruits,casual-fruits-pomegranate,dalimbe,alias,p73-wikidata-fruits,Q13222088,https://www.wikidata.org/wiki/Q13222088,,editorial_alias_review
+casual-fruits,casual-fruits-jackfruit,कटहल,alias,p73-wikidata-fruits,Q45757,https://www.wikidata.org/wiki/Q45757,,editorial_alias_review
+casual-fruits,casual-fruits-coconut,नारियल,alias,p73-wikidata-fruits,Q3342808,https://www.wikidata.org/wiki/Q3342808,,editorial_alias_review
+casual-fruits,casual-fruits-coconut,தேங்காய்,alias,p73-wikidata-fruits,Q3342808,https://www.wikidata.org/wiki/Q3342808,,editorial_alias_review
+casual-fruits,casual-fruits-coconut,തേങ്ങ,alias,p73-wikidata-fruits,Q3342808,https://www.wikidata.org/wiki/Q3342808,,editorial_alias_review
+casual-fruits,casual-fruits-coconut,కొబ్బరికాయ,alias,p73-wikidata-fruits,Q3342808,https://www.wikidata.org/wiki/Q3342808,,editorial_alias_review
+casual-fruits,casual-fruits-coconut,ತೆಂಗಿನಕಾಯಿ,alias,p73-wikidata-fruits,Q3342808,https://www.wikidata.org/wiki/Q3342808,,editorial_alias_review
+casual-fruits,casual-fruits-coconut,kobbarikaya,alias,p73-wikidata-fruits,Q3342808,https://www.wikidata.org/wiki/Q3342808,,editorial_alias_review
+casual-fruits,casual-fruits-coconut,tenginakayi,alias,p73-wikidata-fruits,Q3342808,https://www.wikidata.org/wiki/Q3342808,,editorial_alias_review
+casual-fruits,casual-fruits-pear,नाशपाती,alias,p73-wikidata-fruits,Q13099586,https://www.wikidata.org/wiki/Q13099586,,editorial_alias_review
+casual-fruits,casual-fruits-pear,பேரிக்காய்,alias,p73-wikidata-fruits,Q13099586,https://www.wikidata.org/wiki/Q13099586,,editorial_alias_review
+casual-fruits,casual-fruits-pear,പിയർ,alias,p73-wikidata-fruits,Q13099586,https://www.wikidata.org/wiki/Q13099586,,editorial_alias_review
+casual-fruits,casual-fruits-pear,nashpati,alias,p73-wikidata-fruits,Q13099586,https://www.wikidata.org/wiki/Q13099586,,editorial_alias_review
+casual-fruits,casual-fruits-pear,perikkai,alias,p73-wikidata-fruits,Q13099586,https://www.wikidata.org/wiki/Q13099586,,editorial_alias_review
+casual-fruits,casual-fruits-kiwi,कीवी फल,alias,p73-wikidata-fruits,Q13194,https://www.wikidata.org/wiki/Q13194,,editorial_alias_review
+casual-fruits,casual-fruits-kiwi,கிவி பழம்,alias,p73-wikidata-fruits,Q13194,https://www.wikidata.org/wiki/Q13194,,editorial_alias_review
+casual-fruits,casual-fruits-kiwi,കിവി പഴം,alias,p73-wikidata-fruits,Q13194,https://www.wikidata.org/wiki/Q13194,,editorial_alias_review
+casual-fruits,casual-fruits-kiwi,కివీ పండు,alias,p73-wikidata-fruits,Q13194,https://www.wikidata.org/wiki/Q13194,,editorial_alias_review
+casual-fruits,casual-fruits-kiwi,ಕೀವಿಹಣ್ಣು,alias,p73-wikidata-fruits,Q13194,https://www.wikidata.org/wiki/Q13194,,editorial_alias_review
+casual-fruits,casual-fruits-strawberry,ஸ்ட்ராபெர்ரி,alias,p73-wikidata-fruits,Q14458220,https://www.wikidata.org/wiki/Q14458220,,editorial_alias_review
+casual-fruits,casual-fruits-strawberry,സ്ട്രോബെറി,alias,p73-wikidata-fruits,Q14458220,https://www.wikidata.org/wiki/Q14458220,,editorial_alias_review
+casual-fruits,casual-fruits-strawberry,స్ట్రాబెర్రీ,alias,p73-wikidata-fruits,Q14458220,https://www.wikidata.org/wiki/Q14458220,,editorial_alias_review
+casual-fruits,casual-fruits-strawberry,ಸ್ಟ್ರಾಬೆರಿ,alias,p73-wikidata-fruits,Q14458220,https://www.wikidata.org/wiki/Q14458220,,editorial_alias_review
+casual-fruits,casual-fruits-custard-apple,சீத்தாப்பழம்,alias,p73-wikidata-fruits,Q6648683,https://www.wikidata.org/wiki/Q6648683,,editorial_alias_review
+casual-fruits,casual-fruits-custard-apple,സീതപ്പഴം,alias,p73-wikidata-fruits,Q6648683,https://www.wikidata.org/wiki/Q6648683,,editorial_alias_review
+casual-fruits,casual-fruits-date,பேரீச்சம்பழம்,alias,p73-wikidata-fruits,Q1652093,https://www.wikidata.org/wiki/Q1652093,,editorial_alias_review
+casual-fruits,casual-fruits-date,ഈന്തപ്പഴം,alias,p73-wikidata-fruits,Q1652093,https://www.wikidata.org/wiki/Q1652093,,editorial_alias_review
+casual-fruits,casual-fruits-date,ಖರ್ಜೂರದ ಹಣ್ಣು,alias,p73-wikidata-fruits,Q1652093,https://www.wikidata.org/wiki/Q1652093,,editorial_alias_review
+casual-fruits,casual-fruits-date,eenthapazham,alias,p73-wikidata-fruits,Q1652093,https://www.wikidata.org/wiki/Q1652093,,editorial_alias_review
+casual-fruits,casual-fruits-date,kharjoora,alias,p73-wikidata-fruits,Q1652093,https://www.wikidata.org/wiki/Q1652093,,editorial_alias_review
+casual-fruits,casual-fruits-dragon-fruit,டிராகன் பழம்,alias,p73-wikidata-fruits,Q232755,https://www.wikidata.org/wiki/Q232755,,editorial_alias_review
+casual-fruits,casual-fruits-dragon-fruit,ഡ്രാഗൺ പഴം,alias,p73-wikidata-fruits,Q232755,https://www.wikidata.org/wiki/Q232755,,editorial_alias_review
+casual-fruits,casual-fruits-dragon-fruit,డ్రాగన్ పండు,alias,p73-wikidata-fruits,Q232755,https://www.wikidata.org/wiki/Q232755,,editorial_alias_review
+casual-fruits,casual-fruits-dragon-fruit,ಡ್ರ್ಯಾಗನ್ ಹಣ್ಣು,alias,p73-wikidata-fruits,Q232755,https://www.wikidata.org/wiki/Q232755,,editorial_alias_review
+casual-fruits,casual-fruits-apricot,खुबानी,alias,p73-wikidata-fruits,Q3733836,https://www.wikidata.org/wiki/Q3733836,,editorial_alias_review
+casual-fruits,casual-fruits-apricot,kubani,alias,p73-wikidata-fruits,Q3733836,https://www.wikidata.org/wiki/Q3733836,,editorial_alias_review
+casual-fruits,casual-fruits-apricot,khubani,alias,p73-wikidata-fruits,Q3733836,https://www.wikidata.org/wiki/Q3733836,,editorial_alias_review
+casual-fruits,casual-fruits-rambutan,റമ്പൂട്ടാൻ,alias,p73-wikidata-fruits,Q476864,https://www.wikidata.org/wiki/Q476864,,editorial_alias_review
+casual-fruits,casual-fruits-rambutan,రేంబుటాన్,alias,p73-wikidata-fruits,Q476864,https://www.wikidata.org/wiki/Q476864,,editorial_alias_review
+casual-fruits,casual-fruits-star-fruit,விளிம்பிப்பழம்,alias,p73-wikidata-fruits,Q181560,https://www.wikidata.org/wiki/Q181560,,editorial_alias_review
+casual-fruits,casual-fruits-star-fruit,kamrak,alias,p73-wikidata-fruits,Q181560,https://www.wikidata.org/wiki/Q181560,,editorial_alias_review
+casual-fruits,casual-fruits-tamarind,इमली,alias,p73-wikidata-fruits,Q2391283,https://www.wikidata.org/wiki/Q2391283,,editorial_alias_review
+casual-fruits,casual-fruits-tamarind,புளி,alias,p73-wikidata-fruits,Q2391283,https://www.wikidata.org/wiki/Q2391283,,editorial_alias_review
+casual-fruits,casual-fruits-tamarind,പുളി,alias,p73-wikidata-fruits,Q2391283,https://www.wikidata.org/wiki/Q2391283,,editorial_alias_review
+casual-fruits,casual-fruits-tamarind,చింతకాయ,alias,p73-wikidata-fruits,Q2391283,https://www.wikidata.org/wiki/Q2391283,,editorial_alias_review
+casual-fruits,casual-fruits-tamarind,ಹುಣಸೆಹಣ್ಣು,alias,p73-wikidata-fruits,Q2391283,https://www.wikidata.org/wiki/Q2391283,,editorial_alias_review
+casual-fruits,casual-fruits-tamarind,chintakaya,alias,p73-wikidata-fruits,Q2391283,https://www.wikidata.org/wiki/Q2391283,,editorial_alias_review
+casual-fruits,casual-fruits-tamarind,hunase hannu,alias,p73-wikidata-fruits,Q2391283,https://www.wikidata.org/wiki/Q2391283,,editorial_alias_review
+casual-fruits,casual-fruits-pomelo,பம்ப்ளிமாஸ்,alias,p73-wikidata-fruits,Q80024,https://www.wikidata.org/wiki/Q80024,,editorial_alias_review
+casual-fruits,casual-fruits-pomelo,pambalimas,alias,p73-wikidata-fruits,Q80024,https://www.wikidata.org/wiki/Q80024,,editorial_alias_review
+casual-fruits,casual-fruits-soursop,முள் சீத்தா,alias,p73-wikidata-fruits,Q192147,https://www.wikidata.org/wiki/Q192147,,editorial_alias_review
+casual-fruits,casual-fruits-soursop,മുള്ളൻച്ചക്ക,alias,p73-wikidata-fruits,Q192147,https://www.wikidata.org/wiki/Q192147,,editorial_alias_review
+casual-fruits,casual-fruits-soursop,lakshmana phalam,alias,p73-wikidata-fruits,Q192147,https://www.wikidata.org/wiki/Q192147,,editorial_alias_review
+casual-fruits,casual-fruits-soursop,mullu seetha,alias,p73-wikidata-fruits,Q192147,https://www.wikidata.org/wiki/Q192147,,editorial_alias_review
+casual-fruits,casual-fruits-durian,டுரியான்,alias,p73-wikidata-fruits,Q134185,https://www.wikidata.org/wiki/Q134185,,editorial_alias_review
+casual-fruits,casual-fruits-durian,ഡുറിയാൻ,alias,p73-wikidata-fruits,Q134185,https://www.wikidata.org/wiki/Q134185,,editorial_alias_review
+casual-fruits,casual-fruits-durian,రాజపనస,alias,p73-wikidata-fruits,Q134185,https://www.wikidata.org/wiki/Q134185,,editorial_alias_review
+casual-fruits,casual-fruits-wd-q1621080,Olive,answer,p73-wikidata-fruits,Q1621080,https://www.wikidata.org/wiki/Q1621080,rare,editorial_scope_review
+casual-fruits,casual-fruits-wd-q379747,Tamarillo,answer,p73-wikidata-fruits,Q379747,https://www.wikidata.org/wiki/Q379747,deep_cut,editorial_scope_review
+casual-fruits,casual-fruits-wd-q379747,tree tomato,alias,p73-wikidata-fruits,Q379747,https://www.wikidata.org/wiki/Q379747,,editorial_alias_review
+casual-fruits,casual-fruits-wd-q2617260,Goji berry,answer,p73-wikidata-fruits,Q2617260,https://www.wikidata.org/wiki/Q2617260,rare,editorial_scope_review
+casual-fruits,casual-fruits-wd-q2617260,goji,alias,p73-wikidata-fruits,Q2617260,https://www.wikidata.org/wiki/Q2617260,,editorial_alias_review
+casual-fruits,casual-fruits-wd-q2617260,wolfberry,alias,p73-wikidata-fruits,Q2617260,https://www.wikidata.org/wiki/Q2617260,,editorial_alias_review
+casual-fruits,casual-fruits-wd-q460517,Clementine,answer,p73-wikidata-fruits,Q460517,https://www.wikidata.org/wiki/Q460517,rare,editorial_scope_review
+casual-fruits,casual-fruits-wd-q303669,Blood orange,answer,p73-wikidata-fruits,Q303669,https://www.wikidata.org/wiki/Q303669,rare,editorial_scope_review
+casual-fruits,casual-fruits-wd-q60708120,Bilberry,answer,p73-wikidata-fruits,Q60708120,https://www.wikidata.org/wiki/Q60708120,deep_cut,editorial_scope_review
+casual-fruits,casual-fruits-wd-q1757759,Ugli fruit,answer,p73-wikidata-fruits,Q1757759,https://www.wikidata.org/wiki/Q1757759,deep_cut,editorial_scope_review
+casual-fruits,casual-fruits-wd-q1915137,Oroblanco,answer,p73-wikidata-fruits,Q1915137,https://www.wikidata.org/wiki/Q1915137,kodi,editorial_scope_review
+casual-fruits,casual-fruits-wd-q1331042,Limequat,answer,p73-wikidata-fruits,Q1331042,https://www.wikidata.org/wiki/Q1331042,deep_cut,editorial_scope_review
+casual-fruits,casual-fruits-wd-q496600,Dekopon,answer,p73-wikidata-fruits,Q496600,https://www.wikidata.org/wiki/Q496600,kodi,editorial_scope_review
+casual-fruits,casual-fruits-wd-q621670,White currant,answer,p73-wikidata-fruits,Q621670,https://www.wikidata.org/wiki/Q621670,deep_cut,editorial_scope_review
+casual-vegetables,casual-vegetables-potato,आलू,alias,p73-wikidata-vegetables,Q16587531,https://www.wikidata.org/wiki/Q16587531,,editorial_alias_review
+casual-vegetables,casual-vegetables-potato,bangaladumpa,alias,p73-wikidata-vegetables,Q16587531,https://www.wikidata.org/wiki/Q16587531,,editorial_alias_review
+casual-vegetables,casual-vegetables-tomato,टमाटर,alias,p73-wikidata-vegetables,Q20638126,https://www.wikidata.org/wiki/Q20638126,,editorial_alias_review
+casual-vegetables,casual-vegetables-tomato,takkali,alias,p73-wikidata-vegetables,Q20638126,https://www.wikidata.org/wiki/Q20638126,,editorial_alias_review
+casual-vegetables,casual-vegetables-carrot,गाजर,alias,p73-wikidata-vegetables,Q81,https://www.wikidata.org/wiki/Q81,,editorial_alias_review
+casual-vegetables,casual-vegetables-carrot,കാരറ്റ്,alias,p73-wikidata-vegetables,Q81,https://www.wikidata.org/wiki/Q81,,editorial_alias_review
+casual-vegetables,casual-vegetables-carrot,క్యారట్,alias,p73-wikidata-vegetables,Q81,https://www.wikidata.org/wiki/Q81,,editorial_alias_review
+casual-vegetables,casual-vegetables-carrot,ಗಜ್ಜರಿ,alias,p73-wikidata-vegetables,Q81,https://www.wikidata.org/wiki/Q81,,editorial_alias_review
+casual-vegetables,casual-vegetables-carrot,gajar,alias,p73-wikidata-vegetables,Q81,https://www.wikidata.org/wiki/Q81,,editorial_alias_review
+casual-vegetables,casual-vegetables-carrot,gajjari,alias,p73-wikidata-vegetables,Q81,https://www.wikidata.org/wiki/Q81,,editorial_alias_review
+casual-vegetables,casual-vegetables-onion,प्याज,alias,p73-wikidata-vegetables,Q3406628,https://www.wikidata.org/wiki/Q3406628,,editorial_alias_review
+casual-vegetables,casual-vegetables-onion,ഉള്ളി,alias,p73-wikidata-vegetables,Q3406628,https://www.wikidata.org/wiki/Q3406628,,editorial_alias_review
+casual-vegetables,casual-vegetables-beetroot,चुकंदर,alias,p73-wikidata-vegetables,Q165437,https://www.wikidata.org/wiki/Q165437,,editorial_alias_review
+casual-vegetables,casual-vegetables-beetroot,பீட்ரூட்,alias,p73-wikidata-vegetables,Q165437,https://www.wikidata.org/wiki/Q165437,,editorial_alias_review
+casual-vegetables,casual-vegetables-beetroot,ബീറ്റ്റൂട്ട്,alias,p73-wikidata-vegetables,Q165437,https://www.wikidata.org/wiki/Q165437,,editorial_alias_review
+casual-vegetables,casual-vegetables-beetroot,బీటుదుంప,alias,p73-wikidata-vegetables,Q165437,https://www.wikidata.org/wiki/Q165437,,editorial_alias_review
+casual-vegetables,casual-vegetables-beetroot,ಬೀಟ್ರೂಟ್,alias,p73-wikidata-vegetables,Q165437,https://www.wikidata.org/wiki/Q165437,,editorial_alias_review
+casual-vegetables,casual-vegetables-beetroot,chukandar,alias,p73-wikidata-vegetables,Q165437,https://www.wikidata.org/wiki/Q165437,,editorial_alias_review
+casual-vegetables,casual-vegetables-beetroot,beet dumpa,alias,p73-wikidata-vegetables,Q165437,https://www.wikidata.org/wiki/Q165437,,editorial_alias_review
+casual-vegetables,casual-vegetables-broccoli,ப்ரோக்கோலி,alias,p73-wikidata-vegetables,Q47722,https://www.wikidata.org/wiki/Q47722,,editorial_alias_review
+casual-vegetables,casual-vegetables-broccoli,ബ്രോക്കോളി,alias,p73-wikidata-vegetables,Q47722,https://www.wikidata.org/wiki/Q47722,,editorial_alias_review
+casual-vegetables,casual-vegetables-broccoli,బ్రొక్కొలి,alias,p73-wikidata-vegetables,Q47722,https://www.wikidata.org/wiki/Q47722,,editorial_alias_review
+casual-vegetables,casual-vegetables-okra,भिंडी,alias,p73-wikidata-vegetables,Q12047207,https://www.wikidata.org/wiki/Q12047207,,editorial_alias_review
+casual-vegetables,casual-vegetables-okra,வெண்டைக்காய்,alias,p73-wikidata-vegetables,Q12047207,https://www.wikidata.org/wiki/Q12047207,,editorial_alias_review
+casual-vegetables,casual-vegetables-okra,വെണ്ടയ്ക്ക,alias,p73-wikidata-vegetables,Q12047207,https://www.wikidata.org/wiki/Q12047207,,editorial_alias_review
+casual-vegetables,casual-vegetables-okra,బెండకాయ,alias,p73-wikidata-vegetables,Q12047207,https://www.wikidata.org/wiki/Q12047207,,editorial_alias_review
+casual-vegetables,casual-vegetables-okra,ಬೆಂಡೆಕಾಯಿ,alias,p73-wikidata-vegetables,Q12047207,https://www.wikidata.org/wiki/Q12047207,,editorial_alias_review
+casual-vegetables,casual-vegetables-spinach,पालक,alias,p73-wikidata-vegetables,Q81464,https://www.wikidata.org/wiki/Q81464,,editorial_alias_review
+casual-vegetables,casual-vegetables-spinach,பசலைக்கீரை,alias,p73-wikidata-vegetables,Q81464,https://www.wikidata.org/wiki/Q81464,,editorial_alias_review
+casual-vegetables,casual-vegetables-spinach,పాలకూర,alias,p73-wikidata-vegetables,Q81464,https://www.wikidata.org/wiki/Q81464,,editorial_alias_review
+casual-vegetables,casual-vegetables-spinach,ಪಾಲಕ್,alias,p73-wikidata-vegetables,Q81464,https://www.wikidata.org/wiki/Q81464,,editorial_alias_review
+casual-vegetables,casual-vegetables-spinach,pasalai keerai,alias,p73-wikidata-vegetables,Q81464,https://www.wikidata.org/wiki/Q81464,,editorial_alias_review
+casual-vegetables,casual-vegetables-spinach,palakura,alias,p73-wikidata-vegetables,Q81464,https://www.wikidata.org/wiki/Q81464,,editorial_alias_review
+casual-vegetables,casual-vegetables-pumpkin,कद्दू,alias,p73-wikidata-vegetables,Q165308,https://www.wikidata.org/wiki/Q165308,,editorial_alias_review
+casual-vegetables,casual-vegetables-pumpkin,பரங்கிக்காய்,alias,p73-wikidata-vegetables,Q165308,https://www.wikidata.org/wiki/Q165308,,editorial_alias_review
+casual-vegetables,casual-vegetables-pumpkin,മത്തങ്ങ,alias,p73-wikidata-vegetables,Q165308,https://www.wikidata.org/wiki/Q165308,,editorial_alias_review
+casual-vegetables,casual-vegetables-pumpkin,గుమ్మడికాయ,alias,p73-wikidata-vegetables,Q165308,https://www.wikidata.org/wiki/Q165308,,editorial_alias_review
+casual-vegetables,casual-vegetables-pumpkin,ಕುಂಬಳಕಾಯಿ,alias,p73-wikidata-vegetables,Q165308,https://www.wikidata.org/wiki/Q165308,,editorial_alias_review
+casual-vegetables,casual-vegetables-pumpkin,parangikai,alias,p73-wikidata-vegetables,Q165308,https://www.wikidata.org/wiki/Q165308,,editorial_alias_review
+casual-vegetables,casual-vegetables-pumpkin,mathanga,alias,p73-wikidata-vegetables,Q165308,https://www.wikidata.org/wiki/Q165308,,editorial_alias_review
+casual-vegetables,casual-vegetables-sweet-potato,சர்க்கரைவள்ளிக்கிழங்கு,alias,p73-wikidata-vegetables,Q37937,https://www.wikidata.org/wiki/Q37937,,editorial_alias_review
+casual-vegetables,casual-vegetables-sweet-potato,മധുരക്കിഴങ്ങ്,alias,p73-wikidata-vegetables,Q37937,https://www.wikidata.org/wiki/Q37937,,editorial_alias_review
+casual-vegetables,casual-vegetables-sweet-potato,చిలగడదుంప,alias,p73-wikidata-vegetables,Q37937,https://www.wikidata.org/wiki/Q37937,,editorial_alias_review
+casual-vegetables,casual-vegetables-sweet-potato,ಸಿಹಿ ಗೆಣಸು,alias,p73-wikidata-vegetables,Q37937,https://www.wikidata.org/wiki/Q37937,,editorial_alias_review
+casual-vegetables,casual-vegetables-sweet-potato,sarkaraivalli kizhangu,alias,p73-wikidata-vegetables,Q37937,https://www.wikidata.org/wiki/Q37937,,editorial_alias_review
+casual-vegetables,casual-vegetables-sweet-potato,chilagada dumpa,alias,p73-wikidata-vegetables,Q37937,https://www.wikidata.org/wiki/Q37937,,editorial_alias_review
+casual-vegetables,casual-vegetables-sweet-potato,sihi genasu,alias,p73-wikidata-vegetables,Q37937,https://www.wikidata.org/wiki/Q37937,,editorial_alias_review
+casual-vegetables,casual-vegetables-sweet-potato,madhura kizhangu,alias,p73-wikidata-vegetables,Q37937,https://www.wikidata.org/wiki/Q37937,,editorial_alias_review
+casual-vegetables,casual-vegetables-garlic,लहसुन,alias,p73-wikidata-vegetables,Q23400,https://www.wikidata.org/wiki/Q23400,,editorial_alias_review
+casual-vegetables,casual-vegetables-garlic,பூண்டு,alias,p73-wikidata-vegetables,Q23400,https://www.wikidata.org/wiki/Q23400,,editorial_alias_review
+casual-vegetables,casual-vegetables-garlic,വെള്ളുള്ളി,alias,p73-wikidata-vegetables,Q23400,https://www.wikidata.org/wiki/Q23400,,editorial_alias_review
+casual-vegetables,casual-vegetables-garlic,వెల్లుల్లి,alias,p73-wikidata-vegetables,Q23400,https://www.wikidata.org/wiki/Q23400,,editorial_alias_review
+casual-vegetables,casual-vegetables-garlic,ಬೆಳ್ಳುಳ್ಳಿ,alias,p73-wikidata-vegetables,Q23400,https://www.wikidata.org/wiki/Q23400,,editorial_alias_review
+casual-vegetables,casual-vegetables-garlic,vellullipayalu,alias,p73-wikidata-vegetables,Q23400,https://www.wikidata.org/wiki/Q23400,,editorial_alias_review
+casual-vegetables,casual-vegetables-ginger,अदरक,alias,p73-wikidata-vegetables,Q15046077,https://www.wikidata.org/wiki/Q15046077,,editorial_alias_review
+casual-vegetables,casual-vegetables-ginger,இஞ்சி,alias,p73-wikidata-vegetables,Q15046077,https://www.wikidata.org/wiki/Q15046077,,editorial_alias_review
+casual-vegetables,casual-vegetables-ginger,ഇഞ്ചി,alias,p73-wikidata-vegetables,Q15046077,https://www.wikidata.org/wiki/Q15046077,,editorial_alias_review
+casual-vegetables,casual-vegetables-ginger,అల్లం,alias,p73-wikidata-vegetables,Q15046077,https://www.wikidata.org/wiki/Q15046077,,editorial_alias_review
+casual-vegetables,casual-vegetables-ginger,ಶುಂಠಿ,alias,p73-wikidata-vegetables,Q15046077,https://www.wikidata.org/wiki/Q15046077,,editorial_alias_review
+casual-vegetables,casual-vegetables-bottle-gourd,लौकी,alias,p73-wikidata-vegetables,Q1277255,https://www.wikidata.org/wiki/Q1277255,,editorial_alias_review
+casual-vegetables,casual-vegetables-bottle-gourd,சுரைக்காய்,alias,p73-wikidata-vegetables,Q1277255,https://www.wikidata.org/wiki/Q1277255,,editorial_alias_review
+casual-vegetables,casual-vegetables-bottle-gourd,ചുരക്ക,alias,p73-wikidata-vegetables,Q1277255,https://www.wikidata.org/wiki/Q1277255,,editorial_alias_review
+casual-vegetables,casual-vegetables-bottle-gourd,సొరకాయ,alias,p73-wikidata-vegetables,Q1277255,https://www.wikidata.org/wiki/Q1277255,,editorial_alias_review
+casual-vegetables,casual-vegetables-bottle-gourd,ಸೋರೆಕಾಯಿ,alias,p73-wikidata-vegetables,Q1277255,https://www.wikidata.org/wiki/Q1277255,,editorial_alias_review
+casual-vegetables,casual-vegetables-bottle-gourd,churakka,alias,p73-wikidata-vegetables,Q1277255,https://www.wikidata.org/wiki/Q1277255,,editorial_alias_review
+casual-vegetables,casual-vegetables-bitter-gourd,करेला,alias,p73-wikidata-vegetables,Q112758485,https://www.wikidata.org/wiki/Q112758485,,editorial_alias_review
+casual-vegetables,casual-vegetables-bitter-gourd,பாகற்காய்,alias,p73-wikidata-vegetables,Q112758485,https://www.wikidata.org/wiki/Q112758485,,editorial_alias_review
+casual-vegetables,casual-vegetables-bitter-gourd,പാവയ്ക്ക,alias,p73-wikidata-vegetables,Q112758485,https://www.wikidata.org/wiki/Q112758485,,editorial_alias_review
+casual-vegetables,casual-vegetables-bitter-gourd,కాకరకాయ,alias,p73-wikidata-vegetables,Q112758485,https://www.wikidata.org/wiki/Q112758485,,editorial_alias_review
+casual-vegetables,casual-vegetables-bitter-gourd,ಹಾಗಲಕಾಯಿ,alias,p73-wikidata-vegetables,Q112758485,https://www.wikidata.org/wiki/Q112758485,,editorial_alias_review
+casual-vegetables,casual-vegetables-bitter-gourd,pavakka,alias,p73-wikidata-vegetables,Q112758485,https://www.wikidata.org/wiki/Q112758485,,editorial_alias_review
+casual-vegetables,casual-vegetables-bitter-gourd,hagalakayi,alias,p73-wikidata-vegetables,Q112758485,https://www.wikidata.org/wiki/Q112758485,,editorial_alias_review
+casual-vegetables,casual-vegetables-taro,சேப்பங்கிழங்கு,alias,p73-wikidata-vegetables,Q227997,https://www.wikidata.org/wiki/Q227997,,editorial_alias_review
+casual-vegetables,casual-vegetables-taro,ചേമ്പ്,alias,p73-wikidata-vegetables,Q227997,https://www.wikidata.org/wiki/Q227997,,editorial_alias_review
+casual-vegetables,casual-vegetables-taro,చామదుంప,alias,p73-wikidata-vegetables,Q227997,https://www.wikidata.org/wiki/Q227997,,editorial_alias_review
+casual-vegetables,casual-vegetables-taro,ಕೆಸುವಿನ ಗೆಡ್ಡೆ,alias,p73-wikidata-vegetables,Q227997,https://www.wikidata.org/wiki/Q227997,,editorial_alias_review
+casual-vegetables,casual-vegetables-taro,chamadumpa,alias,p73-wikidata-vegetables,Q227997,https://www.wikidata.org/wiki/Q227997,,editorial_alias_review
+casual-vegetables,casual-vegetables-taro,kesuvina gadde,alias,p73-wikidata-vegetables,Q227997,https://www.wikidata.org/wiki/Q227997,,editorial_alias_review
+casual-vegetables,casual-vegetables-zucchini,ज़ुकिनी,alias,p73-wikidata-vegetables,Q7533,https://www.wikidata.org/wiki/Q7533,,editorial_alias_review
+casual-vegetables,casual-vegetables-bamboo-shoot,bamboo shoots,alias,p73-wikidata-vegetables,Q2157176,https://www.wikidata.org/wiki/Q2157176,,editorial_alias_review
+casual-vegetables,casual-vegetables-bamboo-shoot,ಕಳಲೆ,alias,p73-wikidata-vegetables,Q2157176,https://www.wikidata.org/wiki/Q2157176,,editorial_alias_review
+casual-vegetables,casual-vegetables-bamboo-shoot,kalale,alias,p73-wikidata-vegetables,Q2157176,https://www.wikidata.org/wiki/Q2157176,,editorial_alias_review
+casual-vegetables,casual-vegetables-wd-q13360268,Napa cabbage,answer,p73-wikidata-vegetables,Q13360268,https://www.wikidata.org/wiki/Q13360268,rare,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q13360268,Chinese leaf,alias,p73-wikidata-vegetables,Q13360268,https://www.wikidata.org/wiki/Q13360268,,editorial_alias_review
+casual-vegetables,casual-vegetables-wd-q263203,Red cabbage,answer,p73-wikidata-vegetables,Q263203,https://www.wikidata.org/wiki/Q263203,rare,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q7635866,Mung bean sprouts,answer,p73-wikidata-vegetables,Q7635866,https://www.wikidata.org/wiki/Q7635866,rare,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q7635866,mung bean sprout,alias,p73-wikidata-vegetables,Q7635866,https://www.wikidata.org/wiki/Q7635866,,editorial_alias_review
+casual-vegetables,casual-vegetables-wd-q876892,Pattypan squash,answer,p73-wikidata-vegetables,Q876892,https://www.wikidata.org/wiki/Q876892,deep_cut,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q2142043,Spaghetti squash,answer,p73-wikidata-vegetables,Q2142043,https://www.wikidata.org/wiki/Q2142043,rare,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q3546960,Fiddlehead fern,answer,p73-wikidata-vegetables,Q3546960,https://www.wikidata.org/wiki/Q3546960,deep_cut,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q3546960,fiddleheads,alias,p73-wikidata-vegetables,Q3546960,https://www.wikidata.org/wiki/Q3546960,,editorial_alias_review
+casual-vegetables,casual-vegetables-wd-q4169287,Butternut squash,answer,p73-wikidata-vegetables,Q4169287,https://www.wikidata.org/wiki/Q4169287,rare,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q4169287,butternut pumpkin,alias,p73-wikidata-vegetables,Q4169287,https://www.wikidata.org/wiki/Q4169287,,editorial_alias_review
+casual-vegetables,casual-vegetables-wd-q2229726,Broccolini,answer,p73-wikidata-vegetables,Q2229726,https://www.wikidata.org/wiki/Q2229726,deep_cut,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q2229726,tenderstem broccoli,alias,p73-wikidata-vegetables,Q2229726,https://www.wikidata.org/wiki/Q2229726,,editorial_alias_review
+casual-vegetables,casual-vegetables-wd-q3191670,Kabocha,answer,p73-wikidata-vegetables,Q3191670,https://www.wikidata.org/wiki/Q3191670,deep_cut,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q3191670,kabocha squash,alias,p73-wikidata-vegetables,Q3191670,https://www.wikidata.org/wiki/Q3191670,,editorial_alias_review
+casual-vegetables,casual-vegetables-wd-q3367716,Nopal,answer,p73-wikidata-vegetables,Q3367716,https://www.wikidata.org/wiki/Q3367716,deep_cut,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q3367716,cactus paddle,alias,p73-wikidata-vegetables,Q3367716,https://www.wikidata.org/wiki/Q3367716,,editorial_alias_review
+casual-vegetables,casual-vegetables-wd-q1036741,Soybean sprouts,answer,p73-wikidata-vegetables,Q1036741,https://www.wikidata.org/wiki/Q1036741,rare,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q1036741,soybean sprout,alias,p73-wikidata-vegetables,Q1036741,https://www.wikidata.org/wiki/Q1036741,,editorial_alias_review
+casual-vegetables,casual-vegetables-wd-q6839576,Microgreens,answer,p73-wikidata-vegetables,Q6839576,https://www.wikidata.org/wiki/Q6839576,rare,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q1633480,Puntarelle,answer,p73-wikidata-vegetables,Q1633480,https://www.wikidata.org/wiki/Q1633480,kodi,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q6540634,Cherry tomato,answer,p73-wikidata-vegetables,Q6540634,https://www.wikidata.org/wiki/Q6540634,familiar,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q622350,Red onion,answer,p73-wikidata-vegetables,Q622350,https://www.wikidata.org/wiki/Q622350,familiar,editorial_scope_review
+casual-vegetables,casual-vegetables-wd-q622350,purple onion,alias,p73-wikidata-vegetables,Q622350,https://www.wikidata.org/wiki/Q622350,,editorial_alias_review
+casual-vegetables,casual-vegetables-lotus-stem,lotus rhizome,alias,p73-wikidata-vegetables,Q1059809,https://www.wikidata.org/wiki/Q1059809,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-turmeric,हल्दी,alias,p73-wikidata-spices,Q20730193,https://www.wikidata.org/wiki/Q20730193,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-turmeric,மஞ்சள்,alias,p73-wikidata-spices,Q20730193,https://www.wikidata.org/wiki/Q20730193,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-turmeric,മഞ്ഞൾ,alias,p73-wikidata-spices,Q20730193,https://www.wikidata.org/wiki/Q20730193,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-turmeric,పసుపు,alias,p73-wikidata-spices,Q20730193,https://www.wikidata.org/wiki/Q20730193,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-turmeric,ಅರಿಶಿನ,alias,p73-wikidata-spices,Q20730193,https://www.wikidata.org/wiki/Q20730193,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-turmeric,manjhal,alias,p73-wikidata-spices,Q20730193,https://www.wikidata.org/wiki/Q20730193,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-black-pepper,काली मिर्च,alias,p73-wikidata-spices,Q22915010,https://www.wikidata.org/wiki/Q22915010,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-black-pepper,மிளகு,alias,p73-wikidata-spices,Q22915010,https://www.wikidata.org/wiki/Q22915010,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-black-pepper,കുരുമുളക്,alias,p73-wikidata-spices,Q22915010,https://www.wikidata.org/wiki/Q22915010,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-black-pepper,మిరియాలు,alias,p73-wikidata-spices,Q22915010,https://www.wikidata.org/wiki/Q22915010,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-black-pepper,ಕರಿಮೆಣಸು,alias,p73-wikidata-spices,Q22915010,https://www.wikidata.org/wiki/Q22915010,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-chilli,मिर्च,alias,p73-wikidata-spices,Q165199,https://www.wikidata.org/wiki/Q165199,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-chilli,மிளகாய்,alias,p73-wikidata-spices,Q165199,https://www.wikidata.org/wiki/Q165199,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-chilli,മുളക്,alias,p73-wikidata-spices,Q165199,https://www.wikidata.org/wiki/Q165199,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-chilli,మిరపకాయ,alias,p73-wikidata-spices,Q165199,https://www.wikidata.org/wiki/Q165199,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-chilli,ಮೆಣಸಿನಕಾಯಿ,alias,p73-wikidata-spices,Q165199,https://www.wikidata.org/wiki/Q165199,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-ginger,अदरक,alias,p73-wikidata-spices,Q15046077,https://www.wikidata.org/wiki/Q15046077,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-ginger,இஞ்சி,alias,p73-wikidata-spices,Q15046077,https://www.wikidata.org/wiki/Q15046077,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-ginger,ഇഞ്ചി,alias,p73-wikidata-spices,Q15046077,https://www.wikidata.org/wiki/Q15046077,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-ginger,అల్లం,alias,p73-wikidata-spices,Q15046077,https://www.wikidata.org/wiki/Q15046077,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-ginger,ಶುಂಠಿ,alias,p73-wikidata-spices,Q15046077,https://www.wikidata.org/wiki/Q15046077,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-garlic,लहसुन,alias,p73-wikidata-spices,Q21546392,https://www.wikidata.org/wiki/Q21546392,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-garlic,பூண்டு,alias,p73-wikidata-spices,Q21546392,https://www.wikidata.org/wiki/Q21546392,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-garlic,വെളുത്തുള്ളി,alias,p73-wikidata-spices,Q21546392,https://www.wikidata.org/wiki/Q21546392,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-garlic,వెల్లుల్లి,alias,p73-wikidata-spices,Q21546392,https://www.wikidata.org/wiki/Q21546392,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-garlic,ಬೆಳ್ಳುಳ್ಳಿ,alias,p73-wikidata-spices,Q21546392,https://www.wikidata.org/wiki/Q21546392,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cardamom,इलायची,alias,p73-wikidata-spices,Q14625808,https://www.wikidata.org/wiki/Q14625808,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cardamom,ஏலக்காய்,alias,p73-wikidata-spices,Q14625808,https://www.wikidata.org/wiki/Q14625808,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cardamom,ഏലക്ക,alias,p73-wikidata-spices,Q14625808,https://www.wikidata.org/wiki/Q14625808,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cardamom,ఏలకులు,alias,p73-wikidata-spices,Q14625808,https://www.wikidata.org/wiki/Q14625808,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cardamom,ಏಲಕ್ಕಿ,alias,p73-wikidata-spices,Q14625808,https://www.wikidata.org/wiki/Q14625808,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cardamom,elakulu,alias,p73-wikidata-spices,Q14625808,https://www.wikidata.org/wiki/Q14625808,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cardamom,elakki,alias,p73-wikidata-spices,Q14625808,https://www.wikidata.org/wiki/Q14625808,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cinnamon,दालचीनी,alias,p73-wikidata-spices,Q28165,https://www.wikidata.org/wiki/Q28165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cinnamon,பட்டை,alias,p73-wikidata-spices,Q28165,https://www.wikidata.org/wiki/Q28165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cinnamon,കറുവപ്പട്ട,alias,p73-wikidata-spices,Q28165,https://www.wikidata.org/wiki/Q28165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cinnamon,దాల్చినచెక్క,alias,p73-wikidata-spices,Q28165,https://www.wikidata.org/wiki/Q28165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cinnamon,ದಾಲ್ಚಿನ್ನಿ,alias,p73-wikidata-spices,Q28165,https://www.wikidata.org/wiki/Q28165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cinnamon,karuvapatta,alias,p73-wikidata-spices,Q28165,https://www.wikidata.org/wiki/Q28165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-cinnamon,dalchina chekka,alias,p73-wikidata-spices,Q28165,https://www.wikidata.org/wiki/Q28165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-clove,लौंग,alias,p73-wikidata-spices,Q15622897,https://www.wikidata.org/wiki/Q15622897,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-clove,கிராம்பு,alias,p73-wikidata-spices,Q15622897,https://www.wikidata.org/wiki/Q15622897,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-clove,ഗ്രാമ്പൂ,alias,p73-wikidata-spices,Q15622897,https://www.wikidata.org/wiki/Q15622897,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-clove,లవంగం,alias,p73-wikidata-spices,Q15622897,https://www.wikidata.org/wiki/Q15622897,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-clove,ಲವಂಗ,alias,p73-wikidata-spices,Q15622897,https://www.wikidata.org/wiki/Q15622897,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-asafoetida,हींग,alias,p73-wikidata-spices,Q16530385,https://www.wikidata.org/wiki/Q16530385,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-asafoetida,பெருங்காயம்,alias,p73-wikidata-spices,Q16530385,https://www.wikidata.org/wiki/Q16530385,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-asafoetida,കായം,alias,p73-wikidata-spices,Q16530385,https://www.wikidata.org/wiki/Q16530385,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-asafoetida,ఇంగువ,alias,p73-wikidata-spices,Q16530385,https://www.wikidata.org/wiki/Q16530385,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-asafoetida,ಇಂಗು,alias,p73-wikidata-spices,Q16530385,https://www.wikidata.org/wiki/Q16530385,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-saffron,केसर,alias,p73-wikidata-spices,Q25434,https://www.wikidata.org/wiki/Q25434,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-saffron,குங்குமப்பூ,alias,p73-wikidata-spices,Q25434,https://www.wikidata.org/wiki/Q25434,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-saffron,കുങ്കുമപ്പൂ,alias,p73-wikidata-spices,Q25434,https://www.wikidata.org/wiki/Q25434,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-saffron,కుంకుమ పువ్వు,alias,p73-wikidata-spices,Q25434,https://www.wikidata.org/wiki/Q25434,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-saffron,ಕೇಸರಿ,alias,p73-wikidata-spices,Q25434,https://www.wikidata.org/wiki/Q25434,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-saffron,kungumapoo,alias,p73-wikidata-spices,Q25434,https://www.wikidata.org/wiki/Q25434,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-saffron,kesar,alias,p73-wikidata-spices,Q25434,https://www.wikidata.org/wiki/Q25434,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-nutmeg,जायफल,alias,p73-wikidata-spices,Q83165,https://www.wikidata.org/wiki/Q83165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-nutmeg,ஜாதிக்காய்,alias,p73-wikidata-spices,Q83165,https://www.wikidata.org/wiki/Q83165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-nutmeg,ജാതിക്ക,alias,p73-wikidata-spices,Q83165,https://www.wikidata.org/wiki/Q83165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-nutmeg,జాజికాయ,alias,p73-wikidata-spices,Q83165,https://www.wikidata.org/wiki/Q83165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-nutmeg,jathikai,alias,p73-wikidata-spices,Q83165,https://www.wikidata.org/wiki/Q83165,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-amchur,अमचूर,alias,p73-wikidata-spices,Q2015681,https://www.wikidata.org/wiki/Q2015681,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-mustard-seeds,கடுகு,alias,p73-wikidata-spices,Q1937700,https://www.wikidata.org/wiki/Q1937700,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-mustard-seeds,കടുക്,alias,p73-wikidata-spices,Q1937700,https://www.wikidata.org/wiki/Q1937700,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-mustard-seeds,ఆవాలు,alias,p73-wikidata-spices,Q1937700,https://www.wikidata.org/wiki/Q1937700,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-mustard-seeds,ಸಾಸಿವೆ,alias,p73-wikidata-spices,Q1937700,https://www.wikidata.org/wiki/Q1937700,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-mustard-seeds,kaduku,alias,p73-wikidata-spices,Q1937700,https://www.wikidata.org/wiki/Q1937700,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-sesame-seed,எள்ளு,alias,p73-wikidata-spices,Q12000036,https://www.wikidata.org/wiki/Q12000036,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-sesame-seed,എള്ള്,alias,p73-wikidata-spices,Q12000036,https://www.wikidata.org/wiki/Q12000036,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-sesame-seed,నువ్వులు,alias,p73-wikidata-spices,Q12000036,https://www.wikidata.org/wiki/Q12000036,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-sesame-seed,ಎಳ್ಳು,alias,p73-wikidata-spices,Q12000036,https://www.wikidata.org/wiki/Q12000036,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-wd-q14624,Garam masala,answer,p73-wikidata-spices,Q14624,https://www.wikidata.org/wiki/Q14624,familiar,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q1144935,Curry powder,answer,p73-wikidata-spices,Q1144935,https://www.wikidata.org/wiki/Q1144935,familiar,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q1068141,Chaat masala,answer,p73-wikidata-spices,Q1068141,https://www.wikidata.org/wiki/Q1068141,rare,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q1517449,Tandoori masala,answer,p73-wikidata-spices,Q1517449,https://www.wikidata.org/wiki/Q1517449,rare,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q241933,Panch phoron,answer,p73-wikidata-spices,Q241933,https://www.wikidata.org/wiki/Q241933,deep_cut,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q241933,panch phoran,alias,p73-wikidata-spices,Q241933,https://www.wikidata.org/wiki/Q241933,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-wd-q148306,Za'atar,answer,p73-wikidata-spices,Q148306,https://www.wikidata.org/wiki/Q148306,deep_cut,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q818763,Berbere,answer,p73-wikidata-spices,Q818763,https://www.wikidata.org/wiki/Q818763,kodi,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q1067261,Ras el hanout,answer,p73-wikidata-spices,Q1067261,https://www.wikidata.org/wiki/Q1067261,kodi,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q913548,Herbes de Provence,answer,p73-wikidata-spices,Q913548,https://www.wikidata.org/wiki/Q913548,deep_cut,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q465554,Mahleb,answer,p73-wikidata-spices,Q465554,https://www.wikidata.org/wiki/Q465554,kodi,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q465554,mahlab,alias,p73-wikidata-spices,Q465554,https://www.wikidata.org/wiki/Q465554,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-wd-q538656,Baharat,answer,p73-wikidata-spices,Q538656,https://www.wikidata.org/wiki/Q538656,kodi,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q1148919,Shichimi,answer,p73-wikidata-spices,Q1148919,https://www.wikidata.org/wiki/Q1148919,deep_cut,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q1148919,shichimi togarashi,alias,p73-wikidata-spices,Q1148919,https://www.wikidata.org/wiki/Q1148919,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-wd-q4732667,Alligator pepper,answer,p73-wikidata-spices,Q4732667,https://www.wikidata.org/wiki/Q4732667,kodi,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q10716334,Garlic powder,answer,p73-wikidata-spices,Q10716334,https://www.wikidata.org/wiki/Q10716334,familiar,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q7093931,Onion powder,answer,p73-wikidata-spices,Q7093931,https://www.wikidata.org/wiki/Q7093931,rare,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q6598,Cayenne pepper,answer,p73-wikidata-spices,Q6598,https://www.wikidata.org/wiki/Q6598,rare,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q486606,Aleppo pepper,answer,p73-wikidata-spices,Q486606,https://www.wikidata.org/wiki/Q486606,deep_cut,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q68065,Idli podi,answer,p73-wikidata-spices,Q68065,https://www.wikidata.org/wiki/Q68065,rare,editorial_scope_review
+casual-spices-herbs,casual-spices-herbs-wd-q68065,idly podi,alias,p73-wikidata-spices,Q68065,https://www.wikidata.org/wiki/Q68065,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-wd-q68065,milagai podi,alias,p73-wikidata-spices,Q68065,https://www.wikidata.org/wiki/Q68065,,editorial_alias_review
+casual-spices-herbs,casual-spices-herbs-wd-q432426,Bird's eye chilli,answer,p73-wikidata-spices,Q432426,https://www.wikidata.org/wiki/Q432426,rare,editorial_scope_review
+p4-furniture,p4-furniture-chair,कुर्सी,alias,p73-wikidata-furniture,Q15026,https://www.wikidata.org/wiki/Q15026,,editorial_alias_review
+p4-furniture,p4-furniture-chair,കസേര,alias,p73-wikidata-furniture,Q15026,https://www.wikidata.org/wiki/Q15026,,editorial_alias_review
+p4-furniture,p4-furniture-chair,కుర్చీ,alias,p73-wikidata-furniture,Q15026,https://www.wikidata.org/wiki/Q15026,,editorial_alias_review
+p4-furniture,p4-furniture-chair,ಕುರ್ಚಿ,alias,p73-wikidata-furniture,Q15026,https://www.wikidata.org/wiki/Q15026,,editorial_alias_review
+p4-furniture,p4-furniture-chair,naarkali,alias,p73-wikidata-furniture,Q15026,https://www.wikidata.org/wiki/Q15026,,editorial_alias_review
+p4-furniture,p4-furniture-chair,narkali,alias,p73-wikidata-furniture,Q15026,https://www.wikidata.org/wiki/Q15026,,editorial_alias_review
+p4-furniture,p4-furniture-chair,kasera,alias,p73-wikidata-furniture,Q15026,https://www.wikidata.org/wiki/Q15026,,editorial_alias_review
+p4-furniture,p4-furniture-chair,kurchi,alias,p73-wikidata-furniture,Q15026,https://www.wikidata.org/wiki/Q15026,,editorial_alias_review
+p4-furniture,p4-furniture-chair,kursi,alias,p73-wikidata-furniture,Q15026,https://www.wikidata.org/wiki/Q15026,,editorial_alias_review
+p4-furniture,p4-furniture-table,मेज़,alias,p73-wikidata-furniture,Q14748,https://www.wikidata.org/wiki/Q14748,,editorial_alias_review
+p4-furniture,p4-furniture-table,മേശ,alias,p73-wikidata-furniture,Q14748,https://www.wikidata.org/wiki/Q14748,,editorial_alias_review
+p4-furniture,p4-furniture-table,మేజా,alias,p73-wikidata-furniture,Q14748,https://www.wikidata.org/wiki/Q14748,,editorial_alias_review
+p4-furniture,p4-furniture-table,ಮೇಜು,alias,p73-wikidata-furniture,Q14748,https://www.wikidata.org/wiki/Q14748,,editorial_alias_review
+p4-furniture,p4-furniture-table,mesha,alias,p73-wikidata-furniture,Q14748,https://www.wikidata.org/wiki/Q14748,,editorial_alias_review
+p4-furniture,p4-furniture-table,meju,alias,p73-wikidata-furniture,Q14748,https://www.wikidata.org/wiki/Q14748,,editorial_alias_review
+p4-furniture,p4-furniture-bed,पलंग,alias,p73-wikidata-furniture,Q42177,https://www.wikidata.org/wiki/Q42177,,editorial_alias_review
+p4-furniture,p4-furniture-bed,കട്ടിൽ,alias,p73-wikidata-furniture,Q42177,https://www.wikidata.org/wiki/Q42177,,editorial_alias_review
+p4-furniture,p4-furniture-bed,మంచం,alias,p73-wikidata-furniture,Q42177,https://www.wikidata.org/wiki/Q42177,,editorial_alias_review
+p4-furniture,p4-furniture-bed,ಹಾಸಿಗೆ,alias,p73-wikidata-furniture,Q42177,https://www.wikidata.org/wiki/Q42177,,editorial_alias_review
+p4-furniture,p4-furniture-bed,mancham,alias,p73-wikidata-furniture,Q42177,https://www.wikidata.org/wiki/Q42177,,editorial_alias_review
+p4-furniture,p4-furniture-bed,hasige,alias,p73-wikidata-furniture,Q42177,https://www.wikidata.org/wiki/Q42177,,editorial_alias_review
+p4-furniture,p4-furniture-sofa,सोफा,alias,p73-wikidata-furniture,Q131514,https://www.wikidata.org/wiki/Q131514,,editorial_alias_review
+p4-furniture,p4-furniture-sofa,சோபா,alias,p73-wikidata-furniture,Q131514,https://www.wikidata.org/wiki/Q131514,,editorial_alias_review
+p4-furniture,p4-furniture-sofa,സോഫ,alias,p73-wikidata-furniture,Q131514,https://www.wikidata.org/wiki/Q131514,,editorial_alias_review
+p4-furniture,p4-furniture-sofa,సోఫా,alias,p73-wikidata-furniture,Q131514,https://www.wikidata.org/wiki/Q131514,,editorial_alias_review
+p4-furniture,p4-furniture-sofa,ಸೋಫಾ,alias,p73-wikidata-furniture,Q131514,https://www.wikidata.org/wiki/Q131514,,editorial_alias_review
+p4-furniture,p4-furniture-wardrobe,അലമാര,alias,p73-wikidata-furniture,Q106106,https://www.wikidata.org/wiki/Q106106,,editorial_alias_review
+p4-furniture,p4-furniture-wardrobe,alamara,alias,p73-wikidata-furniture,Q106106,https://www.wikidata.org/wiki/Q106106,,editorial_alias_review
+p4-furniture,p4-furniture-cupboard,அலமாரி,alias,p73-wikidata-furniture,Q5662058,https://www.wikidata.org/wiki/Q5662058,,editorial_alias_review
+p4-furniture,p4-furniture-bench,பெஞ்ச்,alias,p73-wikidata-furniture,Q204776,https://www.wikidata.org/wiki/Q204776,,editorial_alias_review
+p4-furniture,p4-furniture-bench,ബെഞ്ച്,alias,p73-wikidata-furniture,Q204776,https://www.wikidata.org/wiki/Q204776,,editorial_alias_review
+p4-furniture,p4-furniture-bench,బెంచి,alias,p73-wikidata-furniture,Q204776,https://www.wikidata.org/wiki/Q204776,,editorial_alias_review
+p4-furniture,p4-furniture-bench,ಬೆಂಚು,alias,p73-wikidata-furniture,Q204776,https://www.wikidata.org/wiki/Q204776,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q188688,Swing,answer,p73-wikidata-furniture,Q188688,https://www.wikidata.org/wiki/Q188688,familiar,editorial_scope_review
+p4-furniture,p4-furniture-wd-q188688,swing seat,alias,p73-wikidata-furniture,Q188688,https://www.wikidata.org/wiki/Q188688,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q188688,ஊஞ்சல்,alias,p73-wikidata-furniture,Q188688,https://www.wikidata.org/wiki/Q188688,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q188688,ഊഞ്ഞാൽ,alias,p73-wikidata-furniture,Q188688,https://www.wikidata.org/wiki/Q188688,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q188688,oonjal,alias,p73-wikidata-furniture,Q188688,https://www.wikidata.org/wiki/Q188688,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q188688,unjal,alias,p73-wikidata-furniture,Q188688,https://www.wikidata.org/wiki/Q188688,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q189233,Throne,answer,p73-wikidata-furniture,Q189233,https://www.wikidata.org/wiki/Q189233,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q193823,Hammock,answer,p73-wikidata-furniture,Q193823,https://www.wikidata.org/wiki/Q193823,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q366134,Chest,answer,p73-wikidata-furniture,Q366134,https://www.wikidata.org/wiki/Q366134,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q366134,storage chest,alias,p73-wikidata-furniture,Q366134,https://www.wikidata.org/wiki/Q366134,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q1149713,Kotatsu,answer,p73-wikidata-furniture,Q1149713,https://www.wikidata.org/wiki/Q1149713,kodi,editorial_scope_review
+p4-furniture,p4-furniture-wd-q1144689,Folding screen,answer,p73-wikidata-furniture,Q1144689,https://www.wikidata.org/wiki/Q1144689,deep_cut,editorial_scope_review
+p4-furniture,p4-furniture-wd-q1144689,room divider,alias,p73-wikidata-furniture,Q1144689,https://www.wikidata.org/wiki/Q1144689,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q1021686,Office chair,answer,p73-wikidata-furniture,Q1021686,https://www.wikidata.org/wiki/Q1021686,familiar,editorial_scope_review
+p4-furniture,p4-furniture-wd-q390539,Lectern,answer,p73-wikidata-furniture,Q390539,https://www.wikidata.org/wiki/Q390539,deep_cut,editorial_scope_review
+p4-furniture,p4-furniture-wd-q1164918,Drafting table,answer,p73-wikidata-furniture,Q1164918,https://www.wikidata.org/wiki/Q1164918,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q1164918,drawing table,alias,p73-wikidata-furniture,Q1164918,https://www.wikidata.org/wiki/Q1164918,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q3561331,Display case,answer,p73-wikidata-furniture,Q3561331,https://www.wikidata.org/wiki/Q3561331,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q3561331,display cabinet,alias,p73-wikidata-furniture,Q3561331,https://www.wikidata.org/wiki/Q3561331,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q14973416,Footstool,answer,p73-wikidata-furniture,Q14973416,https://www.wikidata.org/wiki/Q14973416,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q1824203,Deckchair,answer,p73-wikidata-furniture,Q1824203,https://www.wikidata.org/wiki/Q1824203,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q347690,Workbench,answer,p73-wikidata-furniture,Q347690,https://www.wikidata.org/wiki/Q347690,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q4858753,Hatstand,answer,p73-wikidata-furniture,Q4858753,https://www.wikidata.org/wiki/Q4858753,deep_cut,editorial_scope_review
+p4-furniture,p4-furniture-wd-q4858753,coat stand,alias,p73-wikidata-furniture,Q4858753,https://www.wikidata.org/wiki/Q4858753,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q1067686,Charpoy,answer,p73-wikidata-furniture,Q1067686,https://www.wikidata.org/wiki/Q1067686,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q1067686,charpai,alias,p73-wikidata-furniture,Q1067686,https://www.wikidata.org/wiki/Q1067686,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q1067686,manjaa,alias,p73-wikidata-furniture,Q1067686,https://www.wikidata.org/wiki/Q1067686,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q1067686,khat,alias,p73-wikidata-furniture,Q1067686,https://www.wikidata.org/wiki/Q1067686,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q1131270,Bassinet,answer,p73-wikidata-furniture,Q1131270,https://www.wikidata.org/wiki/Q1131270,deep_cut,editorial_scope_review
+p4-furniture,p4-furniture-wd-q1847455,Wing chair,answer,p73-wikidata-furniture,Q1847455,https://www.wikidata.org/wiki/Q1847455,deep_cut,editorial_scope_review
+p4-furniture,p4-furniture-wd-q1847455,wingback chair,alias,p73-wikidata-furniture,Q1847455,https://www.wikidata.org/wiki/Q1847455,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q1321488,Chess table,answer,p73-wikidata-furniture,Q1321488,https://www.wikidata.org/wiki/Q1321488,deep_cut,editorial_scope_review
+p4-furniture,p4-furniture-wd-q2637814,Shelving unit,answer,p73-wikidata-furniture,Q2637814,https://www.wikidata.org/wiki/Q2637814,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q2637814,rack with shelves,alias,p73-wikidata-furniture,Q2637814,https://www.wikidata.org/wiki/Q2637814,,editorial_alias_review
+p4-furniture,p4-furniture-wd-q1944953,Monobloc chair,answer,p73-wikidata-furniture,Q1944953,https://www.wikidata.org/wiki/Q1944953,deep_cut,editorial_scope_review
+p4-furniture,p4-furniture-wd-q3500725,Billiard table,answer,p73-wikidata-furniture,Q3500725,https://www.wikidata.org/wiki/Q3500725,rare,editorial_scope_review
+p4-furniture,p4-furniture-wd-q3500725,pool table,alias,p73-wikidata-furniture,Q3500725,https://www.wikidata.org/wiki/Q3500725,,editorial_alias_review
+p4-birds,p4-birds-ostrich,Struthio camelus,alias,p73-wikidata-birds,Q17592,https://www.wikidata.org/wiki/Q17592,,editorial_alias_review
+p4-birds,p4-birds-ostrich,தீக்கோழி,alias,p73-wikidata-birds,Q17592,https://www.wikidata.org/wiki/Q17592,,editorial_alias_review
+p4-birds,p4-birds-ostrich,ഒട്ടകപ്പക്ഷി,alias,p73-wikidata-birds,Q17592,https://www.wikidata.org/wiki/Q17592,,editorial_alias_review
+p4-birds,p4-birds-ostrich,నిప్పుకోడి,alias,p73-wikidata-birds,Q17592,https://www.wikidata.org/wiki/Q17592,,editorial_alias_review
+p4-birds,p4-birds-ostrich,ಉಷ್ಟ್ರ,alias,p73-wikidata-birds,Q17592,https://www.wikidata.org/wiki/Q17592,,editorial_alias_review
+p4-birds,p4-birds-ostrich,theekozhi,alias,p73-wikidata-birds,Q17592,https://www.wikidata.org/wiki/Q17592,,editorial_alias_review
+p4-birds,p4-birds-ostrich,ottakapakshi,alias,p73-wikidata-birds,Q17592,https://www.wikidata.org/wiki/Q17592,,editorial_alias_review
+p4-birds,p4-birds-ostrich,nippukodi,alias,p73-wikidata-birds,Q17592,https://www.wikidata.org/wiki/Q17592,,editorial_alias_review
+p4-birds,p4-birds-peacock,Indian peafowl,alias,p73-wikidata-birds,Q61865,https://www.wikidata.org/wiki/Q61865,,editorial_alias_review
+p4-birds,p4-birds-peacock,മയിൽ,alias,p73-wikidata-birds,Q61865,https://www.wikidata.org/wiki/Q61865,,editorial_alias_review
+p4-birds,p4-birds-peacock,నెమలి,alias,p73-wikidata-birds,Q61865,https://www.wikidata.org/wiki/Q61865,,editorial_alias_review
+p4-birds,p4-birds-peacock,ನವಿಲು,alias,p73-wikidata-birds,Q61865,https://www.wikidata.org/wiki/Q61865,,editorial_alias_review
+p4-birds,p4-birds-peacock,nemali,alias,p73-wikidata-birds,Q61865,https://www.wikidata.org/wiki/Q61865,,editorial_alias_review
+p4-birds,p4-birds-peacock,navilu,alias,p73-wikidata-birds,Q61865,https://www.wikidata.org/wiki/Q61865,,editorial_alias_review
+p4-birds,p4-birds-kingfisher,Common kingfisher,alias,p73-wikidata-birds,Q79915,https://www.wikidata.org/wiki/Q79915,,editorial_alias_review
+p4-birds,p4-birds-pigeon,rock pigeon,alias,p73-wikidata-birds,Q42326,https://www.wikidata.org/wiki/Q42326,,editorial_alias_review
+p4-birds,p4-birds-pigeon,പ്രാവ്,alias,p73-wikidata-birds,Q42326,https://www.wikidata.org/wiki/Q42326,,editorial_alias_review
+p4-birds,p4-birds-pigeon,పావురం,alias,p73-wikidata-birds,Q42326,https://www.wikidata.org/wiki/Q42326,,editorial_alias_review
+p4-birds,p4-birds-pigeon,ಪಾರಿವಾಳ,alias,p73-wikidata-birds,Q42326,https://www.wikidata.org/wiki/Q42326,,editorial_alias_review
+p4-birds,p4-birds-pigeon,pravu,alias,p73-wikidata-birds,Q42326,https://www.wikidata.org/wiki/Q42326,,editorial_alias_review
+p4-birds,p4-birds-pigeon,pavuram,alias,p73-wikidata-birds,Q42326,https://www.wikidata.org/wiki/Q42326,,editorial_alias_review
+p4-birds,p4-birds-pigeon,parivala,alias,p73-wikidata-birds,Q42326,https://www.wikidata.org/wiki/Q42326,,editorial_alias_review
+p4-birds,p4-birds-emu,ஈமு,alias,p73-wikidata-birds,Q93208,https://www.wikidata.org/wiki/Q93208,,editorial_alias_review
+p4-birds,p4-birds-emu,എമു,alias,p73-wikidata-birds,Q93208,https://www.wikidata.org/wiki/Q93208,,editorial_alias_review
+p4-birds,p4-birds-emu,ఈము,alias,p73-wikidata-birds,Q93208,https://www.wikidata.org/wiki/Q93208,,editorial_alias_review
+p4-birds,p4-birds-kakapo,kākāpō,alias,p73-wikidata-birds,Q179959,https://www.wikidata.org/wiki/Q179959,,editorial_alias_review
+p4-birds,p4-birds-wd-q25348,Mallard,answer,p73-wikidata-birds,Q25348,https://www.wikidata.org/wiki/Q25348,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25234,Blackbird,answer,p73-wikidata-birds,Q25234,https://www.wikidata.org/wiki/Q25234,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25234,common blackbird,alias,p73-wikidata-birds,Q25234,https://www.wikidata.org/wiki/Q25234,,editorial_alias_review
+p4-birds,p4-birds-wd-q25388,Golden oriole,answer,p73-wikidata-birds,Q25388,https://www.wikidata.org/wiki/Q25388,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25388,Eurasian golden oriole,alias,p73-wikidata-birds,Q25388,https://www.wikidata.org/wiki/Q25388,,editorial_alias_review
+p4-birds,p4-birds-wd-q25469,Starling,answer,p73-wikidata-birds,Q25469,https://www.wikidata.org/wiki/Q25469,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25469,common starling,alias,p73-wikidata-birds,Q25469,https://www.wikidata.org/wiki/Q25469,,editorial_alias_review
+p4-birds,p4-birds-wd-q25399,White wagtail,answer,p73-wikidata-birds,Q25399,https://www.wikidata.org/wiki/Q25399,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25485,Great tit,answer,p73-wikidata-birds,Q25485,https://www.wikidata.org/wiki/Q25485,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25354,Jay,answer,p73-wikidata-birds,Q25354,https://www.wikidata.org/wiki/Q25354,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25354,Eurasian jay,alias,p73-wikidata-birds,Q25354,https://www.wikidata.org/wiki/Q25354,,editorial_alias_review
+p4-birds,p4-birds-wd-q25429,Barn swallow,answer,p73-wikidata-birds,Q25429,https://www.wikidata.org/wiki/Q25429,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q41181,Golden eagle,answer,p73-wikidata-birds,Q41181,https://www.wikidata.org/wiki/Q41181,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25345384,Jackdaw,answer,p73-wikidata-birds,Q25345384,https://www.wikidata.org/wiki/Q25345384,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25345384,western jackdaw,alias,p73-wikidata-birds,Q25345384,https://www.wikidata.org/wiki/Q25345384,,editorial_alias_review
+p4-birds,p4-birds-wd-q25440,Cormorant,answer,p73-wikidata-birds,Q25440,https://www.wikidata.org/wiki/Q25440,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25440,great cormorant,alias,p73-wikidata-birds,Q25440,https://www.wikidata.org/wiki/Q25440,,editorial_alias_review
+p4-birds,p4-birds-wd-q30535,Peregrine falcon,answer,p73-wikidata-birds,Q30535,https://www.wikidata.org/wiki/Q30535,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q30535,peregrine,alias,p73-wikidata-birds,Q30535,https://www.wikidata.org/wiki/Q30535,,editorial_alias_review
+p4-birds,p4-birds-wd-q130933,Eurasian eagle owl,answer,p73-wikidata-birds,Q130933,https://www.wikidata.org/wiki/Q130933,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25380,Sparrowhawk,answer,p73-wikidata-birds,Q25380,https://www.wikidata.org/wiki/Q25380,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25352,White stork,answer,p73-wikidata-birds,Q25352,https://www.wikidata.org/wiki/Q25352,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q26490,Kestrel,answer,p73-wikidata-birds,Q26490,https://www.wikidata.org/wiki/Q26490,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q26490,common kestrel,alias,p73-wikidata-birds,Q26490,https://www.wikidata.org/wiki/Q26490,,editorial_alias_review
+p4-birds,p4-birds-wd-q25332,Osprey,answer,p73-wikidata-birds,Q25332,https://www.wikidata.org/wiki/Q25332,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25376,Coot,answer,p73-wikidata-birds,Q25376,https://www.wikidata.org/wiki/Q25376,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25376,common coot,alias,p73-wikidata-birds,Q25376,https://www.wikidata.org/wiki/Q25376,,editorial_alias_review
+p4-birds,p4-birds-wd-q25418,Goldfinch,answer,p73-wikidata-birds,Q25418,https://www.wikidata.org/wiki/Q25418,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25418,European goldfinch,alias,p73-wikidata-birds,Q25418,https://www.wikidata.org/wiki/Q25418,,editorial_alias_review
+p4-birds,p4-birds-wd-q25386,Rook,answer,p73-wikidata-birds,Q25386,https://www.wikidata.org/wiki/Q25386,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25317,Barn owl,answer,p73-wikidata-birds,Q25317,https://www.wikidata.org/wiki/Q25317,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q80362,Black kite,answer,p73-wikidata-birds,Q80362,https://www.wikidata.org/wiki/Q80362,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25450,Pintail,answer,p73-wikidata-birds,Q25450,https://www.wikidata.org/wiki/Q25450,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25450,northern pintail,alias,p73-wikidata-birds,Q25450,https://www.wikidata.org/wiki/Q25450,,editorial_alias_review
+p4-birds,p4-birds-wd-q25393,Nightingale,answer,p73-wikidata-birds,Q25393,https://www.wikidata.org/wiki/Q25393,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25393,common nightingale,alias,p73-wikidata-birds,Q25393,https://www.wikidata.org/wiki/Q25393,,editorial_alias_review
+p4-birds,p4-birds-wd-q25421,Little grebe,answer,p73-wikidata-birds,Q25421,https://www.wikidata.org/wiki/Q25421,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q18847,Moorhen,answer,p73-wikidata-birds,Q18847,https://www.wikidata.org/wiki/Q18847,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25398,Black stork,answer,p73-wikidata-birds,Q25398,https://www.wikidata.org/wiki/Q25398,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25404,Blue tit,answer,p73-wikidata-birds,Q25404,https://www.wikidata.org/wiki/Q25404,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q126167,Bearded vulture,answer,p73-wikidata-birds,Q126167,https://www.wikidata.org/wiki/Q126167,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q126167,lammergeier,alias,p73-wikidata-birds,Q126167,https://www.wikidata.org/wiki/Q126167,,editorial_alias_review
+p4-birds,p4-birds-wd-q129958,Little owl,answer,p73-wikidata-birds,Q129958,https://www.wikidata.org/wiki/Q129958,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25961,Skylark,answer,p73-wikidata-birds,Q25961,https://www.wikidata.org/wiki/Q25961,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25961,Eurasian skylark,alias,p73-wikidata-birds,Q25961,https://www.wikidata.org/wiki/Q25961,,editorial_alias_review
+p4-birds,p4-birds-wd-q33504,Egyptian vulture,answer,p73-wikidata-birds,Q33504,https://www.wikidata.org/wiki/Q33504,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q170723,Ruddy shelduck,answer,p73-wikidata-birds,Q170723,https://www.wikidata.org/wiki/Q170723,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q170723,Brahminy duck,alias,p73-wikidata-birds,Q170723,https://www.wikidata.org/wiki/Q170723,,editorial_alias_review
+p4-birds,p4-birds-wd-q127216,Bald eagle,answer,p73-wikidata-birds,Q127216,https://www.wikidata.org/wiki/Q127216,familiar,editorial_scope_review
+p4-birds,p4-birds-wd-q170177,Snowy owl,answer,p73-wikidata-birds,Q170177,https://www.wikidata.org/wiki/Q170177,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q26106,Grey partridge,answer,p73-wikidata-birds,Q26106,https://www.wikidata.org/wiki/Q26106,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25709,Bittern,answer,p73-wikidata-birds,Q25709,https://www.wikidata.org/wiki/Q25709,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q25709,Eurasian bittern,alias,p73-wikidata-birds,Q25709,https://www.wikidata.org/wiki/Q25709,,editorial_alias_review
+p4-birds,p4-birds-wd-q170718,European bee eater,answer,p73-wikidata-birds,Q170718,https://www.wikidata.org/wiki/Q170718,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q131709,Little egret,answer,p73-wikidata-birds,Q131709,https://www.wikidata.org/wiki/Q131709,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q160488,Purple heron,answer,p73-wikidata-birds,Q160488,https://www.wikidata.org/wiki/Q160488,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q121221,Budgerigar,answer,p73-wikidata-birds,Q121221,https://www.wikidata.org/wiki/Q121221,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q121221,budgie,alias,p73-wikidata-birds,Q121221,https://www.wikidata.org/wiki/Q121221,,editorial_alias_review
+p4-birds,p4-birds-wd-q25909,Sand martin,answer,p73-wikidata-birds,Q25909,https://www.wikidata.org/wiki/Q25909,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q26017,Corn crake,answer,p73-wikidata-birds,Q26017,https://www.wikidata.org/wiki/Q26017,kodi,editorial_scope_review
+p4-birds,p4-birds-wd-q178811,Glossy ibis,answer,p73-wikidata-birds,Q178811,https://www.wikidata.org/wiki/Q178811,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q170598,Andean condor,answer,p73-wikidata-birds,Q170598,https://www.wikidata.org/wiki/Q170598,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q170598,condor,alias,p73-wikidata-birds,Q170598,https://www.wikidata.org/wiki/Q170598,,editorial_alias_review
+p4-birds,p4-birds-wd-q18850,Common sandpiper,answer,p73-wikidata-birds,Q18850,https://www.wikidata.org/wiki/Q18850,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q18850,sandpiper,alias,p73-wikidata-birds,Q18850,https://www.wikidata.org/wiki/Q18850,,editorial_alias_review
+p4-birds,p4-birds-wd-q156250,Red kite,answer,p73-wikidata-birds,Q156250,https://www.wikidata.org/wiki/Q156250,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25572,Hen harrier,answer,p73-wikidata-birds,Q25572,https://www.wikidata.org/wiki/Q25572,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q184774,Red junglefowl,answer,p73-wikidata-birds,Q184774,https://www.wikidata.org/wiki/Q184774,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q131044,Black swan,answer,p73-wikidata-birds,Q131044,https://www.wikidata.org/wiki/Q131044,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q18700,Shoebill,answer,p73-wikidata-birds,Q18700,https://www.wikidata.org/wiki/Q18700,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q200339,Mandarin duck,answer,p73-wikidata-birds,Q200339,https://www.wikidata.org/wiki/Q200339,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q161829,Emperor penguin,answer,p73-wikidata-birds,Q161829,https://www.wikidata.org/wiki/Q161829,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q25756,Tawny owl,answer,p73-wikidata-birds,Q25756,https://www.wikidata.org/wiki/Q25756,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q18851,Little ringed plover,answer,p73-wikidata-birds,Q18851,https://www.wikidata.org/wiki/Q18851,kodi,editorial_scope_review
+p4-birds,p4-birds-wd-q18851,plover,alias,p73-wikidata-birds,Q18851,https://www.wikidata.org/wiki/Q18851,,editorial_alias_review
+p4-birds,p4-birds-wd-q26733,Canada goose,answer,p73-wikidata-birds,Q26733,https://www.wikidata.org/wiki/Q26733,rare,editorial_scope_review
+p4-birds,p4-birds-wd-q26147,Pied avocet,answer,p73-wikidata-birds,Q26147,https://www.wikidata.org/wiki/Q26147,kodi,editorial_scope_review
+p4-birds,p4-birds-wd-q26147,avocet,alias,p73-wikidata-birds,Q26147,https://www.wikidata.org/wiki/Q26147,,editorial_alias_review
+p4-birds,p4-birds-wd-q26349,Song thrush,answer,p73-wikidata-birds,Q26349,https://www.wikidata.org/wiki/Q26349,deep_cut,editorial_scope_review
+p4-birds,p4-birds-wd-q26349,thrush,alias,p73-wikidata-birds,Q26349,https://www.wikidata.org/wiki/Q26349,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-lion,सिंह,alias,p73-wikidata-mammals,Q140,https://www.wikidata.org/wiki/Q140,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-lion,സിംഹം,alias,p73-wikidata-mammals,Q140,https://www.wikidata.org/wiki/Q140,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-lion,సింహం,alias,p73-wikidata-mammals,Q140,https://www.wikidata.org/wiki/Q140,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-lion,ಸಿಂಹ,alias,p73-wikidata-mammals,Q140,https://www.wikidata.org/wiki/Q140,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-lion,simham,alias,p73-wikidata-mammals,Q140,https://www.wikidata.org/wiki/Q140,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-lion,simha,alias,p73-wikidata-mammals,Q140,https://www.wikidata.org/wiki/Q140,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-tiger,बाघ,alias,p73-wikidata-mammals,Q19939,https://www.wikidata.org/wiki/Q19939,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-tiger,കടുവ,alias,p73-wikidata-mammals,Q19939,https://www.wikidata.org/wiki/Q19939,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-tiger,పులి,alias,p73-wikidata-mammals,Q19939,https://www.wikidata.org/wiki/Q19939,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-tiger,ಹುಲಿ,alias,p73-wikidata-mammals,Q19939,https://www.wikidata.org/wiki/Q19939,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-tiger,kaduva,alias,p73-wikidata-mammals,Q19939,https://www.wikidata.org/wiki/Q19939,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-tiger,huli,alias,p73-wikidata-mammals,Q19939,https://www.wikidata.org/wiki/Q19939,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-leopard,तेंदुआ,alias,p73-wikidata-mammals,Q34706,https://www.wikidata.org/wiki/Q34706,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-leopard,சிறுத்தை,alias,p73-wikidata-mammals,Q34706,https://www.wikidata.org/wiki/Q34706,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-leopard,ചിരുത,alias,p73-wikidata-mammals,Q34706,https://www.wikidata.org/wiki/Q34706,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-leopard,చిరుతపులి,alias,p73-wikidata-mammals,Q34706,https://www.wikidata.org/wiki/Q34706,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-leopard,ಚಿರತೆ,alias,p73-wikidata-mammals,Q34706,https://www.wikidata.org/wiki/Q34706,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-leopard,siruthai,alias,p73-wikidata-mammals,Q34706,https://www.wikidata.org/wiki/Q34706,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-leopard,chirutha,alias,p73-wikidata-mammals,Q34706,https://www.wikidata.org/wiki/Q34706,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-leopard,chiruthapuli,alias,p73-wikidata-mammals,Q34706,https://www.wikidata.org/wiki/Q34706,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-leopard,chirate,alias,p73-wikidata-mammals,Q34706,https://www.wikidata.org/wiki/Q34706,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wild-boar,காட்டுப்பன்றி,alias,p73-wikidata-mammals,Q58697,https://www.wikidata.org/wiki/Q58697,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wild-boar,കാട്ടുപന്നി,alias,p73-wikidata-mammals,Q58697,https://www.wikidata.org/wiki/Q58697,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wild-boar,అడవిపంది,alias,p73-wikidata-mammals,Q58697,https://www.wikidata.org/wiki/Q58697,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wild-boar,ಕಾಡುಹಂದಿ,alias,p73-wikidata-mammals,Q58697,https://www.wikidata.org/wiki/Q58697,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wild-boar,kaattu pandri,alias,p73-wikidata-mammals,Q58697,https://www.wikidata.org/wiki/Q58697,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wild-boar,kattu panni,alias,p73-wikidata-mammals,Q58697,https://www.wikidata.org/wiki/Q58697,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wild-boar,adavi pandi,alias,p73-wikidata-mammals,Q58697,https://www.wikidata.org/wiki/Q58697,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wild-boar,kadu handi,alias,p73-wikidata-mammals,Q58697,https://www.wikidata.org/wiki/Q58697,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-cheetah,चीता,alias,p73-wikidata-mammals,Q23907,https://www.wikidata.org/wiki/Q23907,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-cheetah,சீட்டா,alias,p73-wikidata-mammals,Q23907,https://www.wikidata.org/wiki/Q23907,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-cheetah,ചീറ്റ,alias,p73-wikidata-mammals,Q23907,https://www.wikidata.org/wiki/Q23907,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-cheetah,చీతా,alias,p73-wikidata-mammals,Q23907,https://www.wikidata.org/wiki/Q23907,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-cheetah,ಚೀತಾ,alias,p73-wikidata-mammals,Q23907,https://www.wikidata.org/wiki/Q23907,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-panda,giant panda,alias,p73-wikidata-mammals,Q33602,https://www.wikidata.org/wiki/Q33602,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-koala,koala bear,alias,p73-wikidata-mammals,Q36101,https://www.wikidata.org/wiki/Q36101,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-snow-leopard,ounce,alias,p73-wikidata-mammals,Q30197,https://www.wikidata.org/wiki/Q30197,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-red-panda,lesser panda,alias,p73-wikidata-mammals,Q41960,https://www.wikidata.org/wiki/Q41960,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-dhole,Asian wild dog,alias,p73-wikidata-mammals,Q132585,https://www.wikidata.org/wiki/Q132585,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q33609,Polar bear,answer,p73-wikidata-mammals,Q33609,https://www.wikidata.org/wiki/Q33609,familiar,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q33609,ice bear,alias,p73-wikidata-mammals,Q33609,https://www.wikidata.org/wiki/Q33609,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q8332,Red fox,answer,p73-wikidata-mammals,Q8332,https://www.wikidata.org/wiki/Q8332,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q36341,Brown bear,answer,p73-wikidata-mammals,Q36341,https://www.wikidata.org/wiki/Q36341,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q35694,Jaguar,answer,p73-wikidata-mammals,Q35694,https://www.wikidata.org/wiki/Q35694,familiar,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q35255,Cougar,answer,p73-wikidata-mammals,Q35255,https://www.wikidata.org/wiki/Q35255,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q35255,puma,alias,p73-wikidata-mammals,Q35255,https://www.wikidata.org/wiki/Q35255,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q35255,mountain lion,alias,p73-wikidata-mammals,Q35255,https://www.wikidata.org/wiki/Q35255,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q27066,Badger,answer,p73-wikidata-mammals,Q27066,https://www.wikidata.org/wiki/Q27066,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q27066,Eurasian badger,alias,p73-wikidata-mammals,Q27066,https://www.wikidata.org/wiki/Q27066,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q25311,Weasel,answer,p73-wikidata-mammals,Q25311,https://www.wikidata.org/wiki/Q25311,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q25311,least weasel,alias,p73-wikidata-mammals,Q25311,https://www.wikidata.org/wiki/Q25311,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q39624,Reindeer,answer,p73-wikidata-mammals,Q39624,https://www.wikidata.org/wiki/Q39624,familiar,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q39624,caribou,alias,p73-wikidata-mammals,Q39624,https://www.wikidata.org/wiki/Q39624,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q15343,Platypus,answer,p73-wikidata-mammals,Q15343,https://www.wikidata.org/wiki/Q15343,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q15343,duck-billed platypus,alias,p73-wikidata-mammals,Q15343,https://www.wikidata.org/wiki/Q15343,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q43375,Lynx,answer,p73-wikidata-mammals,Q43375,https://www.wikidata.org/wiki/Q43375,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q43375,Eurasian lynx,alias,p73-wikidata-mammals,Q43375,https://www.wikidata.org/wiki/Q43375,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q121439,Raccoon,answer,p73-wikidata-mammals,Q121439,https://www.wikidata.org/wiki/Q121439,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q25345,Stoat,answer,p73-wikidata-mammals,Q25345,https://www.wikidata.org/wiki/Q25345,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q25345,ermine,alias,p73-wikidata-mammals,Q25345,https://www.wikidata.org/wiki/Q25345,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q30847,Caracal,answer,p73-wikidata-mammals,Q30847,https://www.wikidata.org/wiki/Q30847,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q79794,Red deer,answer,p73-wikidata-mammals,Q79794,https://www.wikidata.org/wiki/Q79794,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q44299,Coyote,answer,p73-wikidata-mammals,Q44299,https://www.wikidata.org/wiki/Q44299,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q160042,African buffalo,answer,p73-wikidata-mammals,Q160042,https://www.wikidata.org/wiki/Q160042,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q14334,Wolverine,answer,p73-wikidata-mammals,Q14334,https://www.wikidata.org/wiki/Q14334,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q82738,Arctic fox,answer,p73-wikidata-mammals,Q82738,https://www.wikidata.org/wiki/Q82738,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q42699,Serval,answer,p73-wikidata-mammals,Q42699,https://www.wikidata.org/wiki/Q42699,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q128098,Golden jackal,answer,p73-wikidata-mammals,Q128098,https://www.wikidata.org/wiki/Q128098,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q19537,Bonobo,answer,p73-wikidata-mammals,Q19537,https://www.wikidata.org/wiki/Q19537,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q132576,Impala,answer,p73-wikidata-mammals,Q132576,https://www.wikidata.org/wiki/Q132576,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q134964,Tasmanian devil,answer,p73-wikidata-mammals,Q134964,https://www.wikidata.org/wiki/Q134964,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q173128,Honey badger,answer,p73-wikidata-mammals,Q173128,https://www.wikidata.org/wiki/Q173128,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q173128,ratel,alias,p73-wikidata-mammals,Q173128,https://www.wikidata.org/wiki/Q173128,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q173651,African wild dog,answer,p73-wikidata-mammals,Q173651,https://www.wikidata.org/wiki/Q173651,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q173651,African painted dog,alias,p73-wikidata-mammals,Q173651,https://www.wikidata.org/wiki/Q173651,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q33261,Ocelot,answer,p73-wikidata-mammals,Q33261,https://www.wikidata.org/wiki/Q33261,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q166794,Pallas's cat,answer,p73-wikidata-mammals,Q166794,https://www.wikidata.org/wiki/Q166794,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q166794,manul,alias,p73-wikidata-mammals,Q166794,https://www.wikidata.org/wiki/Q166794,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q42623,Jungle cat,answer,p73-wikidata-mammals,Q42623,https://www.wikidata.org/wiki/Q42623,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q131564,Fennec fox,answer,p73-wikidata-mammals,Q131564,https://www.wikidata.org/wiki/Q131564,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q131564,fennec,alias,p73-wikidata-mammals,Q131564,https://www.wikidata.org/wiki/Q131564,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q26423,Sable,answer,p73-wikidata-mammals,Q26423,https://www.wikidata.org/wiki/Q26423,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q131340,Chamois,answer,p73-wikidata-mammals,Q131340,https://www.wikidata.org/wiki/Q131340,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q26283,Muskrat,answer,p73-wikidata-mammals,Q26283,https://www.wikidata.org/wiki/Q26283,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q131907,Bobcat,answer,p73-wikidata-mammals,Q131907,https://www.wikidata.org/wiki/Q131907,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q175329,Sand cat,answer,p73-wikidata-mammals,Q175329,https://www.wikidata.org/wiki/Q175329,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q181191,Beaver,answer,p73-wikidata-mammals,Q181191,https://www.wikidata.org/wiki/Q181191,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q181191,Eurasian beaver,alias,p73-wikidata-mammals,Q181191,https://www.wikidata.org/wiki/Q181191,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q184004,Musk ox,answer,p73-wikidata-mammals,Q184004,https://www.wikidata.org/wiki/Q184004,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q26582,Polecat,answer,p73-wikidata-mammals,Q26582,https://www.wikidata.org/wiki/Q26582,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q26582,European polecat,alias,p73-wikidata-mammals,Q26582,https://www.wikidata.org/wiki/Q26582,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q172886,Guanaco,answer,p73-wikidata-mammals,Q172886,https://www.wikidata.org/wiki/Q172886,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q36135,Clouded leopard,answer,p73-wikidata-mammals,Q36135,https://www.wikidata.org/wiki/Q36135,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q42627,Leopard cat,answer,p73-wikidata-mammals,Q42627,https://www.wikidata.org/wiki/Q42627,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q133189,Raccoon dog,answer,p73-wikidata-mammals,Q133189,https://www.wikidata.org/wiki/Q133189,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q144923,Sun bear,answer,p73-wikidata-mammals,Q144923,https://www.wikidata.org/wiki/Q144923,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q167797,Vicuña,answer,p73-wikidata-mammals,Q167797,https://www.wikidata.org/wiki/Q167797,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q167797,vicuna,alias,p73-wikidata-mammals,Q167797,https://www.wikidata.org/wiki/Q167797,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q209067,Mole,answer,p73-wikidata-mammals,Q209067,https://www.wikidata.org/wiki/Q209067,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q26547,Wild yak,answer,p73-wikidata-mammals,Q26547,https://www.wikidata.org/wiki/Q26547,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q156606,Rhesus macaque,answer,p73-wikidata-mammals,Q156606,https://www.wikidata.org/wiki/Q156606,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q174296,Gaur,answer,p73-wikidata-mammals,Q174296,https://www.wikidata.org/wiki/Q174296,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q174296,Indian bison,alias,p73-wikidata-mammals,Q174296,https://www.wikidata.org/wiki/Q174296,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q190674,Fishing cat,answer,p73-wikidata-mammals,Q190674,https://www.wikidata.org/wiki/Q190674,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q183339,Blackbuck,answer,p73-wikidata-mammals,Q183339,https://www.wikidata.org/wiki/Q183339,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q183339,Indian antelope,alias,p73-wikidata-mammals,Q183339,https://www.wikidata.org/wiki/Q183339,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q188657,Striped hyena,answer,p73-wikidata-mammals,Q188657,https://www.wikidata.org/wiki/Q188657,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q213084,Springbok,answer,p73-wikidata-mammals,Q213084,https://www.wikidata.org/wiki/Q213084,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q182304,Jaguarundi,answer,p73-wikidata-mammals,Q182304,https://www.wikidata.org/wiki/Q182304,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q180960,Wild ass,answer,p73-wikidata-mammals,Q180960,https://www.wikidata.org/wiki/Q180960,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q180960,onager,alias,p73-wikidata-mammals,Q180960,https://www.wikidata.org/wiki/Q180960,,editorial_alias_review
+p4-wild-mammals,p4-wild-mammals-wd-q216815,Eland,answer,p73-wikidata-mammals,Q216815,https://www.wikidata.org/wiki/Q216815,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q145016,Sloth bear,answer,p73-wikidata-mammals,Q145016,https://www.wikidata.org/wiki/Q145016,rare,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q185295,Aardwolf,answer,p73-wikidata-mammals,Q185295,https://www.wikidata.org/wiki/Q185295,kodi,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q186778,Aye-aye,answer,p73-wikidata-mammals,Q186778,https://www.wikidata.org/wiki/Q186778,deep_cut,editorial_scope_review
+p4-wild-mammals,p4-wild-mammals-wd-q185385,Ring-tailed lemur,answer,p73-wikidata-mammals,Q185385,https://www.wikidata.org/wiki/Q185385,rare,editorial_scope_review
+p4-marine-animals,p4-marine-animals-wd-q81214,Sperm whale,answer,p73-wikidata-mammals,Q81214,https://www.wikidata.org/wiki/Q81214,rare,editorial_scope_review
+p4-marine-animals,p4-marine-animals-wd-q159426,Narwhal,answer,p73-wikidata-mammals,Q159426,https://www.wikidata.org/wiki/Q159426,rare,editorial_scope_review
+p4-marine-animals,p4-marine-animals-wd-q132905,Humpback whale,answer,p73-wikidata-mammals,Q132905,https://www.wikidata.org/wiki/Q132905,rare,editorial_scope_review
+p4-marine-animals,p4-marine-animals-wd-q132072,Beluga whale,answer,p73-wikidata-mammals,Q132072,https://www.wikidata.org/wiki/Q132072,rare,editorial_scope_review
+p4-marine-animals,p4-marine-animals-wd-q41407,Sea otter,answer,p73-wikidata-mammals,Q41407,https://www.wikidata.org/wiki/Q41407,rare,editorial_scope_review
+p4-marine-animals,p4-marine-animals-wd-q174199,Bottlenose dolphin,answer,p73-wikidata-mammals,Q174199,https://www.wikidata.org/wiki/Q174199,rare,editorial_scope_review
+p4-marine-animals,p4-marine-animals-wd-q26913,Harbour seal,answer,p73-wikidata-mammals,Q26913,https://www.wikidata.org/wiki/Q26913,rare,editorial_scope_review
+p4-marine-animals,p4-marine-animals-wd-q26913,harbor seal,alias,p73-wikidata-mammals,Q26913,https://www.wikidata.org/wiki/Q26913,,editorial_alias_review
+p4-marine-animals,p4-marine-animals-wd-q179020,Fin whale,answer,p73-wikidata-mammals,Q179020,https://www.wikidata.org/wiki/Q179020,deep_cut,editorial_scope_review
+p4-marine-animals,p4-marine-animals-orca,killer whale,alias,p73-wikidata-mammals,Q26843,https://www.wikidata.org/wiki/Q26843,,editorial_alias_review
+p4-fish,p4-fish-wd-q549760,Reedfish,answer,p73-wikidata-fish,Q549760,https://www.wikidata.org/wiki/Q549760,deep_cut,editorial_scope_review
+p4-fish,p4-fish-wd-q549760,ropefish,alias,p73-wikidata-fish,Q549760,https://www.wikidata.org/wiki/Q549760,,editorial_alias_review
+p4-fish,p4-fish-wd-q1515914,Gray bichir,answer,p73-wikidata-fish,Q1515914,https://www.wikidata.org/wiki/Q1515914,deep_cut,editorial_scope_review
+p4-fish,p4-fish-wd-q1515914,grey bichir,alias,p73-wikidata-fish,Q1515914,https://www.wikidata.org/wiki/Q1515914,,editorial_alias_review
+p4-fish,p4-fish-wd-q1515914,Senegal bichir,alias,p73-wikidata-fish,Q1515914,https://www.wikidata.org/wiki/Q1515914,,editorial_alias_review
+p4-fish,p4-fish-wd-q2246704,Ornate bichir,answer,p73-wikidata-fish,Q2246704,https://www.wikidata.org/wiki/Q2246704,deep_cut,editorial_scope_review
+p4-fish,p4-fish-wd-q150523,Mottled bichir,answer,p73-wikidata-fish,Q150523,https://www.wikidata.org/wiki/Q150523,kodi,editorial_scope_review
+p4-fish,p4-fish-wd-q1992098,Nile bichir,answer,p73-wikidata-fish,Q1992098,https://www.wikidata.org/wiki/Q1992098,deep_cut,editorial_scope_review
+p4-fish,p4-fish-wd-q144427,Barred bichir,answer,p73-wikidata-fish,Q144427,https://www.wikidata.org/wiki/Q144427,kodi,editorial_scope_review
+p4-fish,p4-fish-wd-q1099725,Guinean bichir,answer,p73-wikidata-fish,Q1099725,https://www.wikidata.org/wiki/Q1099725,kodi,editorial_scope_review
+p4-fish,p4-fish-wd-q7226873,Saddled bichir,answer,p73-wikidata-fish,Q7226873,https://www.wikidata.org/wiki/Q7226873,kodi,editorial_scope_review
+p4-fish,p4-fish-wd-q2747052,West African bichir,answer,p73-wikidata-fish,Q2747052,https://www.wikidata.org/wiki/Q2747052,kodi,editorial_scope_review
+p4-fish,p4-fish-wd-q7226878,Short-finned bichir,answer,p73-wikidata-fish,Q7226878,https://www.wikidata.org/wiki/Q7226878,kodi,editorial_scope_review
+food-south-breakfast,food-south-breakfast-idli,इडली,alias,p73-wikidata-dishes,Q956595,https://www.wikidata.org/wiki/Q956595,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-idli,இட்லி,alias,p73-wikidata-dishes,Q956595,https://www.wikidata.org/wiki/Q956595,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-idli,ഇഡലി,alias,p73-wikidata-dishes,Q956595,https://www.wikidata.org/wiki/Q956595,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-idli,ఇడ్లీ,alias,p73-wikidata-dishes,Q956595,https://www.wikidata.org/wiki/Q956595,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-idli,ಇಡ್ಲಿ,alias,p73-wikidata-dishes,Q956595,https://www.wikidata.org/wiki/Q956595,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-dosa,दोसा,alias,p73-wikidata-dishes,Q920940,https://www.wikidata.org/wiki/Q920940,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-dosa,தோசை,alias,p73-wikidata-dishes,Q920940,https://www.wikidata.org/wiki/Q920940,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-dosa,ദോശ,alias,p73-wikidata-dishes,Q920940,https://www.wikidata.org/wiki/Q920940,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-dosa,దోసె,alias,p73-wikidata-dishes,Q920940,https://www.wikidata.org/wiki/Q920940,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-dosa,ದೋಸೆ,alias,p73-wikidata-dishes,Q920940,https://www.wikidata.org/wiki/Q920940,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-dosa,thosai,alias,p73-wikidata-dishes,Q920940,https://www.wikidata.org/wiki/Q920940,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-vada,वड़ा,alias,p73-wikidata-dishes,Q2723131,https://www.wikidata.org/wiki/Q2723131,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-vada,வடை,alias,p73-wikidata-dishes,Q2723131,https://www.wikidata.org/wiki/Q2723131,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-vada,വട,alias,p73-wikidata-dishes,Q2723131,https://www.wikidata.org/wiki/Q2723131,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-vada,వడ,alias,p73-wikidata-dishes,Q2723131,https://www.wikidata.org/wiki/Q2723131,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-vada,ವಡೆ,alias,p73-wikidata-dishes,Q2723131,https://www.wikidata.org/wiki/Q2723131,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-vada,vade,alias,p73-wikidata-dishes,Q2723131,https://www.wikidata.org/wiki/Q2723131,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-vada,wada,alias,p73-wikidata-dishes,Q2723131,https://www.wikidata.org/wiki/Q2723131,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-pongal,பொங்கல்,alias,p73-wikidata-dishes,Q2723706,https://www.wikidata.org/wiki/Q2723706,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-pongal,പൊങ്കൽ,alias,p73-wikidata-dishes,Q2723706,https://www.wikidata.org/wiki/Q2723706,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-pongal,పొంగలి,alias,p73-wikidata-dishes,Q2723706,https://www.wikidata.org/wiki/Q2723706,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-pongal,ಪೊಂಗಲ್,alias,p73-wikidata-dishes,Q2723706,https://www.wikidata.org/wiki/Q2723706,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-upma,உப்புமா,alias,p73-wikidata-dishes,Q2721584,https://www.wikidata.org/wiki/Q2721584,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-upma,ഉപ്പുമാവ്,alias,p73-wikidata-dishes,Q2721584,https://www.wikidata.org/wiki/Q2721584,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-upma,ఉప్మా,alias,p73-wikidata-dishes,Q2721584,https://www.wikidata.org/wiki/Q2721584,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-upma,ಉಪ್ಪಿಟ್ಟು,alias,p73-wikidata-dishes,Q2721584,https://www.wikidata.org/wiki/Q2721584,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-upma,uppumavu,alias,p73-wikidata-dishes,Q2721584,https://www.wikidata.org/wiki/Q2721584,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-poori,पूरी,alias,p73-wikidata-dishes,Q1146928,https://www.wikidata.org/wiki/Q1146928,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-poori,பூரி,alias,p73-wikidata-dishes,Q1146928,https://www.wikidata.org/wiki/Q1146928,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-poori,പൂരി,alias,p73-wikidata-dishes,Q1146928,https://www.wikidata.org/wiki/Q1146928,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-poori,పూరి,alias,p73-wikidata-dishes,Q1146928,https://www.wikidata.org/wiki/Q1146928,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-poori,ಪೂರಿ,alias,p73-wikidata-dishes,Q1146928,https://www.wikidata.org/wiki/Q1146928,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-appam,அப்பம்,alias,p73-wikidata-dishes,Q2548021,https://www.wikidata.org/wiki/Q2548021,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-appam,അപ്പം,alias,p73-wikidata-dishes,Q2548021,https://www.wikidata.org/wiki/Q2548021,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-appam,అప్పం,alias,p73-wikidata-dishes,Q2548021,https://www.wikidata.org/wiki/Q2548021,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-puttu,புட்டு,alias,p73-wikidata-dishes,Q3520287,https://www.wikidata.org/wiki/Q3520287,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-puttu,പുട്ട്,alias,p73-wikidata-dishes,Q3520287,https://www.wikidata.org/wiki/Q3520287,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-puttu,పుట్టు,alias,p73-wikidata-dishes,Q3520287,https://www.wikidata.org/wiki/Q3520287,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-rava-idli,ரவா இட்லி,alias,p73-wikidata-dishes,Q7296297,https://www.wikidata.org/wiki/Q7296297,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-rava-idli,റവ ഇഡലി,alias,p73-wikidata-dishes,Q7296297,https://www.wikidata.org/wiki/Q7296297,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-rava-idli,రవ్వ ఇడ్లీ,alias,p73-wikidata-dishes,Q7296297,https://www.wikidata.org/wiki/Q7296297,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-rava-idli,ರವ ಇಡ್ಲಿ,alias,p73-wikidata-dishes,Q7296297,https://www.wikidata.org/wiki/Q7296297,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-parotta,பரோட்டா,alias,p73-wikidata-dishes,Q1897149,https://www.wikidata.org/wiki/Q1897149,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-parotta,പൊറോട്ട,alias,p73-wikidata-dishes,Q1897149,https://www.wikidata.org/wiki/Q1897149,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-neer-dosa,ನೀರು ದೋಸೆ,alias,p73-wikidata-dishes,Q6986919,https://www.wikidata.org/wiki/Q6986919,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-neer-dosa,neeru dose,alias,p73-wikidata-dishes,Q6986919,https://www.wikidata.org/wiki/Q6986919,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-wd-q2119414,Paniyaram,answer,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,rare,editorial_scope_review
+food-south-breakfast,food-south-breakfast-wd-q2119414,குழி பணியாரம்,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-wd-q2119414,பணியாரம்,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-wd-q2119414,kuzhi paniyaram,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-wd-q2119414,paddu,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-wd-q2119414,guliyappa,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-wd-q2119414,gunta ponganalu,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-wd-q7171328,Pesarattu,answer,p73-wikidata-dishes,Q7171328,https://www.wikidata.org/wiki/Q7171328,rare,editorial_scope_review
+food-south-breakfast,food-south-breakfast-wd-q7171328,పెసరట్టు,alias,p73-wikidata-dishes,Q7171328,https://www.wikidata.org/wiki/Q7171328,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-wd-q7171328,pesaratu,alias,p73-wikidata-dishes,Q7171328,https://www.wikidata.org/wiki/Q7171328,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-wd-q3595628,Pathiri,answer,p73-wikidata-dishes,Q3595628,https://www.wikidata.org/wiki/Q3595628,rare,editorial_scope_review
+food-south-breakfast,food-south-breakfast-wd-q3595628,പത്തിരി,alias,p73-wikidata-dishes,Q3595628,https://www.wikidata.org/wiki/Q3595628,,editorial_alias_review
+food-south-breakfast,food-south-breakfast-wd-q28154814,Pundi,answer,p73-wikidata-dishes,Q28154814,https://www.wikidata.org/wiki/Q28154814,deep_cut,editorial_scope_review
+food-south-breakfast,food-south-breakfast-wd-q123600514,Ottupathal,answer,p73-wikidata-dishes,Q123600514,https://www.wikidata.org/wiki/Q123600514,deep_cut,editorial_scope_review
+food-south-breakfast,food-south-breakfast-wd-q6269826,Jolada rotti,answer,p73-wikidata-dishes,Q6269826,https://www.wikidata.org/wiki/Q6269826,rare,editorial_scope_review
+p4-breakfast-india,p4-breakfast-india-idli,इडली,alias,p73-wikidata-dishes,Q956595,https://www.wikidata.org/wiki/Q956595,,editorial_alias_review
+p4-breakfast-india,p4-breakfast-india-dosa,दोसा,alias,p73-wikidata-dishes,Q920940,https://www.wikidata.org/wiki/Q920940,,editorial_alias_review
+p4-breakfast-india,p4-breakfast-india-upma,uppumavu,alias,p73-wikidata-dishes,Q2721584,https://www.wikidata.org/wiki/Q2721584,,editorial_alias_review
+p4-breakfast-india,p4-breakfast-india-pongal,பொங்கல்,alias,p73-wikidata-dishes,Q2723706,https://www.wikidata.org/wiki/Q2723706,,editorial_alias_review
+p4-breakfast-india,p4-breakfast-india-pongal,పొంగలి,alias,p73-wikidata-dishes,Q2723706,https://www.wikidata.org/wiki/Q2723706,,editorial_alias_review
+p4-breakfast-india,p4-breakfast-india-appam,அப்பம்,alias,p73-wikidata-dishes,Q2548021,https://www.wikidata.org/wiki/Q2548021,,editorial_alias_review
+p4-breakfast-india,p4-breakfast-india-kuzhi-paniyaram,பணியாரம்,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+p4-breakfast-india,p4-breakfast-india-kuzhi-paniyaram,guliyappa,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+p4-breakfast-india,p4-breakfast-india-kuzhi-paniyaram,gunta ponganalu,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+p4-breakfast-india,p4-breakfast-india-wd-q3350783,Panta bhat,answer,p73-wikidata-dishes,Q3350783,https://www.wikidata.org/wiki/Q3350783,rare,editorial_scope_review
+p4-breakfast-india,p4-breakfast-india-wd-q7818563,Tomato omelette,answer,p73-wikidata-dishes,Q7818563,https://www.wikidata.org/wiki/Q7818563,rare,editorial_scope_review
+p4-breakfast-india,p4-breakfast-india-wd-q123600514,Ottupathal,answer,p73-wikidata-dishes,Q123600514,https://www.wikidata.org/wiki/Q123600514,deep_cut,editorial_scope_review
+p4-breakfast-india,p4-breakfast-india-wd-q6269826,Jolada rotti,answer,p73-wikidata-dishes,Q6269826,https://www.wikidata.org/wiki/Q6269826,rare,editorial_scope_review
+p4-dosa-types,p4-dosa-types-plain-dosa,plain dose,alias,p73-wikidata-dishes,Q920940,https://www.wikidata.org/wiki/Q920940,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-plain-dosa,சாதா தோசை,alias,p73-wikidata-dishes,Q920940,https://www.wikidata.org/wiki/Q920940,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-plain-dosa,sada dosa,alias,p73-wikidata-dishes,Q920940,https://www.wikidata.org/wiki/Q920940,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-masala-dosa,மசாலா தோசை,alias,p73-wikidata-dishes,Q11771087,https://www.wikidata.org/wiki/Q11771087,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-masala-dosa,മസാല ദോശ,alias,p73-wikidata-dishes,Q11771087,https://www.wikidata.org/wiki/Q11771087,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-masala-dosa,మసాలా దోసె,alias,p73-wikidata-dishes,Q11771087,https://www.wikidata.org/wiki/Q11771087,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-masala-dosa,ಮಸಾಲೆ ದೋಸೆ,alias,p73-wikidata-dishes,Q11771087,https://www.wikidata.org/wiki/Q11771087,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-masala-dosa,masale dose,alias,p73-wikidata-dishes,Q11771087,https://www.wikidata.org/wiki/Q11771087,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-neer-dosa,ನೀರು ದೋಸೆ,alias,p73-wikidata-dishes,Q6986919,https://www.wikidata.org/wiki/Q6986919,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-neer-dosa,neeru dose,alias,p73-wikidata-dishes,Q6986919,https://www.wikidata.org/wiki/Q6986919,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-pesarattu,పెసరట్టు,alias,p73-wikidata-dishes,Q7171328,https://www.wikidata.org/wiki/Q7171328,,editorial_alias_review
+p4-dosa-types,p4-dosa-types-pesarattu,pesaratu,alias,p73-wikidata-dishes,Q7171328,https://www.wikidata.org/wiki/Q7171328,,editorial_alias_review
+p42-south-idli,p42-south-idli-plain-idli,சாதா இட்லி,alias,p73-wikidata-dishes,Q956595,https://www.wikidata.org/wiki/Q956595,,editorial_alias_review
+p42-south-idli,p42-south-idli-plain-idli,plain idly,alias,p73-wikidata-dishes,Q956595,https://www.wikidata.org/wiki/Q956595,,editorial_alias_review
+p42-south-idli,p42-south-idli-rava-idli,ரவா இட்லி,alias,p73-wikidata-dishes,Q7296297,https://www.wikidata.org/wiki/Q7296297,,editorial_alias_review
+p42-south-idli,p42-south-idli-rava-idli,ರವ ಇಡ್ಲಿ,alias,p73-wikidata-dishes,Q7296297,https://www.wikidata.org/wiki/Q7296297,,editorial_alias_review
+p42-south-idli,p42-south-idli-rava-idli,రవ్వ ఇడ్లీ,alias,p73-wikidata-dishes,Q7296297,https://www.wikidata.org/wiki/Q7296297,,editorial_alias_review
+p42-south-idli,p42-south-idli-rava-idli,റവ ഇഡലി,alias,p73-wikidata-dishes,Q7296297,https://www.wikidata.org/wiki/Q7296297,,editorial_alias_review
+p42-south-idli,p42-south-idli-rava-idli,rava idly,alias,p73-wikidata-dishes,Q7296297,https://www.wikidata.org/wiki/Q7296297,,editorial_alias_review
+p42-south-payasam,p42-south-payasam-semiya-payasam,സേമിയ പായസം,alias,p73-wikidata-dishes,Q112760696,https://www.wikidata.org/wiki/Q112760696,,editorial_alias_review
+p42-south-payasam,p42-south-payasam-semiya-payasam,semiya payasa,alias,p73-wikidata-dishes,Q112760696,https://www.wikidata.org/wiki/Q112760696,,editorial_alias_review
+p42-south-payasam,p42-south-payasam-semiya-payasam,seviyan kheer,alias,p73-wikidata-dishes,Q112760696,https://www.wikidata.org/wiki/Q112760696,,editorial_alias_review
+p42-south-payasam,p42-south-payasam-ada-pradhaman,ada prathaman,alias,p73-wikidata-dishes,Q16133717,https://www.wikidata.org/wiki/Q16133717,,editorial_alias_review
+p42-south-payasam,p42-south-payasam-pazham-pradhaman,പഴംപ്രഥമൻ,alias,p73-wikidata-dishes,Q16137937,https://www.wikidata.org/wiki/Q16137937,,editorial_alias_review
+p42-south-payasam,p42-south-payasam-pazham-pradhaman,banana pradhaman,alias,p73-wikidata-dishes,Q16137937,https://www.wikidata.org/wiki/Q16137937,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-pakora,पकौड़ा,alias,p73-wikidata-dishes,Q1126275,https://www.wikidata.org/wiki/Q1126275,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-appalam,അപ്പളം,alias,p73-wikidata-dishes,Q918148,https://www.wikidata.org/wiki/Q918148,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-pani-puri,पानी पूरी,alias,p73-wikidata-dishes,Q2722122,https://www.wikidata.org/wiki/Q2722122,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-medu-vada,మెదు వడ,alias,p73-wikidata-dishes,Q25302803,https://www.wikidata.org/wiki/Q25302803,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-medu-vada,ಮೆದು ವಡೆ,alias,p73-wikidata-dishes,Q25302803,https://www.wikidata.org/wiki/Q25302803,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-medu-vada,மெது வடை,alias,p73-wikidata-dishes,Q25302803,https://www.wikidata.org/wiki/Q25302803,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-medu-vada,ഉഴുന്നുവട,alias,p73-wikidata-dishes,Q25302803,https://www.wikidata.org/wiki/Q25302803,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-paniyaram,guliyappa,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-peanut-chikki,chikki,alias,p73-wikidata-dishes,Q3535125,https://www.wikidata.org/wiki/Q3535125,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-wd-q2891081,Batata vada,answer,p73-wikidata-dishes,Q2891081,https://www.wikidata.org/wiki/Q2891081,rare,editorial_scope_review
+casual-indian-snacks,casual-indian-snacks-wd-q2839295,Aloo chaat,answer,p73-wikidata-dishes,Q2839295,https://www.wikidata.org/wiki/Q2839295,rare,editorial_scope_review
+casual-indian-snacks,casual-indian-snacks-wd-q2839295,alu chat,alias,p73-wikidata-dishes,Q2839295,https://www.wikidata.org/wiki/Q2839295,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-wd-q7487537,Shami kebab,answer,p73-wikidata-dishes,Q7487537,https://www.wikidata.org/wiki/Q7487537,rare,editorial_scope_review
+casual-indian-snacks,casual-indian-snacks-wd-q7487537,shammi kebab,alias,p73-wikidata-dishes,Q7487537,https://www.wikidata.org/wiki/Q7487537,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-wd-q65041957,Aloor chop,answer,p73-wikidata-dishes,Q65041957,https://www.wikidata.org/wiki/Q65041957,rare,editorial_scope_review
+casual-indian-snacks,casual-indian-snacks-wd-q65041957,aloo chop,alias,p73-wikidata-dishes,Q65041957,https://www.wikidata.org/wiki/Q65041957,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-wd-q13113101,Parippu vada,answer,p73-wikidata-dishes,Q13113101,https://www.wikidata.org/wiki/Q13113101,rare,editorial_scope_review
+casual-indian-snacks,casual-indian-snacks-wd-q13113101,paripuvada,alias,p73-wikidata-dishes,Q13113101,https://www.wikidata.org/wiki/Q13113101,,editorial_alias_review
+casual-indian-snacks,casual-indian-snacks-wd-q20809686,Dalwada,answer,p73-wikidata-dishes,Q20809686,https://www.wikidata.org/wiki/Q20809686,rare,editorial_scope_review
+casual-indian-snacks,casual-indian-snacks-wd-q24882667,Sooji toast,answer,p73-wikidata-dishes,Q24882667,https://www.wikidata.org/wiki/Q24882667,rare,editorial_scope_review
+casual-indian-snacks,casual-indian-snacks-wd-q24945601,Lonavala chikki,answer,p73-wikidata-dishes,Q24945601,https://www.wikidata.org/wiki/Q24945601,deep_cut,editorial_scope_review
+casual-indian-snacks,casual-indian-snacks-wd-q123600514,Ottupathal,answer,p73-wikidata-dishes,Q123600514,https://www.wikidata.org/wiki/Q123600514,deep_cut,editorial_scope_review
+casual-indian-snacks,casual-indian-snacks-wd-q28154814,Pundi,answer,p73-wikidata-dishes,Q28154814,https://www.wikidata.org/wiki/Q28154814,deep_cut,editorial_scope_review
+casual-indian-snacks,casual-indian-snacks-wd-q3537640,Misal pav,answer,p73-wikidata-dishes,Q3537640,https://www.wikidata.org/wiki/Q3537640,rare,editorial_scope_review
+p41-south-snacks,p41-south-snacks-vada,வடை,alias,p73-wikidata-dishes,Q2723131,https://www.wikidata.org/wiki/Q2723131,,editorial_alias_review
+p41-south-snacks,p41-south-snacks-vada,వడ,alias,p73-wikidata-dishes,Q2723131,https://www.wikidata.org/wiki/Q2723131,,editorial_alias_review
+p41-south-snacks,p41-south-snacks-vada,ವಡೆ,alias,p73-wikidata-dishes,Q2723131,https://www.wikidata.org/wiki/Q2723131,,editorial_alias_review
+p41-south-snacks,p41-south-snacks-appalam,அப்பளம்,alias,p73-wikidata-dishes,Q918148,https://www.wikidata.org/wiki/Q918148,,editorial_alias_review
+p41-south-snacks,p41-south-snacks-paniyaram,பணியாரம்,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+p41-south-snacks,p41-south-snacks-paniyaram,guliyappa,alias,p73-wikidata-dishes,Q2119414,https://www.wikidata.org/wiki/Q2119414,,editorial_alias_review
+p41-south-snacks,p41-south-snacks-medu-vada,மெது வடை,alias,p73-wikidata-dishes,Q25302803,https://www.wikidata.org/wiki/Q25302803,,editorial_alias_review
+p41-south-snacks,p41-south-snacks-medu-vada,ഉഴുന്നുവട,alias,p73-wikidata-dishes,Q25302803,https://www.wikidata.org/wiki/Q25302803,,editorial_alias_review
+p41-south-snacks,p41-south-snacks-wd-q13113101,Parippu vada,answer,p73-wikidata-dishes,Q13113101,https://www.wikidata.org/wiki/Q13113101,rare,editorial_scope_review
+p41-south-snacks,p41-south-snacks-wd-q13113101,paripuvada,alias,p73-wikidata-dishes,Q13113101,https://www.wikidata.org/wiki/Q13113101,,editorial_alias_review
+p41-south-snacks,p41-south-snacks-wd-q13113101,പരിപ്പുവട,alias,p73-wikidata-dishes,Q13113101,https://www.wikidata.org/wiki/Q13113101,,editorial_alias_review
+p41-south-snacks,p41-south-snacks-wd-q123600514,Ottupathal,answer,p73-wikidata-dishes,Q123600514,https://www.wikidata.org/wiki/Q123600514,deep_cut,editorial_scope_review
+p41-south-snacks,p41-south-snacks-wd-q28154814,Pundi,answer,p73-wikidata-dishes,Q28154814,https://www.wikidata.org/wiki/Q28154814,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-gulab-jamun,गुलाब जामुन,alias,p73-wikidata-dishes,Q1554207,https://www.wikidata.org/wiki/Q1554207,,editorial_alias_review
+casual-indian-sweets,casual-indian-sweets-gulab-jamun,குலாப் ஜாமுன்,alias,p73-wikidata-dishes,Q1554207,https://www.wikidata.org/wiki/Q1554207,,editorial_alias_review
+casual-indian-sweets,casual-indian-sweets-gulab-jamun,ഗുലാബ് ജാമുൻ,alias,p73-wikidata-dishes,Q1554207,https://www.wikidata.org/wiki/Q1554207,,editorial_alias_review
+casual-indian-sweets,casual-indian-sweets-laddu,लड्डू,alias,p73-wikidata-dishes,Q1759289,https://www.wikidata.org/wiki/Q1759289,,editorial_alias_review
+casual-indian-sweets,casual-indian-sweets-barfi,बर्फी,alias,p73-wikidata-dishes,Q1187319,https://www.wikidata.org/wiki/Q1187319,,editorial_alias_review
+casual-indian-sweets,casual-indian-sweets-malpua,malapua,alias,p73-wikidata-dishes,Q3349241,https://www.wikidata.org/wiki/Q3349241,,editorial_alias_review
+casual-indian-sweets,casual-indian-sweets-payasam,பாயசம்,alias,p73-wikidata-dishes,Q112760594,https://www.wikidata.org/wiki/Q112760594,,editorial_alias_review
+casual-indian-sweets,casual-indian-sweets-wd-q7131930,Pantua,answer,p73-wikidata-dishes,Q7131930,https://www.wikidata.org/wiki/Q7131930,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q22570090,Mathura peda,answer,p73-wikidata-dishes,Q22570090,https://www.wikidata.org/wiki/Q22570090,rare,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q5517536,Gajak,answer,p73-wikidata-dishes,Q5517536,https://www.wikidata.org/wiki/Q5517536,rare,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q6297757,Jaynagarer moa,answer,p73-wikidata-dishes,Q6297757,https://www.wikidata.org/wiki/Q6297757,kodi,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q133871239,Trivandrum boli,answer,p73-wikidata-dishes,Q133871239,https://www.wikidata.org/wiki/Q133871239,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q18386680,Sutarfeni,answer,p73-wikidata-dishes,Q18386680,https://www.wikidata.org/wiki/Q18386680,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q30673009,Mihidana,answer,p73-wikidata-dishes,Q30673009,https://www.wikidata.org/wiki/Q30673009,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q5071356,Chandrakala,answer,p73-wikidata-dishes,Q5071356,https://www.wikidata.org/wiki/Q5071356,rare,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q20819063,Khiramohana,answer,p73-wikidata-dishes,Q20819063,https://www.wikidata.org/wiki/Q20819063,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q48731505,Sarpuria,answer,p73-wikidata-dishes,Q48731505,https://www.wikidata.org/wiki/Q48731505,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q5094872,Chhena jalebi,answer,p73-wikidata-dishes,Q5094872,https://www.wikidata.org/wiki/Q5094872,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q16346869,Sita bhog,answer,p73-wikidata-dishes,Q16346869,https://www.wikidata.org/wiki/Q16346869,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q43580216,Chhenabara,answer,p73-wikidata-dishes,Q43580216,https://www.wikidata.org/wiki/Q43580216,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q5555725,Ghari,answer,p73-wikidata-dishes,Q5555725,https://www.wikidata.org/wiki/Q5555725,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q6401206,Kheer sagar,answer,p73-wikidata-dishes,Q6401206,https://www.wikidata.org/wiki/Q6401206,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q64343260,Sarbhaja,answer,p73-wikidata-dishes,Q64343260,https://www.wikidata.org/wiki/Q64343260,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q15678227,Moong dal halwa,answer,p73-wikidata-dishes,Q15678227,https://www.wikidata.org/wiki/Q15678227,rare,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q25302535,Ledikeni,answer,p73-wikidata-dishes,Q25302535,https://www.wikidata.org/wiki/Q25302535,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q5296979,Doodhpak,answer,p73-wikidata-dishes,Q5296979,https://www.wikidata.org/wiki/Q5296979,rare,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q137217603,Ashoka halwa,answer,p73-wikidata-dishes,Q137217603,https://www.wikidata.org/wiki/Q137217603,rare,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q137217603,asoka halwa,alias,p73-wikidata-dishes,Q137217603,https://www.wikidata.org/wiki/Q137217603,,editorial_alias_review
+casual-indian-sweets,casual-indian-sweets-wd-q17051280,Dalia seera,answer,p73-wikidata-dishes,Q17051280,https://www.wikidata.org/wiki/Q17051280,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q124714020,Roat,answer,p73-wikidata-dishes,Q124714020,https://www.wikidata.org/wiki/Q124714020,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q60398433,Chhena mudki,answer,p73-wikidata-dishes,Q60398433,https://www.wikidata.org/wiki/Q60398433,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q61315167,Narkeler naru,answer,p73-wikidata-dishes,Q61315167,https://www.wikidata.org/wiki/Q61315167,deep_cut,editorial_scope_review
+casual-indian-sweets,casual-indian-sweets-wd-q64343255,Tiler naru,answer,p73-wikidata-dishes,Q64343255,https://www.wikidata.org/wiki/Q64343255,deep_cut,editorial_scope_review
+p41-south-sweets,p41-south-sweets-payasam,పాయసం,alias,p73-wikidata-dishes,Q112760594,https://www.wikidata.org/wiki/Q112760594,,editorial_alias_review
+p41-south-sweets,p41-south-sweets-payasam,ಪಾಯಸ,alias,p73-wikidata-dishes,Q112760594,https://www.wikidata.org/wiki/Q112760594,,editorial_alias_review
+p41-south-sweets,p41-south-sweets-payasam,payasa,alias,p73-wikidata-dishes,Q112760594,https://www.wikidata.org/wiki/Q112760594,,editorial_alias_review
+p41-south-sweets,p41-south-sweets-laddu,ലഡ്ഡു,alias,p73-wikidata-dishes,Q1759289,https://www.wikidata.org/wiki/Q1759289,,editorial_alias_review
+p41-south-sweets,p41-south-sweets-laddu,లడ్డు,alias,p73-wikidata-dishes,Q1759289,https://www.wikidata.org/wiki/Q1759289,,editorial_alias_review
+p41-south-sweets,p41-south-sweets-laddu,ಲಡ್ಡು,alias,p73-wikidata-dishes,Q1759289,https://www.wikidata.org/wiki/Q1759289,,editorial_alias_review
+p41-south-sweets,p41-south-sweets-ada-pradhaman,അടപ്രഥമൻ,alias,p73-wikidata-dishes,Q16133717,https://www.wikidata.org/wiki/Q16133717,,editorial_alias_review
+p41-south-sweets,p41-south-sweets-wd-q133871239,Trivandrum boli,answer,p73-wikidata-dishes,Q133871239,https://www.wikidata.org/wiki/Q133871239,deep_cut,editorial_scope_review
+p41-south-sweets,p41-south-sweets-wd-q137217603,Ashoka halwa,answer,p73-wikidata-dishes,Q137217603,https://www.wikidata.org/wiki/Q137217603,rare,editorial_scope_review
+p41-south-sweets,p41-south-sweets-wd-q137217603,asoka halwa,alias,p73-wikidata-dishes,Q137217603,https://www.wikidata.org/wiki/Q137217603,,editorial_alias_review
+p41-south-sweets,p41-south-sweets-wd-q16137937,Pazham pradhaman,answer,p73-wikidata-dishes,Q16137937,https://www.wikidata.org/wiki/Q16137937,rare,editorial_scope_review
+p41-south-sweets,p41-south-sweets-wd-q16136789,Pradhaman,answer,p73-wikidata-dishes,Q16136789,https://www.wikidata.org/wiki/Q16136789,rare,editorial_scope_review
+p41-south-curries,p41-south-curries-sambar,സാമ്പാർ,alias,p73-wikidata-dishes,Q188420,https://www.wikidata.org/wiki/Q188420,,editorial_alias_review
+p41-south-curries,p41-south-curries-sambar,సాంబారు,alias,p73-wikidata-dishes,Q188420,https://www.wikidata.org/wiki/Q188420,,editorial_alias_review
+p41-south-curries,p41-south-curries-sambar,ಸಾಂಬಾರ್,alias,p73-wikidata-dishes,Q188420,https://www.wikidata.org/wiki/Q188420,,editorial_alias_review
+p41-south-curries,p41-south-curries-sambar,sambaar,alias,p73-wikidata-dishes,Q188420,https://www.wikidata.org/wiki/Q188420,,editorial_alias_review
+p41-south-curries,p41-south-curries-rasam,രസം,alias,p73-wikidata-dishes,Q2472937,https://www.wikidata.org/wiki/Q2472937,,editorial_alias_review
+p41-south-curries,p41-south-curries-rasam,రసం,alias,p73-wikidata-dishes,Q2472937,https://www.wikidata.org/wiki/Q2472937,,editorial_alias_review
+p41-south-curries,p41-south-curries-rasam,ರಸ,alias,p73-wikidata-dishes,Q2472937,https://www.wikidata.org/wiki/Q2472937,,editorial_alias_review
+p41-south-curries,p41-south-curries-avial,அவியல்,alias,p73-wikidata-dishes,Q951525,https://www.wikidata.org/wiki/Q951525,,editorial_alias_review
+p41-south-curries,p41-south-curries-avial,അവിയൽ,alias,p73-wikidata-dishes,Q951525,https://www.wikidata.org/wiki/Q951525,,editorial_alias_review
+p41-south-curries,p41-south-curries-olan,ഓലൻ,alias,p73-wikidata-dishes,Q13110866,https://www.wikidata.org/wiki/Q13110866,,editorial_alias_review
+p41-south-curries,p41-south-curries-kaalan,കാളൻ,alias,p73-wikidata-dishes,Q6343342,https://www.wikidata.org/wiki/Q6343342,,editorial_alias_review
+p41-south-curries,p41-south-curries-pulissery,പുളിശ്ശേരി,alias,p73-wikidata-dishes,Q16135411,https://www.wikidata.org/wiki/Q16135411,,editorial_alias_review
+p41-south-curries,p41-south-curries-pulissery,pulisseri,alias,p73-wikidata-dishes,Q16135411,https://www.wikidata.org/wiki/Q16135411,,editorial_alias_review
+p41-south-curries,p41-south-curries-theeyal,തീയൽ,alias,p73-wikidata-dishes,Q7777747,https://www.wikidata.org/wiki/Q7777747,,editorial_alias_review
+p41-south-curries,p41-south-curries-erissery,എരിശ്ശേരി,alias,p73-wikidata-dishes,Q13110689,https://www.wikidata.org/wiki/Q13110689,,editorial_alias_review
+p41-south-curries,p41-south-curries-wd-q6740762,Malabar matthi curry,answer,p73-wikidata-dishes,Q6740762,https://www.wikidata.org/wiki/Q6740762,rare,editorial_scope_review
+p41-south-curries,p41-south-curries-wd-q6740762,mathi curry,alias,p73-wikidata-dishes,Q6740762,https://www.wikidata.org/wiki/Q6740762,,editorial_alias_review
+p41-south-curries,p41-south-curries-wd-q17071807,Molagoottal,answer,p73-wikidata-dishes,Q17071807,https://www.wikidata.org/wiki/Q17071807,deep_cut,editorial_scope_review
+p41-south-curries,p41-south-curries-wd-q17071807,molagootal,alias,p73-wikidata-dishes,Q17071807,https://www.wikidata.org/wiki/Q17071807,,editorial_alias_review
+p41-south-curries,p41-south-curries-wd-q28154305,Mangalorean chicken sukka,answer,p73-wikidata-dishes,Q28154305,https://www.wikidata.org/wiki/Q28154305,rare,editorial_scope_review
+p41-south-curries,p41-south-curries-wd-q28154305,kori sukka,alias,p73-wikidata-dishes,Q28154305,https://www.wikidata.org/wiki/Q28154305,,editorial_alias_review
+food-kerala-sadya,food-kerala-sadya-thoran,തോരൻ,alias,p73-wikidata-dishes,Q7796150,https://www.wikidata.org/wiki/Q7796150,,editorial_alias_review
+food-kerala-sadya,food-kerala-sadya-avial,അവിയൽ,alias,p73-wikidata-dishes,Q951525,https://www.wikidata.org/wiki/Q951525,,editorial_alias_review
+food-kerala-sadya,food-kerala-sadya-olan,ഓലൻ,alias,p73-wikidata-dishes,Q13110866,https://www.wikidata.org/wiki/Q13110866,,editorial_alias_review
+food-kerala-sadya,food-kerala-sadya-kaalan,കാളൻ,alias,p73-wikidata-dishes,Q6343342,https://www.wikidata.org/wiki/Q6343342,,editorial_alias_review
+food-kerala-sadya,food-kerala-sadya-sambar,സാമ്പാർ,alias,p73-wikidata-dishes,Q188420,https://www.wikidata.org/wiki/Q188420,,editorial_alias_review
+food-kerala-sadya,food-kerala-sadya-pulissery,പുളിശ്ശേരി,alias,p73-wikidata-dishes,Q16135411,https://www.wikidata.org/wiki/Q16135411,,editorial_alias_review
+food-kerala-sadya,food-kerala-sadya-wd-q13110689,Erissery,answer,p73-wikidata-dishes,Q13110689,https://www.wikidata.org/wiki/Q13110689,rare,editorial_scope_review
+food-kerala-sadya,food-kerala-sadya-wd-q13110689,എരിശ്ശേരി,alias,p73-wikidata-dishes,Q13110689,https://www.wikidata.org/wiki/Q13110689,,editorial_alias_review
+food-kerala-sadya,food-kerala-sadya-ada-pradhaman,അടപ്രഥമൻ,alias,p73-wikidata-dishes,Q16133717,https://www.wikidata.org/wiki/Q16133717,,editorial_alias_review
+food-kerala-sadya,food-kerala-sadya-kichadi,കിച്ചടി,alias,p73-wikidata-dishes,Q6404116,https://www.wikidata.org/wiki/Q6404116,,editorial_alias_review
+p41-south-rice,p41-south-rice-curd-rice,തൈര് സാദം,alias,p73-wikidata-dishes,Q2634430,https://www.wikidata.org/wiki/Q2634430,,editorial_alias_review
+p41-south-rice,p41-south-rice-curd-rice,పెరుగన్నం,alias,p73-wikidata-dishes,Q2634430,https://www.wikidata.org/wiki/Q2634430,,editorial_alias_review
+p41-south-rice,p41-south-rice-curd-rice,ಮೊಸರನ್ನ,alias,p73-wikidata-dishes,Q2634430,https://www.wikidata.org/wiki/Q2634430,,editorial_alias_review
+p41-south-rice,p41-south-rice-curd-rice,perugannam,alias,p73-wikidata-dishes,Q2634430,https://www.wikidata.org/wiki/Q2634430,,editorial_alias_review
+p41-south-rice,p41-south-rice-curd-rice,mosaranna,alias,p73-wikidata-dishes,Q2634430,https://www.wikidata.org/wiki/Q2634430,,editorial_alias_review
+p41-south-rice,p41-south-rice-vangi-bath,ವಾಂಗಿಬಾತ್,alias,p73-wikidata-dishes,Q7914788,https://www.wikidata.org/wiki/Q7914788,,editorial_alias_review
+p41-south-rice,p41-south-rice-lemon-rice,ಚಿತ್ರಾನ್ನ,alias,p73-wikidata-dishes,Q5102345,https://www.wikidata.org/wiki/Q5102345,,editorial_alias_review
+p41-south-rice,p41-south-rice-wd-q65067382,Erachichor,answer,p73-wikidata-dishes,Q65067382,https://www.wikidata.org/wiki/Q65067382,deep_cut,editorial_scope_review
+p41-south-rice,p41-south-rice-wd-q65067382,erachi choru,alias,p73-wikidata-dishes,Q65067382,https://www.wikidata.org/wiki/Q65067382,,editorial_alias_review
+p41-south-rice,p41-south-rice-wd-q134238835,Trivandrum Travancore biryani,answer,p73-wikidata-dishes,Q134238835,https://www.wikidata.org/wiki/Q134238835,deep_cut,editorial_scope_review
+p41-south-rice,p41-south-rice-wd-q134238835,Travancore biryani,alias,p73-wikidata-dishes,Q134238835,https://www.wikidata.org/wiki/Q134238835,,editorial_alias_review
+p42-biryani,p42-biryani-wd-q134238835,Travancore biryani,answer,p73-wikidata-dishes,Q134238835,https://www.wikidata.org/wiki/Q134238835,deep_cut,editorial_scope_review
+p42-biryani,p42-biryani-wd-q134238835,Trivandrum biryani,alias,p73-wikidata-dishes,Q134238835,https://www.wikidata.org/wiki/Q134238835,,editorial_alias_review
+p42-biryani,p42-biryani-thalassery-biryani,തലശ്ശേരി ബിരിയാണി,alias,p73-wikidata-dishes,Q16258386,https://www.wikidata.org/wiki/Q16258386,,editorial_alias_review
+p4-rice-dishes,p4-rice-dishes-wd-q1420553,Nasi lemak,answer,p73-wikidata-dishes,Q1420553,https://www.wikidata.org/wiki/Q1420553,rare,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q713466,Zongzi,answer,p73-wikidata-dishes,Q713466,https://www.wikidata.org/wiki/Q713466,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q816663,Jollof rice,answer,p73-wikidata-dishes,Q816663,https://www.wikidata.org/wiki/Q816663,rare,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q427226,Omurice,answer,p73-wikidata-dishes,Q427226,https://www.wikidata.org/wiki/Q427226,rare,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q388983,Takikomi gohan,answer,p73-wikidata-dishes,Q388983,https://www.wikidata.org/wiki/Q388983,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q3236175,Nasi uduk,answer,p73-wikidata-dishes,Q3236175,https://www.wikidata.org/wiki/Q3236175,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q3269818,Nasi kuning,answer,p73-wikidata-dishes,Q3269818,https://www.wikidata.org/wiki/Q3269818,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q564567,Banh chung,answer,p73-wikidata-dishes,Q564567,https://www.wikidata.org/wiki/Q564567,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q564567,bánh chưng,alias,p73-wikidata-dishes,Q564567,https://www.wikidata.org/wiki/Q564567,,editorial_alias_review
+p4-rice-dishes,p4-rice-dishes-wd-q4796278,Arroz a la Cubana,answer,p73-wikidata-dishes,Q4796278,https://www.wikidata.org/wiki/Q4796278,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q3350783,Panta bhat,answer,p73-wikidata-dishes,Q3350783,https://www.wikidata.org/wiki/Q3350783,rare,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q5250962,Nasi kerabu,answer,p73-wikidata-dishes,Q5250962,https://www.wikidata.org/wiki/Q5250962,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q25700572,Arroz caldo,answer,p73-wikidata-dishes,Q25700572,https://www.wikidata.org/wiki/Q25700572,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q1228260,Dirty rice,answer,p73-wikidata-dishes,Q1228260,https://www.wikidata.org/wiki/Q1228260,rare,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q6967048,Nasi liwet,answer,p73-wikidata-dishes,Q6967048,https://www.wikidata.org/wiki/Q6967048,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q19872588,Arroz negro,answer,p73-wikidata-dishes,Q19872588,https://www.wikidata.org/wiki/Q19872588,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-wd-q65067382,Erachichor,answer,p73-wikidata-dishes,Q65067382,https://www.wikidata.org/wiki/Q65067382,deep_cut,editorial_scope_review
+p4-rice-dishes,p4-rice-dishes-curd-rice,పెరుగన్నం,alias,p73-wikidata-dishes,Q2634430,https://www.wikidata.org/wiki/Q2634430,,editorial_alias_review
+p4-rice-dishes,p4-rice-dishes-curd-rice,ಮೊಸರನ್ನ,alias,p73-wikidata-dishes,Q2634430,https://www.wikidata.org/wiki/Q2634430,,editorial_alias_review
+p4-rice-dishes,p4-rice-dishes-curd-rice,perugannam,alias,p73-wikidata-dishes,Q2634430,https://www.wikidata.org/wiki/Q2634430,,editorial_alias_review
+p4-rice-dishes,p4-rice-dishes-curd-rice,mosaranna,alias,p73-wikidata-dishes,Q2634430,https://www.wikidata.org/wiki/Q2634430,,editorial_alias_review
+p4-rice-dishes,p4-rice-dishes-vangi-bath,ವಾಂಗಿಬಾತ್,alias,p73-wikidata-dishes,Q7914788,https://www.wikidata.org/wiki/Q7914788,,editorial_alias_review
+p4-rice-dishes,p4-rice-dishes-lemon-rice,chitranna,alias,p73-wikidata-dishes,Q5102345,https://www.wikidata.org/wiki/Q5102345,,editorial_alias_review
+p4-rice-dishes,p4-rice-dishes-lemon-rice,ಚಿತ್ರಾನ್ನ,alias,p73-wikidata-dishes,Q5102345,https://www.wikidata.org/wiki/Q5102345,,editorial_alias_review
+p4-breads,p4-breads-wd-q642702,Arepa,answer,p73-wikidata-dishes,Q642702,https://www.wikidata.org/wiki/Q642702,rare,editorial_scope_review
+p4-breads,p4-breads-wd-q903997,Simit,answer,p73-wikidata-dishes,Q903997,https://www.wikidata.org/wiki/Q903997,rare,editorial_scope_review
+p4-breads,p4-breads-wd-q1919688,Melonpan,answer,p73-wikidata-dishes,Q1919688,https://www.wikidata.org/wiki/Q1919688,deep_cut,editorial_scope_review
+p4-breads,p4-breads-wd-q926532,Piadina,answer,p73-wikidata-dishes,Q926532,https://www.wikidata.org/wiki/Q926532,deep_cut,editorial_scope_review
+p4-breads,p4-breads-wd-q2604496,Matnakash,answer,p73-wikidata-dishes,Q2604496,https://www.wikidata.org/wiki/Q2604496,kodi,editorial_scope_review
+p4-breads,p4-breads-wd-q2065278,Pao de queijo,answer,p73-wikidata-dishes,Q2065278,https://www.wikidata.org/wiki/Q2065278,deep_cut,editorial_scope_review
+p4-breads,p4-breads-wd-q2065278,pão de queijo,alias,p73-wikidata-dishes,Q2065278,https://www.wikidata.org/wiki/Q2065278,,editorial_alias_review
+p4-breads,p4-breads-wd-q7214426,Frybread,answer,p73-wikidata-dishes,Q7214426,https://www.wikidata.org/wiki/Q7214426,rare,editorial_scope_review
+p4-breads,p4-breads-wd-q119828752,Babka,answer,p73-wikidata-dishes,Q119828752,https://www.wikidata.org/wiki/Q119828752,rare,editorial_scope_review
+p4-breads,p4-breads-wd-q7417786,Sangak,answer,p73-wikidata-dishes,Q7417786,https://www.wikidata.org/wiki/Q7417786,deep_cut,editorial_scope_review
+p4-breads,p4-breads-wd-q3549166,Pandesal,answer,p73-wikidata-dishes,Q3549166,https://www.wikidata.org/wiki/Q3549166,deep_cut,editorial_scope_review
+p4-breads,p4-breads-wd-q4811596,Bazlama,answer,p73-wikidata-dishes,Q4811596,https://www.wikidata.org/wiki/Q4811596,deep_cut,editorial_scope_review
+p4-breads,p4-breads-wd-q922721,Tiger bread,answer,p73-wikidata-dishes,Q922721,https://www.wikidata.org/wiki/Q922721,rare,editorial_scope_review
+p4-breads,p4-breads-wd-q96741829,Pide,answer,p73-wikidata-dishes,Q96741829,https://www.wikidata.org/wiki/Q96741829,rare,editorial_scope_review
+p4-breads,p4-breads-wd-q3302944,Rugbrod,answer,p73-wikidata-dishes,Q3302944,https://www.wikidata.org/wiki/Q3302944,deep_cut,editorial_scope_review
+p4-breads,p4-breads-wd-q3302944,rugbrød,alias,p73-wikidata-dishes,Q3302944,https://www.wikidata.org/wiki/Q3302944,,editorial_alias_review
+p4-breads,p4-breads-wd-q4939444,Bolillo,answer,p73-wikidata-dishes,Q4939444,https://www.wikidata.org/wiki/Q4939444,deep_cut,editorial_scope_review
+p4-breads,p4-breads-wd-q4853511,Bammy,answer,p73-wikidata-dishes,Q4853511,https://www.wikidata.org/wiki/Q4853511,deep_cut,editorial_scope_review
+p4-breads,p4-breads-wd-q5269476,Dhebra,answer,p73-wikidata-dishes,Q5269476,https://www.wikidata.org/wiki/Q5269476,deep_cut,editorial_scope_review
+p4-breads,p4-breads-wd-q108532355,Poee,answer,p73-wikidata-dishes,Q108532355,https://www.wikidata.org/wiki/Q108532355,deep_cut,editorial_scope_review
+p4-breads,p4-breads-parotta,porotta,alias,p73-wikidata-dishes,Q1897149,https://www.wikidata.org/wiki/Q1897149,,editorial_alias_review
+p4-breads,p4-breads-parotta,பரோட்டா,alias,p73-wikidata-dishes,Q1897149,https://www.wikidata.org/wiki/Q1897149,,editorial_alias_review
+p4-breads,p4-breads-parotta,പൊറോട്ട,alias,p73-wikidata-dishes,Q1897149,https://www.wikidata.org/wiki/Q1897149,,editorial_alias_review
+p4-breads,p4-breads-puri,പൂരി,alias,p73-wikidata-dishes,Q1146928,https://www.wikidata.org/wiki/Q1146928,,editorial_alias_review
+p41-india-breads,p41-india-breads-wd-q5269476,Dhebra,answer,p73-wikidata-dishes,Q5269476,https://www.wikidata.org/wiki/Q5269476,deep_cut,editorial_scope_review
+p41-india-breads,p41-india-breads-wd-q108532355,Poee,answer,p73-wikidata-dishes,Q108532355,https://www.wikidata.org/wiki/Q108532355,deep_cut,editorial_scope_review
+p41-india-breads,p41-india-breads-wd-q108532355,Goan poi,alias,p73-wikidata-dishes,Q108532355,https://www.wikidata.org/wiki/Q108532355,,editorial_alias_review
+p41-india-breads,p41-india-breads-malabar-parotta,malabar porotta,alias,p73-wikidata-dishes,Q1897149,https://www.wikidata.org/wiki/Q1897149,,editorial_alias_review
+p41-india-breads,p41-india-breads-malabar-parotta,മലബാർ പൊറോട്ട,alias,p73-wikidata-dishes,Q1897149,https://www.wikidata.org/wiki/Q1897149,,editorial_alias_review
+p4-egg-dishes,p4-egg-dishes-wd-q2902203,Salted duck egg,answer,p73-wikidata-dishes,Q2902203,https://www.wikidata.org/wiki/Q2902203,rare,editorial_scope_review
+p4-egg-dishes,p4-egg-dishes-wd-q3678059,Cilbir,answer,p73-wikidata-dishes,Q3678059,https://www.wikidata.org/wiki/Q3678059,deep_cut,editorial_scope_review
+p4-egg-dishes,p4-egg-dishes-wd-q3678059,çılbır,alias,p73-wikidata-dishes,Q3678059,https://www.wikidata.org/wiki/Q3678059,,editorial_alias_review
+p4-egg-dishes,p4-egg-dishes-wd-q3678059,Turkish eggs,alias,p73-wikidata-dishes,Q3678059,https://www.wikidata.org/wiki/Q3678059,,editorial_alias_review
+p4-egg-dishes,p4-egg-dishes-wd-q697089,Tea egg,answer,p73-wikidata-dishes,Q697089,https://www.wikidata.org/wiki/Q697089,rare,editorial_scope_review
+p4-egg-dishes,p4-egg-dishes-wd-q542335,Pickled egg,answer,p73-wikidata-dishes,Q542335,https://www.wikidata.org/wiki/Q542335,rare,editorial_scope_review
+p4-egg-dishes,p4-egg-dishes-wd-q4701981,Akuri,answer,p73-wikidata-dishes,Q4701981,https://www.wikidata.org/wiki/Q4701981,rare,editorial_scope_review
+p4-egg-dishes,p4-egg-dishes-wd-q7818563,Tomato omelette,answer,p73-wikidata-dishes,Q7818563,https://www.wikidata.org/wiki/Q7818563,rare,editorial_scope_review
+p4-egg-dishes,p4-egg-dishes-wd-q124637801,Eggs Florentine,answer,p73-wikidata-dishes,Q124637801,https://www.wikidata.org/wiki/Q124637801,rare,editorial_scope_review
+p4-egg-dishes,p4-egg-dishes-wd-q427226,Omurice,answer,p73-wikidata-dishes,Q427226,https://www.wikidata.org/wiki/Q427226,rare,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q20010,Cannelloni,answer,p73-wikidata-dishes,Q20010,https://www.wikidata.org/wiki/Q20010,rare,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q20007,Bucatini,answer,p73-wikidata-dishes,Q20007,https://www.wikidata.org/wiki/Q20007,rare,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q19969,Orecchiette,answer,p73-wikidata-dishes,Q19969,https://www.wikidata.org/wiki/Q19969,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q20041,Pappardelle,answer,p73-wikidata-dishes,Q20041,https://www.wikidata.org/wiki/Q20041,rare,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q1317958,Pici,answer,p73-wikidata-dishes,Q1317958,https://www.wikidata.org/wiki/Q1317958,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q19962,Conchiglie,answer,p73-wikidata-dishes,Q19962,https://www.wikidata.org/wiki/Q19962,rare,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q19962,shell pasta,alias,p73-wikidata-dishes,Q19962,https://www.wikidata.org/wiki/Q19962,,editorial_alias_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q20029,Capellini,answer,p73-wikidata-dishes,Q20029,https://www.wikidata.org/wiki/Q20029,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q20029,angel hair pasta,alias,p73-wikidata-dishes,Q20029,https://www.wikidata.org/wiki/Q20029,,editorial_alias_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q20051,Agnolotti,answer,p73-wikidata-dishes,Q20051,https://www.wikidata.org/wiki/Q20051,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q1055395,Trofie,answer,p73-wikidata-dishes,Q1055395,https://www.wikidata.org/wiki/Q1055395,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q19959,Cavatelli,answer,p73-wikidata-dishes,Q19959,https://www.wikidata.org/wiki/Q19959,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q1136847,Strozzapreti,answer,p73-wikidata-dishes,Q1136847,https://www.wikidata.org/wiki/Q1136847,kodi,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q20039,Mafaldine,answer,p73-wikidata-dishes,Q20039,https://www.wikidata.org/wiki/Q20039,kodi,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q1057975,Gemelli,answer,p73-wikidata-dishes,Q1057975,https://www.wikidata.org/wiki/Q1057975,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q869366,Rotelle,answer,p73-wikidata-dishes,Q869366,https://www.wikidata.org/wiki/Q869366,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q869366,wagon wheel pasta,alias,p73-wikidata-dishes,Q869366,https://www.wikidata.org/wiki/Q869366,,editorial_alias_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q1136833,Radiatori,answer,p73-wikidata-dishes,Q1136833,https://www.wikidata.org/wiki/Q1136833,kodi,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q869617,Garganelli,answer,p73-wikidata-dishes,Q869617,https://www.wikidata.org/wiki/Q869617,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q869714,Campanelle,answer,p73-wikidata-dishes,Q869714,https://www.wikidata.org/wiki/Q869714,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q3711859,Ditalini,answer,p73-wikidata-dishes,Q3711859,https://www.wikidata.org/wiki/Q3711859,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q20023,Paccheri,answer,p73-wikidata-dishes,Q20023,https://www.wikidata.org/wiki/Q20023,deep_cut,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q2578366,Cavatappi,answer,p73-wikidata-dishes,Q2578366,https://www.wikidata.org/wiki/Q2578366,rare,editorial_scope_review
+p6-pasta-shapes,p6-pasta-shapes-wd-q25047421,Casarecce,answer,p73-wikidata-dishes,Q25047421,https://www.wikidata.org/wiki/Q25047421,deep_cut,editorial_scope_review
+p7-cakes,p7-cakes-wd-q131442,Sachertorte,answer,p73-wikidata-dishes,Q131442,https://www.wikidata.org/wiki/Q131442,deep_cut,editorial_scope_review
+p7-cakes,p7-cakes-wd-q604408,Madeleine,answer,p73-wikidata-dishes,Q604408,https://www.wikidata.org/wiki/Q604408,rare,editorial_scope_review
+p7-cakes,p7-cakes-wd-q295568,Dobos torte,answer,p73-wikidata-dishes,Q295568,https://www.wikidata.org/wiki/Q295568,deep_cut,editorial_scope_review
+p7-cakes,p7-cakes-wd-q167309,Battenberg cake,answer,p73-wikidata-dishes,Q167309,https://www.wikidata.org/wiki/Q167309,rare,editorial_scope_review
+p7-cakes,p7-cakes-wd-q1579751,Tres leches cake,answer,p73-wikidata-dishes,Q1579751,https://www.wikidata.org/wiki/Q1579751,rare,editorial_scope_review
+p7-cakes,p7-cakes-wd-q1858875,Opera cake,answer,p73-wikidata-dishes,Q1858875,https://www.wikidata.org/wiki/Q1858875,rare,editorial_scope_review
+p7-cakes,p7-cakes-wd-q341707,Lamington,answer,p73-wikidata-dishes,Q341707,https://www.wikidata.org/wiki/Q341707,rare,editorial_scope_review
+p7-cakes,p7-cakes-wd-q588378,Financier,answer,p73-wikidata-dishes,Q588378,https://www.wikidata.org/wiki/Q588378,deep_cut,editorial_scope_review
+p7-cakes,p7-cakes-wd-q2291684,Bundt cake,answer,p73-wikidata-dishes,Q2291684,https://www.wikidata.org/wiki/Q2291684,rare,editorial_scope_review
+p7-cakes,p7-cakes-wd-q1189138,Butter cake,answer,p73-wikidata-dishes,Q1189138,https://www.wikidata.org/wiki/Q1189138,familiar,editorial_scope_review
+p7-cakes,p7-cakes-wd-q867610,Dundee cake,answer,p73-wikidata-dishes,Q867610,https://www.wikidata.org/wiki/Q867610,rare,editorial_scope_review
+p7-cakes,p7-cakes-wd-q5941057,Hummingbird cake,answer,p73-wikidata-dishes,Q5941057,https://www.wikidata.org/wiki/Q5941057,rare,editorial_scope_review
+p7-cakes,p7-cakes-wd-q16548795,Chocotorta,answer,p73-wikidata-dishes,Q16548795,https://www.wikidata.org/wiki/Q16548795,deep_cut,editorial_scope_review
