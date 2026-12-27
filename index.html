@@ -135,11 +135,15 @@
 </section>
 <section id="s-explore" class="explore" hidden aria-labelledby="explore-title">
   <button class="journal-back" id="explore-back" type="button">← Back to surface</button>
-  <h2 id="explore-title" tabindex="-1">Explore<span>.</span></h2>
-  <p class="archive-intro">Pick a theme and dive as often as you like. These dives never affect your daily score or streak.</p>
+  <div class="explore-heading">
+    <div>
+      <h2 id="explore-title" tabindex="-1">Explore<span>.</span></h2>
+      <p class="archive-intro">Choose a theme. Dive freely, without affecting your daily score or streak.</p>
+    </div>
+    <button class="btn ghost explore-random" id="explore-random" type="button">Random dive</button>
+  </div>
   <p id="explore-status" class="log-status" role="status"></p>
   <div id="theme-list" class="theme-list" aria-label="Dive themes"></div>
-  <button class="btn ghost explore-random" id="explore-random" type="button">Random dive</button>
   <p class="archive-note">Today's prompts are excluded. Smaller themes have shorter dives.</p>
 </section>
 <section id="s-history" class="dive-log" hidden aria-labelledby="history-title">
