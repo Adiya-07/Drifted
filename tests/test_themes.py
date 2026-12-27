@@ -2,6 +2,7 @@
 import sqlite3
 import tempfile
 import unittest
+from contextlib import closing
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -39,7 +40,7 @@ class ThemeTests(unittest.TestCase):
         return client
 
     def counts(self):
-        with sqlite3.connect(self.game) as con:
+        with closing(sqlite3.connect(self.game)) as con:
             return {table: con.execute("SELECT COUNT(*) FROM " + table).fetchone()[0]
                     for table in ("daily_challenges", "daily_rounds", "daily_picks", "rarity_votes", "rarity_snapshots")}
 
