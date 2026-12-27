@@ -1846,6 +1846,54 @@
       "publisher": "Nagarkurnool District",
       "kind": "reference_directory",
       "note": "Official spelling."
+    },
+    "p71-horsegram": {
+      "url": "https://www.agritech.tnau.ac.in/ta/horticulture/pdf/Aayush_AyurvedaOffering_HerbalHealing.pdf",
+      "publisher": "ESIC AYUSH division; TNAU mirror",
+      "kind": "reference_directory",
+      "note": "Selected horse gram vernacular names only. Reject inaccurate cowpea equivalence; no medicinal claims used."
+    },
+    "p71-kollu-recipe": {
+      "url": "https://kuganskitchen.blogspot.com/2012/06/kollu-paruppu-kolambu.html",
+      "publisher": "Kugan’s Kitchen",
+      "kind": "reference_directory",
+      "note": "Named horse gram dish confirms Kollu paruppu usage; no recipe instructions copied."
+    },
+    "p71-pulses-glossary": {
+      "url": "https://publications.davchennai.org/wp-content/uploads/2025/12/Prajya_Nov_2025_Issue.pdf",
+      "publisher": "DAV Chennai, Prajya November 2025",
+      "kind": "reference_directory",
+      "note": "Selected local pulse names, page 65; avoid ambiguous or inaccurate glosses."
+    },
+    "p71-dal-glossary": {
+      "url": "https://www.devbhumishop.com/guide/dal-names-in-indian-languages",
+      "publisher": "DevBhumiShop",
+      "kind": "reference_directory",
+      "note": "Selected short factual whole/split dal names; editorial cross-check with culinary usage."
+    },
+    "p71-pasi-pongal": {
+      "url": "https://rakskitchen.net/ven-pongal-ghee-pongal-recipe-how-to-make-ven-pongal/",
+      "publisher": "Raks Kitchen",
+      "kind": "reference_directory",
+      "note": "Names yellow split moong dal as pasi paruppu/payatham paruppu."
+    },
+    "p71-moong-payasam": {
+      "url": "https://www.padhuskitchen.com/2010/08/parupu-payasam-with-coconut-milk-moong.html",
+      "publisher": "Padhuskitchen",
+      "kind": "reference_directory",
+      "note": "Named Pasi paruppu and Cherupayar parippu payasam; short names only."
+    },
+    "p71-moong-regional": {
+      "url": "https://www.cooking4allseasons.com/moong-dal-payasam/",
+      "publisher": "Cooking 4 All Seasons",
+      "kind": "reference_directory",
+      "note": "Named South Indian moong dal payasam; Tamil and Telugu names."
+    },
+    "p71-chana-payasam": {
+      "url": "https://www.vegetarianrecipes.net/chana-dal-payasam-kadale-bele-payasa/",
+      "publisher": "Hema Raghavendra, Vegetarian Recipes",
+      "kind": "reference_directory",
+      "note": "Distinct chana dal payasam; Tamil, Telugu and Kannada names."
     }
   },
   "questions": [
@@ -3094,13 +3142,18 @@
       "scope": "General",
       "expected_answers": 35,
       "as_of": "2026-12-27",
-      "version": 3,
+      "version": 4,
       "accepted_scope": "Named edible beans, peas and lentils count; common names of split pulses count.",
       "source_ids": [
         "phase4-p4-pulses",
         "p6-wordnet",
         "p6-aksharantar",
-        "p7-tnau-horti"
+        "p7-tnau-horti",
+        "p71-kollu-recipe",
+        "p71-horsegram",
+        "p71-dal-glossary",
+        "p71-pulses-glossary",
+        "p71-pasi-pongal"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -4267,14 +4320,17 @@
       "prompt": "Name a type of payasam.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 24,
+      "expected_answers": 25,
       "as_of": "2026-12-27",
-      "version": 2,
-      "accepted_scope": "Named payasam, payasa or pradhaman varieties. Generic payasam alone is not a variety.",
+      "version": 3,
+      "accepted_scope": "Named payasam, payasa or pradhaman varieties. A recognized, unambiguous short variety name also counts. Generic payasam alone is not a variety.",
       "source_ids": [
         "p42-payasam",
         "p42-idli",
-        "p6-recipes"
+        "p6-recipes",
+        "p71-moong-payasam",
+        "p71-moong-regional",
+        "p71-chana-payasam"
       ],
       "suffixes": [],
       "round_pool": "regional",

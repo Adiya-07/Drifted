@@ -51,7 +51,7 @@ class CatalogTests(unittest.TestCase):
             "p41-south-singers":147, "p41-south-snacks":76, "p41-south-sweets":68, "p41-south-temples":66,
             "p42-biryani":23, "p42-ipl-teams":15, "p42-south-airports":27, "p42-south-crafts":41,
             "p42-south-forts":27, "p42-south-idli":35, "p42-south-instruments":36, "p42-south-lakes":39,
-            "p42-south-malls":42, "p42-south-payasam":24, "p42-south-pickles":28, "p42-south-waterfalls":63,
+            "p42-south-malls":42, "p42-south-payasam":25, "p42-south-pickles":28, "p42-south-waterfalls":63,
             "p42-t20-teams":25, "p5-clothing-brands":96, "p5-elements":118, "p5-india-hill-stations":53,
             "p5-trousers-shorts":52, "p6-cheeses":35, "p6-containers":52, "p6-household-appliances":44,
             "p6-human-bones":52, "p6-jobs":73, "p6-pasta-shapes":22, "p6-sports-equipment":59,
@@ -60,8 +60,8 @@ class CatalogTests(unittest.TestCase):
         }
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 10408)
-        self.assertEqual(audit(self.catalog)["total_aliases"], 5588)
+        self.assertEqual(audit(self.catalog)["total_answers"], 10409)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 5734)
 
     def test_phase5_new_catalog_regressions(self):
         from engine.estimates import for_question

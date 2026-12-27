@@ -4031,7 +4031,7 @@
       }
     },
     "p4-pulses": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "p4-pulses-chickpea": "common",
         "p4-pulses-green-gram": "common",
@@ -10011,7 +10011,7 @@
       }
     },
     "p42-south-payasam": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p42-south-payasam-paal-payasam": "common",
         "p42-south-payasam-semiya-payasam": "common",
@@ -10036,7 +10036,8 @@
         "p42-south-payasam-appe-payasa": "deep_cut",
         "p42-south-payasam-avarekalu-payasa": "rare",
         "p42-south-payasam-kavuni-arisi-payasam": "rare",
-        "p42-south-payasam-nungu-payasam": "deep_cut"
+        "p42-south-payasam-nungu-payasam": "deep_cut",
+        "p42-south-payasam-chana-dal-payasam": "rare"
       }
     },
     "p42-t20-teams": {
