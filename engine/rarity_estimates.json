@@ -1672,7 +1672,7 @@
       }
     },
     "food-south-breakfast": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "food-south-breakfast-idli": "common",
         "food-south-breakfast-dosa": "common",
@@ -1694,7 +1694,24 @@
         "food-south-breakfast-neer-dosa": "deep_cut",
         "food-south-breakfast-set-dosa": "deep_cut",
         "food-south-breakfast-akki-rotti": "deep_cut",
-        "food-south-breakfast-ragi-dosa": "deep_cut"
+        "food-south-breakfast-ragi-dosa": "deep_cut",
+        "food-south-breakfast-aval-upma": "rare",
+        "food-south-breakfast-egg-dosa": "familiar",
+        "food-south-breakfast-gojju-avalakki": "rare",
+        "food-south-breakfast-idli-upma": "rare",
+        "food-south-breakfast-jackfruit-idli": "rare",
+        "food-south-breakfast-lemon-sevai": "rare",
+        "food-south-breakfast-mangalore-buns": "familiar",
+        "food-south-breakfast-menthya-dose": "rare",
+        "food-south-breakfast-onion-rava-dosa": "familiar",
+        "food-south-breakfast-ragi-appam": "rare",
+        "food-south-breakfast-ragi-kanji": "rare",
+        "food-south-breakfast-rava-pongal": "rare",
+        "food-south-breakfast-rava-vada": "rare",
+        "food-south-breakfast-semiya-upma": "rare",
+        "food-south-breakfast-thatte-idli": "familiar",
+        "food-south-breakfast-tomato-dosa": "rare",
+        "food-south-breakfast-tomato-upma": "rare"
       }
     },
     "culture-classical-dance": {
@@ -1836,7 +1853,7 @@
       }
     },
     "casual-fruits": {
-      "question_version": 9,
+      "question_version": 10,
       "tiers": {
         "casual-fruits-mango": "common",
         "casual-fruits-apple": "common",
@@ -1920,11 +1937,28 @@
         "casual-fruits-loganberry": "deep_cut",
         "casual-fruits-cloudberry": "deep_cut",
         "casual-fruits-prickly-pear": "deep_cut",
-        "casual-fruits-plantain": "rare"
+        "casual-fruits-plantain": "rare",
+        "casual-fruits-ackee": "rare",
+        "casual-fruits-anchovy-pear": "rare",
+        "casual-fruits-cocoa-plum": "rare",
+        "casual-fruits-elderberry": "rare",
+        "casual-fruits-garambulla": "deep_cut",
+        "casual-fruits-genip": "rare",
+        "casual-fruits-genipap": "rare",
+        "casual-fruits-ketembilla": "deep_cut",
+        "casual-fruits-kiwano": "rare",
+        "casual-fruits-korlan": "deep_cut",
+        "casual-fruits-marang": "rare",
+        "casual-fruits-medlar": "rare",
+        "casual-fruits-plumcot": "rare",
+        "casual-fruits-pulasan": "deep_cut",
+        "casual-fruits-quandong": "rare",
+        "casual-fruits-sorb": "rare",
+        "casual-fruits-tangelo": "rare"
       }
     },
     "casual-vegetables": {
-      "question_version": 7,
+      "question_version": 8,
       "tiers": {
         "casual-vegetables-potato": "common",
         "casual-vegetables-tomato": "common",
@@ -2003,11 +2037,23 @@
         "casual-vegetables-pumpkin-leaves": "deep_cut",
         "casual-vegetables-yardlong-bean": "rare",
         "casual-vegetables-lima-bean": "rare",
-        "casual-vegetables-winged-bean": "deep_cut"
+        "casual-vegetables-winged-bean": "deep_cut",
+        "casual-vegetables-beet-green": "rare",
+        "casual-vegetables-bermuda-onion": "rare",
+        "casual-vegetables-cardoon": "rare",
+        "casual-vegetables-chickpea": "rare",
+        "casual-vegetables-lamb-s-quarter": "rare",
+        "casual-vegetables-lentil": "rare",
+        "casual-vegetables-parsley-root": "rare",
+        "casual-vegetables-pearl-onion": "rare",
+        "casual-vegetables-salsify": "rare",
+        "casual-vegetables-sorrel": "deep_cut",
+        "casual-vegetables-tomatillo": "rare",
+        "casual-vegetables-truffle": "rare"
       }
     },
     "casual-kitchen": {
-      "question_version": 4,
+      "question_version": 5,
       "tiers": {
         "casual-kitchen-spoon": "common",
         "casual-kitchen-knife": "common",
@@ -2093,11 +2139,36 @@
         "casual-kitchen-egg-slicer": "deep_cut",
         "casual-kitchen-apple-corer": "deep_cut",
         "casual-kitchen-muffin-tin": "rare",
-        "casual-kitchen-food-mill": "kodi"
+        "casual-kitchen-food-mill": "kodi",
+        "casual-kitchen-chakli-maker": "rare",
+        "casual-kitchen-gas-stove-lighter": "rare",
+        "casual-kitchen-idli-plate": "rare",
+        "casual-kitchen-lota": "rare",
+        "casual-kitchen-lunch-box": "familiar",
+        "casual-kitchen-oil-dispenser-bottle": "rare",
+        "casual-kitchen-pickle-jar": "rare",
+        "casual-kitchen-spice-box": "familiar",
+        "casual-kitchen-storage-jar": "familiar",
+        "casual-kitchen-tea-strainer": "familiar",
+        "casual-kitchen-baster": "rare",
+        "casual-kitchen-cheese-cutter": "rare",
+        "casual-kitchen-cookie-cutter": "familiar",
+        "casual-kitchen-eggcup": "rare",
+        "casual-kitchen-hot-plate": "rare",
+        "casual-kitchen-ice-maker": "rare",
+        "casual-kitchen-icing-syringe": "rare",
+        "casual-kitchen-mincer": "rare",
+        "casual-kitchen-ricer": "rare",
+        "casual-kitchen-saucer": "rare",
+        "casual-kitchen-sausage-stuffer": "rare",
+        "casual-kitchen-spork": "rare",
+        "casual-kitchen-tea-ball": "rare",
+        "casual-kitchen-toaster-oven": "rare",
+        "casual-kitchen-waffle-iron": "familiar"
       }
     },
     "casual-clothing": {
-      "question_version": 6,
+      "question_version": 7,
       "tiers": {
         "casual-clothing-shirt": "common",
         "casual-clothing-t-shirt": "common",
@@ -2222,11 +2293,19 @@
         "casual-clothing-achkan": "kodi",
         "casual-clothing-pashmina-shawl": "kodi",
         "casual-clothing-mekhela-chador": "kodi",
-        "casual-clothing-phiran": "kodi"
+        "casual-clothing-phiran": "kodi",
+        "casual-clothing-burqa": "rare",
+        "casual-clothing-kanzu": "rare",
+        "casual-clothing-peplos": "deep_cut",
+        "casual-clothing-scapular": "deep_cut",
+        "casual-clothing-straitjacket": "rare",
+        "casual-clothing-sunsuit": "rare",
+        "casual-clothing-swaddling-clothes": "rare",
+        "casual-clothing-wet-suit": "rare"
       }
     },
     "casual-footwear-types": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-footwear-types-shoes": "common",
         "casual-footwear-types-slippers": "common",
@@ -2288,11 +2367,19 @@
         "casual-footwear-types-huaraches": "kodi",
         "casual-footwear-types-toe-shoes": "deep_cut",
         "casual-footwear-types-roller-skates": "familiar",
-        "casual-footwear-types-ice-skates": "familiar"
+        "casual-footwear-types-ice-skates": "familiar",
+        "casual-footwear-types-bootee": "rare",
+        "casual-footwear-types-chopine": "deep_cut",
+        "casual-footwear-types-ghillie": "deep_cut",
+        "casual-footwear-types-hip-boot": "rare",
+        "casual-footwear-types-overshoe": "rare",
+        "casual-footwear-types-riding-boot": "rare",
+        "casual-footwear-types-ski-boot": "rare",
+        "casual-footwear-types-slingback": "rare"
       }
     },
     "casual-instruments": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-instruments-guitar": "common",
         "casual-instruments-piano": "common",
@@ -2384,7 +2471,19 @@
         "casual-instruments-bouzouki": "kodi",
         "casual-instruments-lute": "rare",
         "casual-instruments-lyre": "rare",
-        "casual-instruments-zither": "deep_cut"
+        "casual-instruments-zither": "deep_cut",
+        "casual-instruments-barrel-organ": "rare",
+        "casual-instruments-calliope": "rare",
+        "casual-instruments-clavichord": "rare",
+        "casual-instruments-dulcimer": "rare",
+        "casual-instruments-hurdy-gurdy": "rare",
+        "casual-instruments-jew-s-harp": "rare",
+        "casual-instruments-kazoo": "rare",
+        "casual-instruments-lagerphone": "deep_cut",
+        "casual-instruments-post-horn": "rare",
+        "casual-instruments-psaltery": "deep_cut",
+        "casual-instruments-rain-stick": "rare",
+        "casual-instruments-whistle": "rare"
       }
     },
     "casual-film-genres": {
@@ -2527,7 +2626,7 @@
       }
     },
     "casual-indian-sweets": {
-      "question_version": 6,
+      "question_version": 7,
       "tiers": {
         "casual-indian-sweets-gulab-jamun": "common",
         "casual-indian-sweets-jalebi": "common",
@@ -2614,11 +2713,35 @@
         "casual-indian-sweets-vattayappam": "deep_cut",
         "casual-indian-sweets-seviyan-kheer": "rare",
         "casual-indian-sweets-khaja": "rare",
-        "casual-indian-sweets-bandar-laddu": "deep_cut"
+        "casual-indian-sweets-bandar-laddu": "deep_cut",
+        "casual-indian-sweets-aam-papad": "familiar",
+        "casual-indian-sweets-badam-halwa": "rare",
+        "casual-indian-sweets-badam-burfi": "rare",
+        "casual-indian-sweets-besan-halwa": "rare",
+        "casual-indian-sweets-chalimidi": "rare",
+        "casual-indian-sweets-dry-jamun": "rare",
+        "casual-indian-sweets-fruit-custard": "rare",
+        "casual-indian-sweets-gil-e-firdaus": "rare",
+        "casual-indian-sweets-habshi-halwa": "rare",
+        "casual-indian-sweets-hayagreeva": "rare",
+        "casual-indian-sweets-kalkandu": "rare",
+        "casual-indian-sweets-lapsi": "rare",
+        "casual-indian-sweets-makhan-bada": "rare",
+        "casual-indian-sweets-mishti-doi": "familiar",
+        "casual-indian-sweets-mohan-bhog": "rare",
+        "casual-indian-sweets-nungu-payasam": "deep_cut",
+        "casual-indian-sweets-pista-burfi": "rare",
+        "casual-indian-sweets-ragi-halbai": "rare",
+        "casual-indian-sweets-sajjappa": "deep_cut",
+        "casual-indian-sweets-sakkare-achhu": "deep_cut",
+        "casual-indian-sweets-sheer-khurma": "rare",
+        "casual-indian-sweets-surul-appam": "rare",
+        "casual-indian-sweets-thengai-poli": "rare",
+        "casual-indian-sweets-zarda-pulav": "rare"
       }
     },
     "casual-indian-snacks": {
-      "question_version": 6,
+      "question_version": 7,
       "tiers": {
         "casual-indian-snacks-samosa": "common",
         "casual-indian-snacks-vada": "common",
@@ -2720,11 +2843,30 @@
         "casual-indian-snacks-kara-boondi": "rare",
         "casual-indian-snacks-samosa-chaat": "rare",
         "casual-indian-snacks-muttamala": "kodi",
-        "casual-indian-snacks-peanut-chikki": "familiar"
+        "casual-indian-snacks-peanut-chikki": "familiar",
+        "casual-indian-snacks-aval-mixture": "rare",
+        "casual-indian-snacks-beguni": "rare",
+        "casual-indian-snacks-chinese-bhel": "rare",
+        "casual-indian-snacks-dahi-gujiya": "rare",
+        "casual-indian-snacks-dahi-vada": "familiar",
+        "casual-indian-snacks-dal-fara": "rare",
+        "casual-indian-snacks-egg-pakora": "rare",
+        "casual-indian-snacks-gur-paare": "rare",
+        "casual-indian-snacks-keerai-vadai": "rare",
+        "casual-indian-snacks-macher-chop": "rare",
+        "casual-indian-snacks-makai-dhokla": "rare",
+        "casual-indian-snacks-matar-samosa": "rare",
+        "casual-indian-snacks-nankhatai": "familiar",
+        "casual-indian-snacks-palak-pakora": "rare",
+        "casual-indian-snacks-panjiri": "rare",
+        "casual-indian-snacks-ram-ladoo": "rare",
+        "casual-indian-snacks-rava-chakli": "rare",
+        "casual-indian-snacks-uppu-seedai": "rare",
+        "casual-indian-snacks-utanki": "rare"
       }
     },
     "casual-drinks": {
-      "question_version": 5,
+      "question_version": 6,
       "tiers": {
         "casual-drinks-water": "common",
         "casual-drinks-tea": "common",
@@ -2815,11 +2957,26 @@
         "casual-drinks-cortado": "kodi",
         "casual-drinks-thandai": "rare",
         "casual-drinks-black-coffee": "familiar",
-        "casual-drinks-frappe": "deep_cut"
+        "casual-drinks-frappe": "deep_cut",
+        "casual-drinks-birch-beer": "rare",
+        "casual-drinks-bitter-lemon": "rare",
+        "casual-drinks-cranberry-juice": "familiar",
+        "casual-drinks-cream-soda": "rare",
+        "casual-drinks-decaffeinated-coffee": "rare",
+        "casual-drinks-drip-coffee": "rare",
+        "casual-drinks-egg-cream": "rare",
+        "casual-drinks-grapefruit-juice": "familiar",
+        "casual-drinks-iced-coffee": "familiar",
+        "casual-drinks-instant-coffee": "familiar",
+        "casual-drinks-orange-soda": "familiar",
+        "casual-drinks-sarsaparilla": "rare",
+        "casual-drinks-spring-water": "rare",
+        "casual-drinks-turkish-coffee": "rare",
+        "casual-drinks-white-tea": "rare"
       }
     },
     "casual-spices-herbs": {
-      "question_version": 4,
+      "question_version": 5,
       "tiers": {
         "casual-spices-herbs-turmeric": "common",
         "casual-spices-herbs-cumin": "common",
@@ -2889,11 +3046,16 @@
         "casual-spices-herbs-hyssop": "kodi",
         "casual-spices-herbs-culantro": "deep_cut",
         "casual-spices-herbs-horseradish": "rare",
-        "casual-spices-herbs-wasabi": "rare"
+        "casual-spices-herbs-wasabi": "rare",
+        "casual-spices-herbs-angelica": "rare",
+        "casual-spices-herbs-borage": "rare",
+        "casual-spices-herbs-five-spice-powder": "rare",
+        "casual-spices-herbs-sweet-cicely": "rare",
+        "casual-spices-herbs-sweet-woodruff": "rare"
       }
     },
     "casual-sports": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-sports-cricket": "common",
         "casual-sports-football": "common",
@@ -2995,11 +3157,17 @@
         "casual-sports-trampolining": "rare",
         "casual-sports-bobsleigh": "deep_cut",
         "casual-sports-luge": "deep_cut",
-        "casual-sports-skeleton": "kodi"
+        "casual-sports-skeleton": "kodi",
+        "casual-sports-camel-racing": "rare",
+        "casual-sports-electronic-sports": "rare",
+        "casual-sports-quadball": "rare",
+        "casual-sports-ski-jumping": "rare",
+        "casual-sports-tetherball": "rare",
+        "casual-sports-tobogganing": "rare"
       }
     },
     "casual-vehicles": {
-      "question_version": 4,
+      "question_version": 5,
       "tiers": {
         "casual-vehicles-car": "common",
         "casual-vehicles-bus": "common",
@@ -3070,11 +3238,18 @@
         "casual-vehicles-flatbed-truck": "rare",
         "casual-vehicles-refrigerated-truck": "deep_cut",
         "casual-vehicles-box-truck": "deep_cut",
-        "casual-vehicles-road-train": "kodi"
+        "casual-vehicles-road-train": "kodi",
+        "casual-vehicles-bloodmobile": "rare",
+        "casual-vehicles-hot-rod": "familiar",
+        "casual-vehicles-minicar": "rare",
+        "casual-vehicles-mountain-bike": "familiar",
+        "casual-vehicles-roadster": "rare",
+        "casual-vehicles-stock-car": "rare",
+        "casual-vehicles-velocipede": "deep_cut"
       }
     },
     "casual-stationery-items": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-stationery-items-pen": "common",
         "casual-stationery-items-pencil": "common",
@@ -3156,7 +3331,21 @@
         "casual-stationery-items-desk-organizer": "rare",
         "casual-stationery-items-letter-opener": "deep_cut",
         "casual-stationery-items-paperweight": "rare",
-        "casual-stationery-items-chalk-holder": "deep_cut"
+        "casual-stationery-items-chalk-holder": "deep_cut",
+        "casual-stationery-items-fabric-glue": "rare",
+        "casual-stationery-items-charcoal": "rare",
+        "casual-stationery-items-drawing-chalk": "rare",
+        "casual-stationery-items-fineliner-pen": "rare",
+        "casual-stationery-items-laid-paper": "rare",
+        "casual-stationery-items-ledger-paper": "rare",
+        "casual-stationery-items-letterhead": "rare",
+        "casual-stationery-items-onionskin": "rare",
+        "casual-stationery-items-quill": "rare",
+        "casual-stationery-items-slate-pencil": "rare",
+        "casual-stationery-items-tailor-s-chalk": "rare",
+        "casual-stationery-items-typewriter-paper": "rare",
+        "casual-stationery-items-vellum": "deep_cut",
+        "casual-stationery-items-wove-paper": "rare"
       }
     },
     "casual-asia": {
@@ -3354,7 +3543,7 @@
       }
     },
     "casual-flowers": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "casual-flowers-rose": "common",
         "casual-flowers-jasmine": "common",
@@ -3441,7 +3630,21 @@
         "casual-flowers-amaryllis": "rare",
         "casual-flowers-goldenrod": "deep_cut",
         "casual-flowers-heliconia": "deep_cut",
-        "casual-flowers-ageratum": "kodi"
+        "casual-flowers-ageratum": "kodi",
+        "casual-flowers-achimenes": "rare",
+        "casual-flowers-candytuft": "rare",
+        "casual-flowers-cineraria": "rare",
+        "casual-flowers-columbine": "rare",
+        "casual-flowers-coneflower": "rare",
+        "casual-flowers-cornflower": "rare",
+        "casual-flowers-gazania": "rare",
+        "casual-flowers-gentian": "rare",
+        "casual-flowers-nigella": "rare",
+        "casual-flowers-scabious": "rare",
+        "casual-flowers-stock": "rare",
+        "casual-flowers-toadflax": "rare",
+        "casual-flowers-valerian": "rare",
+        "casual-flowers-veronica": "rare"
       }
     },
     "casual-pets": {
@@ -3517,7 +3720,7 @@
       }
     },
     "p4-breads": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-breads-roti": "common",
         "p4-breads-white-bread": "common",
@@ -3554,11 +3757,40 @@
         "p4-breads-barbari": "kodi",
         "p4-breads-bannock": "kodi",
         "p4-breads-msemen": "kodi",
-        "p4-breads-lefse": "kodi"
+        "p4-breads-lefse": "kodi",
+        "p4-breads-anadama-bread": "deep_cut",
+        "p4-breads-bap": "rare",
+        "p4-breads-barmbrack": "rare",
+        "p4-breads-breadstick": "rare",
+        "p4-breads-challah": "familiar",
+        "p4-breads-cinnamon-bread": "rare",
+        "p4-breads-cracked-wheat-bread": "rare",
+        "p4-breads-crouton": "rare",
+        "p4-breads-flatbread": "rare",
+        "p4-breads-matzo": "rare",
+        "p4-breads-onion-bread": "rare",
+        "p4-breads-pretzel": "rare",
+        "p4-breads-raisin-bread": "rare",
+        "p4-breads-salt-rising-bread": "deep_cut",
+        "p4-breads-scone": "rare",
+        "p4-breads-zwieback": "deep_cut",
+        "p4-breads-aloo-kulcha": "rare",
+        "p4-breads-bedmi-poori": "rare",
+        "p4-breads-chilka-roti": "rare",
+        "p4-breads-jolada-roti": "rare",
+        "p4-breads-khamiri-roti": "rare",
+        "p4-breads-makki-ki-puri": "rare",
+        "p4-breads-muttai-parotta": "rare",
+        "p4-breads-nagori-puri": "rare",
+        "p4-breads-radish-paratha": "rare",
+        "p4-breads-rumali-roti": "rare",
+        "p4-breads-sattu-ka-paratha": "rare",
+        "p4-breads-tawa-paratha": "rare",
+        "p4-breads-warqi-paratha": "rare"
       }
     },
     "p4-rice-dishes": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-rice-dishes-biryani": "common",
         "p4-rice-dishes-fried-rice": "common",
@@ -3596,11 +3828,25 @@
         "p4-rice-dishes-mujadara": "kodi",
         "p4-rice-dishes-onigiri": "kodi",
         "p4-rice-dishes-koshari": "kodi",
-        "p4-rice-dishes-rice-vermicelli-upma": "rare"
+        "p4-rice-dishes-rice-vermicelli-upma": "rare",
+        "p4-rice-dishes-chicken-donne-biryani": "rare",
+        "p4-rice-dishes-chicken-dum-biryani": "familiar",
+        "p4-rice-dishes-chana-pulao": "rare",
+        "p4-rice-dishes-egg-pulao": "rare",
+        "p4-rice-dishes-kashmiri-pulao": "rare",
+        "p4-rice-dishes-mango-rice": "rare",
+        "p4-rice-dishes-mushroom-biryani": "rare",
+        "p4-rice-dishes-mutton-dum-biryani": "rare",
+        "p4-rice-dishes-pakki-mutton-biryani": "rare",
+        "p4-rice-dishes-paneer-biryani": "rare",
+        "p4-rice-dishes-prawns-biryani": "rare",
+        "p4-rice-dishes-prawns-fried-rice": "rare",
+        "p4-rice-dishes-pudina-rice": "rare",
+        "p4-rice-dishes-zarda-pulav": "rare"
       }
     },
     "p4-nuts-seeds": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-nuts-seeds-peanut": "common",
         "p4-nuts-seeds-almond": "common",
@@ -3631,11 +3877,18 @@
         "p4-nuts-seeds-melon-seed": "deep_cut",
         "p4-nuts-seeds-fox-nut": "deep_cut",
         "p4-nuts-seeds-ginkgo-nut-cooked": "kodi",
-        "p4-nuts-seeds-sacha-inchi": "kodi"
+        "p4-nuts-seeds-sacha-inchi": "kodi",
+        "p4-nuts-seeds-beechnut": "rare",
+        "p4-nuts-seeds-black-walnut": "rare",
+        "p4-nuts-seeds-bunya-bunya": "rare",
+        "p4-nuts-seeds-butternut": "rare",
+        "p4-nuts-seeds-chincapin": "rare",
+        "p4-nuts-seeds-hickory-nut": "rare",
+        "p4-nuts-seeds-quandong-nut": "rare"
       }
     },
     "p4-dairy": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-dairy-milk": "common",
         "p4-dairy-curd": "common",
@@ -3671,7 +3924,24 @@
         "p4-dairy-quark": "kodi",
         "p4-dairy-kumis": "kodi",
         "p4-dairy-halloumi": "kodi",
-        "p4-dairy-kajmak": "kodi"
+        "p4-dairy-kajmak": "kodi",
+        "p4-dairy-brick-cheese": "rare",
+        "p4-dairy-brown-butter": "rare",
+        "p4-dairy-camembert": "rare",
+        "p4-dairy-edam": "rare",
+        "p4-dairy-frozen-yogurt": "familiar",
+        "p4-dairy-goat-cheese": "rare",
+        "p4-dairy-half-and-half": "rare",
+        "p4-dairy-heavy-cream": "rare",
+        "p4-dairy-limburger": "rare",
+        "p4-dairy-low-fat-milk": "rare",
+        "p4-dairy-muenster": "rare",
+        "p4-dairy-skim-milk": "familiar",
+        "p4-dairy-string-cheese": "rare",
+        "p4-dairy-swiss-cheese": "rare",
+        "p4-dairy-whole-milk": "familiar",
+        "p4-dairy-yak-butter": "rare",
+        "p4-dairy-yak-s-milk": "rare"
       }
     },
     "p4-ice-cream": {
@@ -3759,7 +4029,7 @@
       }
     },
     "p4-pulses": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-pulses-chickpea": "common",
         "p4-pulses-green-gram": "common",
@@ -3792,11 +4062,14 @@
         "p4-pulses-puy-lentil": "deep_cut",
         "p4-pulses-grass-pea-processed": "kodi",
         "p4-pulses-marama-bean": "kodi",
-        "p4-pulses-velvet-bean-processed": "kodi"
+        "p4-pulses-velvet-bean-processed": "kodi",
+        "p4-pulses-black-bean": "rare",
+        "p4-pulses-flageolet": "rare",
+        "p4-pulses-marrowfat-pea": "rare"
       }
     },
     "p4-sauces": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-sauces-tomato-ketchup": "common",
         "p4-sauces-coconut-chutney": "common",
@@ -3834,11 +4107,27 @@
         "p4-sauces-veloute": "kodi",
         "p4-sauces-espagnole": "kodi",
         "p4-sauces-skhug": "kodi",
-        "p4-sauces-ravigote": "kodi"
+        "p4-sauces-ravigote": "kodi",
+        "p4-sauces-anchovy-sauce": "rare",
+        "p4-sauces-b-arnaise": "rare",
+        "p4-sauces-bordelaise": "rare",
+        "p4-sauces-bread-sauce": "rare",
+        "p4-sauces-caper-sauce": "rare",
+        "p4-sauces-chocolate-sauce": "rare",
+        "p4-sauces-cocktail-sauce": "rare",
+        "p4-sauces-gravy": "rare",
+        "p4-sauces-mole": "rare",
+        "p4-sauces-mushroom-sauce": "rare",
+        "p4-sauces-pepper-sauce": "rare",
+        "p4-sauces-plum-sauce": "rare",
+        "p4-sauces-r-moulade-sauce": "rare",
+        "p4-sauces-soubise": "rare",
+        "p4-sauces-wine-sauce": "rare",
+        "p4-sauces-demi-glace": "rare"
       }
     },
     "p4-furniture": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-furniture-chair": "common",
         "p4-furniture-table": "common",
@@ -3875,11 +4164,21 @@
         "p4-furniture-credenza": "kodi",
         "p4-furniture-etagere": "kodi",
         "p4-furniture-tallboy": "kodi",
-        "p4-furniture-murphy-bed": "kodi"
+        "p4-furniture-murphy-bed": "kodi",
+        "p4-furniture-locker": "rare",
+        "p4-furniture-booth": "rare",
+        "p4-furniture-cabinet": "rare",
+        "p4-furniture-cradle": "rare",
+        "p4-furniture-crib": "rare",
+        "p4-furniture-lowboy": "deep_cut",
+        "p4-furniture-minibar": "rare",
+        "p4-furniture-sectional": "rare",
+        "p4-furniture-wall-unit": "rare",
+        "p4-furniture-washstand": "rare"
       }
     },
     "p4-jewellery": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-jewellery-ring": "common",
         "p4-jewellery-necklace": "common",
@@ -3911,11 +4210,20 @@
         "p4-jewellery-matha-patti": "kodi",
         "p4-jewellery-jadanagam": "kodi",
         "p4-jewellery-ear-cuff": "kodi",
-        "p4-jewellery-torc": "kodi"
+        "p4-jewellery-torc": "kodi",
+        "p4-jewellery-bead": "rare",
+        "p4-jewellery-engagement-ring": "rare",
+        "p4-jewellery-mourning-ring": "rare",
+        "p4-jewellery-pendant-earring": "rare",
+        "p4-jewellery-scatter-pin": "rare",
+        "p4-jewellery-stickpin": "rare",
+        "p4-jewellery-tie-clip": "rare",
+        "p4-jewellery-tie-tack": "rare",
+        "p4-jewellery-wedding-ring": "rare"
       }
     },
     "p4-hand-tools": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-hand-tools-hammer": "common",
         "p4-hand-tools-screwdriver": "common",
@@ -3953,11 +4261,31 @@
         "p4-hand-tools-bastard-file": "kodi",
         "p4-hand-tools-brace-drill": "kodi",
         "p4-hand-tools-drawknife": "kodi",
-        "p4-hand-tools-spokeshave": "kodi"
+        "p4-hand-tools-spokeshave": "kodi",
+        "p4-hand-tools-bevel": "rare",
+        "p4-hand-tools-bodkin": "rare",
+        "p4-hand-tools-burnisher": "rare",
+        "p4-hand-tools-dibble": "rare",
+        "p4-hand-tools-graver": "rare",
+        "p4-hand-tools-hoof-pick": "rare",
+        "p4-hand-tools-marlinespike": "deep_cut",
+        "p4-hand-tools-miter-box": "rare",
+        "p4-hand-tools-pipe-cutter": "rare",
+        "p4-hand-tools-pitchfork": "rare",
+        "p4-hand-tools-plumber-s-snake": "rare",
+        "p4-hand-tools-plunger": "rare",
+        "p4-hand-tools-scraper": "rare",
+        "p4-hand-tools-shovel": "rare",
+        "p4-hand-tools-square": "rare",
+        "p4-hand-tools-straightedge": "rare",
+        "p4-hand-tools-tire-iron": "rare",
+        "p4-hand-tools-trowel": "rare",
+        "p4-hand-tools-weeder": "rare",
+        "p4-hand-tools-wire-stripper": "rare"
       }
     },
     "p4-cleaning": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-cleaning-broom": "common",
         "p4-cleaning-mop": "common",
@@ -3994,11 +4322,18 @@
         "p4-cleaning-ultrasonic-cleaner": "kodi",
         "p4-cleaning-rotary-floor-scrubber": "kodi",
         "p4-cleaning-sonic-cleaning-brush": "kodi",
-        "p4-cleaning-carpet-extractor": "kodi"
+        "p4-cleaning-carpet-extractor": "kodi",
+        "p4-cleaning-coconut-broom": "rare",
+        "p4-cleaning-spray-bottle": "rare",
+        "p4-cleaning-backpack-vacuum-cleaner": "rare",
+        "p4-cleaning-dustmop": "rare",
+        "p4-cleaning-handheld-vacuum": "rare",
+        "p4-cleaning-push-broom": "rare",
+        "p4-cleaning-sponge-mop": "rare"
       }
     },
     "p4-grooming": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-grooming-comb": "common",
         "p4-grooming-hairbrush": "common",
@@ -4036,11 +4371,14 @@
         "p4-grooming-cuticle-nipper": "kodi",
         "p4-grooming-dermaplaning-razor": "kodi",
         "p4-grooming-styptic-pencil": "kodi",
-        "p4-grooming-comedone-extractor": "kodi"
+        "p4-grooming-comedone-extractor": "kodi",
+        "p4-grooming-cotton-buds": "rare",
+        "p4-grooming-hair-clip": "rare",
+        "p4-grooming-powder-puff": "rare"
       }
     },
     "p4-bags": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-bags-backpack": "common",
         "p4-bags-handbag": "common",
@@ -4076,11 +4414,21 @@
         "p4-bags-bento-bag": "kodi",
         "p4-bags-reticule": "kodi",
         "p4-bags-gladstone-bag": "kodi",
-        "p4-bags-pannier": "kodi"
+        "p4-bags-pannier": "kodi",
+        "p4-bags-jute-bag": "rare",
+        "p4-bags-seal-bag": "rare",
+        "p4-bags-body-bag": "rare",
+        "p4-bags-golf-bag": "rare",
+        "p4-bags-mailbag": "rare",
+        "p4-bags-plastic-bag": "rare",
+        "p4-bags-pouch": "rare",
+        "p4-bags-sack": "rare",
+        "p4-bags-sandbag": "rare",
+        "p4-bags-toilet-bag": "rare"
       }
     },
     "p4-headwear": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-headwear-cap": "common",
         "p4-headwear-hat": "common",
@@ -4118,11 +4466,26 @@
         "p4-headwear-deerstalker": "kodi",
         "p4-headwear-kufi": "kodi",
         "p4-headwear-keffiyeh": "kodi",
-        "p4-headwear-tam-o-shanter": "kodi"
+        "p4-headwear-tam-o-shanter": "kodi",
+        "p4-headwear-bearskin": "rare",
+        "p4-headwear-biggin": "rare",
+        "p4-headwear-biretta": "deep_cut",
+        "p4-headwear-boater": "rare",
+        "p4-headwear-cowl": "rare",
+        "p4-headwear-dunce-cap": "rare",
+        "p4-headwear-fur-hat": "rare",
+        "p4-headwear-glengarry": "deep_cut",
+        "p4-headwear-kepi": "rare",
+        "p4-headwear-mobcap": "deep_cut",
+        "p4-headwear-mortarboard": "rare",
+        "p4-headwear-nightcap": "rare",
+        "p4-headwear-ski-cap": "rare",
+        "p4-headwear-tiara": "rare",
+        "p4-headwear-wimple": "rare"
       }
     },
     "p4-birds": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p4-birds-crow": "common",
         "p4-birds-parrot": "common",
@@ -4175,7 +4538,20 @@
         "p4-birds-barbet": "kodi",
         "p4-birds-spoonbill": "kodi",
         "p4-birds-secretary-bird": "kodi",
-        "p4-birds-kakapo": "kodi"
+        "p4-birds-kakapo": "kodi",
+        "p4-birds-cuckoo": "familiar",
+        "p4-birds-guan": "rare",
+        "p4-birds-hawk": "familiar",
+        "p4-birds-kea": "rare",
+        "p4-birds-kiwi": "familiar",
+        "p4-birds-lory": "rare",
+        "p4-birds-macaw": "familiar",
+        "p4-birds-motmot": "rare",
+        "p4-birds-rhea": "rare",
+        "p4-birds-swift": "rare",
+        "p4-birds-tody": "deep_cut",
+        "p4-birds-trogon": "deep_cut",
+        "p4-birds-wren": "rare"
       }
     },
     "p4-marine-animals": {
@@ -4232,7 +4608,7 @@
       }
     },
     "p4-insects": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-insects-ant": "common",
         "p4-insects-mosquito": "common",
@@ -4273,11 +4649,14 @@
         "p4-insects-dobsonfly": "kodi",
         "p4-insects-antlion": "kodi",
         "p4-insects-booklouse": "kodi",
-        "p4-insects-jumping-bristletail": "kodi"
+        "p4-insects-jumping-bristletail": "kodi",
+        "p4-insects-gnat": "rare",
+        "p4-insects-leaf-miner": "rare",
+        "p4-insects-web-spinner": "rare"
       }
     },
     "p4-reptiles": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-reptiles-snake": "common",
         "p4-reptiles-lizard": "common",
@@ -4316,7 +4695,16 @@
         "p4-reptiles-tuatara": "kodi",
         "p4-reptiles-thorny-devil": "kodi",
         "p4-reptiles-marine-iguana": "kodi",
-        "p4-reptiles-mata-mata": "kodi"
+        "p4-reptiles-mata-mata": "kodi",
+        "p4-reptiles-adder": "rare",
+        "p4-reptiles-blind-snake": "rare",
+        "p4-reptiles-caiman": "rare",
+        "p4-reptiles-cooter": "rare",
+        "p4-reptiles-false-gavial": "rare",
+        "p4-reptiles-mamba": "rare",
+        "p4-reptiles-racer": "rare",
+        "p4-reptiles-sea-snake": "rare",
+        "p4-reptiles-slider": "rare"
       }
     },
     "p4-wild-mammals": {
@@ -4374,7 +4762,7 @@
       }
     },
     "p4-trees": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-trees-mango-tree": "common",
         "p4-trees-coconut-tree": "common",
@@ -4416,11 +4804,21 @@
         "p4-trees-ginkgo": "kodi",
         "p4-trees-mangrove": "kodi",
         "p4-trees-arjun-tree": "kodi",
-        "p4-trees-jacaranda": "kodi"
+        "p4-trees-jacaranda": "kodi",
+        "p4-trees-alder": "rare",
+        "p4-trees-beech": "rare",
+        "p4-trees-dhak": "rare",
+        "p4-trees-ebony": "rare",
+        "p4-trees-elm": "rare",
+        "p4-trees-hazel": "rare",
+        "p4-trees-linden": "rare",
+        "p4-trees-padauk": "rare",
+        "p4-trees-sissoo": "rare",
+        "p4-trees-tipu": "rare"
       }
     },
     "p4-gemstones": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-gemstones-diamond": "common",
         "p4-gemstones-ruby": "common",
@@ -4460,11 +4858,26 @@
         "p4-gemstones-kunzite": "kodi",
         "p4-gemstones-tsavorite": "kodi",
         "p4-gemstones-benitoite": "kodi",
-        "p4-gemstones-sphene": "kodi"
+        "p4-gemstones-sphene": "kodi",
+        "p4-gemstones-almandine": "rare",
+        "p4-gemstones-andradite": "deep_cut",
+        "p4-gemstones-black-opal": "rare",
+        "p4-gemstones-chalcedony": "rare",
+        "p4-gemstones-chrysoberyl": "rare",
+        "p4-gemstones-demantoid": "rare",
+        "p4-gemstones-fire-opal": "rare",
+        "p4-gemstones-hiddenite": "deep_cut",
+        "p4-gemstones-jasper": "rare",
+        "p4-gemstones-moss-agate": "rare",
+        "p4-gemstones-pyrope": "rare",
+        "p4-gemstones-rhodolite": "rare",
+        "p4-gemstones-sard": "rare",
+        "p4-gemstones-sardonyx": "rare",
+        "p4-gemstones-star-sapphire": "rare"
       }
     },
     "p4-dog-breeds": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-dog-breeds-labrador-retriever": "common",
         "p4-dog-breeds-golden-retriever": "common",
@@ -4508,7 +4921,13 @@
         "p4-dog-breeds-borzoi": "kodi",
         "p4-dog-breeds-xoloitzcuintli": "kodi",
         "p4-dog-breeds-azawakh": "kodi",
-        "p4-dog-breeds-bedlington-terrier": "kodi"
+        "p4-dog-breeds-bedlington-terrier": "kodi",
+        "p4-dog-breeds-great-pyrenees": "rare",
+        "p4-dog-breeds-keeshond": "deep_cut",
+        "p4-dog-breeds-leonberger": "rare",
+        "p4-dog-breeds-maltese-dog": "rare",
+        "p4-dog-breeds-newfoundland": "rare",
+        "p4-dog-breeds-pekingese": "rare"
       }
     },
     "p4-africa": {
@@ -4631,7 +5050,7 @@
       }
     },
     "p4-indian-rivers": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-indian-rivers-ganga": "common",
         "p4-indian-rivers-yamuna": "common",
@@ -4694,7 +5113,7 @@
       }
     },
     "p4-south-districts": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-south-districts-alluri-sitharama-raju": "deep_cut",
         "p4-south-districts-anakapalli": "rare",
@@ -4843,7 +5262,7 @@
       }
     },
     "p4-board-games": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-board-games-chess": "common",
         "p4-board-games-ludo": "common",
@@ -4883,11 +5302,14 @@
         "p4-board-games-senet": "kodi",
         "p4-board-games-surakarta": "kodi",
         "p4-board-games-fanorona": "kodi",
-        "p4-board-games-sorry": "deep_cut"
+        "p4-board-games-sorry": "deep_cut",
+        "p4-board-games-halma": "rare",
+        "p4-board-games-mahjong": "rare",
+        "p4-board-games-tic-tac-toe": "rare"
       }
     },
     "p4-card-games": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-card-games-uno": "common",
         "p4-card-games-rummy": "common",
@@ -4925,7 +5347,18 @@
         "p4-card-games-briscola": "kodi",
         "p4-card-games-scopa": "kodi",
         "p4-card-games-tichu": "kodi",
-        "p4-card-games-koi-koi": "kodi"
+        "p4-card-games-koi-koi": "kodi",
+        "p4-card-games-all-fours": "rare",
+        "p4-card-games-beggar-my-neighbor": "rare",
+        "p4-card-games-canfield": "rare",
+        "p4-card-games-casino": "rare",
+        "p4-card-games-cinch": "rare",
+        "p4-card-games-ecarte": "deep_cut",
+        "p4-card-games-faro": "deep_cut",
+        "p4-card-games-michigan": "rare",
+        "p4-card-games-pitch": "rare",
+        "p4-card-games-russian-bank": "rare",
+        "p4-card-games-stud": "rare"
       }
     },
     "p4-music-genres": {
@@ -5077,7 +5510,7 @@
       }
     },
     "p4-dosa-types": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-dosa-types-plain-dosa": "common",
         "p4-dosa-types-masala-dosa": "common",
@@ -5113,11 +5546,18 @@
         "p4-dosa-types-bajra-dosa": "deep_cut",
         "p4-dosa-types-kambu-dosa": "deep_cut",
         "p4-dosa-types-open-masala-dosa": "kodi",
-        "p4-dosa-types-rava-masala-dosa": "kodi"
+        "p4-dosa-types-rava-masala-dosa": "kodi",
+        "p4-dosa-types-buckwheat-dosa": "rare",
+        "p4-dosa-types-kollu-masala-dosa": "rare",
+        "p4-dosa-types-menthya-dose": "rare",
+        "p4-dosa-types-red-rice-dosa": "rare",
+        "p4-dosa-types-sagu-masala-dosa": "rare",
+        "p4-dosa-types-soya-dosa": "rare",
+        "p4-dosa-types-thavalai-dosai": "rare"
       }
     },
     "p4-breakfast-india": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p4-breakfast-india-idli": "common",
         "p4-breakfast-india-dosa": "common",
@@ -5164,11 +5604,31 @@
         "p4-breakfast-india-pithe": "kodi",
         "p4-breakfast-india-thalipith": "kodi",
         "p4-breakfast-india-dhokla": "kodi",
-        "p4-breakfast-india-ragi-dosa": "rare"
+        "p4-breakfast-india-ragi-dosa": "rare",
+        "p4-breakfast-india-akuri": "rare",
+        "p4-breakfast-india-bedmi-poori": "rare",
+        "p4-breakfast-india-dadpe-pohe": "rare",
+        "p4-breakfast-india-egg-dosa": "familiar",
+        "p4-breakfast-india-gojju-avalakki": "rare",
+        "p4-breakfast-india-idli-upma": "rare",
+        "p4-breakfast-india-indori-poha": "rare",
+        "p4-breakfast-india-mangalore-buns": "familiar",
+        "p4-breakfast-india-menthya-dose": "rare",
+        "p4-breakfast-india-radhaballabhi": "rare",
+        "p4-breakfast-india-ragi-appam": "rare",
+        "p4-breakfast-india-ragi-kanji": "rare",
+        "p4-breakfast-india-rava-pongal": "rare",
+        "p4-breakfast-india-semiya-upma": "rare",
+        "p4-breakfast-india-sindhi-pakwan": "rare",
+        "p4-breakfast-india-thatte-idli": "familiar",
+        "p4-breakfast-india-tomato-dosa": "rare",
+        "p4-breakfast-india-tomato-upma": "rare",
+        "p4-breakfast-india-uggani": "rare",
+        "p4-breakfast-india-ukadpendi": "rare"
       }
     },
     "p4-indian-garments": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p4-indian-garments-sari": "common",
         "p4-indian-garments-dhoti": "common",
@@ -5230,7 +5690,7 @@
       }
     },
     "p4-indian-languages": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-indian-languages-tamil": "common",
         "p4-indian-languages-malayalam": "common",
@@ -5284,7 +5744,7 @@
       }
     },
     "p4-indian-dances": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p4-indian-dances-bharatanatyam": "common",
         "p4-indian-dances-kathak": "common",
@@ -5382,7 +5842,7 @@
       }
     },
     "p4-fish": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p4-fish-goldfish": "common",
         "p4-fish-catfish": "common",
@@ -5444,11 +5904,27 @@
         "p4-fish-seer-fish": "rare",
         "p4-fish-milkfish": "deep_cut",
         "p4-fish-coelacanth": "kodi",
-        "p4-fish-lanternfish": "kodi"
+        "p4-fish-lanternfish": "kodi",
+        "p4-fish-albacore": "rare",
+        "p4-fish-bluefin": "rare",
+        "p4-fish-chinook": "rare",
+        "p4-fish-cisco": "deep_cut",
+        "p4-fish-coho": "rare",
+        "p4-fish-herring": "rare",
+        "p4-fish-mullet": "rare",
+        "p4-fish-northern-snakehead": "rare",
+        "p4-fish-redfish": "rare",
+        "p4-fish-saury": "rare",
+        "p4-fish-sea-bass": "rare",
+        "p4-fish-shad": "rare",
+        "p4-fish-sockeye": "rare",
+        "p4-fish-sole": "rare",
+        "p4-fish-whitebait": "rare",
+        "p4-fish-whitefish": "rare"
       }
     },
     "p41-south-cities": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "p41-south-cities-chennai": "common",
         "p41-south-cities-bengaluru": "common",
@@ -5611,7 +6087,7 @@
       }
     },
     "p41-south-rivers": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p41-south-rivers-kaveri": "common",
         "p41-south-rivers-godavari": "common",
@@ -5804,7 +6280,7 @@
       }
     },
     "p41-south-festivals": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p41-south-festivals-pongal": "common",
         "p41-south-festivals-onam": "common",
@@ -5865,7 +6341,7 @@
       }
     },
     "p41-south-dances": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p41-south-dances-bharatanatyam": "common",
         "p41-south-dances-kathakali": "common",
@@ -5928,7 +6404,7 @@
       }
     },
     "p41-south-games": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p41-south-games-kabaddi": "common",
         "p41-south-games-kho-kho": "common",
@@ -5991,7 +6467,7 @@
       }
     },
     "p41-south-actors": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p41-south-actors-rajinikanth": "common",
         "p41-south-actors-vijay": "common",
@@ -6573,7 +7049,7 @@
       }
     },
     "p41-south-composers": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "p41-south-composers-a-r-rahman": "common",
         "p41-south-composers-ilaiyaraaja": "common",
@@ -6930,7 +7406,7 @@
       }
     },
     "p41-south-sweets": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "p41-south-sweets-mysore-pak": "common",
         "p41-south-sweets-payasam": "common",
@@ -6986,11 +7462,24 @@
         "p41-south-sweets-kamarcut": "kodi",
         "p41-south-sweets-pori-urundai": "kodi",
         "p41-south-sweets-thaen-mittai": "kodi",
-        "p41-south-sweets-bandar-laddu": "deep_cut"
+        "p41-south-sweets-bandar-laddu": "deep_cut",
+        "p41-south-sweets-chalimidi": "rare",
+        "p41-south-sweets-chettinad-inippu-seeyam": "rare",
+        "p41-south-sweets-hayagreeva": "rare",
+        "p41-south-sweets-kavuni-arisi-payasam": "rare",
+        "p41-south-sweets-nungu-payasam": "deep_cut",
+        "p41-south-sweets-paal-kesari": "rare",
+        "p41-south-sweets-pachai-payaru-payasam": "rare",
+        "p41-south-sweets-pineapple-kesari-bhath": "rare",
+        "p41-south-sweets-ragi-halbai": "rare",
+        "p41-south-sweets-sajjappa": "deep_cut",
+        "p41-south-sweets-sakkare-achhu": "deep_cut",
+        "p41-south-sweets-surul-appam": "rare",
+        "p41-south-sweets-thengai-poli": "rare"
       }
     },
     "p41-south-snacks": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p41-south-snacks-murukku": "common",
         "p41-south-snacks-vada": "common",
@@ -7052,11 +7541,26 @@
         "p41-south-snacks-kara-kozhukattai": "kodi",
         "p41-south-snacks-pottukadalai-urundai": "kodi",
         "p41-south-snacks-pori-urundai": "kodi",
-        "p41-south-snacks-kothu-kadalai": "kodi"
+        "p41-south-snacks-kothu-kadalai": "kodi",
+        "p41-south-snacks-ammini-kozhukattai": "rare",
+        "p41-south-snacks-avarekalu-masala-vada": "rare",
+        "p41-south-snacks-curd-jantikalu": "rare",
+        "p41-south-snacks-kambu-murukku": "rare",
+        "p41-south-snacks-keerai-vadai": "rare",
+        "p41-south-snacks-maravalli-kizhangu-bonda": "rare",
+        "p41-south-snacks-mosaru-kodubale": "rare",
+        "p41-south-snacks-pepper-murukku": "deep_cut",
+        "p41-south-snacks-potato-bonda": "rare",
+        "p41-south-snacks-sabudana-sandige": "rare",
+        "p41-south-snacks-thenkuzhal-murukku": "rare",
+        "p41-south-snacks-vazhaipoo-vadai": "rare",
+        "p41-south-snacks-khara-biscuit": "rare",
+        "p41-south-snacks-biscuit-roti": "rare",
+        "p41-south-snacks-thayir-vada": "rare"
       }
     },
     "p41-south-rice": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p41-south-rice-biryani": "common",
         "p41-south-rice-curd-rice": "common",
@@ -7098,11 +7602,15 @@
         "p41-south-rice-kollu-sadam": "kodi",
         "p41-south-rice-prawn-biryani": "kodi",
         "p41-south-rice-kalyana-biryani": "kodi",
-        "p41-south-rice-kadambam-sadam": "kodi"
+        "p41-south-rice-kadambam-sadam": "kodi",
+        "p41-south-rice-chettinad-vegetable-biryani": "rare",
+        "p41-south-rice-chettinad-vegetable-pulao": "rare",
+        "p41-south-rice-malabar-mutton-biryani": "rare",
+        "p41-south-rice-vempampoo-rice": "deep_cut"
       }
     },
     "p41-south-chutneys": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p41-south-chutneys-coconut-chutney": "common",
         "p41-south-chutneys-tomato-chutney": "common",
@@ -7138,11 +7646,25 @@
         "p41-south-chutneys-cluster-beans-chutney": "kodi",
         "p41-south-chutneys-drumstick-leaves-chutney": "kodi",
         "p41-south-chutneys-flaxseed-chutney": "kodi",
-        "p41-south-chutneys-radish-chutney": "kodi"
+        "p41-south-chutneys-radish-chutney": "kodi",
+        "p41-south-chutneys-andhra-dondakaya-chutney": "rare",
+        "p41-south-chutneys-cabbage-tomato-pachadi": "rare",
+        "p41-south-chutneys-carrot-peanut-chutney": "rare",
+        "p41-south-chutneys-gurellu-chutney-podi": "rare",
+        "p41-south-chutneys-heerekai-sippe-chutney": "rare",
+        "p41-south-chutneys-karpooravalli-chutney": "rare",
+        "p41-south-chutneys-karuveppilai-chutney-podi": "rare",
+        "p41-south-chutneys-kerala-pumpkin-pachadi": "rare",
+        "p41-south-chutneys-manathakkali-thayir-pachadi": "rare",
+        "p41-south-chutneys-mullangi-mor-pachadi": "rare",
+        "p41-south-chutneys-mysore-chutney": "rare",
+        "p41-south-chutneys-paruppu-thogayal": "rare",
+        "p41-south-chutneys-peanut-chutney-podi": "rare",
+        "p41-south-chutneys-vetrilai-thogayal": "rare"
       }
     },
     "p41-south-curries": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p41-south-curries-sambar": "common",
         "p41-south-curries-rasam": "common",
@@ -7205,11 +7727,41 @@
         "p41-south-curries-thenga-aracha-meen-curry": "kodi",
         "p41-south-curries-mysore-rasam": "kodi",
         "p41-south-curries-mullangi-sambar": "kodi",
-        "p41-south-curries-manathakkali-vatha-kuzhambu": "kodi"
+        "p41-south-curries-manathakkali-vatha-kuzhambu": "kodi",
+        "p41-south-curries-arachuvitta-sambar": "rare",
+        "p41-south-curries-avarakkai-poricha-kootu": "rare",
+        "p41-south-curries-beetroot-sambar": "rare",
+        "p41-south-curries-bonda-mor-kuzhambu": "rare",
+        "p41-south-curries-brinjal-mor-kuzhambu": "rare",
+        "p41-south-curries-cabbage-poricha-kootu": "rare",
+        "p41-south-curries-chettinad-prawn-curry": "rare",
+        "p41-south-curries-chow-chow-sambar": "rare",
+        "p41-south-curries-cucumber-mor-kuzhambu": "rare",
+        "p41-south-curries-jackfruit-seed-korma": "rare",
+        "p41-south-curries-karuveppilai-kuzhambu": "rare",
+        "p41-south-curries-kollu-puli-kuzhambu": "rare",
+        "p41-south-curries-kongunadu-urulai-kurma": "rare",
+        "p41-south-curries-kothu-kari-kuzhambu": "rare",
+        "p41-south-curries-malabar-prawn-curry": "rare",
+        "p41-south-curries-murungai-keerai-sambar": "rare",
+        "p41-south-curries-omakka-curry": "rare",
+        "p41-south-curries-pacha-payir-kulambu": "rare",
+        "p41-south-curries-pattani-kootu": "rare",
+        "p41-south-curries-poricha-kuzhambu": "rare",
+        "p41-south-curries-potato-kurma": "familiar",
+        "p41-south-curries-prawns-kuzhambu": "rare",
+        "p41-south-curries-raw-mango-sambar": "rare",
+        "p41-south-curries-snake-gourd-kootu": "rare",
+        "p41-south-curries-sorakkai-puli-kuzhambu": "rare",
+        "p41-south-curries-thengai-paal-kurma": "rare",
+        "p41-south-curries-tomato-kurma": "familiar",
+        "p41-south-curries-vazhaithandu-mor-kootu": "rare",
+        "p41-south-curries-vendakka-stew": "rare",
+        "p41-south-curries-verusenaga-sambar": "rare"
       }
     },
     "p41-india-cities": {
-      "question_version": 3,
+      "question_version": 4,
       "tiers": {
         "p41-india-cities-mumbai": "common",
         "p41-india-cities-delhi": "common",
@@ -7967,7 +8519,7 @@
       }
     },
     "p41-india-deities": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p41-india-deities-shiva": "common",
         "p41-india-deities-vishnu": "common",
@@ -8065,7 +8617,7 @@
       }
     },
     "p41-india-breads": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p41-india-breads-chapati": "common",
         "p41-india-breads-naan": "common",
@@ -8116,7 +8668,18 @@
         "p41-india-breads-taftan": "kodi",
         "p41-india-breads-girda": "kodi",
         "p41-india-breads-tandoori-kulcha": "kodi",
-        "p41-india-breads-makki-paratha": "kodi"
+        "p41-india-breads-makki-paratha": "kodi",
+        "p41-india-breads-ajwain-puri": "rare",
+        "p41-india-breads-aloo-kulcha": "rare",
+        "p41-india-breads-chilka-roti": "rare",
+        "p41-india-breads-chicken-keema-paratha": "rare",
+        "p41-india-breads-makki-ki-puri": "rare",
+        "p41-india-breads-muttai-parotta": "rare",
+        "p41-india-breads-nagori-puri": "rare",
+        "p41-india-breads-mushroom-paratha": "rare",
+        "p41-india-breads-rajgira-puri": "rare",
+        "p41-india-breads-tawa-paratha": "rare",
+        "p41-india-breads-warqi-paratha": "rare"
       }
     },
     "p41-india-monuments": {
@@ -8494,7 +9057,7 @@
       }
     },
     "p42-south-airports": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p42-south-airports-chennai-international-airport": "common",
         "p42-south-airports-kempegowda-international-airport": "common",
@@ -8614,7 +9177,7 @@
       }
     },
     "p42-south-pickles": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p42-south-pickles-mango-pickle": "common",
         "p42-south-pickles-lemon-pickle": "common",
@@ -8641,11 +9204,13 @@
         "p42-south-pickles-curry-leaf-pickle": "deep_cut",
         "p42-south-pickles-jeerige-midi": "kodi",
         "p42-south-pickles-bamboo-shoot-pickle": "kodi",
-        "p42-south-pickles-lime-chilli-pickle": "kodi"
+        "p42-south-pickles-lime-chilli-pickle": "kodi",
+        "p42-south-pickles-pirandai-oorugai": "deep_cut",
+        "p42-south-pickles-malabar-dates-pickle": "rare"
       }
     },
     "p42-south-idli": {
-      "question_version": 2,
+      "question_version": 3,
       "tiers": {
         "p42-south-idli-plain-idli": "common",
         "p42-south-idli-rava-idli": "common",
@@ -8671,7 +9236,17 @@
         "p42-south-idli-kodo-millet-idli": "deep_cut",
         "p42-south-idli-ragi-rava-idli": "kodi",
         "p42-south-idli-horse-gram-idli": "kodi",
-        "p42-south-idli-ramassery-idli": "kodi"
+        "p42-south-idli-ramassery-idli": "kodi",
+        "p42-south-idli-barley-rava-idli": "rare",
+        "p42-south-idli-carrot-idli": "rare",
+        "p42-south-idli-godhumai-idli": "rare",
+        "p42-south-idli-jackfruit-idli": "rare",
+        "p42-south-idli-moong-dal-idli": "rare",
+        "p42-south-idli-oats-rava-idli": "rare",
+        "p42-south-idli-pudina-idli": "rare",
+        "p42-south-idli-soya-idli": "rare",
+        "p42-south-idli-spinach-idli": "rare",
+        "p42-south-idli-thonnai-idli": "deep_cut"
       }
     },
     "p42-south-crafts": {
@@ -8721,7 +9296,7 @@
       }
     },
     "p42-south-payasam": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p42-south-payasam-paal-payasam": "common",
         "p42-south-payasam-semiya-payasam": "common",
@@ -8742,7 +9317,11 @@
         "p42-south-payasam-rosapoo-payasam": "deep_cut",
         "p42-south-payasam-beetroot-payasam": "deep_cut",
         "p42-south-payasam-beetroot-carrot-payasam": "kodi",
-        "p42-south-payasam-sago-payasam": "kodi"
+        "p42-south-payasam-sago-payasam": "kodi",
+        "p42-south-payasam-appe-payasa": "deep_cut",
+        "p42-south-payasam-avarekalu-payasa": "rare",
+        "p42-south-payasam-kavuni-arisi-payasam": "rare",
+        "p42-south-payasam-nungu-payasam": "deep_cut"
       }
     },
     "p42-t20-teams": {
@@ -8882,7 +9461,7 @@
       }
     },
     "p5-trousers-shorts": {
-      "question_version": 1,
+      "question_version": 2,
       "tiers": {
         "p5-trousers-shorts-jeans": "common",
         "p5-trousers-shorts-shorts": "common",
@@ -8926,7 +9505,16 @@
         "p5-trousers-shorts-sailor-trousers": "kodi",
         "p5-trousers-shorts-carpenter-jeans": "kodi",
         "p5-trousers-shorts-plus-fours": "kodi",
-        "p5-trousers-shorts-stirrup-pants": "kodi"
+        "p5-trousers-shorts-stirrup-pants": "kodi",
+        "p5-trousers-shorts-distressed-jeans": "rare",
+        "p5-trousers-shorts-hot-pants": "rare",
+        "p5-trousers-shorts-lederhosen": "rare",
+        "p5-trousers-shorts-pantaloon": "rare",
+        "p5-trousers-shorts-pedal-pushers": "rare",
+        "p5-trousers-shorts-ski-pants": "rare",
+        "p5-trousers-shorts-slacks": "rare",
+        "p5-trousers-shorts-stretch-pants": "rare",
+        "p5-trousers-shorts-trews": "rare"
       }
     },
     "p5-clothing-brands": {
@@ -9151,6 +9739,416 @@
         "p5-elements-oganesson": "kodi",
         "p5-elements-rhenium": "kodi",
         "p5-elements-thallium": "kodi"
+      }
+    },
+    "p6-pasta-shapes": {
+      "question_version": 1,
+      "tiers": {
+        "p6-pasta-shapes-macaroni": "common",
+        "p6-pasta-shapes-penne": "common",
+        "p6-pasta-shapes-spaghetti": "common",
+        "p6-pasta-shapes-noodle": "common",
+        "p6-pasta-shapes-lasagna": "familiar",
+        "p6-pasta-shapes-vermicelli": "familiar",
+        "p6-pasta-shapes-ravioli": "familiar",
+        "p6-pasta-shapes-fettuccine": "familiar",
+        "p6-pasta-shapes-farfalle": "rare",
+        "p6-pasta-shapes-linguine": "rare",
+        "p6-pasta-shapes-orzo": "rare",
+        "p6-pasta-shapes-tortellini": "rare",
+        "p6-pasta-shapes-rigatoni": "rare",
+        "p6-pasta-shapes-tagliatelle": "rare",
+        "p6-pasta-shapes-egg-noodle": "deep_cut",
+        "p6-pasta-shapes-manicotti": "deep_cut",
+        "p6-pasta-shapes-spaghettini": "deep_cut",
+        "p6-pasta-shapes-ziti": "deep_cut",
+        "p6-pasta-shapes-chiocciole": "kodi",
+        "p6-pasta-shapes-fedelline": "kodi",
+        "p6-pasta-shapes-mostaccioli": "kodi",
+        "p6-pasta-shapes-fusilli": "familiar"
+      }
+    },
+    "p6-cheeses": {
+      "question_version": 1,
+      "tiers": {
+        "p6-cheeses-cheddar": "common",
+        "p6-cheeses-mozzarella": "common",
+        "p6-cheeses-cottage-cheese": "common",
+        "p6-cheeses-cream-cheese": "common",
+        "p6-cheeses-parmesan": "familiar",
+        "p6-cheeses-gouda": "familiar",
+        "p6-cheeses-swiss-cheese": "familiar",
+        "p6-cheeses-brie": "familiar",
+        "p6-cheeses-ricotta": "familiar",
+        "p6-cheeses-camembert": "rare",
+        "p6-cheeses-edam": "rare",
+        "p6-cheeses-gorgonzola": "rare",
+        "p6-cheeses-mascarpone": "rare",
+        "p6-cheeses-goat-cheese": "rare",
+        "p6-cheeses-gruy-re": "rare",
+        "p6-cheeses-stilton": "rare",
+        "p6-cheeses-roquefort": "rare",
+        "p6-cheeses-processed-cheese": "rare",
+        "p6-cheeses-brick-cheese": "deep_cut",
+        "p6-cheeses-cheshire-cheese": "deep_cut",
+        "p6-cheeses-danish-blue": "deep_cut",
+        "p6-cheeses-double-gloucester": "deep_cut",
+        "p6-cheeses-emmental": "deep_cut",
+        "p6-cheeses-limburger": "deep_cut",
+        "p6-cheeses-muenster": "deep_cut",
+        "p6-cheeses-quark-cheese": "deep_cut",
+        "p6-cheeses-string-cheese": "deep_cut",
+        "p6-cheeses-bavarian-blue": "kodi",
+        "p6-cheeses-hand-cheese": "kodi",
+        "p6-cheeses-liederkranz": "kodi",
+        "p6-cheeses-sapsago": "kodi",
+        "p6-cheeses-blue-cheese": "rare",
+        "p6-cheeses-paneer": "common",
+        "p6-cheeses-feta": "rare",
+        "p6-cheeses-halloumi": "rare"
+      }
+    },
+    "p6-human-bones": {
+      "question_version": 1,
+      "tiers": {
+        "p6-human-bones-femur": "common",
+        "p6-human-bones-skull": "common",
+        "p6-human-bones-rib": "common",
+        "p6-human-bones-humerus": "common",
+        "p6-human-bones-tibia": "familiar",
+        "p6-human-bones-fibula": "familiar",
+        "p6-human-bones-radius": "familiar",
+        "p6-human-bones-ulna": "familiar",
+        "p6-human-bones-clavicle": "familiar",
+        "p6-human-bones-patella": "familiar",
+        "p6-human-bones-vertebra": "familiar",
+        "p6-human-bones-sternum": "familiar",
+        "p6-human-bones-mandible": "rare",
+        "p6-human-bones-maxilla": "rare",
+        "p6-human-bones-scapula": "rare",
+        "p6-human-bones-coccyx": "rare",
+        "p6-human-bones-phalanx": "rare",
+        "p6-human-bones-metacarpal": "rare",
+        "p6-human-bones-metatarsal": "rare",
+        "p6-human-bones-hipbone": "rare",
+        "p6-human-bones-carpal-bone": "rare",
+        "p6-human-bones-tarsal": "rare",
+        "p6-human-bones-frontal-bone": "rare",
+        "p6-human-bones-nasal-bone": "rare",
+        "p6-human-bones-cheekbone": "rare",
+        "p6-human-bones-sacrum": "rare",
+        "p6-human-bones-calcaneus": "deep_cut",
+        "p6-human-bones-ethmoid-bone": "deep_cut",
+        "p6-human-bones-hyoid": "deep_cut",
+        "p6-human-bones-ilium": "deep_cut",
+        "p6-human-bones-incus": "deep_cut",
+        "p6-human-bones-ischium": "deep_cut",
+        "p6-human-bones-malleus": "deep_cut",
+        "p6-human-bones-occipital-bone": "deep_cut",
+        "p6-human-bones-parietal-bone": "deep_cut",
+        "p6-human-bones-pubis": "deep_cut",
+        "p6-human-bones-sphenoid-bone": "deep_cut",
+        "p6-human-bones-stapes": "deep_cut",
+        "p6-human-bones-talus": "deep_cut",
+        "p6-human-bones-temporal-bone": "deep_cut",
+        "p6-human-bones-capitate": "kodi",
+        "p6-human-bones-cuboid-bone": "kodi",
+        "p6-human-bones-hamate": "kodi",
+        "p6-human-bones-lacrimal-bone": "kodi",
+        "p6-human-bones-lunate-bone": "kodi",
+        "p6-human-bones-navicular": "kodi",
+        "p6-human-bones-palatine-bone": "kodi",
+        "p6-human-bones-pisiform": "kodi",
+        "p6-human-bones-trapezium": "kodi",
+        "p6-human-bones-trapezoid": "kodi",
+        "p6-human-bones-triquetral": "kodi",
+        "p6-human-bones-vomer": "kodi"
+      }
+    },
+    "p6-jobs": {
+      "question_version": 1,
+      "tiers": {
+        "p6-jobs-doctor": "common",
+        "p6-jobs-teacher": "common",
+        "p6-jobs-engineer": "common",
+        "p6-jobs-farmer": "common",
+        "p6-jobs-driver": "common",
+        "p6-jobs-police-officer": "common",
+        "p6-jobs-accountant": "familiar",
+        "p6-jobs-actor": "familiar",
+        "p6-jobs-architect": "familiar",
+        "p6-jobs-artist": "familiar",
+        "p6-jobs-baker": "familiar",
+        "p6-jobs-banker": "familiar",
+        "p6-jobs-barber": "familiar",
+        "p6-jobs-carpenter": "familiar",
+        "p6-jobs-cashier": "familiar",
+        "p6-jobs-chef": "familiar",
+        "p6-jobs-dentist": "familiar",
+        "p6-jobs-electrician": "familiar",
+        "p6-jobs-lawyer": "familiar",
+        "p6-jobs-mechanic": "familiar",
+        "p6-jobs-nurse": "familiar",
+        "p6-jobs-pilot": "familiar",
+        "p6-jobs-plumber": "familiar",
+        "p6-jobs-scientist": "familiar",
+        "p6-jobs-singer": "familiar",
+        "p6-jobs-tailor": "familiar",
+        "p6-jobs-waiter": "familiar",
+        "p6-jobs-bartender": "rare",
+        "p6-jobs-bus-driver": "rare",
+        "p6-jobs-chemist": "rare",
+        "p6-jobs-clerk": "rare",
+        "p6-jobs-coach": "rare",
+        "p6-jobs-cook": "rare",
+        "p6-jobs-dancer": "rare",
+        "p6-jobs-designer": "rare",
+        "p6-jobs-fashion-designer": "rare",
+        "p6-jobs-firefighter": "rare",
+        "p6-jobs-gardener": "rare",
+        "p6-jobs-hairdresser": "rare",
+        "p6-jobs-journalist": "rare",
+        "p6-jobs-judge": "rare",
+        "p6-jobs-librarian": "rare",
+        "p6-jobs-manager": "rare",
+        "p6-jobs-musician": "rare",
+        "p6-jobs-painter": "rare",
+        "p6-jobs-paramedic": "rare",
+        "p6-jobs-pharmacist": "rare",
+        "p6-jobs-photographer": "rare",
+        "p6-jobs-professor": "rare",
+        "p6-jobs-programmer": "rare",
+        "p6-jobs-receptionist": "rare",
+        "p6-jobs-reporter": "rare",
+        "p6-jobs-security-guard": "rare",
+        "p6-jobs-shopkeeper": "rare",
+        "p6-jobs-surgeon": "rare",
+        "p6-jobs-technician": "rare",
+        "p6-jobs-translator": "rare",
+        "p6-jobs-truck-driver": "rare",
+        "p6-jobs-veterinarian": "rare",
+        "p6-jobs-writer": "rare",
+        "p6-jobs-chauffeur": "deep_cut",
+        "p6-jobs-copywriter": "deep_cut",
+        "p6-jobs-florist": "deep_cut",
+        "p6-jobs-interpreter": "deep_cut",
+        "p6-jobs-optician": "deep_cut",
+        "p6-jobs-physiotherapist": "deep_cut",
+        "p6-jobs-secretary": "deep_cut",
+        "p6-jobs-social-worker": "deep_cut",
+        "p6-jobs-welder": "deep_cut",
+        "p6-jobs-fishmonger": "kodi",
+        "p6-jobs-locksmith": "kodi",
+        "p6-jobs-machinist": "kodi",
+        "p6-jobs-typist": "kodi"
+      }
+    },
+    "p6-household-appliances": {
+      "question_version": 1,
+      "tiers": {
+        "p6-household-appliances-refrigerator": "common",
+        "p6-household-appliances-microwave": "common",
+        "p6-household-appliances-iron": "common",
+        "p6-household-appliances-washing-machine": "common",
+        "p6-household-appliances-stove": "common",
+        "p6-household-appliances-coffee-maker": "familiar",
+        "p6-household-appliances-clothes-dryer": "familiar",
+        "p6-household-appliances-dishwasher": "familiar",
+        "p6-household-appliances-food-processor": "familiar",
+        "p6-household-appliances-oven": "familiar",
+        "p6-household-appliances-rice-cooker": "familiar",
+        "p6-household-appliances-sewing-machine": "familiar",
+        "p6-household-appliances-toaster": "familiar",
+        "p6-household-appliances-vacuum-cleaner": "familiar",
+        "p6-household-appliances-crimping-iron": "rare",
+        "p6-household-appliances-curling-iron": "rare",
+        "p6-household-appliances-deep-freeze": "rare",
+        "p6-household-appliances-espresso-maker": "rare",
+        "p6-household-appliances-fryer": "rare",
+        "p6-household-appliances-handheld-vacuum": "rare",
+        "p6-household-appliances-hot-plate": "rare",
+        "p6-household-appliances-ice-maker": "rare",
+        "p6-household-appliances-steam-iron": "rare",
+        "p6-household-appliances-toaster-oven": "rare",
+        "p6-household-appliances-waffle-iron": "rare",
+        "p6-household-appliances-broiler": "deep_cut",
+        "p6-household-appliances-donut-machine": "deep_cut",
+        "p6-household-appliances-ironing-press": "deep_cut",
+        "p6-household-appliances-rotisserie": "deep_cut",
+        "p6-household-appliances-spin-dryer": "deep_cut",
+        "p6-household-appliances-travel-iron": "deep_cut",
+        "p6-household-appliances-mangle": "kodi",
+        "p6-household-appliances-serger": "kodi",
+        "p6-household-appliances-trouser-press": "kodi",
+        "p6-household-appliances-air-conditioner": "common",
+        "p6-household-appliances-fan": "common",
+        "p6-household-appliances-blender": "familiar",
+        "p6-household-appliances-water-heater": "familiar",
+        "p6-household-appliances-air-fryer": "familiar",
+        "p6-household-appliances-mixer-grinder": "familiar",
+        "p6-household-appliances-kettle": "familiar",
+        "p6-household-appliances-pressure-cooker": "familiar",
+        "p6-household-appliances-wet-grinder": "familiar",
+        "p6-household-appliances-sandwich-maker": "familiar"
+      }
+    },
+    "p6-toys": {
+      "question_version": 1,
+      "tiers": {
+        "p6-toys-ball": "common",
+        "p6-toys-doll": "common",
+        "p6-toys-kite": "common",
+        "p6-toys-spinning-top": "common",
+        "p6-toys-teddy-bear": "common",
+        "p6-toys-balloon": "familiar",
+        "p6-toys-beach-ball": "familiar",
+        "p6-toys-dollhouse": "familiar",
+        "p6-toys-hula-hoop": "familiar",
+        "p6-toys-puppet": "familiar",
+        "p6-toys-rattle": "familiar",
+        "p6-toys-train-set": "familiar",
+        "p6-toys-yo-yo": "familiar",
+        "p6-toys-box-kite": "rare",
+        "p6-toys-hand-puppet": "rare",
+        "p6-toys-kaleidoscope": "rare",
+        "p6-toys-paper-doll": "rare",
+        "p6-toys-pinwheel": "rare",
+        "p6-toys-playhouse": "rare",
+        "p6-toys-pogo-stick": "rare",
+        "p6-toys-rag-doll": "rare",
+        "p6-toys-toy-soldier": "rare",
+        "p6-toys-water-pistol": "rare",
+        "p6-toys-jack-in-the-box": "rare",
+        "p6-toys-pinata": "deep_cut",
+        "p6-toys-popgun": "deep_cut",
+        "p6-toys-stick-horse": "deep_cut",
+        "p6-toys-whipping-top": "kodi",
+        "p6-toys-peg-top": "kodi",
+        "p6-toys-jigsaw-puzzle": "familiar",
+        "p6-toys-hobbyhorse": "deep_cut",
+        "p6-toys-flying-disc": "familiar",
+        "p6-toys-marble": "familiar"
+      }
+    },
+    "p6-sports-equipment": {
+      "question_version": 1,
+      "tiers": {
+        "p6-sports-equipment-cricket-bat": "common",
+        "p6-sports-equipment-cricket-ball": "common",
+        "p6-sports-equipment-basketball": "common",
+        "p6-sports-equipment-hockey-stick": "common",
+        "p6-sports-equipment-shuttlecock": "common",
+        "p6-sports-equipment-baseball": "familiar",
+        "p6-sports-equipment-baseball-bat": "familiar",
+        "p6-sports-equipment-baseball-glove": "familiar",
+        "p6-sports-equipment-boxing-glove": "familiar",
+        "p6-sports-equipment-golf-ball": "familiar",
+        "p6-sports-equipment-golf-club": "familiar",
+        "p6-sports-equipment-dumbbell": "familiar",
+        "p6-sports-equipment-barbell": "familiar",
+        "p6-sports-equipment-ice-skate": "familiar",
+        "p6-sports-equipment-wicket": "familiar",
+        "p6-sports-equipment-sports-mat": "familiar",
+        "p6-sports-equipment-batting-glove": "rare",
+        "p6-sports-equipment-batting-helmet": "rare",
+        "p6-sports-equipment-catcher-s-mask": "rare",
+        "p6-sports-equipment-climbing-helmet": "rare",
+        "p6-sports-equipment-discus": "rare",
+        "p6-sports-equipment-figure-skate": "rare",
+        "p6-sports-equipment-golf-bag": "rare",
+        "p6-sports-equipment-golf-glove": "rare",
+        "p6-sports-equipment-horizontal-bar": "rare",
+        "p6-sports-equipment-javelin": "rare",
+        "p6-sports-equipment-mouthpiece": "rare",
+        "p6-sports-equipment-parallel-bars": "rare",
+        "p6-sports-equipment-roller-skate": "rare",
+        "p6-sports-equipment-trampoline": "rare",
+        "p6-sports-equipment-wrestling-mat": "rare",
+        "p6-sports-equipment-balance-beam": "deep_cut",
+        "p6-sports-equipment-carabiner": "deep_cut",
+        "p6-sports-equipment-crampon": "deep_cut",
+        "p6-sports-equipment-croquet-ball": "deep_cut",
+        "p6-sports-equipment-croquet-mallet": "deep_cut",
+        "p6-sports-equipment-ice-ax": "deep_cut",
+        "p6-sports-equipment-inline-skate": "deep_cut",
+        "p6-sports-equipment-pommel-horse": "deep_cut",
+        "p6-sports-equipment-polo-mallet": "deep_cut",
+        "p6-sports-equipment-speed-skate": "deep_cut",
+        "p6-sports-equipment-golf-tee": "deep_cut",
+        "p6-sports-equipment-clay-pigeon": "kodi",
+        "p6-sports-equipment-nut-tool": "kodi",
+        "p6-sports-equipment-piton": "kodi",
+        "p6-sports-equipment-stall-bar": "kodi",
+        "p6-sports-equipment-sticht-plate": "kodi",
+        "p6-sports-equipment-badminton-racket": "common",
+        "p6-sports-equipment-tennis-racket": "common",
+        "p6-sports-equipment-tennis-ball": "common",
+        "p6-sports-equipment-volleyball": "common",
+        "p6-sports-equipment-net": "familiar",
+        "p6-sports-equipment-hockey-puck": "rare",
+        "p6-sports-equipment-skipping-rope": "familiar",
+        "p6-sports-equipment-football": "common",
+        "p6-sports-equipment-table-tennis-bat": "common",
+        "p6-sports-equipment-punching-bag": "familiar",
+        "p6-sports-equipment-cricket-stump": "rare",
+        "p6-sports-equipment-goalpost": "familiar"
+      }
+    },
+    "p6-containers": {
+      "question_version": 1,
+      "tiers": {
+        "p6-containers-bag": "common",
+        "p6-containers-bottle": "common",
+        "p6-containers-bowl": "common",
+        "p6-containers-box": "common",
+        "p6-containers-bucket": "common",
+        "p6-containers-jar": "common",
+        "p6-containers-barrel": "familiar",
+        "p6-containers-basket": "familiar",
+        "p6-containers-bin": "familiar",
+        "p6-containers-can": "familiar",
+        "p6-containers-canister": "familiar",
+        "p6-containers-chest": "familiar",
+        "p6-containers-crate": "familiar",
+        "p6-containers-cup": "familiar",
+        "p6-containers-drawer": "familiar",
+        "p6-containers-drum": "familiar",
+        "p6-containers-envelope": "familiar",
+        "p6-containers-pot": "familiar",
+        "p6-containers-pouch": "familiar",
+        "p6-containers-sack": "familiar",
+        "p6-containers-tank": "familiar",
+        "p6-containers-tin": "familiar",
+        "p6-containers-trunk": "familiar",
+        "p6-containers-water-bottle": "familiar",
+        "p6-containers-ashcan": "rare",
+        "p6-containers-basin": "rare",
+        "p6-containers-bread-bin": "rare",
+        "p6-containers-caddy": "rare",
+        "p6-containers-cargo-container": "rare",
+        "p6-containers-dispenser": "rare",
+        "p6-containers-dumpster": "rare",
+        "p6-containers-mailer": "rare",
+        "p6-containers-powder-horn": "rare",
+        "p6-containers-saltcellar": "rare",
+        "p6-containers-savings-bank": "rare",
+        "p6-containers-shaker": "rare",
+        "p6-containers-time-capsule": "rare",
+        "p6-containers-tray": "rare",
+        "p6-containers-tub": "rare",
+        "p6-containers-wastepaper-basket": "rare",
+        "p6-containers-watering-can": "rare",
+        "p6-containers-bedpan": "deep_cut",
+        "p6-containers-beaker": "deep_cut",
+        "p6-containers-churn": "deep_cut",
+        "p6-containers-creel": "deep_cut",
+        "p6-containers-etui": "deep_cut",
+        "p6-containers-ring-holder": "deep_cut",
+        "p6-containers-scuttle": "deep_cut",
+        "p6-containers-workbasket": "deep_cut",
+        "p6-containers-pyx": "kodi",
+        "p6-containers-reliquary": "kodi",
+        "p6-containers-skep": "kodi"
       }
     }
   }

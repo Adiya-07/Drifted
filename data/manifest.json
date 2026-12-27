@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-26",
+  "snapshot_date": "2026-12-27",
   "sources": {
     "tn-government": {
       "url": "https://www.tn.gov.in/district_list.php",
@@ -1738,6 +1738,48 @@
       "publisher": "CAIAS Museum",
       "kind": "reference_directory",
       "note": "Regional names and ordinary transliteration variants; editorial review, not native speaker certification."
+    },
+    "p6-wordnet": {
+      "url": "https://en-word.net/",
+      "publisher": "Open English WordNet team and Princeton WordNet",
+      "kind": "reference_directory",
+      "note": "CC BY 4.0 + Princeton WordNet license; selected synset labels, not all graph descendants."
+    },
+    "p6-recipes": {
+      "url": "https://doi.org/10.17632/xsphgmmh7b.1",
+      "publisher": "Kanishka Jain (2020), Mendeley Data",
+      "kind": "reference_directory",
+      "note": "CC BY 4.0; short dish names only, no recipe prose."
+    },
+    "p6-airports": {
+      "url": "https://ourairports.com/data/",
+      "publisher": "OurAirports",
+      "kind": "reference_directory",
+      "note": "Public domain; snapshot name and municipality aliases, not current flight schedule verification."
+    },
+    "p6-houseobj": {
+      "url": "https://huggingface.co/datasets/chandrabhuma/HouseObj_VQA/tree/d2a5f98d3b0660e5c770a820f293e31df8adcae3",
+      "publisher": "chandrabhuma",
+      "kind": "reference_directory",
+      "note": "Apache-2.0 metadata; short generic object labels only."
+    },
+    "p6-aksharantar": {
+      "url": "https://huggingface.co/datasets/ai4bharat/Aksharantar",
+      "publisher": "AI4Bharat",
+      "kind": "reference_directory",
+      "note": "Selective romanizations of already reviewed native-script aliases; editorial review, not native-speaker certification."
+    },
+    "p6-onion-chopper": {
+      "url": "https://nitakitchenmart.in/products/onion-vegetable-chopper-cutter",
+      "publisher": "Nita Kitchenware",
+      "kind": "reference_directory",
+      "note": "Commercial terminology evidence for onion cutter / vegetable chopper, not an endorsement."
+    },
+    "p6-fusilli": {
+      "url": "https://www.barilla.com/en-gb/products/pasta/classic-blue-box/fusilli-no-98",
+      "publisher": "Barilla",
+      "kind": "reference_directory",
+      "note": "Specific pasta shape name evidence."
     }
   },
   "questions": [
@@ -2347,16 +2389,17 @@
       "prompt": "Name a traditional South Indian breakfast dish.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 21,
-      "as_of": "2026-12-24",
-      "version": 3,
+      "expected_answers": 38,
+      "as_of": "2026-12-27",
+      "version": 4,
       "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
       "source_ids": [
         "south-breakfast-study",
         "ncert-food",
         "karnataka-neer-dosa",
         "karnataka-akki-rotti",
-        "p42-tanglish"
+        "p42-tanglish",
+        "p6-recipes"
       ],
       "suffixes": []
     },
@@ -2472,9 +2515,9 @@
       "prompt": "Name a fruit.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 83,
-      "as_of": "2026-12-26",
-      "version": 9,
+      "expected_answers": 100,
+      "as_of": "2026-12-27",
+      "version": 10,
       "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
       "source_ids": [
         "casual-fruit-guide",
@@ -2488,7 +2531,9 @@
         "p42-tanglish",
         "p5-ignou-regional",
         "p5-tnau-names",
-        "p5-kerala-crop-names"
+        "p5-kerala-crop-names",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2498,9 +2543,9 @@
       "prompt": "Name a vegetable.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 78,
-      "as_of": "2026-12-26",
-      "version": 7,
+      "expected_answers": 90,
+      "as_of": "2026-12-27",
+      "version": 8,
       "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
       "source_ids": [
         "casual-vegetable-list",
@@ -2514,7 +2559,9 @@
         "p42-tanglish",
         "p5-ignou-regional",
         "p5-tnau-names",
-        "p5-kerala-crop-names"
+        "p5-kerala-crop-names",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2524,9 +2571,9 @@
       "prompt": "Name a kitchen utensil or appliance.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 85,
-      "as_of": "2026-12-26",
-      "version": 4,
+      "expected_answers": 110,
+      "as_of": "2026-12-27",
+      "version": 5,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-utensils",
@@ -2535,7 +2582,10 @@
         "exp-kitchen-scert",
         "p5-tawa",
         "p5-coconut-scraper",
-        "p5-mortar"
+        "p5-mortar",
+        "p6-houseobj",
+        "p6-wordnet",
+        "p6-onion-chopper"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2545,14 +2595,15 @@
       "prompt": "Name a piece of clothing.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 124,
-      "as_of": "2026-12-26",
-      "version": 6,
+      "expected_answers": 132,
+      "as_of": "2026-12-27",
+      "version": 7,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-clothes",
         "exp-clothing-ielts",
-        "p5-cbse-fashion"
+        "p5-cbse-fashion",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2562,14 +2613,15 @@
       "prompt": "Name a type of footwear.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 61,
-      "as_of": "2026-12-24",
-      "version": 3,
+      "expected_answers": 69,
+      "as_of": "2026-12-27",
+      "version": 4,
       "accepted_scope": "Footwear worn on the feet, including shoes, sandals, slippers, traditional footwear and socks.",
       "source_ids": [
         "casual-footwear",
         "exp-footwear",
-        "exp-footwear-vocab"
+        "exp-footwear-vocab",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2579,14 +2631,15 @@
       "prompt": "Name a musical instrument.",
       "category": "music",
       "scope": "General",
-      "expected_answers": 91,
-      "as_of": "2026-12-24",
-      "version": 3,
+      "expected_answers": 103,
+      "as_of": "2026-12-27",
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-instrument-list",
         "exp-indian-instruments",
-        "exp-orchestra"
+        "exp-orchestra",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "entertainment"
@@ -2629,9 +2682,9 @@
       "prompt": "Name an Indian sweet or dessert.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 86,
-      "as_of": "2026-12-24",
-      "version": 6,
+      "expected_answers": 110,
+      "as_of": "2026-12-27",
+      "version": 7,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-sweets-fssai",
@@ -2642,7 +2695,9 @@
         "exp-tilkut",
         "exp-odisha-sweets",
         "exp-khaja",
-        "p42-bandar"
+        "p42-bandar",
+        "p6-recipes",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -2652,9 +2707,9 @@
       "prompt": "Name a snack eaten in India.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 101,
-      "as_of": "2026-12-25",
-      "version": 6,
+      "expected_answers": 120,
+      "as_of": "2026-12-27",
+      "version": 7,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-snacks-list",
@@ -2671,7 +2726,9 @@
         "regional-dharwad-girmit",
         "exp-kerala-munchies",
         "exp-street-food",
-        "exp-lukhmi"
+        "exp-lukhmi",
+        "p6-recipes",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -2681,14 +2738,16 @@
       "prompt": "Name a non-alcoholic drink.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 90,
-      "as_of": "2026-12-25",
-      "version": 5,
+      "expected_answers": 105,
+      "as_of": "2026-12-27",
+      "version": 6,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-drink-list",
         "exp-coffee-guide",
-        "exp-tnau-drinks"
+        "exp-tnau-drinks",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2698,16 +2757,17 @@
       "prompt": "Name a spice or herb used in cooking.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 69,
-      "as_of": "2026-12-24",
-      "version": 4,
+      "expected_answers": 74,
+      "as_of": "2026-12-27",
+      "version": 5,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-spice-board",
         "casual-spices",
         "regional-food-names-ignou",
         "regional-curry-iisc",
-        "exp-spices-board"
+        "exp-spices-board",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2717,14 +2777,15 @@
       "prompt": "Name a sport.",
       "category": "sports",
       "scope": "General",
-      "expected_answers": 101,
-      "as_of": "2026-12-24",
-      "version": 3,
+      "expected_answers": 107,
+      "as_of": "2026-12-27",
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-sports-list",
         "casual-asian-sports",
-        "exp-ioc-sports"
+        "exp-ioc-sports",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2734,16 +2795,17 @@
       "prompt": "Name a type of vehicle used on roads.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 70,
-      "as_of": "2026-12-24",
-      "version": 4,
+      "expected_answers": 77,
+      "as_of": "2026-12-27",
+      "version": 5,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-vehicle-list",
         "iuf-road-unicycling",
         "exp-car-types",
         "exp-cycle-types",
-        "exp-road-vehicles"
+        "exp-road-vehicles",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2753,14 +2815,16 @@
       "prompt": "Name a stationery item.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 81,
-      "as_of": "2026-12-24",
-      "version": 3,
+      "expected_answers": 95,
+      "as_of": "2026-12-27",
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-stationery",
         "exp-stationery-ignou",
-        "exp-stationery-office"
+        "exp-stationery-office",
+        "p6-houseobj",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2824,16 +2888,17 @@
       "prompt": "Name a flower.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 86,
-      "as_of": "2026-12-24",
-      "version": 3,
+      "expected_answers": 100,
+      "as_of": "2026-12-27",
+      "version": 4,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-flowers",
         "exp-rhs",
         "exp-rhs-lisianthus",
         "exp-rhs-heliconia",
-        "exp-rhs-ageratum"
+        "exp-rhs-ageratum",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2860,12 +2925,15 @@
       "prompt": "Name a type of bread.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 36,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 65,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named breads and flatbreads count; dishes simply containing bread do not.",
       "source_ids": [
-        "phase4-p4-breads"
+        "phase4-p4-breads",
+        "p6-wordnet",
+        "p6-recipes",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2875,12 +2943,13 @@
       "prompt": "Name a dish made with rice as a main ingredient.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 37,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 51,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-rice-dishes"
+        "phase4-p4-rice-dishes",
+        "p6-recipes"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2890,12 +2959,14 @@
       "prompt": "Name an edible nut or seed.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 30,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 37,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Culinary nuts and edible seeds count, including peanuts; unprocessed toxic seeds do not.",
       "source_ids": [
-        "phase4-p4-nuts-seeds"
+        "phase4-p4-nuts-seeds",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2905,12 +2976,14 @@
       "prompt": "Name a dairy product.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 35,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 52,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Products made from animal milk count; plant-based alternatives do not.",
       "source_ids": [
-        "phase4-p4-dairy"
+        "phase4-p4-dairy",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2950,12 +3023,14 @@
       "prompt": "Name a pulse or legume used in cooking.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 32,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 35,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named edible beans, peas and lentils count; common names of split pulses count.",
       "source_ids": [
-        "phase4-p4-pulses"
+        "phase4-p4-pulses",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2965,12 +3040,13 @@
       "prompt": "Name a sauce or chutney.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 37,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 53,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-sauces"
+        "phase4-p4-sauces",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2980,12 +3056,15 @@
       "prompt": "Name a piece of furniture.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 36,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 46,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-furniture"
+        "phase4-p4-furniture",
+        "p6-houseobj",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2995,12 +3074,14 @@
       "prompt": "Name an item of jewellery.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 31,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 40,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-jewellery"
+        "phase4-p4-jewellery",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3010,12 +3091,13 @@
       "prompt": "Name a hand tool used to repair or build things.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 37,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 57,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Manually operated tools count; powered machines and consumable materials do not.",
       "source_ids": [
-        "phase4-p4-hand-tools"
+        "phase4-p4-hand-tools",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3025,12 +3107,15 @@
       "prompt": "Name a tool or appliance used for cleaning.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 36,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 43,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Reusable tools and appliances count; cleaning chemicals and soaps do not.",
       "source_ids": [
-        "phase4-p4-cleaning"
+        "phase4-p4-cleaning",
+        "p6-houseobj",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3040,12 +3125,14 @@
       "prompt": "Name a tool or product used for personal grooming.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 37,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 40,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-grooming"
+        "phase4-p4-grooming",
+        "p6-houseobj",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3055,12 +3142,14 @@
       "prompt": "Name a type of bag used to carry things.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 35,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 45,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-bags"
+        "phase4-p4-bags",
+        "p6-houseobj",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3070,12 +3159,14 @@
       "prompt": "Name something designed to be worn on the head.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 37,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 52,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-headwear"
+        "phase4-p4-headwear",
+        "p6-wordnet",
+        "p6-houseobj"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3085,12 +3176,14 @@
       "prompt": "Name a bird.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 52,
-      "as_of": "2026-12-25",
-      "version": 2,
+      "expected_answers": 65,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-birds"
+        "phase4-p4-birds",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3115,12 +3208,14 @@
       "prompt": "Name an insect.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 40,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 43,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Insects count; spiders, centipedes, worms and scorpions do not.",
       "source_ids": [
-        "phase4-p4-insects"
+        "phase4-p4-insects",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3130,12 +3225,13 @@
       "prompt": "Name a reptile.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 38,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 47,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common reptile types and named species count; amphibians do not.",
       "source_ids": [
-        "phase4-p4-reptiles"
+        "phase4-p4-reptiles",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3160,13 +3256,14 @@
       "prompt": "Name a fish.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 61,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 77,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common fish names and named species count, including freshwater and marine fish; shellfish and marine mammals do not.",
       "source_ids": [
         "phase4-p4-freshwater-fish",
-        "phase4-p4-fish"
+        "phase4-p4-fish",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3176,12 +3273,14 @@
       "prompt": "Name a type of tree.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 41,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 51,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-trees"
+        "phase4-p4-trees",
+        "p6-wordnet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3191,12 +3290,13 @@
       "prompt": "Name a gemstone used in jewellery.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 39,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 54,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-gemstones"
+        "phase4-p4-gemstones",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3206,12 +3306,13 @@
       "prompt": "Name a breed of dog.",
       "category": "nature",
       "scope": "General",
-      "expected_answers": 43,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 49,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named dog breeds and established regional landraces count.",
       "source_ids": [
-        "phase4-p4-dog-breeds"
+        "phase4-p4-dog-breeds",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3267,11 +3368,12 @@
       "category": "geography",
       "scope": "General",
       "expected_answers": 58,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named rivers and tributaries that flow through India count; lakes and canals do not.",
       "source_ids": [
-        "phase4-p4-indian-rivers"
+        "phase4-p4-indian-rivers",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "geography"
@@ -3282,8 +3384,8 @@
       "category": "geography",
       "scope": "South India",
       "expected_answers": 144,
-      "as_of": "2026-12-24",
-      "version": 1,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "District names in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh and Telangana, using the existing district snapshots. A shared district name counts once; districts added after the snapshots require review.",
       "source_ids": [
         "ap-directory-crosscheck",
@@ -3299,7 +3401,8 @@
         "kl-tourism",
         "tg-government",
         "tn-government",
-        "tn-lokbhavan"
+        "tn-lokbhavan",
+        "p6-aksharantar"
       ],
       "suffixes": [
         "district"
@@ -3311,12 +3414,13 @@
       "prompt": "Name a game played on a board.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 39,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 42,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-board-games"
+        "phase4-p4-board-games",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "entertainment"
@@ -3326,12 +3430,13 @@
       "prompt": "Name a card game.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 37,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 48,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-card-games"
+        "phase4-p4-card-games",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "entertainment"
@@ -3386,12 +3491,14 @@
       "prompt": "Name a variety of dosa.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 35,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 42,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "An established dosa type, batter or filling variation counts; accompanying side dishes do not.",
       "source_ids": [
-        "phase4-p4-dosa-types"
+        "phase4-p4-dosa-types",
+        "p6-recipes",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3401,12 +3508,14 @@
       "prompt": "Name a breakfast dish commonly eaten in India.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 46,
-      "as_of": "2026-12-25",
-      "version": 2,
+      "expected_answers": 66,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
-        "phase4-p4-breakfast-india"
+        "phase4-p4-breakfast-india",
+        "p6-recipes",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3417,13 +3526,14 @@
       "category": "culture",
       "scope": "General",
       "expected_answers": 57,
-      "as_of": "2026-12-26",
-      "version": 2,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
         "phase4-p4-indian-garments",
         "p5-cbse-fashion",
-        "p41-textiles"
+        "p41-textiles",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3434,11 +3544,12 @@
       "category": "culture",
       "scope": "General",
       "expected_answers": 49,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Indian languages and established mother tongues recorded in the census count, including non-scheduled languages.",
       "source_ids": [
-        "phase4-p4-indian-languages"
+        "phase4-p4-indian-languages",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3449,12 +3560,13 @@
       "category": "culture",
       "scope": "General",
       "expected_answers": 93,
-      "as_of": "2026-12-26",
-      "version": 2,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Named Indian classical and folk dance traditions count.",
       "source_ids": [
         "phase4-p4-indian-dances",
-        "p5-pib-dance"
+        "p5-pib-dance",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3465,8 +3577,8 @@
       "category": "geography",
       "scope": "South India",
       "expected_answers": 158,
-      "as_of": "2026-12-25",
-      "version": 3,
+      "as_of": "2026-12-27",
+      "version": 4,
       "accepted_scope": "Cities and towns in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana and Puducherry.",
       "source_ids": [
         "p41-cities",
@@ -3477,7 +3589,8 @@
         "p42-ap-ulb",
         "p42-tg-ulb",
         "p42-tanglish",
-        "p45-udumalpet"
+        "p45-udumalpet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3489,11 +3602,12 @@
       "category": "geography",
       "scope": "South India",
       "expected_answers": 54,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Rivers and named tributaries flowing through the five southern states or Puducherry.",
       "source_ids": [
-        "phase4-p4-indian-rivers"
+        "phase4-p4-indian-rivers",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3539,11 +3653,12 @@
       "category": "culture",
       "scope": "South India",
       "expected_answers": 56,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Festivals celebrated in southern India, including regional and shared festivals.",
       "source_ids": [
-        "p41-culture"
+        "p41-culture",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3555,13 +3670,14 @@
       "category": "culture",
       "scope": "South India",
       "expected_answers": 58,
-      "as_of": "2026-12-26",
-      "version": 2,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Classical and regional folk or ritual dance forms of southern India.",
       "source_ids": [
         "p41-culture",
         "phase4-p4-indian-dances",
-        "p5-pib-dance"
+        "p5-pib-dance",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3573,11 +3689,12 @@
       "category": "sports",
       "scope": "South India",
       "expected_answers": 28,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Traditional playground, board and sporting games played in the region.",
       "source_ids": [
-        "p41-culture"
+        "p41-culture",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3605,13 +3722,14 @@
       "category": "cinema",
       "scope": "South India",
       "expected_answers": 235,
-      "as_of": "2026-12-25",
-      "version": 2,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Male actors with credited roles in Tamil, Telugu, Malayalam or Kannada film industries; stage names accepted.",
       "source_ids": [
         "p41-actors",
         "p42-kgf-credit",
-        "p42-soorarai-credit"
+        "p42-soorarai-credit",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "entertainment",
@@ -3657,14 +3775,15 @@
       "category": "music",
       "scope": "South India",
       "expected_answers": 118,
-      "as_of": "2026-12-26",
-      "version": 3,
+      "as_of": "2026-12-27",
+      "version": 4,
       "accepted_scope": "Music directors and original score composers credited in South Indian cinema.",
       "source_ids": [
         "p41-composers",
         "p5-dhibu",
         "p5-shakthi",
-        "p5-vivek-mervin"
+        "p5-vivek-mervin",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "entertainment",
@@ -3691,16 +3810,17 @@
       "prompt": "Name a traditional South Indian sweet.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 55,
-      "as_of": "2026-12-25",
-      "version": 3,
+      "expected_answers": 68,
+      "as_of": "2026-12-27",
+      "version": 4,
       "accepted_scope": "Named sweets traditional to at least one southern state; shared preparations count.",
       "source_ids": [
         "p41-food",
         "phase4-p4-breakfast-india",
         "p42-bandar",
         "p42-obbattu",
-        "p42-telangana-food"
+        "p42-telangana-food",
+        "p6-recipes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3711,13 +3831,14 @@
       "prompt": "Name a traditional South Indian snack.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 61,
-      "as_of": "2026-12-25",
-      "version": 2,
+      "expected_answers": 76,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Named snacks commonly eaten in southern India; regional names count.",
       "source_ids": [
         "p41-food",
-        "p42-tanglish"
+        "p42-tanglish",
+        "p6-recipes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3728,13 +3849,14 @@
       "prompt": "Name a South Indian rice dish.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 41,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 45,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named rice-based preparations traditionally served in South India, including biryani varieties and rice meals.",
       "source_ids": [
         "p41-food",
-        "phase4-p4-rice-dishes"
+        "phase4-p4-rice-dishes",
+        "p6-recipes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3745,13 +3867,14 @@
       "prompt": "Name a variety of chutney eaten in South India.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 35,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 49,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named traditional chutney, thogayal or pachadi varieties; ordinary non-chutney sauces do not count.",
       "source_ids": [
         "p41-food",
-        "phase4-p4-sauces"
+        "phase4-p4-sauces",
+        "p6-recipes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3762,13 +3885,14 @@
       "prompt": "Name a South Indian curry or gravy.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 62,
-      "as_of": "2026-12-25",
-      "version": 2,
+      "expected_answers": 92,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Traditional named gravy, curry, sambar, kuzhambu, stew or similar cooked dish.",
       "source_ids": [
         "p41-food",
-        "p42-tanglish"
+        "p42-tanglish",
+        "p6-recipes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3780,8 +3904,8 @@
       "category": "geography",
       "scope": "India",
       "expected_answers": 557,
-      "as_of": "2026-12-25",
-      "version": 3,
+      "as_of": "2026-12-27",
+      "version": 4,
       "accepted_scope": "Indian cities and towns, including Union Territories.",
       "source_ids": [
         "p41-cities",
@@ -3791,7 +3915,8 @@
         "p42-ap-ulb",
         "p42-tg-ulb",
         "p42-tanglish",
-        "p45-udumalpet"
+        "p45-udumalpet",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3820,11 +3945,12 @@
       "category": "religion",
       "scope": "India",
       "expected_answers": 93,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Names of deities and distinct worshipped avatars or manifestations; alternate names for the same form count once. The tiers estimate name recall only, never religious significance.",
       "source_ids": [
-        "p41-deities"
+        "p41-deities",
+        "p6-aksharantar"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3835,12 +3961,13 @@
       "prompt": "Name an Indian flatbread or bun.",
       "category": "food",
       "scope": "India",
-      "expected_answers": 50,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 61,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Traditional Indian breads, rotis, parathas, puris and buns.",
       "source_ids": [
-        "p41-bread"
+        "p41-bread",
+        "p6-recipes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3947,15 +4074,16 @@
       "category": "geography",
       "scope": "South India",
       "expected_answers": 27,
-      "as_of": "2026-12-25",
-      "version": 2,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Civilian passenger airports in the five southern states or Puducherry. The city name, airport name, a recognized local airport name or IATA code is accepted if unique.",
       "source_ids": [
         "p42-aai",
         "p42-aai-dir",
         "p42-airports-ref",
         "p46-cjb-sitra-address",
-        "p46-cjb-short-name"
+        "p46-cjb-short-name",
+        "p6-airports"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -4001,14 +4129,15 @@
       "prompt": "Name a type of pickle eaten in South India.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 26,
-      "as_of": "2026-12-25",
-      "version": 2,
+      "expected_answers": 28,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Recognizable varieties of oorugai, oorugaya, achar or uppinakaayi; distinct regional recipes and named main-ingredient variants count. Generic pickle alone does not.",
       "source_ids": [
         "p42-pickle",
         "p42-pickle-ref",
-        "p45-citron"
+        "p45-citron",
+        "p6-recipes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4019,16 +4148,17 @@
       "prompt": "Name a variety of idli.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 25,
-      "as_of": "2026-12-25",
-      "version": 2,
+      "expected_answers": 35,
+      "as_of": "2026-12-27",
+      "version": 3,
       "accepted_scope": "Recognizable idli styles, batter variations and prepared toppings; plain steamed idli counts.",
       "source_ids": [
         "p42-idli",
         "p42-idli-ref",
         "p42-idli-cftri",
         "p45-ramassery",
-        "p45-kushboo"
+        "p45-kushboo",
+        "p6-recipes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4055,13 +4185,14 @@
       "prompt": "Name a type of payasam.",
       "category": "food",
       "scope": "South India",
-      "expected_answers": 20,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 24,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named payasam, payasa or pradhaman varieties. Generic payasam alone is not a variety.",
       "source_ids": [
         "p42-payasam",
-        "p42-idli"
+        "p42-idli",
+        "p6-recipes"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4145,14 +4276,15 @@
       "prompt": "Name a type of trousers or shorts.",
       "category": "lifestyle",
       "scope": "General",
-      "expected_answers": 43,
-      "as_of": "2026-12-26",
-      "version": 1,
+      "expected_answers": 52,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Recognized styles of trousers, jeans, shorts and traditional bifurcated legwear. Excludes skirts, underwear and dresses.",
       "source_ids": [
         "p5-cbse-fashion",
         "casual-clothes",
-        "exp-clothing-ielts"
+        "exp-clothing-ielts",
+        "p6-wordnet"
       ],
       "suffixes": [],
       "round_pool": "everyday",
@@ -4189,6 +4321,138 @@
       "accepted_scope": "Recognized elements on the IUPAC periodic table; element symbols and standard alternate English spellings count. Not compounds or alloys.",
       "source_ids": [
         "p5-iupac"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p6-pasta-shapes",
+      "prompt": "Name a shape or type of pasta.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 22,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Recognized named pasta shapes or types, including noodles; excludes sauces and prepared pasta dishes.",
+      "source_ids": [
+        "p6-wordnet",
+        "p6-fusilli"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p6-cheeses",
+      "prompt": "Name a type of cheese.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 35,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Recognized varieties of cheese; not dishes containing cheese.",
+      "source_ids": [
+        "p6-wordnet",
+        "phase4-p4-dairy"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p6-human-bones",
+      "prompt": "Name a bone in the human body.",
+      "category": "science",
+      "scope": "General",
+      "expected_answers": 52,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named bones or recognized groups of human bones; not cartilage, muscles or bone tissue.",
+      "source_ids": [
+        "p6-wordnet"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p6-jobs",
+      "prompt": "Name a job or profession.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 73,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Recognized paid occupations; not job-specific tasks or organizations.",
+      "source_ids": [
+        "p6-wordnet"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p6-household-appliances",
+      "prompt": "Name a household appliance.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 44,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Electrical or mechanical devices used for household tasks, including kitchen appliances.",
+      "source_ids": [
+        "p6-wordnet",
+        "casual-kitchen-tools"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p6-toys",
+      "prompt": "Name a type of toy.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 33,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named types of children’s toys and playthings, including traditional toys; excludes brands as standalone answers, adult items, and materials.",
+      "source_ids": [
+        "p6-wordnet"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p6-sports-equipment",
+      "prompt": "Name a piece of equipment used in sports.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 59,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named equipment used to play or train in a sport; not sports venues.",
+      "source_ids": [
+        "p6-wordnet"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p6-containers",
+      "prompt": "Name a type of container used to store things.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 52,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named physical containers used for storage or holding things; excludes mere materials, contents, transport vehicles, and buildings.",
+      "source_ids": [
+        "p6-wordnet",
+        "p6-houseobj"
       ],
       "suffixes": [],
       "round_pool": "everyday",

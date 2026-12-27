@@ -8154,3 +8154,961 @@ p41-south-dances-chindu-yakshagana,p41-south-dances,Chindu Yakshagana,p5-pib-dan
 p41-south-composers-dhibu-ninan-thomas,p41-south-composers,Dhibu Ninan Thomas,p5-dhibu
 p41-south-composers-shakthikanth-karthick,p41-south-composers,Shakthikanth Karthick,p5-shakthi
 p41-south-composers-vivek-mervin,p41-south-composers,Vivek-Mervin,p5-vivek-mervin
+p6-pasta-shapes-macaroni,p6-pasta-shapes,Macaroni,p6-wordnet
+p6-pasta-shapes-penne,p6-pasta-shapes,Penne,p6-wordnet
+p6-pasta-shapes-spaghetti,p6-pasta-shapes,Spaghetti,p6-wordnet
+p6-pasta-shapes-noodle,p6-pasta-shapes,Noodle,p6-wordnet
+p6-pasta-shapes-lasagna,p6-pasta-shapes,Lasagna,p6-wordnet
+p6-pasta-shapes-vermicelli,p6-pasta-shapes,Vermicelli,p6-wordnet
+p6-pasta-shapes-ravioli,p6-pasta-shapes,Ravioli,p6-wordnet
+p6-pasta-shapes-fettuccine,p6-pasta-shapes,Fettuccine,p6-wordnet
+p6-pasta-shapes-farfalle,p6-pasta-shapes,Farfalle,p6-wordnet
+p6-pasta-shapes-linguine,p6-pasta-shapes,Linguine,p6-wordnet
+p6-pasta-shapes-orzo,p6-pasta-shapes,Orzo,p6-wordnet
+p6-pasta-shapes-tortellini,p6-pasta-shapes,Tortellini,p6-wordnet
+p6-pasta-shapes-rigatoni,p6-pasta-shapes,Rigatoni,p6-wordnet
+p6-pasta-shapes-tagliatelle,p6-pasta-shapes,Tagliatelle,p6-wordnet
+p6-pasta-shapes-egg-noodle,p6-pasta-shapes,Egg noodle,p6-wordnet
+p6-pasta-shapes-manicotti,p6-pasta-shapes,Manicotti,p6-wordnet
+p6-pasta-shapes-spaghettini,p6-pasta-shapes,Spaghettini,p6-wordnet
+p6-pasta-shapes-ziti,p6-pasta-shapes,Ziti,p6-wordnet
+p6-pasta-shapes-chiocciole,p6-pasta-shapes,Chiocciole,p6-wordnet
+p6-pasta-shapes-fedelline,p6-pasta-shapes,Fedelline,p6-wordnet
+p6-pasta-shapes-mostaccioli,p6-pasta-shapes,Mostaccioli,p6-wordnet
+p6-cheeses-cheddar,p6-cheeses,Cheddar,p6-wordnet
+p6-cheeses-mozzarella,p6-cheeses,Mozzarella,p6-wordnet
+p6-cheeses-cottage-cheese,p6-cheeses,Cottage cheese,p6-wordnet
+p6-cheeses-cream-cheese,p6-cheeses,Cream cheese,p6-wordnet
+p6-cheeses-parmesan,p6-cheeses,Parmesan,p6-wordnet
+p6-cheeses-gouda,p6-cheeses,Gouda,p6-wordnet
+p6-cheeses-swiss-cheese,p6-cheeses,Swiss cheese,p6-wordnet
+p6-cheeses-brie,p6-cheeses,Brie,p6-wordnet
+p6-cheeses-ricotta,p6-cheeses,Ricotta,p6-wordnet
+p6-cheeses-camembert,p6-cheeses,Camembert,p6-wordnet
+p6-cheeses-edam,p6-cheeses,Edam,p6-wordnet
+p6-cheeses-gorgonzola,p6-cheeses,Gorgonzola,p6-wordnet
+p6-cheeses-mascarpone,p6-cheeses,Mascarpone,p6-wordnet
+p6-cheeses-goat-cheese,p6-cheeses,Goat cheese,p6-wordnet
+p6-cheeses-gruy-re,p6-cheeses,Gruyère,p6-wordnet
+p6-cheeses-stilton,p6-cheeses,Stilton,p6-wordnet
+p6-cheeses-roquefort,p6-cheeses,Roquefort,p6-wordnet
+p6-cheeses-processed-cheese,p6-cheeses,Processed cheese,p6-wordnet
+p6-cheeses-brick-cheese,p6-cheeses,Brick cheese,p6-wordnet
+p6-cheeses-cheshire-cheese,p6-cheeses,Cheshire cheese,p6-wordnet
+p6-cheeses-danish-blue,p6-cheeses,Danish blue,p6-wordnet
+p6-cheeses-double-gloucester,p6-cheeses,Double Gloucester,p6-wordnet
+p6-cheeses-emmental,p6-cheeses,Emmental,p6-wordnet
+p6-cheeses-limburger,p6-cheeses,Limburger,p6-wordnet
+p6-cheeses-muenster,p6-cheeses,Muenster,p6-wordnet
+p6-cheeses-quark-cheese,p6-cheeses,Quark cheese,p6-wordnet
+p6-cheeses-string-cheese,p6-cheeses,String cheese,p6-wordnet
+p6-cheeses-bavarian-blue,p6-cheeses,Bavarian blue,p6-wordnet
+p6-cheeses-hand-cheese,p6-cheeses,Hand cheese,p6-wordnet
+p6-cheeses-liederkranz,p6-cheeses,Liederkranz,p6-wordnet
+p6-cheeses-sapsago,p6-cheeses,Sapsago,p6-wordnet
+p6-human-bones-femur,p6-human-bones,Femur,p6-wordnet
+p6-human-bones-skull,p6-human-bones,Skull,p6-wordnet
+p6-human-bones-rib,p6-human-bones,Rib,p6-wordnet
+p6-human-bones-humerus,p6-human-bones,Humerus,p6-wordnet
+p6-human-bones-tibia,p6-human-bones,Tibia,p6-wordnet
+p6-human-bones-fibula,p6-human-bones,Fibula,p6-wordnet
+p6-human-bones-radius,p6-human-bones,Radius,p6-wordnet
+p6-human-bones-ulna,p6-human-bones,Ulna,p6-wordnet
+p6-human-bones-clavicle,p6-human-bones,Clavicle,p6-wordnet
+p6-human-bones-patella,p6-human-bones,Patella,p6-wordnet
+p6-human-bones-vertebra,p6-human-bones,Vertebra,p6-wordnet
+p6-human-bones-sternum,p6-human-bones,Sternum,p6-wordnet
+p6-human-bones-mandible,p6-human-bones,Mandible,p6-wordnet
+p6-human-bones-maxilla,p6-human-bones,Maxilla,p6-wordnet
+p6-human-bones-scapula,p6-human-bones,Scapula,p6-wordnet
+p6-human-bones-coccyx,p6-human-bones,Coccyx,p6-wordnet
+p6-human-bones-phalanx,p6-human-bones,Phalanx,p6-wordnet
+p6-human-bones-metacarpal,p6-human-bones,Metacarpal,p6-wordnet
+p6-human-bones-metatarsal,p6-human-bones,Metatarsal,p6-wordnet
+p6-human-bones-hipbone,p6-human-bones,Hipbone,p6-wordnet
+p6-human-bones-carpal-bone,p6-human-bones,Carpal bone,p6-wordnet
+p6-human-bones-tarsal,p6-human-bones,Tarsal,p6-wordnet
+p6-human-bones-frontal-bone,p6-human-bones,Frontal bone,p6-wordnet
+p6-human-bones-nasal-bone,p6-human-bones,Nasal bone,p6-wordnet
+p6-human-bones-cheekbone,p6-human-bones,Cheekbone,p6-wordnet
+p6-human-bones-sacrum,p6-human-bones,Sacrum,p6-wordnet
+p6-human-bones-calcaneus,p6-human-bones,Calcaneus,p6-wordnet
+p6-human-bones-ethmoid-bone,p6-human-bones,Ethmoid bone,p6-wordnet
+p6-human-bones-hyoid,p6-human-bones,Hyoid,p6-wordnet
+p6-human-bones-ilium,p6-human-bones,Ilium,p6-wordnet
+p6-human-bones-incus,p6-human-bones,Incus,p6-wordnet
+p6-human-bones-ischium,p6-human-bones,Ischium,p6-wordnet
+p6-human-bones-malleus,p6-human-bones,Malleus,p6-wordnet
+p6-human-bones-occipital-bone,p6-human-bones,Occipital bone,p6-wordnet
+p6-human-bones-parietal-bone,p6-human-bones,Parietal bone,p6-wordnet
+p6-human-bones-pubis,p6-human-bones,Pubis,p6-wordnet
+p6-human-bones-sphenoid-bone,p6-human-bones,Sphenoid bone,p6-wordnet
+p6-human-bones-stapes,p6-human-bones,Stapes,p6-wordnet
+p6-human-bones-talus,p6-human-bones,Talus,p6-wordnet
+p6-human-bones-temporal-bone,p6-human-bones,Temporal bone,p6-wordnet
+p6-human-bones-capitate,p6-human-bones,Capitate,p6-wordnet
+p6-human-bones-cuboid-bone,p6-human-bones,Cuboid bone,p6-wordnet
+p6-human-bones-hamate,p6-human-bones,Hamate,p6-wordnet
+p6-human-bones-lacrimal-bone,p6-human-bones,Lacrimal bone,p6-wordnet
+p6-human-bones-lunate-bone,p6-human-bones,Lunate bone,p6-wordnet
+p6-human-bones-navicular,p6-human-bones,Navicular,p6-wordnet
+p6-human-bones-palatine-bone,p6-human-bones,Palatine bone,p6-wordnet
+p6-human-bones-pisiform,p6-human-bones,Pisiform,p6-wordnet
+p6-human-bones-trapezium,p6-human-bones,Trapezium,p6-wordnet
+p6-human-bones-trapezoid,p6-human-bones,Trapezoid,p6-wordnet
+p6-human-bones-triquetral,p6-human-bones,Triquetral,p6-wordnet
+p6-human-bones-vomer,p6-human-bones,Vomer,p6-wordnet
+p6-jobs-doctor,p6-jobs,Doctor,p6-wordnet
+p6-jobs-teacher,p6-jobs,Teacher,p6-wordnet
+p6-jobs-engineer,p6-jobs,Engineer,p6-wordnet
+p6-jobs-farmer,p6-jobs,Farmer,p6-wordnet
+p6-jobs-driver,p6-jobs,Driver,p6-wordnet
+p6-jobs-police-officer,p6-jobs,Police officer,p6-wordnet
+p6-jobs-accountant,p6-jobs,Accountant,p6-wordnet
+p6-jobs-actor,p6-jobs,Actor,p6-wordnet
+p6-jobs-architect,p6-jobs,Architect,p6-wordnet
+p6-jobs-artist,p6-jobs,Artist,p6-wordnet
+p6-jobs-baker,p6-jobs,Baker,p6-wordnet
+p6-jobs-banker,p6-jobs,Banker,p6-wordnet
+p6-jobs-barber,p6-jobs,Barber,p6-wordnet
+p6-jobs-carpenter,p6-jobs,Carpenter,p6-wordnet
+p6-jobs-cashier,p6-jobs,Cashier,p6-wordnet
+p6-jobs-chef,p6-jobs,Chef,p6-wordnet
+p6-jobs-dentist,p6-jobs,Dentist,p6-wordnet
+p6-jobs-electrician,p6-jobs,Electrician,p6-wordnet
+p6-jobs-lawyer,p6-jobs,Lawyer,p6-wordnet
+p6-jobs-mechanic,p6-jobs,Mechanic,p6-wordnet
+p6-jobs-nurse,p6-jobs,Nurse,p6-wordnet
+p6-jobs-pilot,p6-jobs,Pilot,p6-wordnet
+p6-jobs-plumber,p6-jobs,Plumber,p6-wordnet
+p6-jobs-scientist,p6-jobs,Scientist,p6-wordnet
+p6-jobs-singer,p6-jobs,Singer,p6-wordnet
+p6-jobs-tailor,p6-jobs,Tailor,p6-wordnet
+p6-jobs-waiter,p6-jobs,Waiter,p6-wordnet
+p6-jobs-bartender,p6-jobs,Bartender,p6-wordnet
+p6-jobs-bus-driver,p6-jobs,Bus driver,p6-wordnet
+p6-jobs-chemist,p6-jobs,Chemist,p6-wordnet
+p6-jobs-clerk,p6-jobs,Clerk,p6-wordnet
+p6-jobs-coach,p6-jobs,Coach,p6-wordnet
+p6-jobs-cook,p6-jobs,Cook,p6-wordnet
+p6-jobs-dancer,p6-jobs,Dancer,p6-wordnet
+p6-jobs-designer,p6-jobs,Designer,p6-wordnet
+p6-jobs-fashion-designer,p6-jobs,Fashion designer,p6-wordnet
+p6-jobs-firefighter,p6-jobs,Firefighter,p6-wordnet
+p6-jobs-gardener,p6-jobs,Gardener,p6-wordnet
+p6-jobs-hairdresser,p6-jobs,Hairdresser,p6-wordnet
+p6-jobs-journalist,p6-jobs,Journalist,p6-wordnet
+p6-jobs-judge,p6-jobs,Judge,p6-wordnet
+p6-jobs-librarian,p6-jobs,Librarian,p6-wordnet
+p6-jobs-manager,p6-jobs,Manager,p6-wordnet
+p6-jobs-musician,p6-jobs,Musician,p6-wordnet
+p6-jobs-painter,p6-jobs,Painter,p6-wordnet
+p6-jobs-paramedic,p6-jobs,Paramedic,p6-wordnet
+p6-jobs-pharmacist,p6-jobs,Pharmacist,p6-wordnet
+p6-jobs-photographer,p6-jobs,Photographer,p6-wordnet
+p6-jobs-professor,p6-jobs,Professor,p6-wordnet
+p6-jobs-programmer,p6-jobs,Programmer,p6-wordnet
+p6-jobs-receptionist,p6-jobs,Receptionist,p6-wordnet
+p6-jobs-reporter,p6-jobs,Reporter,p6-wordnet
+p6-jobs-security-guard,p6-jobs,Security guard,p6-wordnet
+p6-jobs-shopkeeper,p6-jobs,Shopkeeper,p6-wordnet
+p6-jobs-surgeon,p6-jobs,Surgeon,p6-wordnet
+p6-jobs-technician,p6-jobs,Technician,p6-wordnet
+p6-jobs-translator,p6-jobs,Translator,p6-wordnet
+p6-jobs-truck-driver,p6-jobs,Truck driver,p6-wordnet
+p6-jobs-veterinarian,p6-jobs,Veterinarian,p6-wordnet
+p6-jobs-writer,p6-jobs,Writer,p6-wordnet
+p6-jobs-chauffeur,p6-jobs,Chauffeur,p6-wordnet
+p6-jobs-copywriter,p6-jobs,Copywriter,p6-wordnet
+p6-jobs-florist,p6-jobs,Florist,p6-wordnet
+p6-jobs-interpreter,p6-jobs,Interpreter,p6-wordnet
+p6-jobs-optician,p6-jobs,Optician,p6-wordnet
+p6-jobs-physiotherapist,p6-jobs,Physiotherapist,p6-wordnet
+p6-jobs-secretary,p6-jobs,Secretary,p6-wordnet
+p6-jobs-social-worker,p6-jobs,Social worker,p6-wordnet
+p6-jobs-welder,p6-jobs,Welder,p6-wordnet
+p6-jobs-fishmonger,p6-jobs,Fishmonger,p6-wordnet
+p6-jobs-locksmith,p6-jobs,Locksmith,p6-wordnet
+p6-jobs-machinist,p6-jobs,Machinist,p6-wordnet
+p6-jobs-typist,p6-jobs,Typist,p6-wordnet
+p6-household-appliances-refrigerator,p6-household-appliances,Refrigerator,p6-wordnet
+p6-household-appliances-microwave,p6-household-appliances,Microwave,p6-wordnet
+p6-household-appliances-iron,p6-household-appliances,Iron,p6-wordnet
+p6-household-appliances-washing-machine,p6-household-appliances,Washing machine,p6-wordnet
+p6-household-appliances-stove,p6-household-appliances,Stove,p6-wordnet
+p6-household-appliances-coffee-maker,p6-household-appliances,Coffee maker,p6-wordnet
+p6-household-appliances-clothes-dryer,p6-household-appliances,Clothes dryer,p6-wordnet
+p6-household-appliances-dishwasher,p6-household-appliances,Dishwasher,p6-wordnet
+p6-household-appliances-food-processor,p6-household-appliances,Food processor,p6-wordnet
+p6-household-appliances-oven,p6-household-appliances,Oven,p6-wordnet
+p6-household-appliances-rice-cooker,p6-household-appliances,Rice cooker,p6-wordnet
+p6-household-appliances-sewing-machine,p6-household-appliances,Sewing machine,p6-wordnet
+p6-household-appliances-toaster,p6-household-appliances,Toaster,p6-wordnet
+p6-household-appliances-vacuum-cleaner,p6-household-appliances,Vacuum cleaner,p6-wordnet
+p6-household-appliances-crimping-iron,p6-household-appliances,Crimping iron,p6-wordnet
+p6-household-appliances-curling-iron,p6-household-appliances,Curling iron,p6-wordnet
+p6-household-appliances-deep-freeze,p6-household-appliances,Deep-freeze,p6-wordnet
+p6-household-appliances-espresso-maker,p6-household-appliances,Espresso maker,p6-wordnet
+p6-household-appliances-fryer,p6-household-appliances,Fryer,p6-wordnet
+p6-household-appliances-handheld-vacuum,p6-household-appliances,Handheld vacuum,p6-wordnet
+p6-household-appliances-hot-plate,p6-household-appliances,Hot plate,p6-wordnet
+p6-household-appliances-ice-maker,p6-household-appliances,Ice maker,p6-wordnet
+p6-household-appliances-steam-iron,p6-household-appliances,Steam iron,p6-wordnet
+p6-household-appliances-toaster-oven,p6-household-appliances,Toaster oven,p6-wordnet
+p6-household-appliances-waffle-iron,p6-household-appliances,Waffle iron,p6-wordnet
+p6-household-appliances-broiler,p6-household-appliances,Broiler,p6-wordnet
+p6-household-appliances-donut-machine,p6-household-appliances,Donut machine,p6-wordnet
+p6-household-appliances-ironing-press,p6-household-appliances,Ironing press,p6-wordnet
+p6-household-appliances-rotisserie,p6-household-appliances,Rotisserie,p6-wordnet
+p6-household-appliances-spin-dryer,p6-household-appliances,Spin dryer,p6-wordnet
+p6-household-appliances-travel-iron,p6-household-appliances,Travel iron,p6-wordnet
+p6-household-appliances-mangle,p6-household-appliances,Mangle,p6-wordnet
+p6-household-appliances-serger,p6-household-appliances,Serger,p6-wordnet
+p6-household-appliances-trouser-press,p6-household-appliances,Trouser press,p6-wordnet
+p6-toys-ball,p6-toys,Ball,p6-wordnet
+p6-toys-doll,p6-toys,Doll,p6-wordnet
+p6-toys-kite,p6-toys,Kite,p6-wordnet
+p6-toys-spinning-top,p6-toys,Spinning top,p6-wordnet
+p6-toys-teddy-bear,p6-toys,Teddy bear,p6-wordnet
+p6-toys-balloon,p6-toys,Balloon,p6-wordnet
+p6-toys-beach-ball,p6-toys,Beach ball,p6-wordnet
+p6-toys-dollhouse,p6-toys,Dollhouse,p6-wordnet
+p6-toys-hula-hoop,p6-toys,Hula-hoop,p6-wordnet
+p6-toys-puppet,p6-toys,Puppet,p6-wordnet
+p6-toys-rattle,p6-toys,Rattle,p6-wordnet
+p6-toys-train-set,p6-toys,Train set,p6-wordnet
+p6-toys-yo-yo,p6-toys,Yo-yo,p6-wordnet
+p6-toys-box-kite,p6-toys,Box kite,p6-wordnet
+p6-toys-hand-puppet,p6-toys,Hand puppet,p6-wordnet
+p6-toys-kaleidoscope,p6-toys,Kaleidoscope,p6-wordnet
+p6-toys-paper-doll,p6-toys,Paper doll,p6-wordnet
+p6-toys-pinwheel,p6-toys,Pinwheel,p6-wordnet
+p6-toys-playhouse,p6-toys,Playhouse,p6-wordnet
+p6-toys-pogo-stick,p6-toys,Pogo stick,p6-wordnet
+p6-toys-rag-doll,p6-toys,Rag doll,p6-wordnet
+p6-toys-toy-soldier,p6-toys,Toy soldier,p6-wordnet
+p6-toys-water-pistol,p6-toys,Water pistol,p6-wordnet
+p6-toys-jack-in-the-box,p6-toys,Jack-in-the-box,p6-wordnet
+p6-toys-pinata,p6-toys,Pinata,p6-wordnet
+p6-toys-popgun,p6-toys,Popgun,p6-wordnet
+p6-toys-stick-horse,p6-toys,Stick horse,p6-wordnet
+p6-toys-whipping-top,p6-toys,Whipping top,p6-wordnet
+p6-toys-peg-top,p6-toys,Peg top,p6-wordnet
+p6-sports-equipment-cricket-bat,p6-sports-equipment,Cricket bat,p6-wordnet
+p6-sports-equipment-cricket-ball,p6-sports-equipment,Cricket ball,p6-wordnet
+p6-sports-equipment-basketball,p6-sports-equipment,Basketball,p6-wordnet
+p6-sports-equipment-hockey-stick,p6-sports-equipment,Hockey stick,p6-wordnet
+p6-sports-equipment-shuttlecock,p6-sports-equipment,Shuttlecock,p6-wordnet
+p6-sports-equipment-baseball,p6-sports-equipment,Baseball,p6-wordnet
+p6-sports-equipment-baseball-bat,p6-sports-equipment,Baseball bat,p6-wordnet
+p6-sports-equipment-baseball-glove,p6-sports-equipment,Baseball glove,p6-wordnet
+p6-sports-equipment-boxing-glove,p6-sports-equipment,Boxing glove,p6-wordnet
+p6-sports-equipment-golf-ball,p6-sports-equipment,Golf ball,p6-wordnet
+p6-sports-equipment-golf-club,p6-sports-equipment,Golf club,p6-wordnet
+p6-sports-equipment-dumbbell,p6-sports-equipment,Dumbbell,p6-wordnet
+p6-sports-equipment-barbell,p6-sports-equipment,Barbell,p6-wordnet
+p6-sports-equipment-ice-skate,p6-sports-equipment,Ice skate,p6-wordnet
+p6-sports-equipment-wicket,p6-sports-equipment,Wicket,p6-wordnet
+p6-sports-equipment-sports-mat,p6-sports-equipment,Sports mat,p6-wordnet
+p6-sports-equipment-batting-glove,p6-sports-equipment,Batting glove,p6-wordnet
+p6-sports-equipment-batting-helmet,p6-sports-equipment,Batting helmet,p6-wordnet
+p6-sports-equipment-catcher-s-mask,p6-sports-equipment,Catcher's mask,p6-wordnet
+p6-sports-equipment-climbing-helmet,p6-sports-equipment,Climbing helmet,p6-wordnet
+p6-sports-equipment-discus,p6-sports-equipment,Discus,p6-wordnet
+p6-sports-equipment-figure-skate,p6-sports-equipment,Figure skate,p6-wordnet
+p6-sports-equipment-golf-bag,p6-sports-equipment,Golf bag,p6-wordnet
+p6-sports-equipment-golf-glove,p6-sports-equipment,Golf glove,p6-wordnet
+p6-sports-equipment-horizontal-bar,p6-sports-equipment,Horizontal bar,p6-wordnet
+p6-sports-equipment-javelin,p6-sports-equipment,Javelin,p6-wordnet
+p6-sports-equipment-mouthpiece,p6-sports-equipment,Mouthpiece,p6-wordnet
+p6-sports-equipment-parallel-bars,p6-sports-equipment,Parallel bars,p6-wordnet
+p6-sports-equipment-roller-skate,p6-sports-equipment,Roller skate,p6-wordnet
+p6-sports-equipment-trampoline,p6-sports-equipment,Trampoline,p6-wordnet
+p6-sports-equipment-wrestling-mat,p6-sports-equipment,Wrestling mat,p6-wordnet
+p6-sports-equipment-balance-beam,p6-sports-equipment,Balance beam,p6-wordnet
+p6-sports-equipment-carabiner,p6-sports-equipment,Carabiner,p6-wordnet
+p6-sports-equipment-crampon,p6-sports-equipment,Crampon,p6-wordnet
+p6-sports-equipment-croquet-ball,p6-sports-equipment,Croquet ball,p6-wordnet
+p6-sports-equipment-croquet-mallet,p6-sports-equipment,Croquet mallet,p6-wordnet
+p6-sports-equipment-ice-ax,p6-sports-equipment,Ice ax,p6-wordnet
+p6-sports-equipment-inline-skate,p6-sports-equipment,Inline skate,p6-wordnet
+p6-sports-equipment-pommel-horse,p6-sports-equipment,Pommel horse,p6-wordnet
+p6-sports-equipment-polo-mallet,p6-sports-equipment,Polo mallet,p6-wordnet
+p6-sports-equipment-speed-skate,p6-sports-equipment,Speed skate,p6-wordnet
+p6-sports-equipment-golf-tee,p6-sports-equipment,Golf tee,p6-wordnet
+p6-sports-equipment-clay-pigeon,p6-sports-equipment,Clay pigeon,p6-wordnet
+p6-sports-equipment-nut-tool,p6-sports-equipment,Nut tool,p6-wordnet
+p6-sports-equipment-piton,p6-sports-equipment,Piton,p6-wordnet
+p6-sports-equipment-stall-bar,p6-sports-equipment,Stall bar,p6-wordnet
+p6-sports-equipment-sticht-plate,p6-sports-equipment,Sticht plate,p6-wordnet
+p6-containers-bag,p6-containers,Bag,p6-wordnet
+p6-containers-bottle,p6-containers,Bottle,p6-wordnet
+p6-containers-bowl,p6-containers,Bowl,p6-wordnet
+p6-containers-box,p6-containers,Box,p6-wordnet
+p6-containers-bucket,p6-containers,Bucket,p6-wordnet
+p6-containers-jar,p6-containers,Jar,p6-wordnet
+p6-containers-barrel,p6-containers,Barrel,p6-wordnet
+p6-containers-basket,p6-containers,Basket,p6-wordnet
+p6-containers-bin,p6-containers,Bin,p6-wordnet
+p6-containers-can,p6-containers,Can,p6-wordnet
+p6-containers-canister,p6-containers,Canister,p6-wordnet
+p6-containers-chest,p6-containers,Chest,p6-wordnet
+p6-containers-crate,p6-containers,Crate,p6-wordnet
+p6-containers-cup,p6-containers,Cup,p6-wordnet
+p6-containers-drawer,p6-containers,Drawer,p6-wordnet
+p6-containers-drum,p6-containers,Drum,p6-wordnet
+p6-containers-envelope,p6-containers,Envelope,p6-wordnet
+p6-containers-pot,p6-containers,Pot,p6-wordnet
+p6-containers-pouch,p6-containers,Pouch,p6-wordnet
+p6-containers-sack,p6-containers,Sack,p6-wordnet
+p6-containers-tank,p6-containers,Tank,p6-wordnet
+p6-containers-tin,p6-containers,Tin,p6-wordnet
+p6-containers-trunk,p6-containers,Trunk,p6-houseobj
+p6-containers-water-bottle,p6-containers,Water bottle,p6-houseobj
+p6-containers-ashcan,p6-containers,Ashcan,p6-wordnet
+p6-containers-basin,p6-containers,Basin,p6-wordnet
+p6-containers-bread-bin,p6-containers,Bread-bin,p6-wordnet
+p6-containers-caddy,p6-containers,Caddy,p6-wordnet
+p6-containers-cargo-container,p6-containers,Cargo container,p6-wordnet
+p6-containers-dispenser,p6-containers,Dispenser,p6-wordnet
+p6-containers-dumpster,p6-containers,Dumpster,p6-wordnet
+p6-containers-mailer,p6-containers,Mailer,p6-wordnet
+p6-containers-powder-horn,p6-containers,Powder horn,p6-wordnet
+p6-containers-saltcellar,p6-containers,Saltcellar,p6-wordnet
+p6-containers-savings-bank,p6-containers,Savings bank,p6-wordnet
+p6-containers-shaker,p6-containers,Shaker,p6-wordnet
+p6-containers-time-capsule,p6-containers,Time capsule,p6-wordnet
+p6-containers-tray,p6-containers,Tray,p6-wordnet
+p6-containers-tub,p6-containers,Tub,p6-wordnet
+p6-containers-wastepaper-basket,p6-containers,Wastepaper basket,p6-wordnet
+p6-containers-watering-can,p6-containers,Watering can,p6-wordnet
+p6-containers-bedpan,p6-containers,Bedpan,p6-wordnet
+p6-containers-beaker,p6-containers,Beaker,p6-wordnet
+p6-containers-churn,p6-containers,Churn,p6-wordnet
+p6-containers-creel,p6-containers,Creel,p6-wordnet
+p6-containers-etui,p6-containers,Etui,p6-wordnet
+p6-containers-ring-holder,p6-containers,Ring holder,p6-houseobj
+p6-containers-scuttle,p6-containers,Scuttle,p6-wordnet
+p6-containers-workbasket,p6-containers,Workbasket,p6-wordnet
+p6-containers-pyx,p6-containers,Pyx,p6-wordnet
+p6-containers-reliquary,p6-containers,Reliquary,p6-wordnet
+p6-containers-skep,p6-containers,Skep,p6-wordnet
+p6-pasta-shapes-fusilli,p6-pasta-shapes,Fusilli,p6-fusilli
+p6-cheeses-blue-cheese,p6-cheeses,Blue cheese,p6-wordnet
+p6-household-appliances-air-conditioner,p6-household-appliances,Air conditioner,p6-wordnet
+p6-household-appliances-fan,p6-household-appliances,Fan,p6-wordnet
+p6-household-appliances-blender,p6-household-appliances,Blender,p6-wordnet
+p6-household-appliances-water-heater,p6-household-appliances,Water heater,p6-wordnet
+p6-sports-equipment-badminton-racket,p6-sports-equipment,Badminton racket,p6-wordnet
+p6-sports-equipment-tennis-racket,p6-sports-equipment,Tennis racket,p6-wordnet
+p6-sports-equipment-tennis-ball,p6-sports-equipment,Tennis ball,p6-wordnet
+p6-sports-equipment-volleyball,p6-sports-equipment,Volleyball,p6-wordnet
+p6-sports-equipment-net,p6-sports-equipment,Net,p6-wordnet
+p6-sports-equipment-hockey-puck,p6-sports-equipment,Hockey puck,p6-wordnet
+p6-sports-equipment-skipping-rope,p6-sports-equipment,Skipping rope,p6-wordnet
+p6-toys-jigsaw-puzzle,p6-toys,Jigsaw puzzle,p6-wordnet
+p6-toys-hobbyhorse,p6-toys,Hobbyhorse,p6-wordnet
+p6-cheeses-paneer,p6-cheeses,Paneer,phase4-p4-dairy
+p6-cheeses-feta,p6-cheeses,Feta,phase4-p4-dairy
+p6-cheeses-halloumi,p6-cheeses,Halloumi,phase4-p4-dairy
+p6-toys-flying-disc,p6-toys,Flying disc,p6-wordnet
+p6-toys-marble,p6-toys,Marble,p6-wordnet
+p6-sports-equipment-football,p6-sports-equipment,Football,p6-wordnet
+p6-sports-equipment-table-tennis-bat,p6-sports-equipment,Table tennis bat,p6-wordnet
+p6-sports-equipment-punching-bag,p6-sports-equipment,Punching bag,p6-wordnet
+p6-sports-equipment-cricket-stump,p6-sports-equipment,Cricket stump,p6-wordnet
+p6-sports-equipment-goalpost,p6-sports-equipment,Goalpost,p6-wordnet
+p6-household-appliances-air-fryer,p6-household-appliances,Air fryer,casual-kitchen-tools
+p6-household-appliances-mixer-grinder,p6-household-appliances,Mixer grinder,casual-kitchen-tools
+p6-household-appliances-kettle,p6-household-appliances,Kettle,casual-kitchen-tools
+p6-household-appliances-pressure-cooker,p6-household-appliances,Pressure cooker,casual-kitchen-tools
+p6-household-appliances-wet-grinder,p6-household-appliances,Wet grinder,casual-kitchen-tools
+p6-household-appliances-sandwich-maker,p6-household-appliances,Sandwich maker,casual-kitchen-tools
+casual-clothing-burqa,casual-clothing,Burqa,p6-wordnet
+casual-clothing-kanzu,casual-clothing,Kanzu,p6-wordnet
+casual-clothing-peplos,casual-clothing,Peplos,p6-wordnet
+casual-clothing-scapular,casual-clothing,Scapular,p6-wordnet
+casual-clothing-straitjacket,casual-clothing,Straitjacket,p6-wordnet
+casual-clothing-sunsuit,casual-clothing,Sunsuit,p6-wordnet
+casual-clothing-swaddling-clothes,casual-clothing,Swaddling clothes,p6-wordnet
+casual-clothing-wet-suit,casual-clothing,Wet suit,p6-wordnet
+casual-drinks-birch-beer,casual-drinks,Birch beer,p6-wordnet
+casual-drinks-bitter-lemon,casual-drinks,Bitter lemon,p6-wordnet
+casual-drinks-cranberry-juice,casual-drinks,Cranberry juice,p6-wordnet
+casual-drinks-cream-soda,casual-drinks,Cream soda,p6-wordnet
+casual-drinks-decaffeinated-coffee,casual-drinks,Decaffeinated coffee,p6-wordnet
+casual-drinks-drip-coffee,casual-drinks,Drip coffee,p6-wordnet
+casual-drinks-egg-cream,casual-drinks,Egg cream,p6-wordnet
+casual-drinks-grapefruit-juice,casual-drinks,Grapefruit juice,p6-wordnet
+casual-drinks-iced-coffee,casual-drinks,Iced coffee,p6-wordnet
+casual-drinks-instant-coffee,casual-drinks,Instant coffee,p6-wordnet
+casual-drinks-orange-soda,casual-drinks,Orange soda,p6-wordnet
+casual-drinks-sarsaparilla,casual-drinks,Sarsaparilla,p6-wordnet
+casual-drinks-spring-water,casual-drinks,Spring water,p6-wordnet
+casual-drinks-turkish-coffee,casual-drinks,Turkish coffee,p6-wordnet
+casual-drinks-white-tea,casual-drinks,White tea,p6-wordnet
+casual-flowers-achimenes,casual-flowers,Achimenes,p6-wordnet
+casual-flowers-candytuft,casual-flowers,Candytuft,p6-wordnet
+casual-flowers-cineraria,casual-flowers,Cineraria,p6-wordnet
+casual-flowers-columbine,casual-flowers,Columbine,p6-wordnet
+casual-flowers-coneflower,casual-flowers,Coneflower,p6-wordnet
+casual-flowers-cornflower,casual-flowers,Cornflower,p6-wordnet
+casual-flowers-gazania,casual-flowers,Gazania,p6-wordnet
+casual-flowers-gentian,casual-flowers,Gentian,p6-wordnet
+casual-flowers-nigella,casual-flowers,Nigella,p6-wordnet
+casual-flowers-scabious,casual-flowers,Scabious,p6-wordnet
+casual-flowers-stock,casual-flowers,Stock,p6-wordnet
+casual-flowers-toadflax,casual-flowers,Toadflax,p6-wordnet
+casual-flowers-valerian,casual-flowers,Valerian,p6-wordnet
+casual-flowers-veronica,casual-flowers,Veronica,p6-wordnet
+casual-footwear-types-bootee,casual-footwear-types,Bootee,p6-wordnet
+casual-footwear-types-chopine,casual-footwear-types,Chopine,p6-wordnet
+casual-footwear-types-ghillie,casual-footwear-types,Ghillie,p6-wordnet
+casual-footwear-types-hip-boot,casual-footwear-types,Hip boot,p6-wordnet
+casual-footwear-types-overshoe,casual-footwear-types,Overshoe,p6-wordnet
+casual-footwear-types-riding-boot,casual-footwear-types,Riding boot,p6-wordnet
+casual-footwear-types-ski-boot,casual-footwear-types,Ski boot,p6-wordnet
+casual-footwear-types-slingback,casual-footwear-types,Slingback,p6-wordnet
+casual-fruits-ackee,casual-fruits,Ackee,p6-wordnet
+casual-fruits-anchovy-pear,casual-fruits,Anchovy pear,p6-wordnet
+casual-fruits-cocoa-plum,casual-fruits,Cocoa plum,p6-wordnet
+casual-fruits-elderberry,casual-fruits,Elderberry,p6-wordnet
+casual-fruits-garambulla,casual-fruits,Garambulla,p6-wordnet
+casual-fruits-genip,casual-fruits,Genip,p6-wordnet
+casual-fruits-genipap,casual-fruits,Genipap,p6-wordnet
+casual-fruits-ketembilla,casual-fruits,Ketembilla,p6-wordnet
+casual-fruits-kiwano,casual-fruits,Kiwano,p6-wordnet
+casual-fruits-korlan,casual-fruits,Korlan,p6-wordnet
+casual-fruits-marang,casual-fruits,Marang,p6-wordnet
+casual-fruits-medlar,casual-fruits,Medlar,p6-wordnet
+casual-fruits-plumcot,casual-fruits,Plumcot,p6-wordnet
+casual-fruits-pulasan,casual-fruits,Pulasan,p6-wordnet
+casual-fruits-quandong,casual-fruits,Quandong,p6-wordnet
+casual-fruits-sorb,casual-fruits,Sorb,p6-wordnet
+casual-fruits-tangelo,casual-fruits,Tangelo,p6-wordnet
+casual-instruments-barrel-organ,casual-instruments,Barrel organ,p6-wordnet
+casual-instruments-calliope,casual-instruments,Calliope,p6-wordnet
+casual-instruments-clavichord,casual-instruments,Clavichord,p6-wordnet
+casual-instruments-dulcimer,casual-instruments,Dulcimer,p6-wordnet
+casual-instruments-hurdy-gurdy,casual-instruments,Hurdy gurdy,p6-wordnet
+casual-instruments-jew-s-harp,casual-instruments,Jew's harp,p6-wordnet
+casual-instruments-kazoo,casual-instruments,Kazoo,p6-wordnet
+casual-instruments-lagerphone,casual-instruments,Lagerphone,p6-wordnet
+casual-instruments-post-horn,casual-instruments,Post horn,p6-wordnet
+casual-instruments-psaltery,casual-instruments,Psaltery,p6-wordnet
+casual-instruments-rain-stick,casual-instruments,Rain stick,p6-wordnet
+casual-instruments-whistle,casual-instruments,Whistle,p6-wordnet
+casual-kitchen-chakli-maker,casual-kitchen,Chakli maker,p6-houseobj
+casual-kitchen-gas-stove-lighter,casual-kitchen,Gas stove lighter,p6-houseobj
+casual-kitchen-idli-plate,casual-kitchen,Idli plate,p6-houseobj
+casual-kitchen-lota,casual-kitchen,Lota,p6-houseobj
+casual-kitchen-lunch-box,casual-kitchen,Lunch box,p6-houseobj
+casual-kitchen-oil-dispenser-bottle,casual-kitchen,Oil dispenser bottle,p6-houseobj
+casual-kitchen-pickle-jar,casual-kitchen,Pickle jar,p6-houseobj
+casual-kitchen-spice-box,casual-kitchen,Spice box,p6-houseobj
+casual-kitchen-storage-jar,casual-kitchen,Storage jar,p6-houseobj
+casual-kitchen-tea-strainer,casual-kitchen,Tea strainer,p6-houseobj
+casual-kitchen-baster,casual-kitchen,Baster,p6-wordnet
+casual-kitchen-cheese-cutter,casual-kitchen,Cheese cutter,p6-wordnet
+casual-kitchen-cookie-cutter,casual-kitchen,Cookie cutter,p6-wordnet
+casual-kitchen-eggcup,casual-kitchen,Eggcup,p6-wordnet
+casual-kitchen-hot-plate,casual-kitchen,Hot plate,p6-wordnet
+casual-kitchen-ice-maker,casual-kitchen,Ice maker,p6-wordnet
+casual-kitchen-icing-syringe,casual-kitchen,Icing syringe,p6-wordnet
+casual-kitchen-mincer,casual-kitchen,Mincer,p6-wordnet
+casual-kitchen-ricer,casual-kitchen,Ricer,p6-wordnet
+casual-kitchen-saucer,casual-kitchen,Saucer,p6-wordnet
+casual-kitchen-sausage-stuffer,casual-kitchen,Sausage stuffer,p6-wordnet
+casual-kitchen-spork,casual-kitchen,Spork,p6-wordnet
+casual-kitchen-tea-ball,casual-kitchen,Tea ball,p6-wordnet
+casual-kitchen-toaster-oven,casual-kitchen,Toaster oven,p6-wordnet
+casual-kitchen-waffle-iron,casual-kitchen,Waffle iron,p6-wordnet
+casual-spices-herbs-angelica,casual-spices-herbs,Angelica,p6-wordnet
+casual-spices-herbs-borage,casual-spices-herbs,Borage,p6-wordnet
+casual-spices-herbs-five-spice-powder,casual-spices-herbs,Five spice powder,p6-wordnet
+casual-spices-herbs-sweet-cicely,casual-spices-herbs,Sweet cicely,p6-wordnet
+casual-spices-herbs-sweet-woodruff,casual-spices-herbs,Sweet woodruff,p6-wordnet
+casual-sports-camel-racing,casual-sports,Camel racing,p6-wordnet
+casual-sports-electronic-sports,casual-sports,Electronic sports,p6-wordnet
+casual-sports-quadball,casual-sports,Quadball,p6-wordnet
+casual-sports-ski-jumping,casual-sports,Ski jumping,p6-wordnet
+casual-sports-tetherball,casual-sports,Tetherball,p6-wordnet
+casual-sports-tobogganing,casual-sports,Tobogganing,p6-wordnet
+casual-stationery-items-fabric-glue,casual-stationery-items,Fabric glue,p6-houseobj
+casual-stationery-items-charcoal,casual-stationery-items,Charcoal,p6-wordnet
+casual-stationery-items-drawing-chalk,casual-stationery-items,Drawing chalk,p6-wordnet
+casual-stationery-items-fineliner-pen,casual-stationery-items,Fineliner pen,p6-wordnet
+casual-stationery-items-laid-paper,casual-stationery-items,Laid paper,p6-wordnet
+casual-stationery-items-ledger-paper,casual-stationery-items,Ledger paper,p6-wordnet
+casual-stationery-items-letterhead,casual-stationery-items,Letterhead,p6-wordnet
+casual-stationery-items-onionskin,casual-stationery-items,Onionskin,p6-wordnet
+casual-stationery-items-quill,casual-stationery-items,Quill,p6-wordnet
+casual-stationery-items-slate-pencil,casual-stationery-items,Slate pencil,p6-wordnet
+casual-stationery-items-tailor-s-chalk,casual-stationery-items,Tailor's chalk,p6-wordnet
+casual-stationery-items-typewriter-paper,casual-stationery-items,Typewriter paper,p6-wordnet
+casual-stationery-items-vellum,casual-stationery-items,Vellum,p6-wordnet
+casual-stationery-items-wove-paper,casual-stationery-items,Wove paper,p6-wordnet
+casual-vegetables-beet-green,casual-vegetables,Beet green,p6-wordnet
+casual-vegetables-bermuda-onion,casual-vegetables,Bermuda onion,p6-wordnet
+casual-vegetables-cardoon,casual-vegetables,Cardoon,p6-wordnet
+casual-vegetables-chickpea,casual-vegetables,Chickpea,p6-wordnet
+casual-vegetables-lamb-s-quarter,casual-vegetables,Lamb's-quarter,p6-wordnet
+casual-vegetables-lentil,casual-vegetables,Lentil,p6-wordnet
+casual-vegetables-parsley-root,casual-vegetables,Parsley root,p6-wordnet
+casual-vegetables-pearl-onion,casual-vegetables,Pearl onion,p6-wordnet
+casual-vegetables-salsify,casual-vegetables,Salsify,p6-wordnet
+casual-vegetables-sorrel,casual-vegetables,Sorrel,p6-wordnet
+casual-vegetables-tomatillo,casual-vegetables,Tomatillo,p6-wordnet
+casual-vegetables-truffle,casual-vegetables,Truffle,p6-wordnet
+casual-vehicles-bloodmobile,casual-vehicles,Bloodmobile,p6-wordnet
+casual-vehicles-hot-rod,casual-vehicles,Hot rod,p6-wordnet
+casual-vehicles-minicar,casual-vehicles,Minicar,p6-wordnet
+casual-vehicles-mountain-bike,casual-vehicles,Mountain bike,p6-wordnet
+casual-vehicles-roadster,casual-vehicles,Roadster,p6-wordnet
+casual-vehicles-stock-car,casual-vehicles,Stock car,p6-wordnet
+casual-vehicles-velocipede,casual-vehicles,Velocipede,p6-wordnet
+p4-bags-jute-bag,p4-bags,Jute bag,p6-houseobj
+p4-bags-seal-bag,p4-bags,Seal bag,p6-houseobj
+p4-bags-body-bag,p4-bags,Body bag,p6-wordnet
+p4-bags-golf-bag,p4-bags,Golf bag,p6-wordnet
+p4-bags-mailbag,p4-bags,Mailbag,p6-wordnet
+p4-bags-plastic-bag,p4-bags,Plastic bag,p6-wordnet
+p4-bags-pouch,p4-bags,Pouch,p6-wordnet
+p4-bags-sack,p4-bags,Sack,p6-wordnet
+p4-bags-sandbag,p4-bags,Sandbag,p6-wordnet
+p4-bags-toilet-bag,p4-bags,Toilet bag,p6-wordnet
+p4-birds-cuckoo,p4-birds,Cuckoo,p6-wordnet
+p4-birds-guan,p4-birds,Guan,p6-wordnet
+p4-birds-hawk,p4-birds,Hawk,p6-wordnet
+p4-birds-kea,p4-birds,Kea,p6-wordnet
+p4-birds-kiwi,p4-birds,Kiwi,p6-wordnet
+p4-birds-lory,p4-birds,Lory,p6-wordnet
+p4-birds-macaw,p4-birds,Macaw,p6-wordnet
+p4-birds-motmot,p4-birds,Motmot,p6-wordnet
+p4-birds-rhea,p4-birds,Rhea,p6-wordnet
+p4-birds-swift,p4-birds,Swift,p6-wordnet
+p4-birds-tody,p4-birds,Tody,p6-wordnet
+p4-birds-trogon,p4-birds,Trogon,p6-wordnet
+p4-birds-wren,p4-birds,Wren,p6-wordnet
+p4-board-games-halma,p4-board-games,Halma,p6-wordnet
+p4-board-games-mahjong,p4-board-games,Mahjong,p6-wordnet
+p4-board-games-tic-tac-toe,p4-board-games,Tic-tac-toe,p6-wordnet
+p4-breads-anadama-bread,p4-breads,Anadama bread,p6-wordnet
+p4-breads-bap,p4-breads,Bap,p6-wordnet
+p4-breads-barmbrack,p4-breads,Barmbrack,p6-wordnet
+p4-breads-breadstick,p4-breads,Breadstick,p6-wordnet
+p4-breads-challah,p4-breads,Challah,p6-wordnet
+p4-breads-cinnamon-bread,p4-breads,Cinnamon bread,p6-wordnet
+p4-breads-cracked-wheat-bread,p4-breads,Cracked-wheat bread,p6-wordnet
+p4-breads-crouton,p4-breads,Crouton,p6-wordnet
+p4-breads-flatbread,p4-breads,Flatbread,p6-wordnet
+p4-breads-matzo,p4-breads,Matzo,p6-wordnet
+p4-breads-onion-bread,p4-breads,Onion bread,p6-wordnet
+p4-breads-pretzel,p4-breads,Pretzel,p6-wordnet
+p4-breads-raisin-bread,p4-breads,Raisin bread,p6-wordnet
+p4-breads-salt-rising-bread,p4-breads,Salt-rising bread,p6-wordnet
+p4-breads-scone,p4-breads,Scone,p6-wordnet
+p4-breads-zwieback,p4-breads,Zwieback,p6-wordnet
+p4-card-games-all-fours,p4-card-games,All fours,p6-wordnet
+p4-card-games-beggar-my-neighbor,p4-card-games,Beggar-my-neighbor,p6-wordnet
+p4-card-games-canfield,p4-card-games,Canfield,p6-wordnet
+p4-card-games-casino,p4-card-games,Casino,p6-wordnet
+p4-card-games-cinch,p4-card-games,Cinch,p6-wordnet
+p4-card-games-ecarte,p4-card-games,Ecarte,p6-wordnet
+p4-card-games-faro,p4-card-games,Faro,p6-wordnet
+p4-card-games-michigan,p4-card-games,Michigan,p6-wordnet
+p4-card-games-pitch,p4-card-games,Pitch,p6-wordnet
+p4-card-games-russian-bank,p4-card-games,Russian bank,p6-wordnet
+p4-card-games-stud,p4-card-games,Stud,p6-wordnet
+p4-cleaning-coconut-broom,p4-cleaning,Coconut broom,p6-houseobj
+p4-cleaning-spray-bottle,p4-cleaning,Spray bottle,p6-houseobj
+p4-cleaning-backpack-vacuum-cleaner,p4-cleaning,Backpack vacuum cleaner,p6-wordnet
+p4-cleaning-dustmop,p4-cleaning,Dustmop,p6-wordnet
+p4-cleaning-handheld-vacuum,p4-cleaning,Handheld vacuum,p6-wordnet
+p4-cleaning-push-broom,p4-cleaning,Push broom,p6-wordnet
+p4-cleaning-sponge-mop,p4-cleaning,Sponge mop,p6-wordnet
+p4-dairy-brick-cheese,p4-dairy,Brick cheese,p6-wordnet
+p4-dairy-brown-butter,p4-dairy,Brown butter,p6-wordnet
+p4-dairy-camembert,p4-dairy,Camembert,p6-wordnet
+p4-dairy-edam,p4-dairy,Edam,p6-wordnet
+p4-dairy-frozen-yogurt,p4-dairy,Frozen yogurt,p6-wordnet
+p4-dairy-goat-cheese,p4-dairy,Goat cheese,p6-wordnet
+p4-dairy-half-and-half,p4-dairy,Half-and-half,p6-wordnet
+p4-dairy-heavy-cream,p4-dairy,Heavy cream,p6-wordnet
+p4-dairy-limburger,p4-dairy,Limburger,p6-wordnet
+p4-dairy-low-fat-milk,p4-dairy,Low-fat milk,p6-wordnet
+p4-dairy-muenster,p4-dairy,Muenster,p6-wordnet
+p4-dairy-skim-milk,p4-dairy,Skim milk,p6-wordnet
+p4-dairy-string-cheese,p4-dairy,String cheese,p6-wordnet
+p4-dairy-swiss-cheese,p4-dairy,Swiss cheese,p6-wordnet
+p4-dairy-whole-milk,p4-dairy,Whole milk,p6-wordnet
+p4-dairy-yak-butter,p4-dairy,Yak butter,p6-wordnet
+p4-dairy-yak-s-milk,p4-dairy,Yak's milk,p6-wordnet
+p4-dog-breeds-great-pyrenees,p4-dog-breeds,Great Pyrenees,p6-wordnet
+p4-dog-breeds-keeshond,p4-dog-breeds,Keeshond,p6-wordnet
+p4-dog-breeds-leonberger,p4-dog-breeds,Leonberger,p6-wordnet
+p4-dog-breeds-maltese-dog,p4-dog-breeds,Maltese dog,p6-wordnet
+p4-dog-breeds-newfoundland,p4-dog-breeds,Newfoundland,p6-wordnet
+p4-dog-breeds-pekingese,p4-dog-breeds,Pekingese,p6-wordnet
+p4-fish-albacore,p4-fish,Albacore,p6-wordnet
+p4-fish-bluefin,p4-fish,Bluefin,p6-wordnet
+p4-fish-chinook,p4-fish,Chinook,p6-wordnet
+p4-fish-cisco,p4-fish,Cisco,p6-wordnet
+p4-fish-coho,p4-fish,Coho,p6-wordnet
+p4-fish-herring,p4-fish,Herring,p6-wordnet
+p4-fish-mullet,p4-fish,Mullet,p6-wordnet
+p4-fish-northern-snakehead,p4-fish,Northern snakehead,p6-wordnet
+p4-fish-redfish,p4-fish,Redfish,p6-wordnet
+p4-fish-saury,p4-fish,Saury,p6-wordnet
+p4-fish-sea-bass,p4-fish,Sea bass,p6-wordnet
+p4-fish-shad,p4-fish,Shad,p6-wordnet
+p4-fish-sockeye,p4-fish,Sockeye,p6-wordnet
+p4-fish-sole,p4-fish,Sole,p6-wordnet
+p4-fish-whitebait,p4-fish,Whitebait,p6-wordnet
+p4-fish-whitefish,p4-fish,Whitefish,p6-wordnet
+p4-furniture-locker,p4-furniture,Locker,p6-houseobj
+p4-furniture-booth,p4-furniture,Booth,p6-wordnet
+p4-furniture-cabinet,p4-furniture,Cabinet,p6-wordnet
+p4-furniture-cradle,p4-furniture,Cradle,p6-wordnet
+p4-furniture-crib,p4-furniture,Crib,p6-wordnet
+p4-furniture-lowboy,p4-furniture,Lowboy,p6-wordnet
+p4-furniture-minibar,p4-furniture,Minibar,p6-wordnet
+p4-furniture-sectional,p4-furniture,Sectional,p6-wordnet
+p4-furniture-wall-unit,p4-furniture,Wall unit,p6-wordnet
+p4-furniture-washstand,p4-furniture,Washstand,p6-wordnet
+p4-gemstones-almandine,p4-gemstones,Almandine,p6-wordnet
+p4-gemstones-andradite,p4-gemstones,Andradite,p6-wordnet
+p4-gemstones-black-opal,p4-gemstones,Black opal,p6-wordnet
+p4-gemstones-chalcedony,p4-gemstones,Chalcedony,p6-wordnet
+p4-gemstones-chrysoberyl,p4-gemstones,Chrysoberyl,p6-wordnet
+p4-gemstones-demantoid,p4-gemstones,Demantoid,p6-wordnet
+p4-gemstones-fire-opal,p4-gemstones,Fire opal,p6-wordnet
+p4-gemstones-hiddenite,p4-gemstones,Hiddenite,p6-wordnet
+p4-gemstones-jasper,p4-gemstones,Jasper,p6-wordnet
+p4-gemstones-moss-agate,p4-gemstones,Moss agate,p6-wordnet
+p4-gemstones-pyrope,p4-gemstones,Pyrope,p6-wordnet
+p4-gemstones-rhodolite,p4-gemstones,Rhodolite,p6-wordnet
+p4-gemstones-sard,p4-gemstones,Sard,p6-wordnet
+p4-gemstones-sardonyx,p4-gemstones,Sardonyx,p6-wordnet
+p4-gemstones-star-sapphire,p4-gemstones,Star sapphire,p6-wordnet
+p4-grooming-cotton-buds,p4-grooming,Cotton buds,p6-houseobj
+p4-grooming-hair-clip,p4-grooming,Hair clip,p6-houseobj
+p4-grooming-powder-puff,p4-grooming,Powder puff,p6-houseobj
+p4-hand-tools-bevel,p4-hand-tools,Bevel,p6-wordnet
+p4-hand-tools-bodkin,p4-hand-tools,Bodkin,p6-wordnet
+p4-hand-tools-burnisher,p4-hand-tools,Burnisher,p6-wordnet
+p4-hand-tools-dibble,p4-hand-tools,Dibble,p6-wordnet
+p4-hand-tools-graver,p4-hand-tools,Graver,p6-wordnet
+p4-hand-tools-hoof-pick,p4-hand-tools,Hoof pick,p6-wordnet
+p4-hand-tools-marlinespike,p4-hand-tools,Marlinespike,p6-wordnet
+p4-hand-tools-miter-box,p4-hand-tools,Miter box,p6-wordnet
+p4-hand-tools-pipe-cutter,p4-hand-tools,Pipe cutter,p6-wordnet
+p4-hand-tools-pitchfork,p4-hand-tools,Pitchfork,p6-wordnet
+p4-hand-tools-plumber-s-snake,p4-hand-tools,Plumber's snake,p6-wordnet
+p4-hand-tools-plunger,p4-hand-tools,Plunger,p6-wordnet
+p4-hand-tools-scraper,p4-hand-tools,Scraper,p6-wordnet
+p4-hand-tools-shovel,p4-hand-tools,Shovel,p6-wordnet
+p4-hand-tools-square,p4-hand-tools,Square,p6-wordnet
+p4-hand-tools-straightedge,p4-hand-tools,Straightedge,p6-wordnet
+p4-hand-tools-tire-iron,p4-hand-tools,Tire iron,p6-wordnet
+p4-hand-tools-trowel,p4-hand-tools,Trowel,p6-wordnet
+p4-hand-tools-weeder,p4-hand-tools,Weeder,p6-wordnet
+p4-hand-tools-wire-stripper,p4-hand-tools,Wire stripper,p6-wordnet
+p4-headwear-bearskin,p4-headwear,Bearskin,p6-wordnet
+p4-headwear-biggin,p4-headwear,Biggin,p6-wordnet
+p4-headwear-biretta,p4-headwear,Biretta,p6-wordnet
+p4-headwear-boater,p4-headwear,Boater,p6-wordnet
+p4-headwear-cowl,p4-headwear,Cowl,p6-wordnet
+p4-headwear-dunce-cap,p4-headwear,Dunce cap,p6-wordnet
+p4-headwear-fur-hat,p4-headwear,Fur hat,p6-wordnet
+p4-headwear-glengarry,p4-headwear,Glengarry,p6-wordnet
+p4-headwear-kepi,p4-headwear,Kepi,p6-wordnet
+p4-headwear-mobcap,p4-headwear,Mobcap,p6-wordnet
+p4-headwear-mortarboard,p4-headwear,Mortarboard,p6-wordnet
+p4-headwear-nightcap,p4-headwear,Nightcap,p6-wordnet
+p4-headwear-ski-cap,p4-headwear,Ski cap,p6-wordnet
+p4-headwear-tiara,p4-headwear,Tiara,p6-wordnet
+p4-headwear-wimple,p4-headwear,Wimple,p6-wordnet
+p4-insects-gnat,p4-insects,Gnat,p6-wordnet
+p4-insects-leaf-miner,p4-insects,Leaf miner,p6-wordnet
+p4-insects-web-spinner,p4-insects,Web spinner,p6-wordnet
+p4-jewellery-bead,p4-jewellery,Bead,p6-wordnet
+p4-jewellery-engagement-ring,p4-jewellery,Engagement ring,p6-wordnet
+p4-jewellery-mourning-ring,p4-jewellery,Mourning ring,p6-wordnet
+p4-jewellery-pendant-earring,p4-jewellery,Pendant earring,p6-wordnet
+p4-jewellery-scatter-pin,p4-jewellery,Scatter pin,p6-wordnet
+p4-jewellery-stickpin,p4-jewellery,Stickpin,p6-wordnet
+p4-jewellery-tie-clip,p4-jewellery,Tie clip,p6-wordnet
+p4-jewellery-tie-tack,p4-jewellery,Tie tack,p6-wordnet
+p4-jewellery-wedding-ring,p4-jewellery,Wedding ring,p6-wordnet
+p4-nuts-seeds-beechnut,p4-nuts-seeds,Beechnut,p6-wordnet
+p4-nuts-seeds-black-walnut,p4-nuts-seeds,Black walnut,p6-wordnet
+p4-nuts-seeds-bunya-bunya,p4-nuts-seeds,Bunya bunya,p6-wordnet
+p4-nuts-seeds-butternut,p4-nuts-seeds,Butternut,p6-wordnet
+p4-nuts-seeds-chincapin,p4-nuts-seeds,Chincapin,p6-wordnet
+p4-nuts-seeds-hickory-nut,p4-nuts-seeds,Hickory nut,p6-wordnet
+p4-nuts-seeds-quandong-nut,p4-nuts-seeds,Quandong nut,p6-wordnet
+p4-pulses-black-bean,p4-pulses,Black bean,p6-wordnet
+p4-pulses-flageolet,p4-pulses,Flageolet,p6-wordnet
+p4-pulses-marrowfat-pea,p4-pulses,Marrowfat pea,p6-wordnet
+p4-reptiles-adder,p4-reptiles,Adder,p6-wordnet
+p4-reptiles-blind-snake,p4-reptiles,Blind snake,p6-wordnet
+p4-reptiles-caiman,p4-reptiles,Caiman,p6-wordnet
+p4-reptiles-cooter,p4-reptiles,Cooter,p6-wordnet
+p4-reptiles-false-gavial,p4-reptiles,False gavial,p6-wordnet
+p4-reptiles-mamba,p4-reptiles,Mamba,p6-wordnet
+p4-reptiles-racer,p4-reptiles,Racer,p6-wordnet
+p4-reptiles-sea-snake,p4-reptiles,Sea snake,p6-wordnet
+p4-reptiles-slider,p4-reptiles,Slider,p6-wordnet
+p4-sauces-anchovy-sauce,p4-sauces,Anchovy sauce,p6-wordnet
+p4-sauces-b-arnaise,p4-sauces,Béarnaise,p6-wordnet
+p4-sauces-bordelaise,p4-sauces,Bordelaise,p6-wordnet
+p4-sauces-bread-sauce,p4-sauces,Bread sauce,p6-wordnet
+p4-sauces-caper-sauce,p4-sauces,Caper sauce,p6-wordnet
+p4-sauces-chocolate-sauce,p4-sauces,Chocolate sauce,p6-wordnet
+p4-sauces-cocktail-sauce,p4-sauces,Cocktail sauce,p6-wordnet
+p4-sauces-gravy,p4-sauces,Gravy,p6-wordnet
+p4-sauces-mole,p4-sauces,Mole,p6-wordnet
+p4-sauces-mushroom-sauce,p4-sauces,Mushroom sauce,p6-wordnet
+p4-sauces-pepper-sauce,p4-sauces,Pepper sauce,p6-wordnet
+p4-sauces-plum-sauce,p4-sauces,Plum sauce,p6-wordnet
+p4-sauces-r-moulade-sauce,p4-sauces,Rémoulade sauce,p6-wordnet
+p4-sauces-soubise,p4-sauces,Soubise,p6-wordnet
+p4-sauces-wine-sauce,p4-sauces,Wine sauce,p6-wordnet
+p4-sauces-demi-glace,p4-sauces,Demi-glace,p6-wordnet
+p4-trees-alder,p4-trees,Alder,p6-wordnet
+p4-trees-beech,p4-trees,Beech,p6-wordnet
+p4-trees-dhak,p4-trees,Dhak,p6-wordnet
+p4-trees-ebony,p4-trees,Ebony,p6-wordnet
+p4-trees-elm,p4-trees,Elm,p6-wordnet
+p4-trees-hazel,p4-trees,Hazel,p6-wordnet
+p4-trees-linden,p4-trees,Linden,p6-wordnet
+p4-trees-padauk,p4-trees,Padauk,p6-wordnet
+p4-trees-sissoo,p4-trees,Sissoo,p6-wordnet
+p4-trees-tipu,p4-trees,Tipu,p6-wordnet
+p5-trousers-shorts-distressed-jeans,p5-trousers-shorts,Distressed jeans,p6-wordnet
+p5-trousers-shorts-hot-pants,p5-trousers-shorts,Hot pants,p6-wordnet
+p5-trousers-shorts-lederhosen,p5-trousers-shorts,Lederhosen,p6-wordnet
+p5-trousers-shorts-pantaloon,p5-trousers-shorts,Pantaloon,p6-wordnet
+p5-trousers-shorts-pedal-pushers,p5-trousers-shorts,Pedal pushers,p6-wordnet
+p5-trousers-shorts-ski-pants,p5-trousers-shorts,Ski pants,p6-wordnet
+p5-trousers-shorts-slacks,p5-trousers-shorts,Slacks,p6-wordnet
+p5-trousers-shorts-stretch-pants,p5-trousers-shorts,Stretch pants,p6-wordnet
+p5-trousers-shorts-trews,p5-trousers-shorts,Trews,p6-wordnet
+casual-indian-snacks-aval-mixture,casual-indian-snacks,Aval Mixture,p6-recipes
+casual-indian-snacks-beguni,casual-indian-snacks,Beguni,p6-recipes
+casual-indian-snacks-chinese-bhel,casual-indian-snacks,Chinese Bhel,p6-recipes
+casual-indian-snacks-dahi-gujiya,casual-indian-snacks,Dahi Gujiya,p6-recipes
+casual-indian-snacks-dahi-vada,casual-indian-snacks,Dahi Vada,p6-recipes
+casual-indian-snacks-dal-fara,casual-indian-snacks,Dal Fara,p6-recipes
+casual-indian-snacks-egg-pakora,casual-indian-snacks,Egg Pakora,p6-recipes
+casual-indian-snacks-gur-paare,casual-indian-snacks,Gur Paare,p6-recipes
+casual-indian-snacks-keerai-vadai,casual-indian-snacks,Keerai Vadai,p6-recipes
+casual-indian-snacks-macher-chop,casual-indian-snacks,Macher Chop,p6-recipes
+casual-indian-snacks-makai-dhokla,casual-indian-snacks,Makai Dhokla,p6-recipes
+casual-indian-snacks-matar-samosa,casual-indian-snacks,Matar Samosa,p6-recipes
+casual-indian-snacks-nankhatai,casual-indian-snacks,Nankhatai,p6-recipes
+casual-indian-snacks-palak-pakora,casual-indian-snacks,Palak Pakora,p6-recipes
+casual-indian-snacks-panjiri,casual-indian-snacks,Panjiri,p6-recipes
+casual-indian-snacks-ram-ladoo,casual-indian-snacks,Ram Ladoo,p6-recipes
+casual-indian-snacks-rava-chakli,casual-indian-snacks,Rava Chakli,p6-recipes
+casual-indian-snacks-uppu-seedai,casual-indian-snacks,Uppu Seedai,p6-recipes
+casual-indian-snacks-utanki,casual-indian-snacks,Utanki,p6-recipes
+casual-indian-sweets-aam-papad,casual-indian-sweets,Aam Papad,p6-recipes
+casual-indian-sweets-badam-halwa,casual-indian-sweets,Badam Halwa,p6-recipes
+casual-indian-sweets-badam-burfi,casual-indian-sweets,Badam Burfi,p6-recipes
+casual-indian-sweets-besan-halwa,casual-indian-sweets,Besan Halwa,p6-recipes
+casual-indian-sweets-chalimidi,casual-indian-sweets,Chalimidi,p6-recipes
+casual-indian-sweets-dry-jamun,casual-indian-sweets,Dry Jamun,p6-recipes
+casual-indian-sweets-fruit-custard,casual-indian-sweets,Fruit Custard,p6-recipes
+casual-indian-sweets-gil-e-firdaus,casual-indian-sweets,Gil-E-Firdaus,p6-recipes
+casual-indian-sweets-habshi-halwa,casual-indian-sweets,Habshi Halwa,p6-recipes
+casual-indian-sweets-hayagreeva,casual-indian-sweets,Hayagreeva,p6-recipes
+casual-indian-sweets-kalkandu,casual-indian-sweets,Kalkandu,p6-recipes
+casual-indian-sweets-lapsi,casual-indian-sweets,Lapsi,p6-recipes
+casual-indian-sweets-makhan-bada,casual-indian-sweets,Makhan Bada,p6-recipes
+casual-indian-sweets-mishti-doi,casual-indian-sweets,Mishti Doi,p6-recipes
+casual-indian-sweets-mohan-bhog,casual-indian-sweets,Mohan Bhog,p6-recipes
+casual-indian-sweets-nungu-payasam,casual-indian-sweets,Nungu Payasam,p6-recipes
+casual-indian-sweets-pista-burfi,casual-indian-sweets,Pista Burfi,p6-recipes
+casual-indian-sweets-ragi-halbai,casual-indian-sweets,Ragi Halbai,p6-recipes
+casual-indian-sweets-sajjappa,casual-indian-sweets,Sajjappa,p6-recipes
+casual-indian-sweets-sakkare-achhu,casual-indian-sweets,Sakkare Achhu,p6-recipes
+casual-indian-sweets-sheer-khurma,casual-indian-sweets,Sheer Khurma,p6-recipes
+casual-indian-sweets-surul-appam,casual-indian-sweets,Surul Appam,p6-recipes
+casual-indian-sweets-thengai-poli,casual-indian-sweets,Thengai Poli,p6-recipes
+casual-indian-sweets-zarda-pulav,casual-indian-sweets,Zarda Pulav,p6-recipes
+food-south-breakfast-aval-upma,food-south-breakfast,Aval Upma,p6-recipes
+food-south-breakfast-egg-dosa,food-south-breakfast,Egg Dosa,p6-recipes
+food-south-breakfast-gojju-avalakki,food-south-breakfast,Gojju Avalakki,p6-recipes
+food-south-breakfast-idli-upma,food-south-breakfast,Idli Upma,p6-recipes
+food-south-breakfast-jackfruit-idli,food-south-breakfast,Jackfruit Idli,p6-recipes
+food-south-breakfast-lemon-sevai,food-south-breakfast,Lemon Sevai,p6-recipes
+food-south-breakfast-mangalore-buns,food-south-breakfast,Mangalore Buns,p6-recipes
+food-south-breakfast-menthya-dose,food-south-breakfast,Menthya Dose,p6-recipes
+food-south-breakfast-onion-rava-dosa,food-south-breakfast,Onion Rava Dosa,p6-recipes
+food-south-breakfast-ragi-appam,food-south-breakfast,Ragi Appam,p6-recipes
+food-south-breakfast-ragi-kanji,food-south-breakfast,Ragi Kanji,p6-recipes
+food-south-breakfast-rava-pongal,food-south-breakfast,Rava Pongal,p6-recipes
+food-south-breakfast-rava-vada,food-south-breakfast,Rava Vada,p6-recipes
+food-south-breakfast-semiya-upma,food-south-breakfast,Semiya Upma,p6-recipes
+food-south-breakfast-thatte-idli,food-south-breakfast,Thatte Idli,p6-recipes
+food-south-breakfast-tomato-dosa,food-south-breakfast,Tomato Dosa,p6-recipes
+food-south-breakfast-tomato-upma,food-south-breakfast,Tomato Upma,p6-recipes
+p4-breads-aloo-kulcha,p4-breads,Aloo Kulcha,p6-recipes
+p4-breads-bedmi-poori,p4-breads,Bedmi Poori,p6-recipes
+p4-breads-chilka-roti,p4-breads,Chilka Roti,p6-recipes
+p4-breads-jolada-roti,p4-breads,Jolada Roti,p6-recipes
+p4-breads-khamiri-roti,p4-breads,Khamiri Roti,p6-recipes
+p4-breads-makki-ki-puri,p4-breads,Makki Ki Puri,p6-recipes
+p4-breads-muttai-parotta,p4-breads,Muttai Parotta,p6-recipes
+p4-breads-nagori-puri,p4-breads,Nagori Puri,p6-recipes
+p4-breads-radish-paratha,p4-breads,Radish Paratha,p6-recipes
+p4-breads-rumali-roti,p4-breads,Rumali Roti,p6-recipes
+p4-breads-sattu-ka-paratha,p4-breads,Sattu Ka Paratha,p6-recipes
+p4-breads-tawa-paratha,p4-breads,Tawa Paratha,p6-recipes
+p4-breads-warqi-paratha,p4-breads,Warqi Paratha,p6-recipes
+p4-breakfast-india-akuri,p4-breakfast-india,Akuri,p6-recipes
+p4-breakfast-india-bedmi-poori,p4-breakfast-india,Bedmi Poori,p6-recipes
+p4-breakfast-india-dadpe-pohe,p4-breakfast-india,Dadpe Pohe,p6-recipes
+p4-breakfast-india-egg-dosa,p4-breakfast-india,Egg Dosa,p6-recipes
+p4-breakfast-india-gojju-avalakki,p4-breakfast-india,Gojju Avalakki,p6-recipes
+p4-breakfast-india-idli-upma,p4-breakfast-india,Idli Upma,p6-recipes
+p4-breakfast-india-indori-poha,p4-breakfast-india,Indori Poha,p6-recipes
+p4-breakfast-india-mangalore-buns,p4-breakfast-india,Mangalore Buns,p6-recipes
+p4-breakfast-india-menthya-dose,p4-breakfast-india,Menthya Dose,p6-recipes
+p4-breakfast-india-radhaballabhi,p4-breakfast-india,Radhaballabhi,p6-recipes
+p4-breakfast-india-ragi-appam,p4-breakfast-india,Ragi Appam,p6-recipes
+p4-breakfast-india-ragi-kanji,p4-breakfast-india,Ragi Kanji,p6-recipes
+p4-breakfast-india-rava-pongal,p4-breakfast-india,Rava Pongal,p6-recipes
+p4-breakfast-india-semiya-upma,p4-breakfast-india,Semiya Upma,p6-recipes
+p4-breakfast-india-sindhi-pakwan,p4-breakfast-india,Sindhi Pakwan,p6-recipes
+p4-breakfast-india-thatte-idli,p4-breakfast-india,Thatte Idli,p6-recipes
+p4-breakfast-india-tomato-dosa,p4-breakfast-india,Tomato Dosa,p6-recipes
+p4-breakfast-india-tomato-upma,p4-breakfast-india,Tomato Upma,p6-recipes
+p4-breakfast-india-uggani,p4-breakfast-india,Uggani,p6-recipes
+p4-breakfast-india-ukadpendi,p4-breakfast-india,Ukadpendi,p6-recipes
+p4-dosa-types-buckwheat-dosa,p4-dosa-types,Buckwheat Dosa,p6-recipes
+p4-dosa-types-kollu-masala-dosa,p4-dosa-types,Kollu Masala Dosa,p6-recipes
+p4-dosa-types-menthya-dose,p4-dosa-types,Menthya Dose,p6-recipes
+p4-dosa-types-red-rice-dosa,p4-dosa-types,Red Rice Dosa,p6-recipes
+p4-dosa-types-sagu-masala-dosa,p4-dosa-types,Sagu Masala Dosa,p6-recipes
+p4-dosa-types-soya-dosa,p4-dosa-types,Soya Dosa,p6-recipes
+p4-dosa-types-thavalai-dosai,p4-dosa-types,Thavalai dosai,p6-recipes
+p4-rice-dishes-chicken-donne-biryani,p4-rice-dishes,Chicken Donne Biryani,p6-recipes
+p4-rice-dishes-chicken-dum-biryani,p4-rice-dishes,Chicken Dum Biryani,p6-recipes
+p4-rice-dishes-chana-pulao,p4-rice-dishes,Chana Pulao,p6-recipes
+p4-rice-dishes-egg-pulao,p4-rice-dishes,Egg Pulao,p6-recipes
+p4-rice-dishes-kashmiri-pulao,p4-rice-dishes,Kashmiri Pulao,p6-recipes
+p4-rice-dishes-mango-rice,p4-rice-dishes,Mango Rice,p6-recipes
+p4-rice-dishes-mushroom-biryani,p4-rice-dishes,Mushroom Biryani,p6-recipes
+p4-rice-dishes-mutton-dum-biryani,p4-rice-dishes,Mutton Dum Biryani,p6-recipes
+p4-rice-dishes-pakki-mutton-biryani,p4-rice-dishes,Pakki Mutton Biryani,p6-recipes
+p4-rice-dishes-paneer-biryani,p4-rice-dishes,Paneer Biryani,p6-recipes
+p4-rice-dishes-prawns-biryani,p4-rice-dishes,Prawns Biryani,p6-recipes
+p4-rice-dishes-prawns-fried-rice,p4-rice-dishes,Prawns Fried Rice,p6-recipes
+p4-rice-dishes-pudina-rice,p4-rice-dishes,Pudina Rice,p6-recipes
+p4-rice-dishes-zarda-pulav,p4-rice-dishes,Zarda Pulav,p6-recipes
+p41-india-breads-ajwain-puri,p41-india-breads,Ajwain Puri,p6-recipes
+p41-india-breads-aloo-kulcha,p41-india-breads,Aloo Kulcha,p6-recipes
+p41-india-breads-chilka-roti,p41-india-breads,Chilka Roti,p6-recipes
+p41-india-breads-chicken-keema-paratha,p41-india-breads,Chicken Keema Paratha,p6-recipes
+p41-india-breads-makki-ki-puri,p41-india-breads,Makki Ki Puri,p6-recipes
+p41-india-breads-muttai-parotta,p41-india-breads,Muttai Parotta,p6-recipes
+p41-india-breads-nagori-puri,p41-india-breads,Nagori Puri,p6-recipes
+p41-india-breads-mushroom-paratha,p41-india-breads,Mushroom Paratha,p6-recipes
+p41-india-breads-rajgira-puri,p41-india-breads,Rajgira Puri,p6-recipes
+p41-india-breads-tawa-paratha,p41-india-breads,Tawa Paratha,p6-recipes
+p41-india-breads-warqi-paratha,p41-india-breads,Warqi Paratha,p6-recipes
+p41-south-chutneys-andhra-dondakaya-chutney,p41-south-chutneys,Andhra Dondakaya Chutney,p6-recipes
+p41-south-chutneys-cabbage-tomato-pachadi,p41-south-chutneys,Cabbage Tomato Pachadi,p6-recipes
+p41-south-chutneys-carrot-peanut-chutney,p41-south-chutneys,Carrot Peanut Chutney,p6-recipes
+p41-south-chutneys-gurellu-chutney-podi,p41-south-chutneys,Gurellu Chutney Podi,p6-recipes
+p41-south-chutneys-heerekai-sippe-chutney,p41-south-chutneys,Heerekai Sippe Chutney,p6-recipes
+p41-south-chutneys-karpooravalli-chutney,p41-south-chutneys,Karpooravalli Chutney,p6-recipes
+p41-south-chutneys-karuveppilai-chutney-podi,p41-south-chutneys,Karuveppilai Chutney Podi,p6-recipes
+p41-south-chutneys-kerala-pumpkin-pachadi,p41-south-chutneys,Kerala Pumpkin Pachadi,p6-recipes
+p41-south-chutneys-manathakkali-thayir-pachadi,p41-south-chutneys,Manathakkali Thayir Pachadi,p6-recipes
+p41-south-chutneys-mullangi-mor-pachadi,p41-south-chutneys,Mullangi Mor Pachadi,p6-recipes
+p41-south-chutneys-mysore-chutney,p41-south-chutneys,Mysore Chutney,p6-recipes
+p41-south-chutneys-paruppu-thogayal,p41-south-chutneys,Paruppu Thogayal,p6-recipes
+p41-south-chutneys-peanut-chutney-podi,p41-south-chutneys,Peanut Chutney Podi,p6-recipes
+p41-south-chutneys-vetrilai-thogayal,p41-south-chutneys,Vetrilai Thogayal,p6-recipes
+p41-south-curries-arachuvitta-sambar,p41-south-curries,Arachuvitta Sambar,p6-recipes
+p41-south-curries-avarakkai-poricha-kootu,p41-south-curries,Avarakkai Poricha Kootu,p6-recipes
+p41-south-curries-beetroot-sambar,p41-south-curries,Beetroot Sambar,p6-recipes
+p41-south-curries-bonda-mor-kuzhambu,p41-south-curries,Bonda Mor Kuzhambu,p6-recipes
+p41-south-curries-brinjal-mor-kuzhambu,p41-south-curries,Brinjal Mor Kuzhambu,p6-recipes
+p41-south-curries-cabbage-poricha-kootu,p41-south-curries,Cabbage Poricha Kootu,p6-recipes
+p41-south-curries-chettinad-prawn-curry,p41-south-curries,Chettinad Prawn Curry,p6-recipes
+p41-south-curries-chow-chow-sambar,p41-south-curries,Chow Chow Sambar,p6-recipes
+p41-south-curries-cucumber-mor-kuzhambu,p41-south-curries,Cucumber Mor Kuzhambu,p6-recipes
+p41-south-curries-jackfruit-seed-korma,p41-south-curries,Jackfruit Seed Korma,p6-recipes
+p41-south-curries-karuveppilai-kuzhambu,p41-south-curries,Karuveppilai Kuzhambu,p6-recipes
+p41-south-curries-kollu-puli-kuzhambu,p41-south-curries,Kollu Puli Kuzhambu,p6-recipes
+p41-south-curries-kongunadu-urulai-kurma,p41-south-curries,Kongunadu Urulai Kurma,p6-recipes
+p41-south-curries-kothu-kari-kuzhambu,p41-south-curries,Kothu Kari Kuzhambu,p6-recipes
+p41-south-curries-malabar-prawn-curry,p41-south-curries,Malabar Prawn Curry,p6-recipes
+p41-south-curries-murungai-keerai-sambar,p41-south-curries,Murungai Keerai Sambar,p6-recipes
+p41-south-curries-omakka-curry,p41-south-curries,Omakka Curry,p6-recipes
+p41-south-curries-pacha-payir-kulambu,p41-south-curries,Pacha Payir Kulambu,p6-recipes
+p41-south-curries-pattani-kootu,p41-south-curries,Pattani Kootu,p6-recipes
+p41-south-curries-poricha-kuzhambu,p41-south-curries,Poricha Kuzhambu,p6-recipes
+p41-south-curries-potato-kurma,p41-south-curries,Potato Kurma,p6-recipes
+p41-south-curries-prawns-kuzhambu,p41-south-curries,Prawns Kuzhambu,p6-recipes
+p41-south-curries-raw-mango-sambar,p41-south-curries,Raw Mango Sambar,p6-recipes
+p41-south-curries-snake-gourd-kootu,p41-south-curries,Snake Gourd Kootu,p6-recipes
+p41-south-curries-sorakkai-puli-kuzhambu,p41-south-curries,Sorakkai Puli Kuzhambu,p6-recipes
+p41-south-curries-thengai-paal-kurma,p41-south-curries,Thengai Paal Kurma,p6-recipes
+p41-south-curries-tomato-kurma,p41-south-curries,Tomato Kurma,p6-recipes
+p41-south-curries-vazhaithandu-mor-kootu,p41-south-curries,Vazhaithandu Mor Kootu,p6-recipes
+p41-south-curries-vendakka-stew,p41-south-curries,Vendakka Stew,p6-recipes
+p41-south-curries-verusenaga-sambar,p41-south-curries,Verusenaga Sambar,p6-recipes
+p41-south-rice-chettinad-vegetable-biryani,p41-south-rice,Chettinad Vegetable Biryani,p6-recipes
+p41-south-rice-chettinad-vegetable-pulao,p41-south-rice,Chettinad Vegetable Pulao,p6-recipes
+p41-south-rice-malabar-mutton-biryani,p41-south-rice,Malabar Mutton Biryani,p6-recipes
+p41-south-rice-vempampoo-rice,p41-south-rice,Vempampoo Rice,p6-recipes
+p41-south-snacks-ammini-kozhukattai,p41-south-snacks,Ammini Kozhukattai,p6-recipes
+p41-south-snacks-avarekalu-masala-vada,p41-south-snacks,Avarekalu Masala Vada,p6-recipes
+p41-south-snacks-curd-jantikalu,p41-south-snacks,Curd Jantikalu,p6-recipes
+p41-south-snacks-kambu-murukku,p41-south-snacks,Kambu Murukku,p6-recipes
+p41-south-snacks-keerai-vadai,p41-south-snacks,Keerai Vadai,p6-recipes
+p41-south-snacks-maravalli-kizhangu-bonda,p41-south-snacks,Maravalli Kizhangu Bonda,p6-recipes
+p41-south-snacks-mosaru-kodubale,p41-south-snacks,Mosaru Kodubale,p6-recipes
+p41-south-snacks-pepper-murukku,p41-south-snacks,Pepper Murukku,p6-recipes
+p41-south-snacks-potato-bonda,p41-south-snacks,Potato Bonda,p6-recipes
+p41-south-snacks-sabudana-sandige,p41-south-snacks,Sabudana Sandige,p6-recipes
+p41-south-snacks-thenkuzhal-murukku,p41-south-snacks,Thenkuzhal Murukku,p6-recipes
+p41-south-snacks-vazhaipoo-vadai,p41-south-snacks,Vazhaipoo Vadai,p6-recipes
+p41-south-snacks-khara-biscuit,p41-south-snacks,Khara biscuit,p6-recipes
+p41-south-snacks-biscuit-roti,p41-south-snacks,Biscuit roti,p6-recipes
+p41-south-snacks-thayir-vada,p41-south-snacks,Thayir Vada,p6-recipes
+p41-south-sweets-chalimidi,p41-south-sweets,Chalimidi,p6-recipes
+p41-south-sweets-chettinad-inippu-seeyam,p41-south-sweets,Chettinad Inippu Seeyam,p6-recipes
+p41-south-sweets-hayagreeva,p41-south-sweets,Hayagreeva,p6-recipes
+p41-south-sweets-kavuni-arisi-payasam,p41-south-sweets,Kavuni Arisi Payasam,p6-recipes
+p41-south-sweets-nungu-payasam,p41-south-sweets,Nungu Payasam,p6-recipes
+p41-south-sweets-paal-kesari,p41-south-sweets,Paal Kesari,p6-recipes
+p41-south-sweets-pachai-payaru-payasam,p41-south-sweets,Pachai Payaru Payasam,p6-recipes
+p41-south-sweets-pineapple-kesari-bhath,p41-south-sweets,Pineapple Kesari Bhath,p6-recipes
+p41-south-sweets-ragi-halbai,p41-south-sweets,Ragi Halbai,p6-recipes
+p41-south-sweets-sajjappa,p41-south-sweets,Sajjappa,p6-recipes
+p41-south-sweets-sakkare-achhu,p41-south-sweets,Sakkare Achhu,p6-recipes
+p41-south-sweets-surul-appam,p41-south-sweets,Surul Appam,p6-recipes
+p41-south-sweets-thengai-poli,p41-south-sweets,Thengai Poli,p6-recipes
+p42-south-idli-barley-rava-idli,p42-south-idli,Barley Rava Idli,p6-recipes
+p42-south-idli-carrot-idli,p42-south-idli,Carrot Idli,p6-recipes
+p42-south-idli-godhumai-idli,p42-south-idli,Godhumai Idli,p6-recipes
+p42-south-idli-jackfruit-idli,p42-south-idli,Jackfruit Idli,p6-recipes
+p42-south-idli-moong-dal-idli,p42-south-idli,Moong Dal Idli,p6-recipes
+p42-south-idli-oats-rava-idli,p42-south-idli,Oats Rava Idli,p6-recipes
+p42-south-idli-pudina-idli,p42-south-idli,Pudina Idli,p6-recipes
+p42-south-idli-soya-idli,p42-south-idli,Soya Idli,p6-recipes
+p42-south-idli-spinach-idli,p42-south-idli,Spinach Idli,p6-recipes
+p42-south-idli-thonnai-idli,p42-south-idli,Thonnai Idli,p6-recipes
+p42-south-payasam-appe-payasa,p42-south-payasam,Appe Payasa,p6-recipes
+p42-south-payasam-avarekalu-payasa,p42-south-payasam,Avarekalu Payasa,p6-recipes
+p42-south-payasam-kavuni-arisi-payasam,p42-south-payasam,Kavuni Arisi Payasam,p6-recipes
+p42-south-payasam-nungu-payasam,p42-south-payasam,Nungu Payasam,p6-recipes
+p42-south-pickles-pirandai-oorugai,p42-south-pickles,Pirandai Oorugai,p6-recipes
+p42-south-pickles-malabar-dates-pickle,p42-south-pickles,Malabar dates pickle,p6-recipes
