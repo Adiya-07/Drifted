@@ -4,7 +4,7 @@ Drifted is a daily rarity trivia game built around South Indian knowledge and cu
 
 ## Current milestone: Phase 7.7 — Indian culture source review
 
-The catalog contains 154 date-versioned questions, 11,334 canonical answers and 7,164 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 154 date-versioned questions, 11,371 canonical answers and 7,244 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -29,8 +29,8 @@ The film answer sets are bounded filmography snapshots, not claims that all real
 
 ## Phase 7.7 — Official Indian culture source review
 
-Indian culture now has 22 of the 40 targeted prompts, 1,365 prompt-specific
-canonical entries and 1,063 aliases. Seven existing questions are expanded,
+Indian culture now has 22 of the 40 targeted prompts, 1,402 prompt-specific
+canonical entries and 1,143 aliases. Seven existing questions are expanded,
 and six source-backed Explore-only prompts cover painting, embroidery,
 pottery, palaces, Buddhist heritage and rock-cut caves. The three uploaded
 official documents are not redistributed. The selected factual additions have

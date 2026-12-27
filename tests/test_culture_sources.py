@@ -19,7 +19,7 @@ class CultureSourceTests(unittest.TestCase):
     def test_source_ledger_and_exact_identity(self):
         with (DATA / "candidates" / "phase77-official-culture-reviews.csv").open(encoding="utf-8", newline="") as f:
             rows = list(csv.DictReader(f))
-        self.assertEqual(len(rows), 1157)
+        self.assertEqual(len(rows), 1274)
         for row in rows:
             with self.subTest(question=row["question_id"], text=row["text"]):
                 q = self.q[row["question_id"]]
@@ -79,10 +79,33 @@ class CultureSourceTests(unittest.TestCase):
         ]:
             self.assertNotEqual(self.matcher.validate(qid, raw)["status"], "accepted", (qid, raw))
 
+    def test_obvious_answer_gap_regressions(self):
+        # These player-like probes were originally run against the first PR
+        # revision, and exposed missing entities. They are regressions now,
+        # not a held-out coverage estimate.
+        probes = {
+            "culture-indian-palaces": ["Bangalore Palace", "City Palace Jaipur", "Umaid Bhawan Palace", "Laxmi Vilas Palace", "Falaknuma Palace", "Chowmahalla Palace", "Thirumalai Nayakkar Mahal", "Mysore Palace", "Hawa Mahal", "Rambagh Palace"],
+            "culture-indian-buddhist-sites": ["Tawang Monastery", "Rumtek Monastery", "Vishwa Shanti Stupa Rajgir", "Shanti Stupa Leh", "Kushinagar", "Sarnath", "Nalanda", "Vikramshila", "Dhauligiri", "Bodh Gaya"],
+            "culture-indian-rock-cut-caves": ["Ajanta", "Ellora", "Elephanta", "Kanheri", "Badami", "Sittanavasal", "Undavalli", "Udayagiri Caves Odisha", "Bhaja Caves", "Karla Caves"],
+            "culture-indian-painting": ["Madhubani", "Warli", "Kalamkari", "Gond", "Pattachitra", "Tanjore painting", "Pichwai", "Phad painting", "Kalighat painting", "Pahari painting"],
+            "culture-indian-embroidery": ["Chikankari", "Phulkari", "Kantha", "Kasuti", "Zardozi", "Aari embroidery", "Toda embroidery", "Kashida", "Kutch embroidery", "Pipli applique"],
+            "culture-indian-pottery": ["Jaipur blue pottery", "Khurja pottery", "Manamadurai pottery", "Nizamabad black pottery", "Bankura terracotta", "Villianur terracotta", "Longpi pottery", "Molela terracotta", "Gorakhpur terracotta"],
+        }
+        for qid, inputs in probes.items():
+            for raw in inputs:
+                with self.subTest(question=qid, text=raw):
+                    result = self.matcher.validate(qid, raw)
+                    self.assertEqual(result["status"], "accepted")
+        # The named City Palaces and the two Nayak palaces are distinct.
+        for a, b in [("City Palace Jaipur", "Udaipur City Palace"),
+                     ("Thirumalai Nayakkar Mahal", "Tirumal Nayak's Palace Srivilliputhur")]:
+            self.assertNotEqual(self.matcher.validate("culture-indian-palaces", a)["answer"]["id"],
+                                self.matcher.validate("culture-indian-palaces", b)["answer"]["id"])
+
     def test_cultural_explore_growth_does_not_change_daily_pool(self):
         culture = [q for q in self.q.values() if practice.theme_for(q) == "culture"]
         self.assertEqual(len(culture), 22)
-        self.assertEqual(sum(len(q["answers"]) for q in culture), 1365)
+        self.assertEqual(sum(len(q["answers"]) for q in culture), 1402)
         new = [q for q in culture if q["id"].startswith("culture-indian-")]
         self.assertEqual(len(new), 6)
         for q in new:

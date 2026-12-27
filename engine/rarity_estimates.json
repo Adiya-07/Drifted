@@ -10155,7 +10155,22 @@
         "p41-india-monuments-bhavanarayana-swamy-temple-bapatla": "rare",
         "p41-india-monuments-kapoteswara-temple-chejerla": "deep_cut",
         "p41-india-monuments-vigneswara-swami-temple-chilamakuru": "deep_cut",
-        "p41-india-monuments-agastyeswara-temple-chilamkuru": "deep_cut"
+        "p41-india-monuments-agastyeswara-temple-chilamkuru": "deep_cut",
+        "p41-india-monuments-bangalore-palace": "common",
+        "p41-india-monuments-city-palace-jaipur": "common",
+        "p41-india-monuments-umaid-bhawan-palace": "familiar",
+        "p41-india-monuments-laxmi-vilas-palace": "familiar",
+        "p41-india-monuments-falaknuma-palace": "familiar",
+        "p41-india-monuments-chowmahalla-palace": "familiar",
+        "p41-india-monuments-thirumalai-nayak-palace-madurai": "common",
+        "p41-india-monuments-rambagh-palace-jaipur": "familiar",
+        "p41-india-monuments-krishnapuram-palace": "rare",
+        "p41-india-monuments-tawang-monastery": "familiar",
+        "p41-india-monuments-rumtek-monastery": "familiar",
+        "p41-india-monuments-vishwa-shanti-stupa-rajgir": "familiar",
+        "p41-india-monuments-shanti-stupa-leh": "familiar",
+        "p41-india-monuments-dhauli-shanti-stupa": "familiar",
+        "p41-india-monuments-sittanavasal-cave-temple": "familiar"
       }
     },
     "p41-india-parks": {
@@ -11949,7 +11964,11 @@
         "culture-indian-painting-lanjia-saura-painting": "kodi",
         "culture-indian-painting-majuli-manuscript-painting": "kodi",
         "culture-indian-painting-banaras-mural-painting": "deep_cut",
-        "culture-indian-painting-aipan": "rare"
+        "culture-indian-painting-aipan": "rare",
+        "culture-indian-painting-phad-painting": "familiar",
+        "culture-indian-painting-kalighat-painting": "familiar",
+        "culture-indian-painting-pahari-painting": "familiar",
+        "culture-indian-painting-kerala-mural-painting": "familiar"
       }
     },
     "culture-indian-embroidery": {
@@ -11972,7 +11991,9 @@
         "culture-indian-embroidery-khatwa-applique": "deep_cut",
         "culture-indian-embroidery-suf-embroidery": "deep_cut",
         "culture-indian-embroidery-bikaner-kashidakari": "kodi",
-        "culture-indian-embroidery-tharu-embroidery": "kodi"
+        "culture-indian-embroidery-tharu-embroidery": "kodi",
+        "culture-indian-embroidery-aari-embroidery": "familiar",
+        "culture-indian-embroidery-kashida-embroidery": "familiar"
       }
     },
     "culture-indian-pottery": {
@@ -11991,7 +12012,8 @@
         "culture-indian-pottery-vilachery-clay-toys": "deep_cut",
         "culture-indian-pottery-chunar-glazed-pottery": "deep_cut",
         "culture-indian-pottery-bareilly-terracotta": "kodi",
-        "culture-indian-pottery-lyrnai-pottery": "kodi"
+        "culture-indian-pottery-lyrnai-pottery": "kodi",
+        "culture-indian-pottery-longpi-pottery": "rare"
       }
     },
     "culture-indian-palaces": {
@@ -12027,7 +12049,16 @@
         "culture-indian-palaces-dilkusha-palace-lucknow": "deep_cut",
         "culture-indian-palaces-begum-s-palace-sardhana": "kodi",
         "culture-indian-palaces-dupleix-palace-chandannagar": "kodi",
-        "culture-indian-palaces-rangmahal-palace-hatta": "kodi"
+        "culture-indian-palaces-rangmahal-palace-hatta": "kodi",
+        "culture-indian-palaces-bangalore-palace": "common",
+        "culture-indian-palaces-city-palace-jaipur": "common",
+        "culture-indian-palaces-umaid-bhawan-palace": "familiar",
+        "culture-indian-palaces-laxmi-vilas-palace": "familiar",
+        "culture-indian-palaces-falaknuma-palace": "familiar",
+        "culture-indian-palaces-chowmahalla-palace": "familiar",
+        "culture-indian-palaces-thirumalai-nayak-palace-madurai": "common",
+        "culture-indian-palaces-rambagh-palace-jaipur": "familiar",
+        "culture-indian-palaces-krishnapuram-palace": "rare"
       }
     },
     "culture-indian-buddhist-sites": {
@@ -12067,7 +12098,12 @@
         "culture-indian-buddhist-sites-melaiyur-buddhist-vihara": "kodi",
         "culture-indian-buddhist-sites-nalanda-ruins": "common",
         "culture-indian-buddhist-sites-vikramshila-ruins": "familiar",
-        "culture-indian-buddhist-sites-ratnagiri-buddhist-site": "rare"
+        "culture-indian-buddhist-sites-ratnagiri-buddhist-site": "rare",
+        "culture-indian-buddhist-sites-tawang-monastery": "familiar",
+        "culture-indian-buddhist-sites-rumtek-monastery": "familiar",
+        "culture-indian-buddhist-sites-vishwa-shanti-stupa-rajgir": "familiar",
+        "culture-indian-buddhist-sites-shanti-stupa-leh": "familiar",
+        "culture-indian-buddhist-sites-dhauli-shanti-stupa": "familiar"
       }
     },
     "culture-indian-rock-cut-caves": {
@@ -12103,7 +12139,8 @@
         "culture-indian-rock-cut-caves-mogalarajapuram-caves": "deep_cut",
         "culture-indian-rock-cut-caves-khadsamla-caves": "kodi",
         "culture-indian-rock-cut-caves-udayagiri-and-khandagiri-caves-odisha": "familiar",
-        "culture-indian-rock-cut-caves-undavalli-caves": "familiar"
+        "culture-indian-rock-cut-caves-undavalli-caves": "familiar",
+        "culture-indian-rock-cut-caves-sittanavasal-cave-temple": "familiar"
       }
     }
   }

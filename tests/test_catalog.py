@@ -30,8 +30,8 @@ class CatalogTests(unittest.TestCase):
             "cinema-puneeth-rajkumar":34, "cinema-rajinikanth":47, "cinema-ravi-basrur":27, "cinema-ss-rajamouli":12,
             "cinema-sushin-shyam":27, "cinema-tamil-2024":218, "cinema-telugu-2024":253, "cinema-upendra":11,
             "culture-classical-dance":8, "culture-harvest-festivals":6,
-            "culture-indian-buddhist-sites":35, "culture-indian-embroidery":18, "culture-indian-painting":22,
-            "culture-indian-palaces":31, "culture-indian-pottery":14, "culture-indian-rock-cut-caves":31, "district-ap":28, "district-ka":31,
+            "culture-indian-buddhist-sites":40, "culture-indian-embroidery":20, "culture-indian-painting":26,
+            "culture-indian-palaces":40, "culture-indian-pottery":15, "culture-indian-rock-cut-caves":32, "district-ap":28, "district-ka":31,
             "district-kl":14, "district-tg":33, "district-tn":38, "food-kerala-sadya":23,
             "food-south-breakfast":44, "geo-indian-states":28, "geo-major-rivers":6, "geo-south-hill-stations":22,
             "lifestyle-chennai-malls":23, "lifestyle-south-indian-restaurants":40, "music-carnatic-instruments":8, "music-female-playback-award":33,
@@ -46,7 +46,7 @@ class CatalogTests(unittest.TestCase):
             "p4-reptiles":47, "p4-rice-dishes":67, "p4-sauces":53, "p4-south-districts":144,
             "p4-state-capitals":27, "p4-trees":51, "p4-tv-genres":41, "p4-wild-mammals":107,
             "p41-india-breads":63, "p41-india-cities":928, "p41-india-cricketers":191, "p41-india-deities":93,
-            "p41-india-monuments":203, "p41-india-parks":98, "p41-south-actors":235, "p41-south-actresses":185,
+            "p41-india-monuments":218, "p41-india-parks":98, "p41-south-actors":235, "p41-south-actresses":185,
             "p41-south-chutneys":49, "p41-south-cities":500, "p41-south-coast":58, "p41-south-composers":118,
             "p41-south-curries":95, "p41-south-dances":58, "p41-south-directors":229, "p41-south-festivals":56,
             "p41-south-games":28, "p41-south-rice":47, "p41-south-rivers":54, "p41-south-sarees":32,
@@ -62,8 +62,8 @@ class CatalogTests(unittest.TestCase):
         }
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 11334)
-        self.assertEqual(audit(self.catalog)["total_aliases"], 7164)
+        self.assertEqual(audit(self.catalog)["total_answers"], 11371)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 7244)
 
     def test_phase5_new_catalog_regressions(self):
         from engine.estimates import for_question

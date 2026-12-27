@@ -7,22 +7,22 @@ Only Indian culture is changed. The 40-prompt target remains open.
 | Question | Before | After | Added aliases |
 |---|---:|---:|---:|
 | Indian languages | 49 | 198 | 49 |
-| Indian monuments | 122 | 203 | 103 |
+| Indian monuments | 122 | 218 | 134 |
 | South Indian sarees | 25 | 32 | 25 |
 | South Indian temples | 66 | 119 | 72 |
 | South Indian crafts | 41 | 87 | 46 |
 | South Indian forts | 27 | 55 | 31 |
 | Tamil Nadu temples | 20 | 61 | 56 |
-| Traditional Indian painting | 0 | 22 | 39 |
-| Traditional embroidery or applique | 0 | 18 | 35 |
-| Regional pottery or terracotta | 0 | 14 | 17 |
-| Historic palaces | 0 | 31 | 39 |
-| Historic Buddhist sites | 0 | 35 | 52 |
-| Historic rock-cut caves | 0 | 31 | 37 |
+| Traditional Indian painting | 0 | 26 | 47 |
+| Traditional embroidery or applique | 0 | 20 | 41 |
+| Regional pottery or terracotta | 0 | 15 | 19 |
+| Historic palaces | 0 | 40 | 56 |
+| Historic Buddhist sites | 0 | 40 | 61 |
+| Historic rock-cut caves | 0 | 32 | 44 |
 
-Theme: 16 → 22 prompts, 809 → 1,365 canonical entries and 462 → 1,063
+Theme: 16 → 22 prompts, 809 → 1,402 canonical entries and 462 → 1,143
 aliases (including the previously present provisional entries). Across the
-catalog: 154 questions, 11,334 canonical entries and 7,164 aliases.
+catalog: 154 questions, 11,371 canonical entries and 7,244 aliases.
 These are question-answer counts, not globally distinct objects or measured
 recognition rates. A site may correctly answer multiple scoped prompts.
 
@@ -77,6 +77,25 @@ classification are not inferred beyond the supplied editions.
   receive a new version. Published daily and archive snapshots are not
   rewritten. All six new questions are Explore-only, outside ordinary
   daily scheduling.
+
+## Obvious-answer gap review
+
+An additional 60 candidate inputs exposed weaknesses in the first version, 
+especially famous palaces absent from the central ASI register. Supplemented
+source-reviewed government tourism and cultural references: Bangalore, Jaipur
+City, Umaid Bhawan, Laxmi Vilas, Falaknuma, Chowmahalla, Thirumalai Nayak
+(Madurai, distinct from Srivilliputhur), Rambagh and Krishnapuram palaces;
+Tawang, Rumtek, Rajgir, Leh and Dhauli Buddhist heritage; Sittanavasal;
+Phad, Kalighat, Pahari and Kerala mural painting; Aari and Kashida embroidery;
+Longpi pottery. Broad Indian monuments also received the 15 relevant site
+identities. Sources are individually recorded in the manifest and ledger.
+
+59 of the candidate inputs are now explicit accepted-answer regression cases.
+Kangra pottery was left out because available evidence did not establish that
+generic name as a distinct pottery tradition; Longpi is supported independently,
+not claimed as a registered GI. The 59 cases are not held out: they were used
+to find and fix gaps. Pahari and Kashida are broad named traditions, not aliases
+for just one substyle. Rarity for the additions remains editorial. 
 
 ## Remaining work
 
