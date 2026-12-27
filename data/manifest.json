@@ -1982,6 +1982,24 @@
       "publisher": "Wikidata contributors",
       "kind": "curated_cc0_structured_data",
       "note": "User-supplied Wikidata export; individual QIDs and editorial decisions in data/candidates/phase73-wikidata-reviewed.csv. Labels and selected spelling variants only; source-generated romanisations not automatically approved."
+    },
+    "culture-census-2011": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10191",
+      "publisher": "Office of the Registrar General & Census Commissioner, India",
+      "kind": "official_census",
+      "note": "C-16 India 2011: national named mother tongues and language categories, not speaker populations or a complete linguistic taxonomy."
+    },
+    "culture-asi-2024": {
+      "url": "https://asi.nic.in/admin/whatsnew/download/585",
+      "publisher": "Archaeological Survey of India, Government of India",
+      "kind": "official_directory",
+      "note": "January 2024 centrally protected sites. Selected factual identities independently normalized and grouped by named site; not a reproduction of the register."
+    },
+    "culture-gi-2025": {
+      "url": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf",
+      "publisher": "Office of the Controller General of Patents, Designs and Trade Marks, Government of India (ipindia.gov.in)",
+      "kind": "official_register",
+      "note": "Registered GIs as of 31 December 2025. Selected craft facts only; no logos, registration dates or entire register."
     }
   },
   "questions": [
@@ -2672,14 +2690,15 @@
       "prompt": "Name a Hindu temple in Tamil Nadu.",
       "category": "religion",
       "scope": "Tamil Nadu",
-      "expected_answers": 20,
-      "as_of": "2026-12-24",
-      "version": 1,
+      "expected_answers": 61,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named Hindu temples in the initial tourism snapshot; report missing eligible temples.",
       "source_ids": [
         "tn-tourism-hills",
         "murugan-six-abodes",
-        "srirangam-tourism"
+        "srirangam-tourism",
+        "culture-asi-2024"
       ],
       "suffixes": [
         "temple",
@@ -3771,13 +3790,14 @@
       "prompt": "Name a language spoken as a mother tongue in India.",
       "category": "culture",
       "scope": "General",
-      "expected_answers": 49,
+      "expected_answers": 198,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Indian languages and established mother tongues recorded in the census count, including non-scheduled languages.",
       "source_ids": [
         "phase4-p4-indian-languages",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "culture-census-2011"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3868,14 +3888,15 @@
       "prompt": "Name a Hindu temple in South India.",
       "category": "religion",
       "scope": "South India",
-      "expected_answers": 66,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 119,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named temple or unambiguous common name; multiple temples sharing a deity need a location.",
       "source_ids": [
         "p41-temples",
         "p41-tourism",
-        "tn-tourism-hills"
+        "tn-tourism-hills",
+        "culture-asi-2024"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -3939,12 +3960,13 @@
       "prompt": "Name a traditional saree variety from South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 25,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 32,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named regional weaves or distinct saree styles; not generic colours.",
       "source_ids": [
-        "p41-textiles"
+        "p41-textiles",
+        "culture-gi-2025"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4223,12 +4245,13 @@
       "prompt": "Name a historic monument in India.",
       "category": "culture",
       "scope": "India",
-      "expected_answers": 122,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 203,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named monuments, forts, historic palaces, tombs, temples, archaeological sites and historic structures.",
       "source_ids": [
-        "p41-monuments"
+        "p41-monuments",
+        "culture-asi-2024"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4277,9 +4300,9 @@
       "prompt": "Name a fort in South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 27,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 55,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named historical forts in the five southern states or Puducherry; a palace without a fort does not count.",
       "source_ids": [
         "p42-tn-forts",
@@ -4287,7 +4310,8 @@
         "p42-tg-forts",
         "p42-ap-forts",
         "p42-ka-forts",
-        "p41-monuments"
+        "p41-monuments",
+        "culture-asi-2024"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4415,12 +4439,13 @@
       "prompt": "Name a traditional craft from South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 41,
-      "as_of": "2026-12-25",
-      "version": 1,
+      "expected_answers": 87,
+      "as_of": "2026-12-27",
+      "version": 2,
       "accepted_scope": "Named South Indian craft, textile, traditional craft product or painting style. Examples of a broader craft tradition count only when regionally identifiable.",
       "source_ids": [
-        "p42-crafts"
+        "p42-crafts",
+        "culture-gi-2025"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4803,6 +4828,99 @@
       "suffixes": [],
       "round_pool": "everyday",
       "rotation_focus": "south"
+    },
+    {
+      "id": "culture-indian-painting",
+      "prompt": "Name a traditional Indian painting style.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 22,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Traditional named Indian painting traditions, not individual painters, generic media or modern art movements.",
+      "source_ids": [
+        "culture-gi-2025"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-indian-embroidery",
+      "prompt": "Name a traditional Indian embroidery or applique style.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 18,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named embroidery or applique traditions in India; not generic fabrics, garments, or stitch names without a recognized regional tradition.",
+      "source_ids": [
+        "culture-gi-2025"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-indian-pottery",
+      "prompt": "Name a regional Indian pottery or terracotta craft.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 14,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "A named regional tradition of pottery, clay work or terracotta; generic ceramics and unnamed clay objects do not count.",
+      "source_ids": [
+        "culture-gi-2025"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-indian-palaces",
+      "prompt": "Name a historic palace in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 31,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named royal or historic residential palace complexes in India, not forts merely because a palace once stood there. Disambiguate identical palace names by locality.",
+      "source_ids": [
+        "culture-asi-2024",
+        "p41-monuments"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-indian-buddhist-sites",
+      "prompt": "Name a historic Buddhist site in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 35,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named historic Buddhist monasteries, stupas, cave complexes and archaeological sites in India. Do not count multiple generic structures within one site as separate entities.",
+      "source_ids": [
+        "culture-asi-2024",
+        "p41-monuments"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-indian-rock-cut-caves",
+      "prompt": "Name a historic rock-cut cave complex in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 31,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named historical excavated cave sites and cave temples; not natural caves, and individual caves of a named complex map to that complex only when unambiguous.",
+      "source_ids": [
+        "culture-asi-2024",
+        "p41-monuments"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
     }
   ]
 }

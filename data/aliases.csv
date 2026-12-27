@@ -5773,3 +5773,604 @@ p4-egg-dishes-wd-q3678059,Turkish eggs,reviewed
 p6-pasta-shapes-wd-q19962,shell pasta,reviewed
 p6-pasta-shapes-wd-q20029,angel hair pasta,reviewed
 p6-pasta-shapes-wd-q869366,wagon wheel pasta,reviewed
+p4-indian-languages-arabic,Arbi,reviewed
+p4-indian-languages-bhili,Bhilodi,reviewed
+p4-indian-languages-bishnupriya-manipuri,Bishnupuriya,reviewed
+p4-indian-languages-bishnupriya-manipuri,Bishnupriya,reviewed
+p4-indian-languages-chokri,Chakru,reviewed
+p4-indian-languages-kodava,Coorgi,reviewed
+p4-indian-languages-kodava,Kodagu,reviewed
+p4-indian-languages-karbi,Mikir,reviewed
+p4-indian-languages-kondh,Khond,reviewed
+p4-indian-languages-koda,Kora,reviewed
+p4-indian-languages-kurukh,Oraon,reviewed
+p4-indian-languages-mara,Lakher,reviewed
+p4-indian-languages-tiwa,Lalung,reviewed
+p4-indian-languages-mizo,Lushai,reviewed
+p4-indian-languages-mising,Miri,reviewed
+p4-indian-languages-mising,Mishing,reviewed
+p4-indian-languages-nyishi,Nissi,reviewed
+p4-indian-languages-nyishi,Dafla,reviewed
+p4-indian-languages-lai,Pawi,reviewed
+p4-indian-languages-sumi,Sema,reviewed
+p4-indian-languages-thadou,Thado,reviewed
+p4-indian-languages-kokborok,Tripuri,reviewed
+p4-indian-languages-kokborok,Kokbarak,reviewed
+p4-indian-languages-haijong,Hajong,reviewed
+p4-indian-languages-sourashtra,Saurashtra,reviewed
+p4-indian-languages-sourashtra,Saurashtri,reviewed
+p4-indian-languages-bagheli,Baghel Khandi,reviewed
+p4-indian-languages-gaddi,Bharmauri,reviewed
+p4-indian-languages-bundeli,Bundel khandi,reviewed
+p4-indian-languages-gojri,Gujjari,reviewed
+p4-indian-languages-harauti,Hara,reviewed
+p4-indian-languages-jaunpuri,Jaunsari,reviewed
+p4-indian-languages-khortha,Khotta,reviewed
+p4-indian-languages-kumaoni,Kumauni,reviewed
+p4-indian-languages-lambadi,Lamani,reviewed
+p4-indian-languages-lambadi,Lambani,reviewed
+p4-indian-languages-magahi,Magadhi,reviewed
+p4-indian-languages-sadri,Sadan,reviewed
+p4-indian-languages-lambadi,Sugali,reviewed
+p4-indian-languages-kurumba,Kuruba,reviewed
+p4-indian-languages-irula,Irular Mozhi,reviewed
+p4-indian-languages-yerukala,Yerukula,reviewed
+p4-indian-languages-warli,Varli,reviewed
+p4-indian-languages-pnar,Synteng,reviewed
+p4-indian-languages-tamil,Tamil mozhi,reviewed
+p4-indian-languages-tamil,Thamizh mozhi,reviewed
+p4-indian-languages-telugu,Telugu bhasha,reviewed
+p4-indian-languages-kannada,Kannada bhashe,reviewed
+p4-indian-languages-malayalam,Malayalam bhasha,reviewed
+p42-south-forts-gooty-fort,Guthi Fort,reviewed
+p42-south-forts-gooty-fort,Gooty Hill Fort,reviewed
+p42-south-forts-madakasira-fort,Madakasira Hill Fort,reviewed
+p42-south-forts-penukonda-fort,Penukonda Hill Fort,reviewed
+p42-south-forts-rayadurg-fort,Rayadurgam Fort,reviewed
+p42-south-forts-gandikota-fort,Gandikota,reviewed
+p42-south-forts-sidhout-fort,Siddavatam Fort,reviewed
+p42-south-forts-sidhout-fort,Siddhout Fort,reviewed
+p42-south-forts-bandar-fort,Machilipatnam Fort,reviewed
+p42-south-forts-bandar-fort,Masulipatnam Fort,reviewed
+p42-south-forts-udayagiri-fort-andhra-pradesh,Udayagiri Fort Nellore,reviewed
+p42-south-forts-madikeri-fort,Mercara Fort,reviewed
+p42-south-forts-channagiri-fort,Chennagiri Fort,reviewed
+p42-south-forts-kavaledurga-fort,Kavaledurga,reviewed
+p42-south-forts-nagara-fort,Shivappa Nayaka Fort,reviewed
+p42-south-forts-nagara-fort,Shivappa Naik Fort,reviewed
+p42-south-forts-nagara-fort,Nagar Fort,reviewed
+p42-south-forts-jamalabad-fort,Jamlabad Fort,reviewed
+p42-south-forts-madhugiri-fort,Madhugiri,reviewed
+p42-south-forts-badami-fort,Badami Hill Fort,reviewed
+p42-south-forts-bellary-fort,Ballari Fort,reviewed
+p42-south-forts-gulbarga-fort,Kalaburagi Fort,reviewed
+p42-south-forts-gulbarga-fort,Gulbargo Fort,reviewed
+p42-south-forts-thangassery-fort,Tangasseri Fort,reviewed
+p42-south-forts-thangassery-fort,Thangassery,reviewed
+p42-south-forts-krishnagiri-fort,Krishnagiri Hill Fort,reviewed
+p42-south-forts-rayakottai-fort,Rayakkottai Fort,reviewed
+p42-south-forts-rayakottai-fort,Rayakottai,reviewed
+p42-south-forts-ranjankudi-fort,Ranjangudi Fort,reviewed
+p42-south-forts-ranjankudi-fort,Ranjankudi,reviewed
+p42-south-forts-attur-fort,Attur,reviewed
+p41-india-monuments-gooty-fort,Guthi Fort,reviewed
+p41-india-monuments-gooty-fort,Gooty Hill Fort,reviewed
+p41-india-monuments-madakasira-fort,Madakasira Hill Fort,reviewed
+p41-india-monuments-penukonda-fort,Penukonda Hill Fort,reviewed
+p41-india-monuments-rayadurg-fort,Rayadurgam Fort,reviewed
+p41-india-monuments-gandikota-fort,Gandikota,reviewed
+p41-india-monuments-sidhout-fort,Siddavatam Fort,reviewed
+p41-india-monuments-sidhout-fort,Siddhout Fort,reviewed
+p41-india-monuments-bandar-fort,Machilipatnam Fort,reviewed
+p41-india-monuments-bandar-fort,Masulipatnam Fort,reviewed
+p41-india-monuments-udayagiri-fort-andhra-pradesh,Udayagiri Fort Nellore,reviewed
+p41-india-monuments-madikeri-fort,Mercara Fort,reviewed
+p41-india-monuments-channagiri-fort,Chennagiri Fort,reviewed
+p41-india-monuments-kavaledurga-fort,Kavaledurga,reviewed
+p41-india-monuments-nagara-fort,Shivappa Nayaka Fort,reviewed
+p41-india-monuments-nagara-fort,Shivappa Naik Fort,reviewed
+p41-india-monuments-nagara-fort,Nagar Fort,reviewed
+p41-india-monuments-jamalabad-fort,Jamlabad Fort,reviewed
+p41-india-monuments-madhugiri-fort,Madhugiri,reviewed
+p41-india-monuments-badami-fort,Badami Hill Fort,reviewed
+p41-india-monuments-bellary-fort,Ballari Fort,reviewed
+p41-india-monuments-gulbarga-fort,Kalaburagi Fort,reviewed
+p41-india-monuments-gulbarga-fort,Gulbargo Fort,reviewed
+p41-india-monuments-thangassery-fort,Tangasseri Fort,reviewed
+p41-india-monuments-thangassery-fort,Thangassery,reviewed
+p41-india-monuments-krishnagiri-fort,Krishnagiri Hill Fort,reviewed
+p41-india-monuments-rayakottai-fort,Rayakkottai Fort,reviewed
+p41-india-monuments-rayakottai-fort,Rayakottai,reviewed
+p41-india-monuments-ranjankudi-fort,Ranjangudi Fort,reviewed
+p41-india-monuments-ranjankudi-fort,Ranjankudi,reviewed
+p41-india-monuments-attur-fort,Attur,reviewed
+religion-tamil-temples-nitiswaraswami-temple-srimushnam,Nitiswaraswami Temple,reviewed
+religion-tamil-temples-nitiswaraswami-temple-srimushnam,Nithiswaraswamy Temple,reviewed
+religion-tamil-temples-chennaraya-perumal-temple-adiyamankottai,Chennaraya Perumal Temple,reviewed
+religion-tamil-temples-iravatanesvara-temple-kanchipuram,Iravatanesvara Temple,reviewed
+religion-tamil-temples-iravatanesvara-temple-kanchipuram,Iravatheeswarar Temple,reviewed
+religion-tamil-temples-jvarahareswara-temple-kanchipuram,Jvarahareswara Temple,reviewed
+religion-tamil-temples-jvarahareswara-temple-kanchipuram,Jvarahareswarar Temple,reviewed
+religion-tamil-temples-piravatanesvara-temple-kanchipuram,Piravatanesvara Temple,reviewed
+religion-tamil-temples-mathangeswarar-temple-kanchipuram,Mathangeswarar Temple,reviewed
+religion-tamil-temples-vaikunta-perumal-temple-kanchipuram,Kanchi Vaikunta Perumal Temple,reviewed
+religion-tamil-temples-vaikunta-perumal-temple-kanchipuram,Vaikuntaperumal Temple Kanchi,reviewed
+religion-tamil-temples-mukundanayanar-temple-mamallapuram,Mukundunayanar Temple,reviewed
+religion-tamil-temples-mukundanayanar-temple-mamallapuram,Mukundanayanar Temple,reviewed
+religion-tamil-temples-ganesha-ratha-mamallapuram,Ganesa Temple Mamallapuram,reviewed
+religion-tamil-temples-ganesha-ratha-mamallapuram,Ganesha Ratha,reviewed
+religion-tamil-temples-varaha-cave-temple-mamallapuram,Varaha Cave Temple,reviewed
+religion-tamil-temples-varaha-cave-temple-mamallapuram,Varaha Mandapa,reviewed
+religion-tamil-temples-venkatesa-perumal-temple-tirumukkudal,Tirumukkudal Venkatesa Perumal Temple,reviewed
+religion-tamil-temples-nithya-kalyana-perumal-temple-thiruvidanthai,Nithya Kalyana Perumal Temple,reviewed
+religion-tamil-temples-nithya-kalyana-perumal-temple-thiruvidanthai,Nithya Kalyana Swamy Temple,reviewed
+religion-tamil-temples-vaikunta-perumal-temple-uthiramerur,Uthiramerur Vaikunda Perumal Temple,reviewed
+religion-tamil-temples-vaikunta-perumal-temple-uthiramerur,Uttiramerur Vaikunta Perumal Temple,reviewed
+religion-tamil-temples-tirupuleswarar-temple-vayalur,Tirupuleswarar Temple,reviewed
+religion-tamil-temples-swayambunatha-temple-kilputhur,Svayambunatha Temple,reviewed
+religion-tamil-temples-chandramoulisvarar-temple-nattery,Chandramoulisvarar Temple,reviewed
+religion-tamil-temples-ranganatha-temple-erukkampattu,Erukkampattu Ranganatha Temple,reviewed
+religion-tamil-temples-choleswara-temple-melpadi,Melpadi Choleswara Temple,reviewed
+religion-tamil-temples-somanatha-temple-melpadi,Melpadi Somanatha Temple,reviewed
+religion-tamil-temples-vallimalai-subramanya-temple,Vallimalai Murugan Temple,reviewed
+religion-tamil-temples-jalakandeswarar-temple-vellore,Jalakanteswara Temple,reviewed
+religion-tamil-temples-jalakandeswarar-temple-vellore,Jalakandeswarar Temple,reviewed
+religion-tamil-temples-jalakandeswarar-temple-vellore,Vellore Fort Temple,reviewed
+religion-tamil-temples-brahmapuriswara-temple-brahmadesam,Brahmadesam Brahmapuriswara Temple,reviewed
+religion-tamil-temples-pathaleswara-temple-brahmadesam,Brahmadesam Pathaleswara Temple,reviewed
+religion-tamil-temples-azhagiya-narasimha-perumal-temple-ennayiram,Ennayiram Narasimha Perumal Temple,reviewed
+religion-tamil-temples-venkataramana-temple-gingee,Gingee Venkataramana Temple,reviewed
+religion-tamil-temples-mandagapattu-rock-cut-temple,Mandagapattu Temple,reviewed
+religion-tamil-temples-talagirisvara-temple-panamalai,Talagirisvara Temple,reviewed
+religion-tamil-temples-talagirisvara-temple-panamalai,Panamalai Temple,reviewed
+religion-tamil-temples-parthasarathy-temple-parthivapuram,Parthivapuram Parthasarathy Temple,reviewed
+religion-tamil-temples-muchukundeswara-temple-kodumbalur,Mucucundeswara Temple,reviewed
+religion-tamil-temples-sikhanathaswamy-temple-kudumiyanmalai,Kudumiyanmalai Temple,reviewed
+religion-tamil-temples-sikhanathaswamy-temple-kudumiyanmalai,Sikhanathaswami Temple,reviewed
+religion-tamil-temples-paliyili-iswaram-narthamalai,Paliyili Iswaran Temple,reviewed
+religion-tamil-temples-rajendracholisvaram-temple-ponnamaravathi,Rajendracolisvaram Temple,reviewed
+religion-tamil-temples-sundareswara-temple-tirukkattalai,Tirukkattalai Sundareswara Temple,reviewed
+religion-tamil-temples-satyagiriswara-temple-thirumayam,Thirumayam Shiva Temple,reviewed
+religion-tamil-temples-satyamurthy-perumal-temple-thirumayam,Thirumayam Vishnu Temple,reviewed
+religion-tamil-temples-valliswara-temple-tiruvaliswaram,Valliswara Temple,reviewed
+religion-tamil-temples-erumbeeswarar-temple-tiruverumbur,Erumbeswaraswami Temple,reviewed
+religion-tamil-temples-erumbeeswarar-temple-tiruverumbur,Erumbeeswarar Temple,reviewed
+religion-tamil-temples-erumbeeswarar-temple-tiruverumbur,Tiruverumbur Temple,reviewed
+religion-tamil-temples-sugrivesvara-temple-tiruppur,Sugrivesvara Temple,reviewed
+religion-tamil-temples-sugrivesvara-temple-tiruppur,Sugreeswarar Temple,reviewed
+religion-tamil-temples-tirumuruganpoondi-muruganatha-temple,Muruganatha Temple Tirumuruganpoondi,reviewed
+religion-tamil-temples-tirumuruganpoondi-muruganatha-temple,Tirumuruganpoondi Temple,reviewed
+p41-south-temples-nitiswaraswami-temple-srimushnam,Nitiswaraswami Temple,reviewed
+p41-south-temples-nitiswaraswami-temple-srimushnam,Nithiswaraswamy Temple,reviewed
+p41-south-temples-chennaraya-perumal-temple-adiyamankottai,Chennaraya Perumal Temple,reviewed
+p41-south-temples-iravatanesvara-temple-kanchipuram,Iravatanesvara Temple,reviewed
+p41-south-temples-iravatanesvara-temple-kanchipuram,Iravatheeswarar Temple,reviewed
+p41-south-temples-jvarahareswara-temple-kanchipuram,Jvarahareswara Temple,reviewed
+p41-south-temples-jvarahareswara-temple-kanchipuram,Jvarahareswarar Temple,reviewed
+p41-south-temples-piravatanesvara-temple-kanchipuram,Piravatanesvara Temple,reviewed
+p41-south-temples-mathangeswarar-temple-kanchipuram,Mathangeswarar Temple,reviewed
+p41-south-temples-vaikunta-perumal-temple-kanchipuram,Kanchi Vaikunta Perumal Temple,reviewed
+p41-south-temples-vaikunta-perumal-temple-kanchipuram,Vaikuntaperumal Temple Kanchi,reviewed
+p41-south-temples-mukundanayanar-temple-mamallapuram,Mukundunayanar Temple,reviewed
+p41-south-temples-mukundanayanar-temple-mamallapuram,Mukundanayanar Temple,reviewed
+p41-south-temples-ganesha-ratha-mamallapuram,Ganesa Temple Mamallapuram,reviewed
+p41-south-temples-ganesha-ratha-mamallapuram,Ganesha Ratha,reviewed
+p41-south-temples-varaha-cave-temple-mamallapuram,Varaha Cave Temple,reviewed
+p41-south-temples-varaha-cave-temple-mamallapuram,Varaha Mandapa,reviewed
+p41-south-temples-venkatesa-perumal-temple-tirumukkudal,Tirumukkudal Venkatesa Perumal Temple,reviewed
+p41-south-temples-nithya-kalyana-perumal-temple-thiruvidanthai,Nithya Kalyana Perumal Temple,reviewed
+p41-south-temples-nithya-kalyana-perumal-temple-thiruvidanthai,Nithya Kalyana Swamy Temple,reviewed
+p41-south-temples-vaikunta-perumal-temple-uthiramerur,Uthiramerur Vaikunda Perumal Temple,reviewed
+p41-south-temples-vaikunta-perumal-temple-uthiramerur,Uttiramerur Vaikunta Perumal Temple,reviewed
+p41-south-temples-tirupuleswarar-temple-vayalur,Tirupuleswarar Temple,reviewed
+p41-south-temples-swayambunatha-temple-kilputhur,Svayambunatha Temple,reviewed
+p41-south-temples-chandramoulisvarar-temple-nattery,Chandramoulisvarar Temple,reviewed
+p41-south-temples-ranganatha-temple-erukkampattu,Erukkampattu Ranganatha Temple,reviewed
+p41-south-temples-choleswara-temple-melpadi,Melpadi Choleswara Temple,reviewed
+p41-south-temples-somanatha-temple-melpadi,Melpadi Somanatha Temple,reviewed
+p41-south-temples-vallimalai-subramanya-temple,Vallimalai Murugan Temple,reviewed
+p41-south-temples-jalakandeswarar-temple-vellore,Jalakanteswara Temple,reviewed
+p41-south-temples-jalakandeswarar-temple-vellore,Jalakandeswarar Temple,reviewed
+p41-south-temples-jalakandeswarar-temple-vellore,Vellore Fort Temple,reviewed
+p41-south-temples-brahmapuriswara-temple-brahmadesam,Brahmadesam Brahmapuriswara Temple,reviewed
+p41-south-temples-pathaleswara-temple-brahmadesam,Brahmadesam Pathaleswara Temple,reviewed
+p41-south-temples-azhagiya-narasimha-perumal-temple-ennayiram,Ennayiram Narasimha Perumal Temple,reviewed
+p41-south-temples-venkataramana-temple-gingee,Gingee Venkataramana Temple,reviewed
+p41-south-temples-mandagapattu-rock-cut-temple,Mandagapattu Temple,reviewed
+p41-south-temples-talagirisvara-temple-panamalai,Talagirisvara Temple,reviewed
+p41-south-temples-talagirisvara-temple-panamalai,Panamalai Temple,reviewed
+p41-south-temples-parthasarathy-temple-parthivapuram,Parthivapuram Parthasarathy Temple,reviewed
+p41-south-temples-muchukundeswara-temple-kodumbalur,Mucucundeswara Temple,reviewed
+p41-south-temples-sikhanathaswamy-temple-kudumiyanmalai,Kudumiyanmalai Temple,reviewed
+p41-south-temples-sikhanathaswamy-temple-kudumiyanmalai,Sikhanathaswami Temple,reviewed
+p41-south-temples-paliyili-iswaram-narthamalai,Paliyili Iswaran Temple,reviewed
+p41-south-temples-rajendracholisvaram-temple-ponnamaravathi,Rajendracolisvaram Temple,reviewed
+p41-south-temples-sundareswara-temple-tirukkattalai,Tirukkattalai Sundareswara Temple,reviewed
+p41-south-temples-satyagiriswara-temple-thirumayam,Thirumayam Shiva Temple,reviewed
+p41-south-temples-satyamurthy-perumal-temple-thirumayam,Thirumayam Vishnu Temple,reviewed
+p41-south-temples-valliswara-temple-tiruvaliswaram,Valliswara Temple,reviewed
+p41-south-temples-erumbeeswarar-temple-tiruverumbur,Erumbeswaraswami Temple,reviewed
+p41-south-temples-erumbeeswarar-temple-tiruverumbur,Erumbeeswarar Temple,reviewed
+p41-south-temples-erumbeeswarar-temple-tiruverumbur,Tiruverumbur Temple,reviewed
+p41-south-temples-sugrivesvara-temple-tiruppur,Sugrivesvara Temple,reviewed
+p41-south-temples-sugrivesvara-temple-tiruppur,Sugreeswarar Temple,reviewed
+p41-south-temples-tirumuruganpoondi-muruganatha-temple,Muruganatha Temple Tirumuruganpoondi,reviewed
+p41-south-temples-tirumuruganpoondi-muruganatha-temple,Tirumuruganpoondi Temple,reviewed
+p41-india-monuments-nitiswaraswami-temple-srimushnam,Nitiswaraswami Temple,reviewed
+p41-india-monuments-nitiswaraswami-temple-srimushnam,Nithiswaraswamy Temple,reviewed
+p41-india-monuments-chennaraya-perumal-temple-adiyamankottai,Chennaraya Perumal Temple,reviewed
+p41-india-monuments-iravatanesvara-temple-kanchipuram,Iravatanesvara Temple,reviewed
+p41-india-monuments-iravatanesvara-temple-kanchipuram,Iravatheeswarar Temple,reviewed
+p41-india-monuments-jvarahareswara-temple-kanchipuram,Jvarahareswara Temple,reviewed
+p41-india-monuments-jvarahareswara-temple-kanchipuram,Jvarahareswarar Temple,reviewed
+p41-india-monuments-piravatanesvara-temple-kanchipuram,Piravatanesvara Temple,reviewed
+p41-india-monuments-mathangeswarar-temple-kanchipuram,Mathangeswarar Temple,reviewed
+p41-india-monuments-vaikunta-perumal-temple-kanchipuram,Kanchi Vaikunta Perumal Temple,reviewed
+p41-india-monuments-vaikunta-perumal-temple-kanchipuram,Vaikuntaperumal Temple Kanchi,reviewed
+p41-india-monuments-mukundanayanar-temple-mamallapuram,Mukundunayanar Temple,reviewed
+p41-india-monuments-mukundanayanar-temple-mamallapuram,Mukundanayanar Temple,reviewed
+p41-india-monuments-ganesha-ratha-mamallapuram,Ganesa Temple Mamallapuram,reviewed
+p41-india-monuments-ganesha-ratha-mamallapuram,Ganesha Ratha,reviewed
+p41-india-monuments-varaha-cave-temple-mamallapuram,Varaha Cave Temple,reviewed
+p41-india-monuments-varaha-cave-temple-mamallapuram,Varaha Mandapa,reviewed
+p41-india-monuments-venkatesa-perumal-temple-tirumukkudal,Tirumukkudal Venkatesa Perumal Temple,reviewed
+p41-india-monuments-nithya-kalyana-perumal-temple-thiruvidanthai,Nithya Kalyana Perumal Temple,reviewed
+p41-india-monuments-nithya-kalyana-perumal-temple-thiruvidanthai,Nithya Kalyana Swamy Temple,reviewed
+p41-india-monuments-vaikunta-perumal-temple-uthiramerur,Uthiramerur Vaikunda Perumal Temple,reviewed
+p41-india-monuments-vaikunta-perumal-temple-uthiramerur,Uttiramerur Vaikunta Perumal Temple,reviewed
+p41-india-monuments-tirupuleswarar-temple-vayalur,Tirupuleswarar Temple,reviewed
+p41-india-monuments-swayambunatha-temple-kilputhur,Svayambunatha Temple,reviewed
+p41-india-monuments-chandramoulisvarar-temple-nattery,Chandramoulisvarar Temple,reviewed
+p41-india-monuments-ranganatha-temple-erukkampattu,Erukkampattu Ranganatha Temple,reviewed
+p41-india-monuments-choleswara-temple-melpadi,Melpadi Choleswara Temple,reviewed
+p41-india-monuments-somanatha-temple-melpadi,Melpadi Somanatha Temple,reviewed
+p41-india-monuments-vallimalai-subramanya-temple,Vallimalai Murugan Temple,reviewed
+p41-india-monuments-jalakandeswarar-temple-vellore,Jalakanteswara Temple,reviewed
+p41-india-monuments-jalakandeswarar-temple-vellore,Jalakandeswarar Temple,reviewed
+p41-india-monuments-jalakandeswarar-temple-vellore,Vellore Fort Temple,reviewed
+p41-india-monuments-brahmapuriswara-temple-brahmadesam,Brahmadesam Brahmapuriswara Temple,reviewed
+p41-india-monuments-pathaleswara-temple-brahmadesam,Brahmadesam Pathaleswara Temple,reviewed
+p41-india-monuments-azhagiya-narasimha-perumal-temple-ennayiram,Ennayiram Narasimha Perumal Temple,reviewed
+p41-india-monuments-venkataramana-temple-gingee,Gingee Venkataramana Temple,reviewed
+p41-india-monuments-mandagapattu-rock-cut-temple,Mandagapattu Temple,reviewed
+p41-india-monuments-talagirisvara-temple-panamalai,Talagirisvara Temple,reviewed
+p41-india-monuments-talagirisvara-temple-panamalai,Panamalai Temple,reviewed
+p41-india-monuments-parthasarathy-temple-parthivapuram,Parthivapuram Parthasarathy Temple,reviewed
+p41-india-monuments-muchukundeswara-temple-kodumbalur,Mucucundeswara Temple,reviewed
+p41-india-monuments-sikhanathaswamy-temple-kudumiyanmalai,Kudumiyanmalai Temple,reviewed
+p41-india-monuments-sikhanathaswamy-temple-kudumiyanmalai,Sikhanathaswami Temple,reviewed
+p41-india-monuments-paliyili-iswaram-narthamalai,Paliyili Iswaran Temple,reviewed
+p41-india-monuments-rajendracholisvaram-temple-ponnamaravathi,Rajendracolisvaram Temple,reviewed
+p41-india-monuments-sundareswara-temple-tirukkattalai,Tirukkattalai Sundareswara Temple,reviewed
+p41-india-monuments-satyagiriswara-temple-thirumayam,Thirumayam Shiva Temple,reviewed
+p41-india-monuments-satyamurthy-perumal-temple-thirumayam,Thirumayam Vishnu Temple,reviewed
+p41-india-monuments-valliswara-temple-tiruvaliswaram,Valliswara Temple,reviewed
+p41-india-monuments-erumbeeswarar-temple-tiruverumbur,Erumbeswaraswami Temple,reviewed
+p41-india-monuments-erumbeeswarar-temple-tiruverumbur,Erumbeeswarar Temple,reviewed
+p41-india-monuments-erumbeeswarar-temple-tiruverumbur,Tiruverumbur Temple,reviewed
+p41-india-monuments-sugrivesvara-temple-tiruppur,Sugrivesvara Temple,reviewed
+p41-india-monuments-sugrivesvara-temple-tiruppur,Sugreeswarar Temple,reviewed
+p41-india-monuments-tirumuruganpoondi-muruganatha-temple,Muruganatha Temple Tirumuruganpoondi,reviewed
+p41-india-monuments-tirumuruganpoondi-muruganatha-temple,Tirumuruganpoondi Temple,reviewed
+p41-south-temples-madhavaraya-temple-gorantla,Gorantla Madhavaraya Temple,reviewed
+p41-south-temples-mallikarjuna-temple-kambaduru,Kambaduru Mallikarjuna Temple,reviewed
+p41-south-temples-basavanna-temple-lepakshi,Lepakshi Basavanna Temple,reviewed
+p41-south-temples-chintalarayaswami-temple-tadipatri,Chintala Venkataramana Temple,reviewed
+p41-south-temples-chintalarayaswami-temple-tadipatri,Chintalarayaswami Temple,reviewed
+p41-south-temples-chintalarayaswami-temple-tadipatri,Tadipatri Venkataramana Temple,reviewed
+p41-south-temples-parasurameswara-temple-gudimallam,Gudimallam Temple,reviewed
+p41-south-temples-parasurameswara-temple-gudimallam,Parasuramesvara Temple,reviewed
+p41-south-temples-chennakesava-temple-sompalle,Sompalle Chennakesava Temple,reviewed
+p41-south-temples-gollingeswara-temples-biccavolu,Biccavolu Gollingeswara Temple,reviewed
+p41-south-temples-kumararama-bhimeswara-temple-samalkot,Kumararama Temple,reviewed
+p41-south-temples-kumararama-bhimeswara-temple-samalkot,Samalkot Bhimeswara Temple,reviewed
+p41-south-temples-bhavanarayana-swamy-temple-bapatla,Bapatla Bhavanarayana Temple,reviewed
+p41-south-temples-kapoteswara-temple-chejerla,Chejerla Kapoteswara Temple,reviewed
+p41-south-temples-vigneswara-swami-temple-chilamakuru,Chilamakuru Vigneswara Temple,reviewed
+p41-south-temples-agastyeswara-temple-chilamkuru,Agatheswarswami Temple,reviewed
+p41-india-monuments-madhavaraya-temple-gorantla,Gorantla Madhavaraya Temple,reviewed
+p41-india-monuments-mallikarjuna-temple-kambaduru,Kambaduru Mallikarjuna Temple,reviewed
+p41-india-monuments-basavanna-temple-lepakshi,Lepakshi Basavanna Temple,reviewed
+p41-india-monuments-chintalarayaswami-temple-tadipatri,Chintala Venkataramana Temple,reviewed
+p41-india-monuments-chintalarayaswami-temple-tadipatri,Chintalarayaswami Temple,reviewed
+p41-india-monuments-chintalarayaswami-temple-tadipatri,Tadipatri Venkataramana Temple,reviewed
+p41-india-monuments-parasurameswara-temple-gudimallam,Gudimallam Temple,reviewed
+p41-india-monuments-parasurameswara-temple-gudimallam,Parasuramesvara Temple,reviewed
+p41-india-monuments-chennakesava-temple-sompalle,Sompalle Chennakesava Temple,reviewed
+p41-india-monuments-gollingeswara-temples-biccavolu,Biccavolu Gollingeswara Temple,reviewed
+p41-india-monuments-kumararama-bhimeswara-temple-samalkot,Kumararama Temple,reviewed
+p41-india-monuments-kumararama-bhimeswara-temple-samalkot,Samalkot Bhimeswara Temple,reviewed
+p41-india-monuments-bhavanarayana-swamy-temple-bapatla,Bapatla Bhavanarayana Temple,reviewed
+p41-india-monuments-kapoteswara-temple-chejerla,Chejerla Kapoteswara Temple,reviewed
+p41-india-monuments-vigneswara-swami-temple-chilamakuru,Chilamakuru Vigneswara Temple,reviewed
+p41-india-monuments-agastyeswara-temple-chilamkuru,Agatheswarswami Temple,reviewed
+p41-south-sarees-udupi-saree,Udupi cotton saree,reviewed
+p41-south-sarees-kasaragod-saree,Kasaragod cotton saree,reviewed
+p41-south-sarees-thirubuvanam-silk-saree,Thirubuvanam saree,reviewed
+p41-south-sarees-thirubuvanam-silk-saree,Thirubuvanam pattu,reviewed
+p41-south-sarees-negamam-cotton-saree,Negamam saree,reviewed
+p41-south-sarees-woraiyur-cotton-saree,Woraiyur saree,reviewed
+p41-south-sarees-woraiyur-cotton-saree,Uraiyur saree,reviewed
+p41-south-sarees-madurai-sungudi-saree,Sungudi saree,reviewed
+p41-south-sarees-madurai-sungudi-saree,Madurai Sungudi,reviewed
+p41-south-sarees-kanchipuram-silk-saree,Kancheepuram silk,reviewed
+p41-south-sarees-kanchipuram-silk-saree,Kanchipuram pattu,reviewed
+p41-south-sarees-kanchipuram-silk-saree,Kanjivaram,reviewed
+p41-south-sarees-kanchipuram-silk-saree,Kanjeevaram silk,reviewed
+p41-south-sarees-kanchipuram-silk-saree,Kanchipuram pattu saree,reviewed
+p41-south-sarees-dharmavaram-saree,Dharmavaram pattu,reviewed
+p41-south-sarees-dharmavaram-saree,Dharmavaram pattu saree,reviewed
+p41-south-sarees-kovai-kora-cotton-saree,Kovai Kora saree,reviewed
+p41-south-sarees-kovai-kora-cotton-saree,Kora cotton saree,reviewed
+p41-south-sarees-siddipet-gollabhama-saree,Siddipet Gollabama,reviewed
+p41-south-sarees-siddipet-gollabhama-saree,Gollabhama saree,reviewed
+p41-south-sarees-siddipet-gollabhama-saree,Gollabama saree,reviewed
+p41-south-sarees-kandangi-saree,Kandangi,reviewed
+p41-south-sarees-kandangi-saree,Kandangi pudavai,reviewed
+p41-south-sarees-uppada-saree,Uppada Jamdani,reviewed
+p41-south-sarees-uppada-saree,Uppada Jamdani saree,reviewed
+p42-south-crafts-andhra-pradesh-leather-puppetry,Tholu bommalata,reviewed
+p42-south-crafts-durgi-stone-carving,Durgi stone sculpture,reviewed
+p42-south-crafts-kasuti-embroidery,Kasuti,reviewed
+p42-south-crafts-mysore-ganjifa-cards,Mysore Ganjifa,reviewed
+p42-south-crafts-mysore-ganjifa-cards,Ganjifa cards of Mysore,reviewed
+p42-south-crafts-navalgund-durries,Navalgund rugs,reviewed
+p42-south-crafts-guledgudd-khana,Guledgudd khan,reviewed
+p42-south-crafts-payyannur-pavithra-ring,Payyannur Pavithra Mothiram,reviewed
+p42-south-crafts-alleppey-coir,Alappuzha coir,reviewed
+p42-south-crafts-palakkad-maddalam,Maddalam of Palakkad,reviewed
+p42-south-crafts-cannanore-home-furnishings,Kannur home furnishings,reviewed
+p42-south-crafts-kannadippaya-bamboo-mat,Kannadippaya,reviewed
+p42-south-crafts-bhavani-jamakkalam,Bhavani jamakalam,reviewed
+p42-south-crafts-bhavani-jamakkalam,Bhavani jamakkalam carpet,reviewed
+p42-south-crafts-nagercoil-temple-jewellery,Temple jewellery of Nagercoil,reviewed
+p42-south-crafts-arani-silk,Arani pattu,reviewed
+p42-south-crafts-salem-venpattu-silk,Salem Venpattu,reviewed
+p42-south-crafts-nachiarkoil-kuthuvilakku,Nachiarkoil lamp,reviewed
+p42-south-crafts-nachiarkoil-kuthuvilakku,Nachiyarkoil lamp,reviewed
+p42-south-crafts-nachiarkoil-kuthuvilakku,Nachiyar Koil Kuthuvilakku,reviewed
+p42-south-crafts-chettinad-kottan,Chettinad palm leaf basket,reviewed
+p42-south-crafts-thanjavur-netti-works,Tanjore Netti works,reviewed
+p42-south-crafts-mahabalipuram-stone-sculpture,Mamallapuram stone carving,reviewed
+p42-south-crafts-thirubuvanam-silk-saree,Thirubuvanam saree,reviewed
+p42-south-crafts-karuppur-kalamkari-painting,Karuppur Kalamkari,reviewed
+p42-south-crafts-narasinghapettai-nagaswaram,Narasinganpettai nadaswaram,reviewed
+p42-south-crafts-narasinghapettai-nagaswaram,Narasinghapettai nadaswaram,reviewed
+p42-south-crafts-dindigul-locks,Dindigul lock,reviewed
+p42-south-crafts-vilachery-clay-toys,Vilacheri clay toys,reviewed
+p42-south-crafts-ambasamudram-wooden-toys,Ambasamudram Choppu Saman,reviewed
+p42-south-crafts-woraiyur-cotton-saree,Uraiyur cotton saree,reviewed
+p42-south-crafts-karimnagar-silver-filigree,Silver filigree of Karimnagar,reviewed
+p42-south-crafts-hyderabad-lac-bangles,Hyderabadi lac bangles,reviewed
+p42-south-crafts-villianur-terracotta,Villianur terracotta works,reviewed
+p42-south-crafts-tirukanur-papier-mache,Tirukanur paper mache craft,reviewed
+p42-south-crafts-pattamadai-mat,Pathamadai pai,reviewed
+p42-south-crafts-pattamadai-mat,பத்தமடை பாய்,reviewed
+p42-south-crafts-thanjavur-veena,Tanjore veena,reviewed
+p42-south-crafts-thanjavur-veena,தஞ்சாவூர் வீணை,reviewed
+p42-south-crafts-thanjavur-doll,Thanjavur thalaiyatti bommai,reviewed
+p42-south-crafts-thanjavur-doll,Tanjore thalayatti bommai,reviewed
+p42-south-crafts-thanjavur-painting,Tanjore art,reviewed
+p42-south-crafts-aranmula-kannadi,Aranmula metal mirror,reviewed
+p42-south-crafts-kondapalli-toys,Kondapalli Bommalu,reviewed
+p42-south-crafts-swamimalai-bronze-idols,Swamimalai bronze icons,reviewed
+p42-south-crafts-swamimalai-bronze-idols,Swamimalai panchaloha idols,reviewed
+culture-indian-painting-madhubani,Mithila painting,reviewed
+culture-indian-painting-madhubani,Madhubani painting,reviewed
+culture-indian-painting-warli,Warli painting,reviewed
+culture-indian-painting-thanjavur-painting,Tanjore painting,reviewed
+culture-indian-painting-thanjavur-painting,Tanjore art,reviewed
+culture-indian-painting-thanjavur-painting,Thanjavur oviyam,reviewed
+culture-indian-painting-thanjavur-painting,தஞ்சாவூர் ஓவியம்,reviewed
+culture-indian-painting-mysore-painting,Mysore traditional painting,reviewed
+culture-indian-painting-odisha-pattachitra,Pattachitra,reviewed
+culture-indian-painting-odisha-pattachitra,Patachitra,reviewed
+culture-indian-painting-odisha-pattachitra,Orissa Pattachitra,reviewed
+culture-indian-painting-gond-painting,Gond art,reviewed
+culture-indian-painting-kalamkari,Srikalahasti Kalamkari,reviewed
+culture-indian-painting-kalamkari,Kalamkari painting,reviewed
+culture-indian-painting-kangra-painting,Kangra miniature painting,reviewed
+culture-indian-painting-basohli-painting,Basholi painting,reviewed
+culture-indian-painting-pichhwai-painting,Pichwai,reviewed
+culture-indian-painting-pichhwai-painting,Pichhwai,reviewed
+culture-indian-painting-pichhwai-painting,Nathdwara Pichhwai,reviewed
+culture-indian-painting-nirmal-painting,Nirmal art,reviewed
+culture-indian-painting-cheriyal-painting,Cheriyal scroll painting,reviewed
+culture-indian-painting-cheriyal-painting,Cherial painting,reviewed
+culture-indian-painting-pithora-painting,Pithora art,reviewed
+culture-indian-painting-rogan-painting,Rogan art,reviewed
+culture-indian-painting-rogan-painting,Kutch Rogan craft,reviewed
+culture-indian-painting-sohrai-khovar-painting,Sohrai painting,reviewed
+culture-indian-painting-sohrai-khovar-painting,Khovar painting,reviewed
+culture-indian-painting-sohrai-khovar-painting,Sohrai Khovar,reviewed
+culture-indian-painting-bengal-patachitra,Bengali patachitra,reviewed
+culture-indian-painting-bengal-patachitra,Bengal Pattachitra,reviewed
+culture-indian-painting-manjusha-art,Manjusha painting,reviewed
+culture-indian-painting-mata-ni-pachhedi,Mata ni Pachedi,reviewed
+culture-indian-painting-lanjia-saura-painting,Saura painting,reviewed
+culture-indian-painting-lanjia-saura-painting,Idital,reviewed
+culture-indian-painting-lanjia-saura-painting,Lanjia Soura painting,reviewed
+culture-indian-painting-majuli-manuscript-painting,Assam Majuli manuscript painting,reviewed
+culture-indian-painting-banaras-mural-painting,Varanasi mural painting,reviewed
+culture-indian-painting-aipan,Aipan art,reviewed
+culture-indian-painting-aipan,Aipan painting,reviewed
+culture-indian-embroidery-phulkari,Phulkari embroidery,reviewed
+culture-indian-embroidery-chikankari,Lucknow Chikan,reviewed
+culture-indian-embroidery-chikankari,Chikan embroidery,reviewed
+culture-indian-embroidery-chikankari,Chikan work,reviewed
+culture-indian-embroidery-zardozi,Zardosi,reviewed
+culture-indian-embroidery-zardozi,Zari zardozi,reviewed
+culture-indian-embroidery-zardozi,Lucknow Zardozi,reviewed
+culture-indian-embroidery-zardozi,Banaras Zardozi,reviewed
+culture-indian-embroidery-nakshi-kantha,Kantha embroidery,reviewed
+culture-indian-embroidery-nakshi-kantha,Kantha,reviewed
+culture-indian-embroidery-nakshi-kantha,Nakshi Katha,reviewed
+culture-indian-embroidery-kutch-embroidery,Kutchi embroidery,reviewed
+culture-indian-embroidery-kutch-embroidery,Kachchh embroidery,reviewed
+culture-indian-embroidery-kasuti-embroidery,Kasuti,reviewed
+culture-indian-embroidery-kasuti-embroidery,Karnataka Kasuti,reviewed
+culture-indian-embroidery-sujini-embroidery,Sujini,reviewed
+culture-indian-embroidery-sujini-embroidery,Sujani embroidery,reviewed
+culture-indian-embroidery-chamba-rumal,Chamba embroidery,reviewed
+culture-indian-embroidery-chamba-rumal,Chamba rumaal,reviewed
+culture-indian-embroidery-kashmir-sozani,Sozni,reviewed
+culture-indian-embroidery-kashmir-sozani,Sozani embroidery,reviewed
+culture-indian-embroidery-kashmir-crewel,Kashmiri crewel embroidery,reviewed
+culture-indian-embroidery-kashmir-chain-stitch,Kashmiri chain stitch,reviewed
+culture-indian-embroidery-toda-embroidery,Toda needlework,reviewed
+culture-indian-embroidery-toda-embroidery,Toda pukhoor,reviewed
+culture-indian-embroidery-sandur-lambani-embroidery,Lambani embroidery,reviewed
+culture-indian-embroidery-sandur-lambani-embroidery,Lambadi embroidery,reviewed
+culture-indian-embroidery-pipli-applique,Pipili applique,reviewed
+culture-indian-embroidery-pipli-applique,Pipli applique work,reviewed
+culture-indian-embroidery-khatwa-applique,Khatwa,reviewed
+culture-indian-embroidery-khatwa-applique,Bihar Khatwa,reviewed
+culture-indian-embroidery-suf-embroidery,Suf work,reviewed
+culture-indian-embroidery-suf-embroidery,Gujarat Suf,reviewed
+culture-indian-embroidery-bikaner-kashidakari,Bikaneri Kashidakari,reviewed
+culture-indian-embroidery-tharu-embroidery,Tharu needlework,reviewed
+culture-indian-pottery-jaipur-blue-pottery,Blue pottery,reviewed
+culture-indian-pottery-jaipur-blue-pottery,Blue pottery of Jaipur,reviewed
+culture-indian-pottery-khurja-pottery,Khurja ceramics,reviewed
+culture-indian-pottery-bankura-panchmura-terracotta,Bankura terracotta,reviewed
+culture-indian-pottery-bankura-panchmura-terracotta,Bankura horse,reviewed
+culture-indian-pottery-bankura-panchmura-terracotta,Panchmura terracotta,reviewed
+culture-indian-pottery-manamadurai-pottery,Manamadurai clay pottery,reviewed
+culture-indian-pottery-nizamabad-black-pottery,Nizamabad black clay pottery,reviewed
+culture-indian-pottery-asharikandi-terracotta,Asharikandi pottery,reviewed
+culture-indian-pottery-molela-clay-work,Molela terracotta,reviewed
+culture-indian-pottery-molela-clay-work,Molela pottery,reviewed
+culture-indian-pottery-pokaran-pottery,Pokhran pottery,reviewed
+culture-indian-pottery-pokaran-pottery,Pokaran clay pottery,reviewed
+culture-indian-pottery-villianur-terracotta,Villianur terracotta works,reviewed
+culture-indian-pottery-vilachery-clay-toys,Vilacheri clay toys,reviewed
+culture-indian-pottery-chunar-glazed-pottery,Chunar glaze pottery,reviewed
+culture-indian-pottery-lyrnai-pottery,Meghalaya Lyrnai pottery,reviewed
+culture-indian-palaces-mysore-palace,Amba Vilas Palace,reviewed
+culture-indian-palaces-mysore-palace,Mysuru Palace,reviewed
+culture-indian-palaces-udaipur-city-palace,City Palace Udaipur,reviewed
+culture-indian-palaces-padmanabhapuram-palace,Padmanabhapuram Kottaram,reviewed
+culture-indian-palaces-mattancherry-palace,Dutch Palace Kochi,reviewed
+culture-indian-palaces-mattancherry-palace,Dutch Palace,reviewed
+culture-indian-palaces-hawa-mahal,Palace of Winds,reviewed
+culture-indian-palaces-tipu-sultan-s-summer-palace-bengaluru,Tipu Sultan's Summer Palace,reviewed
+culture-indian-palaces-tipu-sultan-s-summer-palace-bengaluru,Bangalore Tipu Palace,reviewed
+culture-indian-palaces-tipu-s-palace-nandi-hills,Nandi Hills Tipu Palace,reviewed
+culture-indian-palaces-aga-khan-palace,Aga Khan Palace Pune,reviewed
+culture-indian-palaces-hazarduari-palace,Hazarduari,reviewed
+culture-indian-palaces-leh-palace,Lachen Palkar Palace,reviewed
+culture-indian-palaces-shey-palace,Shey royal palace,reviewed
+culture-indian-palaces-deeg-palace,Deeg Bhawan,reviewed
+culture-indian-palaces-garhgaon-raja-s-palace,Kareng Ghar,reviewed
+culture-indian-palaces-garhgaon-raja-s-palace,Garhgaon Palace,reviewed
+culture-indian-palaces-feroz-shah-s-palace-hisar,Firoz Shah Palace Complex Hisar,reviewed
+culture-indian-palaces-gujari-mahal-hisar,Gujri Mahal Hisar,reviewed
+culture-indian-palaces-jal-mahal-narnaul,Narnaul Jal Mahal,reviewed
+culture-indian-palaces-koshak-mahal,Kaushak Mahal,reviewed
+culture-indian-palaces-koshak-mahal,Koshak Mahal Chanderi,reviewed
+culture-indian-palaces-kamlapati-palace,Kamla Pati Mahal,reviewed
+culture-indian-palaces-kamlapati-palace,Kamlapati Mahal,reviewed
+culture-indian-palaces-bir-singh-palace-datia,Datia Palace,reviewed
+culture-indian-palaces-bir-singh-palace-datia,Bir Singh Deo Palace,reviewed
+culture-indian-palaces-baz-bahadur-palace,Baz Bahadur's Palace,reviewed
+culture-indian-palaces-gada-shah-palace,Gada Shah's Palace,reviewed
+culture-indian-palaces-hindola-mahal,Swinging Palace Mandu,reviewed
+culture-indian-palaces-jahaz-mahal-mandu,Ship Palace Mandu,reviewed
+culture-indian-palaces-ram-bagh-palace-amritsar,Maharaja Ranjit Singh Summer Palace Amritsar,reviewed
+culture-indian-palaces-tirumal-nayak-s-palace-srivilliputhur,Srivilliputhur Nayak Palace,reviewed
+culture-indian-palaces-rani-mahal-jhansi,Rani Lakshmi Bai Mahal,reviewed
+culture-indian-palaces-rani-mahal-jhansi,Jhansi Rani Mahal,reviewed
+culture-indian-palaces-dilkusha-palace-lucknow,Dilkusha Kothi,reviewed
+culture-indian-palaces-begum-s-palace-sardhana,Sardhana Begum Palace,reviewed
+culture-indian-palaces-dupleix-palace-chandannagar,Dupleix Palace,reviewed
+culture-indian-palaces-dupleix-palace-chandannagar,Dupleix House,reviewed
+culture-indian-palaces-rangmahal-palace-hatta,Rang Mahal Hatta,reviewed
+culture-indian-buddhist-sites-mahabodhi-temple,Bodh Gaya,reviewed
+culture-indian-buddhist-sites-mahabodhi-temple,Mahabodhi Vihara,reviewed
+culture-indian-buddhist-sites-sanchi-stupa,Sanchi,reviewed
+culture-indian-buddhist-sites-sanchi-stupa,Great Stupa of Sanchi,reviewed
+culture-indian-buddhist-sites-sarnath,Dhamek Stupa,reviewed
+culture-indian-buddhist-sites-sarnath,Dhamekh Stupa,reviewed
+culture-indian-buddhist-sites-sarnath,Sarnath Buddhist site,reviewed
+culture-indian-buddhist-sites-sarnath,Chaukhandi Stupa,reviewed
+culture-indian-buddhist-sites-ajanta-caves,Ajanta,reviewed
+culture-indian-buddhist-sites-amaravati-stupa,Amaravathi Stupa,reviewed
+culture-indian-buddhist-sites-amaravati-stupa,Amaravati Mahachaitya,reviewed
+culture-indian-buddhist-sites-adurru-buddhist-site,Adurru Stupa,reviewed
+culture-indian-buddhist-sites-bhattiprolu-stupa,Bhattiprolu,reviewed
+culture-indian-buddhist-sites-ghantasala-buddhist-site,Ghantasala Stupa,reviewed
+culture-indian-buddhist-sites-jaggayyapeta-stupa,Jaggayapeta Buddhist stupa,reviewed
+culture-indian-buddhist-sites-salihundam,Salihundam Buddhist site,reviewed
+culture-indian-buddhist-sites-sankaram-buddhist-site,Bojjannakonda,reviewed
+culture-indian-buddhist-sites-sankaram-buddhist-site,Sankaram caves,reviewed
+culture-indian-buddhist-sites-sankaram-buddhist-site,Lingalakonda,reviewed
+culture-indian-buddhist-sites-ramatheertham-buddhist-monastery,Ramathirtham Buddhist site,reviewed
+culture-indian-buddhist-sites-guntupalli-buddhist-caves,Guntupalle caves,reviewed
+culture-indian-buddhist-sites-guntupalli-buddhist-caves,Guntupalli,reviewed
+culture-indian-buddhist-sites-guntupalli-buddhist-caves,Jilakarragudem caves,reviewed
+culture-indian-buddhist-sites-sujata-stupa,Sujata Kuti,reviewed
+culture-indian-buddhist-sites-sujata-stupa,Bakraur Stupa,reviewed
+culture-indian-buddhist-sites-vaishali-relic-stupa,Vaishali Stupa,reviewed
+culture-indian-buddhist-sites-tabo-monastery,Tabo Gompa,reviewed
+culture-indian-buddhist-sites-lamayuru-monastery,Lamayuru Gompa,reviewed
+culture-indian-buddhist-sites-likir-monastery,Likir Gompa,reviewed
+culture-indian-buddhist-sites-alchi-monastery,Alchi Gompa,reviewed
+culture-indian-buddhist-sites-phyang-monastery,Phyang Gompa,reviewed
+culture-indian-buddhist-sites-bagh-caves,Bagh Buddhist caves,reviewed
+culture-indian-buddhist-sites-dhamnar-caves,Dhamnar Buddhist caves,reviewed
+culture-indian-buddhist-sites-andher-stupas,Andher Stupa,reviewed
+culture-indian-buddhist-sites-sonari-stupas,Sonari Stupa,reviewed
+culture-indian-buddhist-sites-kanheri-caves,Kanheri,reviewed
+culture-indian-buddhist-sites-lalitgiri,Lalitagiri,reviewed
+culture-indian-buddhist-sites-lalitgiri,Lalitagiri Buddhist site,reviewed
+culture-indian-buddhist-sites-langudi-hill,Langudi Buddhist site,reviewed
+culture-indian-buddhist-sites-sanghol-stupa,Sanghol Buddhist site,reviewed
+culture-indian-buddhist-sites-kolvi-caves,Kolvi Buddhist caves,reviewed
+culture-indian-buddhist-sites-piprahwa-stupa,Piprahwa,reviewed
+culture-indian-buddhist-sites-kushinagar-buddhist-site,Kushinagar,reviewed
+culture-indian-buddhist-sites-kushinagar-buddhist-site,Mahaparinirvana Temple,reviewed
+culture-indian-buddhist-sites-kushinagar-buddhist-site,Ramabhar Stupa,reviewed
+culture-indian-buddhist-sites-melaiyur-buddhist-vihara,Melaiyur Buddhist site,reviewed
+culture-indian-rock-cut-caves-ajanta-caves,Ajanta,reviewed
+culture-indian-rock-cut-caves-ellora-caves,Ellora,reviewed
+culture-indian-rock-cut-caves-ellora-caves,Kailasa Temple Ellora,reviewed
+culture-indian-rock-cut-caves-elephanta-caves,Gharapuri Caves,reviewed
+culture-indian-rock-cut-caves-elephanta-caves,Elephanta,reviewed
+culture-indian-rock-cut-caves-badami-cave-temples,Badami Caves,reviewed
+culture-indian-rock-cut-caves-kanheri-caves,Kanheri,reviewed
+culture-indian-rock-cut-caves-barabar-caves,Lomas Rishi Cave,reviewed
+culture-indian-rock-cut-caves-barabar-caves,Sudama Cave,reviewed
+culture-indian-rock-cut-caves-barabar-caves,Barabar Hill Caves,reviewed
+culture-indian-rock-cut-caves-karla-caves,Karle Caves,reviewed
+culture-indian-rock-cut-caves-karla-caves,Karla Chaitya,reviewed
+culture-indian-rock-cut-caves-bhaja-caves,Bhaje Caves,reviewed
+culture-indian-rock-cut-caves-bedse-caves,Bedsa Caves,reviewed
+culture-indian-rock-cut-caves-pitalkhora-caves,Pithalkhora Caves,reviewed
+culture-indian-rock-cut-caves-jogeshwari-caves,Jogeswari Caves,reviewed
+culture-indian-rock-cut-caves-mandapeshwar-caves,Mandapeswar Caves,reviewed
+culture-indian-rock-cut-caves-naneghat-caves,Nana Ghat Caves,reviewed
+culture-indian-rock-cut-caves-pataleshwar-cave-temple,Pataleshwar Temple,reviewed
+culture-indian-rock-cut-caves-pataleshwar-cave-temple,Pataleshwar Caves,reviewed
+culture-indian-rock-cut-caves-kondane-caves,Kondhane Caves,reviewed
+culture-indian-rock-cut-caves-thanale-caves,Thanala Caves,reviewed
+culture-indian-rock-cut-caves-thanale-caves,Nadsur Caves,reviewed
+culture-indian-rock-cut-caves-ravana-phadi-cave,Ravan Phadi,reviewed
+culture-indian-rock-cut-caves-ravana-phadi-cave,Ravana Phadi,reviewed
+culture-indian-rock-cut-caves-udayagiri-caves-madhya-pradesh,Udayagiri Vidisha,reviewed
+culture-indian-rock-cut-caves-sita-bengra-and-jogimara-caves,Sita Bengra Cave,reviewed
+culture-indian-rock-cut-caves-sita-bengra-and-jogimara-caves,Jogimara Cave,reviewed
+culture-indian-rock-cut-caves-arvalem-caves,Harvalem Caves,reviewed
+culture-indian-rock-cut-caves-arvalem-caves,Pandava Caves Goa,reviewed
+culture-indian-rock-cut-caves-mogalarajapuram-caves,Mogalrajapuram Cave Temples,reviewed
+culture-indian-rock-cut-caves-udayagiri-and-khandagiri-caves-odisha,Khandagiri,reviewed
+culture-indian-rock-cut-caves-udayagiri-and-khandagiri-caves-odisha,Khandagiri Caves,reviewed
+culture-indian-rock-cut-caves-udayagiri-and-khandagiri-caves-odisha,Udayagiri and Khandagiri Caves,reviewed
+culture-indian-rock-cut-caves-udayagiri-and-khandagiri-caves-odisha,Udayagiri Caves Odisha,reviewed
+culture-indian-rock-cut-caves-udayagiri-and-khandagiri-caves-odisha,Udayagiri Bhubaneswar,reviewed
+culture-indian-rock-cut-caves-undavalli-caves,Undavalli Cave Temple,reviewed
+culture-indian-buddhist-sites-nalanda-ruins,Nalanda,reviewed
+culture-indian-buddhist-sites-nalanda-ruins,Nalanda University ruins,reviewed
+culture-indian-buddhist-sites-vikramshila-ruins,Vikramshila,reviewed
+culture-indian-buddhist-sites-vikramshila-ruins,Vikramashila Monastery,reviewed
+culture-indian-buddhist-sites-ratnagiri-buddhist-site,Ratnagiri,reviewed
+culture-indian-buddhist-sites-ratnagiri-buddhist-site,Ratnagiri Buddhist monastery,reviewed
