@@ -1780,6 +1780,72 @@
       "publisher": "Barilla",
       "kind": "reference_directory",
       "note": "Specific pasta shape name evidence."
+    },
+    "p7-geonames": {
+      "url": "https://download.geonames.org/export/dump/IN.zip",
+      "publisher": "GeoNames",
+      "kind": "reference_directory",
+      "note": "CC BY 4.0; selected populated places, explicit record IDs. Population and automated alternate-name lists are not dependable rarity evidence."
+    },
+    "p7-tnau-horti": {
+      "url": "https://agritech.tnau.ac.in/ta/pdf/2013/cpg_horti_2013.pdf",
+      "publisher": "Tamil Nadu Agricultural University",
+      "kind": "reference_directory",
+      "note": "2013 horticulture guide, Appendix X and crop headings; selected factual names only, not a blanket approval of translations."
+    },
+    "p7-tnau-field": {
+      "url": "https://www.agritech.tnau.ac.in/agriculture/pdf/LGP%20based%20crop%20planning_english.pdf",
+      "publisher": "Tamil Nadu Agricultural University",
+      "kind": "reference_directory",
+      "note": "LGP-based crop planning, crops grown in Tamil Nadu; individual factual names only."
+    },
+    "p7-tnau-millets": {
+      "url": "https://agritech.tnau.ac.in/ta/govt_schemes_services/pdf/2024/agri_e_pn_2024_25.pdf",
+      "publisher": "Tamil Nadu Department of Agriculture",
+      "kind": "reference_directory",
+      "note": "2024–25 policy note, millet cultivation table; crop names only."
+    },
+    "p7-vanilla-cake": {
+      "url": "https://www.bbcgoodfood.com/recipes/easy-vanilla-cake",
+      "publisher": "Good Food",
+      "kind": "reference_directory",
+      "note": "Named cake recipe; factual name only."
+    },
+    "p7-laundry": {
+      "url": "https://dictionary.cambridge.org/dictionary/english/laundry",
+      "publisher": "Cambridge Dictionary",
+      "kind": "reference_directory",
+      "note": "Laundry as a room; short factual term only."
+    },
+    "p7-tn-kallakurichi": {
+      "url": "https://www.tnurbantree.tn.gov.in/kallakurichi/",
+      "publisher": "Kallakurichi Municipality",
+      "kind": "reference_directory",
+      "note": "Official spelling."
+    },
+    "p7-tn-aranthangi": {
+      "url": "https://www.tnurbantree.tn.gov.in/aranthangi/",
+      "publisher": "Aranthangi Municipality",
+      "kind": "reference_directory",
+      "note": "Official spelling."
+    },
+    "p7-ts-sircilla": {
+      "url": "https://rajannasircilla.telangana.gov.in/about-district/",
+      "publisher": "Rajanna Sircilla District",
+      "kind": "reference_directory",
+      "note": "Official spellings of Sircilla, Vemulawada, Kamareddy."
+    },
+    "p7-ts-sangareddy": {
+      "url": "https://sangareddy.telangana.gov.in/muncipalities/",
+      "publisher": "Sangareddy District",
+      "kind": "reference_directory",
+      "note": "Official spellings."
+    },
+    "p7-ts-nagarkurnool": {
+      "url": "https://nagarkurnool.telangana.gov.in/municipalities/",
+      "publisher": "Nagarkurnool District",
+      "kind": "reference_directory",
+      "note": "Official spelling."
     }
   },
   "questions": [
@@ -2517,7 +2583,7 @@
       "scope": "General",
       "expected_answers": 100,
       "as_of": "2026-12-27",
-      "version": 10,
+      "version": 11,
       "accepted_scope": "Culinary fruits, including edible tropical fruits and ordinary regional names; not fruit-flavoured products.",
       "source_ids": [
         "casual-fruit-guide",
@@ -2533,7 +2599,8 @@
         "p5-tnau-names",
         "p5-kerala-crop-names",
         "p6-wordnet",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p7-tnau-horti"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2543,9 +2610,9 @@
       "prompt": "Name a vegetable.",
       "category": "food",
       "scope": "General",
-      "expected_answers": 90,
+      "expected_answers": 92,
       "as_of": "2026-12-27",
-      "version": 8,
+      "version": 9,
       "accepted_scope": "Culinary vegetables, including mushrooms, vegetable fruits, leaves, roots and common cooking aromatics.",
       "source_ids": [
         "casual-vegetable-list",
@@ -2561,7 +2628,8 @@
         "p5-tnau-names",
         "p5-kerala-crop-names",
         "p6-wordnet",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p7-tnau-horti"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -2759,7 +2827,7 @@
       "scope": "General",
       "expected_answers": 74,
       "as_of": "2026-12-27",
-      "version": 5,
+      "version": 6,
       "accepted_scope": "Common names and established regional alternatives count; this starter catalog is not exhaustive.",
       "source_ids": [
         "casual-spice-board",
@@ -2767,7 +2835,8 @@
         "regional-food-names-ignou",
         "regional-curry-iisc",
         "exp-spices-board",
-        "p6-wordnet"
+        "p6-wordnet",
+        "p7-tnau-horti"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3025,12 +3094,13 @@
       "scope": "General",
       "expected_answers": 35,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Named edible beans, peas and lentils count; common names of split pulses count.",
       "source_ids": [
         "phase4-p4-pulses",
         "p6-wordnet",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p7-tnau-horti"
       ],
       "suffixes": [],
       "round_pool": "everyday"
@@ -3576,9 +3646,9 @@
       "prompt": "Name a city or town in South India.",
       "category": "geography",
       "scope": "South India",
-      "expected_answers": 158,
+      "expected_answers": 500,
       "as_of": "2026-12-27",
-      "version": 4,
+      "version": 5,
       "accepted_scope": "Cities and towns in Tamil Nadu, Kerala, Karnataka, Andhra Pradesh, Telangana and Puducherry.",
       "source_ids": [
         "p41-cities",
@@ -3590,7 +3660,13 @@
         "p42-tg-ulb",
         "p42-tanglish",
         "p45-udumalpet",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p7-geonames",
+        "p7-tn-aranthangi",
+        "p7-tn-kallakurichi",
+        "p7-ts-sircilla",
+        "p7-ts-sangareddy",
+        "p7-ts-nagarkurnool"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -3903,9 +3979,9 @@
       "prompt": "Name a city or town in India.",
       "category": "geography",
       "scope": "India",
-      "expected_answers": 557,
+      "expected_answers": 928,
       "as_of": "2026-12-27",
-      "version": 4,
+      "version": 5,
       "accepted_scope": "Indian cities and towns, including Union Territories.",
       "source_ids": [
         "p41-cities",
@@ -3916,7 +3992,13 @@
         "p42-tg-ulb",
         "p42-tanglish",
         "p45-udumalpet",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "p7-geonames",
+        "p7-tn-aranthangi",
+        "p7-tn-kallakurichi",
+        "p7-ts-sircilla",
+        "p7-ts-sangareddy",
+        "p7-ts-nagarkurnool"
       ],
       "suffixes": [],
       "round_pool": "geography",
@@ -4457,6 +4539,91 @@
       "suffixes": [],
       "round_pool": "everyday",
       "rotation_focus": "general"
+    },
+    {
+      "id": "p7-fabrics",
+      "prompt": "Name a type of fabric.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 48,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Recognized textile fabrics and materials used as cloth; not clothing items or a colour.",
+      "source_ids": [
+        "p6-wordnet"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p7-rooms",
+      "prompt": "Name a type of room in a building.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 45,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Recognized indoor rooms with a purpose; homes and other buildings count. Not an entire building, a vehicle compartment or a piece of furniture.",
+      "source_ids": [
+        "p6-wordnet",
+        "p7-laundry"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p7-cakes",
+      "prompt": "Name a type of cake.",
+      "category": "food",
+      "scope": "General",
+      "expected_answers": 43,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named baked cake varieties, styles and recognizable flavours. Excludes biscuits, cookies and bread.",
+      "source_ids": [
+        "p6-wordnet",
+        "p6-recipes",
+        "p7-vanilla-cake"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p7-paper",
+      "prompt": "Name a type of paper.",
+      "category": "lifestyle",
+      "scope": "General",
+      "expected_answers": 36,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Named paper materials or functional paper types; not objects made from paper or brand names.",
+      "source_ids": [
+        "p6-wordnet"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "general"
+    },
+    {
+      "id": "p7-south-crops",
+      "prompt": "Name a crop grown in South India.",
+      "category": "nature",
+      "scope": "South India",
+      "expected_answers": 87,
+      "as_of": "2026-12-27",
+      "version": 1,
+      "accepted_scope": "Recognized food, fibre, plantation, flower, fodder or other crops cultivated in at least one southern state; crop names rather than processed products.",
+      "source_ids": [
+        "p7-tnau-horti",
+        "p7-tnau-field",
+        "p7-tnau-millets"
+      ],
+      "suffixes": [],
+      "round_pool": "everyday",
+      "rotation_focus": "south"
     }
   ]
 }

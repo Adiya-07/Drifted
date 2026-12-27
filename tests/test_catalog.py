@@ -24,7 +24,7 @@ class CatalogTests(unittest.TestCase):
             "casual-film-crew":72, "casual-film-genres":57, "casual-flowers":100, "casual-footwear-types":69,
             "casual-fruits":100, "casual-indian-festivals":77, "casual-indian-snacks":120, "casual-indian-sweets":110,
             "casual-instruments":103, "casual-kitchen":110, "casual-pets":67, "casual-spices-herbs":74,
-            "casual-sports":107, "casual-stationery-items":95, "casual-vegetables":90, "casual-vehicles":77,
+            "casual-sports":107, "casual-stationery-items":95, "casual-vegetables":92, "casual-vehicles":77,
             "cinema-allu-arjun":24, "cinema-anirudh-ravichander":39, "cinema-devi-sri-prasad":24, "cinema-dulquer-salmaan":28,
             "cinema-jeethu-joseph":19, "cinema-kannada-2024":208, "cinema-malayalam-2024":229, "cinema-mani-ratnam":29,
             "cinema-puneeth-rajkumar":34, "cinema-rajinikanth":47, "cinema-ravi-basrur":27, "cinema-ss-rajamouli":12,
@@ -43,9 +43,9 @@ class CatalogTests(unittest.TestCase):
             "p4-music-genres":48, "p4-north-america":23, "p4-nuts-seeds":37, "p4-pulses":35,
             "p4-reptiles":47, "p4-rice-dishes":51, "p4-sauces":53, "p4-south-districts":144,
             "p4-state-capitals":27, "p4-trees":51, "p4-tv-genres":41, "p4-wild-mammals":49,
-            "p41-india-breads":61, "p41-india-cities":557, "p41-india-cricketers":191, "p41-india-deities":93,
+            "p41-india-breads":61, "p41-india-cities":928, "p41-india-cricketers":191, "p41-india-deities":93,
             "p41-india-monuments":122, "p41-india-parks":98, "p41-south-actors":235, "p41-south-actresses":185,
-            "p41-south-chutneys":49, "p41-south-cities":158, "p41-south-coast":58, "p41-south-composers":118,
+            "p41-south-chutneys":49, "p41-south-cities":500, "p41-south-coast":58, "p41-south-composers":118,
             "p41-south-curries":92, "p41-south-dances":58, "p41-south-directors":229, "p41-south-festivals":56,
             "p41-south-games":28, "p41-south-rice":45, "p41-south-rivers":54, "p41-south-sarees":25,
             "p41-south-singers":147, "p41-south-snacks":76, "p41-south-sweets":68, "p41-south-temples":66,
@@ -55,12 +55,13 @@ class CatalogTests(unittest.TestCase):
             "p42-t20-teams":25, "p5-clothing-brands":96, "p5-elements":118, "p5-india-hill-stations":53,
             "p5-trousers-shorts":52, "p6-cheeses":35, "p6-containers":52, "p6-household-appliances":44,
             "p6-human-bones":52, "p6-jobs":73, "p6-pasta-shapes":22, "p6-sports-equipment":59,
+            "p7-cakes":43, "p7-fabrics":48, "p7-paper":36, "p7-rooms":45, "p7-south-crops":87,
             "p6-toys":33, "religion-tamil-temples":20, "religion-vishnu-avatars":11,
         }
         actual = {q["id"]:len(q["answers"]) for q in self.catalog["questions"]}
         self.assertEqual(actual, expected)
-        self.assertEqual(audit(self.catalog)["total_answers"], 9434)
-        self.assertEqual(audit(self.catalog)["total_aliases"], 5347)
+        self.assertEqual(audit(self.catalog)["total_answers"], 10408)
+        self.assertEqual(audit(self.catalog)["total_aliases"], 5588)
 
     def test_phase5_new_catalog_regressions(self):
         from engine.estimates import for_question

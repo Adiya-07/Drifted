@@ -149,7 +149,7 @@ TOPIC_FAMILIES = (
     {"food-south-breakfast", "p4-breakfast-india", "p4-dosa-types", "p42-south-idli"},
     {"p41-south-rice", "p4-rice-dishes", "p42-biryani"},
     {"p41-south-chutneys", "p4-sauces", "p42-south-pickles"},
-    {"p41-south-sarees", "p4-indian-garments", "p42-south-crafts", "casual-clothing", "p5-trousers-shorts"},
+    {"p41-south-sarees", "p4-indian-garments", "p42-south-crafts", "casual-clothing", "p5-trousers-shorts", "p7-fabrics"},
     {"p41-south-actors", "p41-south-actresses"},
     {"p41-south-games", "p4-board-games", "p4-card-games", "p6-toys"},
     {"casual-kitchen", "p4-cleaning", "p6-household-appliances"},
@@ -160,6 +160,9 @@ TOPIC_FAMILIES = (
     {"p41-india-monuments", "p42-south-forts"},
     {"casual-instruments", "p42-south-instruments"},
     {"lifestyle-chennai-malls", "p42-south-malls"},
+    {"p7-south-crops", "casual-fruits", "casual-vegetables", "p4-pulses", "casual-spices-herbs", "p4-trees"},
+    {"p7-paper", "casual-stationery-items"},
+    {"p7-rooms", "p4-furniture"},
 )
 FAMILY = {qid:i for i,group in enumerate(TOPIC_FAMILIES) for qid in group}
 # Editorial accessibility—not player-measured difficulty. Prefer at most one
