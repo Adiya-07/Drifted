@@ -27,3 +27,8 @@ Phase 8.2 shadow entity gate: `python -m tools.culture_entities check`.
 The shadow catalog must equal the original catalog, including all frozen
 matcher outcomes. See [Phase 8.2](../docs/phase-8.2-culture-entity-pilot.md)
 for identity decisions, scope preservation, and unverified metadata.
+
+Phase 8.3 membership gate: `python -m tools.culture_memberships check`.
+Tests use synthetic decisions and verify review transitions, exclusions,
+staleness, provenance, collisions, negative-control protection, and offline
+preview isolation. See [Phase 8.3](../docs/phase-8.3-culture-memberships.md).

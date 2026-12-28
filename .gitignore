@@ -11,3 +11,6 @@ build/
 
 # Voluntary private playtest responses and local aggregate reports
 local-playtests/
+
+# Local Culture membership editor lock
+.membership-edit.lock
