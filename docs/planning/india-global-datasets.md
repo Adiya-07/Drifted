@@ -21,13 +21,13 @@ The companion [inventory](india-global-inventory.csv) covers all 172 existing qu
 | Geography | 23 | 19 | 21 |
 | Cinema & TV | 18 | 15 | 25 |
 | Music | 12 | 10 | 30 |
-| Animals & nature (Global only) | 13 | 2 | — |
+| Animals & nature (shared) | 13 | 2 | — |
 | Sports | 5 | 3 | 37 |
-| Science (Global only) | 2 | 0 | — |
+| Science (shared) | 2 | 0 | — |
 | Everyday life | 28 | 4 | 36 |
 | **Total** | **172** | **109 (107 in quota)** | **173** |
 
-**Updated product scope (Adiya, 2026-12-28):** Science and Animals & nature remain common Global themes; they are excluded from the India quota. Target 40–50 distinct India prompts per each of seven themes (280–350 total). The 107 existing India candidates in those seven themes leave 173 net additional prompts to reach 280 if they all survive quality review. The inventory preserves all existing questions as historical data; the Nature candidates remain available in Global without being required in India. This is an inventory goal, NOT a reason to retain a bad question, add overlapping duplicates, or force narrow trivia into ranked mode. Small finite answer sets need special consideration; the inventory labels filmographies, single-year film prompts and pools below 15 as provisional Explore-only candidates. The remainder still need playtesting. Science and nature do not need India-specific expansion. Do not count general questions just because an Indian player can answer them.
+**Updated product scope (Adiya, 2026-12-28):** Science and Animals & nature remain common, shared themes for both modes; they are excluded from the India-specific quota. Target 40–50 distinct India prompts per each of seven themes (280–350 total). The 107 existing India candidates in those seven themes leave 173 net additional prompts to reach 280 if they all survive quality review. The inventory preserves all existing questions as historical data; India-specific Nature candidates remain eligible for editorial review without being required to reach the regional quota. This is an inventory goal, NOT a reason to retain a bad question, add overlapping duplicates, or force narrow trivia into ranked mode. Small finite answer sets need special consideration; the inventory labels filmographies, single-year film prompts and pools below 15 as provisional Explore-only candidates. The remainder still need playtesting. Science and nature do not need India-specific expansion. Do not count general questions just because an Indian player can answer them.
 
 ## Acquisition method
 
@@ -62,7 +62,7 @@ Wikidata structured data is CC0 and provides a documented [SPARQL service](https
 
 Current direction: keep Culture at 40 prompts and move question expansion to Food now. Keep the unfinished Culture validation separate; do not activate the migration. Phase 8.5's 40-question catalog is a NO_GO for migration; the 307-case repair queue, source licensing, independent human judgment, and representative player calibration remain unresolved. Begin with outright missing common inputs and question-specific aliases (including dynasty suffixes and regional native spellings), then source-backed missing monuments and other entities. Group overlaps to avoid duplicate research; re-test each source-bounded batch without changing the live version. The 67.68% editorial recognition result is a conservative diagnostic and not a live-player accuracy measurement. Keep the 95% overall / 90% per-question, 100% designated obvious, 99% negative-rejection targets and frozen regressions, with a fresh benchmark.
 
-Progress through Food, Geography, Cinema/TV, Music, Sports and Everyday life, while retaining the independent Culture repair and release gate. Science and Animals & nature are Global-only for the new mode quota. Each theme gets a question inventory, source packs with verified permissions, candidate review, fresh coverage diagnostic and playtest before enabling it. Do not add new gameplay modes or redesign the Explore screen until the question pools and eligibility metadata are stable.
+Progress through Food, Geography, Cinema/TV, Music, Sports and Everyday life, while retaining the independent Culture repair and release gate. Science and Animals & nature use a shared pool, excluded from the new India-specific quota. Each theme gets a question inventory, source packs with verified permissions, candidate review, fresh coverage diagnostic and playtest before enabling it. Do not add new gameplay modes or redesign the Explore screen until the question pools and eligibility metadata are stable.
 
 ### Additional primary sources identified after the scope decision
 
@@ -74,3 +74,25 @@ Progress through Food, Geography, Cinema/TV, Music, Sports and Everyday life, wh
 Bulk collection and preview validation are the next engineering step. Each source registry entry must be approved for the specific use; public visibility alone is not a permission grant. Do not download all sources anew if a verified export already exists.
 
 See [first implementation and source pack checkpoint](india-source-collection.md) for tested commands, actual collection counts and the first isolated Food preview.
+
+
+## Current staged inventory (2026-12-28)
+
+| Theme | Existing India prompts | New review prompts | Total | Remaining to 40 |
+| --- | ---: | ---: | ---: | ---: |
+| Culture | 40 | 0 | 40 | 0 |
+| Food & drink | 16 | 25 | 41 | 0 |
+| Geography | 19 | 22 | 41 | 0 |
+| Cinema & TV | 15 | 25 | 40 | 0 |
+| Music | 10 | 0 | 10 | 30 |
+| Sports | 3 | 0 | 3 | 37 |
+| Everyday life | 4 | 0 | 4 | 36 |
+| **Total** | **107** | **72** | **179** | **103** |
+
+The first four themes have reached the inventory floor, not passed release review.
+Remaining counts are per-theme, so the two extra prompts do not offset missing
+questions elsewhere. Next is Music, then Sports and Everyday life. The shared
+Science and Animals & nature pools require no India-only expansion. See
+[independent Cinema & TV review](india-cinema-review.md) for the latest collection
+and play instructions. Regional versus Global selection, daily namespacing and
+Explore navigation remain implementation work after data review.
