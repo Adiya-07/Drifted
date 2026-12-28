@@ -21,13 +21,13 @@ The companion [inventory](india-global-inventory.csv) covers all 172 existing qu
 | Geography | 23 | 19 | 21 |
 | Cinema & TV | 18 | 15 | 25 |
 | Music | 12 | 10 | 30 |
-| Animals & nature | 13 | 2 | 38 |
+| Animals & nature (Global only) | 13 | 2 | — |
 | Sports | 5 | 3 | 37 |
-| Science | 2 | 0 | 40 |
+| Science (Global only) | 2 | 0 | — |
 | Everyday life | 28 | 4 | 36 |
-| **Total** | **172** | **109** | **251** |
+| **Total** | **172** | **109 (107 in quota)** | **173** |
 
-Target 40–50 distinct India prompts per theme (360–450 total). This is an inventory goal, NOT a reason to retain a bad question, add overlapping duplicates, or force narrow trivia into ranked mode. There are 251 net additional prompts needed to reach 360 if all present India candidates survive review. Small finite answer sets need special consideration; the inventory labels filmographies, single-year film prompts and pools below 15 as provisional Explore-only candidates. The remainder still need playtesting. Science may be difficult to fill without contriving questions; prioritize broad India-linked technology, environment and everyday science, while preserving general-science questions in Global. Do not count general questions just because an Indian player can answer them.
+**Updated product scope (Adiya, 2026-12-28):** Science and Animals & nature remain common Global themes; they are excluded from the India quota. Target 40–50 distinct India prompts per each of seven themes (280–350 total). The 107 existing India candidates in those seven themes leave 173 net additional prompts to reach 280 if they all survive quality review. The inventory preserves all existing questions as historical data; the Nature candidates remain available in Global without being required in India. This is an inventory goal, NOT a reason to retain a bad question, add overlapping duplicates, or force narrow trivia into ranked mode. Small finite answer sets need special consideration; the inventory labels filmographies, single-year film prompts and pools below 15 as provisional Explore-only candidates. The remainder still need playtesting. Science and nature do not need India-specific expansion. Do not count general questions just because an Indian player can answer them.
 
 ## Acquisition method
 
@@ -62,4 +62,13 @@ Wikidata structured data is CC0 and provides a documented [SPARQL service](https
 
 Next: finish Culture before moving on. Phase 8.5's 40-question catalog is a NO_GO for migration; the 307-case repair queue, source licensing, independent human judgment, and representative player calibration remain unresolved. Begin with outright missing common inputs and question-specific aliases (including dynasty suffixes and regional native spellings), then source-backed missing monuments and other entities. Group overlaps to avoid duplicate research; re-test each source-bounded batch without changing the live version. The 67.68% editorial recognition result is a conservative diagnostic and not a live-player accuracy measurement. Keep the 95% overall / 90% per-question, 100% designated obvious, 99% negative-rejection targets and frozen regressions, with a fresh benchmark.
 
-After Culture is quality-gated, progress through Food, Geography, Cinema/TV, Music, Nature, Sports, Everyday life, then India-linked Science. Each theme gets a question inventory, source packs with verified permissions, candidate review, fresh coverage diagnostic and playtest before enabling it. Do not add new gameplay modes or redesign the Explore screen until the question pools and eligibility metadata are stable.
+After Culture is quality-gated, progress through Food, Geography, Cinema/TV, Music, Sports and Everyday life. Science and Animals & nature are Global-only for the new mode quota. Each theme gets a question inventory, source packs with verified permissions, candidate review, fresh coverage diagnostic and playtest before enabling it. Do not add new gameplay modes or redesign the Explore screen until the question pools and eligibility metadata are stable.
+
+### Additional primary sources identified after the scope decision
+
+- [Local Government Directory on OGD](https://data.gov.in/catalog/local-government-directory-lgd) gives official administrative entities and identifiers: useful for Geography, not a source for mountains/rivers without complementary data.
+- [IP India GI registry](https://ipindia.gov.in/geographical-indications-track-application-list-of-registered-geographical-indications-and-authorised-users-part-a-register-list-of-registered-gi-of-india) is a finite dated source of registered products. Its food/agriculture/handicraft classifications support filtering; ordinary dishes and clothing not registered as GIs require independent coverage.
+- [72nd National Film Awards official result](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286143&lang=16&reg=5) is a structured official list of recipients and films. Verify film years, categories and role fields before deriving Cinema or Music memberships.
+- Sports: use official event rosters/results and domain-specific federation lists alongside Wikidata rather than inferring a player's eligibility from nationality alone.
+
+Bulk collection and preview validation are the next engineering step. Each source registry entry must be approved for the specific use; public visibility alone is not a permission grant. Do not download all sources anew if a verified export already exists.
