@@ -85,14 +85,15 @@ See [first implementation and source pack checkpoint](india-source-collection.md
 | Geography | 19 | 22 | 41 | 0 |
 | Cinema & TV | 15 | 25 | 40 | 0 |
 | Music | 10 | 30 | 40 | 0 |
-| Sports | 3 | 0 | 3 | 37 |
-| Everyday life | 4 | 0 | 4 | 36 |
-| **Total** | **107** | **102** | **209** | **73** |
+| Sports | 3 | 37 | 40 | 0 |
+| Everyday life | 4 | 36 | 40 | 0 |
+| **Total** | **107** | **175** | **282** | **0** |
 
-The first five themes have reached the inventory floor, not passed release review.
-Remaining counts are per-theme, so the two extra prompts do not offset missing
-questions elsewhere. Next is Sports, then Everyday life. The shared
+All seven themes have reached the inventory floor, not passed release review.
+Counts are per-theme; both Food and Geography have one extra prompt. Next is independent coverage and membership review, followed by Regional/Global mode implementation. The shared
 Science and Animals & nature pools require no India-only expansion. See
 [independent Cinema & TV review](india-cinema-review.md) and [Music review](india-music-review.md) for the collection
 and play instructions. Regional versus Global selection, daily namespacing and
 Explore navigation remain implementation work after data review.
+
+See [Sports and Everyday Life review](india-final-theme-review.md) for the last two regional candidate banks and local play commands.

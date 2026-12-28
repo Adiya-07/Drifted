@@ -5,3 +5,4 @@ docs/planning/geo-source-packs/*.jsonl text eol=lf
 docs/planning/cinema-source-packs/*.csv text eol=lf
 docs/planning/cinema-source-packs/*.jsonl text eol=lf
 docs/planning/music-source-packs/*.jsonl text eol=lf
+docs/planning/final-source-packs/*.jsonl text eol=lf
