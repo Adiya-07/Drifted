@@ -502,3 +502,11 @@ Use `python -m tools.culture_memberships check` to validate staged membership
 proposals and decisions. `questions`, `find`, `propose`, `review`, `list` and
 `preview` support explicit editorial review and isolated catalog previews.
 No verified proposal enters the live game yet. See [the membership workflow guide](docs/phase-8.3-culture-memberships.md).
+
+### Phase 8.4 — Culture integrity and collision audit
+
+Run `python -m tools.culture_integrity check` for frozen-table and question
+fingerprints, strict/pending alias conflicts, suffix witnesses, diagnostic
+Latin-fold overlaps, and provenance review queues. Add `--report phase84-audit`
+to write an isolated JSON audit. Folded spellings are never accepted
+automatically. See [the integrity guide](docs/phase-8.4-culture-integrity.md).

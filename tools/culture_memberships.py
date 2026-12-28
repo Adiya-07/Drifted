@@ -23,6 +23,7 @@ from engine.catalog import audit, build_catalog, normalize, question_fingerprint
 from engine.match import AnswerMatcher
 from tools import culture_benchmark as bench
 from tools import culture_entities as pilot
+from tools import culture_integrity as integrity
 from tools.culture_playtest import culture_questions
 
 PROPOSALS = ("proposal_id", "question_id", "question_version", "question_fingerprint",
@@ -74,6 +75,7 @@ def load_context():
     links = pilot.read_table(pilot.PILOT / "identity-links.csv", pilot.LINK_COLUMNS)
     tables = {name: pilot.read_table(pilot.PILOT / (name + ".csv"), fields)
               for name, fields in pilot.TABLES.items()}
+    integrity.check_frozen(catalog, tables, links)
     report = pilot.check(catalog, tables, pilot.seed_tables(catalog, pilot.DATA, links))
     return pilot.project(catalog, tables), tables, report
 
@@ -125,6 +127,7 @@ def evaluate(catalog, tables, proposals, decisions):
         if sid not in sources or sid not in q["source_ids"]:
             raise ValueError("Evidence source is not registered for the target question")
         nonblank(row["locator"], "evidence locator")
+        integrity.validate_locator(row["locator"], sources[sid]["url"])
         nonblank(row["reason"], "proposal scope reasoning")
         nonblank(row["proposed_by"], "proposer", 120)
         previous_date[pid] = valid_date(row["proposed_at"])
@@ -208,6 +211,7 @@ def preview(catalog, tables, proposals, decisions):
                 if observation != {"stage": "exact", "answer_id": row["answer_id"], "basis": "canonical"}:
                     raise ValueError("Staged canonical answer does not resolve to its membership")
 
+    integrity_report = integrity.guard_preview(catalog, candidate, additions)
     baseline_rows, meta = bench.load_baseline()
     comparison = bench.compare(baseline_rows, strict)
     for change in comparison["changes"]:
@@ -228,6 +232,7 @@ def preview(catalog, tables, proposals, decisions):
               "staged_memberships": counts["verified"], "changed_questions": changed,
               "fingerprints_preserved": len(orig_fps) - len(changed),
               "benchmark_baseline_commit": meta["matcher_commit"], "benchmark": comparison,
+              "integrity_guard": integrity_report,
               "review_ledger": {"proposals": proposals, "decisions": decisions}}
     return candidate, report
 
