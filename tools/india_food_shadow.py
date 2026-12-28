@@ -78,8 +78,8 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
                     if qcategory == "geography" and url.startswith("https://www.geonames.org/"):
                         rec.update(publisher="GeoNames", licence_status="CC-BY-4.0",
                                    note="GeoNames https://www.geonames.org/; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; filtered and formatted by Drifted.")
-                    elif qcategory in ("geography", "cinema") and url.startswith("https://www.wikidata.org/wiki/Q"):
-                        rec.update(publisher="Wikidata", licence_status="CC0", note="Structured identity and type/country claims; review only." if qcategory == "geography" else "Structured title/name and film scope or credit claims; review only.")
+                    elif qcategory in ("geography", "cinema", "music") and url.startswith("https://www.wikidata.org/wiki/Q"):
+                        rec.update(publisher="Wikidata", licence_status="CC0", note="Structured identity and type/country claims; review only." if qcategory == "geography" else ("Structured title/name and film scope or credit claims; review only." if qcategory == "cinema" else "Structured music identity and scope claims; review only."))
                     previous = manifest["sources"].setdefault(sid, rec)
                     if previous != rec:
                         raise ValueError("Source identity collision")
