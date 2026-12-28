@@ -8,3 +8,6 @@ build/
 *.sqlite3*
 *.db
 *.db-*
+
+# Voluntary private playtest responses and local aggregate reports
+local-playtests/

@@ -1,0 +1,41 @@
+# After bank freeze: separate diagnostic, not independent human test.
+casual-indian-festivals|Deepavali;Sankranthi|New York Marathon
+culture-classical-dance|Kuchipoodi;Sathriya|B-boying
+culture-harvest-festivals|Thai Pongal;Bhogali Bihu|Good Friday
+p4-indian-dances|Mayilattam;Dummy horse dance|Tap dancing
+p4-indian-garments|Mekhela chadar;Pheran|Raincoat
+p4-indian-languages|Gondi;Tulu|Esperanto
+p41-india-deities|Vinayagar;Ayyappan|Zeus
+p41-india-monuments|Qutub Minar;Safdarjung Tomb|Pyramids of Giza
+p41-south-dances|Kamsale;Kummi attam|Flamenco
+p41-south-festivals|Vishu;Karthigai Deepam|Thanksgiving
+p41-south-sarees|Koorainadu saree;Guntur saree|Kimonos
+p41-south-temples|Annamalaiyar temple;Koodal Azhagar temple|Al Aqsa
+p42-south-crafts|Thanjavur dancing doll;Kondapalli bommalu|Murano glass
+p42-south-forts|Bhongir Fort;Bekal Kotta|Edinburgh Castle
+religion-tamil-temples|Thirupparankundram Murugan Temple;Bannari Amman Temple|Golden Temple Amritsar
+religion-vishnu-avatars|Matsyavatar;Kurma avatar|Indra
+culture-indian-buddhist-sites|Bharhut stupa;Kushinara|Meenakshi temple
+culture-indian-embroidery|Aari work;Kutch abhla embroidery|Tie dye
+culture-indian-painting|Mysuru painting;Tanjavur oviyam|Cubism
+culture-indian-palaces|Lalgarh Palace;Padmanabhapuram Kottaram|Versailles
+culture-indian-pottery|Khavda painted pottery;Manipur black pottery|Porcelain from Jingdezhen
+culture-indian-rock-cut-caves|Pitalkhora;Bhimbetka rock shelters|Mammoth Cave
+culture-stepwells|Hampi stepped tank;Panna Meena Kund|Niagara Falls
+culture-mosques|Jama Masjid Champaner;Siddi Sayed Jali mosque|Hassan II Mosque
+culture-churches|Basilica of Our Lady of Good Health;Santa Cruz Basilica Kochi|Sagrada Familia
+culture-jain-sites|Dharmanath Jain Temple Kochi;Gomateshwara statue Shravanabelagola|Tibetan Potala Palace
+culture-gurdwaras|Sri Harmandir Sahib;Gurdwara Sri Kesgarh Sahib|Gurdwara Panja Sahib Pakistan
+culture-textile-printing|Kalamkari block printing;Leheriya|Tweed
+culture-metal-crafts|Panchaloha casting;Bidriware|Limoges porcelain
+culture-wood-crafts|Channapatna lacquer toys;Kinhal craft|Greek marble statue
+culture-stone-crafts|Mahabalipuram stone sculpture;Agra marble inlay|Origami
+culture-theatre|Koodiyattam;Oggu Katha|Stand-up comedy
+culture-puppetry|Tholu Bommalata;Gombeyatta|Muppets
+culture-dynasties|Eastern Chalukyas;Ganga dynasty of Odisha|Tudor dynasty
+culture-rulers|Rani Durgavati;Rudrama Devi|Queen Victoria
+culture-scripts|Modi lipi;Vatteluttu|Cyrillic
+culture-jewellery|Oddiyanam;Kasumala|Shoelace
+culture-sacred-texts|Tirukkural;Guru Granth Sahib Ji|Harry Potter
+culture-martial-arts|Kalaripayattu;Gatka|Capoeira
+culture-unesco-sites|Mahabalipuram monuments;Churches and Convents of Goa|Machu Picchu
