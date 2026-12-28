@@ -1,0 +1,122 @@
+{
+  "human_reviewed": false,
+  "positive_probes": 10,
+  "directly_recognized": 1,
+  "negative_probes": 10,
+  "false_accepts": 0,
+  "positive_results": [
+    {
+      "question_id": "india-mountains",
+      "input": "Nanda Kot",
+      "source_url": "https://kumaon.gov.in/places-centres/pindari-glacier/",
+      "status": "accepted"
+    },
+    {
+      "question_id": "india-mountain-ranges",
+      "input": "Karakoram Range",
+      "source_url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/experiences/nature-and-wildlife/mountain-ranges.html",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-mountain-passes",
+      "input": "Namkila Pass",
+      "source_url": "https://www.incredibleindia.gov.in/en/trips/trip-listing/srinagar-to-manali-via-ladakh",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-islands",
+      "input": "Kalijai Island",
+      "source_url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/puri/chilika-lake.html",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-valleys",
+      "input": "Pin Valley",
+      "source_url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/spiti-valley",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-beaches",
+      "input": "Govind Nagar Beach",
+      "source_url": "https://tourism.andamannicobar.gov.in/islands_details.php?data=PQvEOAZg5SARPDqTFROzfbSO9ePiC5WL4uLS65G1vk5TlVTmVCpXbIs",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-lakes",
+      "input": "Sangestar Tso",
+      "source_url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh/tawang/bumla-pass",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-dams",
+      "input": "Bhavanisagar Dam",
+      "source_url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/coimbatore.html",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-bridges",
+      "input": "Digha-Sonpur Bridge",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206921&lang=1&reg=3",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-railway-stations",
+      "input": "Mangalore Junction Railway Station",
+      "source_url": "https://eatrightindia.gov.in/eatrightstation/certifiedStation.php",
+      "status": "confirm"
+    }
+  ],
+  "negative_results": [
+    {
+      "question_id": "india-mountains",
+      "input": "Nanda Devi National Park",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-islands",
+      "input": "Bay of Bengal",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-railway-stations",
+      "input": "Chennai city",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-airports",
+      "input": "Coimbatore Junction",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-dams",
+      "input": "Stanley Reservoir",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-reservoirs",
+      "input": "Mettur Dam",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-lighthouses",
+      "input": "Marina Beach",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-ports",
+      "input": "New Delhi Railway Station",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-mountain-passes",
+      "input": "Karakoram Range",
+      "status": "not_found"
+    },
+    {
+      "question_id": "india-waterfalls",
+      "input": "Tehri Lake",
+      "status": "not_found"
+    }
+  ],
+  "note": "Fresh, small, targeted editorial sample; not representative human recall. Gaps intentionally remain for next review."
+}

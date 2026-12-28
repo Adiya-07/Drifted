@@ -20,8 +20,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
 
-def _source_id(url, category="food"):
-    return category + "-preview-source-" + hashlib.sha256(url.encode("utf-8")).hexdigest()[:16]
+def _source_id(url, prefix="food"):
+    return prefix + "-preview-source-" + hashlib.sha256(url.encode("utf-8")).hexdigest()[:16]
 
 
 def _append_csv(path, rows, fields):
@@ -42,7 +42,7 @@ def draft_questions():
             india_food_broad_preview.build_preview()["questions"])
 
 
-def build_shadow(out, base=DATA, *, drafts=None, category="food"):
+def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=None):
     out = Path(out).resolve()
     base = Path(base).resolve()
     if out.exists() or out == base or base in out.parents:
@@ -64,16 +64,22 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food"):
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         answers, aliases = [], []
         for q in drafts:
-            qcategory = q.get("category", category)
+            qcategory=q.get("category",category)
+            prefix=source_prefix or qcategory
             references = set()
             for a in q["answers"]:
                 # Source URLs are already constrained by the preview ledger.
-                ids = sorted({_source_id(url, qcategory) for url in a["source_ids"]})
+                ids = sorted({_source_id(url, prefix) for url in a["source_ids"]})
                 for url in a["source_ids"]:
-                    sid = _source_id(url, qcategory)
-                    rec = {"url": url, "publisher": "Preview reference (see ledger and original URL)",
+                    sid = _source_id(url, prefix)
+                    rec = {"url": url, "publisher": "Government or institutional factual reference",
                            "kind": "preview-factual-reference", "licence_status": "review_required",
                            "note": "Factual name evidence only; unranked draft in isolated copy."}
+                    if qcategory == "geography" and url.startswith("https://www.geonames.org/"):
+                        rec.update(publisher="GeoNames", licence_status="CC-BY-4.0",
+                                   note="GeoNames https://www.geonames.org/; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; filtered and formatted by Drifted.")
+                    elif qcategory == "geography" and url.startswith("https://www.wikidata.org/wiki/Q"):
+                        rec.update(publisher="Wikidata", licence_status="CC0", note="Structured identity and type/country claims; review only.")
                     previous = manifest["sources"].setdefault(sid, rec)
                     if previous != rec:
                         raise ValueError("Source identity collision")

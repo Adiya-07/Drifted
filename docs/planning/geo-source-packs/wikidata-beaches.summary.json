@@ -1,0 +1,15 @@
+{
+  "source": "Wikidata structured data CC0",
+  "source_url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+  "records": 65,
+  "query_selection": "Named beach candidates from P31=Q40080 and P17=Q668; explicitly selected IDs",
+  "requested": 65,
+  "wbgetentities_response_hashes": [
+    "9b4a10a780df2cdacb727ad460bc2c0660df229f547d18b1b838e6f01f0144d4",
+    "de7c8d339c22a6c987909b2f0fc5bff978a139fac7b5d5b0ef142a2968017e2f",
+    "b0d40ccd81a49c63a34e2f0fe1d37ed71b1be7e43e2b9ee23063d88a25dae865",
+    "afe3885bedb0ce4ed9f69ca0c88c36b9b663cfc90833b0cbfa5666a66761db63",
+    "6b59fc5ee52f45b19cb49465e2892115e03f0779bf1ed2a9766e49165bef2247"
+  ],
+  "sha256": "22bde8033b58e73d31f35840b1120275164646bc8d1ebdfadc43121e60e820c4"
+}

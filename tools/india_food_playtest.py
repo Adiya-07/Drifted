@@ -36,7 +36,7 @@ def summary(catalog):
             "existing_memberships":sum(len(v["answers"]) for v in q if v["preview_status"]=="existing_unmodified"),
             "active_import":False,"ranked":False,"human_reviewed":False}
 
-def play(catalog, count, seed, question_id=None, input_fn=input, output_fn=print, *, theme="FOOD"):
+def play(catalog, count, seed, question_id=None, input_fn=input, output_fn=print, *, theme="FOOD", title=None):
     matcher=AnswerMatcher(catalog)
     questions=catalog["questions"]
     if question_id:
@@ -45,7 +45,7 @@ def play(catalog, count, seed, question_id=None, input_fn=input, output_fn=print
             raise ValueError("Unknown preview question")
     else:
         questions=random.Random(seed).sample(questions,min(count,len(questions)))
-    output_fn(f"INDIA {theme} REVIEW • Unranked preview; no points, history, or player data saved.")
+    output_fn((title or f"INDIA {theme} REVIEW")+" • Unranked preview; no points, history, or player data saved.")
     accepted=attempted=0
     for no,q in enumerate(questions,1):
         output_fn(f"\n{no}/{len(questions)}  {q['prompt']}")

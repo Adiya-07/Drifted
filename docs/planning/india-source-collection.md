@@ -131,3 +131,31 @@ TEAKADAI_DATA=/tmp/drifted-india-review/data TEAKADAI_RARITY_DB=/tmp/drifted-ind
 ```
 
 Choose Geography or Food in Explore. Use a new output directory for every rebuild and a separate browser profile/private window if you want to avoid mixing local UI history. These are unranked review banks; the existing application may show placeholder starter rewards. The terminal preview is a pure recognition check and stores no scores. Geography still needs at least 13 genuinely distinct, well-supported prompts to reach the 40-prompt target, followed by unseen-answer and human review. Do not claim that the target has been met or switch to a new pack simply to inflate question counts.
+
+## Expanded Geography review milestone: 41 questions (2026-12-28)
+
+This expands and reconciles the earlier eight-bank Geography checkpoint; do not add the older subset separately to the expanded catalog. The national India Geography review now contains **41 distinct prompt IDs**, comprising 19 unmodified existing prompts and 22 new source-checked candidate questions, with **1,715** question-specific answer memberships. GeoNames and Wikidata structured fields supplement the eight hand-curated official-reference banks and the appropriate existing South India records. Related national and regional scopes overlap by design but should not occur together in ranked rotation. Sixteen named physical-geography and six infrastructure/administrative prompt types include mountains, ranges, passes, islands, valleys, coastal points, beaches, caves, plateaus, lakes, reservoirs, dams, waterfalls, glaciers, canals, bays/gulfs, ports, lighthouses, bridges, railway stations, airports and a single national district bank. These are unranked Explore review candidates; a question count is not a coverage or rarity approval.
+
+### Data and permissions
+
+- Downloaded the GeoNames **India country extract** at https://download.geonames.org/export/dump/IN.zip. The raw ZIP is not committed; its exact SHA-256 and source row totals are in [summary.json](geo-source-packs/summary.json). The bundled readme identifies **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/). Credit: GeoNames (https://www.geonames.org/), with feature-code filtering, bounded selection, and formatting by Drifted. The collector scanned 660,072 rows and staged only explicit feature codes, country-code IN, stable IDs, original names and ASCII fields, with unresolved normalized-name collisions excluded. Alternates are not accepted automatically; a few exact source variants were selected with their stable IDs. Source alternative-name count was used solely for bounded discovery ordering, not rarity assignment or popularity.
+- [Wikidata beach pack](geo-source-packs/wikidata-beaches.jsonl) contains selected CC0 identities with actual nondeprecated P31=beach and P17=India statement IDs. Label candidates without a named beach scope, duplicate identities, and unverified alternate names were not automatically imported. See https://www.wikidata.org/wiki/Wikidata:Licensing.
+- [Supplement](geo-source-packs/review-supplement.csv) records explicitly sourced names and selected GeoNames variants, including Havelock/Swaraj Dweep, Juhu Beach, Coimbatore Junction, Hirakud Dam, and other ordinary recognition repairs. It also merges the earlier curated eight-bank ledger. For airports, do not infer current passenger service from a historical record. Railway stations are explicit station entities/labels, not cities by default; no military airfield feature codes are used. The output makes no assertion about contested borders or complete coverage. Some inherited official references remain grouped; source reuse and independent editorial review are open. GeoNames attribution and structured Wikidata licence are preserved in the isolated shadow manifest.
+
+### Diagnostics and local practice
+
+After integrating earlier curated banks: **2,676/2,676** seeded canonical/alias inputs matched their own preview identity, with **0/45** scope false accepts after correcting the unqualified Hudson Bay homonym. The targeted editorial gap probe initially recognized 81/94 and falsely accepted Hudson Bay; after source-backed repairs it recognizes 93/94 and rejects all 45 negatives. Dhanushkodi remains unresolved because a coastal town name is not automatically a coastal point. A second ten-positive/ten-negative factual probe from official references initially recognized 1/10; its nine misses received explicit source-cited repairs and now pass; the before/after results are committed. Those repaired cases are regressions, not an independent accuracy estimate or human playtest. More regional names, truly independent human trials, collision review and rarity calibration are still required.
+
+Run the expanded preview (the earlier eight-bank tool remains reproducible):
+
+```bash
+python -m tools.india_geo_playtest --summary
+python -m tools.india_geo_playtest --list
+python -m tools.india_geo_playtest --question india-railway-stations
+python -m tools.india_geo_playtest
+python -m tools.india_geo_diagnostic
+python -m unittest discover -s tests -p 'test_india*.py' -v
+python -m tools.india_geo_shadow --include-food --out /tmp/drifted-india-expanded-review
+```
+
+Use the isolated data and database environment variables from the earlier browser-practice command with the new directory. The expanded Geography-only shadow appends 22 draft IDs to the unchanged 172-question baseline, marks every draft specialist-only, and probes ranked selection independently. The focused suite checks the normal Food/Geography practice API for all expanded draft IDs in isolated SQLite state with no rarity votes or daily rounds. The combined shadow includes 25 Food drafts plus 22 Geography drafts; no duplicate older Geography subset IDs are appended. Main, frozen catalog records and live scoring remain untouched.
