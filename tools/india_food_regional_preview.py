@@ -18,17 +18,23 @@ REGIONS = {"india-punjab-food":"Punjabi", "india-bengal-food":"Bengali",
            "india-karnataka-food":"Karnataka", "india-bihar-food":"Bihari"}
 
 
-def build_preview(path=LEDGER):
+def build_preview(path=LEDGER, specs=None, allowed_hosts=None):
+    specs = specs if specs is not None else {
+        qid: (f"Name a dish associated with {region} cuisine.",
+              "Prepared dish documented in the Indian regional cuisine, not exclusive origin. No beverages, raw ingredients, or generic meal platters.")
+        for qid, region in REGIONS.items()
+    }
+    allowed_hosts = allowed_hosts if allowed_hosts is not None else {
+        "www.incredibleindia.gov.in","www.prod.incredibleindia.gov.in","wbtourism.gov.in",
+        "gujarattourism.com","karnatakatourism.org","tourism.bihar.gov.in"}
     questions = defaultdict(list)
     keys = defaultdict(dict)
     with path.open(encoding="utf-8", newline="") as fh:
         for row in csv.DictReader(fh):
             qid, name = row["question_id"], row["canonical"]
-            if (qid not in REGIONS or not normalize(name) or row["review_status"]!="source_checked_candidate"
+            if (qid not in specs or not normalize(name) or row["review_status"]!="source_checked_candidate"
                     or not row["locator"] or urlparse(row["source_url"]).scheme!="https"
-                    or urlparse(row["source_url"]).hostname not in {
-                        "www.incredibleindia.gov.in","www.prod.incredibleindia.gov.in","wbtourism.gov.in",
-                        "gujarattourism.com","karnatakatourism.org","tourism.bihar.gov.in"}):
+                    or urlparse(row["source_url"]).hostname not in allowed_hosts):
                 raise ValueError("Invalid region candidate")
             aid = "preview-"+hashlib.sha256((qid+"\0"+normalize(name)).encode()).hexdigest()[:16]
             aliases = [a.strip() for a in row["alias_candidates"].split("|") if a.strip()]
@@ -41,10 +47,10 @@ def build_preview(path=LEDGER):
                 keys[qid][k]=aid
             questions[qid].append({"id":aid,"name":name,"source_ids":[row["source_url"]],
                                     "aliases":[{"text":a,"basis":"reviewed"} for a in aliases]})
-    if set(questions)!=set(REGIONS):
+    if set(questions)!=set(specs):
         raise ValueError("Missing region candidate bank")
-    return {"questions":[{"id":qid,"prompt":f"Name a dish associated with {REGIONS[qid]} cuisine.",
-                           "accepted_scope":"Prepared dish documented in the Indian regional cuisine, not exclusive origin. No beverages, raw ingredients, or generic meal platters.",
+    return {"questions":[{"id":qid,"prompt":specs[qid][0],
+                           "accepted_scope":specs[qid][1],
                            "suffixes":[],"answers":questions[qid]} for qid in sorted(questions)]}
 
 

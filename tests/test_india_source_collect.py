@@ -4,7 +4,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from tools import india_source_collect as src, india_food_candidates as food, india_source_review as review, india_food_preview as preview, india_food_regional_preview as regional, india_food_relations as facts, india_food_shadow as shadow
+from tools import india_source_collect as src, india_food_candidates as food, india_source_review as review, india_food_preview as preview, india_food_regional_preview as regional, india_food_relations as facts, india_food_shadow as shadow, india_food_broad_preview as broad
 
 
 def wd_record(qid, name, alias=None):
@@ -36,6 +36,15 @@ class IndiaCollectionTests(unittest.TestCase):
             self.assertEqual(row["false_accepts"], [])
         self.assertFalse(report["active_import"])
 
+    def test_broad_food_previews_and_scope(self):
+        report = regional.check_preview(broad.build_preview())
+        self.assertEqual(len(report["questions"]), 1)
+        row = report["questions"][0]
+        self.assertEqual(row["candidate_entities"], 24)
+        self.assertEqual(row["known_input_regressions"], row["direct_identity_matches"])
+        self.assertEqual(row["false_accepts"], [])
+        self.assertFalse(report["active_import"])
+
     def test_relation_claims_ignore_deprecated_and_novalue(self):
         def claim(rank, snaktype="value"):
             return {"id":"Q1$fixture", "rank":rank,
@@ -56,13 +65,13 @@ class IndiaCollectionTests(unittest.TestCase):
             out=Path(tmp)/"shadow"
             result=shadow.build_shadow(out)
             self.assertEqual(result["baseline_questions"],result["unchanged_fingerprints"])
-            self.assertEqual(result["draft_questions"],9)
-            self.assertEqual(result["draft_answer_entries"],224)
+            self.assertEqual(result["draft_questions"],10)
+            self.assertEqual(result["draft_answer_entries"],248)
             self.assertFalse(result["active_import"])
             self.assertEqual(list((out/"build").iterdir()),[])
             new=build_catalog(out/"data")
             old=build_catalog(shadow.DATA)
-            self.assertEqual(len(new["questions"]),len(old["questions"])+9)
+            self.assertEqual(len(new["questions"]),len(old["questions"])+10)
             matcher=AnswerMatcher(new)
             answer=matcher.validate("india-street-food","Gupchup")
             self.assertEqual(answer["status"],"accepted")

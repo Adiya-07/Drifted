@@ -14,7 +14,7 @@ import tempfile
 
 from engine.catalog import build_catalog, question_fingerprint
 from engine.daily import balanced_questions, specialist_question
-from tools import india_food_preview, india_food_regional_preview
+from tools import india_food_preview, india_food_regional_preview, india_food_broad_preview
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -38,7 +38,8 @@ def _append_csv(path, rows, fields):
 
 def draft_questions():
     return (india_food_preview.build_preview()["questions"] +
-            india_food_regional_preview.build_preview()["questions"])
+            india_food_regional_preview.build_preview()["questions"] +
+            india_food_broad_preview.build_preview()["questions"])
 
 
 def build_shadow(out, base=DATA):
@@ -69,7 +70,7 @@ def build_shadow(out, base=DATA):
                 ids = sorted({_source_id(url) for url in a["source_ids"]})
                 for url in a["source_ids"]:
                     sid = _source_id(url)
-                    rec = {"url": url, "publisher": "Official tourism source",
+                    rec = {"url": url, "publisher": "Government or institutional factual reference",
                            "kind": "preview-factual-reference", "licence_status": "review_required",
                            "note": "Factual name evidence only; unranked draft in isolated copy."}
                     previous = manifest["sources"].setdefault(sid, rec)

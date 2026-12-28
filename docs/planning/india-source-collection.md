@@ -64,7 +64,7 @@ The regional preview ledger now also includes Gujarati (31), Goan (20), Karnatak
 
 ### Isolated local review catalog
 
-The branch now contains a separate exporter for the nine drafted Food prompts. It creates a new copy of the current baseline data and appends the draft questions as specialist-only, then checks old fingerprints and probes ordinary selection for accidental draft activation. Do not run it into the live data or use the normal player database. Example on Linux:
+The branch now contains a separate exporter for the drafted Food prompts. It creates a new copy of the current baseline data and appends the draft questions as specialist-only, then checks old fingerprints and probes ordinary selection for accidental draft activation. Do not run it into the live data or use the normal player database. Example on Linux:
 
 ```bash
 python -m tools.india_food_shadow --out /tmp/drifted-food-review-data
@@ -72,3 +72,7 @@ TEAKADAI_DATA=/tmp/drifted-food-review-data/data TEAKADAI_RARITY_DB=/tmp/drifted
 ```
 
 Open the local UI and use Food Explore/practice. These drafts are still unranked and not complete answer banks. Old results remain isolated. No provisional rarity tiers are assigned to these new IDs; the app's existing starter reward is a placeholder, not a calibrated frequency. The exporter does not modify the existing catalog or turn independent human review into a completed validation.
+
+## Broad drinks review
+
+The [broad Food ledger](food-broad-preview.csv) adds 24 candidate non-alcoholic drinks, supported by TNAU, PIB, and Ministry of Tourism factual references. The scope is traditional prepared drinks enjoyed in India, not exclusive origin. Names and spelling candidates are recorded separately; aliases for regional buttermilk preparations are grouped provisionally to avoid duplicate scoring. No source prose or branded drinks are added. The isolated exporter now handles ten draft questions and 248 candidate memberships. With the 16 existing Indian Food questions this is a 26-question candidate inventory, not 26 approved questions. Run `python -m tools.india_food_broad_preview` for regression checks. Independent positive/negative inputs and source permission review are still required before activation.
