@@ -32,3 +32,9 @@ Phase 8.3 membership gate: `python -m tools.culture_memberships check`.
 Tests use synthetic decisions and verify review transitions, exclusions,
 staleness, provenance, collisions, negative-control protection, and offline
 preview isolation. See [Phase 8.3](../docs/phase-8.3-culture-memberships.md).
+
+Phase 8.4 integrity gate: `python -m tools.culture_integrity check`.
+Tests cover inherited table digest tampering, evidence consistency,
+strict/pending alias collisions, suffix shadowing, diagnostic folds,
+registered URL host restrictions and isolated reports.
+See [Phase 8.4](../docs/phase-8.4-culture-integrity.md).
