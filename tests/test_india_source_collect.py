@@ -29,7 +29,7 @@ class IndiaCollectionTests(unittest.TestCase):
 
     def test_regional_food_previews_and_scope(self):
         report = regional.check_preview(regional.build_preview())
-        self.assertEqual(len(report["questions"]), 4)
+        self.assertEqual(len(report["questions"]), 8)
         for row in report["questions"]:
             self.assertGreaterEqual(row["candidate_entities"], 20)
             self.assertEqual(row["known_input_regressions"], row["direct_identity_matches"])

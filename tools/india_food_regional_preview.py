@@ -13,7 +13,9 @@ from engine.match import AnswerMatcher
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER = ROOT / "docs" / "planning" / "food-regional-preview.csv"
 REGIONS = {"india-punjab-food":"Punjabi", "india-bengal-food":"Bengali",
-           "india-maharashtra-food":"Maharashtrian", "india-odisha-food":"Odia"}
+           "india-maharashtra-food":"Maharashtrian", "india-odisha-food":"Odia",
+           "india-gujarat-food":"Gujarati", "india-goa-food":"Goan",
+           "india-karnataka-food":"Karnataka", "india-bihar-food":"Bihari"}
 
 
 def build_preview(path=LEDGER):
@@ -25,7 +27,8 @@ def build_preview(path=LEDGER):
             if (qid not in REGIONS or not normalize(name) or row["review_status"]!="source_checked_candidate"
                     or not row["locator"] or urlparse(row["source_url"]).scheme!="https"
                     or urlparse(row["source_url"]).hostname not in {
-                        "www.incredibleindia.gov.in","www.prod.incredibleindia.gov.in","wbtourism.gov.in"}):
+                        "www.incredibleindia.gov.in","www.prod.incredibleindia.gov.in","wbtourism.gov.in",
+                        "gujarattourism.com","karnatakatourism.org","tourism.bihar.gov.in"}):
                 raise ValueError("Invalid region candidate")
             aid = "preview-"+hashlib.sha256((qid+"\0"+normalize(name)).encode()).hexdigest()[:16]
             aliases = [a.strip() for a in row["alias_candidates"].split("|") if a.strip()]
