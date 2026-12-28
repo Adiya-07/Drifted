@@ -1,0 +1,17 @@
+{
+  "alias_entries": 1897,
+  "canonical_entries": 2045,
+  "case_count": 4642,
+  "matcher_commit": "33895a21182972347b82580ef32f81dd858c825d",
+  "mode": "strict",
+  "player_log_rows": 0,
+  "question_count": 40,
+  "schema_version": 1,
+  "sha256": "d57a291db5ff50b971d6fe1b7646edac9b9c98d34ca761388438989f0e7bdc4e",
+  "shards": [
+    "golden-01.jsonl",
+    "golden-02.jsonl",
+    "golden-03.jsonl",
+    "golden-04.jsonl"
+  ]
+}

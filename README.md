@@ -483,3 +483,9 @@ enter the same private moderation queue as gameplay reports. Counts distinguish 
 current catalog snapshot from pending reports for older snapshots. Neither report counts nor answer-bank sizes
 measure real coverage: use independently verified positive and negative test cases. No Lab report automatically
 adds an answer. The game menu and Explore work without enabling the Lab.
+
+### Phase 8.1 — culture migration baseline
+
+Before changing the data architecture, run `python -m tools.culture_benchmark check`.
+The frozen Indian Culture regression corpus distinguishes observed behaviour
+from reviewed expectations. See [the benchmark and archive audit guide](docs/phase-8.1-culture-benchmark.md).

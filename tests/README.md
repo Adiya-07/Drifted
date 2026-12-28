@@ -17,3 +17,8 @@ World tests: `node --test tests/test_world.mjs tests/test_ocean.mjs` checks
 all five biome boundaries, continuous light and terrain blending, seeded
 and viewport-independent landmarks, rarity-independent optional sightings,
 mobile/desktop Canvas drawing, and unchanged depth animation.
+
+Phase 8.1 culture regression gate: `python -m tools.culture_benchmark check`.
+The original strict matcher outputs are frozen independently of the
+editorial expectations. See [Phase 8.1](../docs/phase-8.1-culture-benchmark.md)
+for the corpus, diff, mutation test, and local archive audit.
