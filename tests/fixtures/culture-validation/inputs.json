@@ -1,0 +1,11 @@
+{
+  "human_reviewed": false,
+  "input_files": {
+    "asi.txt": "e02ffbc3b2a3df27ceaaeb3c9f703a6bcd5030ff45de5b5c714691a219bb1637",
+    "editorial.txt": "fda12462383fe73e40419bf18adae3b2870396803e2d0069c5ba6a29e5b18b1f",
+    "regional.txt": "adcbc450b49f75c34ac696b3b332b806c0f6ab49a4acf00bf31b2e01000241b7"
+  },
+  "schema_version": "culture-validation-input-v1",
+  "selected_against": "85c5010d2bf928c13c5d657a28190db2defdb6ce",
+  "selection_method": "prompt-first editorial and supplied ASI source-candidate names, before running either matcher; not independent human ground truth"
+}
