@@ -76,3 +76,23 @@ Open the local UI and use Food Explore/practice. These drafts are still unranked
 ## Broad drinks review
 
 The [broad Food ledger](food-broad-preview.csv) adds 24 candidate non-alcoholic drinks, supported by TNAU, PIB, and Ministry of Tourism factual references. The scope is traditional prepared drinks enjoyed in India, not exclusive origin. Names and spelling candidates are recorded separately; aliases for regional buttermilk preparations are grouped provisionally to avoid duplicate scoring. No source prose or branded drinks are added. The isolated exporter now handles ten draft questions and 248 candidate memberships. With the 16 existing Indian Food questions this is a 26-question candidate inventory, not 26 approved questions. Run `python -m tools.india_food_broad_preview` for regression checks. Independent positive/negative inputs and source permission review are still required before activation.
+
+## Food milestone: 41-prompt isolated review (2026-12-28)
+
+This supersedes the earlier counts. The proposed India Food inventory is now **41 distinct question IDs: 16 unmodified existing prompts and 25 new source-checked candidate banks**. The new banks contain **592 question-specific answer memberships** (not 592 different foods regardless of question). A food may legitimately qualify for more than one prompt. Fifteen regional prompts, street food, and nine broader food/drink prompts are staged. Regional prompts are optional Explore candidates, not a forced daily rotation.
+
+Broad prompt types include pulses, potato, dairy sweets, chicken, fish, coconut, rice flour, jaggery sweets and traditional nonalcoholic beverages. These are not the same as the existing all-India sweets, breads, snacks, breakfast, or specific South Indian dish-type banks. The broad membership ledger contains source URLs and explicit CC0 Wikidata claim identifiers where structured data was used; material or component claims were editorially screened for scope. Factual names from independent official tourism and institutional sources supplement the structured data. Raw source PDFs remain outside Git. Source permissions for eventual production use still require review.
+
+The street prompt is now worded "Name a street food sold in India" so the evidence standard and player-facing scope align. Follow-up gap review added e.g. Dabeli, Mirchi vada, Phuchka, Bhakarwadi, Shorshe ilish and Nannari sarbath. Added 25 selected native-script label candidates linked to exact Wikidata identities in [the native alias ledger](food-native-alias-preview.csv); no inferred transliterations. Regional buttermilk names are grouped for the traditional-drinks question. Seed regression checks exercise **855/855 canonical or alias forms** and **187/187 negative controls**; these are not a measurement of independent human accuracy or comprehensive coverage. Still-open editorial issues include regional cuisine boundaries, generic-vs-specific dish families, more native spellings, missing plausible inputs, source reuse and real-player calibration. As an example, "Kozhukattai" isn't yet directly recognized in the rice-flour bank and should receive its own factual eligibility/identity review, not be auto-mapped to modak. No unreviewed answer bank is promoted to ranked games.
+
+### Run the review
+
+```bash
+python -m tools.india_food_playtest --summary
+python -m tools.india_food_playtest --list
+python -m tools.india_food_playtest
+python -m tools.india_food_playtest --question india-street-food
+python -m unittest discover -s tests -p 'test_india*.py' -v
+```
+
+The terminal playtest samples the 41 India Food prompts, does not award or record points, and treats unmatched answers as possible coverage gaps. For the normal browser UI, build a fresh shadow directory with the earlier documented command and run the app against its separate databases. The shadow builds 197 total catalog questions, checks all 172 baseline fingerprints, and keeps all 25 new drafts out of ranked daily selection. The focused suite exercises all 25 new question IDs through the actual Food practice HTTP endpoint in an isolated database and verifies zero rarity votes and daily rounds. This is ready for **local, unranked review** only, not a complete production answer-set approval.

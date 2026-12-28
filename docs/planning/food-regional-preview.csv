@@ -43,7 +43,7 @@ india-bengal-food,Mihidana,Mihi dana,https://www.incredibleindia.gov.in/en/west-
 india-bengal-food,Darbesh,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,For traditional Bengali sweets,source_checked_candidate
 india-bengal-food,Rasmalai,Ras malai,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,For traditional Bengali sweets,source_checked_candidate
 india-bengal-food,Jhal muri,Jhaalmuri,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Kolkata section,source_checked_candidate
-india-bengal-food,Puchka,Puchkas|Pani puri,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Kolkata section,source_checked_candidate
+india-bengal-food,Puchka,Puchkas|Pani puri|Phuchka,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Kolkata section,source_checked_candidate
 india-bengal-food,Chanar jalebi,,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Kolkata section,source_checked_candidate
 india-bengal-food,Mach bhaja,Machh bhaja,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Kolkata section,source_checked_candidate
 india-maharashtra-food,Vada pav,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Vada pav,source_checked_candidate
@@ -89,105 +89,274 @@ india-odisha-food,Machha besara,,https://www.incredibleindia.gov.in/en/odisha/bh
 india-odisha-food,Maccha ghanta,Machha ghanta,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Famous fish curries,source_checked_candidate
 india-odisha-food,Chingudi kossa,,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Chingudi Kossa,source_checked_candidate
 india-odisha-food,Chingudi jhola,,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Seafood,source_checked_candidate
-"india-gujarat-food","Dhokla","","https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat","Dhokla and Khaman section","source_checked_candidate"
-"india-gujarat-food","Khaman","","https://gujarattourism.com/gujarati-cuisines.html","Farsan","source_checked_candidate"
-"india-gujarat-food","Locho","Lacho","https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat","Locho in Khaman House section","source_checked_candidate"
-"india-gujarat-food","Ponk","Paunk","https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat","Ponk market","source_checked_candidate"
-"india-gujarat-food","Surti batasa","","https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat","Batasa section","source_checked_candidate"
-"india-gujarat-food","Ghotalo","","https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat","Begumpura egg dishes","source_checked_candidate"
-"india-gujarat-food","Rangooni paratha","","https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat","Begumpura dishes","source_checked_candidate"
-"india-gujarat-food","Lashkari tomato bhajiya","","https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat","Dumas tomato bhajiya","source_checked_candidate"
-"india-gujarat-food","Ghari","","https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat","Ghari","source_checked_candidate"
-"india-gujarat-food","Suttarfeni","Sutarfeni","https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat","Ghari and sweets section","source_checked_candidate"
-"india-gujarat-food","Doodhi halwa","","https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat","Ghari and sweets section","source_checked_candidate"
-"india-gujarat-food","Khandvi","","https://gujarattourism.com/gujarati-cuisines.html","Farsan","source_checked_candidate"
-"india-gujarat-food","Handavo","Handvo","https://gujarattourism.com/gujarati-cuisines.html","Farsan","source_checked_candidate"
-"india-gujarat-food","Khichu","","https://gujarattourism.com/gujarati-cuisines.html","Farsan","source_checked_candidate"
-"india-gujarat-food","Dabeli","","https://gujarattourism.com/gujarati-cuisines.html","Farsan","source_checked_candidate"
-"india-gujarat-food","Fafda","","https://gujarattourism.com/gujarati-cuisines.html","Farsan","source_checked_candidate"
-"india-gujarat-food","Khakhra","Khakra","https://gujarattourism.com/gujarati-cuisines.html","Farsan","source_checked_candidate"
-"india-gujarat-food","Ganthiya","","https://gujarattourism.com/gujarati-cuisines.html","Farsan","source_checked_candidate"
-"india-gujarat-food","Patra","","https://gujarattourism.com/gujarati-cuisines.html","Farsan","source_checked_candidate"
-"india-gujarat-food","Lilo chevdo","","https://gujarattourism.com/gujarati-cuisines.html","Farsan","source_checked_candidate"
-"india-gujarat-food","Gujarati dal","","https://gujarattourism.com/gujarati-cuisines.html","Dal Shak Kathol","source_checked_candidate"
-"india-gujarat-food","Undhiyu","Undhiya","https://gujarattourism.com/gujarati-cuisines.html","Dal Shak Kathol","source_checked_candidate"
-"india-gujarat-food","Thepla","","https://gujarattourism.com/gujarati-cuisines.html","Millets and breads","source_checked_candidate"
-"india-gujarat-food","Rotlo","Rotla","https://gujarattourism.com/gujarati-cuisines.html","Millets and breads","source_checked_candidate"
-"india-gujarat-food","Panchkutiyu shaak","","https://gujarattourism.com/gujarati-cuisines.html","Festival and seasonal fare","source_checked_candidate"
-"india-gujarat-food","Cholafali","","https://gujarattourism.com/gujarati-cuisines.html","Festival and seasonal fare","source_checked_candidate"
-"india-gujarat-food","Ghooghra","Gughra","https://gujarattourism.com/gujarati-cuisines.html","Festival and seasonal fare","source_checked_candidate"
-"india-gujarat-food","Aamras","Aam ras","https://gujarattourism.com/gujarati-cuisines.html","Seasonal fare","source_checked_candidate"
-"india-gujarat-food","Basundi","","https://gujarattourism.com/gujarati-cuisines.html","Mishthaan","source_checked_candidate"
-"india-gujarat-food","Shrikhand","","https://gujarattourism.com/gujarati-cuisines.html","Mishthaan","source_checked_candidate"
-"india-gujarat-food","Fada ni lapsi","","https://gujarattourism.com/gujarati-cuisines.html","Mishthaan","source_checked_candidate"
-"india-goa-food","Pork vindaloo","Vindaloo","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Pork Vindaloo","source_checked_candidate"
-"india-goa-food","Xacuti","Shagoti","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Xacuti; regional alternative name","source_checked_candidate"
-"india-goa-food","Prawn balchao","Prawn balchão","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Prawn Balchão","source_checked_candidate"
-"india-goa-food","Sanna","Sannas","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Sanna","source_checked_candidate"
-"india-goa-food","Sorpotel","Sarapatel|Sarrabulho","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Sorpotel","source_checked_candidate"
-"india-goa-food","Ambot tik","","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Ambot Tik","source_checked_candidate"
-"india-goa-food","Chicken cafreal","Cafreal","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Chicken Cafreal","source_checked_candidate"
-"india-goa-food","Xitt-kodi","Fish curry rice","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Xitt-Kodi","source_checked_candidate"
-"india-goa-food","Khatkatem","Khatkhatem","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Khatkatem","source_checked_candidate"
-"india-goa-food","Bebinca","","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Bebinca","source_checked_candidate"
-"india-goa-food","Patoleo","","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Patoleo","source_checked_candidate"
-"india-goa-food","Perad","Guava cheese","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Perad","source_checked_candidate"
-"india-goa-food","Khaje","","https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa","Khaje","source_checked_candidate"
-"india-goa-food","Kaju biyaam tondak","","https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures","A fiery delight","source_checked_candidate"
-"india-goa-food","Prawn daangar","Prawn cutlets","https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures","Traditional delicacies","source_checked_candidate"
-"india-goa-food","Kismur","","https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures","A delightful Goan accompaniment","source_checked_candidate"
-"india-goa-food","Ambadyachi uddamethi","","https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures","A medley of tastes","source_checked_candidate"
-"india-goa-food","Poie bread","Poie","https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/goa/food-and-cuisine.html","Goan bread reference","source_checked_candidate"
-"india-goa-food","Arroz doce","","https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/goa/food-and-cuisine.html","Sweet rice pudding","source_checked_candidate"
-"india-goa-food","Goan chourico","Goan sausage|Chouriça","https://www.incredibleindia.gov.in/en/destinations/goa","Mapusa weekly market","source_checked_candidate"
-"india-karnataka-food","Mangaluru fish curry","Mangalorean fish curry","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","Coastal Karnataka","source_checked_candidate"
-"india-karnataka-food","Neer dosa","Neer dose","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","Coastal Karnataka","source_checked_candidate"
-"india-karnataka-food","Mangaluru banana bun","Mangalore bun","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","Coastal Karnataka","source_checked_candidate"
-"india-karnataka-food","Goli baje","Mangaluru bonda","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","Coastal Karnataka","source_checked_candidate"
-"india-karnataka-food","Vangi bath","Vangibath","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","General Karnataka","source_checked_candidate"
-"india-karnataka-food","Obbattu","Holige","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","General Karnataka","source_checked_candidate"
-"india-karnataka-food","Guliyappa","Paddu|Paniyaram|Ponganalu","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","General Karnataka","source_checked_candidate"
-"india-karnataka-food","Dharwad peda","Dharwad pedha","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","North Karnataka","source_checked_candidate"
-"india-karnataka-food","Jolada rotti","","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","North Karnataka","source_checked_candidate"
-"india-karnataka-food","Bisi bele bath","Bisibelebath|Bisi bele bhaat","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","South Karnataka","source_checked_candidate"
-"india-karnataka-food","Maddur vada","","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","South Karnataka","source_checked_candidate"
-"india-karnataka-food","Mysore pak","","https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru","South Karnataka","source_checked_candidate"
-"india-karnataka-food","Mysore masala dosa","","https://karnatakatourism.org/en/experiences/south-karnataka-food-trail/","Southern food trail","source_checked_candidate"
-"india-karnataka-food","Korri gassi","Kori gassi","https://karnatakatourism.org/en/experiences/south-karnataka-food-trail/","Coastal dishes","source_checked_candidate"
-"india-karnataka-food","Pandi curry","","https://karnatakatourism.org/en/experiences/south-karnataka-food-trail/","Coorg dishes","source_checked_candidate"
-"india-karnataka-food","Akki rotti","","https://karnatakatourism.org/en/experiences/south-karnataka-food-trail/","Coorg dishes","source_checked_candidate"
-"india-karnataka-food","Chow chow bath","","https://karnatakatourism.org/en/experiences/chow-chow-bath/","Breakfast composition","source_checked_candidate"
-"india-karnataka-food","Rava idli","","https://karnatakatourism.org/en/experiences/mtr/","MTR Rava Idli","source_checked_candidate"
-"india-karnataka-food","Donne biryani","","https://karnatakatourism.org/wp-content/uploads/2017/08/Karnataka.pdf#page=13","Local favorite","source_checked_candidate"
-"india-karnataka-food","Chitranna","Lemon rice","https://karnatakatourism.org/wp-content/uploads/2020/05/Karnataka-Cuisine.pdf#page=11","Rice dishes","source_checked_candidate"
-"india-karnataka-food","Puliyogare","Tamarind rice","https://karnatakatourism.org/wp-content/uploads/2020/05/Karnataka-Cuisine.pdf#page=11","Rice dishes","source_checked_candidate"
-"india-karnataka-food","Ragi mudde","","https://karnatakatourism.org/en/experiences/ragi-mudde/","Dish named in title","source_checked_candidate"
-"india-karnataka-food","Davangere benne dosa","Benne dosa","https://karnatakatourism.org/wp-content/uploads/2017/08/Karnataka.pdf#page=14","Davangere","source_checked_candidate"
-"india-karnataka-food","Pork bafath","Pork baffath","https://karnatakatourism.org/wp-content/uploads/2017/08/Karnataka.pdf#page=14","Mangalore Catholic dishes","source_checked_candidate"
-"india-karnataka-food","Pork indad","","https://karnatakatourism.org/wp-content/uploads/2017/08/Karnataka.pdf#page=14","Mangalore Catholic dishes","source_checked_candidate"
-"india-karnataka-food","Kalees ankiti","","https://karnatakatourism.org/wp-content/uploads/2017/08/Karnataka.pdf#page=14","Mangalore Catholic dishes","source_checked_candidate"
-"india-bihar-food","Anarsa","Anarasa","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Belgrami","","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Chhena murki","","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Motichoor ladoo","Motichoor laddu","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Kala jamun","Kaala jamun","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Kesaria peda","","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Khaja","Khaaja","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Khurma","","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Khubi ka lai","","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Lakhto","","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Parwal mithai","Parwal ki mithai","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Malpua","Maalpua","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Thekua","","https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/sweet/thekua","Traditional sweet snack","source_checked_candidate"
-"india-bihar-food","Pedukiya","Perukia|Pedakiya","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Raskadam","","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Tilkut","","https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156","Bihar sweets","source_checked_candidate"
-"india-bihar-food","Litti chokha","","https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/local-food-and-snacks.html","Local foods","source_checked_candidate"
-"india-bihar-food","Dalpuri","","https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/local-food-and-snacks.html","Local foods","source_checked_candidate"
-"india-bihar-food","Dahi choora","Dahi chuda","https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/local-food-and-snacks.html","Local foods","source_checked_candidate"
-"india-bihar-food","Jhal moodhi","Jhaal moodhi","https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/local-food-and-snacks.html","Local foods","source_checked_candidate"
-"india-bihar-food","Sattu paratha","","https://www.incredibleindia.gov.in/en/bihar/patna/15-must-have-local-dishes-in-patna","Local dishes","source_checked_candidate"
-"india-bihar-food","Chana ghugni","","https://www.incredibleindia.gov.in/en/bihar/patna/15-must-have-local-dishes-in-patna","Local dishes","source_checked_candidate"
-"india-bihar-food","Champaran meat","Ahuna meat|Handi meat","https://www.incredibleindia.gov.in/en/bihar/patna/15-must-have-local-dishes-in-patna","Local dishes","source_checked_candidate"
-"india-bihar-food","Dal pitha","Dal pittha","https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/main-course/pittha","Traditional Bihari delicacy","source_checked_candidate"
-"india-bihar-food","Kadhi badi","","https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/patna/food-and-cuisine.html","Kadhi badi","source_checked_candidate"
+india-gujarat-food,Dhokla,,https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat,Dhokla and Khaman section,source_checked_candidate
+india-gujarat-food,Khaman,,https://gujarattourism.com/gujarati-cuisines.html,Farsan,source_checked_candidate
+india-gujarat-food,Locho,Lacho,https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat,Locho in Khaman House section,source_checked_candidate
+india-gujarat-food,Ponk,Paunk,https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat,Ponk market,source_checked_candidate
+india-gujarat-food,Surti batasa,,https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat,Batasa section,source_checked_candidate
+india-gujarat-food,Ghotalo,,https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat,Begumpura egg dishes,source_checked_candidate
+india-gujarat-food,Rangooni paratha,,https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat,Begumpura dishes,source_checked_candidate
+india-gujarat-food,Lashkari tomato bhajiya,,https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat,Dumas tomato bhajiya,source_checked_candidate
+india-gujarat-food,Ghari,,https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat,Ghari,source_checked_candidate
+india-gujarat-food,Suttarfeni,Sutarfeni,https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat,Ghari and sweets section,source_checked_candidate
+india-gujarat-food,Doodhi halwa,,https://www.incredibleindia.gov.in/en/gujarat/surat/food-trail-eat-your-way-through-surat,Ghari and sweets section,source_checked_candidate
+india-gujarat-food,Khandvi,,https://gujarattourism.com/gujarati-cuisines.html,Farsan,source_checked_candidate
+india-gujarat-food,Handavo,Handvo,https://gujarattourism.com/gujarati-cuisines.html,Farsan,source_checked_candidate
+india-gujarat-food,Khichu,,https://gujarattourism.com/gujarati-cuisines.html,Farsan,source_checked_candidate
+india-gujarat-food,Dabeli,,https://gujarattourism.com/gujarati-cuisines.html,Farsan,source_checked_candidate
+india-gujarat-food,Fafda,,https://gujarattourism.com/gujarati-cuisines.html,Farsan,source_checked_candidate
+india-gujarat-food,Khakhra,Khakra,https://gujarattourism.com/gujarati-cuisines.html,Farsan,source_checked_candidate
+india-gujarat-food,Ganthiya,,https://gujarattourism.com/gujarati-cuisines.html,Farsan,source_checked_candidate
+india-gujarat-food,Patra,,https://gujarattourism.com/gujarati-cuisines.html,Farsan,source_checked_candidate
+india-gujarat-food,Lilo chevdo,,https://gujarattourism.com/gujarati-cuisines.html,Farsan,source_checked_candidate
+india-gujarat-food,Gujarati dal,,https://gujarattourism.com/gujarati-cuisines.html,Dal Shak Kathol,source_checked_candidate
+india-gujarat-food,Undhiyu,Undhiya,https://gujarattourism.com/gujarati-cuisines.html,Dal Shak Kathol,source_checked_candidate
+india-gujarat-food,Thepla,,https://gujarattourism.com/gujarati-cuisines.html,Millets and breads,source_checked_candidate
+india-gujarat-food,Rotlo,Rotla,https://gujarattourism.com/gujarati-cuisines.html,Millets and breads,source_checked_candidate
+india-gujarat-food,Panchkutiyu shaak,,https://gujarattourism.com/gujarati-cuisines.html,Festival and seasonal fare,source_checked_candidate
+india-gujarat-food,Cholafali,,https://gujarattourism.com/gujarati-cuisines.html,Festival and seasonal fare,source_checked_candidate
+india-gujarat-food,Ghooghra,Gughra,https://gujarattourism.com/gujarati-cuisines.html,Festival and seasonal fare,source_checked_candidate
+india-gujarat-food,Aamras,Aam ras,https://gujarattourism.com/gujarati-cuisines.html,Seasonal fare,source_checked_candidate
+india-gujarat-food,Basundi,,https://gujarattourism.com/gujarati-cuisines.html,Mishthaan,source_checked_candidate
+india-gujarat-food,Shrikhand,,https://gujarattourism.com/gujarati-cuisines.html,Mishthaan,source_checked_candidate
+india-gujarat-food,Fada ni lapsi,,https://gujarattourism.com/gujarati-cuisines.html,Mishthaan,source_checked_candidate
+india-goa-food,Pork vindaloo,Vindaloo,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Pork Vindaloo,source_checked_candidate
+india-goa-food,Xacuti,Shagoti,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Xacuti; regional alternative name,source_checked_candidate
+india-goa-food,Prawn balchao,Prawn balchão,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Prawn Balchão,source_checked_candidate
+india-goa-food,Sanna,Sannas,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Sanna,source_checked_candidate
+india-goa-food,Sorpotel,Sarapatel|Sarrabulho,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Sorpotel,source_checked_candidate
+india-goa-food,Ambot tik,,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Ambot Tik,source_checked_candidate
+india-goa-food,Chicken cafreal,Cafreal,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Chicken Cafreal,source_checked_candidate
+india-goa-food,Xitt-kodi,Fish curry rice,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Xitt-Kodi,source_checked_candidate
+india-goa-food,Khatkatem,Khatkhatem,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Khatkatem,source_checked_candidate
+india-goa-food,Bebinca,,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Bebinca,source_checked_candidate
+india-goa-food,Patoleo,,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Patoleo,source_checked_candidate
+india-goa-food,Perad,Guava cheese,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Perad,source_checked_candidate
+india-goa-food,Khaje,,https://www.incredibleindia.gov.in/en/goa/goa/eat-local-top-14-foods-to-try-in-panjim-goa,Khaje,source_checked_candidate
+india-goa-food,Kaju biyaam tondak,,https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures,A fiery delight,source_checked_candidate
+india-goa-food,Prawn daangar,Prawn cutlets,https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures,Traditional delicacies,source_checked_candidate
+india-goa-food,Kismur,,https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures,A delightful Goan accompaniment,source_checked_candidate
+india-goa-food,Ambadyachi uddamethi,,https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures,A medley of tastes,source_checked_candidate
+india-goa-food,Poie bread,Poie,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/goa/food-and-cuisine.html,Goan bread reference,source_checked_candidate
+india-goa-food,Arroz doce,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/goa/food-and-cuisine.html,Sweet rice pudding,source_checked_candidate
+india-goa-food,Goan chourico,Goan sausage|Chouriça,https://www.incredibleindia.gov.in/en/destinations/goa,Mapusa weekly market,source_checked_candidate
+india-karnataka-food,Mangaluru fish curry,Mangalorean fish curry,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,Coastal Karnataka,source_checked_candidate
+india-karnataka-food,Neer dosa,Neer dose,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,Coastal Karnataka,source_checked_candidate
+india-karnataka-food,Mangaluru banana bun,Mangalore bun,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,Coastal Karnataka,source_checked_candidate
+india-karnataka-food,Goli baje,Mangaluru bonda,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,Coastal Karnataka,source_checked_candidate
+india-karnataka-food,Vangi bath,Vangibath,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,General Karnataka,source_checked_candidate
+india-karnataka-food,Obbattu,Holige,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,General Karnataka,source_checked_candidate
+india-karnataka-food,Guliyappa,Paddu|Paniyaram|Ponganalu,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,General Karnataka,source_checked_candidate
+india-karnataka-food,Dharwad peda,Dharwad pedha,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,North Karnataka,source_checked_candidate
+india-karnataka-food,Jolada rotti,,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,North Karnataka,source_checked_candidate
+india-karnataka-food,Bisi bele bath,Bisibelebath|Bisi bele bhaat,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,South Karnataka,source_checked_candidate
+india-karnataka-food,Maddur vada,,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,South Karnataka,source_checked_candidate
+india-karnataka-food,Mysore pak,,https://www.incredibleindia.gov.in/en/karnataka/bengaluru/the-delectable-cuisine-of-karnataka-13-must-try-local-dishes-in-bengaluru,South Karnataka,source_checked_candidate
+india-karnataka-food,Mysore masala dosa,,https://karnatakatourism.org/en/experiences/south-karnataka-food-trail/,Southern food trail,source_checked_candidate
+india-karnataka-food,Korri gassi,Kori gassi,https://karnatakatourism.org/en/experiences/south-karnataka-food-trail/,Coastal dishes,source_checked_candidate
+india-karnataka-food,Pandi curry,,https://karnatakatourism.org/en/experiences/south-karnataka-food-trail/,Coorg dishes,source_checked_candidate
+india-karnataka-food,Akki rotti,,https://karnatakatourism.org/en/experiences/south-karnataka-food-trail/,Coorg dishes,source_checked_candidate
+india-karnataka-food,Chow chow bath,,https://karnatakatourism.org/en/experiences/chow-chow-bath/,Breakfast composition,source_checked_candidate
+india-karnataka-food,Rava idli,,https://karnatakatourism.org/en/experiences/mtr/,MTR Rava Idli,source_checked_candidate
+india-karnataka-food,Donne biryani,,https://karnatakatourism.org/wp-content/uploads/2017/08/Karnataka.pdf#page=13,Local favorite,source_checked_candidate
+india-karnataka-food,Chitranna,Lemon rice,https://karnatakatourism.org/wp-content/uploads/2020/05/Karnataka-Cuisine.pdf#page=11,Rice dishes,source_checked_candidate
+india-karnataka-food,Puliyogare,Tamarind rice,https://karnatakatourism.org/wp-content/uploads/2020/05/Karnataka-Cuisine.pdf#page=11,Rice dishes,source_checked_candidate
+india-karnataka-food,Ragi mudde,,https://karnatakatourism.org/en/experiences/ragi-mudde/,Dish named in title,source_checked_candidate
+india-karnataka-food,Davangere benne dosa,Benne dosa,https://karnatakatourism.org/wp-content/uploads/2017/08/Karnataka.pdf#page=14,Davangere,source_checked_candidate
+india-karnataka-food,Pork bafath,Pork baffath,https://karnatakatourism.org/wp-content/uploads/2017/08/Karnataka.pdf#page=14,Mangalore Catholic dishes,source_checked_candidate
+india-karnataka-food,Pork indad,,https://karnatakatourism.org/wp-content/uploads/2017/08/Karnataka.pdf#page=14,Mangalore Catholic dishes,source_checked_candidate
+india-karnataka-food,Kalees ankiti,,https://karnatakatourism.org/wp-content/uploads/2017/08/Karnataka.pdf#page=14,Mangalore Catholic dishes,source_checked_candidate
+india-bihar-food,Anarsa,Anarasa,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Belgrami,,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Chhena murki,,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Motichoor ladoo,Motichoor laddu,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Kala jamun,Kaala jamun,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Kesaria peda,,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Khaja,Khaaja,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Khurma,,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Khubi ka lai,,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Lakhto,,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Parwal mithai,Parwal ki mithai,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Malpua,Maalpua,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Thekua,,https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/sweet/thekua,Traditional sweet snack,source_checked_candidate
+india-bihar-food,Pedukiya,Perukia|Pedakiya,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Raskadam,,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Tilkut,,https://tourism.bihar.gov.in/content/dam/bihar-tourism/catalogue/Ready-Reckoner-Book.pdf#page=156,Bihar sweets,source_checked_candidate
+india-bihar-food,Litti chokha,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/local-food-and-snacks.html,Local foods,source_checked_candidate
+india-bihar-food,Dalpuri,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/local-food-and-snacks.html,Local foods,source_checked_candidate
+india-bihar-food,Dahi choora,Dahi chuda,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/local-food-and-snacks.html,Local foods,source_checked_candidate
+india-bihar-food,Jhal moodhi,Jhaal moodhi,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/local-food-and-snacks.html,Local foods,source_checked_candidate
+india-bihar-food,Sattu paratha,,https://www.incredibleindia.gov.in/en/bihar/patna/15-must-have-local-dishes-in-patna,Local dishes,source_checked_candidate
+india-bihar-food,Chana ghugni,,https://www.incredibleindia.gov.in/en/bihar/patna/15-must-have-local-dishes-in-patna,Local dishes,source_checked_candidate
+india-bihar-food,Champaran meat,Ahuna meat|Handi meat,https://www.incredibleindia.gov.in/en/bihar/patna/15-must-have-local-dishes-in-patna,Local dishes,source_checked_candidate
+india-bihar-food,Dal pitha,Dal pittha,https://tourism.bihar.gov.in/en/experiences/food-and-cuisine/main-course/pittha,Traditional Bihari delicacy,source_checked_candidate
+india-bihar-food,Kadhi badi,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/patna/food-and-cuisine.html,Kadhi badi,source_checked_candidate
+india-bengal-food,Mughlai paratha,Mughlai parantha,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/es/blogs/2019/a-culinary-adventure-street-food-of-kolkata-durga-puja.html,Kolkata street food,source_checked_candidate
+india-odisha-food,Dahi baingana,Dahi baigana,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/de/destinations/bhubaneswar/food-cuisine.html,Local dish,source_checked_candidate
+india-maharashtra-food,Bhakarwadi,Bakarwadi,https://www.incredibleindia.gov.in/en/maharashtra/pune/the-delectable-taste-of-pune,Local savoury snack,source_checked_candidate
+india-goa-food,Alsandyanche tonakh,,https://www.incredibleindia.gov.in/en/goa/goa/unveiling-goas-culinary-treasures,Named regional dish: Alsandyanche tonakh,source_checked_candidate
+india-kashmir-food,Methi maaz,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Methi maaz,source_checked_candidate
+india-kashmir-food,Daniwal korma,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Daniwal korma,source_checked_candidate
+india-kashmir-food,Sabz haakh,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Sabz haakh,source_checked_candidate
+india-kashmir-food,Rogan josh,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Rogan josh,source_checked_candidate
+india-kashmir-food,Goshtaba,Gushtaba|Gushtab,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Goshtaba,source_checked_candidate
+india-kashmir-food,Marchwagun korma,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Marchwagun korma,source_checked_candidate
+india-kashmir-food,Doon chetin,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Doon chetin,source_checked_candidate
+india-kashmir-food,Masheid al chetin,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Masheid al chetin,source_checked_candidate
+india-kashmir-food,Kashmiri pulao,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Kashmiri pulao,source_checked_candidate
+india-kashmir-food,Tabakh maaz,Tabak maaz,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Tabakh maaz,source_checked_candidate
+india-kashmir-food,Aab gosht,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Aab gosht,source_checked_candidate
+india-kashmir-food,Lahabi kabab,Moche kabab,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Lahabi kabab,source_checked_candidate
+india-kashmir-food,Waza palak,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Waza palak,source_checked_candidate
+india-kashmir-food,Rista,Riste,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Rista,source_checked_candidate
+india-kashmir-food,Ruangan chaman,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Ruangan chaman,source_checked_candidate
+india-kashmir-food,Modur pulao,,https://www.incredibleindia.gov.in/en/jammu-and-kashmir/gulmarg/feast-for-the-senses-in-gulmarg-the-complete-guide-to-wazwan,Named regional dish: Modur pulao,source_checked_candidate
+india-kashmir-food,Dum aloo,Kashmiri dum aloo,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/srinagar/Food-and-cuisine.html,Named regional dish: Dum aloo,source_checked_candidate
+india-kashmir-food,Daeni phoul,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/srinagar/Food-and-cuisine.html,Named regional dish: Daeni phoul,source_checked_candidate
+india-kashmir-food,Waza chicken,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/srinagar/Food-and-cuisine.html,Named regional dish: Waza chicken,source_checked_candidate
+india-kashmir-food,Doodh ras,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/srinagar/Food-and-cuisine.html,Named regional dish: Doodh ras,source_checked_candidate
+india-gujarat-food,Sev,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/ahmedabad/food-and-cuisine.html,Named regional dish: Sev,source_checked_candidate
+india-gujarat-food,Sev khamani,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/vadodara/food-and-cuisine.html,Named regional dish: Sev khamani,source_checked_candidate
+india-gujarat-food,Makai chevada,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/vadodara/food-and-cuisine.html,Named regional dish: Makai chevada,source_checked_candidate
+india-gujarat-food,Sheera,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/vadodara/food-and-cuisine.html,Named regional dish: Sheera,source_checked_candidate
+india-gujarat-food,Kadhi khichdi,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/junagadh/food-and-cuisine.html,Named regional dish: Kadhi khichdi,source_checked_candidate
+india-gujarat-food,Muthia,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/junagadh/food-and-cuisine.html,Named regional dish: Muthia,source_checked_candidate
+india-rajasthan-food,Dal baati churma,Dal bati churma|Dal baati choorma,https://www.incredibleindia.gov.in/en/rajasthan/udaipur,Named regional dish: Dal baati churma,source_checked_candidate
+india-rajasthan-food,Gatte ki sabzi,Gatte ki sabji,https://www.incredibleindia.gov.in/en/rajasthan/udaipur,Named regional dish: Gatte ki sabzi,source_checked_candidate
+india-rajasthan-food,Ker sangri,,https://www.incredibleindia.gov.in/en/rajasthan/udaipur,Named regional dish: Ker sangri,source_checked_candidate
+india-rajasthan-food,Laal maas,Laal maans,https://www.incredibleindia.gov.in/en/rajasthan/udaipur,Named regional dish: Laal maas,source_checked_candidate
+india-rajasthan-food,Bajra khichdi,,https://www.incredibleindia.gov.in/en/rajasthan/udaipur,Named regional dish: Bajra khichdi,source_checked_candidate
+india-rajasthan-food,Pyaaz ki kachori,Pyaz kachori,https://www.incredibleindia.gov.in/en/rajasthan/udaipur,Named regional dish: Pyaaz ki kachori,source_checked_candidate
+india-rajasthan-food,Mawa kachori,,https://www.incredibleindia.gov.in/en/rajasthan/udaipur,Named regional dish: Mawa kachori,source_checked_candidate
+india-rajasthan-food,Ghevar,Ghewar,https://www.incredibleindia.gov.in/en/rajasthan/udaipur,Named regional dish: Ghevar,source_checked_candidate
+india-rajasthan-food,Mirchi vada,Mirchi bada,https://www.incredibleindia.gov.in/en/rajasthan/jaipur,Named regional dish: Mirchi vada,source_checked_candidate
+india-rajasthan-food,Bajra ki roti,,https://www.incredibleindia.gov.in/en/rajasthan/jaipur,Named regional dish: Bajra ki roti,source_checked_candidate
+india-rajasthan-food,Lehsun chutney,,https://www.incredibleindia.gov.in/en/rajasthan/jaipur,Named regional dish: Lehsun chutney,source_checked_candidate
+india-rajasthan-food,Safed maas,,https://www.incredibleindia.gov.in/en/trips/trip-listing/a-royal-getaway-in-jaipur,Named regional dish: Safed maas,source_checked_candidate
+india-rajasthan-food,Jalebi,,https://www.incredibleindia.gov.in/en/trips/trip-listing/a-royal-getaway-in-jaipur,Named regional dish: Jalebi,source_checked_candidate
+india-rajasthan-food,Samosa,,https://www.incredibleindia.gov.in/en/trips/trip-listing/a-royal-getaway-in-jaipur,Named regional dish: Samosa,source_checked_candidate
+india-rajasthan-food,Gatte ki khichdi,Ghatte ki khichdi,https://www.incredibleindia.gov.in/en/rajasthan/chittorgarh,Named regional dish: Gatte ki khichdi,source_checked_candidate
+india-rajasthan-food,Gujiya,Gujia,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/jaipur/food-and-cuisine.html,Named regional dish: Gujiya,source_checked_candidate
+india-rajasthan-food,Kadhi,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/jaipur/food-and-cuisine.html,Named regional dish: Kadhi,source_checked_candidate
+india-karnataka-food,Shavige bath,,https://www.incredibleindia.gov.in/en/karnataka/mysuru,Named regional dish: Shavige bath,source_checked_candidate
+india-karnataka-food,Kundapura koli saaru,,https://www.incredibleindia.gov.in/en/karnataka,Named regional dish: Kundapura koli saaru,source_checked_candidate
+india-assam-food,Masor tenga,Masor tenga curry,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Masor tenga,source_checked_candidate
+india-assam-food,Paror mangxo,,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Paror mangxo,source_checked_candidate
+india-assam-food,Duck meat curry,,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Duck meat curry,source_checked_candidate
+india-assam-food,Pitika,,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Pitika,source_checked_candidate
+india-assam-food,Ou khatta,,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Ou khatta,source_checked_candidate
+india-assam-food,Lai xaak gahori,,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Lai xaak gahori,source_checked_candidate
+india-assam-food,Pork with bamboo shoots and black lentils,,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Pork with bamboo shoots and black lentils,source_checked_candidate
+india-assam-food,Patot diya maas,,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Patot diya maas,source_checked_candidate
+india-assam-food,Khaar,Khar,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Khaar,source_checked_candidate
+india-assam-food,Doi chira,,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Doi chira,source_checked_candidate
+india-assam-food,Pitha,,https://www.incredibleindia.gov.in/en/assam/guwahati/11-traditional-dishes-of-assam-you-must-try-in-guwahati,Named regional dish: Pitha,source_checked_candidate
+india-assam-food,Til pitha,,https://www.incredibleindia.gov.in/en/assam/guwahati/savour-the-culinary-artistry-of-guwahatis-cuisine,Named regional dish: Til pitha,source_checked_candidate
+india-assam-food,Momos,Momo,https://www.incredibleindia.gov.in/en/assam/guwahati/savour-the-culinary-artistry-of-guwahatis-cuisine,Named regional dish: Momos,source_checked_candidate
+india-tamil-food,Nattukozhi kuzhambu,Nattukozhi kozhambu,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Nattukozhi kuzhambu,source_checked_candidate
+india-tamil-food,Karaikudi eral masala,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Karaikudi eral masala,source_checked_candidate
+india-tamil-food,Idli,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Idli,source_checked_candidate
+india-tamil-food,Dosa,Dosai,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Dosa,source_checked_candidate
+india-tamil-food,Parotta,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Parotta,source_checked_candidate
+india-tamil-food,Urulai roast,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Urulai roast,source_checked_candidate
+india-tamil-food,Vendakkai mandi,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Vendakkai mandi,source_checked_candidate
+india-tamil-food,Athirasam,Adhirasam,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Athirasam,source_checked_candidate
+india-tamil-food,Kambu dosa,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Kambu dosa,source_checked_candidate
+india-tamil-food,Vazhaipoo vada,Vazhapoo vada,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Vazhaipoo vada,source_checked_candidate
+india-tamil-food,Arisi paruppu sadam,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Arisi paruppu sadam,source_checked_candidate
+india-tamil-food,Theeyal,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Theeyal,source_checked_candidate
+india-tamil-food,Vendhaya kuzhambu,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Vendhaya kuzhambu,source_checked_candidate
+india-tamil-food,Nanjil fish curry,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Nanjil fish curry,source_checked_candidate
+india-tamil-food,Mutta avial,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Mutta avial,source_checked_candidate
+india-tamil-food,Puliyodharai,Puliyodhare|Puliyodarai,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Puliyodharai,source_checked_candidate
+india-tamil-food,Kesari,Rava kesari,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Kesari,source_checked_candidate
+india-tamil-food,Ven pongal,Venn pongal,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Ven pongal,source_checked_candidate
+india-tamil-food,Sundal,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Sundal,source_checked_candidate
+india-tamil-food,Sakkarai pongal,Sakkara pongal,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Sakkarai pongal,source_checked_candidate
+india-tamil-food,Sambar rice,Sambhar rice,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Sambar rice,source_checked_candidate
+india-tamil-food,Thayir sadam,Thayir rice|Curd rice,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Thayir sadam,source_checked_candidate
+india-tamil-food,Panchamritham,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Panchamritham,source_checked_candidate
+india-tamil-food,Kanava karuvad curry,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Kanava karuvad curry,source_checked_candidate
+india-tamil-food,Maasi thuvayal,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Maasi thuvayal,source_checked_candidate
+india-tamil-food,Idiyappam,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Idiyappam,source_checked_candidate
+india-tamil-food,Meen anam,,https://www.incredibleindia.gov.in/en/tamil-nadu/chennai/a-foodies-guide-to-trying-local,Named regional dish: Meen anam,source_checked_candidate
+india-kerala-food,Appam,,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Appam,source_checked_candidate
+india-kerala-food,Ishtu,Kerala stew,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Ishtu,source_checked_candidate
+india-kerala-food,Erissery,Erisserry,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Erissery,source_checked_candidate
+india-kerala-food,Thalassery biryani,Thalassery biriyani,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Thalassery biryani,source_checked_candidate
+india-kerala-food,Karimeen pollichathu,,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Karimeen pollichathu,source_checked_candidate
+india-kerala-food,Chemmeen curry,,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Chemmeen curry,source_checked_candidate
+india-kerala-food,Fish moilee,Fish molly,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Fish moilee,source_checked_candidate
+india-kerala-food,Malabar parotta,,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Malabar parotta,source_checked_candidate
+india-kerala-food,Kerala beef curry,,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Kerala beef curry,source_checked_candidate
+india-kerala-food,Pazham pori,Ethakka appam,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Pazham pori,source_checked_candidate
+india-kerala-food,Elaneer payasam,,https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/what-to-eat-and-where-to-eat-in-thiruvananthapuram,Named regional dish: Elaneer payasam,source_checked_candidate
+india-kerala-food,Avial,Aviyal,https://www.incredibleindia.gov.in/en/kerala/kochi,Named regional dish: Avial,source_checked_candidate
+india-kerala-food,Puttu,,https://www.incredibleindia.gov.in/en/kerala/kochi,Named regional dish: Puttu,source_checked_candidate
+india-kerala-food,Kadala curry,,https://www.incredibleindia.gov.in/en/kerala/kochi,Named regional dish: Kadala curry,source_checked_candidate
+india-kerala-food,Idiyappam,,https://www.incredibleindia.gov.in/en/kerala/kochi,Named regional dish: Idiyappam,source_checked_candidate
+india-kerala-food,Nadan kozhi varuthathu,,https://www.incredibleindia.gov.in/en/kerala/kochi,Named regional dish: Nadan kozhi varuthathu,source_checked_candidate
+india-kerala-food,Egg roast,Mutta roast,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/munnar/food-and-cuisine.html,Named regional dish: Egg roast,source_checked_candidate
+india-telangana-food,Hyderabadi biryani,,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Hyderabadi biryani,source_checked_candidate
+india-telangana-food,Haleem,Hyderabadi haleem,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Haleem,source_checked_candidate
+india-telangana-food,Seekh kebab,,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Seekh kebab,source_checked_candidate
+india-telangana-food,Shami kebab,,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Shami kebab,source_checked_candidate
+india-telangana-food,Boti kebab,,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Boti kebab,source_checked_candidate
+india-telangana-food,Osmania biscuits,,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Osmania biscuits,source_checked_candidate
+india-telangana-food,Pesarattu,Pesarattu dosa,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Pesarattu,source_checked_candidate
+india-telangana-food,Pani puri,,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Pani puri,source_checked_candidate
+india-telangana-food,Dahi puri,,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Dahi puri,source_checked_candidate
+india-telangana-food,Keema samosa,,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Keema samosa,source_checked_candidate
+india-telangana-food,Phirni,Firni,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Phirni,source_checked_candidate
+india-telangana-food,Qubani ka meetha,Khubani ka meetha,https://www.incredibleindia.gov.in/en/telangana/hyderabad/the-best-local-foods-in-hyderabad,Named regional dish: Qubani ka meetha,source_checked_candidate
+india-telangana-food,Sakinalu,Sakinaalu,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states/telangana/experiences/food.html,Named regional dish: Sakinalu,source_checked_candidate
+india-telangana-food,Sarva pindi,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states/telangana/experiences/food.html,Named regional dish: Sarva pindi,source_checked_candidate
+india-himachal-food,Aloo palda,Palda,https://www.incredibleindia.gov.in/en/himachal-pradesh/shimla/food-guide-must-try-local-foods,Named regional dish: Aloo palda,source_checked_candidate
+india-himachal-food,Madra,,https://www.incredibleindia.gov.in/en/himachal-pradesh/shimla/food-guide-must-try-local-foods,Named regional dish: Madra,source_checked_candidate
+india-himachal-food,Meethe chawal,Metthe chawal|Mittha,https://www.incredibleindia.gov.in/en/himachal-pradesh/shimla/food-guide-must-try-local-foods,Named regional dish: Meethe chawal,source_checked_candidate
+india-himachal-food,Kullu trout,,https://www.incredibleindia.gov.in/en/himachal-pradesh/shimla/food-guide-must-try-local-foods,Named regional dish: Kullu trout,source_checked_candidate
+india-himachal-food,Siddu,Sidu,https://www.incredibleindia.gov.in/en/himachal-pradesh/shimla/food-guide-must-try-local-foods,Named regional dish: Siddu,source_checked_candidate
+india-himachal-food,Babru,,https://www.incredibleindia.gov.in/en/himachal-pradesh/shimla/food-guide-must-try-local-foods,Named regional dish: Babru,source_checked_candidate
+india-himachal-food,Tikki chole,,https://www.incredibleindia.gov.in/en/himachal-pradesh/shimla/food-guide-must-try-local-foods,Named regional dish: Tikki chole,source_checked_candidate
+india-himachal-food,Momos,Momo,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Momos,source_checked_candidate
+india-himachal-food,Thukpa,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Thukpa,source_checked_candidate
+india-himachal-food,Tudkiya bhat,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Tudkiya bhat,source_checked_candidate
+india-himachal-food,Alu phing sha,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Alu phing sha,source_checked_candidate
+india-himachal-food,Bhagsu cake,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Bhagsu cake,source_checked_candidate
+india-himachal-food,Chha gosht,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Chha gosht,source_checked_candidate
+india-himachal-food,Shapta,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Shapta,source_checked_candidate
+india-himachal-food,Tingmo,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Tingmo,source_checked_candidate
+india-himachal-food,Teliya mah,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Teliya mah,source_checked_candidate
+india-himachal-food,Mash dal,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Mash dal,source_checked_candidate
+india-himachal-food,Khatta,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Khatta,source_checked_candidate
+india-himachal-food,Bhoonde,,https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/10-local-foods-you-must-eat,Named regional dish: Bhoonde,source_checked_candidate
+india-tamil-food,Pepper chicken,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine/chettinad-cuisine.html,Named dish; scope evidence: Pepper chicken,source_checked_candidate
+india-tamil-food,Chicken varuval,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine/chettinad-cuisine.html,Named dish; scope evidence: Chicken varuval,source_checked_candidate
+india-tamil-food,Mor milagai,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine/chettinad-cuisine.html,Named dish; scope evidence: Mor milagai,source_checked_candidate
+india-tamil-food,Poriyal,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine/chettinad-cuisine.html,Named dish; scope evidence: Poriyal,source_checked_candidate
+india-tamil-food,Masiyal,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine/chettinad-cuisine.html,Named dish; scope evidence: Masiyal,source_checked_candidate
+india-tamil-food,Kootu,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine/chettinad-cuisine.html,Named dish; scope evidence: Kootu,source_checked_candidate
+india-tamil-food,Murukku,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine/chettinad-cuisine.html,Named dish; scope evidence: Murukku,source_checked_candidate
+india-tamil-food,Payasam,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine/chettinad-cuisine.html,Named dish; scope evidence: Payasam,source_checked_candidate
+india-tamil-food,Rasam,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine.html,Named dish; scope evidence: Rasam,source_checked_candidate
+india-tamil-food,Medu vada,Medhu vadai,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine.html,Named dish; scope evidence: Medu vada,source_checked_candidate
+india-tamil-food,Akkaravadisal,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/chennai/food-and-cuisine.html,Named dish; scope evidence: Akkaravadisal,source_checked_candidate
+india-kerala-food,Olan,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html,Named dish; scope evidence: Olan,source_checked_candidate
+india-kerala-food,Kalan,Kaalan,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html,Named dish; scope evidence: Kalan,source_checked_candidate
+india-kerala-food,Ulli theeyal,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html,Named dish; scope evidence: Ulli theeyal,source_checked_candidate
+india-kerala-food,Sharkara upperi,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html,Named dish; scope evidence: Sharkara upperi,source_checked_candidate
+india-kerala-food,Banana chips,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html,Named dish; scope evidence: Banana chips,source_checked_candidate
+india-kerala-food,Inji curry,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html,Named dish; scope evidence: Inji curry,source_checked_candidate
+india-kerala-food,Thayir pachadi,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html,Named dish; scope evidence: Thayir pachadi,source_checked_candidate
+india-kerala-food,Sambar,Sambhar,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html,Named dish; scope evidence: Sambar,source_checked_candidate
+india-kerala-food,Rasam,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html,Named dish; scope evidence: Rasam,source_checked_candidate
+india-kerala-food,Payasam,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/blogs/2020/onam-sadya.html,Named dish; scope evidence: Payasam,source_checked_candidate
+india-kerala-food,Thoran,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/kochi/listicles/festivals-of-kochi/onam.html,Named dish; scope evidence: Thoran,source_checked_candidate
+india-karnataka-food,Upma,Uppittu,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/mysore/food-and-cuisine/rasam-papad.html,Named dish; scope evidence: Upma,source_checked_candidate
+india-karnataka-food,Rasam,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/mysore/food-and-cuisine/rasam-papad.html,Named dish; scope evidence: Rasam,source_checked_candidate
+india-karnataka-food,Vada,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/mysore/food-and-cuisine/rasam-papad.html,Named dish; scope evidence: Vada,source_checked_candidate
+india-karnataka-food,Papad,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/mysore/food-and-cuisine/rasam-papad.html,Named dish; scope evidence: Papad,source_checked_candidate
+india-karnataka-food,Mangalorean chicken sukka,Kori ajadina,https://www.incredibleindia.gov.in/en/karnataka/mangalore/food-guide-10-must-try-local,Named dish; scope evidence: Mangalorean chicken sukka,source_checked_candidate
+india-bengal-food,Shorshe ilish,Sorshe ilish,https://pbdindia.gov.in/pages/reasons-to-attend-pbd,Park Street and Kolkata culinary heritage,source_checked_candidate
+india-karnataka-food,Kori rotti,Kori roti,https://www.incredibleindia.gov.in/en/trips/trip-listing/exploring-the-beautiful-coastal-city-of-mangalore,Day 1 breakfast,source_checked_candidate
+india-karnataka-food,Patrode,Patrode rolls,https://www.incredibleindia.gov.in/en/trips/trip-listing/exploring-the-beautiful-coastal-city-of-mangalore,Day 1 breakfast,source_checked_candidate

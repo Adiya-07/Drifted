@@ -1,8 +1,8 @@
 question_id,canonical,alias_candidates,source_url,locator,review_status
-india-street-food,Pani puri,Golgappa|Golgappe|Gupchup|Panipuri,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Gupchup section; alternate names explicitly identified,source_checked_candidate
+india-street-food,Pani puri,Golgappa|Golgappe|Gupchup|Panipuri|Phuchka|Puchka,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Gupchup section; alternate names explicitly identified,source_checked_candidate
 india-street-food,Bhel puri,Bhelpuri,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Chaat section,source_checked_candidate
 india-street-food,Aloo tikki,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Street food delights section,source_checked_candidate
-india-street-food,Papdi chaat,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Street food delights section,source_checked_candidate
+india-street-food,Papdi chaat,Papri chaat,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Street food delights section,source_checked_candidate
 india-street-food,Chole bhature,Chhole bhature,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Chole Bhature section,source_checked_candidate
 india-street-food,Amritsari kulcha,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Street food delights section,source_checked_candidate
 india-street-food,Samosa,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Street food delights section,source_checked_candidate
@@ -14,7 +14,7 @@ india-street-food,Bun parotta,,https://www.incredibleindia.gov.in/en/tamil-nadu/
 india-street-food,Sooji appam,,https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/must-eat-local-dishes-in-madurai,Sooji Appams section,source_checked_candidate
 india-street-food,Keerai vada,,https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/must-eat-local-dishes-in-madurai,Keerai Vada section,source_checked_candidate
 india-street-food,Jalebi,,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Delhi and Amritsar sections,source_checked_candidate
-india-street-food,Dahi bhalla,Dahi bhalle,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Delhi section,source_checked_candidate
+india-street-food,Dahi bhalla,Dahi bhalle|Dahi vada|Dahi bada,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Delhi section,source_checked_candidate
 india-street-food,Moong dal pakoda,Moong dal pakoras,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Delhi section,source_checked_candidate
 india-street-food,Momos,Momo,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Delhi section,source_checked_candidate
 india-street-food,Shami kebab,Shammi kebab,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Amritsar section,source_checked_candidate
@@ -31,3 +31,7 @@ india-street-food,Tokri chaat,Basket chaat,https://www.incredibleindia.gov.in/en
 india-street-food,Kachori,,https://www.incredibleindia.gov.in/en/uttar-pradesh/mathura/enjoy-a-taste-of-mathura,Street fare section,source_checked_candidate
 india-street-food,Litti chokha,,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/patna/food-and-cuisine.html,Litti chokha local street food section,source_checked_candidate
 india-street-food,Varhadi aloo bonda,,https://www.incredibleindia.gov.in/en/maharashtra/nagpur/exploring-nagpurs-gastronomy,Local street snack section,source_checked_candidate
+india-street-food,Dabeli,Kutchi dabeli,https://www.incredibleindia.gov.in/en/gujarat/ahmedabad,Law Garden street food,source_checked_candidate
+india-street-food,Mirchi vada,Mirchi bada,https://www.incredibleindia.gov.in/en/trips/trip-listing/jodhpur-journeys-beyond-the-blue,Local market street snack,source_checked_candidate
+india-street-food,Chana ghugni,,https://www.incredibleindia.gov.in/en/bihar/patna/15-must-have-local-dishes-in-patna,Chana ghugni section,source_checked_candidate
+india-street-food,Mughlai paratha,Mughlai parantha,https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/es/blogs/2019/a-culinary-adventure-street-food-of-kolkata-durga-puja.html,Kolkata street food,source_checked_candidate

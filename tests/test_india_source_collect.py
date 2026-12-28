@@ -17,32 +17,34 @@ class IndiaCollectionTests(unittest.TestCase):
         from engine.catalog import build_catalog
         from engine.match import AnswerMatcher
         report = preview.check_preview(preview.build_preview())
-        self.assertEqual(report["candidate_entities"], 32)
+        self.assertEqual(report["candidate_entities"], 36)
         self.assertEqual(report["canonical_and_alias_regression_inputs"], report["direct_identity_matches"])
         self.assertEqual(report["false_accepts"], [])
         self.assertFalse(report["active_import"])
         matcher = AnswerMatcher(preview.build_preview())
         pani = matcher.validate(preview.QID, "Pani puri")["answer"]["id"]
         self.assertEqual(matcher.validate(preview.QID, "Gupchup")["answer"]["id"], pani)
+        for form in ["Phuchka", "பானிபூரி", "पानी पूरी", "ଗୁପଚୁପ", "ಪಾನಿ ಪೂರಿ"]:
+            self.assertEqual(matcher.validate(preview.QID,form)["answer"]["id"],pani)
         # The draft question is not a live catalog question.
         self.assertNotIn(preview.QID, {q["id"] for q in build_catalog(Path(__file__).resolve().parents[1]/"data")["questions"]})
 
     def test_regional_food_previews_and_scope(self):
         report = regional.check_preview(regional.build_preview())
-        self.assertEqual(len(report["questions"]), 8)
+        self.assertEqual(len(report["questions"]), 15)
         for row in report["questions"]:
-            self.assertGreaterEqual(row["candidate_entities"], 20)
+            self.assertGreaterEqual(row["candidate_entities"], 13)
             self.assertEqual(row["known_input_regressions"], row["direct_identity_matches"])
             self.assertEqual(row["false_accepts"], [])
         self.assertFalse(report["active_import"])
 
     def test_broad_food_previews_and_scope(self):
         report = regional.check_preview(broad.build_preview())
-        self.assertEqual(len(report["questions"]), 1)
-        row = report["questions"][0]
-        self.assertEqual(row["candidate_entities"], 24)
-        self.assertEqual(row["known_input_regressions"], row["direct_identity_matches"])
-        self.assertEqual(row["false_accepts"], [])
+        self.assertEqual(len(report["questions"]), 9)
+        for row in report["questions"]:
+            self.assertGreaterEqual(row["candidate_entities"], 14)
+            self.assertEqual(row["known_input_regressions"], row["direct_identity_matches"])
+            self.assertEqual(row["false_accepts"], [])
         self.assertFalse(report["active_import"])
 
     def test_relation_claims_ignore_deprecated_and_novalue(self):
@@ -65,13 +67,13 @@ class IndiaCollectionTests(unittest.TestCase):
             out=Path(tmp)/"shadow"
             result=shadow.build_shadow(out)
             self.assertEqual(result["baseline_questions"],result["unchanged_fingerprints"])
-            self.assertEqual(result["draft_questions"],10)
-            self.assertEqual(result["draft_answer_entries"],248)
+            self.assertEqual(result["draft_questions"],25)
+            self.assertEqual(result["draft_answer_entries"],592)
             self.assertFalse(result["active_import"])
             self.assertEqual(list((out/"build").iterdir()),[])
             new=build_catalog(out/"data")
             old=build_catalog(shadow.DATA)
-            self.assertEqual(len(new["questions"]),len(old["questions"])+10)
+            self.assertEqual(len(new["questions"]),len(old["questions"])+25)
             matcher=AnswerMatcher(new)
             answer=matcher.validate("india-street-food","Gupchup")
             self.assertEqual(answer["status"],"accepted")

@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from engine.catalog import normalize
+from tools.india_food_alias_preview import load_aliases
 from engine.match import AnswerMatcher
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,6 +16,7 @@ QID = "india-street-food"
 
 
 def build_preview(path=LEDGER):
+    native = {k:v for k,v in load_aliases().items() if k[0]==QID} if path == LEDGER else {}
     answers, keys = [], {}
     with path.open(encoding="utf-8", newline="") as fh:
         rows = list(csv.DictReader(fh))
@@ -26,6 +28,7 @@ def build_preview(path=LEDGER):
         name = row["canonical"]
         aid = "preview-" + hashlib.sha256(normalize(name).encode()).hexdigest()[:16]
         aliases = [v.strip() for v in row["alias_candidates"].split("|") if v.strip()]
+        aliases += native.pop((QID, normalize(name)), [])
         for v in [name, *aliases]:
             key = normalize(v)
             if not key or (key in keys and keys[key] != aid):
@@ -36,8 +39,10 @@ def build_preview(path=LEDGER):
         answers.append({"id": aid, "name": name,
                         "source_ids": [row["source_url"]],
                         "aliases": [{"text": alias, "basis": "reviewed"} for alias in aliases]})
-    return {"questions": [{"id": QID, "prompt": "Name a street food commonly eaten in India.",
-                           "accepted_scope": "Prepared foods documented as street food in India; regional aliases share one identity. Drinks and raw ingredients excluded.",
+    if native:
+        raise ValueError("Unmapped native street-food label")
+    return {"questions": [{"id": QID, "prompt": "Name a street food sold in India.",
+                           "accepted_scope": "Prepared dishes documented as street food somewhere in India; regional aliases share one identity. Drinks and raw ingredients excluded.",
                            "suffixes": [], "answers": answers}]}
 
 
