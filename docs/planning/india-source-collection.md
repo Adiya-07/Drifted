@@ -96,3 +96,38 @@ python -m unittest discover -s tests -p 'test_india*.py' -v
 ```
 
 The terminal playtest samples the 41 India Food prompts, does not award or record points, and treats unmatched answers as possible coverage gaps. For the normal browser UI, build a fresh shadow directory with the earlier documented command and run the app against its separate databases. The shadow builds 197 total catalog questions, checks all 172 baseline fingerprints, and keeps all 25 new drafts out of ranked daily selection. The focused suite exercises all 25 new question IDs through the actual Food practice HTTP endpoint in an isolated database and verifies zero rarity votes and daily rounds. This is ready for **local, unranked review** only, not a complete production answer-set approval.
+
+## Geography checkpoint: 27-prompt isolated review (2026-12-28)
+
+Continuing after Food's 41-prompt review, the proposed India Geography pool now has **27 distinct prompts**: its 19 existing India prompts plus eight new candidate banks. No changes have been made to the live question manifest, aliases, scoring, or rarity policy.
+
+| Candidate prompt | Source-checked entries | Inherited regional entries | Total |
+| --- | ---: | ---: | ---: |
+| Indian seaports | 54 | 0 | 54 |
+| Indian dams | 50 | 0 | 50 |
+| Indian islands | 30 | 0 | 30 |
+| Indian mountain or hill ranges | 23 | 0 | 23 |
+| Indian lakes and reservoirs | 20 | 39 | 59 |
+| Indian waterfalls | 7 | 63 | 70 |
+| Indian beaches | 26 | 28 | 54 |
+| Indian airports | 65 | 27 | 92 |
+| Total | 275 | 157 | 432 |
+
+The [Geography candidate ledger](geography-preview.csv) records factual names, evidence URLs and locators, provisional aliases and review status. The main source families are the PIB port and airport lists, CWC's National Register of Specified Dams, government island administrations and tourism authorities, school geography textbooks, and MoEF wetland documentation. Airport lists are dated reference lists, not a claim of current commercial flight service. No raw source documents or article prose are imported. Source reuse permissions still require review. The inherited entries explicitly retain their legacy answer IDs and grouped reference URLs in the preview; they have not been freshly verified individually. The city candidate pack is not accepted wholesale because its collected entities include villages and administrative units. The new lakes, waterfalls, beaches and airports prompts are nationwide expansions of narrower regional scopes, not additional copies of the same scope; keep these overlapping scopes apart in any future ranked schedule.
+
+The builder rejects normalized label collisions inside each question. For example, Havelock and Swaraj Dweep resolve to the same preview identity, and Sitra airport resolves to the inherited Coimbatore airport entry. A misspelling like Havlok only offers a correction. The native-script alias for Mettur Dam is included as a review candidate; this is not comprehensive multilingual support. Bare river/reservoir names used as ambiguous dam aliases were excluded. The inherited beach/town bank is filtered to explicitly named beaches so that towns are not silently accepted as beaches. Individual geographic entities, aliases (including airport codes), umbrella/subfeature relationships and source terms need further review. Coverage is not comprehensive, particularly for northern and northeastern waterfalls, inland islands, smaller airports, and lakes not represented in the current list.
+
+The fixed checks exercise 981/981 known canonical or alias inputs and 64/64 negative controls without automatic false acceptance. These are seeded regression checks, not unseen-input recall, independent human validation or real-player rarity. The combined Food + Geography shadow adds 33 new draft prompts and 1,024 candidate memberships to the 172-question baseline. Every baseline fingerprint is preserved, drafts are excluded from daily selection, and the actual practice API is tested for the eight new Geography IDs using isolated SQLite databases. No real player data is involved.
+
+### Play locally without activating candidates
+
+```bash
+python -m tools.india_geography_preview --summary
+python -m tools.india_geography_preview --list
+python -m tools.india_geography_preview --question india-airports
+python -m tools.india_geography_preview
+python -m tools.india_geography_shadow --include-food --out /tmp/drifted-india-review
+TEAKADAI_DATA=/tmp/drifted-india-review/data TEAKADAI_RARITY_DB=/tmp/drifted-india-review/build/rarity.sqlite3 TEAKADAI_REVIEWS_DB=/tmp/drifted-india-review/build/reviews.sqlite3 TEAKADAI_SESSIONS_DB=/tmp/drifted-india-review/build/sessions.sqlite3 python -m uvicorn engine.api:create_app --factory --host 127.0.0.1 --port 8000 --no-proxy-headers
+```
+
+Choose Geography or Food in Explore. Use a new output directory for every rebuild and a separate browser profile/private window if you want to avoid mixing local UI history. These are unranked review banks; the existing application may show placeholder starter rewards. The terminal preview is a pure recognition check and stores no scores. Geography still needs at least 13 genuinely distinct, well-supported prompts to reach the 40-prompt target, followed by unseen-answer and human review. Do not claim that the target has been met or switch to a new pack simply to inflate question counts.

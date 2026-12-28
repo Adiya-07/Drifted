@@ -20,8 +20,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
 
-def _source_id(url):
-    return "food-preview-source-" + hashlib.sha256(url.encode("utf-8")).hexdigest()[:16]
+def _source_id(url, category="food"):
+    return category + "-preview-source-" + hashlib.sha256(url.encode("utf-8")).hexdigest()[:16]
 
 
 def _append_csv(path, rows, fields):
@@ -42,7 +42,7 @@ def draft_questions():
             india_food_broad_preview.build_preview()["questions"])
 
 
-def build_shadow(out, base=DATA):
+def build_shadow(out, base=DATA, *, drafts=None, category="food"):
     out = Path(out).resolve()
     base = Path(base).resolve()
     if out.exists() or out == base or base in out.parents:
@@ -51,7 +51,7 @@ def build_shadow(out, base=DATA):
         raise ValueError("Output parent must exist")
     baseline = build_catalog(base)
     baseline_fps = {q["id"]: question_fingerprint(baseline, q) for q in baseline["questions"]}
-    drafts = draft_questions()
+    drafts = draft_questions() if drafts is None else drafts
     if len({q["id"] for q in drafts}) != len(drafts):
         raise ValueError("Duplicate draft ID")
     if set(baseline_fps) & {q["id"] for q in drafts}:
@@ -64,13 +64,14 @@ def build_shadow(out, base=DATA):
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         answers, aliases = [], []
         for q in drafts:
+            qcategory = q.get("category", category)
             references = set()
             for a in q["answers"]:
                 # Source URLs are already constrained by the preview ledger.
-                ids = sorted({_source_id(url) for url in a["source_ids"]})
+                ids = sorted({_source_id(url, qcategory) for url in a["source_ids"]})
                 for url in a["source_ids"]:
-                    sid = _source_id(url)
-                    rec = {"url": url, "publisher": "Government or institutional factual reference",
+                    sid = _source_id(url, qcategory)
+                    rec = {"url": url, "publisher": "Preview reference (see ledger and original URL)",
                            "kind": "preview-factual-reference", "licence_status": "review_required",
                            "note": "Factual name evidence only; unranked draft in isolated copy."}
                     previous = manifest["sources"].setdefault(sid, rec)
@@ -82,7 +83,7 @@ def build_shadow(out, base=DATA):
                 for alias in a["aliases"]:
                     aliases.append({"answer_id": a["id"], "alias": alias["text"], "basis": "reviewed"})
             manifest["questions"].append({
-                "id": q["id"], "prompt": q["prompt"], "category": "food", "scope": "India",
+                "id": q["id"], "prompt": q["prompt"], "category": qcategory, "scope": "India",
                 "expected_answers": len(q["answers"]), "version": 1, "as_of": "2026-12-28",
                 "accepted_scope": q["accepted_scope"], "source_ids": sorted(references),
                 "suffixes": q["suffixes"], "specialist": True, "rotation_focus": "india",
