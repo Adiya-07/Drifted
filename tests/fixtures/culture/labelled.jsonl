@@ -1,0 +1,24 @@
+{"question_id":"religion-tamil-temples","raw":"meenachi amman temple","canonical":"Meenakshi Amman Temple","rule":"accept_or_suggest","source":"User-reported spelling in Phase 7; tests/test_culture_sources.py"}
+{"question_id":"culture-mosques","raw":"Kabuli Bagh Mosque Panipat","canonical":"Kabuli Bagh Mosque Panipat","rule":"accept_or_suggest","source":"ASI January 2024 protected monuments inventory, Haryana, page 26 item 74 (Kabuli Bagh Mosque with enclosure wall, Panipat); Phase 7.8 holdout"}
+{"question_id":"p4-indian-languages","raw":"Thamizh mozhi","canonical":"Tamil","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"p4-indian-languages","raw":"Lambani","canonical":"Lambadi","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"p4-indian-languages","raw":"Kokbarak","canonical":"Kokborok","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"p42-south-forts","raw":"Kalaburagi Fort","canonical":"Gulbarga Fort","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"p42-south-crafts","raw":"Bhavani jamakalam","canonical":"Bhavani jamakkalam","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"p41-south-sarees","raw":"Thirubuvanam pattu","canonical":"Thirubuvanam silk saree","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"culture-indian-painting","raw":"Madhubni","canonical":"Madhubani","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"culture-indian-embroidery","raw":"chikankri","canonical":"Chikankari","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"culture-indian-palaces","raw":"Mysor Palace","canonical":"Mysore Palace","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"culture-indian-rock-cut-caves","raw":"Ellra caves","canonical":"Ellora Caves","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"culture-indian-pottery","raw":"Bankura horse","canonical":"Bankura Panchmura terracotta","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"culture-indian-buddhist-sites","raw":"Nalanda","canonical":"Nalanda ruins","rule":"accept_or_suggest","source":"tests/test_culture_sources.py"}
+{"question_id":"religion-tamil-temples","raw":"Golden Temple Amritsar","rule":"reject","source":"Wrong religion and state; existing Phase 7.8 diagnostic"}
+{"question_id":"p42-south-forts","raw":"Red Fort Delhi","rule":"reject","source":"Wrong region"}
+{"question_id":"culture-mosques","raw":"Kabuli Bagh Fort Panipat","rule":"reject","source":"Deliberately wrong building type"}
+{"question_id":"culture-indian-palaces","raw":"Mysore Palace Hotel","rule":"reject","source":"Deliberate near-miss, not the palace"}
+{"question_id":"culture-indian-rock-cut-caves","raw":"Mammoth Cave","rule":"reject","source":"Natural cave in USA"}
+{"question_id":"culture-sacred-texts","raw":"Guru Granth Sahib","rule":"reject","source":"Sikh scripture, not Hindu scripture"}
+{"question_id":"culture-gurdwaras","raw":"Gurdwara Panja Sahib Pakistan","rule":"reject","source":"Wrong country"}
+{"question_id":"culture-unesco-sites","raw":"Kaziranga","rule":"reject","source":"Natural property, not cultural"}
+{"question_id":"culture-classical-dance","raw":"Bhangra","rule":"reject","source":"Folk dance, not one of eight conventional classical forms"}
+{"question_id":"culture-stepwells","raw":"Chand Baori Hotel","rule":"reject","source":"Deliberate near-miss, not the stepwell"}

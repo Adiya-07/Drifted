@@ -1,0 +1,54 @@
+{
+  "days": [
+    {
+      "accepted_picks": 1,
+      "canonical_rewards": 354,
+      "challenge_id": "3a8afa74bfcf44ecde18a446609ca050ecf59f6d990eb3b55124af293a5c01ca",
+      "day": "2026-12-25",
+      "picks_checked": 1,
+      "policy": "daily-v4",
+      "recomputed_game_points": 75,
+      "recomputed_measured_points": 0,
+      "score_map_sha256": "a741a0c503f8820640b951dbee897df30b0355ceb157baf8be994be83203f23e",
+      "slots": 10
+    },
+    {
+      "accepted_picks": 1,
+      "canonical_rewards": 347,
+      "challenge_id": "0030cd89a97ec5004ccda279ef4f98437f089489654c1c1a4ad89f4b9f12d5c4",
+      "day": "2026-12-26",
+      "picks_checked": 1,
+      "policy": "daily-v4",
+      "recomputed_game_points": 50,
+      "recomputed_measured_points": 0,
+      "score_map_sha256": "e6db8a783748d8a865e8953758032a261ddfc35a66e7a5f1acdd032c46f99081",
+      "slots": 10
+    },
+    {
+      "accepted_picks": 1,
+      "canonical_rewards": 532,
+      "challenge_id": "1d45bfab7d244c03b41ca51c6208810572391f885ed97d9d68f4ef6e4f9e0c26",
+      "day": "2026-12-27",
+      "picks_checked": 1,
+      "policy": "daily-v4",
+      "recomputed_game_points": 75,
+      "recomputed_measured_points": 0,
+      "score_map_sha256": "72940425a4a87583c36e0495879957a337a4cc1fe27f1e38de77685c331b8c38",
+      "slots": 10
+    },
+    {
+      "accepted_picks": 1,
+      "canonical_rewards": 812,
+      "challenge_id": "c7dda8e07c5b9de5512cfebeab7a4eb6f6f22df14f298f1831961dc4fdecf972",
+      "day": "2026-12-28",
+      "picks_checked": 1,
+      "policy": "daily-v4",
+      "recomputed_game_points": 50,
+      "recomputed_measured_points": 0,
+      "score_map_sha256": "21cfb88b0f62751cfbe4b8e8ff9c6a0075c5df966922e05e22bebf25cb9784ab",
+      "slots": 10
+    }
+  ],
+  "published_challenges": 4,
+  "receipt_errors": []
+}

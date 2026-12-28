@@ -1,0 +1,41 @@
+# question|known canonical (not independent from bank)|clearly out-of-scope input
+casual-indian-festivals|Diwali|Football
+culture-churches|Basilica of Bom Jesus|Sagrada Familia Barcelona
+culture-classical-dance|Bharatanatyam|Salsa
+culture-dynasties|Chalukya|Tudor dynasty
+culture-gurdwaras|Bangla Sahib|Colosseum
+culture-harvest-festivals|Pongal|Halloween
+culture-indian-buddhist-sites|Ajanta Caves|Meenakshi Amman Temple
+culture-indian-embroidery|Chikankari|Denim jeans
+culture-indian-painting|Madhubani|Cubism
+culture-indian-palaces|Mysore Palace|Palace of Versailles
+culture-indian-pottery|Jaipur blue pottery|Origami
+culture-indian-rock-cut-caves|Ellora Caves|Eiffel Tower
+culture-jain-sites|Dilwara Temples|Basilica of Bom Jesus
+culture-jewellery|Bangle|Shoelace
+culture-martial-arts|Kalaripayattu|Taekwondo
+culture-metal-crafts|Bidriware|Paper origami
+culture-mosques|Cheraman Juma Masjid|Hassan II Mosque Morocco
+culture-puppetry|Kathputli|Laptop
+culture-rulers|Akbar|Julius Caesar
+culture-sacred-texts|Bhagavad Gita|Bible
+culture-scripts|Devanagari|JavaScript
+culture-stepwells|Chand Baori|Niagara Falls
+culture-stone-crafts|Mahabalipuram Stone Sculpture|Knitted wool
+culture-textile-printing|Bandhani|Plain denim jeans
+culture-theatre|Harikatha|Basketball
+culture-unesco-sites|Agra Fort|Machu Picchu
+culture-wood-crafts|Channapatna Toys|Glass blowing Murano
+p4-indian-dances|Bhangra|Tango
+p4-indian-garments|Angavastram|Laptop
+p4-indian-languages|Tamil|HTML
+p41-india-deities|Agni|Zeus
+p41-india-monuments|Agra Fort|Big Ben London
+p41-south-dances|Bharatanatyam|Flamenco
+p41-south-festivals|Attukal Pongala|Thanksgiving USA
+p41-south-sarees|Arani silk saree|Kimono
+p41-south-temples|Airavatesvara Temple|Taj Mahal
+p42-south-crafts|Aranmula Kannadi|Murano glass
+p42-south-forts|Adoni Fort|Edinburgh Castle
+religion-tamil-temples|Meenakshi Amman Temple|Kedarnath Temple
+religion-vishnu-avatars|Matsya|Zeus
