@@ -1,0 +1,1398 @@
+question_id,answer_id,text,kind,source_id,locator
+culture-stepwells,culture-stepwells-rani-ki-vav,Rani ki Vav,canonical,culture-asi-2024,22:131
+culture-stepwells,culture-stepwells-rani-ki-vav,Queens Stepwell,alias,culture-asi-2024,22:131
+culture-stepwells,culture-stepwells-rani-ki-vav,Rani ni Vav,alias,culture-asi-2024,22:131
+culture-stepwells,culture-stepwells-rani-ki-vav,Rani ki Vav Patan,alias,culture-asi-2024,22:131
+culture-stepwells,culture-stepwells-chand-baori,Chand Baori,canonical,culture-asi-2024,83:41
+culture-stepwells,culture-stepwells-chand-baori,Abhaneri stepwell,alias,culture-asi-2024,83:41
+culture-stepwells,culture-stepwells-chand-baori,Chand Bawdi,alias,culture-asi-2024,83:41
+culture-stepwells,culture-stepwells-agrasen-ki-baoli,Agrasen ki Baoli,canonical,culture-asi-2024,69:17
+culture-stepwells,culture-stepwells-agrasen-ki-baoli,Ugrasen ki Baoli,alias,culture-asi-2024,69:17
+culture-stepwells,culture-stepwells-agrasen-ki-baoli,Agrasen stepwell,alias,culture-asi-2024,69:17
+culture-stepwells,culture-stepwells-adalaj-stepwell,Adalaj Stepwell,canonical,culture-asi-2024,20:70
+culture-stepwells,culture-stepwells-adalaj-stepwell,Adalaj ni Vav,alias,culture-asi-2024,20:70
+culture-stepwells,culture-stepwells-adalaj-stepwell,Rudabai Stepwell,alias,culture-asi-2024,20:70
+culture-stepwells,culture-stepwells-dada-harir-stepwell,Dada Harir Stepwell,canonical,culture-asi-2024,20:39
+culture-stepwells,culture-stepwells-dada-harir-stepwell,Dada Hari ni Vav,alias,culture-asi-2024,20:39
+culture-stepwells,culture-stepwells-dada-harir-stepwell,Bai Harir Vav,alias,culture-asi-2024,20:39
+culture-stepwells,culture-stepwells-jethabhai-stepwell,Jethabhai Stepwell,canonical,culture-asi-2024,20:46
+culture-stepwells,culture-stepwells-jethabhai-stepwell,Jethabhai ni Vav,alias,culture-asi-2024,20:46
+culture-stepwells,culture-stepwells-ghaus-ali-shah-baoli,Ghaus Ali Shah Baoli,canonical,culture-asi-2024,24:12
+culture-stepwells,culture-stepwells-ghaus-ali-shah-baoli,Farrukhnagar Baoli,alias,culture-asi-2024,24:12
+culture-stepwells,culture-stepwells-shahjahan-baoli-meham,Shahjahan Baoli Meham,canonical,culture-asi-2024,26:80
+culture-stepwells,culture-stepwells-shahjahan-baoli-meham,Meham Baoli,alias,culture-asi-2024,26:80
+culture-stepwells,culture-stepwells-gumat-baori,Gumat Baori,canonical,culture-asi-2024,42:236
+culture-stepwells,culture-stepwells-gumat-baori,Gumat Baoli Bijapur,alias,culture-asi-2024,42:236
+culture-stepwells,culture-stepwells-munirka-baoli,Munirka Baoli,canonical,culture-asi-2024,74:122
+culture-stepwells,culture-stepwells-munirka-baoli,Munirka stepwell,alias,culture-asi-2024,74:122
+culture-stepwells,culture-stepwells-nizamuddin-baoli,Nizamuddin Baoli,canonical,culture-asi-2024,75:163
+culture-stepwells,culture-stepwells-nizamuddin-baoli,Nizamuddin stepwell,alias,culture-asi-2024,75:163
+culture-stepwells,culture-stepwells-neemrana-baori,Neemrana Baori,canonical,culture-asi-2024,82:3
+culture-stepwells,culture-stepwells-neemrana-baori,Neemrana Stepwell,alias,culture-asi-2024,82:3
+culture-stepwells,culture-stepwells-saptamukhi-vav,Saptamukhi Vav,canonical,culture-asi-2024,22:152
+culture-stepwells,culture-stepwells-saptamukhi-vav,Saptamukhi Stepwell Dabhoi,alias,culture-asi-2024,22:152
+culture-stepwells,culture-stepwells-bah-ka-kuan,Bah ka Kuan,canonical,culture-asi-2024,123:48
+culture-stepwells,culture-stepwells-bah-ka-kuan,Bah ka Kuan Amroha,alias,culture-asi-2024,123:48
+culture-stepwells,culture-stepwells-raniji-ki-baori,Raniji ki Baori,canonical,culture-tourism-india,Bundi: Raniji ki Baori
+culture-stepwells,culture-stepwells-raniji-ki-baori,Queens stepwell Bundi,alias,culture-tourism-india,Bundi: Raniji ki Baori
+culture-stepwells,culture-stepwells-rajon-ki-baoli,Rajon ki Baoli,canonical,culture-tourism-india,Mehrauli: Rajon ki Baoli
+culture-stepwells,culture-stepwells-rajon-ki-baoli,Rajon ki Baori,alias,culture-tourism-india,Mehrauli: Rajon ki Baoli
+culture-stepwells,culture-stepwells-gandhak-ki-baoli,Gandhak ki Baoli,canonical,culture-tourism-india,Mehrauli: Gandhak ki Baoli
+culture-stepwells,culture-stepwells-gandhak-ki-baoli,Gandhak stepwell,alias,culture-tourism-india,Mehrauli: Gandhak ki Baoli
+culture-stepwells,culture-stepwells-toorji-ka-jhalra,Toorji ka Jhalra,canonical,culture-tourism-india,Jodhpur: Toorji ka Jhalra
+culture-stepwells,culture-stepwells-toorji-ka-jhalra,Toorji stepwell,alias,culture-tourism-india,Jodhpur: Toorji ka Jhalra
+culture-mosques,culture-mosques-jama-masjid-ahmedabad,Jama Masjid Ahmedabad,canonical,culture-asi-2024,19:14
+culture-mosques,culture-mosques-jama-masjid-ahmedabad,Jami Masjid Ahmedabad,alias,culture-asi-2024,19:14
+culture-mosques,culture-mosques-sidi-saiyyed-mosque,Sidi Saiyyed Mosque,canonical,culture-asi-2024,19:31
+culture-mosques,culture-mosques-sidi-saiyyed-mosque,Sidi Saiyad Masjid,alias,culture-asi-2024,19:31
+culture-mosques,culture-mosques-sidi-saiyyed-mosque,Sidi Sayed Mosque,alias,culture-asi-2024,19:31
+culture-mosques,culture-mosques-ahmed-shah-mosque,Ahmed Shah Mosque,canonical,culture-asi-2024,19:3
+culture-mosques,culture-mosques-ahmed-shah-mosque,Ahmed Shah Masjid,alias,culture-asi-2024,19:3
+culture-mosques,culture-mosques-rani-sipri-mosque,Rani Sipri Mosque,canonical,culture-asi-2024,19:26
+culture-mosques,culture-mosques-rani-sipri-mosque,Rani Sipri Masjid,alias,culture-asi-2024,19:26
+culture-mosques,culture-mosques-rani-rupavati-mosque,Rani Rupavati Mosque,canonical,culture-asi-2024,19:25
+culture-mosques,culture-mosques-rani-rupavati-mosque,Rani Rupmati Mosque,alias,culture-asi-2024,19:25
+culture-mosques,culture-mosques-jami-masjid-champaner,Jami Masjid Champaner,canonical,culture-asi-2024,21:97
+culture-mosques,culture-mosques-jami-masjid-champaner,Jama Masjid Champaner,alias,culture-asi-2024,21:97
+culture-mosques,culture-mosques-kevada-masjid,Kevada Masjid,canonical,culture-asi-2024,21:100
+culture-mosques,culture-mosques-kevada-masjid,Kevda Masjid,alias,culture-asi-2024,21:100
+culture-mosques,culture-mosques-nagina-masjid-champaner,Nagina Masjid Champaner,canonical,culture-asi-2024,21:103
+culture-mosques,culture-mosques-nagina-masjid-champaner,Nagina Mosque Champaner,alias,culture-asi-2024,21:103
+culture-mosques,culture-mosques-pathar-masjid-thanesar,Pathar Masjid Thanesar,canonical,culture-asi-2024,25:50
+culture-mosques,culture-mosques-pathar-masjid-thanesar,Pathar Mosque Thanesar,alias,culture-asi-2024,25:50
+culture-mosques,culture-mosques-pathar-masjid-srinagar,Pathar Masjid Srinagar,canonical,culture-asi-2024,30:47
+culture-mosques,culture-mosques-pathar-masjid-srinagar,Pathar Mosque Srinagar,alias,culture-asi-2024,30:47
+culture-mosques,culture-mosques-jama-masjid-bijapur,Jama Masjid Bijapur,canonical,culture-asi-2024,42:241
+culture-mosques,culture-mosques-jama-masjid-bijapur,Jami Masjid Vijayapura,alias,culture-asi-2024,42:241
+culture-mosques,culture-mosques-jama-masjid-bijapur,Ibrahim I Jami Masjid,alias,culture-asi-2024,42:241
+culture-mosques,culture-mosques-jama-masjid-chanderi,Jama Masjid Chanderi,canonical,culture-asi-2024,49:6
+culture-mosques,culture-mosques-jama-masjid-chanderi,Jami Mosque Chanderi,alias,culture-asi-2024,49:6
+culture-mosques,culture-mosques-jama-masjid-mandu,Jama Masjid Mandu,canonical,culture-asi-2024,50:76
+culture-mosques,culture-mosques-jama-masjid-mandu,Jami Masjid Mandu,alias,culture-asi-2024,50:76
+culture-mosques,culture-mosques-begumpuri-masjid,Begumpuri Masjid,canonical,culture-asi-2024,71:64
+culture-mosques,culture-mosques-begumpuri-masjid,Begumpur Mosque,alias,culture-asi-2024,71:64
+culture-mosques,culture-mosques-moti-masjid-mehrauli,Moti Masjid Mehrauli,canonical,culture-asi-2024,73:118
+culture-mosques,culture-mosques-moti-masjid-mehrauli,Moti Mosque Mehrauli,alias,culture-asi-2024,73:118
+culture-mosques,culture-mosques-jama-masjid-agra,Jama Masjid Agra,canonical,culture-asi-2024,104:14
+culture-mosques,culture-mosques-jama-masjid-agra,Jami Masjid Agra,alias,culture-asi-2024,104:14
+culture-mosques,culture-mosques-jama-masjid-lucknow,Jama Masjid Lucknow,canonical,culture-asi-2024,120:144
+culture-mosques,culture-mosques-jama-masjid-lucknow,Jami Masjid Lucknow,alias,culture-asi-2024,120:144
+culture-mosques,culture-mosques-atala-masjid,Atala Masjid,canonical,culture-asi-2024,125:49
+culture-mosques,culture-mosques-atala-masjid,Atala Mosque Jaunpur,alias,culture-asi-2024,125:49
+culture-mosques,culture-mosques-adina-mosque,Adina Mosque,canonical,culture-asi-2024,134:27
+culture-mosques,culture-mosques-adina-mosque,Adina Masjid,alias,culture-asi-2024,134:27
+culture-mosques,culture-mosques-motijhil-jama-masjid,Motijhil Jama Masjid,canonical,culture-asi-2024,134:44
+culture-mosques,culture-mosques-motijhil-jama-masjid,Motijheel Mosque,alias,culture-asi-2024,134:44
+culture-mosques,culture-mosques-safa-masjid,Safa Masjid,canonical,culture-asi-2024,18:18
+culture-mosques,culture-mosques-safa-masjid,Safa Mosque Ponda,alias,culture-asi-2024,18:18
+culture-mosques,culture-mosques-jami-masjid-diu,Jami Masjid Diu,canonical,culture-asi-2024,17:4
+culture-mosques,culture-mosques-jami-masjid-diu,Old Mosque Diu,alias,culture-asi-2024,17:4
+culture-mosques,culture-mosques-jama-masjid-delhi,Jama Masjid Delhi,canonical,culture-tourism-india,Delhi: Jama Masjid
+culture-mosques,culture-mosques-jama-masjid-delhi,Jama Masjid,alias,culture-tourism-india,Delhi: Jama Masjid
+culture-mosques,culture-mosques-jama-masjid-delhi,Delhi Jama Masjid,alias,culture-tourism-india,Delhi: Jama Masjid
+culture-mosques,culture-mosques-mecca-masjid,Mecca Masjid,canonical,culture-tourism-india,Hyderabad: Mecca Masjid
+culture-mosques,culture-mosques-mecca-masjid,Makkah Masjid,alias,culture-tourism-india,Hyderabad: Mecca Masjid
+culture-mosques,culture-mosques-mecca-masjid,Mecca Mosque,alias,culture-tourism-india,Hyderabad: Mecca Masjid
+culture-mosques,culture-mosques-jamia-masjid-srinagar,Jamia Masjid Srinagar,canonical,culture-tourism-india,Srinagar: Jamia Masjid
+culture-mosques,culture-mosques-jamia-masjid-srinagar,Jama Masjid Srinagar,alias,culture-tourism-india,Srinagar: Jamia Masjid
+culture-mosques,culture-mosques-cheraman-juma-masjid,Cheraman Juma Masjid,canonical,culture-tourism-india,Kodungallur: Cheraman Juma Masjid
+culture-mosques,culture-mosques-cheraman-juma-masjid,Cheraman Mosque,alias,culture-tourism-india,Kodungallur: Cheraman Juma Masjid
+culture-mosques,culture-mosques-taj-ul-masajid,Taj ul Masajid,canonical,culture-tourism-india,Bhopal: Taj-ul-Masajid
+culture-mosques,culture-mosques-taj-ul-masajid,Taj ul Masjid,alias,culture-tourism-india,Bhopal: Taj-ul-Masajid
+culture-mosques,culture-mosques-nakhoda-mosque,Nakhoda Mosque,canonical,culture-tourism-india,Kolkata: Nakhoda Mosque
+culture-mosques,culture-mosques-nakhoda-mosque,Nakhoda Masjid,alias,culture-tourism-india,Kolkata: Nakhoda Mosque
+culture-mosques,culture-mosques-toli-masjid,Toli Masjid,canonical,culture-tourism-india,Hyderabad: Toli Masjid
+culture-mosques,culture-mosques-toli-masjid,Toli Mosque,alias,culture-tourism-india,Hyderabad: Toli Masjid
+culture-mosques,culture-mosques-quwwat-ul-islam-mosque,Quwwat ul Islam Mosque,canonical,culture-tourism-india,Delhi: Qutb complex
+culture-mosques,culture-mosques-quwwat-ul-islam-mosque,Quwat ul Islam,alias,culture-tourism-india,Delhi: Qutb complex
+culture-mosques,culture-mosques-quwwat-ul-islam-mosque,Quwwat ul Islam,alias,culture-tourism-india,Delhi: Qutb complex
+culture-mosques,culture-mosques-moti-masjid-red-fort,Moti Masjid Red Fort,canonical,culture-tourism-india,Delhi: Red Fort
+culture-mosques,culture-mosques-moti-masjid-red-fort,Moti Masjid Delhi Red Fort,alias,culture-tourism-india,Delhi: Red Fort
+culture-mosques,culture-mosques-khirki-masjid,Khirki Masjid,canonical,culture-tourism-india,Delhi: Khirki Mosque
+culture-mosques,culture-mosques-khirki-masjid,Khirki Mosque,alias,culture-tourism-india,Delhi: Khirki Mosque
+culture-mosques,culture-mosques-khairuddin-masjid,Khairuddin Masjid,canonical,culture-tourism-india,Amritsar: Khairuddin
+culture-mosques,culture-mosques-khairuddin-masjid,Khairuddin Mosque,alias,culture-tourism-india,Amritsar: Khairuddin
+culture-churches,culture-churches-st-paul-church-diu,St Paul Church Diu,canonical,culture-asi-2024,17:5
+culture-churches,culture-churches-st-paul-church-diu,St Paul's Church Diu,alias,culture-asi-2024,17:5
+culture-churches,culture-churches-st-paul-church-diu,Church of Immaculate Conception Diu,alias,culture-asi-2024,17:5
+culture-churches,culture-churches-our-lady-of-remedios-church-daman,Our Lady of Remedios Church Daman,canonical,culture-asi-2024,17:10
+culture-churches,culture-churches-our-lady-of-remedios-church-daman,Lady of Remedios Daman,alias,culture-asi-2024,17:10
+culture-churches,culture-churches-basilica-of-bom-jesus,Basilica of Bom Jesus,canonical,culture-asi-2024,18:6
+culture-churches,culture-churches-basilica-of-bom-jesus,Bom Jesus Church,alias,culture-asi-2024,18:6
+culture-churches,culture-churches-basilica-of-bom-jesus,Basilica Bom Jesus,alias,culture-asi-2024,18:6
+culture-churches,culture-churches-church-of-st-francis-of-assisi-goa,Church of St Francis of Assisi Goa,canonical,culture-asi-2024,18:10
+culture-churches,culture-churches-church-of-st-francis-of-assisi-goa,St Francis Assisi Goa,alias,culture-asi-2024,18:10
+culture-churches,culture-churches-church-of-our-lady-of-rosary-goa,Church of Our Lady of Rosary Goa,canonical,culture-asi-2024,18:11
+culture-churches,culture-churches-church-of-our-lady-of-rosary-goa,Our Lady of Rosary Goa,alias,culture-asi-2024,18:11
+culture-churches,culture-churches-st-augustine-church-goa,St Augustine Church Goa,canonical,culture-asi-2024,18:12
+culture-churches,culture-churches-st-augustine-church-goa,St Augustine ruins Goa,alias,culture-asi-2024,18:12
+culture-churches,culture-churches-se-cathedral,Se Cathedral,canonical,culture-asi-2024,18:17
+culture-churches,culture-churches-se-cathedral,Se Cathedral Goa,alias,culture-asi-2024,18:17
+culture-churches,culture-churches-st-francis-church-kochi,St Francis Church Kochi,canonical,culture-asi-2024,46:2
+culture-churches,culture-churches-st-francis-church-kochi,St Francis Church Fort Kochi,alias,culture-asi-2024,46:2
+culture-churches,culture-churches-cathedral-of-chaul,Cathedral of Chaul,canonical,culture-asi-2024,59:42
+culture-churches,culture-churches-cathedral-of-chaul,Chaul Cathedral,alias,culture-asi-2024,59:42
+culture-churches,culture-churches-augustinian-church-chaul,Augustinian Church Chaul,canonical,culture-asi-2024,59:44
+culture-churches,culture-churches-augustinian-church-chaul,Augustinian Convent Chaul,alias,culture-asi-2024,59:44
+culture-churches,culture-churches-dominican-church-chaul,Dominican Church Chaul,canonical,culture-asi-2024,59:45
+culture-churches,culture-churches-dominican-church-chaul,Dominican Convent Chaul,alias,culture-asi-2024,59:45
+culture-churches,culture-churches-st-mary-church-fort-st-george,St Mary Church Fort St George,canonical,culture-asi-2024,89:12
+culture-churches,culture-churches-st-mary-church-fort-st-george,St Mary's Church Chennai,alias,culture-asi-2024,89:12
+culture-churches,culture-churches-st-mary-church-fort-st-george,St Mary Fort St George,alias,culture-asi-2024,89:12
+culture-churches,culture-churches-schwartz-church-thanjavur,Schwartz Church Thanjavur,canonical,culture-asi-2024,101:144
+culture-churches,culture-churches-schwartz-church-thanjavur,Schwartz Church,alias,culture-asi-2024,101:144
+culture-churches,culture-churches-schwartz-church-thanjavur,Schwarz Church,alias,culture-asi-2024,101:144
+culture-churches,culture-churches-basilica-of-our-lady-of-graces-sardhana,Basilica of Our Lady of Graces Sardhana,canonical,culture-asi-2024,123:58
+culture-churches,culture-churches-basilica-of-our-lady-of-graces-sardhana,Sardhana Church,alias,culture-asi-2024,123:58
+culture-churches,culture-churches-st-john-church-kolkata,St John Church Kolkata,canonical,culture-asi-2024,132:66
+culture-churches,culture-churches-st-john-church-kolkata,St John's Church Kolkata,alias,culture-asi-2024,132:66
+culture-churches,culture-churches-san-thome-basilica,San Thome Basilica,canonical,culture-tourism-india,Chennai: San Thome
+culture-churches,culture-churches-san-thome-basilica,Santhome church,alias,culture-tourism-india,Chennai: San Thome
+culture-churches,culture-churches-san-thome-basilica,San Thomas Basilica,alias,culture-tourism-india,Chennai: San Thome
+culture-churches,culture-churches-san-thome-basilica,St Thomas Cathedral Chennai,alias,culture-tourism-india,Chennai: San Thome
+culture-churches,culture-churches-basilica-of-our-lady-of-good-health,Basilica of Our Lady of Good Health,canonical,culture-tourism-india,Velankanni: basilica
+culture-churches,culture-churches-basilica-of-our-lady-of-good-health,Velankanni church,alias,culture-tourism-india,Velankanni: basilica
+culture-churches,culture-churches-basilica-of-our-lady-of-good-health,Velankanni,alias,culture-tourism-india,Velankanni: basilica
+culture-churches,culture-churches-basilica-of-our-lady-of-good-health,Vailankanni,alias,culture-tourism-india,Velankanni: basilica
+culture-churches,culture-churches-st-philomena-church-mysore,St Philomena Church Mysore,canonical,culture-tourism-india,Mysuru: St Philomena
+culture-churches,culture-churches-st-philomena-church-mysore,St Philomena Mysore,alias,culture-tourism-india,Mysuru: St Philomena
+culture-churches,culture-churches-st-philomena-church-mysore,St Philomena Cathedral,alias,culture-tourism-india,Mysuru: St Philomena
+culture-churches,culture-churches-mount-mary-church,Mount Mary Church,canonical,culture-tourism-india,Mumbai: Mount Mary
+culture-churches,culture-churches-mount-mary-church,Mount Mary Bandra,alias,culture-tourism-india,Mumbai: Mount Mary
+culture-churches,culture-churches-mount-mary-church,Basilica of Our Lady of the Mount,alias,culture-tourism-india,Mumbai: Mount Mary
+culture-churches,culture-churches-st-paul-cathedral-kolkata,St Paul Cathedral Kolkata,canonical,culture-tourism-india,Kolkata: St Paul
+culture-churches,culture-churches-st-paul-cathedral-kolkata,St Paul's Cathedral Kolkata,alias,culture-tourism-india,Kolkata: St Paul
+culture-churches,culture-churches-bandel-church,Bandel Church,canonical,culture-tourism-india,Bandel: church
+culture-churches,culture-churches-bandel-church,Bandel Basilica,alias,culture-tourism-india,Bandel: church
+culture-churches,culture-churches-basilica-of-our-lady-of-dolours,Basilica of Our Lady of Dolours,canonical,culture-tourism-india,Thrissur: Dolours
+culture-churches,culture-churches-basilica-of-our-lady-of-dolours,Puthan Pally,alias,culture-tourism-india,Thrissur: Dolours
+culture-churches,culture-churches-st-george-cathedral-chennai,St George Cathedral Chennai,canonical,culture-tourism-india,Chennai: cathedral
+culture-churches,culture-churches-st-george-cathedral-chennai,St George's Cathedral,alias,culture-tourism-india,Chennai: cathedral
+culture-churches,culture-churches-medak-cathedral,Medak Cathedral,canonical,culture-tourism-india,Medak: cathedral
+culture-churches,culture-churches-medak-cathedral,Medak Church,alias,culture-tourism-india,Medak: cathedral
+culture-churches,culture-churches-sacred-heart-cathedral-delhi,Sacred Heart Cathedral Delhi,canonical,culture-tourism-india,Delhi: cathedral
+culture-churches,culture-churches-sacred-heart-cathedral-delhi,Sacred Heart Church Delhi,alias,culture-tourism-india,Delhi: cathedral
+culture-churches,culture-churches-st-thomas-cathedral-mumbai,St Thomas Cathedral Mumbai,canonical,culture-tourism-india,Mumbai: cathedral
+culture-churches,culture-churches-st-thomas-cathedral-mumbai,St Thomas Church Mumbai,alias,culture-tourism-india,Mumbai: cathedral
+culture-jain-sites,culture-jain-sites-palitana-temples,Palitana Temples,canonical,culture-tourism-india,Palitana
+culture-jain-sites,culture-jain-sites-palitana-temples,Palitana,alias,culture-tourism-india,Palitana
+culture-jain-sites,culture-jain-sites-palitana-temples,Shatrunjaya Hill,alias,culture-tourism-india,Palitana
+culture-jain-sites,culture-jain-sites-dilwara-temples,Dilwara Temples,canonical,culture-tourism-india,Mount Abu
+culture-jain-sites,culture-jain-sites-dilwara-temples,Dilwara,alias,culture-tourism-india,Mount Abu
+culture-jain-sites,culture-jain-sites-dilwara-temples,Delwara temples,alias,culture-tourism-india,Mount Abu
+culture-jain-sites,culture-jain-sites-ranakpur-jain-temple,Ranakpur Jain Temple,canonical,culture-tourism-india,Ranakpur
+culture-jain-sites,culture-jain-sites-ranakpur-jain-temple,Ranakpur,alias,culture-tourism-india,Ranakpur
+culture-jain-sites,culture-jain-sites-ranakpur-jain-temple,Chaumukha Temple Ranakpur,alias,culture-tourism-india,Ranakpur
+culture-jain-sites,culture-jain-sites-gomateshwara-temple-shravanabelagola,Gomateshwara Temple Shravanabelagola,canonical,culture-tourism-india,Shravanabelagola
+culture-jain-sites,culture-jain-sites-gomateshwara-temple-shravanabelagola,Shravanabelagola,alias,culture-tourism-india,Shravanabelagola
+culture-jain-sites,culture-jain-sites-gomateshwara-temple-shravanabelagola,Gommateshwara,alias,culture-tourism-india,Shravanabelagola
+culture-jain-sites,culture-jain-sites-gomateshwara-temple-shravanabelagola,Bahubali Temple,alias,culture-tourism-india,Shravanabelagola
+culture-jain-sites,culture-jain-sites-shikharji,Shikharji,canonical,culture-tourism-india,Jharkhand: Shikharji
+culture-jain-sites,culture-jain-sites-shikharji,Parasnath Hill,alias,culture-tourism-india,Jharkhand: Shikharji
+culture-jain-sites,culture-jain-sites-shikharji,Sammed Shikharji,alias,culture-tourism-india,Jharkhand: Shikharji
+culture-jain-sites,culture-jain-sites-kulpakji-jain-temple,Kulpakji Jain Temple,canonical,culture-tourism-india,Telangana: Kolanupaka
+culture-jain-sites,culture-jain-sites-kulpakji-jain-temple,Kulpakji,alias,culture-tourism-india,Telangana: Kolanupaka
+culture-jain-sites,culture-jain-sites-kulpakji-jain-temple,Kolanupaka Jain Temple,alias,culture-tourism-india,Telangana: Kolanupaka
+culture-jain-sites,culture-jain-sites-muktagiri,Muktagiri,canonical,culture-tourism-india,Muktagiri
+culture-jain-sites,culture-jain-sites-muktagiri,Muktagiri Jain temples,alias,culture-tourism-india,Muktagiri
+culture-jain-sites,culture-jain-sites-sonagiri-jain-temples,Sonagiri Jain Temples,canonical,culture-tourism-india,Sonagiri
+culture-jain-sites,culture-jain-sites-sonagiri-jain-temples,Sonagiri,alias,culture-tourism-india,Sonagiri
+culture-jain-sites,culture-jain-sites-hutheesing-jain-temple,Hutheesing Jain Temple,canonical,culture-tourism-india,Ahmedabad: Hutheesing
+culture-jain-sites,culture-jain-sites-hutheesing-jain-temple,Hathisingh Jain Temple,alias,culture-tourism-india,Ahmedabad: Hutheesing
+culture-jain-sites,culture-jain-sites-saavira-kambada-basadi,Saavira Kambada Basadi,canonical,culture-tourism-india,Moodabidri
+culture-jain-sites,culture-jain-sites-saavira-kambada-basadi,Thousand Pillar Temple Moodabidri,alias,culture-tourism-india,Moodabidri
+culture-jain-sites,culture-jain-sites-saavira-kambada-basadi,Moodabidri Jain temple,alias,culture-tourism-india,Moodabidri
+culture-jain-sites,culture-jain-sites-kundalpur-jain-temples,Kundalpur Jain Temples,canonical,culture-asi-2024,53:42
+culture-jain-sites,culture-jain-sites-kundalpur-jain-temples,Kundalpur,alias,culture-asi-2024,53:42
+culture-jain-sites,culture-jain-sites-karkala-gomateshwara,Karkala Gomateshwara,canonical,culture-asi-2024,35:126
+culture-jain-sites,culture-jain-sites-karkala-gomateshwara,Karkala Bahubali,alias,culture-asi-2024,35:126
+culture-jain-sites,culture-jain-sites-karkala-gomateshwara,Karkala,alias,culture-asi-2024,35:126
+culture-jain-sites,culture-jain-sites-meguti-jain-temple-aihole,Meguti Jain Temple Aihole,canonical,culture-asi-2024,35:28
+culture-jain-sites,culture-jain-sites-meguti-jain-temple-aihole,Meguti Jain Temple,alias,culture-asi-2024,35:28
+culture-jain-sites,culture-jain-sites-meguti-jain-temple-aihole,Aihole Meguti,alias,culture-asi-2024,35:28
+culture-jain-sites,culture-jain-sites-pattadakal-jain-temple,Pattadakal Jain Temple,canonical,culture-asi-2024,37:94
+culture-jain-sites,culture-jain-sites-pattadakal-jain-temple,Jain Narayana Temple Pattadakal,alias,culture-asi-2024,37:94
+culture-jain-sites,culture-jain-sites-brahma-jinalaya-lakkundi,Brahma Jinalaya Lakkundi,canonical,culture-asi-2024,39:149
+culture-jain-sites,culture-jain-sites-brahma-jinalaya-lakkundi,Lakkundi Jain temple,alias,culture-asi-2024,39:149
+culture-jain-sites,culture-jain-sites-brahma-jinalaya-lakkundi,Lakkundi Jain basadi,alias,culture-asi-2024,39:149
+culture-jain-sites,culture-jain-sites-ganagitti-jain-temple-hampi,Ganagitti Jain Temple Hampi,canonical,culture-asi-2024,44:25
+culture-jain-sites,culture-jain-sites-ganagitti-jain-temple-hampi,Ganagitti,alias,culture-asi-2024,44:25
+culture-jain-sites,culture-jain-sites-ganagitti-jain-temple-hampi,Gnanagitte,alias,culture-asi-2024,44:25
+culture-jain-sites,culture-jain-sites-bhandasar-jain-temple,Bhandasar Jain Temple,canonical,culture-asi-2024,85:25
+culture-jain-sites,culture-jain-sites-bhandasar-jain-temple,Bhandasar temple,alias,culture-asi-2024,85:25
+culture-jain-sites,culture-jain-sites-bhandasar-jain-temple,Bikaner Jain temple,alias,culture-asi-2024,85:25
+culture-jain-sites,culture-jain-sites-tirumalai-jain-temple,Tirumalai Jain Temple,canonical,culture-asi-2024,95:210
+culture-jain-sites,culture-jain-sites-tirumalai-jain-temple,Thirumalai Jain temple,alias,culture-asi-2024,95:210
+culture-jain-sites,culture-jain-sites-vallimalai-jain-site,Vallimalai Jain Site,canonical,culture-asi-2024,95:224
+culture-jain-sites,culture-jain-sites-vallimalai-jain-site,Vallimalai Jain caves,alias,culture-asi-2024,95:224
+culture-jain-sites,culture-jain-sites-vallimalai-jain-site,Vallimalai,alias,culture-asi-2024,95:224
+culture-jain-sites,culture-jain-sites-badami-jain-cave,Badami Jain Cave,canonical,culture-asi-2024,37:67
+culture-jain-sites,culture-jain-sites-badami-jain-cave,Badami cave 4,alias,culture-asi-2024,37:67
+culture-jain-sites,culture-jain-sites-danavulapadu-jain-temple,Danavulapadu Jain Temple,canonical,culture-asi-2024,6:64
+culture-jain-sites,culture-jain-sites-danavulapadu-jain-temple,Danavulapadu,alias,culture-asi-2024,6:64
+culture-jain-sites,culture-jain-sites-mullur-jain-temples,Mullur Jain Temples,canonical,culture-asi-2024,32:26
+culture-jain-sites,culture-jain-sites-mullur-jain-temples,Mullur Jain basadi,alias,culture-asi-2024,32:26
+culture-jain-sites,culture-jain-sites-parshvanatha-basadi-kubattur,Parshvanatha Basadi Kubattur,canonical,culture-asi-2024,34:101
+culture-jain-sites,culture-jain-sites-parshvanatha-basadi-kubattur,Kubatur Jain Temple,alias,culture-asi-2024,34:101
+culture-jain-sites,culture-jain-sites-kidanganad-jain-temple,Kidanganad Jain Temple,canonical,culture-asi-2024,47:27
+culture-jain-sites,culture-jain-sites-kidanganad-jain-temple,Sultan Bathery Jain Temple,alias,culture-asi-2024,47:27
+culture-jain-sites,culture-jain-sites-khargone-jain-temples,Khargone Jain Temples,canonical,culture-asi-2024,51:123
+culture-jain-sites,culture-jain-sites-khargone-jain-temples,Khargone Jain temple,alias,culture-asi-2024,51:123
+culture-jain-sites,culture-jain-sites-badoh-jain-temple,Badoh Jain Temple,canonical,culture-asi-2024,52:168
+culture-jain-sites,culture-jain-sites-badoh-jain-temple,Badoh Jain Mandir,alias,culture-asi-2024,52:168
+culture-gurdwaras,culture-gurdwaras-golden-temple,Golden Temple,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-golden-temple,Sri Harmandir Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-golden-temple,Darbar Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-golden-temple,Harimandir Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-bangla-sahib,Bangla Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-bangla-sahib,Gurudwara Bangla Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-patna-sahib,Patna Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-patna-sahib,Takht Sri Patna Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-patna-sahib,Takht Sri Harmandir Sahib Patna,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-hazur-sahib,Hazur Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-hazur-sahib,Takht Sachkhand Sri Hazur Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-hazur-sahib,Hazoor Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-hemkund-sahib,Hemkund Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-hemkund-sahib,Hemkunt Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-kesgarh-sahib,Kesgarh Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-kesgarh-sahib,Takht Sri Keshgarh Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-kesgarh-sahib,Anandpur Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-akal-takht,Akal Takht,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-akal-takht,Akal Takhat,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-damdama-sahib,Damdama Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-damdama-sahib,Takht Sri Damdama Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-fatehgarh-sahib,Fatehgarh Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-fatehgarh-sahib,Gurudwara Sri Fatehgarh Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-sis-ganj-sahib-delhi,Sis Ganj Sahib Delhi,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-sis-ganj-sahib-delhi,Gurdwara Sis Ganj Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-rakab-ganj-sahib,Rakab Ganj Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-tarn-taran-sahib,Tarn Taran Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-tarn-taran-sahib,Gurdwara Sri Tarn Taran Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-paonta-sahib,Paonta Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-paonta-sahib,Gurdwara Paonta Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-manikaran-sahib,Manikaran Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-manikaran-sahib,Gurudwara Manikaran,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-dukh-nivaran-sahib-patiala,Dukh Nivaran Sahib Patiala,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-dukh-nivaran-sahib-patiala,Dukhniwaran Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-goindwal-sahib,Goindwal Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-goindwal-sahib,Goindval Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-ber-sahib-sultanpur-lodhi,Ber Sahib Sultanpur Lodhi,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-ber-sahib-sultanpur-lodhi,Gurdwara Ber Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-baba-atal-rai,Baba Atal Rai,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-baba-atal-rai,Gurdwara Baba Atal,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-bhatta-sahib,Bhatta Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-bhatta-sahib,Gurdwara Bhatta Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-rewalsar-sahib,Rewalsar Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-rewalsar-sahib,Gurdwara Rewalsar,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-gurdwara-nanak-jhira-sahib,Gurdwara Nanak Jhira Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-gurdwara-nanak-jhira-sahib,Nanak Jhira Bidar,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-gurdwara-pather-sahib,Gurdwara Pather Sahib,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-gurdwara-pather-sahib,Pathar Sahib Ladakh,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-gurdwara-data-bandi-chhor,Gurdwara Data Bandi Chhor,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-gurdwara-data-bandi-chhor,Bandi Chhor Gwalior,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-gurdwara-baoli-sahib-goindwal,Gurdwara Baoli Sahib Goindwal,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-gurdwara-baoli-sahib-goindwal,Baoli Sahib,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-gurdwara-dera-baba-nanak,Gurdwara Dera Baba Nanak,canonical,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-gurdwaras,culture-gurdwaras-gurdwara-dera-baba-nanak,Dera Baba Nanak,alias,culture-tourism-india,Named Sikh pilgrimage and gurdwara destination pages
+culture-textile-printing,culture-textile-printing-kutch-ajrakh,Kutch Ajrakh,canonical,culture-gi-2025,151
+culture-textile-printing,culture-textile-printing-kutch-ajrakh,Ajrakh,alias,culture-gi-2025,151
+culture-textile-printing,culture-textile-printing-kutch-ajrakh,Ajrak,alias,culture-gi-2025,151
+culture-textile-printing,culture-textile-printing-kutch-ajrakh,Ajrakh print,alias,culture-gi-2025,151
+culture-textile-printing,culture-textile-printing-sanganeri-block-print,Sanganeri Block Print,canonical,culture-gi-2025,431
+culture-textile-printing,culture-textile-printing-sanganeri-block-print,Sanganeri,alias,culture-gi-2025,431
+culture-textile-printing,culture-textile-printing-sanganeri-block-print,Sanganeri hand block printing,alias,culture-gi-2025,431
+culture-textile-printing,culture-textile-printing-bagru-block-print,Bagru Block Print,canonical,culture-gi-2025,432
+culture-textile-printing,culture-textile-printing-bagru-block-print,Bagru,alias,culture-gi-2025,432
+culture-textile-printing,culture-textile-printing-bagru-block-print,Bagru hand block print,alias,culture-gi-2025,432
+culture-textile-printing,culture-textile-printing-jamnagar-bandhani,Jamnagar Bandhani,canonical,culture-gi-2025,135
+culture-textile-printing,culture-textile-printing-jamnagar-bandhani,Jamnagari Bandhani,alias,culture-gi-2025,135
+culture-textile-printing,culture-textile-printing-kutch-bandhani,Kutch Bandhani,canonical,culture-gi-2025,145
+culture-textile-printing,culture-textile-printing-kutch-bandhani,Kachchh Bandhani,alias,culture-gi-2025,145
+culture-textile-printing,culture-textile-printing-patan-patola,Patan Patola,canonical,culture-gi-2025,136
+culture-textile-printing,culture-textile-printing-patan-patola,Patola,alias,culture-gi-2025,136
+culture-textile-printing,culture-textile-printing-rajkot-patola,Rajkot Patola,canonical,culture-gi-2025,137
+culture-textile-printing,culture-textile-printing-rajkot-patola,Rajkot ikat,alias,culture-gi-2025,137
+culture-textile-printing,culture-textile-printing-srikalahasti-kalamkari,Srikalahasti Kalamkari,canonical,culture-gi-2025,12
+culture-textile-printing,culture-textile-printing-srikalahasti-kalamkari,Srikalahasthi Kalamkari,alias,culture-gi-2025,12
+culture-textile-printing,culture-textile-printing-machilipatnam-kalamkari,Machilipatnam Kalamkari,canonical,culture-gi-2025,15
+culture-textile-printing,culture-textile-printing-machilipatnam-kalamkari,Machilipatnam block print,alias,culture-gi-2025,15
+culture-textile-printing,culture-textile-printing-bagh-print,Bagh Print,canonical,culture-gi-2025,301
+culture-textile-printing,culture-textile-printing-bagh-print,Bagh prints Madhya Pradesh,alias,culture-gi-2025,301
+culture-textile-printing,culture-textile-printing-ujjain-batik,Ujjain Batik,canonical,culture-gi-2025,309
+culture-textile-printing,culture-textile-printing-ujjain-batik,Ujjain batik print,alias,culture-gi-2025,309
+culture-textile-printing,culture-textile-printing-odisha-ikat,Odisha Ikat,canonical,culture-gi-2025,406
+culture-textile-printing,culture-textile-printing-odisha-ikat,Orissa ikat,alias,culture-gi-2025,406
+culture-textile-printing,culture-textile-printing-odisha-ikat,Odisha bandha,alias,culture-gi-2025,406
+culture-textile-printing,culture-textile-printing-pochampally-ikat,Pochampally Ikat,canonical,culture-gi-2025,525
+culture-textile-printing,culture-textile-printing-pochampally-ikat,Pochampalli ikat,alias,culture-gi-2025,525
+culture-textile-printing,culture-textile-printing-kutch-rogan-art,Kutch Rogan Art,canonical,culture-gi-2025,144
+culture-textile-printing,culture-textile-printing-kutch-rogan-art,Rogan painting,alias,culture-gi-2025,144
+culture-textile-printing,culture-textile-printing-kutch-rogan-art,Rogan craft,alias,culture-gi-2025,144
+culture-textile-printing,culture-textile-printing-farrukhabad-prints,Farrukhabad Prints,canonical,culture-gi-2025,571
+culture-textile-printing,culture-textile-printing-farrukhabad-prints,Farrukhabad block print,alias,culture-gi-2025,571
+culture-textile-printing,culture-textile-printing-banaras-hand-block-print,Banaras Hand Block Print,canonical,culture-gi-2025,586
+culture-textile-printing,culture-textile-printing-banaras-hand-block-print,Varanasi block print,alias,culture-gi-2025,586
+culture-textile-printing,culture-textile-printing-ahmedabad-sodagari-print,Ahmedabad Sodagari Print,canonical,culture-gi-2025,148
+culture-textile-printing,culture-textile-printing-ahmedabad-sodagari-print,Sodagari block print,alias,culture-gi-2025,148
+culture-textile-printing,culture-textile-printing-pilkhuwa-print,Pilkhuwa Print,canonical,culture-gi-2025,609
+culture-textile-printing,culture-textile-printing-pilkhuwa-print,Pilkhuwa hand block print,alias,culture-gi-2025,609
+culture-textile-printing,culture-textile-printing-karuppur-kalamkari,Karuppur Kalamkari,canonical,culture-gi-2025,505
+culture-textile-printing,culture-textile-printing-karuppur-kalamkari,Karuppur Kalamkari paintings,alias,culture-gi-2025,505
+culture-textile-printing,culture-textile-printing-madurai-sungudi,Madurai Sungudi,canonical,culture-gi-2025,Madurai Sungudi
+culture-textile-printing,culture-textile-printing-madurai-sungudi,Sungudi,alias,culture-gi-2025,Madurai Sungudi
+culture-textile-printing,culture-textile-printing-madurai-sungudi,Chungudi,alias,culture-gi-2025,Madurai Sungudi
+culture-textile-printing,culture-textile-printing-bandhani,Bandhani,canonical,culture-tourism-india,Traditional textile craft techniques
+culture-textile-printing,culture-textile-printing-bandhani,Bandhej,alias,culture-tourism-india,Traditional textile craft techniques
+culture-textile-printing,culture-textile-printing-bandhani,Tie dye,alias,culture-tourism-india,Traditional textile craft techniques
+culture-textile-printing,culture-textile-printing-ikat,Ikat,canonical,culture-tourism-india,Traditional textile craft techniques
+culture-textile-printing,culture-textile-printing-ikat,Ikkat,alias,culture-tourism-india,Traditional textile craft techniques
+culture-textile-printing,culture-textile-printing-kalamkari,Kalamkari,canonical,culture-tourism-india,Traditional textile craft techniques
+culture-textile-printing,culture-textile-printing-batik,Batik,canonical,culture-tourism-india,Traditional textile craft techniques
+culture-textile-printing,culture-textile-printing-hand-block-printing,Hand block printing,canonical,culture-tourism-india,Traditional textile craft techniques
+culture-textile-printing,culture-textile-printing-hand-block-printing,Block printing,alias,culture-tourism-india,Traditional textile craft techniques
+culture-metal-crafts,culture-metal-crafts-bidriware,Bidriware,canonical,culture-gi-2025,229
+culture-metal-crafts,culture-metal-crafts-bidriware,Bidri,alias,culture-gi-2025,229
+culture-metal-crafts,culture-metal-crafts-bidriware,Bidri work,alias,culture-gi-2025,229
+culture-metal-crafts,culture-metal-crafts-bastar-dhokra,Bastar Dhokra,canonical,culture-gi-2025,106
+culture-metal-crafts,culture-metal-crafts-bastar-dhokra,Bastar Dokra,alias,culture-gi-2025,106
+culture-metal-crafts,culture-metal-crafts-swamimalai-bronze-icons,Swamimalai Bronze Icons,canonical,culture-gi-2025,486
+culture-metal-crafts,culture-metal-crafts-swamimalai-bronze-icons,Swamimalai bronze,alias,culture-gi-2025,486
+culture-metal-crafts,culture-metal-crafts-swamimalai-bronze-icons,Swamimalai bronze sculpture,alias,culture-gi-2025,486
+culture-metal-crafts,culture-metal-crafts-aranmula-kannadi,Aranmula Kannadi,canonical,culture-gi-2025,272
+culture-metal-crafts,culture-metal-crafts-aranmula-kannadi,Aranmula metal mirror,alias,culture-gi-2025,272
+culture-metal-crafts,culture-metal-crafts-pembarthi-metal-craft,Pembarthi Metal Craft,canonical,culture-gi-2025,533
+culture-metal-crafts,culture-metal-crafts-pembarthi-metal-craft,Pembarti metal craft,alias,culture-gi-2025,533
+culture-metal-crafts,culture-metal-crafts-budithi-brass-and-bell-metal-craft,Budithi Brass and Bell Metal Craft,canonical,culture-gi-2025,14
+culture-metal-crafts,culture-metal-crafts-budithi-brass-and-bell-metal-craft,Budithi brass,alias,culture-gi-2025,14
+culture-metal-crafts,culture-metal-crafts-cuttack-silver-filigree,Cuttack Silver Filigree,canonical,culture-gi-2025,420
+culture-metal-crafts,culture-metal-crafts-cuttack-silver-filigree,Rupa Tarakasi,alias,culture-gi-2025,420
+culture-metal-crafts,culture-metal-crafts-cuttack-silver-filigree,Cuttack Tarakasi,alias,culture-gi-2025,420
+culture-metal-crafts,culture-metal-crafts-karimnagar-silver-filigree,Karimnagar Silver Filigree,canonical,culture-gi-2025,526
+culture-metal-crafts,culture-metal-crafts-karimnagar-silver-filigree,Karimnagar filigree,alias,culture-gi-2025,526
+culture-metal-crafts,culture-metal-crafts-moradabad-metal-craft,Moradabad Metal Craft,canonical,culture-gi-2025,566
+culture-metal-crafts,culture-metal-crafts-moradabad-metal-craft,Moradabad brassware,alias,culture-gi-2025,566
+culture-metal-crafts,culture-metal-crafts-sarthebari-metal-craft,Sarthebari Metal Craft,canonical,culture-gi-2025,81
+culture-metal-crafts,culture-metal-crafts-sarthebari-metal-craft,Sarthebari bell metal,alias,culture-gi-2025,81
+culture-metal-crafts,culture-metal-crafts-bastar-iron-craft,Bastar Iron Craft,canonical,culture-gi-2025,105
+culture-metal-crafts,culture-metal-crafts-bastar-iron-craft,Bastar wrought iron,alias,culture-gi-2025,105
+culture-metal-crafts,culture-metal-crafts-banaras-metal-repousse-craft,Banaras Metal Repousse Craft,canonical,culture-gi-2025,575
+culture-metal-crafts,culture-metal-crafts-banaras-metal-repousse-craft,Banaras metal repousse,alias,culture-gi-2025,575
+culture-metal-crafts,culture-metal-crafts-bakhira-brassware,Bakhira Brassware,canonical,culture-gi-2025,589
+culture-metal-crafts,culture-metal-crafts-bakhira-brassware,Bakhira brass,alias,culture-gi-2025,589
+culture-metal-crafts,culture-metal-crafts-karnataka-bronzeware,Karnataka Bronzeware,canonical,culture-gi-2025,236
+culture-metal-crafts,culture-metal-crafts-karnataka-bronzeware,Karnataka bronze,alias,culture-gi-2025,236
+culture-metal-crafts,culture-metal-crafts-jalesar-dhatu-shilp,Jalesar Dhatu Shilp,canonical,culture-gi-2025,599
+culture-metal-crafts,culture-metal-crafts-jalesar-dhatu-shilp,Jalesar metal craft,alias,culture-gi-2025,599
+culture-metal-crafts,culture-metal-crafts-betul-bharewa-metal-craft,Betul Bharewa Metal Craft,canonical,culture-gi-2025,315
+culture-metal-crafts,culture-metal-crafts-betul-bharewa-metal-craft,Betul Bharewa,alias,culture-gi-2025,315
+culture-metal-crafts,culture-metal-crafts-datia-and-tikamgarh-bell-metal-ware,Datia and Tikamgarh Bell Metal Ware,canonical,culture-gi-2025,302
+culture-metal-crafts,culture-metal-crafts-datia-and-tikamgarh-bell-metal-ware,Datia bell metal,alias,culture-gi-2025,302
+culture-metal-crafts,culture-metal-crafts-datia-and-tikamgarh-bell-metal-ware,Tikamgarh bell metal,alias,culture-gi-2025,302
+culture-metal-crafts,culture-metal-crafts-banaras-metal-casting-craft,Banaras Metal Casting Craft,canonical,culture-gi-2025,610
+culture-metal-crafts,culture-metal-crafts-banaras-metal-casting-craft,Banaras metal casting,alias,culture-gi-2025,610
+culture-metal-crafts,culture-metal-crafts-udaipur-koftgari,Udaipur Koftgari,canonical,culture-gi-2025,440
+culture-metal-crafts,culture-metal-crafts-udaipur-koftgari,Koftgari metal craft,alias,culture-gi-2025,440
+culture-metal-crafts,culture-metal-crafts-dhokra,Dhokra,canonical,culture-tourism-india,Traditional craft technique
+culture-metal-crafts,culture-metal-crafts-dhokra,Dokra,alias,culture-tourism-india,Traditional craft technique
+culture-metal-crafts,culture-metal-crafts-dhokra,Dokra casting,alias,culture-tourism-india,Traditional craft technique
+culture-metal-crafts,culture-metal-crafts-lost-wax-casting,Lost wax casting,canonical,culture-tourism-india,Traditional craft technique
+culture-metal-crafts,culture-metal-crafts-lost-wax-casting,Cire perdue,alias,culture-tourism-india,Traditional craft technique
+culture-metal-crafts,culture-metal-crafts-silver-filigree,Silver filigree,canonical,culture-tourism-india,Traditional craft technique
+culture-metal-crafts,culture-metal-crafts-silver-filigree,Tarakasi,alias,culture-tourism-india,Traditional craft technique
+culture-metal-crafts,culture-metal-crafts-koftgari,Koftgari,canonical,culture-tourism-india,Traditional craft technique
+culture-wood-crafts,culture-wood-crafts-channapatna-toys,Channapatna Toys,canonical,culture-gi-2025,230
+culture-wood-crafts,culture-wood-crafts-channapatna-toys,Channapatna dolls,alias,culture-gi-2025,230
+culture-wood-crafts,culture-wood-crafts-etikoppaka-toys,Etikoppaka Toys,canonical,culture-gi-2025,23
+culture-wood-crafts,culture-wood-crafts-etikoppaka-toys,Etikoppaka,alias,culture-gi-2025,23
+culture-wood-crafts,culture-wood-crafts-kondapalli-toys,Kondapalli Toys,canonical,culture-gi-2025,13
+culture-wood-crafts,culture-wood-crafts-kondapalli-toys,Kondapalli bommalu,alias,culture-gi-2025,13
+culture-wood-crafts,culture-wood-crafts-kondapalli-toys,Kondapalli,alias,culture-gi-2025,13
+culture-wood-crafts,culture-wood-crafts-mysore-rosewood-inlay,Mysore Rosewood Inlay,canonical,culture-gi-2025,231
+culture-wood-crafts,culture-wood-crafts-mysore-rosewood-inlay,Mysuru rosewood inlay,alias,culture-gi-2025,231
+culture-wood-crafts,culture-wood-crafts-kashmir-walnut-wood-carving,Kashmir Walnut Wood Carving,canonical,culture-gi-2025,191
+culture-wood-crafts,culture-wood-crafts-kashmir-walnut-wood-carving,Kashmir walnut carving,alias,culture-gi-2025,191
+culture-wood-crafts,culture-wood-crafts-saharanpur-wood-craft,Saharanpur Wood Craft,canonical,culture-gi-2025,569
+culture-wood-crafts,culture-wood-crafts-saharanpur-wood-craft,Saharanpur wood carving,alias,culture-gi-2025,569
+culture-wood-crafts,culture-wood-crafts-kinhal-toys,Kinhal Toys,canonical,culture-gi-2025,241
+culture-wood-crafts,culture-wood-crafts-kinhal-toys,Kinnal toys,alias,culture-gi-2025,241
+culture-wood-crafts,culture-wood-crafts-arumbavur-wood-carving,Arumbavur Wood Carving,canonical,culture-gi-2025,500
+culture-wood-crafts,culture-wood-crafts-arumbavur-wood-carving,Arumbavur,alias,culture-gi-2025,500
+culture-wood-crafts,culture-wood-crafts-kallakurichi-wood-carving,Kallakurichi Wood Carving,canonical,culture-gi-2025,506
+culture-wood-crafts,culture-wood-crafts-kallakurichi-wood-carving,Kallakurichi,alias,culture-gi-2025,506
+culture-wood-crafts,culture-wood-crafts-bastar-wooden-craft,Bastar Wooden Craft,canonical,culture-gi-2025,107
+culture-wood-crafts,culture-wood-crafts-bastar-wooden-craft,Bastar wood craft,alias,culture-gi-2025,107
+culture-wood-crafts,culture-wood-crafts-nirmal-toys,Nirmal Toys,canonical,culture-gi-2025,527
+culture-wood-crafts,culture-wood-crafts-nirmal-toys,Nirmal craft,alias,culture-gi-2025,527
+culture-wood-crafts,culture-wood-crafts-udayagiri-wooden-cutlery,Udayagiri Wooden Cutlery,canonical,culture-gi-2025,24
+culture-wood-crafts,culture-wood-crafts-udayagiri-wooden-cutlery,Udayagiri wood craft,alias,culture-gi-2025,24
+culture-wood-crafts,culture-wood-crafts-sawantwadi-wooden-craft,Sawantwadi Wooden Craft,canonical,culture-gi-2025,367
+culture-wood-crafts,culture-wood-crafts-sawantwadi-wooden-craft,Sawantwadi toys,alias,culture-gi-2025,367
+culture-wood-crafts,culture-wood-crafts-rajouri-chikri-wood-craft,Rajouri Chikri Wood Craft,canonical,culture-gi-2025,195
+culture-wood-crafts,culture-wood-crafts-rajouri-chikri-wood-craft,Rajouri chikri,alias,culture-gi-2025,195
+culture-wood-crafts,culture-wood-crafts-ladakh-shingskos,Ladakh Shingskos,canonical,culture-gi-2025,291
+culture-wood-crafts,culture-wood-crafts-ladakh-shingskos,Ladakh wood carving,alias,culture-gi-2025,291
+culture-wood-crafts,culture-wood-crafts-varanasi-wooden-lacquerware-and-toys,Varanasi Wooden Lacquerware and Toys,canonical,culture-gi-2025,576
+culture-wood-crafts,culture-wood-crafts-varanasi-wooden-lacquerware-and-toys,Banaras lacquerware,alias,culture-gi-2025,576
+culture-wood-crafts,culture-wood-crafts-varanasi-wooden-lacquerware-and-toys,Varanasi lacquerware,alias,culture-gi-2025,576
+culture-wood-crafts,culture-wood-crafts-chitrakoot-wooden-craft-and-toys,Chitrakoot Wooden Craft and Toys,canonical,culture-gi-2025,607
+culture-wood-crafts,culture-wood-crafts-chitrakoot-wooden-craft-and-toys,Chitrakoot toys,alias,culture-gi-2025,607
+culture-wood-crafts,culture-wood-crafts-nagina-wood-craft,Nagina Wood Craft,canonical,culture-gi-2025,591
+culture-wood-crafts,culture-wood-crafts-nagina-wood-craft,Nagina carving,alias,culture-gi-2025,591
+culture-wood-crafts,culture-wood-crafts-wancho-wooden-craft,Wancho Wooden Craft,canonical,culture-gi-2025,36
+culture-wood-crafts,culture-wood-crafts-wancho-wooden-craft,Wancho wood craft,alias,culture-gi-2025,36
+culture-wood-crafts,culture-wood-crafts-sankheda-furniture,Sankheda Furniture,canonical,culture-gi-2025,129
+culture-wood-crafts,culture-wood-crafts-sankheda-furniture,Sankheda woodwork,alias,culture-gi-2025,129
+culture-wood-crafts,culture-wood-crafts-andaman-padauk-wood-craft,Andaman Padauk Wood Craft,canonical,culture-gi-2025,5
+culture-wood-crafts,culture-wood-crafts-andaman-padauk-wood-craft,Padauk wood craft,alias,culture-gi-2025,5
+culture-wood-crafts,culture-wood-crafts-surat-sadeli-craft,Surat Sadeli Craft,canonical,culture-gi-2025,149
+culture-wood-crafts,culture-wood-crafts-surat-sadeli-craft,Sadeli craft,alias,culture-gi-2025,149
+culture-wood-crafts,culture-wood-crafts-banaras-wood-carving,Banaras Wood Carving,canonical,culture-gi-2025,585
+culture-wood-crafts,culture-wood-crafts-banaras-wood-carving,Varanasi wood carving,alias,culture-gi-2025,585
+culture-wood-crafts,culture-wood-crafts-chamoli-wooden-ramman-mask,Chamoli Wooden Ramman Mask,canonical,culture-gi-2025,647
+culture-wood-crafts,culture-wood-crafts-chamoli-wooden-ramman-mask,Chamoli Ramman mask,alias,culture-gi-2025,647
+culture-wood-crafts,culture-wood-crafts-uttarakhand-likhai,Uttarakhand Likhai,canonical,culture-gi-2025,648
+culture-wood-crafts,culture-wood-crafts-uttarakhand-likhai,Likhai wood carving,alias,culture-gi-2025,648
+culture-wood-crafts,culture-wood-crafts-kushmandi-wooden-mask,Kushmandi Wooden Mask,canonical,culture-gi-2025,678
+culture-wood-crafts,culture-wood-crafts-kushmandi-wooden-mask,Kushmandi masks,alias,culture-gi-2025,678
+culture-stone-crafts,culture-stone-crafts-mahabalipuram-stone-sculpture,Mahabalipuram Stone Sculpture,canonical,culture-gi-2025,499
+culture-stone-crafts,culture-stone-crafts-mahabalipuram-stone-sculpture,Mamallapuram stone carving,alias,culture-gi-2025,499
+culture-stone-crafts,culture-stone-crafts-mahabalipuram-stone-sculpture,Mahabalipuram stone carving,alias,culture-gi-2025,499
+culture-stone-crafts,culture-stone-crafts-konark-stone-carving,Konark Stone Carving,canonical,culture-gi-2025,408
+culture-stone-crafts,culture-stone-crafts-konark-stone-carving,Konark stone sculpture,alias,culture-gi-2025,408
+culture-stone-crafts,culture-stone-crafts-agra-stone-inlay,Agra Stone Inlay,canonical,culture-gi-2025,620
+culture-stone-crafts,culture-stone-crafts-agra-stone-inlay,Agra marble inlay,alias,culture-gi-2025,620
+culture-stone-crafts,culture-stone-crafts-agra-stone-inlay,Pietra dura Agra,alias,culture-gi-2025,620
+culture-stone-crafts,culture-stone-crafts-durgi-stone-carving,Durgi Stone Carving,canonical,culture-gi-2025,22
+culture-stone-crafts,culture-stone-crafts-durgi-stone-carving,Durgi stone craft,alias,culture-gi-2025,22
+culture-stone-crafts,culture-stone-crafts-allagadda-stone-carving,Allagadda Stone Carving,canonical,culture-gi-2025,25
+culture-stone-crafts,culture-stone-crafts-allagadda-stone-carving,Allagadda sculpture,alias,culture-gi-2025,25
+culture-stone-crafts,culture-stone-crafts-myladi-stone-carving,Myladi Stone Carving,canonical,culture-gi-2025,509
+culture-stone-crafts,culture-stone-crafts-myladi-stone-carving,Myladi carving,alias,culture-gi-2025,509
+culture-stone-crafts,culture-stone-crafts-jabalpur-stone-craft,Jabalpur Stone Craft,canonical,culture-gi-2025,312
+culture-stone-crafts,culture-stone-crafts-jabalpur-stone-craft,Jabalpur stone carving,alias,culture-gi-2025,312
+culture-stone-crafts,culture-stone-crafts-gwalior-stone-craft,Gwalior Stone Craft,canonical,culture-gi-2025,317
+culture-stone-crafts,culture-stone-crafts-gwalior-stone-craft,Gwalior stone carving,alias,culture-gi-2025,317
+culture-stone-crafts,culture-stone-crafts-khajuraho-stone-craft,Khajuraho Stone Craft,canonical,culture-gi-2025,314
+culture-stone-crafts,culture-stone-crafts-khajuraho-stone-craft,Khajuraho stone sculpture,alias,culture-gi-2025,314
+culture-stone-crafts,culture-stone-crafts-varanasi-soft-stone-jali-work,Varanasi Soft Stone Jali Work,canonical,culture-gi-2025,580
+culture-stone-crafts,culture-stone-crafts-varanasi-soft-stone-jali-work,Banaras soft stone jali,alias,culture-gi-2025,580
+culture-theatre,culture-theatre-yakshagana,Yakshagana,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-yakshagana,Yakshagaana,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-ramlila,Ramlila,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-ramlila,Ramleela,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-therukoothu,Therukoothu,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-therukoothu,Terukkuttu,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-nautanki,Nautanki,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-jatra,Jatra,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-jatra,Yatra theatre,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-tamasha,Tamasha,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-tamasha,Tamaasha,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-bhavai,Bhavai,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-koodiyattam,Koodiyattam,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-koodiyattam,Kutiyattam,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-koodiyattam,Koodiyaattam,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-theyyam,Theyyam,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-raslila,Raslila,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-raslila,Raasleela,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-mudiyettu,Mudiyettu,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-mudiyettu,Mudiyett,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-krishnanattam,Krishnanattam,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-krishnanattam,Krishnattam,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-dashavatar-theatre,Dashavatar theatre,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-dashavatar-theatre,Dashavatar,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-swang,Swang,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-swang,Saang,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-bhand-pather,Bhand Pather,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-bhand-pather,Bhand Pathar,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-maach,Maach,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-bhaona,Bhaona,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-ankia-naat,Ankia Naat,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-ankia-naat,Ankiya Nat,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-kattaikkuttu,Kattaikkuttu,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-kattaikkuttu,Kattaikuttu,alias,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-karyala,Karyala,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-kuravanji,Kuravanji,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-theatre,culture-theatre-veedhi-natakam,Veedhi Natakam,canonical,culture-ccrt-theatre,"Traditional theatre forms of India, sets 1 and 2"
+culture-puppetry,culture-puppetry-kathputli,Kathputli,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-kathputli,Kathpulti,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-bommalattam,Bommalattam,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-bommalattam,Tamil string puppetry,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-tholu-bommalata,Tholu Bommalata,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-tholu-bommalata,Tholu Bommalattam,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-tholu-bommalata,Andhra leather puppetry,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-tholpavakoothu,Tholpavakoothu,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-togalu-gombeyata,Togalu Gombeyata,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-togalu-gombeyata,Togalu Gombe Atta,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-gombeyata,Gombeyata,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-gombeyata,Gombeatta,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-ravanachhaya,Ravanachhaya,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-ravanachhaya,Ravanchaya,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-putul-nach,Putul Nach,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-putul-nach,Putulnautch,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-pavakathakali,Pavakathakali,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-pavakathakali,Pawa Kathakali,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-sakhi-kundhei,Sakhi Kundhei,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-sakhi-kundhei,Sakhi Kundhei Nata,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-kalasutri-bahulya,Kalasutri Bahulya,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-kalasutri-bahulya,Kalasutri Bahuley,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-gulabo-sitabo,Gulabo Sitabo,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-chadar-badar,Chadar Badar,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-chamdyacha-bahulya,Chamdyacha Bahulya,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-tamil-shadow-puppetry,Tamil shadow puppetry,canonical,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-puppetry,culture-puppetry-tamil-shadow-puppetry,Tamil Thol Bommalattam,alias,culture-ccrt-puppets,Indicative list of folk art: puppet theatre
+culture-dynasties,culture-dynasties-chola,Chola,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-chola,Cholas,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-maurya,Maurya,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-maurya,Mauryan,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-gupta,Gupta,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-mughal,Mughal,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-mughal,Mughals,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-pandya,Pandya,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-pandya,Pandyas,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-chera,Chera,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-chera,Cheras,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-pallava,Pallava,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-pallava,Pallavas,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-chalukya,Chalukya,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-chalukya,Chalukyas,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-rashtrakuta,Rashtrakuta,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-rashtrakuta,Rashtrakutas,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-satavahana,Satavahana,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-satavahana,Satavahanas,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-pala,Pala,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-hoysala,Hoysala,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-hoysala,Hoysalas,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-kakatiya,Kakatiya,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-ahom,Ahom,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-nanda,Nanda,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-kushan,Kushan,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-kushan,Kushana,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-tughlaq,Tughlaq,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-tughlaq,Tughluq,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-khalji,Khalji,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-khalji,Khilji,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-lodi,Lodi,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-lodi,Lodhi,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-wodeyar,Wodeyar,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-wodeyar,Wadiyar,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-bhosale,Bhosale,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-bhosale,Bhonsle,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-shunga,Shunga,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-shunga,Sunga,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-kanva,Kanva,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-sena,Sena,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-sayyid,Sayyid,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-mamluk-delhi,Mamluk Delhi,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-mamluk-delhi,Slave dynasty,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-sangama,Sangama,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-saluva,Saluva,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-tuluva,Tuluva,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-aravidu,Aravidu,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-gurjara-pratihara,Gurjara Pratihara,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-gurjara-pratihara,Pratihara,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-gahadavala,Gahadavala,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-chandela,Chandela,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-paramara,Paramara,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-paramara,Parmar,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-kalachuri,Kalachuri,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-chahamana,Chahamana,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-chahamana,Chauhan,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-solanki,Solanki,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-solanki,Chaulukya,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-eastern-ganga,Eastern Ganga,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-gajapati,Gajapati,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-somavamsi,Somavamsi,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-qutb-shahi,Qutb Shahi,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-qutb-shahi,Qutub Shahi,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-adil-shahi,Adil Shahi,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-nizam-shahi,Nizam Shahi,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-bahmani,Bahmani,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-asaf-jahi,Asaf Jahi,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-nayaks-of-madurai,Nayaks of Madurai,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-nayaks-of-madurai,Madurai Nayak,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-nayaks-of-thanjavur,Nayaks of Thanjavur,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-nayaks-of-thanjavur,Thanjavur Nayak,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-holkar,Holkar,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-scindia,Scindia,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-scindia,Shinde,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-gaekwad,Gaekwad,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-dogra,Dogra,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-karkota,Karkota,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-vakataka,Vakataka,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-maitraka,Maitraka,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-kadamba,Kadamba,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-western-ganga,Western Ganga,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-vishnukundina,Vishnukundina,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-ikshvaku-andhra,Ikshvaku Andhra,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-shilahara,Shilahara,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-seuna-yadava,Seuna Yadava,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-seuna-yadava,Seuna,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-kachchhapaghata,Kachchhapaghata,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-lohara,Lohara,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-utpala,Utpala,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-haryanka,Haryanka,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-shishunaga,Shishunaga,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-dynasties,culture-dynasties-shishunaga,Sisunaga,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-ashoka,Ashoka,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-ashoka,Asoka,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-ashoka,Ashoka the Great,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-akbar,Akbar,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-akbar,Akbar the Great,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-shivaji,Shivaji,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-shivaji,Chhatrapati Shivaji Maharaj,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-shivaji,Shivaji Maharaj,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rajaraja-chola-i,Rajaraja Chola I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rajaraja-chola-i,Raja Raja Cholan,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rajaraja-chola-i,Rajaraja Chola,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-chandragupta-maurya,Chandragupta Maurya,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-tipu-sultan,Tipu Sultan,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-shah-jahan,Shah Jahan,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rajendra-chola-i,Rajendra Chola I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rajendra-chola-i,Rajendra Chola,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-krishnadevaraya,Krishnadevaraya,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rani-lakshmibai,Rani Lakshmibai,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rani-lakshmibai,Rani of Jhansi,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rani-lakshmibai,Lakshmi Bai,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-aurangzeb,Aurangzeb,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-babur,Babur,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-humayun,Humayun,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-jahangir,Jahangir,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-razia-sultan,Razia Sultan,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-razia-sultan,Raziya Sultan,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-harshavardhana,Harshavardhana,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-harshavardhana,Harsha,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-samudragupta,Samudragupta,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-sher-shah-suri,Sher Shah Suri,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-prithviraj-chauhan,Prithviraj Chauhan,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-maharana-pratap,Maharana Pratap,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-ranjit-singh,Ranjit Singh,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-ranjit-singh,Maharaja Ranjit Singh,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-pulakeshin-ii,Pulakeshin II,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-pulakeshin-ii,Pulakesi II,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-bindusara,Bindusara,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-mahendravarman-i,Mahendravarman I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-narasimhavarman-i,Narasimhavarman I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-narasimhavarman-i,Mamalla,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rani-mangammal,Rani Mangammal,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rani-mangammal,Mangammal,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rani-durgavati,Rani Durgavati,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rudrama-devi,Rudrama Devi,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-ahilyabai-holkar,Ahilyabai Holkar,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rani-abbakka,Rani Abbakka,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rani-abbakka,Abbakka Chowta,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-velu-nachiyar,Velu Nachiyar,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-velu-nachiyar,Rani Velu Nachiyar,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-kittur-chennamma,Kittur Chennamma,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-kittur-chennamma,Rani Chennamma,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-hyder-ali,Hyder Ali,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-hyder-ali,Haidar Ali,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-bimbisara,Bimbisara,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-ajatashatru,Ajatashatru,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-chandragupta-ii,Chandragupta II,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-chandragupta-ii,Vikramaditya Gupta,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-kumaragupta-i,Kumaragupta I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-skandagupta,Skandagupta,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-kanishka,Kanishka,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-gautamiputra-satakarni,Gautamiputra Satakarni,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-narasimhadeva-i,Narasimhadeva I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-dharmapala,Dharmapala,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-devapala,Devapala,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-mahipala,Mahipala,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-sambhaji,Sambhaji,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-marthanda-varma,Marthanda Varma,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-thirumalai-nayak,Thirumalai Nayak,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-thirumalai-nayak,Tirumala Nayaka,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-harihara-i,Harihara I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-bukka-raya-i,Bukka Raya I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-deva-raya-ii,Deva Raya II,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-alauddin-khalji,Alauddin Khalji,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-alauddin-khalji,Alauddin Khilji,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-iltutmish,Iltutmish,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-balban,Balban,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-firoz-shah-tughlaq,Firoz Shah Tughlaq,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-muhammad-bin-tughlaq,Muhammad bin Tughlaq,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-qutb-al-din-aibak,Qutb al Din Aibak,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-sikandar-lodi,Sikandar Lodi,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-dantidurga,Dantidurga,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-amoghavarsha-i,Amoghavarsha I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-krishna-i-rashtrakuta,Krishna I Rashtrakuta,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-vijayalaya-chola,Vijayalaya Chola,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-kulothunga-chola-i,Kulothunga Chola I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-parantaka-chola-i,Parantaka Chola I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-aditya-chola-i,Aditya Chola I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-narasa-nayaka,Narasa Nayaka,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rama-raya,Rama Raya,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rama-raya,Aliya Rama Raya,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-udayana-of-vatsa,Udayana of Vatsa,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-pushyamitra-shunga,Pushyamitra Shunga,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-sukaphaa,Sukaphaa,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-sukaphaa,Chaolung Sukapha,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-gadadhar-singha,Gadadhar Singha,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-rudra-singha,Rudra Singha,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-zain-ul-abidin,Zain ul Abidin,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-lalitaditya-muktapida,Lalitaditya Muktapida,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-krishna-deva-wodeyar-iv,Krishnaraja Wadiyar IV,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-krishna-deva-wodeyar-iv,Krishnaraja Wadiyar IV,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-serfoji-ii,Serfoji II,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-sawai-jai-singh-ii,Sawai Jai Singh II,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-bhoja-paramara,Bhoja Paramara,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-bhoja-paramara,Raja Bhoj,alias,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-simhavishnu,Simhavishnu,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-tailapa-ii,Tailapa II,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-vikramaditya-vi,Vikramaditya VI,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-pravarasena-i,Pravarasena I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-prithvisena-i,Prithvisena I,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-govinda-iii,Govinda III,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-durlabharaja-ii-chauhan,Durlabharaja II Chauhan,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-rulers,culture-rulers-narasimha-ii-hoysala,Narasimha II Hoysala,canonical,culture-history-chronology,Indian history chronology and editorial school-history references
+culture-scripts,culture-scripts-devanagari,Devanagari,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-devanagari,Devnagari,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-tamil,Tamil,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-tamil,Tamil script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-tamil,Thamizh ezhuthu,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-telugu,Telugu,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-telugu,Telugu script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-kannada,Kannada,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-kannada,Kannada script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-malayalam,Malayalam,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-malayalam,Malayalam script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-latin,Latin,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-latin,Roman script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-arabic,Arabic,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-arabic,Arabic script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-bengali,Bengali,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-bengali,Bangla script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-gujarati,Gujarati,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-gujarati,Gujarati script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-gurmukhi,Gurmukhi,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-gurmukhi,Gurumukhi,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-odia,Odia,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-odia,Oriya,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-brahmi,Brahmi,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-brahmi,Brahmi script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-perso-arabic,Perso Arabic,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-perso-arabic,Perso-Arabic script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-tibetan,Tibetan,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-tibetan,Tibetan script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-kharosthi,Kharosthi,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-kharosthi,Kharoshthi,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-grantha,Grantha,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-grantha,Grantha script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-vatteluttu,Vatteluttu,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-vatteluttu,Vattezhuthu,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-vatteluttu,Vatteluthu,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-modi,Modi,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-modi,Modi script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-meetei-mayek,Meetei Mayek,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-meetei-mayek,Meitei Mayek,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-ol-chiki,Ol Chiki,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-ol-chiki,Ol Cemet,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-ol-chiki,Santali script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-sharada,Sharada,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-sharada,Sharda script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-tulu-tigalari,Tulu Tigalari,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-tulu-tigalari,Tigalari,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-kaithi,Kaithi,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-tirhuta,Tirhuta,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-tirhuta,Maithili script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-siddham,Siddham,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-siddham,Siddham script,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-takri,Takri,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-takri,Tankri,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-mahajani,Mahajani,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-khojki,Khojki,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-khudawadi,Khudawadi,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-khudawadi,Khudabadi,alias,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-lepcha,Lepcha,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-limbu,Limbu,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-sora-sompeng,Sora Sompeng,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-warang-citi,Warang Citi,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-chakma,Chakma,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-ahom,Ahom,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-masaram-gondi,Masaram Gondi,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-gunjala-gondi,Gunjala Gondi,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-nandinagari,Nandinagari,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-scripts,culture-scripts-dogra-script,Dogra script,canonical,culture-unicode-scripts,South and Central Asia chapters and common script usage
+culture-jewellery,culture-jewellery-mangalsutra,Mangalsutra,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-mangalsutra,Thaali,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-mangalsutra,Thali,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-jhumka,Jhumka,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-jhumka,Jhumki,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-bangle,Bangle,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-bangle,Bangles,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-bangle,Chudi,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-anklet,Anklet,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-anklet,Payal,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-anklet,Kolusu,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-anklet,Gejje,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-nath,Nath,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-nath,Nathni,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-nath,Nose ring,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-maang-tikka,Maang Tikka,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-maang-tikka,Mang tikka,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-maang-tikka,Nethichutti,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-maang-tikka,Netti chutti,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-toe-ring,Toe ring,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-toe-ring,Bichiya,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-toe-ring,Metti,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-kasu-mala,Kasu Mala,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-kasu-mala,Kaasu maalai,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-manga-mala,Manga Mala,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-manga-mala,Mangai mala,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-manga-mala,Maanga maalai,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-oddiyanam,Oddiyanam,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-oddiyanam,Odyanam,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-oddiyanam,Vaddanam,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-oddiyanam,Kamarband,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-armlet,Armlet,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-armlet,Bajuband,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-armlet,Vanki,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-kada,Kada,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-kada,Kara,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-kada,Kangan,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-kundan-jewellery,Kundan jewellery,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-kundan-jewellery,Kundan,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-polki-jewellery,Polki jewellery,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-polki-jewellery,Polki,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-rani-haar,Rani Haar,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-rani-haar,Rani haar necklace,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-choker,Choker,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-choker,Choker necklace,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-nose-stud,Nose stud,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-nose-stud,Mookuthi,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-jadanagam,Jadanagam,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-mattal,Mattal,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-mattal,Maatal,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-champakali-necklace,Champakali necklace,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-champakali-necklace,Champakali,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-karnaphool,Karnaphool,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-karnaphool,Karanphul,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-chandbali,Chandbali,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-borla,Borla,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-borla,Rakhdi,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-passa,Passa,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-passa,Jhoomar,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-satlada,Satlada,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-satlada,Satlada haar,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-hathphool,Hathphool,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-hathphool,Haath phool,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-navaratna-necklace,Navaratna necklace,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-navaratna-necklace,Navaratna haar,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-thushi,Thushi,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-thushi,Thushi necklace,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-mohan-mala,Mohan mala,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-mohan-mala,Mohanmaal,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-lakshmi-haar,Lakshmi haar,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-pachchikam-jewellery,Pachchikam jewellery,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-pachchikam-jewellery,Pachchikam,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-pambadam,Pambadam,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-nagas-jewellery,Nagas jewellery,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-nagas-jewellery,Nagas work,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-makarakanti,Makarakanti,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-makarakanti,Makarakantika,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-kemp-jewellery,Kemp jewellery,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-kemp-jewellery,Kemp,alias,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-jewellery,culture-jewellery-attigai,Attigai,canonical,culture-jewellery-ncert,Jewellery chapter; selected familiar regional ornament vocabulary
+culture-sacred-texts,culture-sacred-texts-bhagavad-gita,Bhagavad Gita,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-bhagavad-gita,Gita,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-bhagavad-gita,Bhagavat Gita,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-ramayana,Ramayana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-ramayana,Ramayan,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-ramayana,Ramayanam,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-mahabharata,Mahabharata,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-mahabharata,Mahabharat,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-mahabharata,Mahabharatham,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-rigveda,Rigveda,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-samaveda,Samaveda,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-yajurveda,Yajurveda,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-atharvaveda,Atharvaveda,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-bhagavata-purana,Bhagavata Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-bhagavata-purana,Srimad Bhagavatam,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-bhagavata-purana,Bhagavatam,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-vishnu-purana,Vishnu Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-shiva-purana,Shiva Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-skanda-purana,Skanda Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-devi-mahatmya,Devi Mahatmya,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-devi-mahatmya,Durga Saptashati,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-devi-mahatmya,Chandi Path,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-vishnu-sahasranama,Vishnu Sahasranama,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-hanuman-chalisa,Hanuman Chalisa,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-ramcharitmanas,Ramcharitmanas,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tevaram,Tevaram,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tevaram,Thevaram,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tiruvachakam,Tiruvachakam,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tiruvachakam,Thiruvasagam,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tiruppavai,Tiruppavai,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tiruppavai,Thiruppavai,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-katha-upanishad,Katha Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-isha-upanishad,Isha Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-isha-upanishad,Isavasya Upanishad,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-chandogya-upanishad,Chandogya Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-brihadaranyaka-upanishad,Brihadaranyaka Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-kena-upanishad,Kena Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-mundaka-upanishad,Mundaka Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-mandukya-upanishad,Mandukya Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-taittiriya-upanishad,Taittiriya Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-prashna-upanishad,Prashna Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-aitareya-upanishad,Aitareya Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-lalita-sahasranama,Lalita Sahasranama,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-devi-bhagavata-purana,Devi Bhagavata Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-garuda-purana,Garuda Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-markandeya-purana,Markandeya Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-brahma-purana,Brahma Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-padma-purana,Padma Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-matsya-purana,Matsya Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-kurma-purana,Kurma Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-varaha-purana,Varaha Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-vamana-purana,Vamana Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-agni-purana,Agni Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-brahmanda-purana,Brahmanda Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-brahmavaivarta-purana,Brahmavaivarta Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-linga-purana,Linga Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-narada-purana,Narada Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-bhavishya-purana,Bhavishya Purana,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-yoga-sutras-of-patanjali,Yoga Sutras of Patanjali,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-yoga-sutras-of-patanjali,Yoga Sutras,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tiruppugazh,Tiruppugazh,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tiruppugazh,Thiruppugazh,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-nalayira-divya-prabandham,Nalayira Divya Prabandham,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-nalayira-divya-prabandham,Divya Prabandham,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-avadhuta-gita,Avadhuta Gita,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-ashtavakra-gita,Ashtavakra Gita,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-uddhava-gita,Uddhava Gita,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-shvetashvatara-upanishad,Shvetashvatara Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-kaushitaki-upanishad,Kaushitaki Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-maitri-upanishad,Maitri Upanishad,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-brahma-sutras,Brahma Sutras,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-brahma-sutras,Vedanta Sutras,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tripura-rahasya,Tripura Rahasya,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-yoga-vasistha,Yoga Vasistha,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-soundarya-lahari,Soundarya Lahari,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tirumantiram,Tirumantiram,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-tirumantiram,Thirumandiram,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-kandar-anubhuti,Kandar Anubhuti,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-kanda-sashti-kavasam,Kanda Sashti Kavasam,canonical,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-sacred-texts,culture-sacred-texts-kanda-sashti-kavasam,Kandha Sasti Kavasam,alias,culture-hindu-texts,Principal Hindu texts and independently curated named historical devotional works
+culture-martial-arts,culture-martial-arts-kalaripayattu,Kalaripayattu,canonical,culture-martial-pib,Khelo India list
+culture-martial-arts,culture-martial-arts-kalaripayattu,Kalari,alias,culture-martial-pib,Khelo India list
+culture-martial-arts,culture-martial-arts-kalaripayattu,Kalaripayatu,alias,culture-martial-pib,Khelo India list
+culture-martial-arts,culture-martial-arts-kalaripayattu,Kalaripayattu Kerala,alias,culture-martial-pib,Khelo India list
+culture-martial-arts,culture-martial-arts-silambam,Silambam,canonical,culture-martial-pib,Khelo India list
+culture-martial-arts,culture-martial-arts-silambam,Silambattam,alias,culture-martial-pib,Khelo India list
+culture-martial-arts,culture-martial-arts-silambam,Silambam Tamil Nadu,alias,culture-martial-pib,Khelo India list
+culture-martial-arts,culture-martial-arts-gatka,Gatka,canonical,culture-martial-pib,Khelo India list
+culture-martial-arts,culture-martial-arts-gatka,Gatka martial art,alias,culture-martial-pib,Khelo India list
+culture-martial-arts,culture-martial-arts-thang-ta,Thang Ta,canonical,culture-martial-pib,Khelo India list
+culture-martial-arts,culture-martial-arts-khomlainai,Khomlainai,canonical,culture-martial-sai,IGMA disciplines
+culture-martial-arts,culture-martial-arts-mukna,Mukna,canonical,culture-martial-sai,IGMA disciplines
+culture-martial-arts,culture-martial-arts-mukna,Manipuri wrestling,alias,culture-martial-sai,IGMA disciplines
+culture-martial-arts,culture-martial-arts-mardani-khel,Mardani Khel,canonical,culture-martial-craft,Traditional martial forms
+culture-martial-arts,culture-martial-arts-mardani-khel,Mardani khela,alias,culture-martial-craft,Traditional martial forms
+culture-martial-arts,culture-martial-arts-kushti,Kushti,canonical,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-kushti,Pehlwani,alias,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-kushti,Pahalwani,alias,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-malla-yuddha,Malla Yuddha,canonical,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-musti-yuddha,Musti Yuddha,canonical,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-musti-yuddha,Mushti Yuddha,alias,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-sqay,Sqay,canonical,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-sqay,Sqay martial art,alias,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-varma-kalai,Varma Kalai,canonical,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-kuttu-varisai,Kuttu Varisai,canonical,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-adimurai,Adimurai,canonical,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-inbuan-wrestling,Inbuan wrestling,canonical,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-martial-arts,culture-martial-arts-inbuan-wrestling,Inbuan,alias,culture-tourism-india,Regional martial arts and wrestling traditions
+culture-unesco-sites,culture-unesco-sites-taj-mahal,Taj Mahal,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-agra-fort,Agra Fort,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-ajanta-caves,Ajanta Caves,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-ajanta-caves,Ajanta,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-ellora-caves,Ellora Caves,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-ellora-caves,Ellora,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-red-fort-complex,Red Fort Complex,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-red-fort-complex,Red Fort,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-group-of-monuments-at-hampi,Group of Monuments at Hampi,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-group-of-monuments-at-hampi,Hampi,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-group-of-monuments-at-mahabalipuram,Group of Monuments at Mahabalipuram,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-group-of-monuments-at-mahabalipuram,Mahabalipuram,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-group-of-monuments-at-mahabalipuram,Mamallapuram,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-group-of-monuments-at-mahabalipuram,Shore Temple,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-qutb-minar-and-its-monuments,Qutb Minar and its Monuments,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-qutb-minar-and-its-monuments,Qutub Minar,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-qutb-minar-and-its-monuments,Qutb Minar,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-elephanta-caves,Elephanta Caves,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-elephanta-caves,Elephanta,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-fatehpur-sikri,Fatehpur Sikri,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-great-living-chola-temples,Great Living Chola Temples,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-great-living-chola-temples,Brihadeeswarar Temple,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-great-living-chola-temples,Brihadisvara Temple,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-great-living-chola-temples,Gangaikonda Cholapuram,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-great-living-chola-temples,Airavatesvara Temple,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-buddhist-monuments-at-sanchi,Buddhist Monuments at Sanchi,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-buddhist-monuments-at-sanchi,Sanchi,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-buddhist-monuments-at-sanchi,Sanchi Stupa,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-mahabodhi-temple-complex,Mahabodhi Temple Complex,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-mahabodhi-temple-complex,Bodh Gaya,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-mahabodhi-temple-complex,Mahabodhi Temple,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-humayuns-tomb,Humayuns Tomb,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-humayuns-tomb,Humayun Tomb,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-khajuraho-group-of-monuments,Khajuraho Group of Monuments,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-khajuraho-group-of-monuments,Khajuraho,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-sun-temple-konark,Sun Temple Konark,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-sun-temple-konark,Konark,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-sun-temple-konark,Konark Sun Temple,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-chhatrapati-shivaji-terminus,Chhatrapati Shivaji Terminus,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-chhatrapati-shivaji-terminus,Victoria Terminus,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-chhatrapati-shivaji-terminus,CST,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-chhatrapati-shivaji-terminus,CSMT,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-churches-and-convents-of-goa,Churches and Convents of Goa,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-churches-and-convents-of-goa,Basilica of Bom Jesus,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-churches-and-convents-of-goa,Se Cathedral,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-hill-forts-of-rajasthan,Hill Forts of Rajasthan,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-hill-forts-of-rajasthan,Chittorgarh Fort,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-hill-forts-of-rajasthan,Kumbhalgarh Fort,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-hill-forts-of-rajasthan,Ranthambore Fort,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-hill-forts-of-rajasthan,Gagron Fort,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-hill-forts-of-rajasthan,Amber Fort,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-hill-forts-of-rajasthan,Jaisalmer Fort,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-ancient-buddhist-site-of-sarnath,Ancient Buddhist Site of Sarnath,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-ancient-buddhist-site-of-sarnath,Sarnath,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-archaeological-site-of-nalanda-mahavihara,Archaeological Site of Nalanda Mahavihara,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-archaeological-site-of-nalanda-mahavihara,Nalanda,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-archaeological-site-of-nalanda-mahavihara,Nalanda ruins,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-group-of-monuments-at-pattadakal,Group of Monuments at Pattadakal,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-group-of-monuments-at-pattadakal,Pattadakal,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-rani-ki-vav,Rani ki Vav,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-rani-ki-vav,Queens Stepwell,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-dholavira,Dholavira,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-dholavira,Dholavira Harappan City,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-kakatiya-rudreshwara-temple,Kakatiya Rudreshwara Temple,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-kakatiya-rudreshwara-temple,Ramappa Temple,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-jaipur-city,Jaipur City,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-jaipur-city,Jaipur,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-historic-city-of-ahmadabad,Historic City of Ahmadabad,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-historic-city-of-ahmadabad,Historic Ahmedabad,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-historic-city-of-ahmadabad,Ahmedabad,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-rock-shelters-of-bhimbetka,Rock Shelters of Bhimbetka,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-rock-shelters-of-bhimbetka,Bhimbetka,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-mountain-railways-of-india,Mountain Railways of India,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-mountain-railways-of-india,Darjeeling Himalayan Railway,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-mountain-railways-of-india,Nilgiri Mountain Railway,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-mountain-railways-of-india,Kalka Shimla Railway,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-jantar-mantar-jaipur,Jantar Mantar Jaipur,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-jantar-mantar-jaipur,Jaipur Jantar Mantar,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-champaner-pavagadh-archaeological-park,Champaner Pavagadh Archaeological Park,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-champaner-pavagadh-archaeological-park,Champaner,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-champaner-pavagadh-archaeological-park,Pavagadh,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-maratha-military-landscapes-of-india,Maratha Military Landscapes of India,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-maratha-military-landscapes-of-india,Maratha Military Landscapes,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-maratha-military-landscapes-of-india,Raigad Fort,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-maratha-military-landscapes-of-india,Shivneri Fort,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-maratha-military-landscapes-of-india,Gingee Fort,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-moidams-of-the-ahom-dynasty,Moidams of the Ahom Dynasty,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-moidams-of-the-ahom-dynasty,Moidams,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-moidams-of-the-ahom-dynasty,Charaideo Maidams,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-sacred-ensembles-of-the-hoysalas,Sacred Ensembles of the Hoysalas,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-sacred-ensembles-of-the-hoysalas,Belur Chennakeshava Temple,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-sacred-ensembles-of-the-hoysalas,Halebidu Hoysaleswara Temple,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-sacred-ensembles-of-the-hoysalas,Somnathapura Keshava Temple,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-santiniketan,Santiniketan,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-santiniketan,Shantiniketan,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-le-corbusier-architectural-work,Le Corbusier Architectural Work,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-le-corbusier-architectural-work,Capitol Complex Chandigarh,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-le-corbusier-architectural-work,Chandigarh Capitol Complex,alias,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-victorian-gothic-and-art-deco-ensembles-of-mumbai,Victorian Gothic and Art Deco Ensembles of Mumbai,canonical,culture-unesco-wh,India country list: all 37 cultural properties
+culture-unesco-sites,culture-unesco-sites-victorian-gothic-and-art-deco-ensembles-of-mumbai,Mumbai Art Deco,alias,culture-unesco-wh,India country list: all 37 cultural properties
+p41-south-sarees,p41-south-sarees-kanchipuram-silk-saree,Kanchipuram,alias,p41-textiles,Kanchipuram silk saree
+p41-south-sarees,p41-south-sarees-kanchipuram-silk-saree,Kancheepuram,alias,p41-textiles,Kanchipuram silk saree
+p41-south-sarees,p41-south-sarees-kanchipuram-silk-saree,Kanchi pattu,alias,p41-textiles,Kanchipuram silk saree
+p41-south-sarees,p41-south-sarees-pochampally-ikat-saree,Pochampally,alias,p41-textiles,Pochampally ikat saree
+p41-south-sarees,p41-south-sarees-pochampally-ikat-saree,Pochampalli,alias,p41-textiles,Pochampally ikat saree
+p41-south-sarees,p41-south-sarees-pochampally-ikat-saree,Pochampally ikat,alias,p41-textiles,Pochampally ikat saree
+p41-south-sarees,p41-south-sarees-kasavu-saree,Kasavu,alias,p41-textiles,Kasavu saree
+p41-south-sarees,p41-south-sarees-kasavu-saree,Kerala kasavu,alias,p41-textiles,Kasavu saree
+p41-south-sarees,p41-south-sarees-uppada-saree,Uppada,alias,p41-textiles,Uppada saree
+p41-south-sarees,p41-south-sarees-venkatagiri-saree,Venkatagiri,alias,p41-textiles,Venkatagiri saree
+p41-south-sarees,p41-south-sarees-gadwal-saree,Gadwal,alias,p41-textiles,Gadwal saree
+p41-south-sarees,p41-south-sarees-mangalagiri-saree,Mangalagiri,alias,p41-textiles,Mangalagiri saree
+p41-south-sarees,p41-south-sarees-arani-silk-saree,Arani silk,alias,p41-textiles,Arani silk saree
+p41-south-sarees,p41-south-sarees-arani-silk-saree,Arani pattu,alias,p41-textiles,Arani silk saree
+p41-south-sarees,p41-south-sarees-kandangi-saree,Chettinad cotton,alias,p41-textiles,Kandangi saree
+p41-south-sarees,p41-south-sarees-ilkal-saree,Ilkal,alias,p41-textiles,Ilkal saree
+p41-south-sarees,p41-south-sarees-molakalmuru-saree,Molakalmuru,alias,p41-textiles,Molakalmuru saree
+p41-south-sarees,p41-south-sarees-dharmavaram-saree,Dharmavaram,alias,p41-textiles,Dharmavaram saree
+p41-south-sarees,p41-south-sarees-kuthampully-saree,Kuthampully,alias,p41-textiles,Kuthampully saree
+p41-south-sarees,p41-south-sarees-balaramapuram-saree,Balaramapuram,alias,p41-textiles,Balaramapuram saree
+p41-south-sarees,p41-south-sarees-coimbatore-cotton-saree,Coimbatore cotton,alias,p41-textiles,Coimbatore cotton saree
+p41-south-sarees,p41-south-sarees-thirubuvanam-silk-saree,Thirubuvanam silk,alias,p41-textiles,Thirubuvanam silk saree
+p41-south-sarees,p41-south-sarees-narayanpet-saree,Narayanpet,alias,p41-textiles,Narayanpet saree
+p41-south-sarees,p41-south-sarees-mysore-silk-saree,Mysuru silk,alias,p41-textiles,Mysore silk saree
+p41-south-temples,p41-south-temples-ranganathaswamy-temple-srirangam,Srirangam,alias,p41-temples,Ranganathaswamy Temple Srirangam
+p41-south-temples,p41-south-temples-ranganathaswamy-temple-srirangam,Sri Ranganathaswamy Temple,alias,p41-temples,Ranganathaswamy Temple Srirangam
+p41-south-temples,p41-south-temples-tirumala-venkateswara-temple,Tirupati,alias,p41-temples,Tirumala Venkateswara Temple
+p41-south-temples,p41-south-temples-tirumala-venkateswara-temple,Tirupati Balaji,alias,p41-temples,Tirumala Venkateswara Temple
+p41-south-temples,p41-south-temples-guruvayur-temple,Guruvayur,alias,p41-temples,Guruvayur Temple
+p41-south-temples,p41-south-temples-guruvayur-temple,Guruvayoor,alias,p41-temples,Guruvayur Temple
+p41-south-temples,p41-south-temples-chottanikkara-bhagavathy-temple,Chottanikkara,alias,p41-temples,Chottanikkara Bhagavathy Temple
+p41-south-temples,p41-south-temples-kukke-subramanya-temple,Kukke Subramanya,alias,p41-temples,Kukke Subramanya Temple
+p41-south-temples,p41-south-temples-srisailam-mallikarjuna-temple,Srisailam,alias,p41-temples,Srisailam Mallikarjuna Temple
+p41-south-temples,p41-south-temples-yadadri-lakshmi-narasimha-temple,Yadadri,alias,p41-temples,Yadadri Lakshmi Narasimha Temple
+p41-south-temples,p41-south-temples-simhachalam-temple,Simhachalam,alias,p41-temples,Simhachalam Temple
+p41-south-temples,p41-south-temples-kanchi-kamakshi-temple,Kamakshi Amman,alias,p41-temples,Kanchi Kamakshi Temple
+religion-tamil-temples,religion-tamil-temples-nataraja-temple,Chidambaram Nataraja,alias,tn-tourism-hills,Nataraja Temple
+religion-tamil-temples,religion-tamil-temples-kapaleeshwarar-temple,Kapaleeswarar,alias,tn-tourism-hills,Kapaleeshwarar Temple
+religion-tamil-temples,religion-tamil-temples-arunachaleswarar-temple,Thiruvannamalai,alias,tn-tourism-hills,Arunachaleswarar Temple
+p41-south-temples,p41-south-temples-marudhamalai-murugan-temple,Marudhamalai Murugan Temple,canonical,culture-tourism-india,Coimbatore Marudhamalai Temple
+p41-south-temples,p41-south-temples-marudhamalai-murugan-temple,Marudhamalai,alias,p41-temples,Marudhamalai Murugan Temple
+p41-south-temples,p41-south-temples-marudhamalai-murugan-temple,Maruthamalai,alias,p41-temples,Marudhamalai Murugan Temple
+p41-south-temples,p41-south-temples-marudhamalai-murugan-temple,Marudhamalai kovil,alias,p41-temples,Marudhamalai Murugan Temple
+p41-south-temples,p41-south-temples-marudhamalai-murugan-temple,Maruthamalai Murugan kovil,alias,p41-temples,Marudhamalai Murugan Temple
+p41-south-temples,p41-south-temples-perur-pateeswarar-temple,Perur Pateeswarar Temple,canonical,culture-tourism-india,Coimbatore Perur Pateeswarar Temple
+p41-south-temples,p41-south-temples-perur-pateeswarar-temple,Perur Patteeswarar,alias,p41-temples,Perur Pateeswarar Temple
+p41-south-temples,p41-south-temples-perur-pateeswarar-temple,Perur Patteeswarar kovil,alias,p41-temples,Perur Pateeswarar Temple
+p41-south-temples,p41-south-temples-perur-pateeswarar-temple,Perur Shiva temple,alias,p41-temples,Perur Pateeswarar Temple
+p41-south-temples,p41-south-temples-dhyanalinga-temple,Dhyanalinga Temple,canonical,culture-tourism-india,Coimbatore Isha yoga centre Dhyanalinga shrine
+p41-south-temples,p41-south-temples-dhyanalinga-temple,Isha Dhyanalinga,alias,p41-temples,Dhyanalinga Temple
+p41-south-temples,p41-south-temples-dhyanalinga-temple,Dhyanalinga Isha,alias,p41-temples,Dhyanalinga Temple
+p41-south-temples,p41-south-temples-kanchi-kailasanathar-temple,Kanchi Kailasanathar Temple,canonical,culture-tourism-india,Kanchipuram Kailasanatha Temple
+p41-south-temples,p41-south-temples-kanchi-kailasanathar-temple,Kanchi Kailasanathar,alias,p41-temples,Kanchi Kailasanathar Temple
+p41-south-temples,p41-south-temples-kanchi-kailasanathar-temple,Kailasanatha Temple Kanchipuram,alias,p41-temples,Kanchi Kailasanathar Temple
+p41-south-temples,p41-south-temples-ucchi-pillayar-temple,Ucchi Pillayar Temple,canonical,culture-tourism-india,Tiruchirappalli Rockfort temple
+p41-south-temples,p41-south-temples-ucchi-pillayar-temple,Rockfort Ucchi Pillayar,alias,p41-temples,Ucchi Pillayar Temple
+p41-south-temples,p41-south-temples-ucchi-pillayar-temple,Ucchi Pillaiyar,alias,p41-temples,Ucchi Pillayar Temple
+p41-south-temples,p41-south-temples-ucchi-pillayar-temple,Uchi Pillayar kovil,alias,p41-temples,Ucchi Pillayar Temple
+religion-tamil-temples,religion-tamil-temples-marudhamalai-murugan-temple,Marudhamalai Murugan Temple,canonical,culture-tourism-india,Coimbatore Marudhamalai Temple
+religion-tamil-temples,religion-tamil-temples-marudhamalai-murugan-temple,Marudhamalai,alias,tn-tourism-hills,Marudhamalai Murugan Temple
+religion-tamil-temples,religion-tamil-temples-marudhamalai-murugan-temple,Maruthamalai,alias,tn-tourism-hills,Marudhamalai Murugan Temple
+religion-tamil-temples,religion-tamil-temples-marudhamalai-murugan-temple,Marudhamalai kovil,alias,tn-tourism-hills,Marudhamalai Murugan Temple
+religion-tamil-temples,religion-tamil-temples-marudhamalai-murugan-temple,Maruthamalai Murugan kovil,alias,tn-tourism-hills,Marudhamalai Murugan Temple
+religion-tamil-temples,religion-tamil-temples-perur-pateeswarar-temple,Perur Pateeswarar Temple,canonical,culture-tourism-india,Coimbatore Perur Pateeswarar Temple
+religion-tamil-temples,religion-tamil-temples-perur-pateeswarar-temple,Perur Patteeswarar,alias,tn-tourism-hills,Perur Pateeswarar Temple
+religion-tamil-temples,religion-tamil-temples-perur-pateeswarar-temple,Perur Patteeswarar kovil,alias,tn-tourism-hills,Perur Pateeswarar Temple
+religion-tamil-temples,religion-tamil-temples-perur-pateeswarar-temple,Perur Shiva temple,alias,tn-tourism-hills,Perur Pateeswarar Temple
+religion-tamil-temples,religion-tamil-temples-dhyanalinga-temple,Dhyanalinga Temple,canonical,culture-tourism-india,Coimbatore Isha yoga centre Dhyanalinga shrine
+religion-tamil-temples,religion-tamil-temples-dhyanalinga-temple,Isha Dhyanalinga,alias,tn-tourism-hills,Dhyanalinga Temple
+religion-tamil-temples,religion-tamil-temples-dhyanalinga-temple,Dhyanalinga Isha,alias,tn-tourism-hills,Dhyanalinga Temple
+religion-tamil-temples,religion-tamil-temples-kanchi-kailasanathar-temple,Kanchi Kailasanathar Temple,canonical,culture-tourism-india,Kanchipuram Kailasanatha Temple
+religion-tamil-temples,religion-tamil-temples-kanchi-kailasanathar-temple,Kanchi Kailasanathar,alias,tn-tourism-hills,Kanchi Kailasanathar Temple
+religion-tamil-temples,religion-tamil-temples-kanchi-kailasanathar-temple,Kailasanatha Temple Kanchipuram,alias,tn-tourism-hills,Kanchi Kailasanathar Temple
+religion-tamil-temples,religion-tamil-temples-ucchi-pillayar-temple,Ucchi Pillayar Temple,canonical,culture-tourism-india,Tiruchirappalli Rockfort temple
+religion-tamil-temples,religion-tamil-temples-ucchi-pillayar-temple,Rockfort Ucchi Pillayar,alias,tn-tourism-hills,Ucchi Pillayar Temple
+religion-tamil-temples,religion-tamil-temples-ucchi-pillayar-temple,Ucchi Pillaiyar,alias,tn-tourism-hills,Ucchi Pillayar Temple
+religion-tamil-temples,religion-tamil-temples-ucchi-pillayar-temple,Uchi Pillayar kovil,alias,tn-tourism-hills,Ucchi Pillayar Temple
+religion-tamil-temples,religion-tamil-temples-ekambareswarar-temple,Ekambareswarar Temple,canonical,culture-tourism-india,Kanchipuram Ekambareswarar temple
+religion-tamil-temples,religion-tamil-temples-ekambareswarar-temple,Ekambareswarar,alias,tn-tourism-hills,Ekambareswarar Temple
+religion-tamil-temples,religion-tamil-temples-ekambareswarar-temple,Ekambaranathar,alias,tn-tourism-hills,Ekambareswarar Temple
+religion-tamil-temples,religion-tamil-temples-ekambareswarar-temple,Ekambaranathar temple,alias,tn-tourism-hills,Ekambareswarar Temple
+religion-tamil-temples,religion-tamil-temples-kamakshi-amman-temple-kanchipuram,Kamakshi Amman Temple Kanchipuram,canonical,culture-tourism-india,Kanchipuram Kamakshi temple
+religion-tamil-temples,religion-tamil-temples-kamakshi-amman-temple-kanchipuram,Kamakshi Amman,alias,tn-tourism-hills,Kamakshi Amman Temple Kanchipuram
+religion-tamil-temples,religion-tamil-temples-kamakshi-amman-temple-kanchipuram,Kanchi Kamakshi,alias,tn-tourism-hills,Kamakshi Amman Temple Kanchipuram
+religion-tamil-temples,religion-tamil-temples-kamakshi-amman-temple-kanchipuram,Kamakshi Amman kovil,alias,tn-tourism-hills,Kamakshi Amman Temple Kanchipuram
+p41-south-dances,p41-south-dances-poikkal-kuthirai-attam,Poikkal Kuthirai,alias,p41-culture,Poikkal kuthirai attam
+p41-south-dances,p41-south-dances-perini-shivatandavam,Perini,alias,p41-culture,Perini shivatandavam
+p41-south-dances,p41-south-dances-lambadi-dance,Lambadi,alias,p41-culture,Lambadi dance
+p41-south-dances,p41-south-dances-lambadi-dance,Lambani dance,alias,p41-culture,Lambadi dance
+p41-south-festivals,p41-south-festivals-avani-avittam,Avani Avittam,canonical,culture-tourism-india,Tamil Hindu observances
+p41-south-festivals,p41-south-festivals-avani-avittam,Upakarma,alias,p41-culture,Avani Avittam
+p41-south-festivals,p41-south-festivals-avani-avittam,Avani avittam festival,alias,p41-culture,Avani Avittam
+culture-harvest-festivals,culture-harvest-festivals-nuakhai,Nuakhai,canonical,culture-tourism-india,Regional harvest festival references
+culture-harvest-festivals,culture-harvest-festivals-wangala,Wangala,canonical,culture-tourism-india,Regional harvest festival references
+culture-harvest-festivals,culture-harvest-festivals-wangala,Wangala festival,alias,india-harvest-festivals,Wangala
+culture-harvest-festivals,culture-harvest-festivals-puthari,Puthari,canonical,culture-tourism-india,Regional harvest festival references
+culture-harvest-festivals,culture-harvest-festivals-puthari,Huthari,alias,india-harvest-festivals,Puthari
+culture-harvest-festivals,culture-harvest-festivals-puthari,Puttari,alias,india-harvest-festivals,Puthari
+culture-harvest-festivals,culture-harvest-festivals-tokhu-emong,Tokhu Emong,canonical,culture-tourism-india,Regional harvest festival references
+culture-harvest-festivals,culture-harvest-festivals-tokhu-emong,Tokhü Emong,alias,india-harvest-festivals,Tokhu Emong
+p4-indian-garments,p4-indian-garments-half-sari,Half saree,alias,phase4-p4-indian-garments,Half sari
+p4-indian-garments,p4-indian-garments-half-sari,Pavadai davani,alias,phase4-p4-indian-garments,Half sari
+p4-indian-garments,p4-indian-garments-gamosa,Gamosa,canonical,culture-gi-2025,63: Gamosa of Assam
+p4-indian-garments,p4-indian-garments-gamosa,Gamusa,alias,phase4-p4-indian-garments,Gamosa
+p4-indian-garments,p4-indian-garments-gamosa,Gamucha,alias,phase4-p4-indian-garments,Gamosa
+p4-indian-garments,p4-indian-garments-gamosa,Assamese Gamosa,alias,phase4-p4-indian-garments,Gamosa
+p4-indian-garments,p4-indian-garments-peshwaz,Peshwaz,canonical,culture-tourism-india,Traditional South Asian dress
+p4-indian-garments,p4-indian-garments-peshwaz,Peshwas,alias,phase4-p4-indian-garments,Peshwaz
+p4-indian-garments,p4-indian-garments-peshwaz,Peshwaj,alias,phase4-p4-indian-garments,Peshwaz
+p42-south-crafts,p42-south-crafts-alleppey-coir,Coir products,alias,p42-crafts,Alleppey coir
+p42-south-crafts,p42-south-crafts-thanjavur-doll,Thanjavur bommai,alias,p42-crafts,Thanjavur doll
+p42-south-crafts,p42-south-crafts-swamimalai-bronze-idols,Swamimalai bronze,alias,p42-crafts,Swamimalai bronze idols
+p42-south-crafts,p42-south-crafts-mahabalipuram-stone-sculpture,Mahabalipuram stone carving,alias,p42-crafts,Mahabalipuram stone sculpture
+p42-south-crafts,p42-south-crafts-kinhal-toys,Kinnal toys,alias,p42-crafts,Kinhal toys
+p42-south-crafts,p42-south-crafts-golu-dolls,Golu dolls,canonical,culture-tourism-india,Traditional festival dolls
+p42-south-crafts,p42-south-crafts-golu-dolls,Kolu bommai,alias,p42-crafts,Golu dolls
+p42-south-crafts,p42-south-crafts-golu-dolls,Golu bommai,alias,p42-crafts,Golu dolls
+p42-south-crafts,p42-south-crafts-golu-dolls,Navaratri dolls,alias,p42-crafts,Golu dolls
+p42-south-forts,p42-south-forts-palakkad-fort,Tipu Sultan Fort Palakkad,alias,p42-tn-forts,Palakkad Fort
+p42-south-forts,p42-south-forts-palakkad-fort,Tipu Fort Palakkad,alias,p42-tn-forts,Palakkad Fort
+p42-south-forts,p42-south-forts-bangalore-fort,Bangalore Fort,canonical,culture-tourism-india,Bengaluru Fort
+p42-south-forts,p42-south-forts-bangalore-fort,Bengaluru Fort,alias,p42-tn-forts,Bangalore Fort
+p42-south-forts,p42-south-forts-bangalore-fort,Bangalore Pete Fort,alias,p42-tn-forts,Bangalore Fort
+p42-south-forts,p42-south-forts-kondapalli-fort,Kondapalli Fort,canonical,culture-tourism-india,Guntur Kondapalli Fort
+p42-south-forts,p42-south-forts-kondapalli-fort,Kondapalli Kota,alias,p42-tn-forts,Kondapalli Fort
+p42-south-forts,p42-south-forts-kondapalli-fort,Kondapalli Qila,alias,p42-tn-forts,Kondapalli Fort
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-rumtek-monastery,Rumtek,alias,culture-asi-2024,Rumtek Monastery
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-ratnagiri-buddhist-site,Ratnagiri Odisha,alias,culture-asi-2024,Ratnagiri Buddhist site
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-sankaram-buddhist-site,Bojjana Konda,alias,culture-asi-2024,Sankaram Buddhist site
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-ellora-caves,Ellora Caves,canonical,culture-tourism-india,Ellora Buddhist caves
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-ellora-caves,Ellora,alias,culture-asi-2024,Ellora Caves
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-nagarjunakonda-buddhist-site,Nagarjunakonda Buddhist site,canonical,culture-tourism-india,Guntur Nagarjunakonda
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-nagarjunakonda-buddhist-site,Nagarjunakonda,alias,culture-asi-2024,Nagarjunakonda Buddhist site
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-nagarjunakonda-buddhist-site,Nagarjunakhonda,alias,culture-asi-2024,Nagarjunakonda Buddhist site
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-udayagiri-buddhist-site-odisha,Udayagiri Buddhist site Odisha,canonical,culture-tourism-india,Odisha Diamond Triangle Buddhist site
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-udayagiri-buddhist-site-odisha,Udayagiri Odisha Buddhist site,alias,culture-asi-2024,Udayagiri Buddhist site Odisha
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-udayagiri-buddhist-site-odisha,Udayagiri Buddhist ruins,alias,culture-asi-2024,Udayagiri Buddhist site Odisha
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-thiksey-monastery,Thiksey Monastery,canonical,culture-tourism-india,Ladakh Thiksey monastery
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-thiksey-monastery,Thiksey,alias,culture-asi-2024,Thiksey Monastery
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-thiksey-monastery,Thikse,alias,culture-asi-2024,Thiksey Monastery
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-hemis-monastery,Hemis Monastery,canonical,culture-tourism-india,Ladakh Hemis monastery
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-hemis-monastery,Hemis,alias,culture-asi-2024,Hemis Monastery
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-hemis-monastery,Hamis Gompha,alias,culture-asi-2024,Hemis Monastery
+culture-indian-embroidery,culture-indian-embroidery-toda-embroidery,Toda,alias,culture-gi-2025,Toda embroidery
+culture-indian-embroidery,culture-indian-embroidery-sujini-embroidery,Sujani,alias,culture-gi-2025,Sujini embroidery
+culture-indian-embroidery,culture-indian-embroidery-chikankari,Chikankari work,alias,culture-gi-2025,Chikankari
+culture-indian-embroidery,culture-indian-embroidery-gota-patti,Gota Patti,canonical,culture-tourism-india,Named regional embroidery technique
+culture-indian-embroidery,culture-indian-embroidery-gota-patti,Gota patti embroidery,alias,culture-gi-2025,Gota Patti
+culture-indian-embroidery,culture-indian-embroidery-gota-patti,Gota work,alias,culture-gi-2025,Gota Patti
+culture-indian-embroidery,culture-indian-embroidery-rabari-embroidery,Rabari embroidery,canonical,culture-tourism-india,Named regional embroidery technique
+culture-indian-embroidery,culture-indian-embroidery-rabari-embroidery,Rabari work,alias,culture-gi-2025,Rabari embroidery
+culture-indian-embroidery,culture-indian-embroidery-banjara-embroidery,Banjara embroidery,canonical,culture-tourism-india,Named regional embroidery technique
+culture-indian-embroidery,culture-indian-embroidery-banjara-embroidery,Banjara work,alias,culture-gi-2025,Banjara embroidery
+culture-indian-embroidery,culture-indian-embroidery-mirror-work,Mirror work,canonical,culture-tourism-india,Named regional embroidery technique
+culture-indian-embroidery,culture-indian-embroidery-mirror-work,Shisha embroidery,alias,culture-gi-2025,Mirror work
+culture-indian-embroidery,culture-indian-embroidery-mirror-work,Abhla Bharat,alias,culture-gi-2025,Mirror work
+culture-indian-painting,culture-indian-painting-pahari-painting,Pahari,alias,culture-gi-2025,Pahari painting
+culture-indian-painting,culture-indian-painting-kangra-painting,Kangra,alias,culture-gi-2025,Kangra painting
+culture-indian-painting,culture-indian-painting-basohli-painting,Basholi,alias,culture-gi-2025,Basohli painting
+culture-indian-painting,culture-indian-painting-basohli-painting,Basohli,alias,culture-gi-2025,Basohli painting
+culture-indian-painting,culture-indian-painting-pithora-painting,Pithora,alias,culture-gi-2025,Pithora painting
+culture-indian-painting,culture-indian-painting-cheriyal-painting,Cheriyal,alias,culture-gi-2025,Cheriyal painting
+culture-indian-painting,culture-indian-painting-cheriyal-painting,Cherial,alias,culture-gi-2025,Cheriyal painting
+culture-indian-painting,culture-indian-painting-manjusha-art,Manjusha,alias,culture-gi-2025,Manjusha art
+culture-indian-painting,culture-indian-painting-sohrai-khovar-painting,Sohrai,alias,culture-gi-2025,Sohrai-Khovar painting
+culture-indian-painting,culture-indian-painting-sohrai-khovar-painting,Khovar,alias,culture-gi-2025,Sohrai-Khovar painting
+culture-indian-painting,culture-indian-painting-kerala-mural-painting,Kerala mural,alias,culture-gi-2025,Kerala mural painting
+culture-indian-palaces,culture-indian-palaces-hill-palace-tripunithura,Hill Palace Tripunithura,canonical,culture-tourism-india,Named historic palace destination
+culture-indian-palaces,culture-indian-palaces-hill-palace-tripunithura,Hill Palace,alias,culture-asi-2024,Hill Palace Tripunithura
+culture-indian-palaces,culture-indian-palaces-hill-palace-tripunithura,Tripunithura Hill Palace,alias,culture-asi-2024,Hill Palace Tripunithura
+culture-indian-palaces,culture-indian-palaces-jai-vilas-palace,Jai Vilas Palace,canonical,culture-tourism-india,Named historic palace destination
+culture-indian-palaces,culture-indian-palaces-jai-vilas-palace,Jai Vilas Mahal,alias,culture-asi-2024,Jai Vilas Palace
+culture-indian-palaces,culture-indian-palaces-jai-vilas-palace,Jay Vilas Palace,alias,culture-asi-2024,Jai Vilas Palace
+culture-indian-palaces,culture-indian-palaces-jhargram-palace,Jhargram Palace,canonical,culture-tourism-india,Named historic palace destination
+culture-indian-palaces,culture-indian-palaces-jhargram-palace,Jhargram Raj Palace,alias,culture-asi-2024,Jhargram Palace
+culture-indian-palaces,culture-indian-palaces-ujjayanta-palace,Ujjayanta Palace,canonical,culture-tourism-india,Named historic palace destination
+culture-indian-palaces,culture-indian-palaces-ujjayanta-palace,Ujjayanta Mahal,alias,culture-asi-2024,Ujjayanta Palace
+culture-indian-pottery,culture-indian-pottery-chunar-glazed-pottery,Chunar pottery,alias,culture-gi-2025,Chunar glazed pottery
+culture-indian-pottery,culture-indian-pottery-ayyanar-terracotta,Ayyanar terracotta,canonical,culture-tourism-india,Tamil Nadu terracotta votive horse tradition
+culture-indian-pottery,culture-indian-pottery-ayyanar-terracotta,Aiyanar horses,alias,culture-gi-2025,Ayyanar terracotta
+culture-indian-pottery,culture-indian-pottery-ayyanar-terracotta,Ayyanar terracotta horses,alias,culture-gi-2025,Ayyanar terracotta
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-bhaja-caves,Bhaja,alias,culture-asi-2024,Bhaja Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-karla-caves,Karla,alias,culture-asi-2024,Karla Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-karla-caves,Karle,alias,culture-asi-2024,Karla Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-udayagiri-and-khandagiri-caves-odisha,Udayagiri Khandagiri,alias,culture-asi-2024,Udayagiri and Khandagiri Caves Odisha
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-barabar-caves,Barabar,alias,culture-asi-2024,Barabar Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-barabar-caves,Lomas Rishi,alias,culture-asi-2024,Barabar Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-bedse-caves,Bedse,alias,culture-asi-2024,Bedse Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-jogeshwari-caves,Jogeshwari,alias,culture-asi-2024,Jogeshwari Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-mandapeshwar-caves,Mandapeshwar,alias,culture-asi-2024,Mandapeshwar Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-pandavleni-caves,Pandavleni Caves,canonical,culture-tourism-india,Named historic rock-cut caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-pandavleni-caves,Pandavleni,alias,culture-asi-2024,Pandavleni Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-pandavleni-caves,Pandav Lena,alias,culture-asi-2024,Pandavleni Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-pandavleni-caves,Nasik Caves,alias,culture-asi-2024,Pandavleni Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-mahabalipuram-cave-temples,Mahabalipuram cave temples,canonical,culture-tourism-india,Named historic rock-cut caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-mahabalipuram-cave-temples,Mamallapuram cave temples,alias,culture-asi-2024,Mahabalipuram cave temples
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-mahabalipuram-cave-temples,Mahabalipuram rock cut caves,alias,culture-asi-2024,Mahabalipuram cave temples
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-guntupalli-buddhist-caves,Guntupalli Buddhist Caves,canonical,culture-tourism-india,Named historic rock-cut caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-guntupalli-buddhist-caves,Guntupalli,alias,culture-asi-2024,Guntupalli Buddhist Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-bojjannakonda-caves,Bojjannakonda Caves,canonical,culture-tourism-india,Named historic rock-cut caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-bojjannakonda-caves,Bojjannakonda,alias,culture-asi-2024,Bojjannakonda Caves
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-bojjannakonda-caves,Bojjana Konda,alias,culture-asi-2024,Bojjannakonda Caves
+culture-stepwells,culture-stepwells-adalaj-stepwell,Adalaj vav,alias,culture-asi-2024,Adalaj Stepwell
+culture-stepwells,culture-stepwells-dada-harir-stepwell,Dada Harir vav,alias,culture-asi-2024,Dada Harir Stepwell
+culture-mosques,culture-mosques-jama-masjid-bijapur,Jamia Masjid Bijapur,alias,culture-asi-2024,Jama Masjid Bijapur
+culture-churches,culture-churches-st-john-church-kolkata,St John Kolkata,alias,culture-asi-2024,St John Church Kolkata
+culture-churches,culture-churches-st-augustine-church-goa,St Augustine Goa,alias,culture-asi-2024,St Augustine Church Goa
+culture-gurdwaras,culture-gurdwaras-dukh-nivaran-sahib-patiala,Dukh Nivaran Sahib,alias,culture-tourism-india,Dukh Nivaran Sahib Patiala
+culture-gurdwaras,culture-gurdwaras-ber-sahib-sultanpur-lodhi,Ber Sahib,alias,culture-tourism-india,Ber Sahib Sultanpur Lodhi
+culture-textile-printing,culture-textile-printing-ahmedabad-sodagari-print,Sodagari print,alias,culture-gi-2025,Ahmedabad Sodagari Print
+culture-textile-printing,culture-textile-printing-farrukhabad-prints,Farrukhabad print,alias,culture-gi-2025,Farrukhabad Prints
+culture-metal-crafts,culture-metal-crafts-pembarthi-metal-craft,Pembarthi,alias,culture-gi-2025,Pembarthi Metal Craft
+culture-stone-crafts,culture-stone-crafts-varanasi-soft-stone-jali-work,Varanasi soft stone jali,alias,culture-gi-2025,Varanasi Soft Stone Jali Work
+culture-scripts,culture-scripts-tirhuta,Maithili Tirhuta,alias,culture-unicode-scripts,Tirhuta
+culture-indian-pottery,culture-indian-pottery-khavda-pottery,Khavda pottery,canonical,culture-khavda-pottery,GI application 1482 (not a registration claim)
+culture-indian-pottery,culture-indian-pottery-khavda-pottery,Kutch pottery,alias,culture-khavda-pottery,GI application 1482 (not a registration claim)
+culture-indian-pottery,culture-indian-pottery-khavda-pottery,Khavda painted pottery,alias,culture-khavda-pottery,GI application 1482 (not a registration claim)
+culture-theatre,culture-theatre-burra-katha,Burra Katha,canonical,culture-ccrt-burra,Page 5: Telugu storytelling
+culture-theatre,culture-theatre-burra-katha,Burrakatha,alias,culture-ccrt-burra,Page 5: Telugu storytelling
+culture-theatre,culture-theatre-burra-katha,Burra kathaa,alias,culture-ccrt-burra,Page 5: Telugu storytelling
+culture-theatre,culture-theatre-harikatha,Harikatha,canonical,culture-ignca-harikatha,Narrative art performance
+culture-theatre,culture-theatre-harikatha,Hari katha,alias,culture-ignca-harikatha,Narrative art performance
+culture-theatre,culture-theatre-harikatha,Katha Keertana,alias,culture-ignca-harikatha,Narrative art performance
+culture-theatre,culture-theatre-harikatha,Katha Kirtana,alias,culture-ignca-harikatha,Narrative art performance
+p4-indian-dances,p4-indian-dances-poikkal-kuthirai-attam,Dummy horse dance,alias,phase4-p4-indian-dances,Poikkal kuthirai attam
+p4-indian-dances,p4-indian-dances-poikkal-kuthirai-attam,Dummy horse attam,alias,phase4-p4-indian-dances,Poikkal kuthirai attam
+p41-south-dances,p41-south-dances-kummi,Kummi attam,alias,p41-culture,Kummi
+p42-south-crafts,p42-south-crafts-thanjavur-doll,Thanjavur dancing doll,alias,p42-crafts,Thanjavur doll
+p42-south-crafts,p42-south-crafts-thanjavur-doll,Tanjore dancing doll,alias,p42-crafts,Thanjavur doll
+p42-south-forts,p42-south-forts-bekal-fort,Bekal Kotta,alias,p42-tn-forts,Bekal Fort
+p42-south-forts,p42-south-forts-bekal-fort,Bekal kotta fort,alias,p42-tn-forts,Bekal Fort
+religion-vishnu-avatars,religion-vishnu-avatars-matsya,Matsyavatar,alias,dashavatara-museum,Matsya
+religion-vishnu-avatars,religion-vishnu-avatars-matsya,Matsya avatar,alias,dashavatara-museum,Matsya
+religion-vishnu-avatars,religion-vishnu-avatars-matsya,Matsya avataram,alias,dashavatara-museum,Matsya
+religion-vishnu-avatars,religion-vishnu-avatars-kurma,Kurma avatar,alias,dashavatara-museum,Kurma
+religion-vishnu-avatars,religion-vishnu-avatars-kurma,Kurmavatar,alias,dashavatara-museum,Kurma
+religion-vishnu-avatars,religion-vishnu-avatars-kurma,Kurma avataram,alias,dashavatara-museum,Kurma
+culture-indian-pottery,culture-indian-pottery-longpi-pottery,Manipur black pottery,alias,culture-gap-longpi,Longpi pottery
+culture-indian-rock-cut-caves,culture-indian-rock-cut-caves-pitalkhora-caves,Pitalkhora,alias,culture-asi-2024,Pitalkhora Caves
+culture-gurdwaras,culture-gurdwaras-kesgarh-sahib,Gurdwara Sri Kesgarh Sahib,alias,culture-tourism-india,Kesgarh Sahib
+culture-gurdwaras,culture-gurdwaras-kesgarh-sahib,Takht Sri Kesgarh Sahib,alias,culture-tourism-india,Kesgarh Sahib
+culture-gurdwaras,culture-gurdwaras-kesgarh-sahib,Keshgarh Sahib,alias,culture-tourism-india,Kesgarh Sahib
+culture-textile-printing,culture-textile-printing-kalamkari,Kalamkari block printing,alias,culture-tourism-india,Kalamkari
+culture-wood-crafts,culture-wood-crafts-channapatna-toys,Channapatna lacquer toys,alias,culture-gi-2025,Channapatna Toys
+culture-wood-crafts,culture-wood-crafts-channapatna-toys,Channapatna lacquerware,alias,culture-gi-2025,Channapatna Toys
+culture-wood-crafts,culture-wood-crafts-kinhal-toys,Kinhal craft,alias,culture-gi-2025,Kinhal Toys
+culture-wood-crafts,culture-wood-crafts-kinhal-toys,Kinnal craft,alias,culture-gi-2025,Kinhal Toys
+culture-scripts,culture-scripts-modi,Modi lipi,alias,culture-unicode-scripts,Modi
+culture-dynasties,culture-dynasties-eastern-ganga,Ganga dynasty of Odisha,alias,culture-history-chronology,Eastern Ganga
+culture-dynasties,culture-dynasties-eastern-ganga,Eastern Ganga dynasty,alias,culture-history-chronology,Eastern Ganga
+culture-unesco-sites,culture-unesco-sites-group-of-monuments-at-mahabalipuram,Mahabalipuram monuments,alias,culture-unesco-wh,Group of Monuments at Mahabalipuram
+culture-unesco-sites,culture-unesco-sites-group-of-monuments-at-mahabalipuram,Mamallapuram monuments,alias,culture-unesco-wh,Group of Monuments at Mahabalipuram
+p41-south-temples,p41-south-temples-bannari-amman-temple,Bannari Amman Temple,canonical,culture-erode-temples,Bannari Amman temple
+p41-south-temples,p41-south-temples-bannari-amman-temple,Bannari temple,alias,culture-erode-temples,Bannari Amman Temple
+p41-south-temples,p41-south-temples-bannari-amman-temple,Bannari Amman kovil,alias,culture-erode-temples,Bannari Amman Temple
+p41-south-temples,p41-south-temples-koodal-azhagar-temple,Koodal Azhagar Temple,canonical,culture-madurai-koodal,Official tourism video on Koodal Azhagar Perumal temple
+p41-south-temples,p41-south-temples-koodal-azhagar-temple,Koodal Alagar temple,alias,culture-madurai-koodal,Koodal Azhagar Temple
+p41-south-temples,p41-south-temples-koodal-azhagar-temple,Koodal Azhagar Perumal temple,alias,culture-madurai-koodal,Koodal Azhagar Temple
+religion-tamil-temples,religion-tamil-temples-bannari-amman-temple,Bannari Amman Temple,canonical,culture-erode-temples,Bannari Amman temple
+religion-tamil-temples,religion-tamil-temples-bannari-amman-temple,Bannari temple,alias,culture-erode-temples,Bannari Amman Temple
+religion-tamil-temples,religion-tamil-temples-bannari-amman-temple,Bannari Amman kovil,alias,culture-erode-temples,Bannari Amman Temple
+religion-tamil-temples,religion-tamil-temples-koodal-azhagar-temple,Koodal Azhagar Temple,canonical,culture-madurai-koodal,Official tourism video on Koodal Azhagar Perumal temple
+religion-tamil-temples,religion-tamil-temples-koodal-azhagar-temple,Koodal Alagar temple,alias,culture-madurai-koodal,Koodal Azhagar Temple
+religion-tamil-temples,religion-tamil-temples-koodal-azhagar-temple,Koodal Azhagar Perumal temple,alias,culture-madurai-koodal,Koodal Azhagar Temple
+p42-south-forts,p42-south-forts-bhongir-fort,Bhongir Fort,canonical,culture-bhongir,Bhongir historic fort
+p42-south-forts,p42-south-forts-bhongir-fort,Bhuvanagiri Fort,alias,culture-bhongir,Bhongir Fort
+p42-south-forts,p42-south-forts-bhongir-fort,Bhongir Kota,alias,culture-bhongir,Bhongir Fort
+p42-south-forts,p42-south-forts-bhongir-fort,Bhongir Killa,alias,culture-bhongir,Bhongir Fort
+p41-south-sarees,p41-south-sarees-koorainadu-saree,Koorainadu saree,canonical,culture-koorainadu,Koorainadu handloom tradition
+p41-south-sarees,p41-south-sarees-koorainadu-saree,Koorainadu sari,alias,culture-koorainadu,Koorainadu saree
+p41-south-sarees,p41-south-sarees-koorainadu-saree,Koorainadu pattu,alias,culture-koorainadu,Koorainadu saree
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-bharhut-stupa,Bharhut Stupa,canonical,culture-bharhut,Bharhut stupa
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-bharhut-stupa,Bharhut,alias,culture-bharhut,Bharhut Stupa
+culture-indian-buddhist-sites,culture-indian-buddhist-sites-bharhut-stupa,Barhut Stupa,alias,culture-bharhut,Bharhut Stupa
+culture-indian-palaces,culture-indian-palaces-lalgarh-palace,Lalgarh Palace,canonical,culture-lalgarh,Lalgarh Palace Bikaner
+culture-indian-palaces,culture-indian-palaces-lalgarh-palace,Lalgarh Mahal,alias,culture-lalgarh,Lalgarh Palace
+culture-indian-palaces,culture-indian-palaces-lalgarh-palace,Lallgarh Palace,alias,culture-lalgarh,Lalgarh Palace
+culture-stepwells,culture-stepwells-panna-meena-ka-kund,Panna Meena ka Kund,canonical,culture-panna-meena,Panna Meena ka Kund
+culture-stepwells,culture-stepwells-panna-meena-ka-kund,Panna Meena Kund,alias,culture-panna-meena,Panna Meena ka Kund
+culture-stepwells,culture-stepwells-panna-meena-ka-kund,Panna Meena stepwell,alias,culture-panna-meena,Panna Meena ka Kund
+culture-churches,culture-churches-santa-cruz-basilica-kochi,Santa Cruz Basilica Kochi,canonical,culture-santa-cruz,Santa Cruz Basilica Fort Kochi
+culture-churches,culture-churches-santa-cruz-basilica-kochi,Santa Cruz Basilica,alias,culture-santa-cruz,Santa Cruz Basilica Kochi
+culture-churches,culture-churches-santa-cruz-basilica-kochi,Santa Cruz Cathedral Basilica,alias,culture-santa-cruz,Santa Cruz Basilica Kochi
+culture-jain-sites,culture-jain-sites-dharmanath-jain-temple-kochi,Dharmanath Jain Temple Kochi,canonical,culture-dharmanath,Dharmanath Jain temple Mattancherry
+culture-jain-sites,culture-jain-sites-dharmanath-jain-temple-kochi,Mattancherry Jain Temple,alias,culture-dharmanath,Dharmanath Jain Temple Kochi
+culture-jain-sites,culture-jain-sites-dharmanath-jain-temple-kochi,Dharmanath Jain temple Mattancherry,alias,culture-dharmanath,Dharmanath Jain Temple Kochi
+culture-textile-printing,culture-textile-printing-leheriya,Leheriya,canonical,culture-leheriya,Lehriya resist-dye technique
+culture-textile-printing,culture-textile-printing-leheriya,Lehariya,alias,culture-leheriya,Leheriya
+culture-textile-printing,culture-textile-printing-leheriya,Lehriya,alias,culture-leheriya,Leheriya
+culture-textile-printing,culture-textile-printing-leheriya,Lahariya,alias,culture-leheriya,Leheriya
+culture-dynasties,culture-dynasties-eastern-chalukyas,Eastern Chalukyas,canonical,culture-chalukya-deccan,Dynasties of Deccan and South India
+culture-dynasties,culture-dynasties-eastern-chalukyas,Vengi Chalukyas,alias,culture-chalukya-deccan,Eastern Chalukyas
+culture-dynasties,culture-dynasties-eastern-chalukyas,Eastern Chalukya dynasty,alias,culture-chalukya-deccan,Eastern Chalukyas
+culture-theatre,culture-theatre-oggu-katha,Oggu Katha,canonical,culture-ccrt-burra,Folk storytelling and performance traditions
+culture-theatre,culture-theatre-oggu-katha,Oggu kathaa,alias,culture-ccrt-burra,Oggu Katha

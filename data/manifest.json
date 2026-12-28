@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-27",
+  "snapshot_date": "2026-12-28",
   "sources": {
     "tn-government": {
       "url": "https://www.tn.gov.in/district_list.php",
@@ -2132,6 +2132,156 @@
       "publisher": "TRIFED, Ministry of Tribal Affairs",
       "kind": "official_reference",
       "note": "Selected factual name and identity verified during obvious-answer gap review, 27 December 2026."
+    },
+    "culture-unesco-wh": {
+      "url": "https://whc.unesco.org/en/statesparties/IN",
+      "publisher": "UNESCO World Heritage Centre",
+      "kind": "reference",
+      "note": "Cultural properties, observed 28 December 2026; group and component names share one property."
+    },
+    "culture-ccrt-theatre": {
+      "url": "https://ccrtindia.gov.in/publication-and-audio-visual-productions/cultural-packages/",
+      "publisher": "CCRT",
+      "kind": "reference",
+      "note": "Indian traditional theatre lists; selected names only."
+    },
+    "culture-ccrt-puppets": {
+      "url": "https://ccrtindia.gov.in/scholarship-fellowship/scheme-for-scholarships-to-young-artistes/",
+      "publisher": "CCRT",
+      "kind": "reference",
+      "note": "Indicative list of folk arts; puppet theatre section."
+    },
+    "culture-unicode-scripts": {
+      "url": "https://www.unicode.org/versions/Unicode17.0.0/",
+      "publisher": "Unicode Consortium",
+      "kind": "reference",
+      "note": "Core specification, South and Central Asia script chapters; selected independently normalized names."
+    },
+    "culture-history-chronology": {
+      "url": "https://www.clearias.com/indian-history-chronology/",
+      "publisher": "ClearIAS",
+      "kind": "reference",
+      "note": "Chronology and names; supplementary educational reference, independently curated historical identities."
+    },
+    "culture-jewellery-ncert": {
+      "url": "https://www.drishtiias.com/images/pdf/NCERT-Class-11-Heritage-Crafts.pdf",
+      "publisher": "NCERT (textbook hosted by Drishti IAS)",
+      "kind": "reference",
+      "note": "Heritage Crafts, chapter 5 Jewellery; factual traditional ornament names, not reproducing passages."
+    },
+    "culture-hindu-texts": {
+      "url": "https://www.khanacademy.org/humanities/art-asia/beginners-guide-asian-culture/hindu-art-culture/a/principal-texts-of-hinduism",
+      "publisher": "Khan Academy",
+      "kind": "reference",
+      "note": "Principal texts of Hinduism; broad reference, selected names independently curated."
+    },
+    "culture-martial-pib": {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2036941&lang=2&reg=3",
+      "publisher": "Press Information Bureau",
+      "kind": "reference",
+      "note": "Khelo India indigenous games, selected martial arts."
+    },
+    "culture-martial-sai": {
+      "url": "https://sportsauthorityofindia.gov.in/sai_new/public/assets/uploads/news/1753865741_LOK%20SABHA%20UNSTARRED%20QUESTION%20NO.%202%20FOR%2003022025%20REGARDING.pdf",
+      "publisher": "Sports Authority of India",
+      "kind": "reference",
+      "note": "Parliamentary replies on indigenous games and martial arts."
+    },
+    "culture-martial-craft": {
+      "url": "https://handicrafts.gov.in/CmsUpload/18112025011157DCH%20Strategy%20Document.pdf",
+      "publisher": "Development Commissioner Handicrafts",
+      "kind": "reference",
+      "note": "Traditional martial forms section."
+    },
+    "culture-tourism-india": {
+      "url": "https://www.incredibleindia.gov.in/",
+      "publisher": "Ministry of Tourism, Government of India",
+      "kind": "reference",
+      "note": "Named destination and spiritual-site pages; editorially normalized identities."
+    },
+    "culture-khavda-pottery": {
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/1482",
+      "publisher": "IP India",
+      "kind": "reference",
+      "note": "GI application 1482 (not a registration claim)"
+    },
+    "culture-ccrt-burra": {
+      "url": "https://ccrtindia.gov.in/wp-content/fellowship_research_project/TransformationofmythologicalcharactersObservationinNorthCoastalAndhraFolkPerformanceShivaBhagavatham.pdf#page=49",
+      "publisher": "CCRT",
+      "kind": "reference",
+      "note": "Folk storytelling and performance traditions"
+    },
+    "culture-ignca-harikatha": {
+      "url": "https://ignca.gov.in/hi/events/girija-kalyana-set-in-keerthana/",
+      "publisher": "IGNCA",
+      "kind": "reference",
+      "note": "Narrative art performance"
+    },
+    "culture-erode-temples": {
+      "url": "https://erode.nic.in/religious-tourism/",
+      "publisher": "Erode District",
+      "kind": "reference",
+      "note": "Bannari Amman temple"
+    },
+    "culture-madurai-koodal": {
+      "url": "https://www.youtube.com/watch?v=CHaCSJFkDvs",
+      "publisher": "Tamil Nadu Tourism",
+      "kind": "reference",
+      "note": "Official tourism video on Koodal Azhagar Perumal temple"
+    },
+    "culture-bhongir": {
+      "url": "https://www.incredibleindia.gov.in/en/telangana/bhongir",
+      "publisher": "Incredible India",
+      "kind": "reference",
+      "note": "Bhongir historic fort"
+    },
+    "culture-koorainadu": {
+      "url": "https://isha.sadhguru.org/en/outreach/save-the-weave/indian-weaves/koorainadu-sari",
+      "publisher": "Save the Weave",
+      "kind": "reference",
+      "note": "Koorainadu handloom tradition"
+    },
+    "culture-bharhut": {
+      "url": "https://ignca.gov.in/Asi_data/66351.pdf",
+      "publisher": "IGNCA archaeological archive",
+      "kind": "reference",
+      "note": "Bharhut stupa"
+    },
+    "culture-lalgarh": {
+      "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/bikaner/lalgarh-palace.html",
+      "publisher": "Incredible India",
+      "kind": "reference",
+      "note": "Lalgarh Palace Bikaner"
+    },
+    "culture-panna-meena": {
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/panna-meena-ka-kund",
+      "publisher": "Incredible India",
+      "kind": "reference",
+      "note": "Panna Meena ka Kund"
+    },
+    "culture-santa-cruz": {
+      "url": "https://www.incredibleindia.gov.in/en/kerala/kochi/santa-cruz-basilica",
+      "publisher": "Incredible India",
+      "kind": "reference",
+      "note": "Santa Cruz Basilica Fort Kochi"
+    },
+    "culture-dharmanath": {
+      "url": "https://www.keralatourism.org/kochi/jain-temple-mattancherry.php",
+      "publisher": "Kerala Tourism",
+      "kind": "reference",
+      "note": "Dharmanath Jain temple Mattancherry"
+    },
+    "culture-leheriya": {
+      "url": "https://handmadeinrajasthan.rajasthan.gov.in/content/industries/handmadeinrajasthandepartment/artandcraft/textilework/tyeanddyetobereplacedwithbandhejandlehriya.html",
+      "publisher": "Government of Rajasthan",
+      "kind": "reference",
+      "note": "Lehriya resist-dye technique"
+    },
+    "culture-chalukya-deccan": {
+      "url": "https://egyankosh.ac.in/bitstream/123456789/115670/3/Unit-14.pdf",
+      "publisher": "IGNOU eGyanKosh",
+      "kind": "reference",
+      "note": "Dynasties of Deccan and South India"
     }
   },
   "questions": [
@@ -2776,12 +2926,13 @@
       "prompt": "Name a harvest festival celebrated in India.",
       "category": "culture",
       "scope": "India",
-      "expected_answers": 6,
+      "expected_answers": 10,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Established names and alternate spellings count. Missing eligible answers can be reported for review.",
       "source_ids": [
-        "india-harvest-festivals"
+        "india-harvest-festivals",
+        "culture-tourism-india"
       ],
       "suffixes": []
     },
@@ -2792,7 +2943,7 @@
       "scope": "Hindu traditions",
       "expected_answers": 11,
       "as_of": "2026-12-24",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Traditional Dashavatara lists vary: both Buddha and Balarama are accepted.",
       "source_ids": [
         "dashavatara-museum",
@@ -2822,15 +2973,18 @@
       "prompt": "Name a Hindu temple in Tamil Nadu.",
       "category": "religion",
       "scope": "Tamil Nadu",
-      "expected_answers": 61,
+      "expected_answers": 70,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Named Hindu temples in the initial tourism snapshot; report missing eligible temples.",
       "source_ids": [
         "tn-tourism-hills",
         "murugan-six-abodes",
         "srirangam-tourism",
-        "culture-asi-2024"
+        "culture-asi-2024",
+        "culture-tourism-india",
+        "culture-erode-temples",
+        "culture-madurai-koodal"
       ],
       "suffixes": [
         "temple",
@@ -3904,15 +4058,17 @@
       "prompt": "Name a traditional Indian garment.",
       "category": "culture",
       "scope": "General",
-      "expected_answers": 57,
+      "expected_answers": 59,
       "as_of": "2026-12-27",
-      "version": 3,
+      "version": 4,
       "accepted_scope": "Common names and established regional equivalents count; the starter list is not exhaustive.",
       "source_ids": [
         "phase4-p4-indian-garments",
         "p5-cbse-fashion",
         "p41-textiles",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "culture-gi-2025",
+        "culture-tourism-india"
       ],
       "suffixes": [],
       "round_pool": "regional"
@@ -3941,7 +4097,7 @@
       "scope": "General",
       "expected_answers": 93,
       "as_of": "2026-12-27",
-      "version": 3,
+      "version": 4,
       "accepted_scope": "Named Indian classical and folk dance traditions count.",
       "source_ids": [
         "phase4-p4-indian-dances",
@@ -4020,15 +4176,18 @@
       "prompt": "Name a Hindu temple in South India.",
       "category": "religion",
       "scope": "South India",
-      "expected_answers": 119,
+      "expected_answers": 126,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Named temple or unambiguous common name; multiple temples sharing a deity need a location.",
       "source_ids": [
         "p41-temples",
         "p41-tourism",
         "tn-tourism-hills",
-        "culture-asi-2024"
+        "culture-asi-2024",
+        "culture-tourism-india",
+        "culture-erode-temples",
+        "culture-madurai-koodal"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4039,13 +4198,14 @@
       "prompt": "Name a festival celebrated in South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 56,
+      "expected_answers": 57,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Festivals celebrated in southern India, including regional and shared festivals.",
       "source_ids": [
         "p41-culture",
-        "p6-aksharantar"
+        "p6-aksharantar",
+        "culture-tourism-india"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4058,7 +4218,7 @@
       "scope": "South India",
       "expected_answers": 58,
       "as_of": "2026-12-27",
-      "version": 3,
+      "version": 4,
       "accepted_scope": "Classical and regional folk or ritual dance forms of southern India.",
       "source_ids": [
         "p41-culture",
@@ -4092,13 +4252,14 @@
       "prompt": "Name a traditional saree variety from South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 32,
+      "expected_answers": 33,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Named regional weaves or distinct saree styles; not generic colours.",
       "source_ids": [
         "p41-textiles",
-        "culture-gi-2025"
+        "culture-gi-2025",
+        "culture-koorainadu"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4447,9 +4608,9 @@
       "prompt": "Name a fort in South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 55,
+      "expected_answers": 58,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Named historical forts in the five southern states or Puducherry; a palace without a fort does not count.",
       "source_ids": [
         "p42-tn-forts",
@@ -4458,7 +4619,9 @@
         "p42-ap-forts",
         "p42-ka-forts",
         "p41-monuments",
-        "culture-asi-2024"
+        "culture-asi-2024",
+        "culture-tourism-india",
+        "culture-bhongir"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4586,13 +4749,14 @@
       "prompt": "Name a traditional craft from South India.",
       "category": "culture",
       "scope": "South India",
-      "expected_answers": 87,
+      "expected_answers": 88,
       "as_of": "2026-12-27",
-      "version": 2,
+      "version": 3,
       "accepted_scope": "Named South Indian craft, textile, traditional craft product or painting style. Examples of a broader craft tradition count only when regionally identifiable.",
       "source_ids": [
         "p42-crafts",
-        "culture-gi-2025"
+        "culture-gi-2025",
+        "culture-tourism-india"
       ],
       "suffixes": [],
       "round_pool": "regional",
@@ -4983,7 +5147,7 @@
       "scope": "India",
       "expected_answers": 26,
       "as_of": "2026-12-27",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Traditional named Indian painting traditions, not individual painters, generic media or modern art movements.",
       "source_ids": [
         "culture-gi-2025",
@@ -5000,14 +5164,15 @@
       "prompt": "Name a traditional Indian embroidery or applique style.",
       "category": "culture",
       "scope": "India",
-      "expected_answers": 20,
+      "expected_answers": 24,
       "as_of": "2026-12-27",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Named embroidery or applique traditions in India; not generic fabrics, garments, or stitch names without a recognized regional tradition.",
       "source_ids": [
         "culture-gi-2025",
         "culture-gap-aari",
-        "culture-gap-kashida"
+        "culture-gap-kashida",
+        "culture-tourism-india"
       ],
       "suffixes": [],
       "rotation_focus": "india"
@@ -5017,13 +5182,15 @@
       "prompt": "Name a regional Indian pottery or terracotta craft.",
       "category": "culture",
       "scope": "India",
-      "expected_answers": 15,
+      "expected_answers": 17,
       "as_of": "2026-12-27",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "A named regional tradition of pottery, clay work or terracotta; generic ceramics and unnamed clay objects do not count.",
       "source_ids": [
         "culture-gi-2025",
-        "culture-gap-longpi"
+        "culture-gap-longpi",
+        "culture-tourism-india",
+        "culture-khavda-pottery"
       ],
       "suffixes": [],
       "rotation_focus": "india"
@@ -5033,9 +5200,9 @@
       "prompt": "Name a historic palace in India.",
       "category": "culture",
       "scope": "India",
-      "expected_answers": 40,
+      "expected_answers": 45,
       "as_of": "2026-12-27",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Named royal or historic residential palace complexes in India, not forts merely because a palace once stood there. Disambiguate identical palace names by locality.",
       "source_ids": [
         "culture-asi-2024",
@@ -5048,7 +5215,9 @@
         "culture-gap-chowmahalla",
         "culture-gap-nayak-mahal",
         "culture-gap-rambagh",
-        "culture-gap-krishnapuram"
+        "culture-gap-krishnapuram",
+        "culture-tourism-india",
+        "culture-lalgarh"
       ],
       "suffixes": [],
       "rotation_focus": "india"
@@ -5058,9 +5227,9 @@
       "prompt": "Name a historic Buddhist site in India.",
       "category": "culture",
       "scope": "India",
-      "expected_answers": 40,
+      "expected_answers": 46,
       "as_of": "2026-12-27",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Named historic Buddhist monasteries, stupas, cave complexes and archaeological sites in India. Do not count multiple generic structures within one site as separate entities.",
       "source_ids": [
         "culture-asi-2024",
@@ -5069,7 +5238,9 @@
         "culture-gap-rumtek",
         "culture-gap-rajgir-stupa",
         "culture-gap-leh-shanti",
-        "culture-gap-dhauli"
+        "culture-gap-dhauli",
+        "culture-tourism-india",
+        "culture-bharhut"
       ],
       "suffixes": [],
       "rotation_focus": "india"
@@ -5079,14 +5250,301 @@
       "prompt": "Name a historic rock-cut cave complex in India.",
       "category": "culture",
       "scope": "India",
-      "expected_answers": 32,
+      "expected_answers": 36,
       "as_of": "2026-12-27",
-      "version": 1,
+      "version": 2,
       "accepted_scope": "Named historical excavated cave sites and cave temples; not natural caves, and individual caves of a named complex map to that complex only when unambiguous.",
       "source_ids": [
         "culture-asi-2024",
         "p41-monuments",
-        "culture-gap-sittanavasal"
+        "culture-gap-sittanavasal",
+        "culture-tourism-india"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-stepwells",
+      "prompt": "Name a historic stepwell in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 19,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named historic stepwells (baoli, baori, vav); use a place qualifier if a name is shared. Ordinary wells are excluded.",
+      "source_ids": [
+        "culture-asi-2024",
+        "culture-tourism-india",
+        "culture-panna-meena"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-mosques",
+      "prompt": "Name a historic mosque in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 33,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named mosque buildings in India; not standalone tombs, dargahs or forts. Shared names require location.",
+      "source_ids": [
+        "culture-asi-2024",
+        "culture-tourism-india"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-churches",
+      "prompt": "Name a historic church or cathedral in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 27,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named Christian churches, basilicas and cathedrals in India, including historic ruins. Use location for shared names.",
+      "source_ids": [
+        "culture-asi-2024",
+        "culture-tourism-india",
+        "culture-santa-cruz"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-jain-sites",
+      "prompt": "Name a Jain temple or pilgrimage site in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 27,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named Jain worship sites, historic temples, pilgrimage complexes or shrines; individual monuments at a complex may be named separately when distinct.",
+      "source_ids": [
+        "culture-tourism-india",
+        "culture-asi-2024",
+        "culture-dharmanath"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-gurdwaras",
+      "prompt": "Name a Sikh gurdwara in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 25,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named Sikh gurdwaras and Takhts located in India. Use the location for shared names.",
+      "source_ids": [
+        "culture-tourism-india"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-textile-printing",
+      "prompt": "Name an Indian tradition of textile printing, painting or resist dyeing.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 26,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named regional print, painted textile, ikat and resist-dye traditions; plain weave materials and embroidery alone do not count.",
+      "source_ids": [
+        "culture-gi-2025",
+        "culture-tourism-india",
+        "culture-leheriya"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-metal-crafts",
+      "prompt": "Name a traditional Indian metalworking craft.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 23,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named metalworking styles or regional traditions, including cast metal, metal inlay, ornate utensils and filigree.",
+      "source_ids": [
+        "culture-gi-2025",
+        "culture-tourism-india"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-wood-crafts",
+      "prompt": "Name a traditional Indian wooden craft.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 26,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named regional woodcarving, inlay, lacquered woodwork or wooden toy traditions.",
+      "source_ids": [
+        "culture-gi-2025"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-stone-crafts",
+      "prompt": "Name a regional Indian stone carving or stone inlay craft.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 10,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named Indian sculptural or ornamental stone-working traditions, not a building or a raw mineral.",
+      "source_ids": [
+        "culture-gi-2025"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-theatre",
+      "prompt": "Name a traditional Indian theatre or storytelling form.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 25,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named folk, ritual or classical theatrical or performed storytelling traditions; ordinary stories, books and generic acting do not count.",
+      "source_ids": [
+        "culture-ccrt-theatre",
+        "culture-ccrt-burra",
+        "culture-ignca-harikatha"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-puppetry",
+      "prompt": "Name a traditional Indian puppetry form.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 15,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named regional puppet theatre traditions (shadow, string, rod or glove). Not generic puppet types.",
+      "source_ids": [
+        "culture-ccrt-puppets"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-dynasties",
+      "prompt": "Name a historical dynasty that ruled part of India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 66,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Historical ruling dynasties or established ruling houses in the territory of present-day India. Named dynasties, not rulers.",
+      "source_ids": [
+        "culture-history-chronology",
+        "culture-chalukya-deccan"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-rulers",
+      "prompt": "Name a historical ruler of a kingdom or empire in India before 1947.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 85,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Actual reigning rulers of kingdoms or empires that included territory of present-day India; legendary figures and politicians are excluded.",
+      "source_ids": [
+        "culture-history-chronology"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-scripts",
+      "prompt": "Name a writing script used historically or today in India.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 39,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Names of writing systems used in India; language names only count when they also name a script. Latin and perso-Arabic scripts are eligible.",
+      "source_ids": [
+        "culture-unicode-scripts"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-jewellery",
+      "prompt": "Name a type of traditional Indian jewellery.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 36,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named traditional ornaments, including regional names and distinctive historic jewellery styles. Generic accessories that are not jewellery are excluded.",
+      "source_ids": [
+        "culture-jewellery-ncert"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-sacred-texts",
+      "prompt": "Name a Hindu sacred or devotional text.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 60,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named Hindu scriptures, epics and established devotional works. Individual named Vedas, Upanishads and Puranas count; broad unnamed collections do not.",
+      "source_ids": [
+        "culture-hindu-texts"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-martial-arts",
+      "prompt": "Name a traditional Indian martial art or wrestling style.",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 15,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Named Indian martial arts and indigenous wrestling styles, not foreign styles or general fitness activities.",
+      "source_ids": [
+        "culture-martial-pib",
+        "culture-martial-sai",
+        "culture-martial-craft",
+        "culture-tourism-india"
+      ],
+      "suffixes": [],
+      "rotation_focus": "india"
+    },
+    {
+      "id": "culture-unesco-sites",
+      "prompt": "Name a UNESCO cultural World Heritage site in India (through 2026).",
+      "category": "culture",
+      "scope": "India",
+      "expected_answers": 37,
+      "as_of": "2026-12-28",
+      "version": 1,
+      "accepted_scope": "Only cultural properties inscribed through 2026; natural, mixed and tentative sites do not count. A named component of a serial property counts for that property.",
+      "source_ids": [
+        "culture-unesco-wh"
       ],
       "suffixes": [],
       "rotation_focus": "india"

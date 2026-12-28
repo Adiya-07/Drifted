@@ -2,9 +2,9 @@
 
 Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
 
-## Current milestone: Phase 7.7 — Indian culture source review
+## Current milestone: Phase 7.8 — Indian culture 40-prompt beta
 
-The catalog contains 154 date-versioned questions, 11,371 canonical answers and 7,244 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
+The catalog contains 172 date-versioned questions, 12,014 canonical answers and 7,998 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.
 
 | Geography | Answers | Cinema | Answers |
 | --- | ---: | --- | ---: |
@@ -26,6 +26,15 @@ The catalog contains 154 date-versioned questions, 11,371 canonical answers and 
 These new questions use the lead feature director credit, or original music composition (including guest song and background score credits). Producer/writer-only roles, singing-only credits and recycled tracks alone are not eligible. The date and original language filters are explicit. For example, Eega and Naan Ee share one film ID, while Yuva and Aayutha Ezhuthu are separately filmed productions. Kundapura Kannada is included for Ravi Basrur, and feature-length anthology segments are included for Anirudh.
 
 The film answer sets are bounded filmography snapshots, not claims that all real-world film credits have been exhaustively identified. Lead roles, supporting roles, cameos, motion capture and song appearances in features count. Narration-only roles, shorts, documentaries, series, producer-only credits and titles outside the prompt's date/language limits are excluded. Separately filmed language productions with distinct titles are separate entries; approved dub names are aliases.
+
+## Phase 7.8 — Indian culture 40-prompt beta
+
+The culture theme reaches its 40-question inventory target with 2,045
+prompt-specific canonical entries. Eighteen new Explore-only prompts cover
+heritage, performing arts, crafts, history and writing systems. Regional
+aliases and missing entities are expanded without changing frozen snapshots.
+The held-out quality and real-player rarity gates remain open. See
+[coverage report and local voluntary playtest instructions](docs/phase-7.8-culture-coverage.md).
 
 ## Phase 7.7 — Official Indian culture source review
 

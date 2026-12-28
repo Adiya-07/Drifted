@@ -104,8 +104,8 @@ class CultureSourceTests(unittest.TestCase):
 
     def test_cultural_explore_growth_does_not_change_daily_pool(self):
         culture = [q for q in self.q.values() if practice.theme_for(q) == "culture"]
-        self.assertEqual(len(culture), 22)
-        self.assertEqual(sum(len(q["answers"]) for q in culture), 1402)
+        self.assertEqual(len(culture), 40)
+        self.assertEqual(sum(len(q["answers"]) for q in culture), 2045)
         new = [q for q in culture if q["id"].startswith("culture-indian-")]
         self.assertEqual(len(new), 6)
         for q in new:
