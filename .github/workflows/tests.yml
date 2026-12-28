@@ -39,6 +39,8 @@ jobs:
         run: python -m engine audit
       - name: Check frozen culture benchmark
         run: python -m tools.culture_benchmark check
+      - name: Check shadow culture entity migration
+        run: python -m tools.culture_entities check
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
       - name: Check browser modules and score presentation

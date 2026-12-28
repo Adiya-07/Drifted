@@ -489,3 +489,9 @@ adds an answer. The game menu and Explore work without enabling the Lab.
 Before changing the data architecture, run `python -m tools.culture_benchmark check`.
 The frozen Indian Culture regression corpus distinguishes observed behaviour
 from reviewed expectations. See [the benchmark and archive audit guide](docs/phase-8.1-culture-benchmark.md).
+
+### Phase 8.2 — Indian Culture shadow entities
+
+Run `python -m tools.culture_entities check` to validate the four-table
+entity pilot. It preserves all legacy answer IDs, alias scopes and matcher
+results; it does not replace the live catalog. See [the migration guide](docs/phase-8.2-culture-entity-pilot.md).
