@@ -495,3 +495,10 @@ from reviewed expectations. See [the benchmark and archive audit guide](docs/pha
 Run `python -m tools.culture_entities check` to validate the four-table
 entity pilot. It preserves all legacy answer IDs, alias scopes and matcher
 results; it does not replace the live catalog. See [the migration guide](docs/phase-8.2-culture-entity-pilot.md).
+
+### Phase 8.3 — Culture membership review
+
+Use `python -m tools.culture_memberships check` to validate staged membership
+proposals and decisions. `questions`, `find`, `propose`, `review`, `list` and
+`preview` support explicit editorial review and isolated catalog previews.
+No verified proposal enters the live game yet. See [the membership workflow guide](docs/phase-8.3-culture-memberships.md).
