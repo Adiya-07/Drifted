@@ -1,0 +1,22 @@
+{
+  "active_import": false,
+  "candidate_sha256": "5d680e9df1d61a01bee7b53bf755f5ebb40c980f76796f644df8548c8118bff8",
+  "collected_at_utc": "2026-12-28T12:31:53+00:00",
+  "duplicate_application_numbers": [],
+  "expected_count": 684,
+  "exported_records": 684,
+  "goods": {
+    "agricultural": 220,
+    "agriculture": 5,
+    "food stuff": 54,
+    "handicraft": 375,
+    "manufactured": 27,
+    "natural": 3
+  },
+  "input_filename": "State_wise_Registered_GI_of_India.pdf",
+  "input_sha256": "e401f55dc35b29f88f2b984417fdaebd1dcbfe89b93486bd6c6885987d4f50fa",
+  "license": "pending_resource_review",
+  "note": "Every row remains a candidate. Do not redistribute raw extraction before resource-licence review.",
+  "schema_version": "india-source-candidates-v1",
+  "source": "https://ipindia.gov.in/geographical-indications-track-application-list-of-registered-geographical-indications-and-authorised-users-part-a-register-list-of-registered-gi-of-india"
+}

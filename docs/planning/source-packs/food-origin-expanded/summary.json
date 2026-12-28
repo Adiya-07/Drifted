@@ -1,0 +1,51 @@
+{
+  "active_import": false,
+  "ambiguous_keys": 3,
+  "candidate_sha256": "8699403d299c2ac5a6ae1a429fbccb6cccba7c7f901555bcfe11229e2cc43e80",
+  "collected_at_utc": "2026-12-28T12:36:49+00:00",
+  "entity_endpoint": "https://www.wikidata.org/w/api.php",
+  "entity_response_sha256": [
+    "06708a8c8e59da1f1f63d12ad85089ed5f3d1d849e7d8451c30e2d661b3a1ad6",
+    "23530546cc86d8bdb84a1f9eb4f486314624ddc3437a2132b86655919101ba4d",
+    "e5552a0c54ebb59a81fc6cb2b521f1b860a68bfbd61d83fb04f587630b974cb9",
+    "48fac72f556d99f7cf6765726015307c39a48149887d929e2cd7ee52761c0564",
+    "98d9b04b56f8c63bfff70d80fb9f15a69c643055a8fe163c3f1b394ad0a772c8"
+  ],
+  "exhaustive": false,
+  "exported_entities": 204,
+  "language_label_counts": {
+    "as": 41,
+    "bn": 81,
+    "en": 204,
+    "gu": 31,
+    "hi": 115,
+    "kn": 69,
+    "ml": 50,
+    "mr": 26,
+    "or": 41,
+    "pa": 39,
+    "ta": 69,
+    "te": 34,
+    "ur": 27
+  },
+  "license": "CC0",
+  "limit_reached": false,
+  "missing_english_labels": [
+    "Q3196203",
+    "Q124285478",
+    "Q134050772",
+    "Q135266298",
+    "Q135270790",
+    "Q135283413"
+  ],
+  "normalized_keys": 1114,
+  "query": "SELECT DISTINCT ?item WHERE { VALUES ?root { wd:Q746549 wd:Q2095 wd:Q40050 } ?item wdt:P495 wd:Q668; wdt:P31/wdt:P279* ?root. } ORDER BY ?item LIMIT 500",
+  "query_response_sha256": "57341340af2e08ce7781d177f2ba77ca2bbb458d7f1d281d232b7c95dc12b6bb",
+  "recipe": "food-origin-expanded",
+  "requested_limit": 500,
+  "returned_ids": 210,
+  "schema_version": "india-source-candidates-v1",
+  "scope_hint": "Broader Indian-origin food, dish and beverage candidates; verify type, scope and origin",
+  "source": "https://query.wikidata.org/sparql",
+  "theme": "food"
+}

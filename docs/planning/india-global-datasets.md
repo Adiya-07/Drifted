@@ -60,9 +60,9 @@ Wikidata structured data is CC0 and provides a documented [SPARQL service](https
 
 ## Data-first execution
 
-Next: finish Culture before moving on. Phase 8.5's 40-question catalog is a NO_GO for migration; the 307-case repair queue, source licensing, independent human judgment, and representative player calibration remain unresolved. Begin with outright missing common inputs and question-specific aliases (including dynasty suffixes and regional native spellings), then source-backed missing monuments and other entities. Group overlaps to avoid duplicate research; re-test each source-bounded batch without changing the live version. The 67.68% editorial recognition result is a conservative diagnostic and not a live-player accuracy measurement. Keep the 95% overall / 90% per-question, 100% designated obvious, 99% negative-rejection targets and frozen regressions, with a fresh benchmark.
+Current direction: keep Culture at 40 prompts and move question expansion to Food now. Keep the unfinished Culture validation separate; do not activate the migration. Phase 8.5's 40-question catalog is a NO_GO for migration; the 307-case repair queue, source licensing, independent human judgment, and representative player calibration remain unresolved. Begin with outright missing common inputs and question-specific aliases (including dynasty suffixes and regional native spellings), then source-backed missing monuments and other entities. Group overlaps to avoid duplicate research; re-test each source-bounded batch without changing the live version. The 67.68% editorial recognition result is a conservative diagnostic and not a live-player accuracy measurement. Keep the 95% overall / 90% per-question, 100% designated obvious, 99% negative-rejection targets and frozen regressions, with a fresh benchmark.
 
-After Culture is quality-gated, progress through Food, Geography, Cinema/TV, Music, Sports and Everyday life. Science and Animals & nature are Global-only for the new mode quota. Each theme gets a question inventory, source packs with verified permissions, candidate review, fresh coverage diagnostic and playtest before enabling it. Do not add new gameplay modes or redesign the Explore screen until the question pools and eligibility metadata are stable.
+Progress through Food, Geography, Cinema/TV, Music, Sports and Everyday life, while retaining the independent Culture repair and release gate. Science and Animals & nature are Global-only for the new mode quota. Each theme gets a question inventory, source packs with verified permissions, candidate review, fresh coverage diagnostic and playtest before enabling it. Do not add new gameplay modes or redesign the Explore screen until the question pools and eligibility metadata are stable.
 
 ### Additional primary sources identified after the scope decision
 
@@ -72,3 +72,5 @@ After Culture is quality-gated, progress through Food, Geography, Cinema/TV, Mus
 - Sports: use official event rosters/results and domain-specific federation lists alongside Wikidata rather than inferring a player's eligibility from nationality alone.
 
 Bulk collection and preview validation are the next engineering step. Each source registry entry must be approved for the specific use; public visibility alone is not a permission grant. Do not download all sources anew if a verified export already exists.
+
+See [first implementation and source pack checkpoint](india-source-collection.md) for tested commands, actual collection counts and the first isolated Food preview.

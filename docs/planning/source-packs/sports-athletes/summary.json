@@ -1,0 +1,48 @@
+{
+  "active_import": false,
+  "ambiguous_keys": 0,
+  "candidate_sha256": "d706b7bac58b84b2adf72864d221665411192750516a058393c8b3ffa0701e9a",
+  "collected_at_utc": "2026-12-28T12:33:10+00:00",
+  "entity_endpoint": "https://www.wikidata.org/w/api.php",
+  "entity_response_sha256": [
+    "9752ab196e0741ce9c8093e9ed0c038a8a00f995539bd28adfa696e04729e90c",
+    "4f9a91ff69248ba5d60600ef9f66c759d5b4e7c15a144a90591caf855ffea4ac",
+    "7506383f60482f0ea36913e4e23ee3afe0649776c054ca385cac91c63e482457"
+  ],
+  "exhaustive": false,
+  "exported_entities": 145,
+  "language_label_counts": {
+    "as": 13,
+    "bn": 84,
+    "en": 145,
+    "gu": 61,
+    "hi": 76,
+    "kn": 20,
+    "ml": 49,
+    "mr": 18,
+    "or": 22,
+    "pa": 51,
+    "ta": 41,
+    "te": 42,
+    "ur": 50
+  },
+  "license": "CC0",
+  "limit_reached": true,
+  "missing_english_labels": [
+    "Q85994561",
+    "Q124608181",
+    "Q138573041",
+    "Q139453628",
+    "Q139454068"
+  ],
+  "normalized_keys": 807,
+  "query": "SELECT DISTINCT ?item WHERE { ?item wdt:P27 wd:Q668; wdt:P106 wd:Q2066131. } ORDER BY ?item LIMIT 150",
+  "query_response_sha256": "d637c973c81d7d00f5598dae2e91d183d67e4b2605e742c502c09096ae83a8a6",
+  "recipe": "sports-athletes",
+  "requested_limit": 150,
+  "returned_ids": 150,
+  "schema_version": "india-source-candidates-v1",
+  "scope_hint": "Indian citizenship and athlete occupation; verify event and representation",
+  "source": "https://query.wikidata.org/sparql",
+  "theme": "sports"
+}

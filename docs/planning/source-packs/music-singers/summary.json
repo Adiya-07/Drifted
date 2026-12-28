@@ -1,0 +1,45 @@
+{
+  "active_import": false,
+  "ambiguous_keys": 1,
+  "candidate_sha256": "706a87aac1353e59075c9c2938311579a1e86c461c97018ab46102e034429913",
+  "collected_at_utc": "2026-12-28T12:32:58+00:00",
+  "entity_endpoint": "https://www.wikidata.org/w/api.php",
+  "entity_response_sha256": [
+    "11741368f9d0df6e38479ec7c4a9218c18fa14da9b1a8033e8595ae5324e41d4",
+    "1944a88a19c2b0eba3710ae4458fb58a63a6620bb50840a40b467c26070f4cce",
+    "871fb32f89902565e1acca43853001ae9475b526f34fc0f3890e792ab8745ab1"
+  ],
+  "exhaustive": false,
+  "exported_entities": 148,
+  "language_label_counts": {
+    "as": 12,
+    "bn": 96,
+    "en": 148,
+    "gu": 7,
+    "hi": 41,
+    "kn": 11,
+    "ml": 13,
+    "mr": 12,
+    "or": 16,
+    "pa": 33,
+    "ta": 26,
+    "te": 24,
+    "ur": 25
+  },
+  "license": "CC0",
+  "limit_reached": true,
+  "missing_english_labels": [
+    "Q107696116",
+    "Q108211162"
+  ],
+  "normalized_keys": 551,
+  "query": "SELECT DISTINCT ?item WHERE { ?item wdt:P27 wd:Q668; wdt:P106 wd:Q177220. } ORDER BY ?item LIMIT 150",
+  "query_response_sha256": "2b0fdfed3f3a9f9fa9ce9b3ed6dfa4a1068262d65c9b867a1cda9e924fe8d51a",
+  "recipe": "music-singers",
+  "requested_limit": 150,
+  "returned_ids": 150,
+  "schema_version": "india-source-candidates-v1",
+  "scope_hint": "Indian citizenship and singer occupation; does not establish specific performance credits",
+  "source": "https://query.wikidata.org/sparql",
+  "theme": "music"
+}

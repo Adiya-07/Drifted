@@ -1,0 +1,44 @@
+{
+  "active_import": false,
+  "ambiguous_keys": 0,
+  "candidate_sha256": "8c7e599c1f0fc42d17fd0ffd91509a748bee89f9684165ad1f3c5fabb1ab7911",
+  "collected_at_utc": "2026-12-28T12:32:31+00:00",
+  "entity_endpoint": "https://www.wikidata.org/w/api.php",
+  "entity_response_sha256": [
+    "678bbdf88c27e8d76df59d04a3afefff56e5b344506e162abe1e0fd1b338fa9b",
+    "b7c756fe49d9acb8da152d0ab0562a77804bf39e4ac4be968a0173865fa0e730",
+    "576e4d1ec69df843dc6d56c33c23a2aa7c5c99a579521b072dabc697f3fb4dc9"
+  ],
+  "exhaustive": false,
+  "exported_entities": 149,
+  "language_label_counts": {
+    "as": 11,
+    "bn": 85,
+    "en": 149,
+    "gu": 77,
+    "hi": 137,
+    "kn": 76,
+    "ml": 32,
+    "mr": 64,
+    "or": 54,
+    "pa": 32,
+    "ta": 84,
+    "te": 83,
+    "ur": 86
+  },
+  "license": "CC0",
+  "limit_reached": true,
+  "missing_english_labels": [
+    "Q14219428"
+  ],
+  "normalized_keys": 1219,
+  "query": "SELECT DISTINCT ?item WHERE { ?item wdt:P17 wd:Q668; wdt:P31 wd:Q515. } ORDER BY ?item LIMIT 150",
+  "query_response_sha256": "67e58cd833572cf28e6d85652b50d1b087f109ce6dcbc3d384fdbba00c69392e",
+  "recipe": "geography-cities",
+  "requested_limit": 150,
+  "returned_ids": 150,
+  "schema_version": "india-source-candidates-v1",
+  "scope_hint": "Items explicitly typed as cities in India; administrative status needs reconciliation",
+  "source": "https://query.wikidata.org/sparql",
+  "theme": "geography"
+}

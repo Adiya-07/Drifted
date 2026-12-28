@@ -1,0 +1,48 @@
+# India source collection — first implemented checkpoint (2026-12-28)
+
+This branch adds reproducible read-only source collectors, candidate packs, identity reconciliation, a first source-checked Food prompt preview and tests. It does **not** change the active 172-question catalog, the published daily selection, rarity calibration, historical identities, or the Culture NO_GO decision. Adiya asked to stop expanding Culture beyond 40 questions and move to Food next.
+
+## Reproduce
+
+Python 3.12 from the repo root. The existing catalog dependencies are unchanged. PDF extraction uses optional pdfplumber (tested 0.11.9), installed only if extracting the supplied GI PDF.
+
+```bash
+python -m unittest discover -s tests -p 'test_india_source_collect.py' -v
+python -m tools.india_food_preview
+# One example of fresh bounded collection (never auto-publishes):
+python -m tools.india_source_collect wikidata --recipe food-origin-expanded --limit 500 --out /tmp/drifted-food-fresh
+# Optional original user-supplied source files, outside Git:
+python -m tools.india_source_collect gi --pdf "/path/to/State_wise_Registered_GI_of_India.pdf" --expected-count 684 --out /tmp/drifted-gi
+python -m tools.india_food_candidates --input "/path/to/dishes(1).jsonl" --out /tmp/drifted-food-existing
+# Reconcile the saved CC0 packs against the current catalog:
+python -m tools.india_source_review docs/planning/source-packs/*/ --out /tmp/drifted-review
+```
+
+Use fresh output paths; collectors reject live data as output and do not overwrite packs. The final command verifies pack hashes and IDs, merges exact Wikidata identities across sources and calculates label collisions and overlaps; it does not automatically decide which names belong to which questions.
+
+## Collected data
+
+All nine Wikidata recipes executed successfully, plus the recovered user's 10,082-entity Wikidata dishes export. Exact queries, record counts, raw source hashes, candidate hashes, and language-label counts are in the individual [source packs](source-packs). These are CC0 structured facts, not audited answer banks. Capped packs are partial.
+
+| Pool | Unique Wikidata candidate identities after exact-ID reconciliation |
+| --- | ---: |
+| Food | 392 |
+| Culture | 204 |
+| Geography | 149 |
+| Cinema & TV | 150 |
+| Music | 148 |
+| Sports | 145 |
+| Everyday life | 28 |
+
+1,320 source candidate records across the ten CC0 packs merged into **1,216 distinct Wikidata IDs** (some entities may occur across themes). 279 have possible canonical-name overlaps with already accepted answers; 30 normalized keys point to multiple candidate identities. These are review hints, not approval decisions. Labels and aliases in up to 13 Indian/English languages were collected where present, with no generated transliteration or assumed equivalences.
+
+The supplied GI PDF (dated 31 Dec 2025) was parsed from the original tables with all **684 expected serial rows** including multiple application IDs; none of the application numbers duplicated. 54 records are labelled Food Stuff, 225 agriculture/agricultural, 375 handicraft, 27 manufactured and 3 natural. Raw GI extraction is held outside the repository pending resource-specific reuse review; only the hash and aggregate [audit summary](source-packs/gi-audit-summary.json) are saved. A GI classification alone does not mean an ordinary dish is accepted. The ASI input was recovered and matched the existing Phase 8.5 source hash; no new raw ASI content was committed.
+
+## Food first
+
+The recovered full dish export matches the existing Phase 7.3 hash. Its description filter identified 255 India-associated candidates (not assumed to have Indian origin); two potentially misleading West Indies/Caribbean hints were excluded. The expanded Wikidata food-origin query provided 204 labelled candidates, and the smaller exact dish query provided 37. After exact-ID reconciliation, there are 392 candidate entities across these Food inputs. A dish's name/description may be incomplete or misleading, so additional independent cuisine/ingredient sources are needed. The code proposes 24 possible new Food scopes with per-prompt coverage counts (some counts are zero). Those are *draft question concepts*, not 24 completed playable questions.
+
+The first real source-reconciled draft is **Name a street food commonly eaten in India.** Its [ledger](food-street-preview.csv) contains 32 selected factual dish names with item-level tourism references and candidate aliases. It spans multiple regions, with common answers like samosa, pani puri, dosa, and more specific ones like Varhadi aloo bonda and keerai vada. Regional names such as golgappa and gupchup are assigned the same preview identity. No source article prose is copied. The preview accepts 51/51 curated canonical/alias input checks and rejects 10/10 obvious negatives. Those checks are regressions, **not** independent recall or complete answer-coverage evidence. Candidate aliases, additional eligible foods, source terms, and independent playtest still need review before activation. No points or rarity are assigned by this preview.
+
+The next Food batch should use official cuisine references to expand the high-potential prompts (street food, dishes made with lentils, traditional drinks, regional food traditions), reject duplicative and narrow concepts, and verify membership. Keep the daily pool broad and playable. Then process Geography, Cinema, Music, Sports and Everyday life. Continue source collection separately from acceptance; do not fabricate 40–50 completed questions per theme just because the extractor ran.
+

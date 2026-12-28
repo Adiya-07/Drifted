@@ -1,0 +1,18 @@
+{
+  "input_records": 1320,
+  "unique_entity_ids": 1216,
+  "theme_entity_counts": {
+    "cinema": 150,
+    "culture": 204,
+    "food": 392,
+    "geography": 149,
+    "lifestyle": 28,
+    "music": 148,
+    "sports": 145
+  },
+  "entities_with_existing_canonical_name_overlap": 279,
+  "ambiguous_normalized_keys": 30,
+  "note": "Overlaps are identity-review hints, not approved matches. Cross-theme counts can overlap.",
+  "active_import": false,
+  "merged_sha256": "7a18c9e8e2fe02dc08555b06af02e36f6eb5a0b4cc826109c5de5e4ec98725b3"
+}

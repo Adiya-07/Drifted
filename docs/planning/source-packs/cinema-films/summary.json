@@ -1,0 +1,42 @@
+{
+  "active_import": false,
+  "ambiguous_keys": 0,
+  "candidate_sha256": "7a3d0527baa0fb8aa4b4fe0d90e8896c4cfb416bc01e4d024b61f45b8f725de0",
+  "collected_at_utc": "2026-12-28T12:32:46+00:00",
+  "entity_endpoint": "https://www.wikidata.org/w/api.php",
+  "entity_response_sha256": [
+    "d39ceab095c30428344525425f4202fff420c118a58b9d88f4c4449a9e30a98e",
+    "57c2a5a8865d3f676eed9df681a5b05a9f897b3c16e0f9ab27d51cbb7ff4b4e8",
+    "6affc3f3a556b75dfb5e922fe544d71aa9fd92be6b78f9c1bd3e10ed301dd434"
+  ],
+  "exhaustive": false,
+  "exported_entities": 150,
+  "language_label_counts": {
+    "as": 8,
+    "bn": 30,
+    "en": 150,
+    "gu": 1,
+    "hi": 15,
+    "kn": 9,
+    "ml": 7,
+    "mr": 8,
+    "or": 0,
+    "pa": 1,
+    "ta": 29,
+    "te": 38,
+    "ur": 20
+  },
+  "license": "CC0",
+  "limit_reached": true,
+  "missing_english_labels": [],
+  "normalized_keys": 323,
+  "query": "SELECT DISTINCT ?item WHERE { ?item wdt:P495 wd:Q668; wdt:P31 wd:Q11424. } ORDER BY ?item LIMIT 150",
+  "query_response_sha256": "fd03afa881880a1f2cacc12dbac23100d353f9abd5034424d7af1bdf4e260acf",
+  "recipe": "cinema-films",
+  "requested_limit": 150,
+  "returned_ids": 150,
+  "schema_version": "india-source-candidates-v1",
+  "scope_hint": "Items explicitly typed as films originating in India; verify feature and language scope",
+  "source": "https://query.wikidata.org/sparql",
+  "theme": "cinema"
+}
