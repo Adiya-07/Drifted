@@ -1,0 +1,28 @@
+# question|typed form|intended identity name(s)|language/script note
+casual-indian-festivals|தீபாவளி|Diwali~Deepavali|Tamil native
+casual-indian-festivals|ഓണം|Onam|Malayalam native
+casual-indian-festivals|సంక్రాంతి|Makar Sankranti~Sankranti|Telugu native
+casual-indian-festivals|ಯುಗಾದಿ|Ugadi~Yugadi|Kannada native
+p41-south-festivals|maattu pongal|Mattu Pongal~Maattu Pongal|Tamil roman
+p41-south-festivals|bathukamma panduga|Bathukamma|Telugu roman
+p41-south-festivals|yugadi habba|Ugadi~Yugadi|Kannada roman
+p4-indian-languages|தமிழ்|Tamil|Tamil native
+p4-indian-languages|മലയാളം|Malayalam|Malayalam native
+p4-indian-languages|తెలుగు|Telugu|Telugu native
+p4-indian-languages|ಕನ್ನಡ|Kannada|Kannada native
+p41-india-deities|pillaiyar|Ganesha~Ganapati~Vinayaka|Tamil roman
+p41-india-deities|അയ്യപ്പൻ|Ayyappa~Ayyappan|Malayalam native
+p41-india-deities|వినాయకుడు|Ganesha~Ganapati~Vinayaka|Telugu native
+p41-india-deities|ಗಣಪತಿ|Ganesha~Ganapati~Vinayaka|Kannada native
+culture-classical-dance|பரதநாட்டியம்|Bharatanatyam|Tamil native
+culture-classical-dance|കഥകളി|Kathakali|Malayalam native
+culture-classical-dance|కూచిపూడి|Kuchipudi|Telugu native
+p41-south-dances|ಯಕ್ಷಗಾನ|Yakshagana|Kannada native
+religion-tamil-temples|மீனாட்சி அம்மன் கோவில்|Meenakshi Amman Temple~Meenakshi Temple|Tamil native
+p41-south-temples|ഗുരുവായൂർ ക്ഷേത്രം|Guruvayur Temple~Guruvayoor Temple|Malayalam native
+p41-south-temples|తిరుపతి వేంకటేశ్వర స్వామి|Tirupati Venkateswara Temple~Venkateswara Temple Tirumala~Tirumala Venkateswara Temple|Telugu native
+p41-south-temples|ಚಾಮುಂಡೇಶ್ವರಿ ದೇವಸ್ಥಾನ|Chamundeshwari Temple~Chamundeshwari Temple Mysuru|Kannada native
+p41-south-sarees|kanjivaram pattu|Kanchipuram Silk~Kanchipuram silk saree~Kanchipuram saree|Tamil roman
+p4-indian-garments|മുണ്ട്|Mundu|Malayalam native
+p4-indian-garments|పంచె|Dhoti~Panche|Telugu native
+p4-indian-garments|ಪಂಚೆ|Dhoti~Panche|Kannada native

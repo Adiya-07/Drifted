@@ -45,6 +45,8 @@ jobs:
         run: python -m tools.culture_memberships check
       - name: Check frozen Culture integrity and collision review
         run: python -m tools.culture_integrity check
+      - name: Check Culture quality assessment and blocked activation
+        run: python -m tools.culture_validation check
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
       - name: Check browser modules and score presentation

@@ -510,3 +510,13 @@ fingerprints, strict/pending alias conflicts, suffix witnesses, diagnostic
 Latin-fold overlaps, and provenance review queues. Add `--report phase84-audit`
 to write an isolated JSON audit. Folded spellings are never accepted
 automatically. See [the integrity guide](docs/phase-8.4-culture-integrity.md).
+
+### Phase 8.5 — Culture migration validation
+
+`python -m tools.culture_validation check` reproduces the frozen offline
+diagnostic and synthetic archive comparison. It is **not** a release
+approval. `python -m tools.culture_validation release-gate` exits nonzero
+while the documented activation decision is NO_GO. Use
+`python -m tools.culture_validation check --report culture-validation-01`
+for a new local, searchable per-case report and prioritized review queue.
+See [Phase 8.5](docs/phase-8.5-culture-validation.md).

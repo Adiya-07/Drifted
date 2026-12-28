@@ -1,0 +1,74 @@
+# Source: supplied ASI list of centrally protected monuments and sites, January 2024.
+# question | typed name (as a concise player-style factual label) | PDF page:item
+# Prompt-first selections of named sites; not a probability sample.
+culture-mosques|Haibat Khan Masjid Ahmedabad|19:12
+culture-mosques|Shah Kupa Masjid Ahmedabad|19:29
+culture-mosques|Small stone mosque Isanpur~Gumle Masjid Isanpur|20:47
+culture-mosques|Cazi Masjid Mandal|20:48
+culture-mosques|Sayyid Masjid Mandal|20:49
+culture-mosques|Rani Masjid Paldi|20:51
+culture-mosques|Masjid of Ragusha Pir Ranpur|20:53
+culture-mosques|Saiyyad Usman Masjid Usmanpura|20:62
+culture-mosques|Bawa Man Mosque Champaner|21:89
+culture-mosques|Kamani Masjid Champaner|21:99
+culture-mosques|Ek Minar Masjid Halol|21:110
+culture-mosques|Rahimat Masjid Mangrol~Bibi Masjid Mangrol|23:28
+culture-mosques|Raveli Masjid Mangrol|23:29
+culture-indian-palaces|Garhgaon Raja Palace|11:32
+culture-indian-palaces|Gujari Mahal Hisar|24:18
+culture-indian-palaces|Jal Mahal Narnaul|25:53
+culture-indian-palaces|Chistikhan Mahal Mandu|50:55
+culture-indian-palaces|Daika Mahal Mandu|50:58
+culture-indian-palaces|Daike Chhoti Behen Mahal Mandu|50:59
+culture-indian-palaces|Ek Khamba Mahal Mandu|50:64
+culture-indian-palaces|Gada Shah Palace Mandu|50:65
+culture-indian-palaces|Hathi Mahal Mandu|50:70
+culture-indian-palaces|Jali Mahal Mandu|50:75
+culture-indian-palaces|Water Palace Mandu|51:106
+culture-indian-palaces|Rangmahal Palace Hatta|53:37
+culture-indian-rock-cut-caves|Kapavaram rock cut caves|5:42
+culture-indian-rock-cut-caves|Mogalrajapuram cave temples|7:91
+culture-indian-rock-cut-caves|Sita Bengra caves~Sitabenegra caves|16:37
+culture-indian-rock-cut-caves|Arvalem rock cut caves|18:1
+culture-indian-rock-cut-caves|Talaja caves|23:7
+culture-indian-rock-cut-caves|Dhank caves|24:40
+culture-indian-rock-cut-caves|Ravan Phadi Aihole|36:41
+culture-indian-rock-cut-caves|Gomashi Buddhist caves|60:68
+culture-indian-rock-cut-caves|Kuda caves|60:75
+culture-indian-rock-cut-caves|Thanala caves|60:78
+culture-indian-rock-cut-caves|Khadsamla caves Nenawali|60:80
+culture-indian-rock-cut-caves|Kolvi Buddhist caves|83:65
+culture-indian-buddhist-sites|Kodavali Buddhist remains|5:43
+culture-indian-buddhist-sites|Bhattiprolu stupa|5:48
+culture-indian-buddhist-sites|Manchikallu Buddhist remains|5:55
+culture-indian-buddhist-sites|Ghantasala Buddhist mound|6:84
+culture-indian-buddhist-sites|Jaggayyapeta stupa|7:88
+culture-indian-buddhist-sites|Arugolanu Buddhist remains|8:130
+culture-indian-buddhist-sites|Bhim Tila stupa Chaitru|27:19
+culture-indian-buddhist-sites|Parihaspora Buddhist monastery|29:8
+culture-indian-buddhist-sites|Ushkura stupa|29:14
+culture-indian-buddhist-sites|Andher stupas|52:142
+culture-indian-buddhist-sites|Murelkhurd stupas|52:145
+culture-indian-buddhist-sites|Sonari stupas|52:149
+p42-south-forts|Madakasira Fort|4:10
+p42-south-forts|Penukonda Fort|4:17
+p42-south-forts|Rayadurg Fort|4:20
+p42-south-forts|Gurramkonda Fort|4:27
+p42-south-forts|Siddhout Fort|6:80
+p42-south-forts|Adoni Fort|7:97
+p42-south-forts|Chennagiri Fort|32:28
+p42-south-forts|Chandragutti Fort|34:95
+p42-south-forts|Kavaledurga Fort|34:98
+p42-south-forts|Jamlabad Fort|34:115
+religion-tamil-temples|Muktesvara Swami Temple Kanchipuram|90:45
+religion-tamil-temples|Munkudine Eswaran Temple Kalathur|92:113
+religion-tamil-temples|Venkatesaperumal Temple Tirumukkudal|93:151
+religion-tamil-temples|Nithya Kalyana Swami Temple Tiruvidanthai|93:156
+religion-tamil-temples|Tirupuleswarar Temple Vayalur|93:166
+religion-tamil-temples|Svayambunatha Temple Kilputhur|94:200
+religion-tamil-temples|Chandramoulisvarar Temple Nattery|95:205
+religion-tamil-temples|Choleswara Temple Melpadi|95:219
+religion-tamil-temples|Somanatha Temple Melpadi|95:220
+religion-tamil-temples|Subramania Temple Vallimalai|95:225
+religion-tamil-temples|Azagiya Narasimha Perumal Temple Ennayiram|95:233
+religion-tamil-temples|Uttamanathasvami Temple Kiranur|98:56
