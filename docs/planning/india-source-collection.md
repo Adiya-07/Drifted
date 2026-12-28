@@ -61,3 +61,14 @@ The [four regional draft banks](food-regional-preview.csv) expand the isolated F
 ## Additional regional review banks (2026-12-28)
 
 The regional preview ledger now also includes Gujarati (31), Goan (20), Karnataka (26), and Bihari (25) prepared-dish candidates, with references to official tourism food pages and factual brochure entries. The four banks add 102 distinct question memberships. Together with the four previous regional banks and street-food bank there are nine isolated draft Food prompts and 224 prompt-specific candidate memberships. These regional dishes are suitable for optional India Explore review, not automatically the general daily pool. The new names and candidate aliases are not active and remain subject to source-term, independent identity and game coverage review. The earlier CI run 52298379364 succeeded across Linux and Windows; CI will exercise the new preview registry and tests after this commit.
+
+### Isolated local review catalog
+
+The branch now contains a separate exporter for the nine drafted Food prompts. It creates a new copy of the current baseline data and appends the draft questions as specialist-only, then checks old fingerprints and probes ordinary selection for accidental draft activation. Do not run it into the live data or use the normal player database. Example on Linux:
+
+```bash
+python -m tools.india_food_shadow --out /tmp/drifted-food-review-data
+TEAKADAI_DATA=/tmp/drifted-food-review-data/data TEAKADAI_RARITY_DB=/tmp/drifted-food-review-data/build/rarity.sqlite3 TEAKADAI_REVIEWS_DB=/tmp/drifted-food-review-data/build/reviews.sqlite3 TEAKADAI_SESSIONS_DB=/tmp/drifted-food-review-data/build/sessions.sqlite3 python -m uvicorn engine.api:create_app --factory --host 127.0.0.1 --port 8000 --no-proxy-headers
+```
+
+Open the local UI and use Food Explore/practice. These drafts are still unranked and not complete answer banks. Old results remain isolated. No provisional rarity tiers are assigned to these new IDs; the app's existing starter reward is a placeholder, not a calibrated frequency. The exporter does not modify the existing catalog or turn independent human review into a completed validation.

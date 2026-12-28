@@ -4,7 +4,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from tools import india_source_collect as src, india_food_candidates as food, india_source_review as review, india_food_preview as preview, india_food_regional_preview as regional, india_food_relations as facts
+from tools import india_source_collect as src, india_food_candidates as food, india_source_review as review, india_food_preview as preview, india_food_regional_preview as regional, india_food_relations as facts, india_food_shadow as shadow
 
 
 def wd_record(qid, name, alias=None):
@@ -48,6 +48,27 @@ class IndiaCollectionTests(unittest.TestCase):
         self.assertEqual(rows[0]["review_status"],"candidate_unreviewed")
         with self.assertRaises(ValueError):
             facts.relations(payload, ["Q3"])
+
+    def test_shadow_catalog_isolated_drafts_and_fingerprints(self):
+        from engine.catalog import build_catalog
+        from engine.match import AnswerMatcher
+        with tempfile.TemporaryDirectory() as tmp:
+            out=Path(tmp)/"shadow"
+            result=shadow.build_shadow(out)
+            self.assertEqual(result["baseline_questions"],result["unchanged_fingerprints"])
+            self.assertEqual(result["draft_questions"],9)
+            self.assertEqual(result["draft_answer_entries"],224)
+            self.assertFalse(result["active_import"])
+            self.assertEqual(list((out/"build").iterdir()),[])
+            new=build_catalog(out/"data")
+            old=build_catalog(shadow.DATA)
+            self.assertEqual(len(new["questions"]),len(old["questions"])+9)
+            matcher=AnswerMatcher(new)
+            answer=matcher.validate("india-street-food","Gupchup")
+            self.assertEqual(answer["status"],"accepted")
+            self.assertEqual(answer["answer"]["name"],"Pani puri")
+            with self.assertRaises(ValueError):
+                shadow.build_shadow(out)
 
     def test_queries_are_bounded_and_registered(self):
         self.assertIn("LIMIT 500", src.recipe_query("food-dishes", 500))
