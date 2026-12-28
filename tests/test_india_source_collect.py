@@ -4,7 +4,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from tools import india_source_collect as src, india_food_candidates as food, india_source_review as review, india_food_preview as preview
+from tools import india_source_collect as src, india_food_candidates as food, india_source_review as review, india_food_preview as preview, india_food_regional_preview as regional, india_food_relations as facts
 
 
 def wd_record(qid, name, alias=None):
@@ -26,6 +26,28 @@ class IndiaCollectionTests(unittest.TestCase):
         self.assertEqual(matcher.validate(preview.QID, "Gupchup")["answer"]["id"], pani)
         # The draft question is not a live catalog question.
         self.assertNotIn(preview.QID, {q["id"] for q in build_catalog(Path(__file__).resolve().parents[1]/"data")["questions"]})
+
+    def test_regional_food_previews_and_scope(self):
+        report = regional.check_preview(regional.build_preview())
+        self.assertEqual(len(report["questions"]), 4)
+        for row in report["questions"]:
+            self.assertGreaterEqual(row["candidate_entities"], 20)
+            self.assertEqual(row["known_input_regressions"], row["direct_identity_matches"])
+            self.assertEqual(row["false_accepts"], [])
+        self.assertFalse(report["active_import"])
+
+    def test_relation_claims_ignore_deprecated_and_novalue(self):
+        def claim(rank, snaktype="value"):
+            return {"id":"Q1$fixture", "rank":rank,
+                    "mainsnak":{"snaktype":snaktype,"datavalue":{"value":{"id":"Q2"}}}}
+        payload={"entities":{"Q1":{"id":"Q1","claims":{"P2012":[claim("normal"),claim("deprecated"),claim("normal","novalue")]}}}}
+        rows=facts.relations(payload,["Q1"])
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]["relation"],"cuisine")
+        self.assertEqual(rows[0]["target_id"],"wd:Q2")
+        self.assertEqual(rows[0]["review_status"],"candidate_unreviewed")
+        with self.assertRaises(ValueError):
+            facts.relations(payload, ["Q3"])
 
     def test_queries_are_bounded_and_registered(self):
         self.assertIn("LIMIT 500", src.recipe_query("food-dishes", 500))

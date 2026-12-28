@@ -1,0 +1,91 @@
+question_id,canonical,alias_candidates,source_url,locator,review_status
+india-punjab-food,Sarson da saag,Sarson ka saag,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Opening local-dish list,source_checked_candidate
+india-punjab-food,Makki di roti,Makki ki roti|Makke ki roti,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Opening local-dish list,source_checked_candidate
+india-punjab-food,Butter chicken,Murgh makhani,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Butter Chicken,source_checked_candidate
+india-punjab-food,Chole bhature,Chhole bhature,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Chole Bhature,source_checked_candidate
+india-punjab-food,Aloo paratha,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Aloo Paratha,source_checked_candidate
+india-punjab-food,Rajma chawal,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Rajma Chawal,source_checked_candidate
+india-punjab-food,Tandoori chicken,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Tandoori Chicken,source_checked_candidate
+india-punjab-food,Punjabi kadhi,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Punjabi Kadhi,source_checked_candidate
+india-punjab-food,Dal makhani,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Dal Makhani,source_checked_candidate
+india-punjab-food,Pinni,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Pinni,source_checked_candidate
+india-punjab-food,Gajar ka halwa,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Gajar ka Halwa,source_checked_candidate
+india-punjab-food,Amritsari kulcha,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Street food delights,source_checked_candidate
+india-punjab-food,Papdi chaat,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Street food delights,source_checked_candidate
+india-punjab-food,Aloo tikki,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Street food delights,source_checked_candidate
+india-punjab-food,Golgappa,Pani puri|Golgappe,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Street food delights,source_checked_candidate
+india-punjab-food,Samosa,,https://www.incredibleindia.gov.in/en/chandigarh/chandigarh/a-gastronomic-journey-through-must-try-local,Street food delights,source_checked_candidate
+india-punjab-food,Amritsari fish,,https://www.incredibleindia.gov.in/en/punjab/amritsar/a-foodies-wonderland,Amritsari Fish,source_checked_candidate
+india-punjab-food,Bhuna gosht,,https://www.incredibleindia.gov.in/en/punjab/amritsar/a-foodies-wonderland,Bhuna Gosht,source_checked_candidate
+india-punjab-food,Shahi paneer,,https://www.incredibleindia.gov.in/en/punjab/amritsar/a-foodies-wonderland,Shahi Paneer,source_checked_candidate
+india-punjab-food,Baingan ka bharta,,https://www.incredibleindia.gov.in/en/punjab/amritsar,Punjabi dhaba cuisine,source_checked_candidate
+india-punjab-food,Tandoori roti,,https://www.incredibleindia.gov.in/en/punjab/amritsar,Punjabi dhaba cuisine,source_checked_candidate
+india-punjab-food,Palak paneer,,https://www.incredibleindia.gov.in/en/punjab/amritsar/25-top-amritsar-experiences-you-must,Amritsar culinary experiences,source_checked_candidate
+india-punjab-food,Shami kebab,Shammi kebab,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Amritsar section,source_checked_candidate
+india-punjab-food,Mutton chaap,,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Amritsar section,source_checked_candidate
+india-bengal-food,Sandesh,Shondesh|Sondesh,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,For traditional Bengali sweets,source_checked_candidate
+india-bengal-food,Rasgulla,Rosogolla|Roshogulla,https://wbtourism.gov.in/home/travel_tips,Food section,source_checked_candidate
+india-bengal-food,Mishti doi,,https://wbtourism.gov.in/home/travel_tips,Food section,source_checked_candidate
+india-bengal-food,Luchi,,https://wbtourism.gov.in/home/travel_tips,Food section,source_checked_candidate
+india-bengal-food,Alu dum,Aloo dum,https://wbtourism.gov.in/home/travel_tips,Food section,source_checked_candidate
+india-bengal-food,Bhetki paturi,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,Traditional local Bengali cuisine,source_checked_candidate
+india-bengal-food,Chingri malaikari,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,Traditional local Bengali cuisine,source_checked_candidate
+india-bengal-food,Ilish cutlet,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,Traditional local Bengali cuisine,source_checked_candidate
+india-bengal-food,Fish kabiraji,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,Traditional local Bengali cuisine,source_checked_candidate
+india-bengal-food,Chhana motorshutir chop,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,Traditional local Bengali cuisine,source_checked_candidate
+india-bengal-food,Mochar chop,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,Traditional local Bengali cuisine,source_checked_candidate
+india-bengal-food,Kathi roll,Kati roll,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,Kathi rolls and street food,source_checked_candidate
+india-bengal-food,Kolkata biryani,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,For biriyani lovers,source_checked_candidate
+india-bengal-food,Jolbhora,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,For traditional Bengali sweets,source_checked_candidate
+india-bengal-food,Abar khabo,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,For traditional Bengali sweets,source_checked_candidate
+india-bengal-food,Kheer kodom,Kheer kodam,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,For traditional Bengali sweets,source_checked_candidate
+india-bengal-food,Mihidana,Mihi dana,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,For traditional Bengali sweets,source_checked_candidate
+india-bengal-food,Darbesh,,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,For traditional Bengali sweets,source_checked_candidate
+india-bengal-food,Rasmalai,Ras malai,https://www.incredibleindia.gov.in/en/west-bengal/kolkata/food-guide-a-culinary-journey-through-kolkata-s-best-restaurantsby,For traditional Bengali sweets,source_checked_candidate
+india-bengal-food,Jhal muri,Jhaalmuri,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Kolkata section,source_checked_candidate
+india-bengal-food,Puchka,Puchkas|Pani puri,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Kolkata section,source_checked_candidate
+india-bengal-food,Chanar jalebi,,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Kolkata section,source_checked_candidate
+india-bengal-food,Mach bhaja,Machh bhaja,https://www.incredibleindia.gov.in/en/madhya-pradesh/indore/top-5-cities-to-enjoy-the,Kolkata section,source_checked_candidate
+india-maharashtra-food,Vada pav,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Vada pav,source_checked_candidate
+india-maharashtra-food,Misal pav,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Misal pav,source_checked_candidate
+india-maharashtra-food,Puran poli,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Puran poli,source_checked_candidate
+india-maharashtra-food,Batata vada,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Batata vada,source_checked_candidate
+india-maharashtra-food,Bhakri,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Bhakri with pitla and bhaji,source_checked_candidate
+india-maharashtra-food,Pitla,Pithla,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Bhakri with pitla and bhaji,source_checked_candidate
+india-maharashtra-food,Sabudana khichdi,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Sabudana khichdi,source_checked_candidate
+india-maharashtra-food,Bharli vangi,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Bharli vangi,source_checked_candidate
+india-maharashtra-food,Kolhapuri chicken,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Kolhapuri chicken or mutton,source_checked_candidate
+india-maharashtra-food,Kolhapuri mutton,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Kolhapuri chicken or mutton,source_checked_candidate
+india-maharashtra-food,Modak,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Modak,source_checked_candidate
+india-maharashtra-food,Kothimbir vadi,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Kothimbir vadi,source_checked_candidate
+india-maharashtra-food,Pav bhaji,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Pav bhaji,source_checked_candidate
+india-maharashtra-food,Thalipeeth,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-culinary-journey-through-mumbais-local,Thalipeeth,source_checked_candidate
+india-maharashtra-food,Saoji chicken,,https://www.incredibleindia.gov.in/en/maharashtra/nagpur/exploring-nagpurs-gastronomy,Saoji spice delights,source_checked_candidate
+india-maharashtra-food,Tarri poha,,https://www.incredibleindia.gov.in/en/maharashtra/nagpur/exploring-nagpurs-gastronomy,Tarri Poha,source_checked_candidate
+india-maharashtra-food,Patodi,,https://www.incredibleindia.gov.in/en/maharashtra/nagpur/exploring-nagpurs-gastronomy,Patodi,source_checked_candidate
+india-maharashtra-food,Matka roti,,https://www.incredibleindia.gov.in/en/maharashtra/nagpur/exploring-nagpurs-gastronomy,A local specialty,source_checked_candidate
+india-maharashtra-food,Varhadi aloo bonda,,https://www.incredibleindia.gov.in/en/maharashtra/nagpur/exploring-nagpurs-gastronomy,Nagpur’s iconic street snack,source_checked_candidate
+india-maharashtra-food,Nagpur orange burfi,Nagpur orange barfi,https://www.incredibleindia.gov.in/en/maharashtra/nagpur/exploring-nagpurs-gastronomy,Sweet symphony,source_checked_candidate
+india-maharashtra-food,Kanda poha,,https://www.incredibleindia.gov.in/en/maharashtra/mumbai/a-gastronomic-odyssey,Kanda Poha,source_checked_candidate
+india-odisha-food,Dalma,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Dalma,source_checked_candidate
+india-odisha-food,Pakhala bhata,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Pakhala Bhata,source_checked_candidate
+india-odisha-food,Chhena poda,Chhena podo,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Chhena Podo,source_checked_candidate
+india-odisha-food,Machha jhola,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Machha Jhola,source_checked_candidate
+india-odisha-food,Kanika,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Kanika,source_checked_candidate
+india-odisha-food,Badi chura,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Badi Chura,source_checked_candidate
+india-odisha-food,Chhena jhili,Chenna jhili,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Chenna Jhili,source_checked_candidate
+india-odisha-food,Santula,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Santula,source_checked_candidate
+india-odisha-food,Khaja,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Khaja,source_checked_candidate
+india-odisha-food,Chakuli pitha,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Pitha,source_checked_candidate
+india-odisha-food,Poda pitha,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Pitha,source_checked_candidate
+india-odisha-food,Sijha manda,Manda pitha,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Pitha,source_checked_candidate
+india-odisha-food,Enduri pitha,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Pitha,source_checked_candidate
+india-odisha-food,Kakara pitha,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Pitha,source_checked_candidate
+india-odisha-food,Gupchup,Pani puri,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Gupchup,source_checked_candidate
+india-odisha-food,Mudhi mansa,,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Mudhi Mansa,source_checked_candidate
+india-odisha-food,Rasagulla,Kheera mohana,https://www.incredibleindia.gov.in/en/odisha/puri/15-famous-dishes-of-odisha-to-try-while-visiting-puri,Rasagulla,source_checked_candidate
+india-odisha-food,Dahibara aloodum,,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Dahibara Aloodum,source_checked_candidate
+india-odisha-food,Machha besara,,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Famous fish curries,source_checked_candidate
+india-odisha-food,Maccha ghanta,Machha ghanta,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Famous fish curries,source_checked_candidate
+india-odisha-food,Chingudi kossa,,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Chingudi Kossa,source_checked_candidate
+india-odisha-food,Chingudi jhola,,https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/top-culinary-delights-of-bhubaneswar,Seafood,source_checked_candidate

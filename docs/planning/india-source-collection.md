@@ -46,3 +46,14 @@ The first real source-reconciled draft is **Name a street food commonly eaten in
 
 The next Food batch should use official cuisine references to expand the high-potential prompts (street food, dishes made with lentils, traditional drinks, regional food traditions), reject duplicative and narrow concepts, and verify membership. Keep the daily pool broad and playable. Then process Geography, Cinema, Music, Sports and Everyday life. Continue source collection separately from acceptance; do not fabricate 40–50 completed questions per theme just because the extractor ran.
 
+
+## Food scope and evidence follow-up
+
+A second collector, `python -m tools.india_food_relations`, retrieved CC0 claim statements for every one of the 392 reconciled food IDs. There are **1,232 statements across 373 entities**, containing classifications, cuisines, origins, ingredient/part and material relations, with claim IDs and target labels. These are stored [separately from the entity packs](food-relations/summary.json) so they cannot be mistaken for additional unique entities. A missing claim isn't a rejection; a material or part is not necessarily a main ingredient.
+
+```bash
+python -m tools.india_food_relations docs/planning/source-packs/food-dishes docs/planning/source-packs/food-existing-export docs/planning/source-packs/food-origin-expanded --out /tmp/drifted-food-relations-fresh
+python -m tools.india_food_regional_preview
+```
+
+The [four regional draft banks](food-regional-preview.csv) expand the isolated Food review to Punjabi (24), Bengali (23), Maharashtrian (21) and Odia (22) prepared dishes. Each factual dish has an item-level reference; regional association does not imply exclusive origin. Beverages, generic raw ingredients and generic meal platters are excluded. These four banks have 90 candidate question memberships and 119 known canonical/alias input regressions; all 119 matched the intended preview identity and all 40 obvious negatives were not auto-accepted. Together with Indian street food, there are now five drafted Food prompts with 122 prompt-specific candidate memberships. None is activated or independently human-validated. Don't add broad state-food questions that duplicate each other or split tiny answer pools only for the count. Source terms, fresh tests and genuine playability review remain open.
