@@ -97,6 +97,11 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
         manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         _append_csv(staged/"answers.csv", answers, ["answer_id","question_id","canonical_name","source_ids"])
         _append_csv(staged/"aliases.csv", aliases, ["answer_id","alias","basis"])
+        pool_path = staged / "question-pools.json"
+        if pool_path.exists():
+            mapping = json.loads(pool_path.read_text(encoding="utf-8"))
+            mapping.update({q["id"]: "regional" for q in drafts})
+            pool_path.write_text(json.dumps(mapping, indent=2, sort_keys=True)+"\n", encoding="utf-8")
         result = build_catalog(staged)
         fingerprints = {q["id"]: question_fingerprint(result, q) for q in result["questions"]}
         if any(fingerprints.get(qid) != fp for qid, fp in baseline_fps.items()):

@@ -67,7 +67,7 @@ function controls(){
   for(const id of ["journal-open","journal-from-end","journal-back","history-open","history-from-end","history-back","history-more","archive-open","archive-from-end","archive-back","archive-more","archive-date","archive-play-date"])$(id).disabled=S.busy;
   for(const button of $("archive-list").children)button.disabled=S.busy;
   $("archive-play-date").disabled=S.busy||!S.archiveBounds?.latest_date;
-  for(const id of ["menu-toggle","explore-open","explore-back","explore-random"])$(id).disabled=S.busy;
+  for(const id of ["menu-toggle","explore-open","explore-back","explore-random","pool-regional","pool-global"])$(id).disabled=S.busy;
   $("menu-today").disabled=S.busy||!S.daily;
   for(const button of $("theme-list").children)button.disabled=S.busy||!button.available;
 }
@@ -325,6 +325,7 @@ function updateClock(){
     if(ms!==null){const sec=Math.ceil(ms/1000),h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;$("nextt").textContent="Next dive opens in "+[h,m,s].map(v=>String(v).padStart(2,"0")).join(":")+" (midnight IST)"}
   }
 }
+let explorePool="regional";
 async function openExplore(){
   if(S.busy||!["intro","end"].includes(S.screen))return;
   S.exploreReturn=S.screen;show("explore");$("explore-title").focus();
@@ -334,8 +335,9 @@ async function openExplore(){
 async function loadThemes(){
   $("theme-list").replaceChildren();$("explore-status").textContent="Loading themes…";
   await run(async()=>{
-    await guest();const data=await api("/practice/themes");
+    await guest();const data=await api("/practice/themes?pool="+explorePool);
     for(const theme of data.themes){
+      if(!theme.question_count)continue;
       const button=node("button","theme-card");button.type="button";
       button.setAttribute("data-theme",theme.id);button.available=theme.question_count>0;button.setAttribute("data-available",String(theme.question_count));
       const art=node("span","theme-art");art.setAttribute("aria-hidden","true");
@@ -345,7 +347,7 @@ async function loadThemes(){
       info.append(details,node("span","theme-arrow",theme.question_count?"Dive ↗":"Unavailable"));
       button.append(art,info);
       button.disabled=!theme.question_count;
-      button.addEventListener("click",()=>startPractice(theme));
+      button.addEventListener("click",()=>startPractice(theme,explorePool));
       $("theme-list").append(button);
     }
     $("explore-status").textContent="";
@@ -356,13 +358,14 @@ function closeExplore(){
   if(S.busy||S.screen!=="explore")return;
   show(S.exploreReturn==="end"?"end":"intro");controls();$("menu-toggle").focus();
 }
-async function startPractice(theme=null){
+async function startPractice(theme=null,pool=null){
   void sound.prepare();void sound.play("launch");
   await run(async()=>{
-    await guest();const data=await api("/practice/prompts"+(theme?"?theme="+encodeURIComponent(theme.id):""));
+    await guest();const params=new URLSearchParams();if(theme)params.set("theme",theme.id);if(pool)params.set("pool",pool);
+    const data=await api("/practice/prompts"+(params.size?"?"+params:""));
     if(!data.questions.length){notice("No spare practice prompts are available today.");return}
     S.diveDiscoveries.clear();S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null,theme};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.setSeed("practice:"+Date.now()+":"+(++practiceWorld));ocean.reset();practiceQuestion();
-  },()=>startPractice(theme));
+  },()=>startPractice(theme,pool));
 }
 function practiceQuestion(){
   const p=S.practice,q=p.questions[p.results.length];clearAnswer();
@@ -685,7 +688,12 @@ $("menu-toggle").addEventListener("click",()=>{
 });
 $("menu-today").addEventListener("click",()=>{closeMenu();void startDaily()});
 $("explore-open").addEventListener("click",openExplore);$("explore-back").addEventListener("click",closeExplore);
-$("explore-random").addEventListener("click",()=>startPractice());
+$("explore-random").addEventListener("click",()=>startPractice(null,explorePool));
+for(const pool of ["regional","global"])$("pool-"+pool).addEventListener("click",()=>{
+  if(S.busy||pool===explorePool)return;explorePool=pool;
+  for(const key of ["regional","global"])$("pool-"+key).setAttribute("aria-pressed",String(key===pool));
+  void loadThemes();
+});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("menu-panel").hidden)closeMenu(true)});
 document.addEventListener("pointerdown",e=>{if(!$("menu-panel").hidden&&!$("surface-menu").contains(e.target))closeMenu()});
 $("journal-open").addEventListener("click",openJournal);$("journal-from-end").addEventListener("click",openJournal);$("journal-back").addEventListener("click",closeJournal);

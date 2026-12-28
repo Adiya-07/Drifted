@@ -21,7 +21,7 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from . import archive, daily, explore, history, practice, rarity, dataset_lab
+from . import archive, daily, explore, history, practice, rarity, dataset_lab, pools
 from .catalog import build_catalog
 from .sessions import GuestStore, RateLimitExceeded
 
@@ -158,6 +158,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     review_db=_setting(reviews_db,"TEAKADAI_REVIEWS_DB","build/reviews.sqlite3")
     session_path=_setting(sessions_db,"TEAKADAI_SESSIONS_DB","build/sessions.sqlite3")
     catalog=build_catalog(data)
+    pool_mapping=pools.load(data,catalog)
     lab_secret = lab_token if lab_token is not None else os.environ.get("DRIFTED_DATASET_LAB_TOKEN", "")
     if lab_secret and (not isinstance(lab_secret, str) or len(lab_secret) < 24 or not lab_secret.isascii()):
         raise ValueError("Dataset Lab token must contain at least 24 ASCII characters")
@@ -220,6 +221,8 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
             "Question position is outside this challenge":("invalid_position",400,"Question position is outside this challenge."),
             "Reports must target the unresolved current question":("invalid_report",409,"Report the unresolved current question."),
             "Only unresolved, valid answers can be reported":("invalid_report",400,"Only unresolved, valid answers can be reported."),
+            "Unknown Explore pool":("unknown_pool",400,"Unknown Explore pool."),
+            "Explore pool inventory is unavailable":("pool_unavailable",409,"Explore pool inventory is unavailable."),
             "Unknown practice theme":("unknown_theme",400,"Unknown practice theme."),
             "Practice prompt is unavailable":("practice_unavailable",409,"This practice prompt is unavailable. Start a new practice dive."),
             "Answer exploration opens after the daily closes":("exploration_locked",409,"Answer exploration opens after the daily closes."),
@@ -331,14 +334,15 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         return decorate(daily.scorecard(game_db,participant,date,locale=locale,now=instant),instant)
 
     @app.get(PREFIX+"/practice/themes")
-    def practice_themes(player:Player):
+    def practice_themes(player:Player,pool:Annotated[str|None,Query(max_length=16)]=None):
         _,instant,_=player
-        return decorate({"themes":practice.themes(game_db,catalog,now=instant)},instant)
+        return decorate({"themes":practice.themes(game_db,catalog,now=instant,pool=pool,pool_mapping=pool_mapping)},instant)
 
     @app.get(PREFIX+"/practice/prompts")
-    def practice_prompts(player:Player,theme:Annotated[str|None,Query(max_length=32)]=None):
+    def practice_prompts(player:Player,theme:Annotated[str|None,Query(max_length=32)]=None,
+                         pool:Annotated[str|None,Query(max_length=16)]=None):
         _,instant,_=player
-        return decorate({"questions":practice.prompts(game_db,catalog,now=instant,theme=theme)},instant)
+        return decorate({"questions":practice.prompts(game_db,catalog,now=instant,theme=theme,pool=pool,pool_mapping=pool_mapping)},instant)
 
     @app.post(PREFIX+"/practice/check")
     def practice_check(body:PracticeBody,player:Player):

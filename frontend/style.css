@@ -455,3 +455,8 @@ button:disabled{cursor:default;opacity:.56}
 @media(prefers-reduced-motion:reduce){.theme-card{transition:none}.theme-card:hover:not(:disabled){transform:none}}
 
 .stage[data-screen="end"] .menu-panel{left:auto;right:0}
+
+.explore-pools{display:flex;gap:.65rem;margin:1rem 0 .5rem;flex-wrap:wrap}
+.explore-pools button{font:inherit;font-weight:700;color:inherit;background:#10283d;border:1px solid #376174;border-radius:999px;padding:.65rem 1.15rem;cursor:pointer}
+.explore-pools button[aria-pressed="true"]{background:#b1f2e9;color:#0c2533;border-color:#b1f2e9}
+.explore-pools button:disabled{opacity:.65;cursor:wait}

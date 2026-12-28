@@ -520,3 +520,8 @@ while the documented activation decision is NO_GO. Use
 `python -m tools.culture_validation check --report culture-validation-01`
 for a new local, searchable per-case report and prioritized review queue.
 See [Phase 8.5](docs/phase-8.5-culture-validation.md).
+
+### Regional / Global Explore review
+Explore's Regional and Global filters are independent of daily ranking.
+For isolated gameplay with all 175 staged India-specific prompts, see
+[combined regional playtest instructions](docs/india-regional-review.md).

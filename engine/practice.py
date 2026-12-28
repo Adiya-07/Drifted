@@ -6,7 +6,7 @@ Its game points are local to practice, and never count toward daily results.
 from collections import Counter
 from random import SystemRandom
 
-from . import daily, rarity, estimates
+from . import daily, rarity, estimates, pools
 from .match import AnswerMatcher
 
 # Every catalog question belongs to exactly one theme, including specialist prompts.
@@ -27,8 +27,8 @@ def theme_for(question):
     category = daily.question_category(question)
     return next((key for key, _, categories in THEMES if category in categories), None)
 
-def themes(db, catalog, *, now=None):
-    available = _available(db, catalog, now)
+def themes(db, catalog, *, now=None, pool=None, pool_mapping=None):
+    available = pools.select(_available(db, catalog, now), pool, pool_mapping)
     counts = Counter(theme_for(q) for q in available)
     return [{"id": key, "name": name,
              "question_count": counts[key],
@@ -46,10 +46,23 @@ def _available(db, catalog, now):
     return [q for q in catalog["questions"] if q["id"] not in excluded]
 
 
-def prompts(db, catalog, *, now=None, theme=None):
-    available = _available(db, catalog, now)
+def prompts(db, catalog, *, now=None, theme=None, pool=None, pool_mapping=None):
+    available = pools.select(_available(db, catalog, now), pool, pool_mapping)
     by_id = {q["id"]: q for q in available}
-    if theme is None:
+    if theme is None and pool is not None:
+        rng = SystemRandom()
+        groups = {}
+        for q in available:
+            groups.setdefault(theme_for(q), []).append(q["id"])
+        ids = []
+        while groups and len(ids) < 7:
+            for key in rng.sample(list(groups), len(groups)):
+                ids.append(groups[key].pop(rng.randrange(len(groups[key]))))
+                if not groups[key]:
+                    del groups[key]
+                if len(ids) == 7:
+                    break
+    elif theme is None:
         ids = daily.balanced_questions(available, SystemRandom().randrange(1 << 30))
     else:
         if theme not in THEME_CATEGORIES:
