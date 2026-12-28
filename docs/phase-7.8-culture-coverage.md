@@ -67,6 +67,24 @@ probe is now regression data too; it is not a truly independent held-out
 benchmark. A different human/source reviewer should construct the next
 set without access to the answer keys and adjudicate each expected identity.
 
+### Separate ASI source-sample check — failed
+
+A third small test selected candidate names from the ASI January 2024 source
+inventory without looking them up in the expanded answer bank, excluding
+normalized strings in the prior two probe files. It deliberately stresses
+the lesser-known heritage tail rather than representative player recall.
+The results were **1 direct match, 1 correction, 30 not found** on 32
+candidate strings covering mosques, palaces and rock-cut caves. The choices,
+page/item locators and input spellings are preserved in
+`data/candidates/phase78-culture-asi-holdout.txt`. Some monument labels need
+scope adjudication (e.g. gateways, individual caves or remains within a
+complex); this is not a validated 32-answer human-held-out accuracy estimate.
+Nevertheless many clear, eligible named sites were rejected. Do not inflate
+coverage or certify these three prompts. Next: classify the outstanding
+ASI records, map reasonable player spellings, verify identities, and test
+a new independently selected sample. The answer bank was not adjusted after
+this source check.
+
 The 40-prompt API playthrough exercises scoring and checks that Explore
 cannot write votes, daily rounds, or snapshots. It is synthetic functional
 testing, not proof of enjoyable gameplay or mean player performance.

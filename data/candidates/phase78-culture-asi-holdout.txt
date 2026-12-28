@@ -1,0 +1,33 @@
+# Selected by reading ASI inventory, before lookup in new bank. Not a random or human sample.
+culture-mosques|Rangamati Mosque Panbari|10:11
+culture-mosques|Ahmed Shah Mosque Ahmedabad|19:3
+culture-mosques|Baba Lauli Masjid|19:5
+culture-mosques|Dastur Khan Masjid|19:10
+culture-mosques|Muhafiz Khan Mosque|19:18
+culture-mosques|Rani Rupavati Mosque|19:25
+culture-mosques|Bahlol Khan Gazi Mosque Dholka|20:41
+culture-mosques|Khan Masjid Dholka|20:43
+culture-mosques|Sahar ki Masjid Champaner|21:104
+culture-mosques|Panch Mahuda Masjid|21:111
+culture-mosques|Lat ki Masjid Hisar|24:19
+culture-mosques|Kabuli Bagh Mosque Panipat|26:74
+culture-indian-palaces|Patai Rawal Palace|22:127
+culture-indian-palaces|Katoch Palace Tira Sujanpur|27:15
+culture-indian-palaces|Pari Mahal Srinagar|30:45
+culture-indian-palaces|Navaratnagarh Palace|31:2
+culture-indian-palaces|Asar Mahal Bijapur|41:222
+culture-indian-palaces|Gagan Mahal Vijayapura|41:230
+culture-indian-palaces|Mihtari Mahal Bijapur|42:251
+culture-indian-palaces|Mubarak Khan Mahal Bijapur|42:258
+culture-indian-palaces|Lotus Mahal Hampi|44:29
+culture-indian-palaces|Ashrafi Mahal Mandu|50:49
+culture-indian-rock-cut-caves|Yaganti Cave Temple|7:105
+culture-indian-rock-cut-caves|Jogighopa Ancient Caves|10:7
+culture-indian-rock-cut-caves|Jogimara caves|16:38
+culture-indian-rock-cut-caves|Baba Pyare caves|23:25
+culture-indian-rock-cut-caves|Bumzuva caves|29:1
+culture-indian-rock-cut-caves|Basohli Vishesvara cave temples|29:21
+culture-indian-rock-cut-caves|Mena Basti Aihole|36:36
+culture-indian-rock-cut-caves|Vizhinjam rock cut cave|46:11
+culture-indian-rock-cut-caves|Lohani caves Mandu|50:80
+culture-indian-rock-cut-caves|Sat Kothari cave Mandu|51:95
