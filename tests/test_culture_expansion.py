@@ -3,6 +3,7 @@ import csv
 import sqlite3
 import tempfile
 import unittest
+from contextlib import closing
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -60,7 +61,7 @@ class CultureExpansionTests(unittest.TestCase):
             db = root / "game.sqlite3"
             daily.publish(db, self.catalog, question_ids=["casual-fruits"], now=NOW)
             def counts():
-                with sqlite3.connect(db) as con:
+                with closing(sqlite3.connect(db)) as con:
                     return tuple(con.execute("SELECT COUNT(*) FROM " + t).fetchone()[0]
                                  for t in ("daily_challenges", "daily_rounds", "daily_picks",
                                            "rarity_votes", "rarity_snapshots"))
