@@ -22,3 +22,8 @@ Phase 8.1 culture regression gate: `python -m tools.culture_benchmark check`.
 The original strict matcher outputs are frozen independently of the
 editorial expectations. See [Phase 8.1](../docs/phase-8.1-culture-benchmark.md)
 for the corpus, diff, mutation test, and local archive audit.
+
+Phase 8.2 shadow entity gate: `python -m tools.culture_entities check`.
+The shadow catalog must equal the original catalog, including all frozen
+matcher outcomes. See [Phase 8.2](../docs/phase-8.2-culture-entity-pilot.md)
+for identity decisions, scope preservation, and unverified metadata.
