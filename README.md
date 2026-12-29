@@ -1,6 +1,6 @@
 # Drifted
 
-Drifted is a daily rarity trivia game built around South Indian knowledge and culture.
+Drifted is a rarity trivia game with a shared Daily Dive and regional or global themed Explore dives.
 
 ## Current milestone: Phase 7.8 — Indian culture 40-prompt beta
 
@@ -354,7 +354,7 @@ The private store is `build/rarity.sqlite3` (override via global `--rarity-db PA
 
 ## Phase 2.2 — Daily rounds
 
-New default challenges rotate through seven distinct questions: four South India-focused, one India-wide and two broad topics; every fourth day one broad slot becomes international. At most two prompts share a category, and overlapping question families cannot appear together. The planner prefers at most one more challenging editor-designated prompt per dive (not a measured difficulty claim). Specialist filmographies are kept out of the standard casual rotation. Phase 4.1 prioritizes questions not seen in the preceding seven days; the planner falls back to least-recently-used options if a category is too small. A deterministic reference calendar supports clean installs and simulations, while real published history overrides planned history whenever present. Publication and practice exclusions use the same read-only preview, and frozen challenges are never rewritten. Practice uses the same category planner with a random seed, excluding today's daily prompts. The daily resets at midnight India Standard Time (UTC+05:30). A small custom catalog may produce a shorter round. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. Frozen `daily-v3` challenges retain automatic consecutive 25-second windows. New challenges use `daily-v4`: each question opens on explicit continuation after the prior reward reveal.
+From 30 December 2026 (IST), new automatic daily challenges use seven distinct broad general or international questions; India-specific prompts are reserved for Explore. Earlier automatic dates retain their historical rotation (four South India-focused, one India-wide and two broad topics). At most two prompts share a category, and overlapping question families cannot appear together. The planner prefers at most one more challenging editor-designated prompt per dive (not a measured difficulty claim). Specialist filmographies are kept out of the standard casual rotation. Phase 4.1 prioritizes questions not seen in the preceding seven days; the planner falls back to least-recently-used options if a category is too small. A deterministic reference calendar supports clean installs and simulations, while real published history overrides planned history whenever present. Publication and practice exclusions use the same read-only preview, and frozen challenges are never rewritten. Practice uses the same category planner with a random seed, excluding today's daily prompts. The daily resets at midnight India Standard Time (UTC+05:30). A small custom catalog may produce a shorter round. The first start publishes today's challenge atomically unless an operator has pre-published it. All players use the same immutable question and rarity snapshots. Operators can curate one to ten distinct questions for today or a future date; the counts are frozen **at publication**, not at midnight. A published challenge cannot be replaced or backdated. Older published `daily-v1` challenges keep their original untimed rules. Previously frozen `daily-v2` challenges retain their 300-second round timer. Frozen `daily-v3` challenges retain automatic consecutive 25-second windows. New challenges use `daily-v4`: each question opens on explicit continuation after the prior reward reveal.
 
 Try a curated local round using an isolated demo database (do this before starting that day's demo challenge):
 
@@ -456,10 +456,10 @@ The current catalog is an initial playtest bank with twelve filmographies. More 
 
 ### Explore and local Dataset Lab
 
-The surface hamburger menu opens **Explore**, the free Archive, journal, dive log and sound control. Explore
-uses the existing practice engine: choose one of nine themes and play up to seven distinct questions, excluding
+The home screen offers **Daily Dive** and **Explore** directly. The hamburger menu also opens Explore, the free Archive, journal, dive log and sound control. Explore
+uses the existing practice engine: choose Regional (India) or Global (world/general) and one of nine themes and play up to seven distinct questions, excluding
 today's planned or published daily prompts. A smaller theme gives a shorter dive; an empty theme is disabled.
-The mixed Practice dive remains available. Explore results, including their shared cards, are unranked
+Shared science and nature prompts appear in both Explore pools. The mixed Practice API remains available. Explore results, including their shared cards, are unranked
 and never change daily results, streaks or rarity vote counts. The menu is available at the surface and results,
 not while a timed prompt is active.
 

@@ -2,8 +2,7 @@
 
 Explore has two server-filtered modes. Regional means India; Global means
 general/world prompts. General science and animal/nature questions appear in
-both, but explicitly Indian nature questions stay regional. The daily and
-archive policies are unchanged. Home practice retains its original selection.
+both, but explicitly Indian nature questions stay regional. From 30 December 2026 (IST), the automatic Daily Dive uses only broad general or international casual prompts, with the preceding seven-day cooldown where coverage permits. Earlier dates and existing published challenges retain their original schedules and scores. The home screen opens Explore directly; the selected pool persists across sessions and replay.
 The explicit scope map lives at `data/question-pools.json`; keep its IDs in
 sync with the catalog whenever importing or removing questions.
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <title>Drifted — The rarer the answer, the deeper you sink.</title>
-<meta name="description" content="Drifted is a daily South Indian rarity trivia game. Seven prompts, 25 seconds each.">
+<meta name="description" content="Drifted is a daily rarity trivia game with free Regional and Global exploration. Seven prompts, 25 seconds each.">
 <meta name="theme-color" content="#0d2031">
 <link rel="stylesheet" href="frontend/style.css">
 <script type="module" src="frontend/app.mjs"></script>
@@ -39,8 +39,8 @@
   <h1>drifted<span>.</span></h1>
   <p class="tagline">The rarer the answer, the deeper you sink.</p>
   <div class="cta">
-    <button class="btn" id="go" type="button" disabled>Cast off</button>
-    <button class="btn ghost" id="practice" type="button" disabled>Practice dive</button>
+    <button class="home-dive daily-entry" id="go" type="button" disabled><strong id="go-label">Daily Dive</strong><small>7 prompts · One shared challenge</small><span class="entry-action">Cast off <span aria-hidden="true">↓</span></span></button>
+    <button class="home-dive explore-entry" id="practice" type="button" disabled><strong>Explore</strong><small>Regional · India / Global · World</small><span class="entry-action">Choose your dive <span aria-hidden="true">↓</span></span></button>
   </div>
 </section>
 <section id="s-play" class="play" hidden>
@@ -138,13 +138,13 @@
   <div class="explore-heading">
     <div>
       <h2 id="explore-title" tabindex="-1">Explore<span>.</span></h2>
-      <p class="archive-intro">Choose a theme. Dive freely, without affecting your daily score or streak.</p>
+      <p class="archive-intro">Choose a region, then a theme. Play as often as you like without affecting your daily score or streak.</p>
     </div>
     <button class="btn ghost explore-random" id="explore-random" type="button">Random dive</button>
   </div>
   <div class="explore-pools" role="group" aria-label="Question region">
-    <button type="button" id="pool-regional" aria-pressed="true">Regional · India</button>
-    <button type="button" id="pool-global" aria-pressed="false">Global · General</button>
+    <button type="button" id="pool-regional" aria-pressed="true"><strong>Regional</strong><small>India · local culture and knowledge</small></button>
+    <button type="button" id="pool-global" aria-pressed="false"><strong>Global</strong><small>World · general knowledge</small></button>
   </div>
   <p id="explore-status" class="log-status" role="status"></p>
   <div id="theme-list" class="theme-list" aria-label="Dive themes"></div>

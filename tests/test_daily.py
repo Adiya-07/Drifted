@@ -90,7 +90,7 @@ class DailyTests(unittest.TestCase):
         history=[]
         seen=set()
         for offset in range(90):
-            day=DAY+timedelta(days=offset)
+            day=daily.COMMON_DAILY_START-timedelta(days=90-offset)
             ids=daily.default_questions(self.catalog,day)
             self.assertEqual(ids,daily.default_questions(self.catalog,day))
             self.assert_casual_dive(ids,lookup)
@@ -106,6 +106,29 @@ class DailyTests(unittest.TestCase):
         self.assertEqual(seen,expected)
         self.assertGreater(len(set(history)),80)
 
+    def test_common_daily_cutover(self):
+        from engine.pools import load
+        mapping=load(DATA,self.catalog)
+        old_date=daily.COMMON_DAILY_START-timedelta(days=1)
+        self.assertEqual(daily.default_questions(self.catalog,old_date),
+            ["p7-fabrics","p42-south-airports","casual-indian-sweets","p41-south-singers",
+             "p4-trees","p42-south-forts","food-south-breakfast"])
+        history=[]
+        for offset in range(90):
+            day=daily.COMMON_DAILY_START+timedelta(days=offset)
+            ids=daily.default_questions(self.catalog,day)
+            self.assertEqual(len(set(ids)),7)
+            self.assertTrue(all(mapping[qid] in ("global","shared") for qid in ids))
+            self.assertFalse(set(ids)&set().union(*map(set,history[-7:])))
+            history.append(ids)
+        # Published rounds remain authoritative even if manually curated before cutover.
+        instant=datetime(2026,12,29,12,tzinfo=timezone.utc)
+        daily.publish(self.db,self.catalog,daily.COMMON_DAILY_START,[TN],now=instant)
+        self.assertEqual(daily.planned_questions(self.db,self.catalog,daily.COMMON_DAILY_START),[TN])
+        following=daily.COMMON_DAILY_START+timedelta(days=1)
+        self.assertTrue(all(mapping[qid] in ("global","shared")
+                            for qid in daily.planned_questions(self.db,self.catalog,following)))
+
     def test_live_rotation_respects_curated_history_and_preview(self):
         day = DAY + timedelta(days=1)
         # Force yesterday's curated round to use today's reference prompts.
@@ -119,7 +142,11 @@ class DailyTests(unittest.TestCase):
             instant=NOW+timedelta(days=offset)
             day=DAY+timedelta(days=offset)
             planned=daily.planned_questions(self.db,self.catalog,day)
-            self.assert_casual_dive(planned,lookup)
+            if day < daily.COMMON_DAILY_START:
+                self.assert_casual_dive(planned,lookup)
+            else:
+                self.assertEqual(len(set(planned)),7)
+                self.assertTrue(all(daily.rotation_focus(lookup[qid]) in ("general","international") for qid in planned))
             self.assertFalse(set(planned).intersection(set().union(*recent[-7:])))
             # Preview and practice must not publish; practice excludes the
             # identical set that the atomic daily publication will choose.

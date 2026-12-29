@@ -9,7 +9,7 @@ from engine.catalog import build_catalog
 from engine import pools, practice, daily
 
 DATA = Path(__file__).resolve().parents[1] / "data"
-NOW = datetime(2026, 12, 28, 12, tzinfo=timezone.utc)
+NOW = datetime(2026, 12, 30, 12, tzinfo=timezone.utc)
 
 class ExplorePoolTests(unittest.TestCase):
     def test_pool_partition_and_api(self):
