@@ -105,6 +105,8 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
                     elif qcategory == "geography" and url.startswith("https://naturalearth.s3.amazonaws.com/10m_physical/"):
                         rec.update(publisher="Natural Earth", licence_status="public-domain",
                                    note="Natural Earth 1:10m geographic name attributes, filtered and formatted by Drifted; https://www.naturalearthdata.com/about/terms-of-use/.")
+                    elif qcategory == "culture" and url.startswith("https://www.wikidata.org/wiki/Q"):
+                        rec.update(publisher="Wikidata", licence_status="CC0", note="Structured identity and culture membership evidence; isolated review only.")
                     elif qcategory in ("geography", "cinema", "music", "sports", "lifestyle") and url.startswith("https://www.wikidata.org/wiki/Q"):
                         rec.update(publisher="Wikidata", licence_status="CC0", note="Structured identity and type/country claims; review only." if qcategory == "geography" else ("Structured title/name and film scope or credit claims; review only." if qcategory == "cinema" else ("Structured music identity and scope claims; review only." if qcategory == "music" else "Structured identity and question-specific scope claims; review only.")))
                     previous = manifest["sources"].setdefault(sid, rec)

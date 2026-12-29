@@ -1,0 +1,159 @@
+{
+  "scripts": {
+    "Latin": "Q8229",
+    "Devanagari": "Q38592",
+    "Hangul": "Q8222",
+    "Ge'ez": "Q257634",
+    "Hebrew script": "Q33513"
+  },
+  "festivals": {
+    "Chinese New Year": "Q131772",
+    "Oktoberfest": "Q102400",
+    "Carnival": "Q4618",
+    "Songkran": "Q215014",
+    "Mardi Gras": "Q35105",
+    "Rio Carnival": "Q35232"
+  },
+  "folk-dances": {
+    "Bhangra": "Q13479601",
+    "Irish stepdance": "Q1865501",
+    "Haka": "Q3595586",
+    "Tinikling": "Q1552228",
+    "Tarantella": "Q324617",
+    "Ghoomar": "Q5556922"
+  },
+  "costumes": {
+    "Kimono": "Q483444",
+    "Sari": "Q172827",
+    "Hanbok": "Q701069",
+    "Ao dai": "Q252187"
+  },
+  "crafts": {
+    "Origami": "Q83357",
+    "Macramé": "Q1161827",
+    "Batik": "Q635427"
+  },
+  "religious-holidays": {
+    "Christmas": "Q19809",
+    "Diwali": "Q10244",
+    "Passover": "Q121393",
+    "Vesak": "Q215700",
+    "Hanukkah": "Q130881",
+    "Good Friday": "Q40317"
+  },
+  "painting-genres": {
+    "Portrait": "Q1400853"
+  },
+  "painters": {
+    "Raja Ravi Varma": "Q333453",
+    "Edward Hopper": "Q203401"
+  },
+  "paintings": {
+    "The Scream": "Q471379"
+  },
+  "sculptures": {
+    "Statue of Liberty": "Q9202",
+    "The Thinker": "Q18003128",
+    "Venus de Milo": "Q151952",
+    "The Discobolus": "Q133732",
+    "Terracotta Army": "Q47672"
+  },
+  "architecture": {
+    "Art Deco": "Q173782"
+  },
+  "art-techniques": {
+    "Watercolor": "Q50030",
+    "Fresco": "Q134194",
+    "Pointillism": "Q200034",
+    "Woodcut": "Q173242"
+  },
+  "embroidery": {
+    "Crewel embroidery": "Q5184848"
+  },
+  "castles": {
+    "Himeji Castle": "Q188754"
+  },
+  "palaces": {
+    "Buckingham Palace": "Q42182",
+    "Schönbrunn Palace": "Q131330",
+    "Topkapi Palace": "Q170495"
+  },
+  "cathedrals": {
+    "Notre-Dame de Paris": "Q2981",
+    "Cologne Cathedral": "Q4176",
+    "Milan Cathedral": "Q18068",
+    "Chartres Cathedral": "Q180274",
+    "Salisbury Cathedral": "Q390150",
+    "Canterbury Cathedral": "Q29265"
+  },
+  "buddhist-temples": {
+    "Wat Arun": "Q724970",
+    "Tōdai-ji": "Q460367"
+  },
+  "archaeology": {
+    "Göbekli Tepe": "Q214944"
+  },
+  "ancient-cities": {
+    "Athens": "Q1524",
+    "Rome": "Q220"
+  },
+  "monuments": {
+    "Statue of Liberty": "Q9202",
+    "Washington Monument": "Q178114",
+    "Arc de Triomphe": "Q64436",
+    "India Gate": "Q245347",
+    "Gateway of India": "Q864862"
+  },
+  "religions": {
+    "Islam": "Q432",
+    "Sikhism": "Q9316"
+  },
+  "greek-myth": {
+    "Zeus": "Q34201",
+    "Athena": "Q37122",
+    "Heracles": "Q122248",
+    "Perseus": "Q130832"
+  },
+  "mythical-creatures": {
+    "Dragon": "Q7559",
+    "Unicorn": "Q7246",
+    "Mermaid": "Q182559",
+    "Griffin": "Q130223",
+    "Basilisk": "Q152519",
+    "Centaur": "Q83203"
+  },
+  "religious-texts": {
+    "Bhagavad Gita": "Q46802"
+  },
+  "literary-genres": {
+    "Fantasy": "Q1057172",
+    "Science fiction": "Q24925",
+    "Mystery": "Q6585139",
+    "Historical fiction": "Q1196408",
+    "Satire": "Q128758",
+    "Dystopian fiction": "Q15062348"
+  },
+  "fairy-tales": {
+    "Snow White": "Q11831",
+    "Hansel and Gretel": "Q11829",
+    "Rumpelstiltskin": "Q322188"
+  },
+  "epics": {
+    "Iliad": "Q8275",
+    "Odyssey": "Q35160",
+    "Mahabharata": "Q8276",
+    "Ramayana": "Q37293",
+    "Aeneid": "Q60220"
+  },
+  "poetry": {
+    "Limerick": "Q204698",
+    "Villanelle": "Q386850",
+    "Ghazal": "Q281111"
+  },
+  "theatre-genres": {
+    "Comedy": "Q40831"
+  },
+  "art-museums": {
+    "National Gallery London": "Q180788"
+  }
+}

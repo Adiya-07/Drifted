@@ -529,3 +529,7 @@ For isolated gameplay with all 175 staged India-specific prompts, see
 ### Global Geography review
 
 The isolated review bank contains 40 Global Geography prompts. See [source, coverage and playtest instructions](docs/planning/global-geography-review.md). The 36 draft prompts are not activated or eligible for the shared Daily Dive.
+
+### World Culture review
+
+40 new Global Culture prompts are available in an isolated, unranked candidate bank. See [source evidence, coverage results and playtest instructions](docs/planning/global-culture-review.md). No changes to production or ranked rotation.
