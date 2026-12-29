@@ -69,7 +69,9 @@ alone, and `--wordnet` may be repeated for additional noun domain files.
 To build atop a previously generated review catalog, pass
 `--base build/previous-review/data` (choose a fresh output). It is an error
 to overwrite an output or reuse an existing question ID. Existing questions
-are never silently extended or changed.
+are never silently extended or changed. The explicit animal adapters documented in
+[bulk-animals.md](bulk-animals.md) can expand specified existing questions only
+inside a review catalog with all original answer identities preserved.
 
 For the exact pilot snapshots, see [recorded manifest](bulk-import-pilot.json).
 Pass `--expect-sha256 SOURCE=HASH` (repeatable) to require matching bytes;

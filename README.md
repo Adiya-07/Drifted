@@ -542,3 +542,7 @@ snapshots. The real pilot contains 30,046 distinct settlement names in one
 question and 7,557 English noun spellings in another. Sources, scope filtering,
 alias collision checks and the release gate are documented; neither question
 is activated in production or Daily Dive.
+
+The [Animals & Nature bulk expansion](docs/planning/bulk-animals.md) also
+uses Mammal Diversity Database v2.5 and scoped WordNet taxonomy paths to
+expand five existing shared questions in a separate review catalog.

@@ -185,7 +185,7 @@ def wordnet_records(source, records):
     return rows, dict(counts)
 
 
-def wordnet(path):
+def read_wordnet(path):
     """Read a local Open English WordNet noun YAML source (optional PyYAML)."""
     path = Path(path)
     if not re.fullmatch(r"noun\.[a-z][a-z0-9_-]*\.yaml", path.name):
@@ -219,7 +219,12 @@ def wordnet(path):
         hashlib.sha256(raw).hexdigest(),
         hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest(),
     )
-    rows, counts = wordnet_records(source, yaml.load(raw, Loader=UniqueLoader))
+    return source, yaml.load(raw, Loader=UniqueLoader)
+
+
+def wordnet(path):
+    source, records = read_wordnet(path)
+    rows, counts = wordnet_records(source, records)
     return source, rows, counts
 
 
@@ -289,6 +294,87 @@ def compile_question(spec, candidates, sources):
     return {**asdict(spec), "suffixes": [], "answers": answers}, ledger, dict(stats)
 
 
+
+def reserve_existing(draft, ledger, counts, existing, reviewed_links=None):
+    """Protect all baseline spellings, including pending aliases.
+
+    Do not infer entity identity from a matching string. Existing canonical
+    collisions are held for later linking; colliding aliases are removed.
+    Only entirely new spelling units are added.
+    """
+    owners = defaultdict(set)
+    for answer in existing["answers"]:
+        for label in [answer["name"], *[a["text"] for a in answer["aliases"]]]:
+            owners[normalize(label)].add(answer["id"])
+    reviewed_links = reviewed_links or {}
+    original = {a["id"]: a for a in existing["answers"]}
+    ledger_by_answer = defaultdict(list)
+    for row in ledger:
+        ledger_by_answer[row["answer_id"]].append(row)
+    kept, held, linked = [], {}, {}
+    for a in draft["answers"]:
+        collisions = owners.get(normalize(a["name"]))
+        if collisions:
+            rows = ledger_by_answer[a["id"]]
+            link = (reviewed_links.get((rows[0]["source"], rows[0]["record"]))
+                    if len(rows) == 1 else None)
+            if link:
+                qid, target, label = link
+                if (qid != existing["id"] or collisions != {target}
+                        or label != original[target]["name"] or normalize(label) != normalize(a["name"])):
+                    raise ValueError(f"Reviewed identity link drift: {qid}/{target}")
+                aliases = [v for v in a["aliases"] if normalize(v["text"]) not in owners]
+                if aliases:
+                    linked[a["id"]] = target
+                    kept.append({**a, "id": target, "name": original[target]["name"], "aliases": aliases})
+                    continue
+            held[a["id"]] = sorted(collisions)
+            continue
+        a["aliases"] = [v for v in a["aliases"] if normalize(v["text"]) not in owners]
+        kept.append(a)
+    for row in ledger:
+        if row["answer_id"] in held:
+            row["import_status"] = "held_existing_name"
+            row["existing_answer_ids"] = held[row["answer_id"]]
+        elif row["answer_id"] in linked:
+            row["candidate_answer_id"] = row["answer_id"]
+            row["answer_id"] = linked[row["answer_id"]]
+            row["import_status"] = "reviewed_existing_identity"
+        else:
+            row["import_status"] = "new_preview_answer"
+        for decision in row["alias_decisions"]:
+            if decision["decision"] == "accepted":
+                if row["answer_id"] in held:
+                    decision["decision"] = "held_existing_name"
+                elif normalize(decision["label"]) in owners:
+                    decision["decision"] = "existing_alias_collision"
+    counts["candidate_canonical_answers"] = counts["canonical_answers"]
+    counts["candidate_aliases"] = counts["accepted_aliases"]
+    counts["held_existing_name"] = len(held)
+    counts["linked_existing_identities"] = len(linked)
+    counts["canonical_answers"] = len(kept) - len(linked)
+    counts["accepted_aliases"] = sum(len(a["aliases"]) for a in kept)
+    counts["existing_canonical_answers"] = len(existing["answers"])
+    counts["preview_total_canonical_answers"] = len(existing["answers"]) + counts["canonical_answers"]
+    draft["answers"] = kept
+    return draft, ledger, counts
+
+
+def verify_existing(old, new, qids):
+    """Ensure no original accepted input (including regional aliases) changes."""
+    old_matcher, new_matcher = AnswerMatcher(old), AnswerMatcher(new)
+    checked = 0
+    for question in old["questions"]:
+        qid = question["id"]
+        if qid not in qids:
+            continue
+        for answer in question["answers"]:
+            for label in [answer["name"], *[a["text"] for a in answer["aliases"] if a["basis"] == "reviewed"]]:
+                if old_matcher.validate(qid, label) != new_matcher.validate(qid, label):
+                    raise ValueError(f"Existing answer recognition changed: {qid}/{label}")
+                checked += 1
+    return checked
+
 def verify_matches(catalog, drafts):
     matcher = AnswerMatcher(catalog)
     result = {}
@@ -314,7 +400,8 @@ def verify_matches(catalog, drafts):
     return result
 
 
-def run(out, base=DATA, *, geonames_path=None, wordnet_paths=(), expected=None):
+def run(out, base=DATA, *, geonames_path=None, wordnet_paths=(), mdd_path=None,
+        wordnet_animals_path=None, expected=None):
     out, base = Path(out).resolve(), Path(base).resolve()
     live = DATA.resolve()
     if out.exists() or any(out == p or p in out.parents or out in p.parents for p in (base, live)):
@@ -323,35 +410,71 @@ def run(out, base=DATA, *, geonames_path=None, wordnet_paths=(), expected=None):
         raise ValueError("Output parent must exist")
     sources, source_counts, by_question = {}, {}, defaultdict(list)
     expected = expected or {}
+    old = build_catalog(base)
+    existing = {q["id"]: q for q in old["questions"]}
+    repair_ids = set()
+    reviewed_links = {}
 
-    def add(spec, fetched):
-        source, candidates, counts = fetched
+    def register(source, counts):
         if source.key in sources or source.url in {s.url for s in sources.values()}:
             raise ValueError(f"Duplicate source: {source.key}")
         if source.key in expected and source.sha256 != expected[source.key]:
             raise ValueError(f"Source digest mismatch: {source.key}")
         sources[source.key], source_counts[source.key] = source, counts
+
+    def add(spec, fetched):
+        source, candidates, counts = fetched
+        register(source, counts)
         by_question[spec].extend(candidates)
+
+    def repair(fetched):
+        source, banks, counts = fetched
+        register(source, counts)
+        for qid, candidates in banks.items():
+            q = existing[qid]
+            from tools.bulk_animals import EXPECTED_SCOPES
+            if (q["category"] != "nature" or q.get("suffixes")
+                    or (q["prompt"], q["accepted_scope"]) != EXPECTED_SCOPES[qid]):
+                raise ValueError(f"Unexpected animal question scope: {qid}")
+            spec = Question(qid, q["prompt"], q["category"], q["accepted_scope"])
+            repair_ids.add(qid)
+            by_question[spec].extend(candidates)
 
     if geonames_path is not None:
         add(SETTLEMENTS, geonames(geonames_path))
     for path in sorted(map(Path, wordnet_paths)):
         add(NOUNS, wordnet(path))
+    if mdd_path is not None or wordnet_animals_path is not None:
+        from tools import bulk_animals
+        if mdd_path is not None:
+            repair(bulk_animals.mdd(mdd_path))
+            reviewed_links.update(bulk_animals.REVIEWED_LINKS)
+        if wordnet_animals_path is not None:
+            repair(bulk_animals.wordnet_animals(wordnet_animals_path))
     if not sources or set(expected) - sources.keys():
         raise ValueError("Select at least one adapter; pins must name supplied sources")
-    drafts, ledger, stats = [], [], {}
+    drafts, ledger, stats, repairs, repair_drafts = [], [], {}, {}, []
     for spec, records in sorted(by_question.items(), key=lambda t: t[0].id):
         draft, evidence, counts = compile_question(spec, records, sources)
-        drafts.append(draft)
+        if spec.id in repair_ids:
+            draft, evidence, counts = reserve_existing(draft, evidence, counts, existing[spec.id], reviewed_links)
+            if draft["answers"]:
+                repairs[spec.id] = draft["answers"]
+                repair_drafts.append(draft)
+        else:
+            drafts.append(draft)
         ledger.extend(evidence)
         stats[spec.id] = counts
     urls = {s.url: s for s in sources.values()}
     with tempfile.TemporaryDirectory(dir=out.parent) as tmp:
         staged = Path(tmp) / "preview"
         summary = build_shadow(staged, base, drafts=drafts, pool="global", source_prefix="bulk",
-                               source_metadata_for=lambda url: urls[url].metadata())
+                               source_metadata_for=lambda url: urls[url].metadata(),
+                               existing_repairs=repairs, repair_review_only=True)
         catalog = build_catalog(staged / "data")
-        checks = verify_matches(catalog, drafts)
+        checks = verify_matches(catalog, drafts + repair_drafts)
+        if repairs:
+            summary["original_inputs_preserved"] = verify_existing(old, catalog, repairs)
         evidence_path = staged / "bulk-evidence.jsonl"
         with evidence_path.open("w", encoding="utf-8", newline="\n") as file:
             for row in ledger:
@@ -375,6 +498,8 @@ def main():
     p.add_argument("--base", type=Path, default=DATA)
     p.add_argument("--geonames", type=Path, help="Local cities15000.zip")
     p.add_argument("--wordnet", type=Path, action="append", default=[], help="Local noun.<domain>.yaml; repeatable")
+    p.add_argument("--mdd", type=Path, help="Local pinned Mammal Diversity Database v2.5 CSV")
+    p.add_argument("--wordnet-animals", type=Path, help="Local noun.animal.yaml; expands four existing prompts")
     p.add_argument("--expect-sha256", action="append", default=[], metavar="SOURCE=SHA256")
     args = p.parse_args()
     pins = {}
@@ -384,7 +509,8 @@ def main():
             p.error("Expected unique SOURCE=64-lowercase-hex-digit SHA256 pins")
         pins[key] = sha
     print(json.dumps(run(args.out, args.base, geonames_path=args.geonames,
-                         wordnet_paths=args.wordnet, expected=pins), indent=2))
+                         wordnet_paths=args.wordnet, mdd_path=args.mdd,
+                         wordnet_animals_path=args.wordnet_animals, expected=pins), indent=2))
 
 
 if __name__ == "__main__":
