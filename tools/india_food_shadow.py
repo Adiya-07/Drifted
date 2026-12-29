@@ -42,7 +42,7 @@ def draft_questions():
             india_food_broad_preview.build_preview()["questions"])
 
 
-def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=None, existing_repairs=None, pool="regional", source_metadata_for=None):
+def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=None, existing_repairs=None, pool="regional", source_metadata_for=None, repair_review_only=False):
     if pool not in ("regional", "global"):
         raise ValueError("Unknown preview pool")
     out = Path(out).resolve()
@@ -74,17 +74,33 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
             if q.get("filmography") or not additions:
                 raise ValueError("Unsupported existing-question repair")
             q["version"] += 1
-            q["expected_answers"] += len(additions)
+            existing = {a["id"]: a for item in baseline["questions"] if item["id"] == qid for a in item["answers"]}
+            q["expected_answers"] += sum(a["id"] not in existing for a in additions)
             q["specialist"] = True
+            if repair_review_only:
+                q["review_only"] = True
             q["as_of"] = "2026-12-29"
             for a in additions:
                 ids = sorted({_source_id(url, "regional-repair") for url in a["source_ids"]})
                 for url in a["source_ids"]:
-                    manifest["sources"].setdefault(_source_id(url,"regional-repair"), {
+                    rec = {
                         "url":url,"publisher":"Factual reference","kind":"preview-factual-reference",
-                        "licence_status":"review_required","note":"Isolated review repair; no source text or media copied."})
+                        "licence_status":"review_required","note":"Isolated review repair; no source text or media copied."}
+                    if source_metadata_for is not None:
+                        metadata = source_metadata_for(url)
+                        if metadata is not None:
+                            if set(metadata) != {"publisher", "licence_status", "note"}:
+                                raise ValueError("Invalid source metadata")
+                            rec.update(metadata)
+                    previous = manifest["sources"].setdefault(_source_id(url,"regional-repair"), rec)
+                    if previous != rec:
+                        raise ValueError("Source identity collision")
                 q["source_ids"] = sorted(set(q["source_ids"]) | set(ids))
-                answers.append({"answer_id":a["id"],"question_id":qid,"canonical_name":a["name"],"source_ids":"|".join(ids)})
+                if a["id"] in existing:
+                    if a["name"] != existing[a["id"]]["name"] or not a["aliases"]:
+                        raise ValueError("Alias repair must preserve existing identity")
+                else:
+                    answers.append({"answer_id":a["id"],"question_id":qid,"canonical_name":a["name"],"source_ids":"|".join(ids)})
                 aliases.extend({"answer_id":a["id"],"alias":v["text"],"basis":"reviewed"} for v in a["aliases"])
         repair_answer_count, repair_alias_count = len(answers), len(aliases)
         for q in drafts:
