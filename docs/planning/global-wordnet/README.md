@@ -43,3 +43,38 @@ These are targeted regression probes, not independently sampled accuracy or
 player-validated coverage. Category Production Norms response data has not
 been integrated; it could help estimate initial rarity, subject to licence and
 population review.
+
+## Everyday Life – artifact taxonomy
+
+The companion review improves 16 existing Global Everyday Life questions,
+covering clothing, footwear, kitchen utensils, stationery, bags, cleaning,
+furniture, hand tools, headwear, jewellery, trousers, containers, appliances,
+toys, fabrics and rooms.
+
+- Upstream: [Open English WordNet artifact synsets](https://github.com/globalwordnet/english-wordnet/blob/main/src/yaml/noun.artifact.yaml), Git blob
+  `3f4226e9ef38656f01a001a5340163d0b79eb802`. Same licences and attribution as above.
+- `artifact.json`: 485 editorially selected synsets, source member lists and
+  hypernym paths verified against the downloaded upstream file. The subset
+  deliberately excludes misleading descendants, including air bags from bags
+  for carrying things, powered machines from hand tools, vehicle compartments
+  from rooms, brand-only and adult items from toys, and ambiguous synonyms.
+- 393 new canonical answers and 195 aliases; no source-label collisions
+  encountered in this snapshot. 1,635 existing recognized inputs retained.
+- Targeted editorial checks: 24/105 directly accepted before, 105/105 after;
+  all 64 negative controls remain unaccepted. Not a held-out accuracy sample
+  or measured player rarity. No new prompts or ranked activation.
+
+Build a combined unranked review from both packs with fresh output folders:
+
+```bash
+mkdir -p build
+python -m tools.global_wordnet_preview --out build/wordnet-food-review
+python -m tools.global_wordnet_artifact_preview --base build/wordnet-food-review/data --out build/wordnet-combined-review
+```
+
+Or build just Everyday Life using `--out build/wordnet-artifact-review`.
+Optional source reproducibility: install PyYAML and pass the original artifact
+YAML to `--verify-source`. Use the combined review's data directory with
+separate local SQLite databases when playtesting. The combined packs add
+485 canonical answers and 252 aliases across 24 existing questions.
+The live data directory, official Daily/Archive and frontend are unchanged.

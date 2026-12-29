@@ -31,16 +31,16 @@ ROOTS = {
 SYNSET = re.compile(r"\d{8}-n\Z")
 
 
-def read_pack(pack=PACK):
+def read_pack(pack=PACK, *, source=SOURCE, blob=BLOB, schema="wordnet-food-review-v1", roots=ROOTS):
     data = json.loads(Path(pack).read_text(encoding="utf8"))
     if (data["schema"], data["source"], data["blob_sha1"], data["licence"]) != (
-        "wordnet-food-review-v1", SOURCE, BLOB, LICENSE
+        schema, source, blob, LICENSE
     ) or not re.fullmatch(r"[a-f0-9]{64}", data["raw_sha256"]):
         raise ValueError("Unexpected WordNet provenance")
     seen = set()
     for row in data["rows"]:
         q, i, path = row["question"], row["synset"], row["path"]
-        if (q, i) in seen or q not in ROOTS or len(path) < 2 or path[0] != i or path[-1] not in ROOTS[q] or any(not SYNSET.fullmatch(x) for x in path) or len(set(path)) != len(path):
+        if (q, i) in seen or q not in roots or len(path) < 2 or path[0] != i or path[-1] not in roots[q] or any(not SYNSET.fullmatch(x) for x in path) or len(set(path)) != len(path):
             raise ValueError("Invalid WordNet evidence path")
         seen.add((q, i))
         if not row["selected"] or not set(map(normalize, row["selected"])) <= set(map(normalize, row["members"])):
@@ -50,16 +50,16 @@ def read_pack(pack=PACK):
     return data
 
 
-def verify_source(raw, pack=PACK):
+def verify_source(raw, pack=PACK, **spec):
     """Optional reproducibility check; only this command needs PyYAML."""
     import yaml
 
-    data = read_pack(pack)
+    data = read_pack(pack, **spec)
     raw = Path(raw).read_bytes()
     blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
-    if blob != BLOB or hashlib.sha256(raw).hexdigest() != data["raw_sha256"]:
+    if blob != data["blob_sha1"] or hashlib.sha256(raw).hexdigest() != data["raw_sha256"]:
         raise ValueError("Upstream source hash mismatch")
-    source = yaml.safe_load(raw)
+    source = yaml.load(raw, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
     for row in data["rows"]:
         if row["members"] != source[row["synset"]]["members"]:
             raise ValueError("Source members mismatch")
@@ -69,24 +69,24 @@ def verify_source(raw, pack=PACK):
     return len(data["rows"])
 
 
-def metadata(url):
-    if url != SOURCE:
+def metadata(url, *, source=SOURCE, blob=BLOB):
+    if url != source:
         raise ValueError("Unexpected WordNet reference")
     return {
         "publisher": "Open English WordNet team; Princeton University WordNet",
         "licence_status": LICENSE,
         "note": "Selected and formatted synset members from Open English WordNet ("
-        + BLOB + "); attribution: https://github.com/globalwordnet/english-wordnet/blob/main/LICENSE.md; "
+        + blob + "); attribution: https://github.com/globalwordnet/english-wordnet/blob/main/LICENSE.md; "
         "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ and Princeton WordNet License; "
         "see docs/licenses/open-english-wordnet-LICENSE.md and WNDB_License.txt. Unranked editorial review.",
     }
 
 
-def repairs(catalog, data):
+def repairs(catalog, data, *, roots=ROOTS):
     questions = {q["id"]: q for q in catalog["questions"]}
     result = defaultdict(list)
     held = []
-    for qid in ROOTS:
+    for qid in roots:
         q = questions[qid]
         owners = defaultdict(set)
         existing = {a["id"]: a for a in q["answers"]}
@@ -126,7 +126,7 @@ def repairs(catalog, data):
             if not target or unique:
                 result[qid].append({"id": aid, "name": name, "aliases": [
                     {"text": v, "basis": "reviewed"} for v in unique.values()
-                ], "source_ids": [SOURCE]})
+                ], "source_ids": [data["source"]]})
                 for k in [normalize(name), *unique]:
                     owners[k].add(aid)
     return dict(result), held
@@ -146,10 +146,10 @@ PROBES = {
 }
 
 
-def measure(old, new):
+def measure(old, new, probes=PROBES):
     a, b = AnswerMatcher(old), AnswerMatcher(new)
     report = {}
-    for qid, (pos, neg) in PROBES.items():
+    for qid, (pos, neg) in probes.items():
         def status(m, val):
             return m.validate(qid, val)["status"]
         report[qid] = {
@@ -161,17 +161,19 @@ def measure(old, new):
     return report
 
 
-def run(out, base=ROOT/"data"):
+def run(out, base=ROOT/"data", *, pack=PACK, source=SOURCE, blob=BLOB,
+        schema="wordnet-food-review-v1", roots=ROOTS, probes=PROBES):
     old = build_catalog(base)
     mapping = pools.load(base, old)
-    if any(mapping[qid] != "global" for qid in ROOTS):
+    if any(mapping[qid] != "global" for qid in roots):
         raise ValueError("WordNet review must remain global")
-    data = read_pack()
-    additions, held = repairs(old, data)
+    data = read_pack(pack, source=source, blob=blob, schema=schema, roots=roots)
+    additions, held = repairs(old, data, roots=roots)
     report = build_shadow(out, base, drafts=[], existing_repairs=additions,
-                          pool="global", source_metadata_for=metadata, repair_review_only=True)
+                          pool="global", source_metadata_for=lambda url: metadata(url, source=source, blob=blob),
+                          repair_review_only=True)
     new = build_catalog(Path(out)/"data")
-    report.update(rows=len(data["rows"]), held=held, diagnostics=measure(old, new))
+    report.update(rows=len(data["rows"]), held=held, diagnostics=measure(old, new, probes))
     old_match, new_match = AnswerMatcher(old), AnswerMatcher(new)
     checked = 0
     for q in old["questions"]:
