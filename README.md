@@ -533,3 +533,12 @@ The isolated review bank contains 40 Global Geography prompts. See [source, cove
 ### World Culture review
 
 40 new Global Culture prompts are available in an isolated, unranked candidate bank. See [source evidence, coverage results and playtest instructions](docs/planning/global-culture-review.md). No changes to production or ranked rotation. The [complementary source pilot](docs/planning/culture-multisource-review.md) adds Unicode, Glottolog and National Gallery of Art records to this preview, not the live game.
+
+### Bulk answer imports (review only)
+
+The [reusable bulk import pipeline](docs/planning/bulk-import.md) builds an
+isolated, evidence-backed bank from licensed GeoNames and Open English WordNet
+snapshots. The real pilot contains 30,046 distinct settlement names in one
+question and 7,557 English noun spellings in another. Sources, scope filtering,
+alias collision checks and the release gate are documented; neither question
+is activated in production or Daily Dive.

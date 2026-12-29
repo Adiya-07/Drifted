@@ -1,0 +1,95 @@
+{
+  "schema": "bulk-answer-preview-v1",
+  "sources": {
+    "geonames-cities15000": {
+      "key": "geonames-cities15000",
+      "url": "https://download.geonames.org/export/dump/cities15000.zip",
+      "publisher": "GeoNames",
+      "licence": "CC-BY-4.0",
+      "attribution": "GeoNames, https://www.geonames.org/; https://creativecommons.org/licenses/by/4.0/; export documentation: https://download.geonames.org/export/dump/readme.txt.",
+      "sha256": "e832100583c2321047f546ffdc76e83e113e83a4206ed490cd904a2082bc7af5",
+      "git_blob": null
+    },
+    "oewn-noun-artifact": {
+      "key": "oewn-noun-artifact",
+      "url": "https://github.com/globalwordnet/english-wordnet/blob/main/src/yaml/noun.artifact.yaml",
+      "publisher": "Open English WordNet team; Princeton University WordNet",
+      "licence": "CC-BY-4.0 + Princeton WordNet License",
+      "attribution": "Open English WordNet https://github.com/globalwordnet/english-wordnet/blob/main/LICENSE.md; https://creativecommons.org/licenses/by/4.0/; see bundled attribution and license notices in docs/licenses/open-english-wordnet-LICENSE.md and open-english-wordnet-WNDB_License.txt.",
+      "sha256": "564172b243a4ae86dff3e45e67e489739dd98ce84a950656240540432f759207",
+      "git_blob": "3f4226e9ef38656f01a001a5340163d0b79eb802"
+    },
+    "oewn-noun-food": {
+      "key": "oewn-noun-food",
+      "url": "https://github.com/globalwordnet/english-wordnet/blob/main/src/yaml/noun.food.yaml",
+      "publisher": "Open English WordNet team; Princeton University WordNet",
+      "licence": "CC-BY-4.0 + Princeton WordNet License",
+      "attribution": "Open English WordNet https://github.com/globalwordnet/english-wordnet/blob/main/LICENSE.md; https://creativecommons.org/licenses/by/4.0/; see bundled attribution and license notices in docs/licenses/open-english-wordnet-LICENSE.md and open-english-wordnet-WNDB_License.txt.",
+      "sha256": "ee8a038454b171dff98ae54f49da415193e87354d5893d650596cd0552760b71",
+      "git_blob": "953e1f0e94b6177eaa423e8dbb2ede6d75df2b62"
+    }
+  },
+  "source_counts": {
+    "geonames-cities15000": {
+      "raw_rows": 34319,
+      "unreviewed_alternate_names_held": 349674,
+      "out_of_scope": 2566,
+      "eligible_records": 31753
+    },
+    "oewn-noun-artifact": {
+      "raw_synsets": 11990,
+      "raw_members": 19382,
+      "out_of_scope": 11744,
+      "eligible_records": 7638
+    },
+    "oewn-noun-food": {
+      "raw_synsets": 2671,
+      "raw_members": 3870,
+      "out_of_scope": 2591,
+      "eligible_records": 1279
+    }
+  },
+  "questions": {
+    "bulk-english-nouns": {
+      "eligible_records": 8917,
+      "canonical_answers": 7557,
+      "duplicate_name_records": 1360,
+      "accepted_aliases": 0
+    },
+    "bulk-world-settlements": {
+      "canonical_collision": 126,
+      "multiple_owners": 34,
+      "eligible_records": 31753,
+      "canonical_answers": 30046,
+      "duplicate_name_records": 1707,
+      "accepted_aliases": 6194
+    }
+  },
+  "verification": {
+    "bulk-english-nouns": {
+      "exact_checks": 7557,
+      "negative_probe_status": "not_found"
+    },
+    "bulk-world-settlements": {
+      "exact_checks": 36240,
+      "negative_probe_status": "not_found"
+    }
+  },
+  "evidence_sha256": "d6743c95df36e61c4417f8460eca329fde24bf096f9c755a806ddf6458d9d2b2",
+  "catalog": {
+    "baseline_questions": 172,
+    "unchanged_fingerprints": 172,
+    "isolated_repaired_questions": [],
+    "isolated_repair_answer_entries": 0,
+    "isolated_repair_aliases": 0,
+    "draft_questions": 2,
+    "draft_answer_entries": 37603,
+    "draft_alias_candidates": 6194,
+    "ranked_selection_probe_seeds": 8,
+    "active_import": false,
+    "note": "Unranked local review only. No official rarity estimates or player validation; alias acceptance is for review, not promotion."
+  },
+  "human_reviewed": false,
+  "rarity_calibrated": false,
+  "active_import": false
+}
