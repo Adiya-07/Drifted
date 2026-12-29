@@ -42,7 +42,9 @@ def draft_questions():
             india_food_broad_preview.build_preview()["questions"])
 
 
-def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=None, existing_repairs=None):
+def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=None, existing_repairs=None, pool="regional"):
+    if pool not in ("regional", "global"):
+        raise ValueError("Unknown preview pool")
     out = Path(out).resolve()
     base = Path(base).resolve()
     if out.exists() or out == base or base in out.parents:
@@ -100,6 +102,9 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
                     if qcategory == "geography" and url.startswith("https://www.geonames.org/"):
                         rec.update(publisher="GeoNames", licence_status="CC-BY-4.0",
                                    note="GeoNames https://www.geonames.org/; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; filtered and formatted by Drifted.")
+                    elif qcategory == "geography" and url.startswith("https://naturalearth.s3.amazonaws.com/10m_physical/"):
+                        rec.update(publisher="Natural Earth", licence_status="public-domain",
+                                   note="Natural Earth 1:10m geographic name attributes, filtered and formatted by Drifted; https://www.naturalearthdata.com/about/terms-of-use/.")
                     elif qcategory in ("geography", "cinema", "music", "sports", "lifestyle") and url.startswith("https://www.wikidata.org/wiki/Q"):
                         rec.update(publisher="Wikidata", licence_status="CC0", note="Structured identity and type/country claims; review only." if qcategory == "geography" else ("Structured title/name and film scope or credit claims; review only." if qcategory == "cinema" else ("Structured music identity and scope claims; review only." if qcategory == "music" else "Structured identity and question-specific scope claims; review only.")))
                     previous = manifest["sources"].setdefault(sid, rec)
@@ -111,10 +116,10 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
                 for alias in a["aliases"]:
                     aliases.append({"answer_id": a["id"], "alias": alias["text"], "basis": "reviewed"})
             manifest["questions"].append({
-                "id": q["id"], "prompt": q["prompt"], "category": qcategory, "scope": "India",
+                "id": q["id"], "prompt": q["prompt"], "category": qcategory, "scope": "India" if pool=="regional" else "Global",
                 "expected_answers": len(q["answers"]), "version": 1, "as_of": "2026-12-28",
                 "accepted_scope": q["accepted_scope"], "source_ids": sorted(references),
-                "suffixes": q["suffixes"], "specialist": True, "rotation_focus": "india",
+                "suffixes": q["suffixes"], "specialist": True, "review_only": True, "rotation_focus": "india" if pool=="regional" else "international",
             })
         manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         _append_csv(staged/"answers.csv", answers, ["answer_id","question_id","canonical_name","source_ids"])
@@ -122,7 +127,7 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
         pool_path = staged / "question-pools.json"
         if pool_path.exists():
             mapping = json.loads(pool_path.read_text(encoding="utf-8"))
-            mapping.update({q["id"]: "regional" for q in drafts})
+            mapping.update({q["id"]: pool for q in drafts})
             pool_path.write_text(json.dumps(mapping, indent=2, sort_keys=True)+"\n", encoding="utf-8")
         result = build_catalog(staged)
         fingerprints = {q["id"]: question_fingerprint(result, q) for q in result["questions"]}

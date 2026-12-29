@@ -43,3 +43,5 @@ Phase 8.5: `python -m tools.culture_validation check` verifies the frozen
 1,225-input offline diagnostic; `python -m unittest discover -s tests -p test_culture_validation.py -v`
 checks classification, actual shadow comparison, archive invariance and
 the explicit NO_GO gate. See [Phase 8.5](../docs/phase-8.5-culture-validation.md).
+
+- Global Geography: `python -m unittest discover -s tests -p test_global_geo_preview.py` verifies the isolated 40-prompt source pack, matcher regression controls, global scope, and ranked-daily isolation.

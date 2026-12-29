@@ -525,3 +525,7 @@ See [Phase 8.5](docs/phase-8.5-culture-validation.md).
 Explore's Regional and Global filters are independent of daily ranking.
 For isolated gameplay with all 175 staged India-specific prompts, see
 [combined regional playtest instructions](docs/india-regional-review.md).
+
+### Global Geography review
+
+The isolated review bank contains 40 Global Geography prompts. See [source, coverage and playtest instructions](docs/planning/global-geography-review.md). The 36 draft prompts are not activated or eligible for the shared Daily Dive.

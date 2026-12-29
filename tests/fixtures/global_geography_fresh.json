@@ -1,0 +1,146 @@
+{
+  "south-america": [
+    "Guyana",
+    "Ecuador"
+  ],
+  "oceania": [
+    "Nauru",
+    "Tuvalu"
+  ],
+  "capitals": [
+    "Ulaanbaatar",
+    "Bloemfontein"
+  ],
+  "landlocked": [
+    "Bhutan",
+    "Burkina Faso"
+  ],
+  "island-countries": [
+    "Comoros",
+    "Samoa"
+  ],
+  "four-neighbours": [
+    "Poland",
+    "Zambia"
+  ],
+  "one-neighbour": [
+    "Dominican Republic",
+    "Qatar"
+  ],
+  "dollar-countries": [
+    "Belize",
+    "Namibia"
+  ],
+  "euro-countries": [
+    "Slovenia",
+    "Malta"
+  ],
+  "land-names": [
+    "Switzerland",
+    "Thailand"
+  ],
+  "s-names": [
+    "Slovakia",
+    "Senegal"
+  ],
+  "ia-names": [
+    "Slovenia",
+    "Croatia"
+  ],
+  "us-states": [
+    "Maine",
+    "Wyoming"
+  ],
+  "cities-us": [
+    "Tulsa",
+    "Anchorage"
+  ],
+  "cities-gb": [
+    "Cardiff",
+    "Plymouth"
+  ],
+  "cities-ca": [
+    "Halifax",
+    "Saskatoon"
+  ],
+  "cities-au": [
+    "Hobart",
+    "Darwin"
+  ],
+  "cities-jp": [
+    "Nagoya",
+    "Fukuoka"
+  ],
+  "rivers": [
+    "Rhine",
+    "Mekong"
+  ],
+  "lakes": [
+    "Lake Tanganyika",
+    "Lake Titicaca"
+  ],
+  "mountains": [
+    "Mount Fuji",
+    "Mont Blanc"
+  ],
+  "ranges": [
+    "Atlas Mountains",
+    "Pyrenees"
+  ],
+  "deserts": [
+    "Namib Desert",
+    "Thar Desert"
+  ],
+  "islands": [
+    "Sumatra",
+    "Tasmania"
+  ],
+  "archipelagos": [
+    "Seychelles",
+    "Azores"
+  ],
+  "seas": [
+    "Baltic Sea",
+    "Caspian Sea"
+  ],
+  "gulfs": [
+    "Gulf of California",
+    "Gulf of Carpentaria"
+  ],
+  "bays": [
+    "Baffin Bay",
+    "Bay of Biscay"
+  ],
+  "straits": [
+    "Taiwan Strait",
+    "Strait of Hormuz"
+  ],
+  "capes": [
+    "Cape Leeuwin",
+    "Cape Agulhas"
+  ],
+  "plateaus": [
+    "Brazilian Highlands",
+    "Anatolian Plateau"
+  ],
+  "plains": [
+    "Pampas",
+    "Pannonian Plain"
+  ],
+  "peninsulas": [
+    "Malay Peninsula",
+    "Sinai Peninsula"
+  ],
+  "channels": [
+    "Yucatan Channel",
+    "North Channel"
+  ],
+  "reservoirs": [
+    "Lake Volta",
+    "Lake Powell"
+  ],
+  "coasts": [
+    "Dalmatian Coast",
+    "Sunshine Coast"
+  ]
+}

@@ -315,13 +315,13 @@ def common_questions(questions, seed, *, last_seen=None):
 
 def _plan_for_day(questions, day, *, last_seen=None):
     planner = common_questions if day >= COMMON_DAILY_START else balanced_questions
-    return planner(questions, day.toordinal(), last_seen=last_seen)
+    return planner([q for q in questions if not q.get("review_only")], day.toordinal(), last_seen=last_seen)
 
 
 def _rotation_signature(catalog):
     """The rotation depends only on selection metadata, never on answer text."""
     return tuple(sorted((q["id"], question_category(q), round_pool(q) or "",
-                         specialist_question(q), rotation_focus(q)) for q in catalog["questions"]))
+                         specialist_question(q), rotation_focus(q)) for q in catalog["questions"] if not q.get("review_only")))
 
 
 @lru_cache(maxsize=24)
@@ -439,8 +439,10 @@ def _publish(connection,catalog,day,question_ids,instant,policy=DAILY_POLICY):
         raise ValueError("Choose 1–10 distinct question IDs")
     slots=[]
     for qid in qids:
-        snap=rarity._freeze(connection,catalog,qid)
         question=rarity._question(catalog,qid)
+        if question.get("review_only"):
+            raise ValueError("Review-only questions cannot be published")
+        snap=rarity._freeze(connection,catalog,qid)
         slots.append({"question_id":qid,"question_version":snap["question_version"],
                       "snapshot_id":snap["snapshot_id"],"ranked":snap["ranked"],
                       "prompt":question["prompt"],"category":question_category(question)})

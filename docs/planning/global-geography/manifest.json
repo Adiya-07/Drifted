@@ -1,0 +1,350 @@
+{
+  "schema": "global-geography-candidates-v1",
+  "sources": {
+    "countryInfo.txt": {
+      "url": "https://download.geonames.org/export/dump/countryInfo.txt",
+      "sha256": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04",
+      "license": "CC-BY-4.0"
+    },
+    "cities15000.zip": {
+      "url": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sha256": "e832100583c2321047f546ffdc76e83e113e83a4206ed490cd904a2082bc7af5",
+      "license": "CC-BY-4.0"
+    },
+    "admin1CodesASCII.txt": {
+      "url": "https://download.geonames.org/export/dump/admin1CodesASCII.txt",
+      "sha256": "f8f097f17c62ce2d751a235be3cae5ca5d099c5794d8eab3afb0385f08f05813",
+      "license": "CC-BY-4.0"
+    },
+    "ne_geography_regions_polys.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_polys.zip",
+      "sha256": "cb7b9db200284ed1551f20eacc7f3333e9b5f311c19f7cb2670694529f688682",
+      "license": "public-domain"
+    },
+    "ne_geography_regions_points.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_points.zip",
+      "sha256": "2cf54b21fc684f0f7023886379c7ae9c5c716d8bd4c3ead19050f3a7f53e4f7d",
+      "license": "public-domain"
+    },
+    "ne_geography_marine_polys.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_marine_polys.zip",
+      "sha256": "a2d3395904c41e718e02c3ec5bc988712164c524c236fad32d95d282ca303b2a",
+      "license": "public-domain"
+    },
+    "ne_geography_regions_elevation_points.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+      "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+      "license": "public-domain"
+    },
+    "ne_rivers_lake_centerlines.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip",
+      "sha256": "ded71b01870855ccfe19b51f2ec14c9bb48fae23c0e9f3c11974d426433b5c38",
+      "license": "public-domain"
+    },
+    "ne_lakes.zip": {
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+      "sha256": "0803a06f9c3cb4671d89b68c48b142aad9366ba40f665245e12a913fbc61722a",
+      "license": "public-domain"
+    }
+  },
+  "files": {
+    "south-america-01.json": {
+      "sha256": "07f3da262447fd441f014c2f606e5c08a39f210576f84d73bbf11835af9398ce",
+      "rows": 12,
+      "question": "south-america"
+    },
+    "oceania-01.json": {
+      "sha256": "39220bcd64b9a42308fc6f62ca5a9ef4f8c52b05dd7234b28703447aec153f8b",
+      "rows": 14,
+      "question": "oceania"
+    },
+    "capitals-01.json": {
+      "sha256": "e017b27ce33cfa80a47e6c78031d1d984851b25767101e58bac78a4f6cee06ee",
+      "rows": 197,
+      "question": "capitals"
+    },
+    "landlocked-01.json": {
+      "sha256": "88fd85033a327fc10bf99bbd80cfaf2127335486c2e2df570bec08374a991614",
+      "rows": 44,
+      "question": "landlocked"
+    },
+    "island-countries-01.json": {
+      "sha256": "fb2669fb61624ce4e904a4ca848dea61598704577d799fb814f8fafbbe0fc96a",
+      "rows": 46,
+      "question": "island-countries"
+    },
+    "four-neighbours-01.json": {
+      "sha256": "e1ab7e3aff8d8915efb47579dc41041dd066cbf5be38edce8e07e92c69b14fae",
+      "rows": 82,
+      "question": "four-neighbours"
+    },
+    "one-neighbour-01.json": {
+      "sha256": "21682dfcf5f9db78b50ffa99c35dbe6d2c794462ce264e3b3b8e68b3f948f91e",
+      "rows": 18,
+      "question": "one-neighbour"
+    },
+    "dollar-countries-01.json": {
+      "sha256": "ea61c68937975979605ea8194fa7021251160a1f130ce840e39d68b7ac393010",
+      "rows": 31,
+      "question": "dollar-countries"
+    },
+    "euro-countries-01.json": {
+      "sha256": "358ef39f8612452fd32f6893c89d443b8fb9b2e0299227835df1c33934e61746",
+      "rows": 25,
+      "question": "euro-countries"
+    },
+    "land-names-01.json": {
+      "sha256": "02055d705dff116365b2d12a90dcf923e4571325ceac068bd47458f9c04169e9",
+      "rows": 10,
+      "question": "land-names"
+    },
+    "s-names-01.json": {
+      "sha256": "6e67f7498479fa3f23ffdc3d9f234c7aac92dccfe15be3e84ccc7c0f0667a4db",
+      "rows": 26,
+      "question": "s-names"
+    },
+    "ia-names-01.json": {
+      "sha256": "66ef3decf47abce4fece13828bcedd253e9129cd38db05612543943d62e9f6df",
+      "rows": 39,
+      "question": "ia-names"
+    },
+    "us-states-01.json": {
+      "sha256": "9ab58d105e1cadb3e15a20f8e49cc6b23a45d9f67f9a7635ed787773b921271b",
+      "rows": 50,
+      "question": "us-states"
+    },
+    "cities-us-01.json": {
+      "sha256": "439da2dd4674d0c9355ffd7945d53598cdd82b4ae5ba2b176818ba35067aa6fa",
+      "rows": 300,
+      "question": "cities-us"
+    },
+    "cities-us-02.json": {
+      "sha256": "429936dc9204a6e84e6608520fc93747a9fd0770240634dd510746cf4e296f5d",
+      "rows": 300,
+      "question": "cities-us"
+    },
+    "cities-us-03.json": {
+      "sha256": "2c6fae11a6b0cbce59b8986ed0b56ddcddf85b3b86faec7657d9108d9b4c7df0",
+      "rows": 300,
+      "question": "cities-us"
+    },
+    "cities-us-04.json": {
+      "sha256": "dea2e283cce3a0b4882373a5cb88731be9391b82295141a79d1e26c842b137a1",
+      "rows": 300,
+      "question": "cities-us"
+    },
+    "cities-us-05.json": {
+      "sha256": "e16ca6d578fbc4b25a0c45c6d427de58d8554eabe7ed30483e09e1f2b0293755",
+      "rows": 300,
+      "question": "cities-us"
+    },
+    "cities-us-06.json": {
+      "sha256": "9708f8e6be522cc4921ccd40da7047f2a6fd27fb7fa99e972665e434ad3e366f",
+      "rows": 300,
+      "question": "cities-us"
+    },
+    "cities-us-07.json": {
+      "sha256": "2b89a6cc56f396d6a6b4af618ef11e6eb95d44b4f899a8ec0a6a11eee89b526d",
+      "rows": 300,
+      "question": "cities-us"
+    },
+    "cities-us-08.json": {
+      "sha256": "a1ea8e3930727935d4fb473c37c14b06f2efa6e6d866c21a040fcc1924cc4609",
+      "rows": 300,
+      "question": "cities-us"
+    },
+    "cities-us-09.json": {
+      "sha256": "07fe4c764a0ec969f2660a0c5f4b2e46249a1805b487bff358d61257580bb317",
+      "rows": 300,
+      "question": "cities-us"
+    },
+    "cities-us-10.json": {
+      "sha256": "92373fc3e3421691da8210779f78a479e16cf402ab4394f9d0edb9bb06aae71f",
+      "rows": 300,
+      "question": "cities-us"
+    },
+    "cities-us-11.json": {
+      "sha256": "2786ec3885a068b48ceebbd87d0db56f035215afefdd1d577c3987ece02dda3c",
+      "rows": 128,
+      "question": "cities-us"
+    },
+    "cities-gb-01.json": {
+      "sha256": "a2a4d3aff0805608390a2809b48a89ec888ce7037d6e873cd3ab1bf9d261fd8e",
+      "rows": 300,
+      "question": "cities-gb"
+    },
+    "cities-gb-02.json": {
+      "sha256": "f35cf041b1007cca1a79abff78f42914cf3ab7e9e04aceaf9f78580395629963",
+      "rows": 300,
+      "question": "cities-gb"
+    },
+    "cities-gb-03.json": {
+      "sha256": "eec47ee8393f244c8078f36463a9e75cc77405c9766f51b810094d2f8f50b8c6",
+      "rows": 203,
+      "question": "cities-gb"
+    },
+    "cities-ca-01.json": {
+      "sha256": "dd8bdb8b171a27dc0e82c28ca45fa130841c9ed0d69a766fc67a8cc69b20d731",
+      "rows": 297,
+      "question": "cities-ca"
+    },
+    "cities-au-01.json": {
+      "sha256": "1382572437e2d982ddb5d4fcad3b3c47b812fd3f0b8aea63fe891b0a554e7edb",
+      "rows": 89,
+      "question": "cities-au"
+    },
+    "cities-jp-01.json": {
+      "sha256": "cef7d6521f10a8c96f7f41f62af8702cb7a19ce31974e32d11fbbf79be433850",
+      "rows": 300,
+      "question": "cities-jp"
+    },
+    "cities-jp-02.json": {
+      "sha256": "006c3d77cb2351373756f238f5a79063470dcf4165006a33b76c223399a0eaa3",
+      "rows": 300,
+      "question": "cities-jp"
+    },
+    "cities-jp-03.json": {
+      "sha256": "558b8491e01af47c5e9680fd716e17f84ec5895e209ffa508473fb8e22778e6a",
+      "rows": 300,
+      "question": "cities-jp"
+    },
+    "cities-jp-04.json": {
+      "sha256": "9a2dcecf3be9f97d74def93e0bf39aed7e3359ba6faab652c2dbf82ec03e4aab",
+      "rows": 300,
+      "question": "cities-jp"
+    },
+    "cities-jp-05.json": {
+      "sha256": "c4aebdaaaa008e42dedbb4f7d9489e0e9333f263e3528859ae570c0ceb946f0b",
+      "rows": 16,
+      "question": "cities-jp"
+    },
+    "rivers-01.json": {
+      "sha256": "2f612e0f6b3b70602a5cd87f92f2512b9fe061f6505aa6ceecb8b4ee90ad57f9",
+      "rows": 300,
+      "question": "rivers"
+    },
+    "rivers-02.json": {
+      "sha256": "9f69067bf7de9d0500e26ca1bc3cac757d20c5d88edf904138011c44557a0ce8",
+      "rows": 300,
+      "question": "rivers"
+    },
+    "rivers-03.json": {
+      "sha256": "53bfaa1752b3b87b58f2ac40ba846c7d499e0f741901c62544ef3c5ddf81970f",
+      "rows": 300,
+      "question": "rivers"
+    },
+    "rivers-04.json": {
+      "sha256": "75058f11e5138f57a7ffe3b07c935ba37b111689a6f8fd783b148e97881bb002",
+      "rows": 244,
+      "question": "rivers"
+    },
+    "lakes-01.json": {
+      "sha256": "1b5a9d13b21f5ef17d57a3e820a3ee6c865c52c45c46eab4a60630f478f30c24",
+      "rows": 300,
+      "question": "lakes"
+    },
+    "lakes-02.json": {
+      "sha256": "347c5e55303a47cd947d4cd8bb550f6a3743807313f93beb5fdb0dc0dc8764d0",
+      "rows": 221,
+      "question": "lakes"
+    },
+    "mountains-01.json": {
+      "sha256": "6819146c8375dc4f71f056ffdd4a0227a2d2b0b238edb77bc11fa3094952f9d8",
+      "rows": 300,
+      "question": "mountains"
+    },
+    "mountains-02.json": {
+      "sha256": "bdae649026321eefd2f1b3aca0b22f2f08a748c327361c3c9138f8b74fa6b370",
+      "rows": 300,
+      "question": "mountains"
+    },
+    "mountains-03.json": {
+      "sha256": "bf7b4d8bf8283fcf0be9cc06bbeb7a2c018da699dabf020291f21a799cd89c84",
+      "rows": 32,
+      "question": "mountains"
+    },
+    "ranges-01.json": {
+      "sha256": "9ac8b3fd330a3bcea92ad638cb4d7a8279327602a2e89a9d92ce39f1491e1421",
+      "rows": 168,
+      "question": "ranges"
+    },
+    "deserts-01.json": {
+      "sha256": "142f46d0861639b83bd0987548d1b93019c19a1e648f11e8a502a64bb8e35dff",
+      "rows": 55,
+      "question": "deserts"
+    },
+    "islands-01.json": {
+      "sha256": "951b319ec7004ab53f82a471622ddf1bdf89165668afd0dae023cb7777b72a67",
+      "rows": 300,
+      "question": "islands"
+    },
+    "islands-02.json": {
+      "sha256": "ec943cff9761ae8fa6665afb32c7e52634d28c452e3b8895574bfe7e47c1cd56",
+      "rows": 110,
+      "question": "islands"
+    },
+    "archipelagos-01.json": {
+      "sha256": "d37b670d70ef388cf98baaaceb9034cb8faff6fb53c844d06bee53e6c71dc4fc",
+      "rows": 161,
+      "question": "archipelagos"
+    },
+    "seas-01.json": {
+      "sha256": "14ed5ed50a4fd667c4cf9e0f43e6f90dcae56c8cc72652a46ed28d9ad2b7d3dc",
+      "rows": 71,
+      "question": "seas"
+    },
+    "gulfs-01.json": {
+      "sha256": "23387579766db643c3d6f10b7b2ced4ed2b187dc4a4326b6d8934ac298d997ef",
+      "rows": 61,
+      "question": "gulfs"
+    },
+    "bays-01.json": {
+      "sha256": "deccbd77bb99ef0f89024f55b105382fa4bec86b697cf592d43b8d4a36bc3b9d",
+      "rows": 60,
+      "question": "bays"
+    },
+    "straits-01.json": {
+      "sha256": "4170188894467ea710d6d7ed1fdf8165cec46adbf9eaf46c9b4d9e0019b8d90a",
+      "rows": 38,
+      "question": "straits"
+    },
+    "capes-01.json": {
+      "sha256": "5847b2a3c99822fb4f15a28148c06eed0853091b23d23521b1e9af8577a9a2f5",
+      "rows": 115,
+      "question": "capes"
+    },
+    "plateaus-01.json": {
+      "sha256": "aed5bab8f7f9deed1173dd29232392dfc0551960996ae0b724d08476ebcd7d47",
+      "rows": 73,
+      "question": "plateaus"
+    },
+    "plains-01.json": {
+      "sha256": "c82c2bf64dde132cc6b0f65ef0793e9f788ec53d794256de618c9621147994c9",
+      "rows": 36,
+      "question": "plains"
+    },
+    "peninsulas-01.json": {
+      "sha256": "bd1705984d25aa4f3701a837c6c5041620d5f0b47e23d96c336811eb4ebfad6b",
+      "rows": 62,
+      "question": "peninsulas"
+    },
+    "channels-01.json": {
+      "sha256": "7b5c2f4ab434074a14d954308009da1aa362097a7fe4f29988f1999b44fcd27a",
+      "rows": 38,
+      "question": "channels"
+    },
+    "reservoirs-01.json": {
+      "sha256": "06bb5ef4b5e4ba01fe3141a2c521b4e00b5ab96f1c83a4b3b713d46d5e95e16e",
+      "rows": 224,
+      "question": "reservoirs"
+    },
+    "coasts-01.json": {
+      "sha256": "1485095d1e7504eca2916f176a7441c1975c8d1cef5a07f59f520f2bcca4924e",
+      "rows": 39,
+      "question": "coasts"
+    }
+  },
+  "date": "2026-12-29",
+  "activation": false,
+  "exhaustive": false
+}

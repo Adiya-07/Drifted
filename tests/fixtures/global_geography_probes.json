@@ -1,0 +1,260 @@
+{
+  "positives": {
+    "south-america": [
+      "Brazil",
+      "Suriname",
+      "Colombia",
+      "Uruguay"
+    ],
+    "oceania": [
+      "Australia",
+      "Fiji",
+      "Palau",
+      "Tonga"
+    ],
+    "capitals": [
+      "London",
+      "Canberra",
+      "Abuja",
+      "Sri Jayawardenepura Kotte",
+      "Cape Town"
+    ],
+    "landlocked": [
+      "Nepal",
+      "Mongolia",
+      "Botswana",
+      "Switzerland"
+    ],
+    "island-countries": [
+      "Japan",
+      "Iceland",
+      "Sri Lanka",
+      "Maldives"
+    ],
+    "four-neighbours": [
+      "Germany",
+      "China",
+      "Austria",
+      "Switzerland"
+    ],
+    "one-neighbour": [
+      "Portugal",
+      "Lesotho",
+      "Ireland",
+      "Haiti"
+    ],
+    "dollar-countries": [
+      "Canada",
+      "Australia",
+      "New Zealand",
+      "Jamaica"
+    ],
+    "euro-countries": [
+      "Germany",
+      "Italy",
+      "Portugal",
+      "Croatia"
+    ],
+    "land-names": [
+      "Poland",
+      "Finland",
+      "Iceland",
+      "New Zealand"
+    ],
+    "s-names": [
+      "Spain",
+      "Singapore",
+      "Sudan",
+      "Suriname"
+    ],
+    "ia-names": [
+      "India",
+      "Australia",
+      "Nigeria",
+      "Bolivia"
+    ],
+    "us-states": [
+      "Texas",
+      "California",
+      "Alaska",
+      "Vermont"
+    ],
+    "cities-us": [
+      "New York City",
+      "Denver",
+      "Seattle",
+      "Miami"
+    ],
+    "cities-gb": [
+      "London",
+      "Edinburgh",
+      "Manchester",
+      "Bristol"
+    ],
+    "cities-ca": [
+      "Toronto",
+      "Ottawa",
+      "Vancouver",
+      "Quebec City"
+    ],
+    "cities-au": [
+      "Sydney",
+      "Melbourne",
+      "Perth",
+      "Adelaide"
+    ],
+    "cities-jp": [
+      "Tokyo",
+      "Osaka",
+      "Kyoto",
+      "Sapporo"
+    ],
+    "rivers": [
+      "Nile",
+      "Amazon",
+      "Thames",
+      "Danube",
+      "Ganges"
+    ],
+    "lakes": [
+      "Lake Victoria",
+      "Lake Superior",
+      "Lake Baikal",
+      "Loch Ness"
+    ],
+    "mountains": [
+      "Mount Everest",
+      "K2",
+      "Kilimanjaro",
+      "Matterhorn"
+    ],
+    "ranges": [
+      "Himalayas",
+      "Andes",
+      "Alps",
+      "Rocky Mountains"
+    ],
+    "deserts": [
+      "Sahara",
+      "Gobi",
+      "Kalahari",
+      "Atacama"
+    ],
+    "islands": [
+      "Greenland",
+      "Madagascar",
+      "Sri Lanka",
+      "Borneo"
+    ],
+    "archipelagos": [
+      "Maldives",
+      "Hawaiian Islands",
+      "Galapagos Islands",
+      "Canary Islands"
+    ],
+    "seas": [
+      "Mediterranean Sea",
+      "Red Sea",
+      "Black Sea",
+      "Arabian Sea"
+    ],
+    "gulfs": [
+      "Gulf of Mexico",
+      "Persian Gulf",
+      "Gulf of Thailand",
+      "Gulf of Aden"
+    ],
+    "bays": [
+      "Bay of Bengal",
+      "Hudson Bay",
+      "Chesapeake Bay",
+      "San Francisco Bay"
+    ],
+    "straits": [
+      "Strait of Gibraltar",
+      "Bering Strait",
+      "Strait of Malacca",
+      "Bosporus"
+    ],
+    "capes": [
+      "Cape of Good Hope",
+      "Cape Horn",
+      "Cape Cod",
+      "Cape Comorin"
+    ],
+    "plateaus": [
+      "Tibetan Plateau",
+      "Deccan Plateau",
+      "Colorado Plateau",
+      "Ethiopian Highlands"
+    ],
+    "plains": [
+      "Great Plains",
+      "Indo-Gangetic Plain",
+      "North China Plain",
+      "West Siberian Plain"
+    ],
+    "peninsulas": [
+      "Arabian Peninsula",
+      "Iberian Peninsula",
+      "Korean Peninsula",
+      "Yucatan Peninsula"
+    ],
+    "channels": [
+      "English Channel",
+      "Mozambique Channel",
+      "Bristol Channel",
+      "Drake Passage"
+    ],
+    "reservoirs": [
+      "Lake Mead",
+      "Lake Nasser",
+      "Three Gorges Reservoir",
+      "Lake Kariba"
+    ],
+    "coasts": [
+      "Amalfi Coast",
+      "Skeleton Coast",
+      "Coromandel Coast",
+      "Malabar Coast"
+    ]
+  },
+  "negatives": {
+    "south-america": "Spain",
+    "oceania": "Canada",
+    "capitals": "New York City",
+    "landlocked": "Sri Lanka",
+    "island-countries": "Nepal",
+    "four-neighbours": "Iceland",
+    "one-neighbour": "Germany",
+    "dollar-countries": "Japan",
+    "euro-countries": "India",
+    "land-names": "France",
+    "s-names": "India",
+    "ia-names": "France",
+    "us-states": "Ontario",
+    "cities-us": "Beijing",
+    "cities-gb": "Osaka",
+    "cities-ca": "Bengaluru",
+    "cities-au": "Berlin",
+    "cities-jp": "Chennai",
+    "rivers": "Lake Superior",
+    "lakes": "Nile",
+    "mountains": "Sahara",
+    "ranges": "Atlantic Ocean",
+    "deserts": "Mount Everest",
+    "islands": "Sahara",
+    "archipelagos": "Mount Everest",
+    "seas": "Lake Victoria",
+    "gulfs": "Mount Everest",
+    "bays": "Mount Everest",
+    "straits": "Mount Everest",
+    "capes": "Mount Everest",
+    "plateaus": "Pacific Ocean",
+    "plains": "Pacific Ocean",
+    "peninsulas": "Mount Everest",
+    "channels": "Mount Everest",
+    "reservoirs": "Mount Everest",
+    "coasts": "Mount Everest"
+  }
+}
