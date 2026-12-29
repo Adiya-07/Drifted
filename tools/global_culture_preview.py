@@ -12,6 +12,7 @@ from engine import pools, practice, daily
 from engine.match import AnswerMatcher
 from tools.global_culture_collect import ROOT, OUT, SELECTED, SPECS, WD, QID, query_for, expansion_query, sha
 from tools.india_food_shadow import build_shadow
+from tools import culture_sources
 
 GENERIC = {normalize(x) for x in ("unknown","unnamed","not applicable","none","name","religion","script",
     "language","language family","festival","dance","clothing","garment","craft","art","art movement",
@@ -173,15 +174,18 @@ def diagnostics(drafts):
 
 def run(out,base=ROOT/"data"):
     drafts,ledger=read_pack()
+    original_diagnostics=diagnostics(drafts)
+    supplementary=culture_sources.merge(drafts,culture_sources.read_pack())
     baseline=build_catalog(base);mapping=pools.load(base,baseline)
     existing=[q for q in pools.select(baseline["questions"],"global",mapping) if practice.theme_for(q)=="culture"]
     if existing:raise ValueError("Global Culture inventory changed; re-audit")
-    report=build_shadow(out,base,drafts=drafts,source_prefix="global-culture",pool="global")
+    report=build_shadow(out,base,drafts=drafts,source_prefix="global-culture",pool="global",source_metadata_for=culture_sources.source_metadata)
     catalog=build_catalog(Path(out)/"data");mapping=pools.load(Path(out)/"data",catalog)
     actual=[q for q in pools.select(catalog["questions"],"global",mapping) if practice.theme_for(q)=="culture"]
     if len(actual)!=40:raise ValueError("Unexpected World Culture bank size")
     if daily.default_questions(baseline,daily.COMMON_DAILY_START)!=daily.default_questions(catalog,daily.COMMON_DAILY_START):raise ValueError("Ranked schedule changed")
-    result={**report,**ledger,"world_culture_questions":len(actual),"active_import":False,"diagnostics":diagnostics(drafts)}
+    result={**report,**ledger,"world_culture_questions":len(actual),"active_import":False,"source_merge":supplementary,
+            "baseline_diagnostics":original_diagnostics,"diagnostics":diagnostics(drafts)}
     (Path(out)/"world-culture-review.json").write_text(json.dumps(result,indent=2)+"\n",encoding="utf8")
     return result
 

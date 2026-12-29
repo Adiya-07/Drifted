@@ -42,7 +42,7 @@ def draft_questions():
             india_food_broad_preview.build_preview()["questions"])
 
 
-def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=None, existing_repairs=None, pool="regional"):
+def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=None, existing_repairs=None, pool="regional", source_metadata_for=None):
     if pool not in ("regional", "global"):
         raise ValueError("Unknown preview pool")
     out = Path(out).resolve()
@@ -109,6 +109,12 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
                         rec.update(publisher="Wikidata", licence_status="CC0", note="Structured identity and culture membership evidence; isolated review only.")
                     elif qcategory in ("geography", "cinema", "music", "sports", "lifestyle") and url.startswith("https://www.wikidata.org/wiki/Q"):
                         rec.update(publisher="Wikidata", licence_status="CC0", note="Structured identity and type/country claims; review only." if qcategory == "geography" else ("Structured title/name and film scope or credit claims; review only." if qcategory == "cinema" else ("Structured music identity and scope claims; review only." if qcategory == "music" else "Structured identity and question-specific scope claims; review only.")))
+                    if source_metadata_for is not None:
+                        metadata = source_metadata_for(url)
+                        if metadata is not None:
+                            if set(metadata) != {"publisher", "licence_status", "note"}:
+                                raise ValueError("Invalid source metadata")
+                            rec.update(metadata)
                     previous = manifest["sources"].setdefault(sid, rec)
                     if previous != rec:
                         raise ValueError("Source identity collision")

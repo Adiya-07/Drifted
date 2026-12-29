@@ -1,0 +1,60 @@
+{
+  "schema": "culture-source-v1",
+  "activation": false,
+  "sources": {
+    "unicode": {
+      "file": "unicode.txt",
+      "url": "https://www.unicode.org/Public/17.0.0/ucd/PropertyValueAliases.txt",
+      "repository": "https://github.com/unicode-org/unicodetools/blob/main/unicodetools/data/ucd/17.0.0/PropertyValueAliases.txt",
+      "publisher": "Unicode, Inc.",
+      "license": "Unicode-3.0",
+      "license_url": "https://www.unicode.org/license.txt",
+      "upstream_blob": "b92662eda2867baed56e55440e5187d52c1cb341",
+      "scope": "Unicode 17.0.0 script property value aliases; technical codes excluded as game answers.",
+      "questions": [
+        "scripts"
+      ],
+      "input_sha256": "64e9a5f76f7a1e8b5a47d6a1f9a26522a251208f5276bdfa1559dac7cf2e827a",
+      "projected_sha256": "c0d65eade51eda65f64e6780abd89f4271b8e0c0e4de23f7d254f469f87ce539",
+      "license_sha256": "fe5c62b543e287981db198f2acfa0ca732d12591a1024536dc8fd85dacd77104",
+      "rows": 172
+    },
+    "glottolog": {
+      "file": "glottolog.csv",
+      "url": "https://github.com/glottolog/glottolog-cldf/blob/master/cldf/languages.csv",
+      "repository": "https://github.com/glottolog/glottolog-cldf",
+      "publisher": "Hammarström, Forkel, Haspelmath & Bank (2026), Glottolog 5.4, MPI-EVA",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "upstream_blob": "ae726f85d573b462c0ab95d9c83c63f3e8faa17a",
+      "scope": "First 4,000 physical lines (including header) of CLDF LanguageTable; nonexhaustive, not a popularity sample.",
+      "questions": [
+        "languages",
+        "language-families",
+        "sign-languages"
+      ],
+      "input_sha256": "9ddfd31a66d04010693d3a083896c56bfd72ee9c927d005fa2bc4b8d4d0d19db",
+      "projected_sha256": "022c8aab2438d6c8929e92e011bbde344bd5ff1a6187e6d2a4587edd12fe85d6",
+      "license_sha256": "945fbcb37deca05bccd7c3ca0e261679f1f5373515504fdbad68f6f3cf6f49b9",
+      "rows": 1347
+    },
+    "nga": {
+      "file": "nga.csv",
+      "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+      "repository": "https://github.com/NationalGalleryOfArt/opendata",
+      "publisher": "National Gallery of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "upstream_blob": "749c6b93ae5db39d3b74455ec2700c43638fc4ff",
+      "scope": "First 1,800 physical lines of objects.csv; complete accessioned painting/sculpture title records only.",
+      "questions": [
+        "paintings",
+        "sculptures"
+      ],
+      "input_sha256": "0e550b90c3afa833a6370f43240e69e03710b99693e5a7446e8800541222cc57",
+      "projected_sha256": "997f04a7804e7c2d967322194eb56023c775ed5a1110b9ee6b33a8b75e5fa550",
+      "license_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "rows": 141
+    }
+  }
+}

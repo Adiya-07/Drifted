@@ -4,6 +4,10 @@
 unranked Explore bank, not a production import or a claim of high coverage.
 The 40 Regional Culture questions remain untouched.
 
+The counts below describe the original Wikidata stage. The preview now also
+includes the [complementary source pilot](culture-multisource-review.md) with
+separate baseline and augmented diagnostics; it remains review-only.
+
 ## Source acquisition and audit
 
 - [Wikidata structured data (CC0)](https://www.wikidata.org/wiki/Wikidata:Licensing),
