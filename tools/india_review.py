@@ -10,6 +10,7 @@ from engine.match import AnswerMatcher
 from engine import pools, practice
 from tools import india_food_playtest, india_geo_playtest, india_cinema_preview, india_music_preview, india_final_preview
 from tools.india_food_shadow import build_shadow
+from tools import india_review_repairs
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -25,12 +26,12 @@ def drafts():
     return [dict(q, category=theme) for theme, group in groups.items()
             for q in group["questions"] if q["preview_status"] == "new_candidate"]
 
-def diagnostics(catalog):
+def diagnostics(catalog, fixture="india_review_probes.csv"):
     matcher = AnswerMatcher(catalog)
     by_id = {q["id"]: q for q in catalog["questions"]}
     rows = []
     totals = defaultdict(Counter)
-    with (ROOT / "tests/fixtures/india_review_probes.csv").open(encoding="utf-8") as stream:
+    with (ROOT / "tests/fixtures" / fixture).open(encoding="utf-8") as stream:
         for row in csv.DictReader(stream):
             qid, raw, expected = row["question_id"], row["input"], row["expected"]
             theme = practice.theme_for(by_id[qid])
@@ -52,11 +53,14 @@ def diagnostics(catalog):
             "human_independent_review": False, "activation": False}
 
 def run(out):
-    summary = build_shadow(out, drafts=drafts())
+    candidates = drafts()
+    repairs = india_review_repairs.apply_to_drafts(candidates, build_catalog(ROOT/"data"), india_review_repairs.load())
+    summary = build_shadow(out, drafts=candidates, existing_repairs=repairs)
     catalog = build_catalog(Path(out)/"data")
     mapping = pools.load(Path(out)/"data", catalog)
     counts = {mode: dict(Counter(practice.theme_for(q) for q in pools.select(catalog["questions"],mode,mapping))) for mode in pools.MODES}
-    report = {**summary, "pools": counts, "diagnostics": diagnostics(catalog)}
+    report = {**summary, "pools": counts, "diagnostics": diagnostics(catalog),
+              "fresh_diagnostics": diagnostics(catalog, "india_review_fresh_probes.csv")}
     (Path(out)/"review.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     return report
 
@@ -64,4 +68,4 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
     result = run(parser.parse_args().out)
-    print(json.dumps({**result, "diagnostics": {k:v for k,v in result["diagnostics"].items() if k!="review_queue"}}, indent=2))
+    print(json.dumps({k:({n:v for n,v in value.items() if n!="review_queue"} if k in ("diagnostics","fresh_diagnostics") else value) for k,value in result.items()}, indent=2))

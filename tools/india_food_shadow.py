@@ -42,13 +42,14 @@ def draft_questions():
             india_food_broad_preview.build_preview()["questions"])
 
 
-def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=None):
+def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=None, existing_repairs=None):
     out = Path(out).resolve()
     base = Path(base).resolve()
     if out.exists() or out == base or base in out.parents:
         raise ValueError("Choose a fresh output directory outside the live data")
     if not out.parent.is_dir():
         raise ValueError("Output parent must exist")
+    existing_repairs = existing_repairs or {}
     baseline = build_catalog(base)
     baseline_fps = {q["id"]: question_fingerprint(baseline, q) for q in baseline["questions"]}
     drafts = draft_questions() if drafts is None else drafts
@@ -63,6 +64,27 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
         manifest_path = staged / "manifest.json"
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         answers, aliases = [], []
+        # Existing-question repairs are appended only to the isolated copy.
+        # Give them a separate version and exclude them from ranked planning.
+        manifests = {q["id"]:q for q in manifest["questions"]}
+        for qid, additions in existing_repairs.items():
+            q = manifests[qid]
+            if q.get("filmography") or not additions:
+                raise ValueError("Unsupported existing-question repair")
+            q["version"] += 1
+            q["expected_answers"] += len(additions)
+            q["specialist"] = True
+            q["as_of"] = "2026-12-29"
+            for a in additions:
+                ids = sorted({_source_id(url, "regional-repair") for url in a["source_ids"]})
+                for url in a["source_ids"]:
+                    manifest["sources"].setdefault(_source_id(url,"regional-repair"), {
+                        "url":url,"publisher":"Factual reference","kind":"preview-factual-reference",
+                        "licence_status":"review_required","note":"Isolated review repair; no source text or media copied."})
+                q["source_ids"] = sorted(set(q["source_ids"]) | set(ids))
+                answers.append({"answer_id":a["id"],"question_id":qid,"canonical_name":a["name"],"source_ids":"|".join(ids)})
+                aliases.extend({"answer_id":a["id"],"alias":v["text"],"basis":"reviewed"} for v in a["aliases"])
+        repair_answer_count, repair_alias_count = len(answers), len(aliases)
         for q in drafts:
             qcategory=q.get("category",category)
             prefix=source_prefix or qcategory
@@ -72,7 +94,7 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
                 ids = sorted({_source_id(url, prefix) for url in a["source_ids"]})
                 for url in a["source_ids"]:
                     sid = _source_id(url, prefix)
-                    rec = {"url": url, "publisher": "Government or institutional factual reference",
+                    rec = {"url": url, "publisher": "Factual reference (see URL)",
                            "kind": "preview-factual-reference", "licence_status": "review_required",
                            "note": "Factual name evidence only; unranked draft in isolated copy."}
                     if qcategory == "geography" and url.startswith("https://www.geonames.org/"):
@@ -104,19 +126,22 @@ def build_shadow(out, base=DATA, *, drafts=None, category="food", source_prefix=
             pool_path.write_text(json.dumps(mapping, indent=2, sort_keys=True)+"\n", encoding="utf-8")
         result = build_catalog(staged)
         fingerprints = {q["id"]: question_fingerprint(result, q) for q in result["questions"]}
-        if any(fingerprints.get(qid) != fp for qid, fp in baseline_fps.items()):
+        if any(fingerprints.get(qid) != fp for qid, fp in baseline_fps.items() if qid not in existing_repairs):
             raise ValueError("Baseline question fingerprints changed")
         draft_ids = {q["id"] for q in drafts}
         if set(fingerprints) != set(baseline_fps) | draft_ids:
             raise ValueError("Question inventory mismatch")
-        if not all(specialist_question(q) for q in result["questions"] if q["id"] in draft_ids):
+        review_only_ids = draft_ids | set(existing_repairs)
+        if not all(specialist_question(q) for q in result["questions"] if q["id"] in review_only_ids):
             raise ValueError("Unreviewed draft is eligible for daily rotation")
         for seed in (0,1,2,3,4,5,6,7):
-            if draft_ids & set(balanced_questions(result["questions"], seed)):
+            if review_only_ids & set(balanced_questions(result["questions"], seed)):
                 raise ValueError("Unreviewed draft selected for ranked plan")
-        summary = {"baseline_questions":len(baseline_fps), "unchanged_fingerprints":len(baseline_fps),
-                   "draft_questions":len(drafts), "draft_answer_entries":len(answers),
-                   "draft_alias_candidates":len(aliases), "ranked_selection_probe_seeds":8,
+        summary = {"baseline_questions":len(baseline_fps), "unchanged_fingerprints":sum(fingerprints[qid]==fp for qid,fp in baseline_fps.items()),
+                   "isolated_repaired_questions":sorted(existing_repairs), "isolated_repair_answer_entries":repair_answer_count,
+                   "isolated_repair_aliases":repair_alias_count,
+                   "draft_questions":len(drafts), "draft_answer_entries":len(answers)-repair_answer_count,
+                   "draft_alias_candidates":len(aliases)-repair_alias_count, "ranked_selection_probe_seeds":8,
                    "active_import":False,
                    "note":"Unranked local review only. No official rarity estimates or player validation; alias acceptance is for review, not promotion."}
         out.mkdir(exist_ok=False)
