@@ -38,6 +38,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=ROOT / "build/beta")
     parser.add_argument("--study", type=Path, help="Optional directory of private blind recall responses")
+    parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8000)
     args = parser.parse_args()
     out = args.out.resolve()
@@ -61,7 +62,7 @@ def main():
     db = out / "build"
     app = create_app(practice_study_loader=loader, data_dir=ROOT / "data", practice_data_dir=out / "data", rarity_db=db / "rarity.sqlite3",
                      reviews_db=db / "reviews.sqlite3", sessions_db=db / "sessions.sqlite3")
-    uvicorn.run(app, host="127.0.0.1", port=args.port, proxy_headers=False)
+    uvicorn.run(app, host=args.host, port=args.port, proxy_headers=False)
 
 
 if __name__ == "__main__":

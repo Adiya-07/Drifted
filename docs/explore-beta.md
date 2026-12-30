@@ -242,3 +242,28 @@ recovery. Before public traffic, verify data and asset rights, provision
 HTTPS, configure edge rate limits for actual client addresses, rehearse
 backup and restore of the volume, and test concurrent sessions. The app
 ignores forwarding headers and a shared proxy may hit the peer limit.
+
+## Dive Together on a trusted local network
+
+Run one server on the host laptop. On Linux, use the Wi-Fi address from
+`hostname -I` in place of the example below.
+
+```bash
+python -m tools.explore_beta --host 192.168.1.42 --port 8000
+```
+
+Everyone opens the same host URL, such as `http://192.168.1.42:8000`,
+on their own device. Choose **Dive Together**. One person selects Regional
+or Global and hosts. Others enter a name and the six-character code.
+Start with 2–10 players. Each of seven prompts has a shared 25-second
+deadline. Skipping or submitting an accepted answer locks the turn.
+The group moves on early when everyone finishes. The final leaderboard
+includes ties. A host can return everyone to the lobby for another game.
+
+The ocean during play follows prompt number. Only the final results show
+earned depths. Refresh the same tab to resume. Leaving hands hosting to
+the next player. A disconnected player can still time out. Rooms expire
+after 30 minutes without an action and disappear on server restart.
+The beta polls roughly once per second and uses one in-memory server
+process. Keep the server on a trusted network. Public hosting and
+cross-worker room storage are outside this beta.

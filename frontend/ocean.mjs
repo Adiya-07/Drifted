@@ -232,6 +232,26 @@ export function createOcean(onDepth){
     const preferred=W*(W<650?.76:.77)-moving*W*.11;
     const x=clamp(preferred,channel.left+s*1.9,channel.right-s*1.9);
     const flap=motion.flap*s;
+    // Paired wingtip vortices peel away and dissolve as the ray brakes.
+    if(!RM && moving>.02){
+      cx.save();
+      cx.translate(x,y);
+      cx.rotate(motion.bank);
+      for(const side of [-1,1]){
+        const ink=trenchLight?.strength>0?[255,218,116]:[134,251,252];
+        for(let j=0;j<28;j++){
+          const f=(j/28+t/1280)%1;
+          const curl=Math.sin(f*8-t/430)*f*.55;
+          const dx=side*s*(1.48+f*1.25+curl);
+          const dy=flap*(1-f)-f*s*(4+moving*6);
+          cx.fillStyle=rgba(ink,moving*(1-f)**2*.84);
+          cx.beginPath();
+          cx.arc(dx,dy,(.75+noise(j)*1.6)*(1-f*.7),0,Math.PI*2);
+          cx.fill();
+        }
+      }
+      cx.restore();
+    }
     if(signal&&age<1&&signal.kind!=="crown")halo(x,y,90,signal.color,.24*(1-age));
     if(trenchLight?.strength>0)halo(x,y,s*6,[255,216,104],.32*trenchLight.strength);
     halo(x,y,s*4.3,[255,174,78],.22);

@@ -7,6 +7,7 @@
 <meta name="description" content="Drifted is a daily rarity trivia game with free Regional and Global exploration. Seven prompts, 25 seconds each.">
 <meta name="theme-color" content="#0d2031">
 <link rel="stylesheet" href="frontend/style.css">
+<link rel="stylesheet" href="frontend/together.css">
 <script type="module" src="frontend/app.mjs"></script>
 </head>
 <body>
@@ -42,6 +43,7 @@
     <button class="home-dive daily-entry" id="go" type="button" disabled><strong id="go-label">Daily Dive</strong><small>7 prompts · One shared challenge</small><span class="entry-action">Cast off <span aria-hidden="true">↓</span></span></button>
     <button class="home-dive explore-entry" id="practice" type="button" disabled><strong>Explore</strong><small>Regional · India / Global · World</small><span class="entry-action">Choose your dive <span aria-hidden="true">↓</span></span></button>
   </div>
+  <a class="crew-link" href="/frontend/together.html">Dive Together <span>↗</span></a>
 </section>
 <section id="s-play" class="play" hidden>
   <div class="prompt-box">
@@ -149,7 +151,7 @@
     </div>
     <button class="btn ghost explore-random" id="explore-random" type="button">Random dive</button>
   </div>
-  <label class="duel-choice"><input type="checkbox" id="duel"> Two players · pass this device after the first dive</label>
+  <a class="crew-link" href="/frontend/together.html">Dive Together · Host or join ↗</a><label hidden class="duel-choice"><input type="checkbox" id="duel"> Two players · pass this device after the first dive</label>
   <div class="explore-pools" role="group" aria-label="Question region">
     <button type="button" id="pool-regional" aria-pressed="true"><strong>Regional</strong><small>India · local culture and knowledge</small></button>
     <button type="button" id="pool-global" aria-pressed="false"><strong>Global</strong><small>World · general knowledge</small></button>

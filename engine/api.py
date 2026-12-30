@@ -343,6 +343,9 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         participant,instant,_=player
         return decorate(daily.scorecard(game_db,participant,date,locale=locale,now=instant),instant)
 
+    from . import rooms
+    rooms.install(app, PREFIX, Player, game_db, practice_catalog, pool_mapping, study, now)
+
     @app.get(PREFIX+"/practice/themes")
     def practice_themes(player:Player,pool:Annotated[str|None,Query(max_length=16)]=None):
         _,instant,_=player
