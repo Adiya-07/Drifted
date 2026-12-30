@@ -1,0 +1,361 @@
+{
+  "schema": "bulk-answer-preview-v1",
+  "sources": {
+    "wikidata-cinema-common-credits": {
+      "key": "wikidata-cinema-common-credits",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fperson%20%3Flabel%20%3Ffilm%20%3Frole%20WHERE%20%7B%20VALUES%20%3Flabel%20%7B%20%22Tom%20Cruise%22%40en%20%22Tom%20Cruise%22%40mul%20%22Christopher%20Nolan%22%40en%20%22Christopher%20Nolan%22%40mul%20%22Steven%20Spielberg%22%40en%20%22Steven%20Spielberg%22%40mul%20%22James%20Cameron%22%40en%20%22James%20Cameron%22%40mul%20%22Martin%20Scorsese%22%40en%20%22Martin%20Scorsese%22%40mul%20%22Quentin%20Tarantino%22%40en%20%22Quentin%20Tarantino%22%40mul%20%22Ridley%20Scott%22%40en%20%22Ridley%20Scott%22%40mul%20%22Alfred%20Hitchcock%22%40en%20%22Alfred%20Hitchcock%22%40mul%20%22Stanley%20Kubrick%22%40en%20%22Stanley%20Kubrick%22%40mul%20%22Francis%20Ford%20Coppola%22%40en%20%22Francis%20Ford%20Coppola%22%40mul%20%22Peter%20Jackson%22%40en%20%22Peter%20Jackson%22%40mul%20%22Greta%20Gerwig%22%40en%20%22Greta%20Gerwig%22%40mul%20%22Sofia%20Coppola%22%40en%20%22Sofia%20Coppola%22%40mul%20%22Bong%20Joon-ho%22%40en%20%22Bong%20Joon-ho%22%40mul%20%22Akira%20Kurosawa%22%40en%20%22Akira%20Kurosawa%22%40mul%20%22Hayao%20Miyazaki%22%40en%20%22Hayao%20Miyazaki%22%40mul%20%22S.%20S.%20Rajamouli%22%40en%20%22S.%20S.%20Rajamouli%22%40mul%20%22Mani%20Ratnam%22%40en%20%22Mani%20Ratnam%22%40mul%20%22Aamir%20Khan%22%40en%20%22Aamir%20Khan%22%40mul%20%22Shah%20Rukh%20Khan%22%40en%20%22Shah%20Rukh%20Khan%22%40mul%20%22Leonardo%20DiCaprio%22%40en%20%22Leonardo%20DiCaprio%22%40mul%20%22Brad%20Pitt%22%40en%20%22Brad%20Pitt%22%40mul%20%22Tom%20Hanks%22%40en%20%22Tom%20Hanks%22%40mul%20%22Denzel%20Washington%22%40en%20%22Denzel%20Washington%22%40mul%20%22Morgan%20Freeman%22%40en%20%22Morgan%20Freeman%22%40mul%20%22Robert%20Downey%20Jr.%22%40en%20%22Robert%20Downey%20Jr.%22%40mul%20%22Scarlett%20Johansson%22%40en%20%22Scarlett%20Johansson%22%40mul%20%22Meryl%20Streep%22%40en%20%22Meryl%20Streep%22%40mul%20%22Emma%20Watson%22%40en%20%22Emma%20Watson%22%40mul%20%22Natalie%20Portman%22%40en%20%22Natalie%20Portman%22%40mul%20%22Jackie%20Chan%22%40en%20%22Jackie%20Chan%22%40mul%20%22Bruce%20Lee%22%40en%20%22Bruce%20Lee%22%40mul%20%22Keanu%20Reeves%22%40en%20%22Keanu%20Reeves%22%40mul%20%22Angelina%20Jolie%22%40en%20%22Angelina%20Jolie%22%40mul%20%22Will%20Smith%22%40en%20%22Will%20Smith%22%40mul%20%22Samuel%20L.%20Jackson%22%40en%20%22Samuel%20L.%20Jackson%22%40mul%20%7D%20%20VALUES%20%3Frole%20%7B%20wdt%3AP161%20wdt%3AP57%20%7D%20%3Fperson%20wdt%3AP31%20wd%3AQ5%3B%20rdfs%3Alabel%20%3Flabel.%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20%3Frole%20%3Fperson.%20%7D%20LIMIT%208000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "4278279b1fa747844e5f99bab788b71cc0dd6e84e87811a72a045bc17758cb4e",
+      "git_blob": null
+    },
+    "wikidata-cinema-common-films": {
+      "key": "wikidata-cinema-common-films",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Ffilm%20%3Flabel%20WHERE%20%7B%20VALUES%20%3Flabel%20%7B%20%22Die%20Hard%22%40en%20%22Die%20Hard%22%40mul%20%22Home%20Alone%22%40en%20%22Home%20Alone%22%40mul%20%22The%20Exorcist%22%40en%20%22The%20Exorcist%22%40mul%20%22The%20Godfather%22%40en%20%22The%20Godfather%22%40mul%20%22Titanic%22%40en%20%22Titanic%22%40mul%20%22Jaws%22%40en%20%22Jaws%22%40mul%20%22Alien%22%40en%20%22Alien%22%40mul%20%22The%20Dark%20Knight%22%40en%20%22The%20Dark%20Knight%22%40mul%20%22The%20Matrix%22%40en%20%22The%20Matrix%22%40mul%20%22Jurassic%20Park%22%40en%20%22Jurassic%20Park%22%40mul%20%22The%20Lord%20of%20the%20Rings%3A%20The%20Fellowship%20of%20the%20Ring%22%40en%20%22The%20Lord%20of%20the%20Rings%3A%20The%20Fellowship%20of%20the%20Ring%22%40mul%20%22Star%20Wars%22%40en%20%22Star%20Wars%22%40mul%20%22The%20Shawshank%20Redemption%22%40en%20%22The%20Shawshank%20Redemption%22%40mul%20%22Forrest%20Gump%22%40en%20%22Forrest%20Gump%22%40mul%20%22Inception%22%40en%20%22Inception%22%40mul%20%22Interstellar%22%40en%20%22Interstellar%22%40mul%20%22The%20Avengers%22%40en%20%22The%20Avengers%22%40mul%20%22Black%20Panther%22%40en%20%22Black%20Panther%22%40mul%20%22The%20Lion%20King%22%40en%20%22The%20Lion%20King%22%40mul%20%22Finding%20Nemo%22%40en%20%22Finding%20Nemo%22%40mul%20%22Toy%20Story%22%40en%20%22Toy%20Story%22%40mul%20%22Frozen%22%40en%20%22Frozen%22%40mul%20%22Paranormal%20Activity%22%40en%20%22Paranormal%20Activity%22%40mul%20%22The%20Conjuring%22%40en%20%22The%20Conjuring%22%40mul%20%22The%20Ring%22%40en%20%22The%20Ring%22%40mul%20%22Halloween%22%40en%20%22Halloween%22%40mul%20%22Scream%22%40en%20%22Scream%22%40mul%20%22Psycho%22%40en%20%22Psycho%22%40mul%20%22The%20Shining%22%40en%20%22The%20Shining%22%40mul%20%22The%20Hangover%22%40en%20%22The%20Hangover%22%40mul%20%22Mr.%20Bean%27s%20Holiday%22%40en%20%22Mr.%20Bean%27s%20Holiday%22%40mul%20%22Dumb%20and%20Dumber%22%40en%20%22Dumb%20and%20Dumber%22%40mul%20%22Groundhog%20Day%22%40en%20%22Groundhog%20Day%22%40mul%20%22Mean%20Girls%22%40en%20%22Mean%20Girls%22%40mul%20%22Bruce%20Almighty%22%40en%20%22Bruce%20Almighty%22%40mul%20%22The%20Mask%22%40en%20%22The%20Mask%22%40mul%20%22Rush%20Hour%22%40en%20%22Rush%20Hour%22%40mul%20%22Speed%22%40en%20%22Speed%22%40mul%20%22Terminator%202%3A%20Judgment%20Day%22%40en%20%22Terminator%202%3A%20Judgment%20Day%22%40mul%20%22Gladiator%22%40en%20%22Gladiator%22%40mul%20%22Mad%20Max%3A%20Fury%20Road%22%40en%20%22Mad%20Max%3A%20Fury%20Road%22%40mul%20%22Mission%3A%20Impossible%22%40en%20%22Mission%3A%20Impossible%22%40mul%20%22The%20Raid%22%40en%20%22The%20Raid%22%40mul%20%22Seven%20Samurai%22%40en%20%22Seven%20Samurai%22%40mul%20%22Parasite%22%40en%20%22Parasite%22%40mul%20%22Spirited%20Away%22%40en%20%22Spirited%20Away%22%40mul%20%223%20Idiots%22%40en%20%223%20Idiots%22%40mul%20%22Dangal%22%40en%20%22Dangal%22%40mul%20%22RRR%22%40en%20%22RRR%22%40mul%20%22Baahubali%3A%20The%20Beginning%22%40en%20%22Baahubali%3A%20The%20Beginning%22%40mul%20%7D%20%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20rdfs%3Alabel%20%3Flabel.%20%7D%20LIMIT%201000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "9624c3c5280005f5377cf21fe55867a29f752c1060e0d1e15cbcb0db977ed17b",
+      "git_blob": null
+    },
+    "wikidata-cinema-common-genres": {
+      "key": "wikidata-cinema-common-genres",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Ffilm%20%3Flabel%20%3Fgenre%20WHERE%20%7B%20VALUES%20%3Flabel%20%7B%20%22Die%20Hard%22%40en%20%22Die%20Hard%22%40mul%20%22Home%20Alone%22%40en%20%22Home%20Alone%22%40mul%20%22The%20Exorcist%22%40en%20%22The%20Exorcist%22%40mul%20%22The%20Godfather%22%40en%20%22The%20Godfather%22%40mul%20%22Titanic%22%40en%20%22Titanic%22%40mul%20%22Jaws%22%40en%20%22Jaws%22%40mul%20%22Alien%22%40en%20%22Alien%22%40mul%20%22The%20Dark%20Knight%22%40en%20%22The%20Dark%20Knight%22%40mul%20%22The%20Matrix%22%40en%20%22The%20Matrix%22%40mul%20%22Jurassic%20Park%22%40en%20%22Jurassic%20Park%22%40mul%20%22The%20Lord%20of%20the%20Rings%3A%20The%20Fellowship%20of%20the%20Ring%22%40en%20%22The%20Lord%20of%20the%20Rings%3A%20The%20Fellowship%20of%20the%20Ring%22%40mul%20%22Star%20Wars%22%40en%20%22Star%20Wars%22%40mul%20%22The%20Shawshank%20Redemption%22%40en%20%22The%20Shawshank%20Redemption%22%40mul%20%22Forrest%20Gump%22%40en%20%22Forrest%20Gump%22%40mul%20%22Inception%22%40en%20%22Inception%22%40mul%20%22Interstellar%22%40en%20%22Interstellar%22%40mul%20%22The%20Avengers%22%40en%20%22The%20Avengers%22%40mul%20%22Black%20Panther%22%40en%20%22Black%20Panther%22%40mul%20%22The%20Lion%20King%22%40en%20%22The%20Lion%20King%22%40mul%20%22Finding%20Nemo%22%40en%20%22Finding%20Nemo%22%40mul%20%22Toy%20Story%22%40en%20%22Toy%20Story%22%40mul%20%22Frozen%22%40en%20%22Frozen%22%40mul%20%22Paranormal%20Activity%22%40en%20%22Paranormal%20Activity%22%40mul%20%22The%20Conjuring%22%40en%20%22The%20Conjuring%22%40mul%20%22The%20Ring%22%40en%20%22The%20Ring%22%40mul%20%22Halloween%22%40en%20%22Halloween%22%40mul%20%22Scream%22%40en%20%22Scream%22%40mul%20%22Psycho%22%40en%20%22Psycho%22%40mul%20%22The%20Shining%22%40en%20%22The%20Shining%22%40mul%20%22The%20Hangover%22%40en%20%22The%20Hangover%22%40mul%20%22Mr.%20Bean%27s%20Holiday%22%40en%20%22Mr.%20Bean%27s%20Holiday%22%40mul%20%22Dumb%20and%20Dumber%22%40en%20%22Dumb%20and%20Dumber%22%40mul%20%22Groundhog%20Day%22%40en%20%22Groundhog%20Day%22%40mul%20%22Mean%20Girls%22%40en%20%22Mean%20Girls%22%40mul%20%22Bruce%20Almighty%22%40en%20%22Bruce%20Almighty%22%40mul%20%22The%20Mask%22%40en%20%22The%20Mask%22%40mul%20%22Rush%20Hour%22%40en%20%22Rush%20Hour%22%40mul%20%22Speed%22%40en%20%22Speed%22%40mul%20%22Terminator%202%3A%20Judgment%20Day%22%40en%20%22Terminator%202%3A%20Judgment%20Day%22%40mul%20%22Gladiator%22%40en%20%22Gladiator%22%40mul%20%22Mad%20Max%3A%20Fury%20Road%22%40en%20%22Mad%20Max%3A%20Fury%20Road%22%40mul%20%22Mission%3A%20Impossible%22%40en%20%22Mission%3A%20Impossible%22%40mul%20%22The%20Raid%22%40en%20%22The%20Raid%22%40mul%20%22Seven%20Samurai%22%40en%20%22Seven%20Samurai%22%40mul%20%22Parasite%22%40en%20%22Parasite%22%40mul%20%22Spirited%20Away%22%40en%20%22Spirited%20Away%22%40mul%20%223%20Idiots%22%40en%20%223%20Idiots%22%40mul%20%22Dangal%22%40en%20%22Dangal%22%40mul%20%22RRR%22%40en%20%22RRR%22%40mul%20%22Baahubali%3A%20The%20Beginning%22%40en%20%22Baahubali%3A%20The%20Beginning%22%40mul%20%7D%20%20VALUES%20%3Fgenre%20%7B%20wd%3AQ157443%20wd%3AQ200092%20wd%3AQ130232%20wd%3AQ188473%20wd%3AQ471839%20%7D%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20wdt%3AP136%20%3Fgenre%3B%20rdfs%3Alabel%20%3Flabel.%20%7D%20LIMIT%201000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "f292019f1b833285b360c75a0360e7e090622aeed89ff3cf73e0f547565d14d9",
+      "git_blob": null
+    },
+    "wikidata-cinema-credit-actor": {
+      "key": "wikidata-cinema-credit-actor",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fperson%20%3Flabel%20%3Ffilm%20%3Frole%20WHERE%20%7B%20VALUES%20%3Frole%20%7B%20wdt%3AP161%20%7D%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20%3Frole%20%3Fperson.%20%3Fperson%20wdt%3AP31%20wd%3AQ5%3B%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%3D%22en%22%29%20%7D%20LIMIT%208000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "03d4aceea30fc887bcd041cb4fae7d5b05330f4a94a82ea4a66f7151011571ef",
+      "git_blob": null
+    },
+    "wikidata-cinema-credit-director": {
+      "key": "wikidata-cinema-credit-director",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fperson%20%3Flabel%20%3Ffilm%20%3Frole%20WHERE%20%7B%20VALUES%20%3Frole%20%7B%20wdt%3AP57%20%7D%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20%3Frole%20%3Fperson.%20%3Fperson%20wdt%3AP31%20wd%3AQ5%3B%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%3D%22en%22%29%20%7D%20LIMIT%208000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "8c053d628414ddb5c6d8cbbbe05762b3f77dbd5d253114a6bce5f4e62ded8034",
+      "git_blob": null
+    },
+    "wikidata-cinema-films": {
+      "key": "wikidata-cinema-films",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Ffilm%20%3Flabel%20WHERE%20%7B%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%3D%22en%22%29%20%7D%20LIMIT%2020000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "8e7261790bd4fbfb5f24c3e6e855617a461a5bcb5ad29a76815e27020b861100",
+      "git_blob": null
+    },
+    "wikidata-cinema-genre-action": {
+      "key": "wikidata-cinema-genre-action",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Ffilm%20%3Flabel%20%3Fgenre%20WHERE%20%7B%20VALUES%20%3Fgenre%20%7B%20wd%3AQ188473%20%7D%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20wdt%3AP136%20%3Fgenre%3B%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%3D%22en%22%29%20%7D%20LIMIT%206000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "12e692e51a47ade63ce002335e77fd369bf92736aa5ab5eae50f7b4e140b225e",
+      "git_blob": null
+    },
+    "wikidata-cinema-genre-comedy": {
+      "key": "wikidata-cinema-genre-comedy",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Ffilm%20%3Flabel%20%3Fgenre%20WHERE%20%7B%20VALUES%20%3Fgenre%20%7B%20wd%3AQ157443%20%7D%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20wdt%3AP136%20%3Fgenre%3B%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%3D%22en%22%29%20%7D%20LIMIT%206000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "c39ca1ebd60b8c1e4efc2e43ca825c057c9290798f2c996ba952a01e8c3e06d4",
+      "git_blob": null
+    },
+    "wikidata-cinema-genre-horror": {
+      "key": "wikidata-cinema-genre-horror",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Ffilm%20%3Flabel%20%3Fgenre%20WHERE%20%7B%20VALUES%20%3Fgenre%20%7B%20wd%3AQ200092%20%7D%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20wdt%3AP136%20%3Fgenre%3B%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%3D%22en%22%29%20%7D%20LIMIT%206000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "3b2ae1c697a6aec342370e321bb3d36eeb147c5752723e845c4d9dbb5b8d57ce",
+      "git_blob": null
+    },
+    "wikidata-cinema-genre-science-fiction": {
+      "key": "wikidata-cinema-genre-science-fiction",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Ffilm%20%3Flabel%20%3Fgenre%20WHERE%20%7B%20VALUES%20%3Fgenre%20%7B%20wd%3AQ471839%20%7D%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20wdt%3AP136%20%3Fgenre%3B%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%3D%22en%22%29%20%7D%20LIMIT%206000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "1eea3ef6f9a7302b7576eaedd820fe3ceb897dda2fbd3c0d4ca14a72ab1cbb21",
+      "git_blob": null
+    },
+    "wikidata-cinema-genres": {
+      "key": "wikidata-cinema-genres",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Ffilm%20%3Flabel%20%3Fgenre%20WHERE%20%7B%20VALUES%20%3Fgenre%20%7B%20wd%3AQ157443%20wd%3AQ200092%20wd%3AQ130232%20wd%3AQ188473%20wd%3AQ471839%20%7D%20%3Ffilm%20wdt%3AP31%20wd%3AQ11424%3B%20wdt%3AP136%20%3Fgenre%3B%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%3D%22en%22%29%20%7D%20LIMIT%2025000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); https://www.wikidata.org/wiki/Wikidata:Copyright. Fixed bounded query; no source text, posters or inferred membership. Local snapshots require source and content review.",
+      "sha256": "b22026108f40cd80c2f747f83c46032890535cc94b54715ceb155174518637d0",
+      "git_blob": null
+    }
+  },
+  "source_counts": {
+    "wikidata-cinema-common-credits": {
+      "raw_rows": 3530,
+      "duplicate_record_rows": 3468,
+      "eligible_memberships": 62,
+      "question_banks": 2
+    },
+    "wikidata-cinema-common-films": {
+      "raw_rows": 126,
+      "duplicate_record_rows": 23,
+      "eligible_memberships": 103,
+      "question_banks": 1
+    },
+    "wikidata-cinema-common-genres": {
+      "raw_rows": 140,
+      "duplicate_record_rows": 33,
+      "eligible_memberships": 180,
+      "question_banks": 6
+    },
+    "wikidata-cinema-credit-actor": {
+      "raw_rows": 8000,
+      "duplicate_record_rows": 1443,
+      "eligible_memberships": 6557,
+      "question_banks": 1
+    },
+    "wikidata-cinema-credit-director": {
+      "raw_rows": 8000,
+      "duplicate_record_rows": 3713,
+      "eligible_memberships": 4287,
+      "question_banks": 1
+    },
+    "wikidata-cinema-films": {
+      "raw_rows": 20000,
+      "invalid_label_rows": 47,
+      "eligible_memberships": 19953,
+      "question_banks": 1
+    },
+    "wikidata-cinema-genre-action": {
+      "raw_rows": 6000,
+      "invalid_label_rows": 9,
+      "eligible_memberships": 11982,
+      "question_banks": 2
+    },
+    "wikidata-cinema-genre-comedy": {
+      "raw_rows": 6000,
+      "invalid_label_rows": 4,
+      "eligible_memberships": 11992,
+      "question_banks": 2
+    },
+    "wikidata-cinema-genre-horror": {
+      "raw_rows": 6000,
+      "invalid_label_rows": 24,
+      "eligible_memberships": 11952,
+      "question_banks": 2
+    },
+    "wikidata-cinema-genre-science-fiction": {
+      "raw_rows": 4141,
+      "invalid_label_rows": 22,
+      "eligible_memberships": 8238,
+      "question_banks": 2
+    },
+    "wikidata-cinema-genres": {
+      "raw_rows": 25000,
+      "invalid_label_rows": 63,
+      "eligible_memberships": 49874,
+      "question_banks": 2
+    }
+  },
+  "questions": {
+    "bulk-world-film-action": {
+      "eligible_records": 6018,
+      "canonical_answers": 5817,
+      "duplicate_name_records": 201,
+      "accepted_aliases": 0
+    },
+    "bulk-world-film-actor": {
+      "eligible_records": 6592,
+      "canonical_answers": 6567,
+      "duplicate_name_records": 25,
+      "accepted_aliases": 0
+    },
+    "bulk-world-film-comedy": {
+      "eligible_records": 6010,
+      "canonical_answers": 5914,
+      "duplicate_name_records": 96,
+      "accepted_aliases": 0
+    },
+    "bulk-world-film-director": {
+      "eligible_records": 4314,
+      "canonical_answers": 4295,
+      "duplicate_name_records": 19,
+      "accepted_aliases": 0
+    },
+    "bulk-world-film-drama": {
+      "eligible_records": 24974,
+      "canonical_answers": 23176,
+      "duplicate_name_records": 1798,
+      "accepted_aliases": 0
+    },
+    "bulk-world-film-horror": {
+      "eligible_records": 5992,
+      "canonical_answers": 5689,
+      "duplicate_name_records": 303,
+      "accepted_aliases": 0
+    },
+    "bulk-world-film-science-fiction": {
+      "eligible_records": 4132,
+      "canonical_answers": 4014,
+      "duplicate_name_records": 118,
+      "accepted_aliases": 0
+    },
+    "bulk-world-films": {
+      "eligible_records": 67148,
+      "canonical_answers": 43690,
+      "duplicate_name_records": 23458,
+      "accepted_aliases": 0
+    }
+  },
+  "verification": {
+    "bulk-world-film-action": {
+      "exact_checks": 5817,
+      "exact_elapsed_seconds": 0.0691,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0487
+    },
+    "bulk-world-film-actor": {
+      "exact_checks": 6567,
+      "exact_elapsed_seconds": 0.0669,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0215
+    },
+    "bulk-world-film-comedy": {
+      "exact_checks": 5914,
+      "exact_elapsed_seconds": 0.0675,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0546
+    },
+    "bulk-world-film-director": {
+      "exact_checks": 4295,
+      "exact_elapsed_seconds": 0.0345,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0164
+    },
+    "bulk-world-film-drama": {
+      "exact_checks": 23176,
+      "exact_elapsed_seconds": 0.1978,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.1806
+    },
+    "bulk-world-film-horror": {
+      "exact_checks": 5689,
+      "exact_elapsed_seconds": 0.0412,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0326
+    },
+    "bulk-world-film-science-fiction": {
+      "exact_checks": 4014,
+      "exact_elapsed_seconds": 0.0345,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0363
+    },
+    "bulk-world-films": {
+      "exact_checks": 43690,
+      "exact_elapsed_seconds": 0.428,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.3928
+    }
+  },
+  "evidence_sha256": "91de3380d9408da9524eb45f58320886126abab11dafa6e48ab2ff93ad0cc51d",
+  "catalog": {
+    "baseline_questions": 172,
+    "unchanged_fingerprints": 172,
+    "isolated_repaired_questions": [],
+    "isolated_repair_answer_entries": 0,
+    "isolated_repair_aliases": 0,
+    "draft_questions": 8,
+    "draft_answer_entries": 99162,
+    "draft_alias_candidates": 0,
+    "ranked_selection_probe_seeds": 8,
+    "active_import": false,
+    "note": "Unranked local review only. No official rarity estimates or player validation; alias acceptance is for review, not promotion."
+  },
+  "human_reviewed": false,
+  "rarity_calibrated": false,
+  "active_import": false,
+  "editorial_and_api_probes": [
+    {
+      "question_id": "bulk-world-films",
+      "input": "The Godfather",
+      "status": "accepted"
+    },
+    {
+      "question_id": "bulk-world-films",
+      "input": "The Intouchables",
+      "status": "accepted"
+    },
+    {
+      "question_id": "bulk-world-film-action",
+      "input": "Die Hard",
+      "status": "accepted"
+    },
+    {
+      "question_id": "bulk-world-film-comedy",
+      "input": "Home Alone",
+      "status": "accepted"
+    },
+    {
+      "question_id": "bulk-world-film-horror",
+      "input": "The Exorcist",
+      "status": "accepted"
+    },
+    {
+      "question_id": "bulk-world-film-drama",
+      "input": "Titanic",
+      "status": "accepted"
+    },
+    {
+      "question_id": "bulk-world-film-actor",
+      "input": "Tom Cruise",
+      "status": "accepted"
+    },
+    {
+      "question_id": "bulk-world-film-director",
+      "input": "Christopher Nolan",
+      "status": "accepted"
+    },
+    {
+      "question_id": "bulk-world-film-horror",
+      "input": "Lionel Messi",
+      "status": "not_found"
+    },
+    {
+      "question_id": "bulk-world-film-action",
+      "input": "Die Hard",
+      "status": "accepted",
+      "api_http": 200
+    },
+    {
+      "question_id": "bulk-world-film-actor",
+      "input": "Tom Cruise",
+      "status": "accepted",
+      "api_http": 200
+    },
+    {
+      "question_id": "bulk-world-film-director",
+      "input": "Christopher Nolan",
+      "status": "accepted",
+      "api_http": 200
+    },
+    {
+      "question_id": "bulk-world-film-horror",
+      "input": "Lionel Messi",
+      "status": "not_found",
+      "api_http": 200
+    }
+  ],
+  "focused_bulk_tests_passed": 13
+}

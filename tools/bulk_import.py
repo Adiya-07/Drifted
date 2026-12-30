@@ -401,7 +401,7 @@ def verify_matches(catalog, drafts):
 
 
 def run(out, base=DATA, *, geonames_path=None, wordnet_paths=(), mdd_path=None,
-        wordnet_animals_path=None, expected=None):
+        wordnet_animals_path=None, cinema_paths=(), expected=None):
     out, base = Path(out).resolve(), Path(base).resolve()
     live = DATA.resolve()
     if out.exists() or any(out == p or p in out.parents or out in p.parents for p in (base, live)):
@@ -451,6 +451,18 @@ def run(out, base=DATA, *, geonames_path=None, wordnet_paths=(), mdd_path=None,
             reviewed_links.update(bulk_animals.REVIEWED_LINKS)
         if wordnet_animals_path is not None:
             repair(bulk_animals.wordnet_animals(wordnet_animals_path))
+    if cinema_paths:
+        from tools.bulk_cinema import read_snapshot
+        cinema_names = {}
+        for path in sorted(map(Path, cinema_paths)):
+            source, banks, counts = read_snapshot(path)
+            register(source, counts)
+            for spec, candidates in banks.items():
+                for row in candidates:
+                    key = (spec.id, row.record)
+                    if cinema_names.setdefault(key, row.label) != row.label:
+                        raise ValueError(f"Conflicting cinema snapshot labels: {key}")
+                by_question[spec].extend(candidates)
     if not sources or set(expected) - sources.keys():
         raise ValueError("Select at least one adapter; pins must name supplied sources")
     drafts, ledger, stats, repairs, repair_drafts = [], [], {}, {}, []
@@ -500,6 +512,7 @@ def main():
     p.add_argument("--wordnet", type=Path, action="append", default=[], help="Local noun.<domain>.yaml; repeatable")
     p.add_argument("--mdd", type=Path, help="Local pinned Mammal Diversity Database v2.5 CSV")
     p.add_argument("--wordnet-animals", type=Path, help="Local noun.animal.yaml; expands four existing prompts")
+    p.add_argument("--wikidata-cinema", type=Path, action="append", default=[], help="Local fixed-query cinema CSV; repeatable")
     p.add_argument("--expect-sha256", action="append", default=[], metavar="SOURCE=SHA256")
     args = p.parse_args()
     pins = {}
@@ -510,7 +523,7 @@ def main():
         pins[key] = sha
     print(json.dumps(run(args.out, args.base, geonames_path=args.geonames,
                          wordnet_paths=args.wordnet, mdd_path=args.mdd,
-                         wordnet_animals_path=args.wordnet_animals, expected=pins), indent=2))
+                         wordnet_animals_path=args.wordnet_animals, cinema_paths=args.wikidata_cinema, expected=pins), indent=2))
 
 
 if __name__ == "__main__":

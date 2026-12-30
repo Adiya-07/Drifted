@@ -73,6 +73,9 @@ are never silently extended or changed. The explicit animal adapters documented 
 [bulk-animals.md](bulk-animals.md) can expand specified existing questions only
 inside a review catalog with all original answer identities preserved.
 
+The [Global Cinema adapter](bulk-cinema.md) additionally builds large,
+claim-scoped film-title and film-credit banks from CC0 Wikidata snapshots.
+
 For the exact pilot snapshots, see [recorded manifest](bulk-import-pilot.json).
 Pass `--expect-sha256 SOURCE=HASH` (repeatable) to require matching bytes;
 a recent GeoNames download may legitimately differ from the recorded pilot.
