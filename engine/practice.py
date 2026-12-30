@@ -28,9 +28,9 @@ def theme_for(question):
     return next((key for key, _, categories in THEMES if category in categories), None)
 
 def themes(db, catalog, *, now=None, pool=None, pool_mapping=None):
-    available = pools.select(_available(db, catalog, now), pool, pool_mapping)
+    available = _pool_questions(db, catalog, now, pool, pool_mapping)
     counts = Counter(theme_for(q) for q in available)
-    return [{"id": key, "name": name,
+    return [{"id": key, "name": "World culture" if key == "culture" and pool == "global" else name,
              "question_count": counts[key],
              "dive_length": min(7, counts[key])}
             for key, name, _ in THEMES]
@@ -42,12 +42,23 @@ def _available(db, catalog, now):
     with daily._connect(db) as connection:
         challenge = daily._load_challenge(connection, instant.date())
         excluded = ({slot["question_id"] for slot in challenge["slots"]}
-                    if challenge else set(daily._planned_questions(connection,catalog,instant.date())))
+                    if challenge else set(daily._planned_questions(connection, catalog.get("daily_catalog", catalog), instant.date())))
+    # The expanded genre bank overlaps the shared Daily prompt. Hide it
+    # everywhere on that daily, and avoid asking the same question twice.
+    if "p4-music-genres" in excluded:
+        excluded.add("bulk-music-genres")
     return [q for q in catalog["questions"] if q["id"] not in excluded]
 
 
+def _pool_questions(db, catalog, now, pool, mapping):
+    selected = pools.select(_available(db, catalog, now), pool, mapping)
+    if any(q["id"] == "bulk-music-genres" for q in selected):
+        selected = [q for q in selected if q["id"] != "p4-music-genres"]
+    return selected
+
+
 def prompts(db, catalog, *, now=None, theme=None, pool=None, pool_mapping=None):
-    available = pools.select(_available(db, catalog, now), pool, pool_mapping)
+    available = _pool_questions(db, catalog, now, pool, pool_mapping)
     by_id = {q["id"]: q for q in available}
     if theme is None and pool is not None:
         rng = SystemRandom()

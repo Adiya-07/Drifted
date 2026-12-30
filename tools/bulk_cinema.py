@@ -15,7 +15,7 @@ import re
 from urllib.parse import urlencode, quote
 from urllib.request import Request, urlopen
 
-from tools.bulk_import import Candidate, Question, Source, raw_bytes, valid_label, MAX_RAW
+from tools.bulk_import import Candidate, Question, Source, snapshot_bytes, valid_label, MAX_RAW
 
 WD = "https://query.wikidata.org/sparql"
 LICENSE = "https://www.wikidata.org/wiki/Wikidata:Copyright"
@@ -146,11 +146,11 @@ def identifier(value, pattern):
 
 def read_snapshot(path):
     path = Path(path)
-    recipe = path.stem
-    if path.suffix != ".csv" or recipe not in RECIPES:
+    recipe = path.name.removesuffix(".gz").removesuffix(".csv")
+    if path.name not in (recipe + ".csv", recipe + ".csv.gz") or recipe not in RECIPES:
         raise ValueError("Use a registered Wikidata cinema recipe CSV snapshot")
     columns, limit, _ = RECIPES[recipe]
-    raw = raw_bytes(path)
+    raw = snapshot_bytes(path)
     source = Source("wikidata-cinema-" + recipe, query_url(recipe), "Wikidata", "CC0-1.0",
                     f"Structured Wikidata claims, English labels (editorial seeds also match language-neutral labels); {LICENSE}. "
                     "Fixed bounded query; no source text, posters or inferred membership. "

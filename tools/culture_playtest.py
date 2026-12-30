@@ -17,14 +17,14 @@ def culture_questions(catalog):
     return {q["id"]: q for q in catalog["questions"] if practice.theme_for(q) == "culture"}
 
 
-def collect(catalog, directory):
-    print("Voluntary culture recall test: private local answers, no feedback. Do not search.")
+def collect(catalog, directory, *, select=culture_questions):
+    print("Voluntary blind recall test: private local answers, no feedback. Do not search.")
     print("Do not enter names, contact information or other personal data.")
     print("Each person should participate once. Press Enter to skip a question.")
     if input("Consent to save anonymous answer strings for review? (yes/no): ").strip().lower() != "yes":
         return
     participant = uuid.uuid4().hex
-    questions = list(culture_questions(catalog).values())
+    questions = list(select(catalog).values())
     random.SystemRandom().shuffle(questions)
     directory.mkdir(parents=True, exist_ok=True)
     path = directory / (participant + ".jsonl")
@@ -40,10 +40,10 @@ def collect(catalog, directory):
     print(f"Saved locally: {path}. Do not commit or share without permission.")
 
 
-def summarize(catalog, directory):
-    questions = culture_questions(catalog)
+def summarize(catalog, directory, *, select=culture_questions):
+    questions = select(catalog)
     fingerprints = {qid: question_fingerprint(catalog, q) for qid, q in questions.items()}
-    matcher = AnswerMatcher(catalog)
+    matcher = AnswerMatcher({"questions": list(questions.values())})
     seen = set()
     stats = {qid: dict(exposures=0, skipped=0, unresolved=0, counts=Counter())
              for qid in questions}
@@ -107,14 +107,26 @@ def summarize(catalog, directory):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["collect", "summarize"])
-    parser.add_argument("--directory", type=Path, default=Path("local-playtests/culture"))
-    parser.add_argument("--out", type=Path, default=Path("local-playtests/culture-summary.json"))
+    parser.add_argument("--directory", type=Path)
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--pack", choices=("music", "sports", "cinema"))
+    parser.add_argument("--data", type=Path)
     args = parser.parse_args()
-    catalog = build_catalog(DATA)
+    select = culture_questions
+    if args.pack:
+        def select(catalog):
+            return {q["id"]: q for q in catalog["questions"]
+                    if q.get("review_only") and q["id"].startswith("bulk-")
+                    and practice.theme_for(q) == args.pack}
+    catalog = build_catalog(args.data or (DATA.parent / "build/beta/data" if args.pack else DATA))
+    if not select(catalog):
+        parser.error("No matching prompts. Build the Explore beta first.")
+    args.directory = args.directory or Path("local-playtests") / (args.pack or "culture")
+    args.out = args.out or Path("local-playtests") / ((args.pack or "culture") + "-summary.json")
     if args.action == "collect":
-        collect(catalog, args.directory)
+        collect(catalog, args.directory, select=select)
     else:
-        report = summarize(catalog, args.directory)
+        report = summarize(catalog, args.directory, select=select)
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"Local aggregate report: {args.out}. No game scores or rarity votes changed.")

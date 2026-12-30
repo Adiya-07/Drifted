@@ -47,7 +47,7 @@ async function api(path,{method="GET",body,auth=true}={}){
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
 function closeMenu(focus=false){$("menu-panel").hidden=true;$("menu-toggle").setAttribute("aria-expanded","false");$("menu-toggle").setAttribute("aria-label","Open navigation");if(focus)$("menu-toggle").focus()}
-function show(screen){closeMenu();$("surface-menu").hidden=!["intro","end"].includes(screen);if(screen!=="reveal"){$("stage").setAttribute("data-pressure","none");$("stage").setAttribute("data-trench-gather","none")}if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history","archive","explore"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history","archive","explore"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
+function show(screen){closeMenu();$("surface-menu").hidden=!["intro","end"].includes(screen);if(screen!=="reveal"){$("stage").setAttribute("data-pressure","none");$("stage").setAttribute("data-trench-gather","none")}if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history","archive","explore","pass"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history","archive","explore","pass"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){
   $("hint").textContent=text;$("hint").classList.toggle("err",err);
@@ -67,7 +67,7 @@ function controls(){
   for(const id of ["journal-open","journal-from-end","journal-back","history-open","history-from-end","history-back","history-more","archive-open","archive-from-end","archive-back","archive-more","archive-date","archive-play-date"])$(id).disabled=S.busy;
   for(const button of $("archive-list").children)button.disabled=S.busy;
   $("archive-play-date").disabled=S.busy||!S.archiveBounds?.latest_date;
-  for(const id of ["menu-toggle","explore-open","explore-back","explore-random","pool-regional","pool-global"])$(id).disabled=S.busy;
+  for(const id of ["menu-toggle","explore-open","explore-back","explore-random","pool-regional","pool-global","duel"])$(id).disabled=S.busy;
   $("menu-today").disabled=S.busy||!S.daily;
   for(const button of $("theme-list").children)button.disabled=S.busy||!button.available;
 }
@@ -178,7 +178,7 @@ function showReveal(card,{practice=false}={}){
   $("rans").textContent=view.answer;
   $("rpts").textContent="+"+view.points+" points · +"+fmt(metres(view.points))+" m";
   $("rdeep").textContent=view.frequency;
-  $("next").textContent=card.status==="completed"?"View results":"Next prompt";
+  $("next").textContent=card.status==="completed"?(S.practice?.player===1?"Pass device":"View results"):"Next prompt";
   updateDepth(card,{deferScore:true,kind:view.emblem||(view.points>0?"pearl":null)});
   if(!ocean.isSettled()&&view.points>0)void sound.play("descent",{duration:depthDuration(S.pending.startDepth,S.pending.endDepth,view.emblem||"pearl")});
   finishReveal();controls();
@@ -186,6 +186,9 @@ function showReveal(card,{practice=false}={}){
 async function nextPrompt(){
   const pending=S.pending;if(S.busy||S.screen!=="reveal"||!pending?.ready)return;
   sound.stopAll();void sound.play("launch");
+  if(pending.card.status==="completed"&&S.practice?.player===1){
+    S.pending=null;clearAnswer();show("pass");controls();$("pass-start").focus();return;
+  }
   if(pending.card.status==="completed"){S.pending=null;renderEnd(pending.card,{practice:pending.practice});return}
   if(pending.practice){S.pending=null;practiceQuestion();return}
   await run(async()=>{
@@ -365,14 +368,22 @@ async function startPractice(theme=null,pool=null){
     await guest();const params=new URLSearchParams();if(theme)params.set("theme",theme.id);if(pool)params.set("pool",pool);
     const data=await api("/practice/prompts"+(params.size?"?"+params:""));
     if(!data.questions.length){notice("No spare practice prompts are available today.");return}
-    S.diveDiscoveries.clear();S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null,theme,pool};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.setSeed("practice:"+Date.now()+":"+(++practiceWorld));ocean.reset();practiceQuestion();
+    S.diveDiscoveries.clear();S.mode="practice";S.practice={questions:data.questions,results:[],deadline:null,theme,pool,player:pool&&$("duel").checked?1:0};S.expiry=false;S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;ocean.setSeed("practice:"+Date.now()+":"+(++practiceWorld));ocean.reset();practiceQuestion();
   },()=>startPractice(theme,pool));
 }
+$("pass-start").addEventListener("click",()=>{
+  const first=S.practice;
+  if(S.screen!=="pass"||first?.player!==1||S.busy)return;
+  S.practice={...first,player:2,firstScore:practiceCard().game_score,results:[],deadline:null};
+  S.diveDiscoveries.clear();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
+  ocean.reset();void sound.play("launch");practiceQuestion();
+});
 function practiceQuestion(){
   const p=S.practice,q=p.questions[p.results.length];clearAnswer();
   if(!q){renderEnd(practiceCard(),{practice:true});return}
   p.deadline=performance.now()+(p.duration??25000);updateDepth(practiceCard());
   question({...q,position:p.results.length+1},p.questions.length,false,null);
+  if(p.player)$("pprac").textContent="Player "+p.player+" · "+$("pprac").textContent;
   $("ans").focus({preventScroll:true});
 }
 function practiceCard(){
@@ -635,6 +646,13 @@ function renderDiveDiscoveries(card,practice){
 }
 function renderEnd(card,{practice=false}={}){
   const s=summary(card),archived=Boolean(card.archive_source);S.pending=null;show("end");updateDepth(card);
+  const duel=S.mode==="practice"&&S.practice?.player===2;
+  $("duel-result").hidden=!duel;
+  if(duel){
+    const a=S.practice.firstScore,b=card.game_score;
+    const winner=a===b?"Draw":a>b?"Player 1 wins":"Player 2 wins";
+    $("duel-result").textContent=winner+" · Player 1  "+a+" pts  /  Player 2  "+b+" pts";
+  }
   const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
   renderTrack($("result-track"),s.count,card.results);renderDiveDiscoveries(card,practice);
   $("again").textContent=archived?"Replay archive":S.mode==="practice"&&S.practice?.pool?"Dive again":"Explore";
@@ -663,6 +681,11 @@ function renderEnd(card,{practice=false}={}){
     if(v.frequency)details.append(node("small","",v.frequency));row.append(node("span","n",String(r.position).padStart(2,"0")),details,chip,node("span","p","+"+v.points));rows.append(row);
   }
   $("sharetxt").textContent=shareText(card,{practice});$("again").textContent=archived?"Replay this date":card.theme?"Dive again":"Practice dive";$("copymsg").textContent="";$("nextt").hidden=practice;
+  if(duel){
+    $("e-kick").textContent="Player 2 · "+card.theme;
+    $("sharetxt").textContent="Drifted · "+card.theme+" · "+$("duel-result").textContent;
+    $("again").textContent="Rematch";
+  }
   $("result-fine").textContent=archived?"Archive replay does not affect daily scores, votes or streaks. "+(card.archive_source==="reconstructed"?"This date is a reconstructed dive. New replays may use corrected answer banks. ":"")+"Estimated and calibrating tiers are provisional.":practice?"Practice does not affect daily scores, counts or streaks. Estimated and calibrating tiers are provisional.":"Measured tiers use player responses; estimated and calibrating tiers are provisional.";
   $("e-head").focus({preventScroll:true});controls();
 }

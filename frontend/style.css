@@ -475,3 +475,9 @@ button:disabled{cursor:default;opacity:.56}
 .explore-pools button strong{font-size:19px}
 .explore-pools button small{font-size:12px;font-weight:400}
 @media(max-width:480px){.intro .cta{grid-template-columns:1fr;max-width:330px;gap:10px}.home-dive{min-height:110px;padding:14px 18px;gap:6px}.intro{transform:none}.explore-pools button{padding:12px}.explore-pools button small{font-size:11px}}
+.duel-choice,.duel-result{display:flex;align-items:center;gap:12px;padding:14px 18px;border:1px solid #487783;border-radius:12px;background:#092334;color:#cffdf4}
+.duel-choice{cursor:pointer}
+.duel-choice input{accent-color:#48f5cf;width:20px;height:20px;flex:none}
+.duel-result{justify-content:center;color:#ffd489;font-weight:700}
+#s-pass{text-align:center;margin-block:auto}
+#pass-start{background:#ffbd60;color:#092334}

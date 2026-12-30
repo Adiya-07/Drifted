@@ -101,6 +101,18 @@ def raw_bytes(path):
     return path.read_bytes()
 
 
+def snapshot_bytes(path):
+    import gzip
+    import io
+    data = raw_bytes(path)
+    if Path(path).suffix == ".gz":
+        with gzip.GzipFile(fileobj=io.BytesIO(data)) as stream:
+            data = stream.read(MAX_RAW + 1)
+        if len(data) > MAX_RAW:
+            raise ValueError("Oversized snapshot")
+    return data
+
+
 def geonames(path):
     """Use only typed settlement rows and their source-provided ASCII names."""
     raw = raw_bytes(path)
@@ -401,7 +413,7 @@ def verify_matches(catalog, drafts):
 
 
 def run(out, base=DATA, *, geonames_path=None, wordnet_paths=(), mdd_path=None,
-        wordnet_animals_path=None, cinema_paths=(), sports_paths=(), expected=None):
+        wordnet_animals_path=None, cinema_paths=(), sports_paths=(), music_paths=(), expected=None):
     out, base = Path(out).resolve(), Path(base).resolve()
     live = DATA.resolve()
     if out.exists() or any(out == p or p in out.parents or out in p.parents for p in (base, live)):
@@ -462,6 +474,18 @@ def run(out, base=DATA, *, geonames_path=None, wordnet_paths=(), mdd_path=None,
                     key = (spec.id, row.record)
                     if cinema_names.setdefault(key, row.label) != row.label:
                         raise ValueError(f"Conflicting cinema snapshot labels: {key}")
+                by_question[spec].extend(candidates)
+    if music_paths:
+        from tools.bulk_music import read_snapshot as read_music
+        music_names = {}
+        for path in sorted(map(Path, music_paths)):
+            source, banks, counts = read_music(path)
+            register(source, counts)
+            for spec, candidates in banks.items():
+                for row in candidates:
+                    key = (spec.id, row.record)
+                    if music_names.setdefault(key, normalize(row.label)) != normalize(row.label):
+                        raise ValueError(f"Conflicting music snapshot labels: {key}")
                 by_question[spec].extend(candidates)
     if sports_paths:
         from tools.bulk_sports import read_snapshot as read_sports
@@ -525,6 +549,8 @@ def main():
     p.add_argument("--mdd", type=Path, help="Local pinned Mammal Diversity Database v2.5 CSV")
     p.add_argument("--wordnet-animals", type=Path, help="Local noun.animal.yaml; expands four existing prompts")
     p.add_argument("--wikidata-cinema", type=Path, action="append", default=[], help="Local fixed-query cinema CSV; repeatable")
+    p.add_argument("--music-pack", action="store_true")
+    p.add_argument("--cinema-pack", action="store_true")
     p.add_argument("--sports-pack", action="store_true", help="Use bundled checksum-pinned sports snapshots offline")
     p.add_argument("--wikidata-sports", type=Path, nargs="+", default=[], help="Wikidata sports CSV or CSV.GZ snapshots")
     p.add_argument("--expect-sha256", action="append", default=[], metavar="SOURCE=SHA256")
@@ -535,23 +561,26 @@ def main():
         if not sep or not re.fullmatch(r"[a-f0-9]{64}", sha) or key in pins:
             p.error("Expected unique SOURCE=64-lowercase-hex-digit SHA256 pins")
         pins[key] = sha
-    if args.sports_pack:
-        if args.wikidata_sports:
-            p.error("Choose --sports-pack or --wikidata-sports")
-        from tools.bulk_sports import RECIPES
+    args.wikidata_music = []
+    for kind in ("music", "cinema", "sports"):
+        if not getattr(args, kind + "_pack"):
+            continue
+        paths = getattr(args, "wikidata_" + kind)
+        if paths:
+            p.error(f"Choose --{kind}-pack or individual snapshots")
         directory = ROOT / "docs/planning"
-        manifest = json.loads((directory / "bulk-sports-pilot.json").read_text(encoding="utf8"))
-        args.wikidata_sports = []
-        for recipe in RECIPES:
-            key = "wikidata-sports-" + recipe
-            digest = manifest["sources"][key]["sha256"]
+        manifest = json.loads((directory / f"bulk-{kind}-pilot.json").read_text(encoding="utf8"))
+        for key, meta in manifest["sources"].items():
+            recipe = key.removeprefix(f"wikidata-{kind}-")
+            require_id(recipe, "recipe")
+            digest = meta["sha256"]
             if pins.setdefault(key, digest) != digest:
-                p.error(f"Conflicting sports pack pin for {key}")
-            args.wikidata_sports.append(directory / "sports-snapshots" / (recipe + ".csv.gz"))
+                p.error(f"Conflicting {kind} pack pin for {key}")
+            paths.append(directory / f"{kind}-snapshots" / (recipe + ".csv.gz"))
     print(json.dumps(run(args.out, args.base, geonames_path=args.geonames,
                          wordnet_paths=args.wordnet, mdd_path=args.mdd,
                          wordnet_animals_path=args.wordnet_animals, cinema_paths=args.wikidata_cinema,
-                         sports_paths=args.wikidata_sports, expected=pins), indent=2))
+                         sports_paths=args.wikidata_sports, music_paths=args.wikidata_music, expected=pins), indent=2))
 
 
 if __name__ == "__main__":

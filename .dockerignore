@@ -1,0 +1,13 @@
+**
+!requirements.txt
+!engine/
+!engine/**
+!data/
+!data/**
+!frontend/
+!frontend/**
+!index.html
+**/__pycache__/
+**/*.pyc
+**/*.sqlite3*
+**/*.db

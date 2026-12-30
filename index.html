@@ -85,8 +85,15 @@
   </div>
   <button class="btn next-dive" id="next" type="button" hidden>Next prompt</button>
 </section>
+<section id="s-pass" class="end" hidden aria-labelledby="pass-title">
+  <p class="kick">Two divers · One device</p>
+  <h2 id="pass-title">Pass to Player 2</h2>
+  <p class="sub">Same prompts, fresh timer. Player 1, look away!</p>
+  <button type="button" class="btn" id="pass-start">Start my dive</button>
+</section>
 <section id="s-end" class="end" hidden>
   <p class="kick" id="e-kick">Descent complete</p>
+  <p id="duel-result" class="duel-result" hidden></p>
   <div class="result-hero">
     <h2 id="e-head" tabindex="-1"></h2>
     <p id="e-zone"></p>
@@ -142,6 +149,7 @@
     </div>
     <button class="btn ghost explore-random" id="explore-random" type="button">Random dive</button>
   </div>
+  <label class="duel-choice"><input type="checkbox" id="duel"> Two players · pass this device after the first dive</label>
   <div class="explore-pools" role="group" aria-label="Question region">
     <button type="button" id="pool-regional" aria-pressed="true"><strong>Regional</strong><small>India · local culture and knowledge</small></button>
     <button type="button" id="pool-global" aria-pressed="false"><strong>Global</strong><small>World · general knowledge</small></button>
