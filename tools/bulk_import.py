@@ -401,7 +401,7 @@ def verify_matches(catalog, drafts):
 
 
 def run(out, base=DATA, *, geonames_path=None, wordnet_paths=(), mdd_path=None,
-        wordnet_animals_path=None, cinema_paths=(), expected=None):
+        wordnet_animals_path=None, cinema_paths=(), sports_paths=(), expected=None):
     out, base = Path(out).resolve(), Path(base).resolve()
     live = DATA.resolve()
     if out.exists() or any(out == p or p in out.parents or out in p.parents for p in (base, live)):
@@ -463,6 +463,18 @@ def run(out, base=DATA, *, geonames_path=None, wordnet_paths=(), mdd_path=None,
                     if cinema_names.setdefault(key, row.label) != row.label:
                         raise ValueError(f"Conflicting cinema snapshot labels: {key}")
                 by_question[spec].extend(candidates)
+    if sports_paths:
+        from tools.bulk_sports import read_snapshot as read_sports
+        sports_names = {}
+        for path in sorted(map(Path, sports_paths)):
+            source, banks, counts = read_sports(path)
+            register(source, counts)
+            for spec, candidates in banks.items():
+                for row in candidates:
+                    key = (spec.id, row.record)
+                    if sports_names.setdefault(key, normalize(row.label)) != normalize(row.label):
+                        raise ValueError(f"Conflicting sports snapshot labels: {key}")
+                by_question[spec].extend(candidates)
     if not sources or set(expected) - sources.keys():
         raise ValueError("Select at least one adapter; pins must name supplied sources")
     drafts, ledger, stats, repairs, repair_drafts = [], [], {}, {}, []
@@ -513,6 +525,8 @@ def main():
     p.add_argument("--mdd", type=Path, help="Local pinned Mammal Diversity Database v2.5 CSV")
     p.add_argument("--wordnet-animals", type=Path, help="Local noun.animal.yaml; expands four existing prompts")
     p.add_argument("--wikidata-cinema", type=Path, action="append", default=[], help="Local fixed-query cinema CSV; repeatable")
+    p.add_argument("--sports-pack", action="store_true", help="Use bundled checksum-pinned sports snapshots offline")
+    p.add_argument("--wikidata-sports", type=Path, nargs="+", default=[], help="Wikidata sports CSV or CSV.GZ snapshots")
     p.add_argument("--expect-sha256", action="append", default=[], metavar="SOURCE=SHA256")
     args = p.parse_args()
     pins = {}
@@ -521,9 +535,23 @@ def main():
         if not sep or not re.fullmatch(r"[a-f0-9]{64}", sha) or key in pins:
             p.error("Expected unique SOURCE=64-lowercase-hex-digit SHA256 pins")
         pins[key] = sha
+    if args.sports_pack:
+        if args.wikidata_sports:
+            p.error("Choose --sports-pack or --wikidata-sports")
+        from tools.bulk_sports import RECIPES
+        directory = ROOT / "docs/planning"
+        manifest = json.loads((directory / "bulk-sports-pilot.json").read_text(encoding="utf8"))
+        args.wikidata_sports = []
+        for recipe in RECIPES:
+            key = "wikidata-sports-" + recipe
+            digest = manifest["sources"][key]["sha256"]
+            if pins.setdefault(key, digest) != digest:
+                p.error(f"Conflicting sports pack pin for {key}")
+            args.wikidata_sports.append(directory / "sports-snapshots" / (recipe + ".csv.gz"))
     print(json.dumps(run(args.out, args.base, geonames_path=args.geonames,
                          wordnet_paths=args.wordnet, mdd_path=args.mdd,
-                         wordnet_animals_path=args.wordnet_animals, cinema_paths=args.wikidata_cinema, expected=pins), indent=2))
+                         wordnet_animals_path=args.wordnet_animals, cinema_paths=args.wikidata_cinema,
+                         sports_paths=args.wikidata_sports, expected=pins), indent=2))
 
 
 if __name__ == "__main__":

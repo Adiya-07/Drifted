@@ -137,3 +137,5 @@ coverage, scoring/rarity calibration and commercial attribution review.
 No previous archive scores or official rarity tiers are rebuilt from source
 frequency. Bulk import is now functional; production promotion remains a
 separate decision.
+
+The [Global Sports preview](bulk-sports.md) includes a checksum-pinned offline pack.

@@ -1,0 +1,639 @@
+{
+  "schema": "bulk-answer-preview-v1",
+  "sources": {
+    "wikidata-sports-baseball": {
+      "key": "wikidata-sports-baseball",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ10871364%20%7D%20%3Fitem%20wdt%3AP106%20%3Fkind.%20%3Fitem%20wdt%3AP31%20wd%3AQ5.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%207000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "44b24cd34e45f610653899f50b1cd87eed8578cedb8a936f5c36d055ae0b1d4a",
+      "git_blob": null
+    },
+    "wikidata-sports-basketball": {
+      "key": "wikidata-sports-basketball",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ3665646%20%7D%20%3Fitem%20wdt%3AP106%20%3Fkind.%20%3Fitem%20wdt%3AP31%20wd%3AQ5.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%208000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "4e8df2696565eefc9d2ba2c9b5c34c34bafe534f9604623618f59994b1052be9",
+      "git_blob": null
+    },
+    "wikidata-sports-basketball-teams": {
+      "key": "wikidata-sports-basketball-teams",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ13393265%20%7D%20%3Fitem%20wdt%3AP31%20%3Fkind.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%205000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "d984c1c614722cde5ec5e97412d3938240d146324be30d0442a0bbc16e94dfe2",
+      "git_blob": null
+    },
+    "wikidata-sports-clubs": {
+      "key": "wikidata-sports-clubs",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ476028%20%7D%20%3Fitem%20wdt%3AP31%20%3Fkind.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%2010000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "c1f4701fb44c29ebcfaf37fa5aba971961cc28d012d7694a294ac66a0a2d3c08",
+      "git_blob": null
+    },
+    "wikidata-sports-cricket-teams": {
+      "key": "wikidata-sports-cricket-teams",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ17376093%20%7D%20%3Fitem%20wdt%3AP31%20%3Fkind.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%205000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "963b17f0ec25441d0087e1d2af1639cb54dddac3e7e8537db642470f9d2c045e",
+      "git_blob": null
+    },
+    "wikidata-sports-cricketers": {
+      "key": "wikidata-sports-cricketers",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ12299841%20%7D%20%3Fitem%20wdt%3AP106%20%3Fkind.%20%3Fitem%20wdt%3AP31%20wd%3AQ5.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%208000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "c0602738cd2e3cfee7cceb756bd61ba0e7d08207ed32ba904554ce2ef2a31f18",
+      "git_blob": null
+    },
+    "wikidata-sports-events": {
+      "key": "wikidata-sports-events",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ18608583%20%7D%20%3Fitem%20wdt%3AP31%20%3Fkind.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%206000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "2bb5cb90b72f4e360e62f1b53b1482534197b2b195bd557359a8aa12f7b144c8",
+      "git_blob": null
+    },
+    "wikidata-sports-football-extra": {
+      "key": "wikidata-sports-football-extra",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ937857%20%7D%20VALUES%20%3Flabel%20%7B%20%22Kylian%20Mbapp%C3%A9%22%40en%20%22Kylian%20Mbapp%C3%A9%22%40mul%20%22Erling%20Haaland%22%40en%20%22Erling%20Haaland%22%40mul%20%22Vin%C3%ADcius%20J%C3%BAnior%22%40en%20%22Vin%C3%ADcius%20J%C3%BAnior%22%40mul%20%22Jude%20Bellingham%22%40en%20%22Jude%20Bellingham%22%40mul%20%22Lamine%20Yamal%22%40en%20%22Lamine%20Yamal%22%40mul%20%22Mohamed%20Salah%22%40en%20%22Mohamed%20Salah%22%40mul%20%22Son%20Heung-min%22%40en%20%22Son%20Heung-min%22%40mul%20%22Sunil%20Chhetri%22%40en%20%22Sunil%20Chhetri%22%40mul%20%22Alexia%20Putellas%22%40en%20%22Alexia%20Putellas%22%40mul%20%22Marta%22%40en%20%22Marta%22%40mul%20%22Megan%20Rapinoe%22%40en%20%22Megan%20Rapinoe%22%40mul%20%22Alex%20Morgan%22%40en%20%22Alex%20Morgan%22%40mul%20%22Sam%20Kerr%22%40en%20%22Sam%20Kerr%22%40mul%20%22Aitana%20Bonmat%C3%AD%22%40en%20%22Aitana%20Bonmat%C3%AD%22%40mul%20%22Kevin%20De%20Bruyne%22%40en%20%22Kevin%20De%20Bruyne%22%40mul%20%22Harry%20Kane%22%40en%20%22Harry%20Kane%22%40mul%20%22Luka%20Modri%C4%87%22%40en%20%22Luka%20Modri%C4%87%22%40mul%20%22Ronaldinho%22%40en%20%22Ronaldinho%22%40mul%20%22Pel%C3%A9%22%40en%20%22Pel%C3%A9%22%40mul%20%22Diego%20Maradona%22%40en%20%22Diego%20Maradona%22%40mul%20%7D%20%3Fitem%20wdt%3AP31%20wd%3AQ5%3B%20wdt%3AP106%20%3Fkind%3B%20rdfs%3Alabel%20%3Flabel.%20%7D%20LIMIT%20500",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "2c5b2dee9b872caf6b4a1a864c0a8a0ce200ed941934cc7a0214aca7e0eafcef",
+      "git_blob": null
+    },
+    "wikidata-sports-football-leagues": {
+      "key": "wikidata-sports-football-leagues",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ15991303%20%7D%20%3Fitem%20wdt%3AP31%20%3Fkind.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%204000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "70dd1a68ba7774cae5cadbd5e0275a93f91371a245c77fd83afcfcc8d458f694",
+      "git_blob": null
+    },
+    "wikidata-sports-footballers": {
+      "key": "wikidata-sports-footballers",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ937857%20%7D%20%3Fitem%20wdt%3AP106%20%3Fkind.%20%3Fitem%20wdt%3AP31%20wd%3AQ5.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%2012000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "2c46546b1196f449db25c1e9d50d9a76ad17a6c1616f650c3f53ca98b22304af",
+      "git_blob": null
+    },
+    "wikidata-sports-highlights": {
+      "key": "wikidata-sports-highlights",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%28%3Fitem%20%3Fkind%29%20%7B%20%28wd%3AQ7156%20wd%3AQ103229495%29%20%28wd%3AQ155223%20wd%3AQ15991290%29%20%28wd%3AQ1163715%20wd%3AQ15991290%29%20%28wd%3AQ1215884%20wd%3AQ15991290%29%20%28wd%3AQ9448%20wd%3AQ15991290%29%20%28wd%3AQ324867%20wd%3AQ15991290%29%20%28wd%3AQ82595%20wd%3AQ135641761%29%20%28wd%3AQ19317%20wd%3AQ34542827%29%20%28wd%3AQ5389%20wd%3AQ135740745%29%20%28wd%3AQ483463%20wd%3AQ135741070%29%20%28wd%3AQ41520%20wd%3AQ47443726%29%20%28wd%3AQ60874%20wd%3AQ47443726%29%20%28wd%3AQ43605%20wd%3AQ47443726%29%20%28wd%3AQ33881%20wd%3AQ866427%29%20%28wd%3AQ18756%20wd%3AQ34542757%29%20%7D%20%3Fitem%20wdt%3AP31%20%3Fkind%3B%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%20100",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "b91d429374cf8592f6917649831d2fb2b2050ecddecff370b252597901033e74",
+      "git_blob": null
+    },
+    "wikidata-sports-leagues": {
+      "key": "wikidata-sports-leagues",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ623109%20%7D%20%3Fitem%20wdt%3AP31%20%3Fkind.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%206000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "26845e940dcf2a391e12ca4ed9245ed15a4b0c0c03d3481c124843be551a91b5",
+      "git_blob": null
+    },
+    "wikidata-sports-tennis": {
+      "key": "wikidata-sports-tennis",
+      "url": "https://query.wikidata.org/sparql?query=SELECT%20DISTINCT%20%3Fitem%20%3Flabel%20%3Fkind%20WHERE%20%7B%20VALUES%20%3Fkind%20%7B%20wd%3AQ10833314%20%7D%20%3Fitem%20wdt%3AP106%20%3Fkind.%20%3Fitem%20wdt%3AP31%20wd%3AQ5.%20%3Fitem%20rdfs%3Alabel%20%3Flabel.%20FILTER%28LANG%28%3Flabel%29%20IN%20%28%22en%22%2C%22mul%22%29%29%20%7D%20LIMIT%208000",
+      "publisher": "Wikidata",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata structured claims, https://www.wikidata.org/wiki/Wikidata:Copyright. Drifted editorial variants are identified in the evidence ledger.",
+      "sha256": "43d996b577864ad3edba888def52834399c4f2fd41ab57f31710f7e2f38a4da9",
+      "git_blob": null
+    }
+  },
+  "source_counts": {
+    "wikidata-sports-baseball": {
+      "raw_rows": 7000,
+      "held_conflicts": 8,
+      "eligible_entities": 6469
+    },
+    "wikidata-sports-basketball-teams": {
+      "raw_rows": 5000,
+      "held_conflicts": 17,
+      "eligible_entities": 4887
+    },
+    "wikidata-sports-basketball": {
+      "raw_rows": 8000,
+      "held_conflicts": 22,
+      "eligible_entities": 6516
+    },
+    "wikidata-sports-clubs": {
+      "raw_rows": 10000,
+      "held_conflicts": 59,
+      "eligible_entities": 9574
+    },
+    "wikidata-sports-cricket-teams": {
+      "raw_rows": 1172,
+      "held_conflicts": 0,
+      "eligible_entities": 1167
+    },
+    "wikidata-sports-cricketers": {
+      "raw_rows": 8000,
+      "held_conflicts": 10,
+      "eligible_entities": 7297
+    },
+    "wikidata-sports-events": {
+      "raw_rows": 6000,
+      "held_conflicts": 15,
+      "eligible_entities": 5919
+    },
+    "wikidata-sports-football-extra": {
+      "raw_rows": 40,
+      "held_conflicts": 0,
+      "eligible_entities": 25
+    },
+    "wikidata-sports-football-leagues": {
+      "raw_rows": 1586,
+      "held_conflicts": 7,
+      "eligible_entities": 1547
+    },
+    "wikidata-sports-footballers": {
+      "raw_rows": 12000,
+      "held_conflicts": 30,
+      "eligible_entities": 8641
+    },
+    "wikidata-sports-highlights": {
+      "raw_rows": 22,
+      "held_conflicts": 0,
+      "eligible_entities": 15
+    },
+    "wikidata-sports-leagues": {
+      "raw_rows": 4778,
+      "held_conflicts": 10,
+      "eligible_entities": 4722
+    },
+    "wikidata-sports-tennis": {
+      "raw_rows": 8000,
+      "held_conflicts": 18,
+      "eligible_entities": 6645
+    }
+  },
+  "questions": {
+    "bulk-sports-baseball": {
+      "eligible_records": 6469,
+      "canonical_answers": 6344,
+      "duplicate_name_records": 125,
+      "accepted_aliases": 0
+    },
+    "bulk-sports-basketball": {
+      "eligible_records": 6516,
+      "canonical_answers": 6492,
+      "duplicate_name_records": 24,
+      "accepted_aliases": 0
+    },
+    "bulk-sports-basketball-teams": {
+      "eligible_records": 4887,
+      "canonical_answers": 4839,
+      "duplicate_name_records": 48,
+      "accepted_aliases": 2
+    },
+    "bulk-sports-clubs": {
+      "canonical_collision": 2,
+      "eligible_records": 9575,
+      "canonical_answers": 9517,
+      "duplicate_name_records": 58,
+      "accepted_aliases": 8
+    },
+    "bulk-sports-cricket-teams": {
+      "eligible_records": 1167,
+      "canonical_answers": 1141,
+      "duplicate_name_records": 26,
+      "accepted_aliases": 2
+    },
+    "bulk-sports-cricketers": {
+      "eligible_records": 7297,
+      "canonical_answers": 7085,
+      "duplicate_name_records": 212,
+      "accepted_aliases": 4
+    },
+    "bulk-sports-events": {
+      "eligible_records": 5927,
+      "canonical_answers": 5870,
+      "duplicate_name_records": 57,
+      "accepted_aliases": 6
+    },
+    "bulk-sports-football-leagues": {
+      "eligible_records": 1548,
+      "canonical_answers": 1506,
+      "duplicate_name_records": 42,
+      "accepted_aliases": 2
+    },
+    "bulk-sports-footballers": {
+      "eligible_records": 8666,
+      "canonical_answers": 8632,
+      "duplicate_name_records": 34,
+      "accepted_aliases": 8
+    },
+    "bulk-sports-leagues": {
+      "eligible_records": 6275,
+      "canonical_answers": 6005,
+      "duplicate_name_records": 270,
+      "accepted_aliases": 8
+    },
+    "bulk-sports-players": {
+      "eligible_records": 35593,
+      "canonical_answers": 34850,
+      "duplicate_name_records": 743,
+      "accepted_aliases": 13
+    },
+    "bulk-sports-tennis": {
+      "eligible_records": 6645,
+      "canonical_answers": 6644,
+      "duplicate_name_records": 1,
+      "accepted_aliases": 1
+    }
+  },
+  "verification": {
+    "bulk-sports-baseball": {
+      "exact_checks": 6344,
+      "exact_elapsed_seconds": 0.0474,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0113
+    },
+    "bulk-sports-basketball": {
+      "exact_checks": 6492,
+      "exact_elapsed_seconds": 0.0488,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0164
+    },
+    "bulk-sports-basketball-teams": {
+      "exact_checks": 4841,
+      "exact_elapsed_seconds": 0.0363,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0424
+    },
+    "bulk-sports-clubs": {
+      "exact_checks": 9525,
+      "exact_elapsed_seconds": 0.066,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0637
+    },
+    "bulk-sports-cricket-teams": {
+      "exact_checks": 1143,
+      "exact_elapsed_seconds": 0.0114,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0259
+    },
+    "bulk-sports-cricketers": {
+      "exact_checks": 7089,
+      "exact_elapsed_seconds": 0.0515,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0152
+    },
+    "bulk-sports-events": {
+      "exact_checks": 5876,
+      "exact_elapsed_seconds": 0.0524,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.07
+    },
+    "bulk-sports-football-leagues": {
+      "exact_checks": 1508,
+      "exact_elapsed_seconds": 0.0119,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0224
+    },
+    "bulk-sports-footballers": {
+      "exact_checks": 8640,
+      "exact_elapsed_seconds": 0.0588,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0228
+    },
+    "bulk-sports-leagues": {
+      "exact_checks": 6013,
+      "exact_elapsed_seconds": 0.0585,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0985
+    },
+    "bulk-sports-players": {
+      "exact_checks": 34863,
+      "exact_elapsed_seconds": 0.2371,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.0813
+    },
+    "bulk-sports-tennis": {
+      "exact_checks": 6645,
+      "exact_elapsed_seconds": 0.0432,
+      "negative_probe_status": "not_found",
+      "negative_elapsed_seconds": 0.018
+    }
+  },
+  "evidence_sha256": "bd93ccf953f9a50a2d1e66d6b80e2ecdf59f38dd50cb8a924f54e9ae4c401d61",
+  "catalog": {
+    "baseline_questions": 172,
+    "unchanged_fingerprints": 172,
+    "isolated_repaired_questions": [],
+    "isolated_repair_answer_entries": 0,
+    "isolated_repair_aliases": 0,
+    "draft_questions": 12,
+    "draft_answer_entries": 98925,
+    "draft_alias_candidates": 54,
+    "ranked_selection_probe_seeds": 8,
+    "active_import": false,
+    "note": "Unranked local review only. No official rarity estimates or player validation; alias acceptance is for review, not promotion."
+  },
+  "human_reviewed": false,
+  "rarity_calibrated": false,
+  "active_import": false,
+  "spot_checks": [
+    [
+      "players",
+      "Lionel Messi",
+      "accepted"
+    ],
+    [
+      "players",
+      "Virat Kohli",
+      "accepted"
+    ],
+    [
+      "players",
+      "Serena Williams",
+      "accepted"
+    ],
+    [
+      "players",
+      "Michael Jordan",
+      "accepted"
+    ],
+    [
+      "players",
+      "LeBron James",
+      "accepted"
+    ],
+    [
+      "players",
+      "Sachin Tendulkar",
+      "accepted"
+    ],
+    [
+      "players",
+      "Cristiano Ronaldo",
+      "accepted"
+    ],
+    [
+      "players",
+      "Roger Federer",
+      "accepted"
+    ],
+    [
+      "players",
+      "Babe Ruth",
+      "accepted"
+    ],
+    [
+      "players",
+      "Shohei Ohtani",
+      "accepted"
+    ],
+    [
+      "cricketers",
+      "MS Dhoni",
+      "accepted"
+    ],
+    [
+      "cricketers",
+      "Kohli",
+      "accepted"
+    ],
+    [
+      "cricketers",
+      "Rohit Sharma",
+      "accepted"
+    ],
+    [
+      "cricketers",
+      "Brian Lara",
+      "accepted"
+    ],
+    [
+      "footballers",
+      "CR7",
+      "accepted"
+    ],
+    [
+      "footballers",
+      "Messi",
+      "accepted"
+    ],
+    [
+      "footballers",
+      "Neymar",
+      "accepted"
+    ],
+    [
+      "footballers",
+      "Kylian Mbapp\u00e9",
+      "accepted"
+    ],
+    [
+      "tennis",
+      "Federer",
+      "accepted"
+    ],
+    [
+      "tennis",
+      "Rafael Nadal",
+      "accepted"
+    ],
+    [
+      "tennis",
+      "Novak Djokovic",
+      "accepted"
+    ],
+    [
+      "basketball",
+      "Michael Jordan",
+      "accepted"
+    ],
+    [
+      "basketball",
+      "LeBron James",
+      "accepted"
+    ],
+    [
+      "basketball",
+      "Stephen Curry",
+      "accepted"
+    ],
+    [
+      "baseball",
+      "Babe Ruth",
+      "accepted"
+    ],
+    [
+      "baseball",
+      "Shohei Ohtani",
+      "accepted"
+    ],
+    [
+      "clubs",
+      "Real Madrid",
+      "accepted"
+    ],
+    [
+      "clubs",
+      "Man Utd",
+      "accepted"
+    ],
+    [
+      "clubs",
+      "Arsenal",
+      "accepted"
+    ],
+    [
+      "clubs",
+      "Barcelona",
+      "accepted"
+    ],
+    [
+      "leagues",
+      "NBA",
+      "accepted"
+    ],
+    [
+      "leagues",
+      "NFL",
+      "accepted"
+    ],
+    [
+      "leagues",
+      "MLB",
+      "accepted"
+    ],
+    [
+      "leagues",
+      "EPL",
+      "accepted"
+    ],
+    [
+      "leagues",
+      "IPL",
+      "accepted"
+    ],
+    [
+      "football-leagues",
+      "Bundesliga",
+      "accepted"
+    ],
+    [
+      "football-leagues",
+      "La Liga",
+      "accepted"
+    ],
+    [
+      "football-leagues",
+      "Premier League",
+      "accepted"
+    ],
+    [
+      "cricket-teams",
+      "CSK",
+      "accepted"
+    ],
+    [
+      "cricket-teams",
+      "Mumbai Indians",
+      "accepted"
+    ],
+    [
+      "basketball-teams",
+      "Lakers",
+      "accepted"
+    ],
+    [
+      "basketball-teams",
+      "Boston Celtics",
+      "accepted"
+    ],
+    [
+      "events",
+      "Olympics",
+      "accepted"
+    ],
+    [
+      "events",
+      "Wimbledon",
+      "accepted"
+    ],
+    [
+      "events",
+      "FIFA World Cup",
+      "accepted"
+    ],
+    [
+      "events",
+      "Super Bowl",
+      "accepted"
+    ],
+    [
+      "events",
+      "Tour de France",
+      "accepted"
+    ],
+    [
+      "events",
+      "Cricket World Cup",
+      "accepted"
+    ],
+    [
+      "clubs",
+      "Real Madrid",
+      "accepted",
+      "api"
+    ],
+    [
+      "events",
+      "Wimbledon",
+      "accepted",
+      "api"
+    ],
+    [
+      "cricket-teams",
+      "CSK",
+      "accepted",
+      "api"
+    ],
+    [
+      "leagues",
+      "NBA",
+      "accepted",
+      "api"
+    ],
+    [
+      "players",
+      "Virat Kohli",
+      "accepted",
+      "api"
+    ],
+    [
+      "tennis",
+      "Lionel Messi",
+      "not_found",
+      "api"
+    ],
+    [
+      "basketball",
+      "CSK",
+      "not_found",
+      "api"
+    ]
+  ]
+}
