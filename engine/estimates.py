@@ -16,6 +16,10 @@ def _load():
     return data["questions"]
 
 def for_question(question):
+    # Only server-generated Explore challenges have this field. They inherit
+    # an identified parent's estimate without borrowing its observed counts.
+    if question["id"].startswith("challenge-") and "explore_tiers" in question:
+        return familiarity.ExploreTiers(question["explore_tiers"])
     entry = _load().get(question["id"])
     if entry is None or entry["question_version"] != question["version"]:
         return familiarity.resolve(question, entry["tiers"] if entry else {})

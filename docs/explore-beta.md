@@ -19,7 +19,10 @@ testing to preserve the original guest session.
 
 The build combines the 172-question base, 175 Regional drafts, 36 Global
 Geography drafts, 40 World Culture drafts and 28 bulk prompts. There are
-451 questions and 271,880 question-answer memberships in this snapshot.
+451 source questions and 271,880 source question-answer memberships in this snapshot.
+Phase 11 adds 19 virtual challenges with 10,133 reused memberships at beta
+startup, bringing the combined playable catalog to 470 prompts and 282,013
+question-answer memberships before daily reservations.
 An answer can belong to several questions. Two Regional repairs change
 the isolated catalog only. See [regional sources](india-regional-review.md).
 Counts before Daily reservations and the genre overlap filter follow.
@@ -151,6 +154,78 @@ signals files in engine/explore_signals, then run the audit and tests.
 When changing a published scoring snapshot, version the policy and keep
 old receipts readable. Data rights review of the underlying beta answers
 remains separate.
+
+## Phase 11 Explore quality
+
+The isolated beta now offers an original mix of broad recall and constrained
+challenges. For example, a player can name an African country with at least
+four land neighbours, a one-word Tamil film, a dog breed with two or more
+words, or a soccer team with United in its name. The new prompts select
+existing source-backed catalog memberships using explicit spelling or country
+roster conditions. Country intersections use unique common English names from
+the two rosters. There is no identity merge of people or films by name.
+No new source entities or rights are implied by derived memberships.
+
+The 19 prompts have at least 20 entries each and five reachable reward tiers.
+They inherit parent familiarity estimates, never parent response counts.
+The extra spelling condition applies to the listed canonical name, with
+reviewed aliases still able to identify the same entity. Aliases that also
+identify an excluded answer are removed from the new prompt. Each challenge
+has its own stable answer IDs, question fingerprint and study counts.
+One challenge is reserved in themed or mixed Explore rounds when available.
+Its parent questions are excluded from that round, and challenges whose
+parents are reserved by the current daily are unavailable.
+
+The presentation layer adds 60 alternate scenario prompts for the same
+existing answer criteria. Daily and Archive use the original catalog.
+In the isolated beta, 42 additional explicit Roman-letter spellings refer to
+already accepted aliases. They are editorial spelling variants, not a new
+native-language dictionary or independent native-speaker verification.
+The code rejects alias collisions. Advisory consonant folding can recover
+omitted vowels and several Indic spelling variants. Even a unique fold match
+requires confirmation. Exact/alias acceptance is unchanged except for the
+explicit curated additions. The base catalog remains unchanged.
+
+The matcher caches up to eight question indexes per isolated beta process.
+Length filtering and a safe similarity upper bound avoid unnecessary fuzzy
+comparisons. No network requests, LLM calls or answer-bank downloads occur
+during a submission. Dataset Lab uses the same beta matcher when attached.
+
+### Verification and private beta
+
+Build or start the beta as above. Run this quality audit against the complete
+generated source catalog.
+
+```bash
+python -m tools.explore_quality --data build/beta/data
+```
+
+The 48-case regression set comprises 36 valid input controls (including
+historic player reports and editorial variants) and 12 invalid controls.
+Before the change, 15 valid inputs were directly accepted and 21 needed
+confirmation. After the change, 34 were directly accepted and two needed
+confirmation. All 12 invalid controls continued to receive no direct points.
+All 19 derived questions have at least one independently matchable canonical
+answer in each tier. These deliberately targeted controls demonstrate fixes,
+not a representative player accuracy measurement.
+
+For the next private beta, ask a small group of willing players to complete
+one Regional and one Global seven-question dive. Have them submit missing
+answers using the report button while playing. After the dives, record
+whether the prompts felt understandable, whether a correct answer was missed,
+whether a correction was appropriate, which rarity reveals felt satisfying,
+and whether they would replay voluntarily. Collect answers with the optional
+blind recall study above separately from gameplay. Study responses from
+before the new alias inventory may have stale fingerprints and are ignored.
+Review the report and aggregate counts locally, without publishing participant
+inputs or inventing player rarity statistics.
+
+Before wider release, run a fresh set of independent positive and negative
+controls, aiming for at least 95% correct recognition and 99% rejection of
+invalid inputs. Track direct acceptance separately from correct suggestions.
+Also examine recognition per prompt and per language. Review the source
+licences and test actual browsers and devices. Real participant responses
+are still required to calibrate estimated rarity and validate engagement.
 
 ## Deployment rehearsal
 

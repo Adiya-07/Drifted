@@ -162,8 +162,13 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     if practice_data_dir is not None:
         practice_catalog = build_catalog(Path(practice_data_dir))
         practice_catalog["daily_catalog"] = catalog
-    study = practice_study_loader(practice_catalog) if practice_data_dir is not None and practice_study_loader else {}
     pool_mapping = pools.load(Path(practice_data_dir) if practice_data_dir is not None else data, practice_catalog)
+    if practice_data_dir is not None and pool_mapping is not None:
+        from . import explore_aliases, explore_challenges, explore_match
+        explore_aliases.apply(practice_catalog)
+        pool_mapping = explore_challenges.extend(practice_catalog, pool_mapping)
+        explore_match.attach(practice_catalog)
+    study = practice_study_loader(practice_catalog) if practice_data_dir is not None and practice_study_loader else {}
     lab_secret = lab_token if lab_token is not None else os.environ.get("DRIFTED_DATASET_LAB_TOKEN", "")
     if lab_secret and (not isinstance(lab_secret, str) or len(lab_secret) < 24 or not lab_secret.isascii()):
         raise ValueError("Dataset Lab token must contain at least 24 ASCII characters")

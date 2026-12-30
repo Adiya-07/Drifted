@@ -6,7 +6,7 @@ import uuid
 from collections import Counter
 from pathlib import Path
 
-from engine import estimates, familiarity, practice, rarity
+from engine import estimates, familiarity, practice, pools, explore_aliases, explore_challenges, rarity
 from engine.catalog import build_catalog, question_fingerprint
 from engine.match import AnswerMatcher
 
@@ -19,8 +19,8 @@ def culture_questions(catalog):
 
 def expanded_questions(catalog):
     return {q["id"]: q for q in catalog["questions"]
-            if q["id"] in familiarity.snapshot()
-            and familiarity.fingerprint(q) == familiarity.snapshot()[q["id"]]["digest"]}
+            if q.get("parent_questions") or (q["id"] in familiarity.snapshot()
+            and familiarity.fingerprint(q) == familiarity.snapshot()[q["id"]]["digest"])}
 
 
 def beta_samples(catalog, directory):
@@ -138,7 +138,11 @@ def main():
             return {q["id"]: q for q in catalog["questions"]
                     if q.get("review_only") and q["id"].startswith("bulk-")
                     and practice.theme_for(q) == args.pack}
-    catalog = build_catalog(args.data or (DATA.parent / "build/beta/data" if args.pack else DATA))
+    data = args.data or (DATA.parent / "build/beta/data" if args.pack else DATA)
+    catalog = build_catalog(data)
+    if args.pack and (mapping := pools.load(data, catalog)) is not None:
+        explore_aliases.apply(catalog)
+        explore_challenges.extend(catalog, mapping)
     if not select(catalog):
         parser.error("No matching prompts. Build the Explore beta first.")
     args.directory = args.directory or Path("local-playtests") / (args.pack or "culture")

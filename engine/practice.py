@@ -47,7 +47,8 @@ def _available(db, catalog, now):
     # everywhere on that daily, and avoid asking the same question twice.
     if "p4-music-genres" in excluded:
         excluded.add("bulk-music-genres")
-    return [q for q in catalog["questions"] if q["id"] not in excluded]
+    return [q for q in catalog["questions"] if q["id"] not in excluded
+            and not excluded.intersection(q.get("parent_questions", []))]
 
 
 def _pool_questions(db, catalog, now, pool, mapping):
@@ -57,10 +58,42 @@ def _pool_questions(db, catalog, now, pool, mapping):
     return selected
 
 
+def varied_questions(available, *, mixed, rng=None):
+    rng = rng or SystemRandom()
+    remaining = list(available)
+    rng.shuffle(remaining)
+    chosen, used, represented = [], set(), set()
+
+    def use(q):
+        chosen.append(q["id"])
+        used.update([q["id"], *q.get("parent_questions", [])])
+        represented.add(theme_for(q))
+
+    # A single constrained challenge per dive introduces variety while keeping
+    # the round accessible. Its parent(s) cannot appear in the same round.
+    challenge = next((q for q in remaining if q.get("parent_questions")), None)
+    if challenge:
+        use(challenge)
+    ordinary = [q for q in remaining if not q.get("parent_questions")]
+    while len(chosen) < 7:
+        candidates = [q for q in ordinary if q["id"] not in used]
+        if not candidates:
+            break
+        diverse = [q for q in candidates if theme_for(q) not in represented] if mixed else []
+        use((diverse or candidates)[0])
+    rng.shuffle(chosen)
+    return chosen
+
+
 def prompts(db, catalog, *, now=None, theme=None, pool=None, pool_mapping=None):
     available = _pool_questions(db, catalog, now, pool, pool_mapping)
     by_id = {q["id"]: q for q in available}
-    if theme is None and pool is not None:
+    if "_explore_matcher" in catalog and (pool is not None or theme is not None):
+        if theme is not None and theme not in THEME_CATEGORIES:
+            raise ValueError("Unknown practice theme")
+        ids = varied_questions([q for q in available if theme is None or theme_for(q) == theme],
+                               mixed=theme is None)
+    elif theme is None and pool is not None:
         rng = SystemRandom()
         groups = {}
         for q in available:
@@ -80,7 +113,8 @@ def prompts(db, catalog, *, now=None, theme=None, pool=None, pool_mapping=None):
             raise ValueError("Unknown practice theme")
         pool = [q["id"] for q in available if theme_for(q) == theme]
         ids = SystemRandom().sample(pool, min(7, len(pool)))
-    return [{"question_id":q["id"], "prompt":q["prompt"], "category":daily.question_category(q),
+    from .explore_challenges import SCENARIOS
+    return [{"question_id":q["id"], "prompt":SCENARIOS.get(q["id"], q["prompt"]) if "_explore_matcher" in catalog else q["prompt"], "category":daily.question_category(q),
              "accepted_scope":q.get("accepted_scope",""), "ranked":False}
             for q in (by_id[qid] for qid in ids)]
 
@@ -89,7 +123,8 @@ def check(db, catalog, question_id, answer, *, now=None):
     question = next((q for q in _available(db, catalog, now) if q["id"] == question_id), None)
     if question is None:
         raise ValueError("Practice prompt is unavailable")
-    return AnswerMatcher({"questions":[question]}).validate(question_id,answer)
+    matcher = catalog.get("_explore_matcher")
+    return (matcher(question_id) if matcher else AnswerMatcher({"questions":[question]})).validate(question_id,answer)
 
 
 def check_scored(db, catalog, question_id, answer, *, now=None, study=None):
