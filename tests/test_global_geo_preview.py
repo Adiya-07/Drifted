@@ -78,7 +78,8 @@ class GlobalGeographyReviewTests(unittest.TestCase):
                         self.assertEqual(response.status_code,200,response.text)
                         self.assertEqual(response.json()["match"]["status"],"accepted")
             import sqlite3
-            with sqlite3.connect(db) as conn:
+            from contextlib import closing
+            with closing(sqlite3.connect(db)) as conn:
                 for name in ("daily_rounds","rarity_votes"):
                     self.assertEqual(conn.execute(f"SELECT COUNT(*) FROM {name}").fetchone()[0],0)
         current=build_catalog(live)

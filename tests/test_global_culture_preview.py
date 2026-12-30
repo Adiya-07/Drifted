@@ -83,7 +83,8 @@ class WorldCulturePreviewTests(unittest.TestCase):
                         self.assertEqual(resp.status_code,200,resp.text)
                         self.assertEqual(resp.json()["match"]["status"],"accepted")
             import sqlite3
-            with sqlite3.connect(db) as conn:
+            from contextlib import closing
+            with closing(sqlite3.connect(db)) as conn:
                 for table in ("daily_rounds","rarity_votes"):
                     self.assertEqual(conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0],0)
         current=build_catalog(base)

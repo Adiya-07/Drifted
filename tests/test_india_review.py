@@ -57,7 +57,8 @@ class RegionalReviewTests(unittest.TestCase):
                         self.assertEqual(checked.status_code,200,checked.text)
                         self.assertEqual(checked.json()["match"]["status"],"accepted")
             import sqlite3
-            with sqlite3.connect(db) as connection:
+            from contextlib import closing
+            with closing(sqlite3.connect(db)) as connection:
                 for table in ("rarity_votes","daily_rounds"):
                     self.assertEqual(connection.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0],0)
         current=build_catalog(live)
