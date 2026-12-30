@@ -6,7 +6,7 @@ import uuid
 from collections import Counter
 from pathlib import Path
 
-from engine import estimates, practice, rarity
+from engine import estimates, familiarity, practice, rarity
 from engine.catalog import build_catalog, question_fingerprint
 from engine.match import AnswerMatcher
 
@@ -17,7 +17,21 @@ def culture_questions(catalog):
     return {q["id"]: q for q in catalog["questions"] if practice.theme_for(q) == "culture"}
 
 
-def collect(catalog, directory, *, select=culture_questions):
+def expanded_questions(catalog):
+    return {q["id"]: q for q in catalog["questions"]
+            if q["id"] in familiarity.snapshot()
+            and familiarity.fingerprint(q) == familiarity.snapshot()[q["id"]]["digest"]}
+
+
+def beta_samples(catalog, directory):
+    """Revalidate private responses locally. Only aggregate counts leave this function."""
+    report = summarize(catalog, directory, select=expanded_questions)
+    return {qid: {"sample_size": row["accepted"],
+                  "counts": {k: v["count"] for k, v in row["answers"].items() if v["count"]}}
+            for qid, row in report["questions"].items() if row["enough_for_initial_estimation"]}
+
+
+def collect(catalog, directory, *, select=culture_questions, limit=None):
     print("Voluntary blind recall test: private local answers, no feedback. Do not search.")
     print("Do not enter names, contact information or other personal data.")
     print("Each person should participate once. Press Enter to skip a question.")
@@ -26,6 +40,7 @@ def collect(catalog, directory, *, select=culture_questions):
     participant = uuid.uuid4().hex
     questions = list(select(catalog).values())
     random.SystemRandom().shuffle(questions)
+    questions = questions[:limit]
     directory.mkdir(parents=True, exist_ok=True)
     path = directory / (participant + ".jsonl")
     with path.open("x", encoding="utf-8") as f:
@@ -109,11 +124,16 @@ def main():
     parser.add_argument("action", choices=["collect", "summarize"])
     parser.add_argument("--directory", type=Path)
     parser.add_argument("--out", type=Path)
-    parser.add_argument("--pack", choices=("music", "sports", "cinema"))
+    parser.add_argument("--pack", choices=("music", "sports", "cinema", "explore"))
+    parser.add_argument("--limit", type=int, help="Prompts per volunteer")
     parser.add_argument("--data", type=Path)
     args = parser.parse_args()
     select = culture_questions
-    if args.pack:
+    if args.limit is not None and (args.limit < 1 or args.action != "collect"):
+        parser.error("--limit needs a positive count and collect")
+    if args.pack == "explore":
+        select = expanded_questions
+    elif args.pack:
         def select(catalog):
             return {q["id"]: q for q in catalog["questions"]
                     if q.get("review_only") and q["id"].startswith("bulk-")
@@ -124,7 +144,7 @@ def main():
     args.directory = args.directory or Path("local-playtests") / (args.pack or "culture")
     args.out = args.out or Path("local-playtests") / ((args.pack or "culture") + "-summary.json")
     if args.action == "collect":
-        collect(catalog, args.directory, select=select)
+        collect(catalog, args.directory, select=select, limit=args.limit)
     else:
         report = summarize(catalog, args.directory, select=select)
         args.out.parent.mkdir(parents=True, exist_ok=True)

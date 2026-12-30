@@ -92,13 +92,19 @@ def check(db, catalog, question_id, answer, *, now=None):
     return AnswerMatcher({"questions":[question]}).validate(question_id,answer)
 
 
-def check_scored(db, catalog, question_id, answer, *, now=None):
-    """Read only: valid practice answers use measured counts or starter points."""
+def check_scored(db, catalog, question_id, answer, *, now=None, study=None):
+    """Read-only practice. Never pool the optional beta study with game votes."""
     match=check(db,catalog,question_id,answer,now=now)
     if match["status"]!="accepted":
         return {"match":match}
     stats=rarity.stats(db,catalog,question_id)
-    measured=rarity.score(stats["counts"][match["answer"]["id"]],stats["sample_size"],locale="en")
+    sample = (study or {}).get(question_id)
+    use_study = not stats["sample_size"] and sample and sample["sample_size"] >= rarity.MIN_SAMPLE
+    if use_study:
+        stats = sample
+    measured=rarity.score(stats["counts"].get(match["answer"]["id"], 0),stats["sample_size"],locale="en")
+    if use_study:
+        measured["source"] = "voluntary-blind-recall"
     question=rarity._question(catalog,question_id)
     editorial=estimates.receipt(estimates.for_question(question),match["answer"]["id"])
     estimate=editorial if measured["points"] is None else None

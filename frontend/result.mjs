@@ -23,17 +23,18 @@ export function receiptView(receipt){
     return {name:receipt.outcome==="timed_out"?"Time’s up":"Skipped",color:"var(--muted)",rgb:[127,149,168],bar:"·",points:0,answer:"",frequency:"",ranked:false,basis:"none"};
   }
   const rarity=receipt.rarity??{},answer=receipt.answer?.name??"Correct answer";
+  const study=rarity.source==="voluntary-blind-recall";
   if(receipt.points_basis==="blended"){
     const game=receipt.game_rarity,tier=game&&Object.hasOwn(TIERS,game.tier_id)?TIERS[game.tier_id]:null;
     if(!tier||game.policy_id!=="game-calibration-v1"||game.points!==tier.points*10||receipt.game_points!==tier.points||
        !Number.isFinite(game.measured_weight)||game.measured_weight<0||game.measured_weight>=1||!Object.hasOwn(TIERS,game.editorial_tier)||
        !Object.hasOwn(TIERS,rarity.tier_id)||rarity.points!==TIERS[rarity.tier_id].points*10)throw new TypeError("Invalid calibration reward");
-    return {...tier,ranked:false,basis:"blended",answer,frequency:"Calibrating rarity · "+Math.round(game.measured_weight*100)+"% measured weighting"};
+    return {...tier,ranked:false,basis:"blended",answer,frequency:(study?"Playtest calibration · ":"Calibrating rarity · ")+Math.round(game.measured_weight*100)+"% measured weighting"};
   }
   if(rarity.points===null||rarity.points===undefined){
     if(receipt.points_basis==="estimate"){
       const est=receipt.estimated_rarity,tier=est&&Object.hasOwn(TIERS,est.tier_id)?TIERS[est.tier_id]:null;
-      if(!tier||!["editorial-recognition-v1","editorial-recognition-v2"].includes(est.policy_id)||est.points!==tier.points*10||receipt.game_points!==tier.points)throw new TypeError("Invalid estimated reward");
+      if(!tier||!["editorial-recognition-v1","editorial-recognition-v2","explore-familiarity-v1"].includes(est.policy_id)||est.points!==tier.points*10||receipt.game_points!==tier.points)throw new TypeError("Invalid estimated reward");
       return {...tier,ranked:false,basis:"estimate",answer,frequency:"Estimated rarity"};
     }
     if(receipt.points_basis==="starter"){
@@ -46,7 +47,7 @@ export function receiptView(receipt){
   const tier=Object.hasOwn(TIERS,rarity.tier_id)?TIERS[rarity.tier_id]:null;
   if(!tier||rarity.points!==tier.points*10)throw new TypeError("Invalid rarity receipt");
   if(receipt.game_points!==undefined&&(receipt.game_points!==tier.points||receipt.points_basis!=="rarity"))throw new TypeError("Invalid game reward");
-  return {...tier,ranked:true,basis:"rarity",answer,frequency:Number.isInteger(rarity.count)&&Number.isInteger(rarity.sample_size)?rarity.count+" of "+rarity.sample_size+" previous answers":""};
+  return {...tier,ranked:true,basis:"rarity",answer,frequency:Number.isInteger(rarity.count)&&Number.isInteger(rarity.sample_size)?rarity.count+" of "+rarity.sample_size+(study?" playtest answers":" previous answers"):""};
 }
 export function summary(card){
   const n=card.question_count,ranked=card.ranked_questions,raw=card.total_points;

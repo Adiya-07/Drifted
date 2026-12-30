@@ -6,6 +6,8 @@ Drifted is a rarity trivia game with a shared Daily Dive and regional or global 
 
 Run `python -m tools.explore_beta` for the [combined 451-question local playtest](docs/explore-beta.md) with two-player pass-and-play. Daily Dive and Archive use the base catalog.
 
+Phase 10 adds [provisional Explore rarity and optional private calibration](docs/explore-beta.md#phase-10-rarity). The expanded answers score immediately without a network request or playtest data.
+
 ## Base game
 
 The catalog contains 172 date-versioned questions, 12,014 canonical answers and 7,998 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.

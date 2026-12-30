@@ -151,7 +151,7 @@ def _setting(value,env,default):
 
 
 def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
-               allowed_origins=None,clock=None,limits=None,lab_token=None,practice_data_dir=None):
+               allowed_origins=None,clock=None,limits=None,lab_token=None,practice_data_dir=None,practice_study_loader=None):
     """Configure private stores on the server, never through request fields."""
     data=_setting(data_dir,"TEAKADAI_DATA",Path(__file__).resolve().parent.parent/"data")
     game_db=_setting(rarity_db,"TEAKADAI_RARITY_DB","build/rarity.sqlite3")
@@ -162,6 +162,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     if practice_data_dir is not None:
         practice_catalog = build_catalog(Path(practice_data_dir))
         practice_catalog["daily_catalog"] = catalog
+    study = practice_study_loader(practice_catalog) if practice_data_dir is not None and practice_study_loader else {}
     pool_mapping = pools.load(Path(practice_data_dir) if practice_data_dir is not None else data, practice_catalog)
     lab_secret = lab_token if lab_token is not None else os.environ.get("DRIFTED_DATASET_LAB_TOKEN", "")
     if lab_secret and (not isinstance(lab_secret, str) or len(lab_secret) < 24 or not lab_secret.isascii()):
@@ -351,7 +352,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     @app.post(PREFIX+"/practice/check")
     def practice_check(body:PracticeBody,player:Player):
         _,instant,_=player
-        return decorate(practice.check_scored(game_db,practice_catalog,body.question_id,body.answer,now=instant),instant)
+        return decorate(practice.check_scored(game_db,practice_catalog,body.question_id,body.answer,now=instant,study=study),instant)
 
     @app.post(PREFIX+"/practice/report",status_code=201)
     def practice_report(body:PracticeReportBody,player:Player):

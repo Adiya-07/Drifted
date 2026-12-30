@@ -80,6 +80,7 @@ test("word sinks monotonically while swaying, settling without a tilt",()=>{
 test("new provisional trench is playable without claiming measured rarity; old receipts still render",()=>{
   const est={...accepted("unranked",null),game_points:100,points_basis:"estimate",estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"}};
   const view=receiptView(est);assert.equal(view.name,"Trench");assert.equal(view.color,"var(--t5)");assert.equal(view.frequency,"Estimated rarity");assert.equal(view.ranked,false);
+  assert.deepEqual(receiptView({...est,estimated_rarity:{...est.estimated_rarity,policy_id:"explore-familiarity-v1"}}),view);
   assert.throws(()=>receiptView({...est,estimated_rarity:{...est.estimated_rarity,policy_id:"unknown"}}),TypeError);
 });
 

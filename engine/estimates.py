@@ -3,7 +3,7 @@ from functools import lru_cache
 import json
 from pathlib import Path
 
-from . import rarity
+from . import rarity, familiarity
 
 POLICY_ID = "editorial-recognition-v2"
 POINTS = {tier: points for tier, _, points in rarity.TIERS}
@@ -18,7 +18,7 @@ def _load():
 def for_question(question):
     entry = _load().get(question["id"])
     if entry is None or entry["question_version"] != question["version"]:
-        return {}
+        return familiarity.resolve(question, entry["tiers"] if entry else {})
     return {a["id"]: entry["tiers"][a["id"]] for a in question["answers"]
             if entry["tiers"].get(a["id"]) in POINTS}
 
@@ -26,7 +26,8 @@ def receipt(tiers, answer_id):
     tier = tiers.get(answer_id)
     if tier is None:
         return None
-    return {"policy_id": POLICY_ID, "tier_id": tier, "points": POINTS[tier]}
+    policy = familiarity.POLICY if isinstance(tiers, familiarity.ExploreTiers) else POLICY_ID
+    return {"policy_id": policy, "tier_id": tier, "points": POINTS[tier]}
 
 # Game balancing is separate from the observed Wilson statistic. A gradual
 # score-space blend preserves uncertainty and uses the measured tier alone once

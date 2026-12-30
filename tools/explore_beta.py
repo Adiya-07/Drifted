@@ -37,6 +37,7 @@ def build(out):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=ROOT / "build/beta")
+    parser.add_argument("--study", type=Path, help="Optional directory of private blind recall responses")
     parser.add_argument("--port", type=int, default=8000)
     args = parser.parse_args()
     out = args.out.resolve()
@@ -52,8 +53,13 @@ def main():
             if report["sources"].get(key, {}).get("sha256") != meta["sha256"]:
                 parser.error("Pack mismatch. Choose a fresh --out directory.")
     from engine.api import create_app
+    loader = None
+    if args.study:
+        from functools import partial
+        from tools.culture_playtest import beta_samples
+        loader = partial(beta_samples, directory=args.study)
     db = out / "build"
-    app = create_app(data_dir=ROOT / "data", practice_data_dir=out / "data", rarity_db=db / "rarity.sqlite3",
+    app = create_app(practice_study_loader=loader, data_dir=ROOT / "data", practice_data_dir=out / "data", rarity_db=db / "rarity.sqlite3",
                      reviews_db=db / "reviews.sqlite3", sessions_db=db / "sessions.sqlite3")
     uvicorn.run(app, host="127.0.0.1", port=args.port, proxy_headers=False)
 
