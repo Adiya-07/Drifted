@@ -1,0 +1,61 @@
+question_id,entity_id,canonical,alias_candidates,source_name,source_ascii,feature_code,country_code,admin1_code,modified,source_url,source_license,locator,review_status
+india-districts,gn:7626588,Aizawl,,Aizawl,Aizawl,A.ADM2,IN,31,2023-09-24,https://www.geonames.org/7626588,CC-BY-4.0,IN.txt GeoNames 7626588; A.ADM2,source_checked_candidate
+india-districts,gn:1279160,Ajmer,,Ajmer,Ajmer,A.ADM2,IN,24,2026-08-11,https://www.geonames.org/1279160,CC-BY-4.0,IN.txt GeoNames 1279160; A.ADM2,source_checked_candidate
+india-districts,gn:1279109,Akola,,Akola,Akola,A.ADM2,IN,16,2018-05-26,https://www.geonames.org/1279109,CC-BY-4.0,IN.txt GeoNames 1279109; A.ADM2,source_checked_candidate
+india-districts,gn:1278975,Almora,,Almora,Almora,A.ADM2,IN,39,2018-05-26,https://www.geonames.org/1278975,CC-BY-4.0,IN.txt GeoNames 1278975; A.ADM2,source_checked_candidate
+india-districts,gn:1278716,Amreli,,Amreli,Amreli,A.ADM2,IN,09,2018-07-13,https://www.geonames.org/1278716,CC-BY-4.0,IN.txt GeoNames 1278716; A.ADM2,source_checked_candidate
+india-districts,gn:9072783,Amroha,,Amroha,Amroha,A.ADM2,IN,36,2023-09-22,https://www.geonames.org/9072783,CC-BY-4.0,IN.txt GeoNames 9072783; A.ADM2,source_checked_candidate
+india-districts,gn:1277600,Baleshwar,Bāleshwar,Bāleshwar,Baleshwar,A.ADM2,IN,21,2023-06-28,https://www.geonames.org/1277600,CC-BY-4.0,IN.txt GeoNames 1277600; A.ADM2,source_checked_candidate
+india-districts,gn:1276192,Bhandara,,Bhandara,Bhandara,A.ADM2,IN,16,2018-05-26,https://www.geonames.org/1276192,CC-BY-4.0,IN.txt GeoNames 1276192; A.ADM2,source_checked_candidate
+india-districts,gn:1275680,Bijnor,,Bijnor,Bijnor,A.ADM2,IN,36,2026-04-17,https://www.geonames.org/1275680,CC-BY-4.0,IN.txt GeoNames 1275680; A.ADM2,source_checked_candidate
+india-districts,gn:1275666,Bikaner District,,Bikaner District,Bikaner District,A.ADM2,IN,24,2026-08-11,https://www.geonames.org/1275666,CC-BY-4.0,IN.txt GeoNames 1275666; A.ADM2,source_checked_candidate
+india-districts,gn:8740329,Bishnupur,,Bishnupur,Bishnupur,A.ADM2,IN,17,2023-06-30,https://www.geonames.org/8740329,CC-BY-4.0,IN.txt GeoNames 8740329; A.ADM2,source_checked_candidate
+india-districts,gn:1275164,Budaun,,Budaun,Budaun,A.ADM2,IN,36,2026-04-17,https://www.geonames.org/1275164,CC-BY-4.0,IN.txt GeoNames 1275164; A.ADM2,source_checked_candidate
+india-districts,gn:1275121,Bulandshahr,,Bulandshahr,Bulandshahr,A.ADM2,IN,36,2026-04-17,https://www.geonames.org/1275121,CC-BY-4.0,IN.txt GeoNames 1275121; A.ADM2,source_checked_candidate
+india-districts,gn:8740089,Burhanpur,,Burhanpur,Burhanpur,A.ADM2,IN,35,2018-05-26,https://www.geonames.org/8740089,CC-BY-4.0,IN.txt GeoNames 8740089; A.ADM2,source_checked_candidate
+india-districts,gn:9747956,Chandigarh,,Chandigarh,Chandigarh,A.ADM2,IN,05,2023-07-02,https://www.geonames.org/9747956,CC-BY-4.0,IN.txt GeoNames 9747956; A.ADM2,source_checked_candidate
+india-districts,gn:7646145,Chennai,,Chennai,Chennai,A.ADM2,IN,25,2018-05-26,https://www.geonames.org/7646145,CC-BY-4.0,IN.txt GeoNames 7646145; A.ADM2,source_checked_candidate
+india-districts,gn:1273492,Darbhanga,,Darbhanga,Darbhanga,A.ADM2,IN,34,2018-05-26,https://www.geonames.org/1273492,CC-BY-4.0,IN.txt GeoNames 1273492; A.ADM2,source_checked_candidate
+india-districts,gn:1273451,Darrang,,Darrang,Darrang,A.ADM2,IN,03,2018-05-26,https://www.geonames.org/1273451,CC-BY-4.0,IN.txt GeoNames 1273451; A.ADM2,source_checked_candidate
+india-districts,gn:9072830,Dehradun,,Dehradun,Dehradun,A.ADM2,IN,39,2026-01-21,https://www.geonames.org/9072830,CC-BY-4.0,IN.txt GeoNames 9072830; A.ADM2,source_checked_candidate
+india-districts,gn:1272797,Dharwad,,Dharwad,Dharwad,A.ADM2,IN,19,2018-05-26,https://www.geonames.org/1272797,CC-BY-4.0,IN.txt GeoNames 1272797; A.ADM2,source_checked_candidate
+india-districts,gn:1272692,Dhule,,Dhule,Dhule,A.ADM2,IN,16,2018-07-13,https://www.geonames.org/1272692,CC-BY-4.0,IN.txt GeoNames 1272692; A.ADM2,source_checked_candidate
+india-districts,gn:1271993,Etah District,,Etah District,Etah District,A.ADM2,IN,36,2026-04-17,https://www.geonames.org/1271993,CC-BY-4.0,IN.txt GeoNames 1271993; A.ADM2,source_checked_candidate
+india-districts,gn:1270648,Gurdaspur,,Gurdaspur,Gurdaspur,A.ADM2,IN,23,2018-05-26,https://www.geonames.org/1270648,CC-BY-4.0,IN.txt GeoNames 1270648; A.ADM2,source_checked_candidate
+india-districts,gn:1270644,Gurugram district,,Gurugram district,Gurugram district,A.ADM2,IN,10,2024-12-10,https://www.geonames.org/1270644,CC-BY-4.0,IN.txt GeoNames 1270644; A.ADM2,source_checked_candidate
+india-districts,gn:1269812,Idukki,,Idukki,Idukki,A.ADM2,IN,13,2018-05-26,https://www.geonames.org/1269812,CC-BY-4.0,IN.txt GeoNames 1269812; A.ADM2,source_checked_candidate
+india-districts,gn:1269519,Jaipur,,Jaipur,Jaipur,A.ADM2,IN,24,2026-08-11,https://www.geonames.org/1269519,CC-BY-4.0,IN.txt GeoNames 1269519; A.ADM2,source_checked_candidate
+india-districts,gn:1269136,Jaunpur,,Jaunpur,Jaunpur,A.ADM2,IN,36,2026-04-17,https://www.geonames.org/1269136,CC-BY-4.0,IN.txt GeoNames 1269136; A.ADM2,source_checked_candidate
+india-districts,gn:7627081,Jorhat,,Jorhat,Jorhat,A.ADM2,IN,03,2018-05-26,https://www.geonames.org/7627081,CC-BY-4.0,IN.txt GeoNames 7627081; A.ADM2,source_checked_candidate
+india-districts,gn:1267912,Kapurthala,,Kapurthala,Kapurthala,A.ADM2,IN,23,2018-05-26,https://www.geonames.org/1267912,CC-BY-4.0,IN.txt GeoNames 1267912; A.ADM2,source_checked_candidate
+india-districts,gn:1267888,Karaikal,Kāraikāl,Kāraikāl,Karaikal,A.ADM2,IN,22,2018-05-26,https://www.geonames.org/1267888,CC-BY-4.0,IN.txt GeoNames 1267888; A.ADM2,source_checked_candidate
+india-districts,gn:7627082,Karimganj,,Karimganj,Karimganj,A.ADM2,IN,03,2018-05-26,https://www.geonames.org/7627082,CC-BY-4.0,IN.txt GeoNames 7627082; A.ADM2,source_checked_candidate
+india-districts,gn:1266810,Kheda,,Kheda,Kheda,A.ADM2,IN,09,2018-05-26,https://www.geonames.org/1266810,CC-BY-4.0,IN.txt GeoNames 1266810; A.ADM2,source_checked_candidate
+india-districts,gn:1266519,Kinnaur,,Kinnaur,Kinnaur,A.ADM2,IN,11,2018-05-26,https://www.geonames.org/1266519,CC-BY-4.0,IN.txt GeoNames 1266519; A.ADM2,source_checked_candidate
+india-districts,gn:1265492,Kurnool,,Kurnool,Kurnool,A.ADM2,IN,02,2023-12-20,https://www.geonames.org/1265492,CC-BY-4.0,IN.txt GeoNames 1265492; A.ADM2,source_checked_candidate
+india-districts,gn:7626229,Kushinagar,,Kushinagar,Kushinagar,A.ADM2,IN,36,2025-07-17,https://www.geonames.org/7626229,CC-BY-4.0,IN.txt GeoNames 7626229; A.ADM2,source_checked_candidate
+india-districts,gn:9748019,Lakshadweep,,Lakshadweep,Lakshadweep,A.ADM2,IN,14,2026-04-14,https://www.geonames.org/9748019,CC-BY-4.0,IN.txt GeoNames 9748019; A.ADM2,source_checked_candidate
+india-districts,gn:1264729,Ludhiana,Ludhiāna,Ludhiāna,Ludhiana,A.ADM2,IN,23,2026-08-11,https://www.geonames.org/1264729,CC-BY-4.0,IN.txt GeoNames 1264729; A.ADM2,source_checked_candidate
+india-districts,gn:1264293,Mainpuri,,Mainpuri,Mainpuri,A.ADM2,IN,36,2026-04-17,https://www.geonames.org/1264293,CC-BY-4.0,IN.txt GeoNames 1264293; A.ADM2,source_checked_candidate
+india-districts,gn:1263366,Mathura,,Mathura,Mathura,A.ADM2,IN,36,2026-04-17,https://www.geonames.org/1263366,CC-BY-4.0,IN.txt GeoNames 1263366; A.ADM2,source_checked_candidate
+india-districts,gn:1262333,Muzaffarnagar,,Muzaffarnagar,Muzaffarnagar,A.ADM2,IN,36,2026-04-17,https://www.geonames.org/1262333,CC-BY-4.0,IN.txt GeoNames 1262333; A.ADM2,source_checked_candidate
+india-districts,gn:1262331,Muzaffarpur,,Muzaffarpur,Muzaffarpur,A.ADM2,IN,34,2018-05-26,https://www.geonames.org/1262331,CC-BY-4.0,IN.txt GeoNames 1262331; A.ADM2,source_checked_candidate
+india-districts,gn:6640313,Namakkal,,Namakkal,Namakkal,A.ADM2,IN,25,2018-05-26,https://www.geonames.org/6640313,CC-BY-4.0,IN.txt GeoNames 6640313; A.ADM2,source_checked_candidate
+india-districts,gn:1255681,Namchi,,Namchi,Namchi,A.ADM2,IN,29,2026-06-17,https://www.geonames.org/1255681,CC-BY-4.0,IN.txt GeoNames 1255681; A.ADM2,source_checked_candidate
+india-districts,gn:1261530,Nellore,,Nellore,Nellore,A.ADM2,IN,02,2023-12-20,https://www.geonames.org/1261530,CC-BY-4.0,IN.txt GeoNames 1261530; A.ADM2,source_checked_candidate
+india-districts,gn:9255562,North Goa,,North Goa,North Goa,A.ADM2,IN,33,2023-09-24,https://www.geonames.org/9255562,CC-BY-4.0,IN.txt GeoNames 9255562; A.ADM2,source_checked_candidate
+india-districts,gn:1259346,Prakasam,,Prakasam,Prakasam,A.ADM2,IN,02,2018-05-26,https://www.geonames.org/1259346,CC-BY-4.0,IN.txt GeoNames 1259346; A.ADM2,source_checked_candidate
+india-districts,gn:1259013,Raichur,,Raichur,Raichur,A.ADM2,IN,19,2018-05-26,https://www.geonames.org/1259013,CC-BY-4.0,IN.txt GeoNames 1259013; A.ADM2,source_checked_candidate
+india-districts,gn:7626539,Sindhudurg,,Sindhudurg,Sindhudurg,A.ADM2,IN,16,2018-05-26,https://www.geonames.org/7626539,CC-BY-4.0,IN.txt GeoNames 7626539; A.ADM2,source_checked_candidate
+india-districts,gn:1278648,South Andaman,,South Andaman,South Andaman,A.ADM2,IN,01,2023-06-30,https://www.geonames.org/1278648,CC-BY-4.0,IN.txt GeoNames 1278648; A.ADM2,source_checked_candidate
+india-districts,gn:8335423,South Delhi,,South Delhi,South Delhi,A.ADM2,IN,07,2023-09-24,https://www.geonames.org/8335423,CC-BY-4.0,IN.txt GeoNames 8335423; A.ADM2,source_checked_candidate
+india-districts,gn:1255347,Surguja,,Surguja,Surguja,A.ADM2,IN,37,2018-07-13,https://www.geonames.org/1255347,CC-BY-4.0,IN.txt GeoNames 1255347; A.ADM2,source_checked_candidate
+india-districts,gn:9748034,Tawang,,Tawang,Tawang,A.ADM2,IN,30,2026-11-17,https://www.geonames.org/9748034,CC-BY-4.0,IN.txt GeoNames 9748034; A.ADM2,source_checked_candidate
+india-districts,gn:1254662,Thane,,Thane,Thane,A.ADM2,IN,16,2023-11-18,https://www.geonames.org/1254662,CC-BY-4.0,IN.txt GeoNames 1254662; A.ADM2,source_checked_candidate
+india-districts,gn:1253957,Udhampur,,Udhampur,Udhampur,A.ADM2,IN,12,2018-05-26,https://www.geonames.org/1253957,CC-BY-4.0,IN.txt GeoNames 1253957; A.ADM2,source_checked_candidate
+india-districts,gn:8335142,Uttar Dinajpur,,Uttar Dinajpur,Uttar Dinajpur,A.ADM2,IN,28,2023-06-30,https://www.geonames.org/8335142,CC-BY-4.0,IN.txt GeoNames 8335142; A.ADM2,source_checked_candidate
+india-districts,gn:1269523,West Jaintia Hills,,West Jaintia Hills,West Jaintia Hills,A.ADM2,IN,18,2023-07-01,https://www.geonames.org/1269523,CC-BY-4.0,IN.txt GeoNames 1269523; A.ADM2,source_checked_candidate
+india-districts,gn:1252864,West Tripura,,West Tripura,West Tripura,A.ADM2,IN,26,2026-04-17,https://www.geonames.org/1252864,CC-BY-4.0,IN.txt GeoNames 1252864; A.ADM2,source_checked_candidate
+india-districts,gn:1252771,Yavatmal,,Yavatmal,Yavatmal,A.ADM2,IN,16,2018-05-26,https://www.geonames.org/1252771,CC-BY-4.0,IN.txt GeoNames 1252771; A.ADM2,source_checked_candidate
+india-districts,gn:1273801,YSR district,,YSR district,YSR district,A.ADM2,IN,02,2023-09-22,https://www.geonames.org/1273801,CC-BY-4.0,IN.txt GeoNames 1273801; A.ADM2,source_checked_candidate
+india-districts,gn:1252654,Zunheboto,,Zunheboto,Zunheboto,A.ADM2,IN,20,2023-07-11,https://www.geonames.org/1252654,CC-BY-4.0,IN.txt GeoNames 1252654; A.ADM2,source_checked_candidate

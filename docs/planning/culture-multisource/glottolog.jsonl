@@ -1,0 +1,1347 @@
+{"aliases": [], "name": "Abkhaz-Adyge", "question": "language-families", "record_id": "abkh1242", "source": "glottolog"}
+{"aliases": [], "name": "Afro-Asiatic", "question": "language-families", "record_id": "afro1255", "source": "glottolog"}
+{"aliases": [], "name": "Ainu", "question": "language-families", "record_id": "ainu1252", "source": "glottolog"}
+{"aliases": [], "name": "Algic", "question": "language-families", "record_id": "algi1248", "source": "glottolog"}
+{"aliases": [], "name": "Amto-Musan", "question": "language-families", "record_id": "amto1249", "source": "glottolog"}
+{"aliases": [], "name": "Angan", "question": "language-families", "record_id": "anga1289", "source": "glottolog"}
+{"aliases": [], "name": "Anim", "question": "language-families", "record_id": "anim1240", "source": "glottolog"}
+{"aliases": [], "name": "Arafundi", "question": "language-families", "record_id": "araf1243", "source": "glottolog"}
+{"aliases": [], "name": "Araucanian", "question": "language-families", "record_id": "arau1255", "source": "glottolog"}
+{"aliases": [], "name": "Arawakan", "question": "language-families", "record_id": "araw1281", "source": "glottolog"}
+{"aliases": [], "name": "Arawan", "question": "language-families", "record_id": "araw1282", "source": "glottolog"}
+{"aliases": [], "name": "Athabaskan-Eyak-Tlingit", "question": "language-families", "record_id": "atha1245", "source": "glottolog"}
+{"aliases": [], "name": "Atlantic-Congo", "question": "language-families", "record_id": "atla1278", "source": "glottolog"}
+{"aliases": [], "name": "Austroasiatic", "question": "language-families", "record_id": "aust1305", "source": "glottolog"}
+{"aliases": [], "name": "Austronesian", "question": "language-families", "record_id": "aust1307", "source": "glottolog"}
+{"aliases": [], "name": "Aymaran", "question": "language-families", "record_id": "ayma1253", "source": "glottolog"}
+{"aliases": [], "name": "Baibai-Fas", "question": "language-families", "record_id": "baib1250", "source": "glottolog"}
+{"aliases": [], "name": "Baining", "question": "language-families", "record_id": "bain1263", "source": "glottolog"}
+{"aliases": [], "name": "Barbacoan", "question": "language-families", "record_id": "barb1265", "source": "glottolog"}
+{"aliases": [], "name": "Bayono-Awbono", "question": "language-families", "record_id": "bayo1259", "source": "glottolog"}
+{"aliases": [], "name": "Boran", "question": "language-families", "record_id": "bora1262", "source": "glottolog"}
+{"aliases": [], "name": "Border languages", "question": "language-families", "record_id": "bord1247", "source": "glottolog"}
+{"aliases": [], "name": "Bororoan", "question": "language-families", "record_id": "boro1281", "source": "glottolog"}
+{"aliases": [], "name": "Bosavi", "question": "language-families", "record_id": "bosa1245", "source": "glottolog"}
+{"aliases": [], "name": "Bulaka River", "question": "language-families", "record_id": "bula1259", "source": "glottolog"}
+{"aliases": [], "name": "Bunaban", "question": "language-families", "record_id": "buna1274", "source": "glottolog"}
+{"aliases": [], "name": "Caddoan", "question": "language-families", "record_id": "cadd1255", "source": "glottolog"}
+{"aliases": [], "name": "Cahuapanan", "question": "language-families", "record_id": "cahu1265", "source": "glottolog"}
+{"aliases": [], "name": "Cariban", "question": "language-families", "record_id": "cari1283", "source": "glottolog"}
+{"aliases": [], "name": "Central Sudanic", "question": "language-families", "record_id": "cent2225", "source": "glottolog"}
+{"aliases": [], "name": "Chapacuran", "question": "language-families", "record_id": "chap1271", "source": "glottolog"}
+{"aliases": [], "name": "Charruan", "question": "language-families", "record_id": "char1238", "source": "glottolog"}
+{"aliases": [], "name": "Chibchan", "question": "language-families", "record_id": "chib1249", "source": "glottolog"}
+{"aliases": [], "name": "Chimakuan", "question": "language-families", "record_id": "chim1311", "source": "glottolog"}
+{"aliases": [], "name": "Chinookan", "question": "language-families", "record_id": "chin1490", "source": "glottolog"}
+{"aliases": [], "name": "Chiquitano", "question": "language-families", "record_id": "chiq1253", "source": "glottolog"}
+{"aliases": [], "name": "Chocoan", "question": "language-families", "record_id": "choc1280", "source": "glottolog"}
+{"aliases": [], "name": "Chonan", "question": "language-families", "record_id": "chon1288", "source": "glottolog"}
+{"aliases": [], "name": "Chukotko-Kamchatkan", "question": "language-families", "record_id": "chuk1271", "source": "glottolog"}
+{"aliases": [], "name": "Chumashan", "question": "language-families", "record_id": "chum1262", "source": "glottolog"}
+{"aliases": [], "name": "Cochimi-Yuman", "question": "language-families", "record_id": "coch1271", "source": "glottolog"}
+{"aliases": [], "name": "Coosan", "question": "language-families", "record_id": "coos1248", "source": "glottolog"}
+{"aliases": [], "name": "Dagan", "question": "language-families", "record_id": "daga1274", "source": "glottolog"}
+{"aliases": [], "name": "Dajuic", "question": "language-families", "record_id": "daju1249", "source": "glottolog"}
+{"aliases": [], "name": "Dizoid", "question": "language-families", "record_id": "dizo1235", "source": "glottolog"}
+{"aliases": [], "name": "Dogon", "question": "language-families", "record_id": "dogo1299", "source": "glottolog"}
+{"aliases": [], "name": "Doso-Turumsa", "question": "language-families", "record_id": "doso1238", "source": "glottolog"}
+{"aliases": [], "name": "Dravidian", "question": "language-families", "record_id": "drav1251", "source": "glottolog"}
+{"aliases": [], "name": "East Bird's Head", "question": "language-families", "record_id": "east1459", "source": "glottolog"}
+{"aliases": [], "name": "Eastern Daly", "question": "language-families", "record_id": "east2374", "source": "glottolog"}
+{"aliases": [], "name": "Eastern Jebel", "question": "language-families", "record_id": "east2386", "source": "glottolog"}
+{"aliases": [], "name": "East Strickland", "question": "language-families", "record_id": "east2433", "source": "glottolog"}
+{"aliases": [], "name": "East Kutubu", "question": "language-families", "record_id": "east2499", "source": "glottolog"}
+{"aliases": [], "name": "Eastern Trans-Fly", "question": "language-families", "record_id": "east2503", "source": "glottolog"}
+{"aliases": [], "name": "Eskimo-Aleut", "question": "language-families", "record_id": "eski1264", "source": "glottolog"}
+{"aliases": [], "name": "Furan", "question": "language-families", "record_id": "fura1235", "source": "glottolog"}
+{"aliases": [], "name": "Garrwan", "question": "language-families", "record_id": "garr1260", "source": "glottolog"}
+{"aliases": [], "name": "Geelvink Bay", "question": "language-families", "record_id": "geel1240", "source": "glottolog"}
+{"aliases": [], "name": "Giimbiyu", "question": "language-families", "record_id": "giim1238", "source": "glottolog"}
+{"aliases": [], "name": "Ta-Ne-Omotic", "question": "language-families", "record_id": "gong1255", "source": "glottolog"}
+{"aliases": [], "name": "Great Andamanese", "question": "language-families", "record_id": "grea1241", "source": "glottolog"}
+{"aliases": [], "name": "Guahiboan", "question": "language-families", "record_id": "guah1252", "source": "glottolog"}
+{"aliases": [], "name": "Guaicuruan", "question": "language-families", "record_id": "guai1249", "source": "glottolog"}
+{"aliases": [], "name": "Gumuz", "question": "language-families", "record_id": "gumu1250", "source": "glottolog"}
+{"aliases": [], "name": "Gunwinyguan", "question": "language-families", "record_id": "gunw1250", "source": "glottolog"}
+{"aliases": [], "name": "Haida", "question": "language-families", "record_id": "haid1248", "source": "glottolog"}
+{"aliases": [], "name": "Harakmbut", "question": "language-families", "record_id": "hara1260", "source": "glottolog"}
+{"aliases": [], "name": "Hatam-Mansim", "question": "language-families", "record_id": "hata1242", "source": "glottolog"}
+{"aliases": [], "name": "Heibanic", "question": "language-families", "record_id": "heib1242", "source": "glottolog"}
+{"aliases": [], "name": "Hibito-Cholon", "question": "language-families", "record_id": "hibi1242", "source": "glottolog"}
+{"aliases": [], "name": "Hmong-Mien", "question": "language-families", "record_id": "hmon1336", "source": "glottolog"}
+{"aliases": [], "name": "Huarpean", "question": "language-families", "record_id": "huar1251", "source": "glottolog"}
+{"aliases": [], "name": "Huavean", "question": "language-families", "record_id": "huav1256", "source": "glottolog"}
+{"aliases": [], "name": "Huitotoan", "question": "language-families", "record_id": "huit1251", "source": "glottolog"}
+{"aliases": [], "name": "Hurro-Urartian", "question": "language-families", "record_id": "hurr1239", "source": "glottolog"}
+{"aliases": [], "name": "Ijoid", "question": "language-families", "record_id": "ijoi1239", "source": "glottolog"}
+{"aliases": [], "name": "Indo-European", "question": "language-families", "record_id": "indo1319", "source": "glottolog"}
+{"aliases": [], "name": "Iroquoian", "question": "language-families", "record_id": "iroq1247", "source": "glottolog"}
+{"aliases": [], "name": "Iwaidjan Proper", "question": "language-families", "record_id": "iwai1246", "source": "glottolog"}
+{"aliases": [], "name": "Japonic", "question": "language-families", "record_id": "japo1237", "source": "glottolog"}
+{"aliases": [], "name": "Jarawa-Onge", "question": "language-families", "record_id": "jara1244", "source": "glottolog"}
+{"aliases": [], "name": "Jarrakan", "question": "language-families", "record_id": "jarr1235", "source": "glottolog"}
+{"aliases": [], "name": "Jicaquean", "question": "language-families", "record_id": "jica1245", "source": "glottolog"}
+{"aliases": [], "name": "Chicham", "question": "language-families", "record_id": "jiva1245", "source": "glottolog"}
+{"aliases": [], "name": "Kadugli-Krongo", "question": "language-families", "record_id": "kadu1256", "source": "glottolog"}
+{"aliases": [], "name": "Kakua-Nukak", "question": "language-families", "record_id": "kaku1242", "source": "glottolog"}
+{"aliases": [], "name": "Kalapuyan", "question": "language-families", "record_id": "kala1402", "source": "glottolog"}
+{"aliases": [], "name": "Kamakanan", "question": "language-families", "record_id": "kama1371", "source": "glottolog"}
+{"aliases": [], "name": "Kamula-Elevala", "question": "language-families", "record_id": "kamu1264", "source": "glottolog"}
+{"aliases": [], "name": "Kartvelian", "question": "language-families", "record_id": "kart1248", "source": "glottolog"}
+{"aliases": [], "name": "Katla-Tima", "question": "language-families", "record_id": "katl1246", "source": "glottolog"}
+{"aliases": [], "name": "Katukinan", "question": "language-families", "record_id": "katu1274", "source": "glottolog"}
+{"aliases": [], "name": "Kaure-Kosare", "question": "language-families", "record_id": "kaur1274", "source": "glottolog"}
+{"aliases": [], "name": "Kawesqar", "question": "language-families", "record_id": "kawe1237", "source": "glottolog"}
+{"aliases": [], "name": "Kayagaric", "question": "language-families", "record_id": "kaya1327", "source": "glottolog"}
+{"aliases": [], "name": "Keram", "question": "language-families", "record_id": "kera1258", "source": "glottolog"}
+{"aliases": [], "name": "Keresan", "question": "language-families", "record_id": "kere1287", "source": "glottolog"}
+{"aliases": [], "name": "Khoe-Kwadi", "question": "language-families", "record_id": "khoe1240", "source": "glottolog"}
+{"aliases": [], "name": "Kiowa-Tanoan", "question": "language-families", "record_id": "kiow1265", "source": "glottolog"}
+{"aliases": [], "name": "Kiwaian", "question": "language-families", "record_id": "kiwa1251", "source": "glottolog"}
+{"aliases": [], "name": "Koiarian", "question": "language-families", "record_id": "koia1260", "source": "glottolog"}
+{"aliases": [], "name": "Kolopom", "question": "language-families", "record_id": "kolo1268", "source": "glottolog"}
+{"aliases": [], "name": "Koman", "question": "language-families", "record_id": "koma1264", "source": "glottolog"}
+{"aliases": [], "name": "Konda-Yahadian", "question": "language-families", "record_id": "kond1302", "source": "glottolog"}
+{"aliases": [], "name": "Koreanic", "question": "language-families", "record_id": "kore1284", "source": "glottolog"}
+{"aliases": [], "name": "Kresh-Aja", "question": "language-families", "record_id": "kres1240", "source": "glottolog"}
+{"aliases": [], "name": "Kru", "question": "language-families", "record_id": "krua1234", "source": "glottolog"}
+{"aliases": [], "name": "Kuliak", "question": "language-families", "record_id": "kuli1252", "source": "glottolog"}
+{"aliases": [], "name": "Kunimaipan", "question": "language-families", "record_id": "kuni1270", "source": "glottolog"}
+{"aliases": [], "name": "Kwalean", "question": "language-families", "record_id": "kwal1257", "source": "glottolog"}
+{"aliases": [], "name": "Greater Kwerba", "question": "language-families", "record_id": "kwer1242", "source": "glottolog"}
+{"aliases": [], "name": "Kwomtari-Nai", "question": "language-families", "record_id": "kwom1263", "source": "glottolog"}
+{"aliases": [], "name": "Kxa", "question": "language-families", "record_id": "kxaa1236", "source": "glottolog"}
+{"aliases": [], "name": "Lakes Plain", "question": "language-families", "record_id": "lake1255", "source": "glottolog"}
+{"aliases": [], "name": "Left May", "question": "language-families", "record_id": "left1242", "source": "glottolog"}
+{"aliases": [], "name": "Lencan", "question": "language-families", "record_id": "lenc1239", "source": "glottolog"}
+{"aliases": [], "name": "Lengua-Mascoy", "question": "language-families", "record_id": "leng1261", "source": "glottolog"}
+{"aliases": [], "name": "Lepki-Murkim-Kembra", "question": "language-families", "record_id": "lepk1239", "source": "glottolog"}
+{"aliases": [], "name": "Limilngan-Wulna", "question": "language-families", "record_id": "limi1242", "source": "glottolog"}
+{"aliases": [], "name": "Lower Sepik", "question": "language-families", "record_id": "lowe1423", "source": "glottolog"}
+{"aliases": [], "name": "Maban", "question": "language-families", "record_id": "maba1274", "source": "glottolog"}
+{"aliases": [], "name": "Maiduan", "question": "language-families", "record_id": "maid1262", "source": "glottolog"}
+{"aliases": [], "name": "Mailuan", "question": "language-families", "record_id": "mail1249", "source": "glottolog"}
+{"aliases": [], "name": "Mairasic", "question": "language-families", "record_id": "mair1253", "source": "glottolog"}
+{"aliases": [], "name": "Mande", "question": "language-families", "record_id": "mand1469", "source": "glottolog"}
+{"aliases": [], "name": "Mangarrayi-Maran", "question": "language-families", "record_id": "mang1423", "source": "glottolog"}
+{"aliases": [], "name": "Maningrida", "question": "language-families", "record_id": "mani1293", "source": "glottolog"}
+{"aliases": [], "name": "Manubaran", "question": "language-families", "record_id": "manu1261", "source": "glottolog"}
+{"aliases": [], "name": "Blue Nile Mao", "question": "language-families", "record_id": "maoo1243", "source": "glottolog"}
+{"aliases": [], "name": "Marrku-Wurrugu", "question": "language-families", "record_id": "marr1257", "source": "glottolog"}
+{"aliases": [], "name": "Mataguayan", "question": "language-families", "record_id": "mata1289", "source": "glottolog"}
+{"aliases": [], "name": "Mayan", "question": "language-families", "record_id": "maya1287", "source": "glottolog"}
+{"aliases": [], "name": "Maybratic", "question": "language-families", "record_id": "mayb1237", "source": "glottolog"}
+{"aliases": [], "name": "Mirndi", "question": "language-families", "record_id": "mirn1241", "source": "glottolog"}
+{"aliases": [], "name": "Misumalpan", "question": "language-families", "record_id": "misu1242", "source": "glottolog"}
+{"aliases": [], "name": "Miwok-Costanoan", "question": "language-families", "record_id": "miwo1274", "source": "glottolog"}
+{"aliases": [], "name": "Mixe-Zoque", "question": "language-families", "record_id": "mixe1284", "source": "glottolog"}
+{"aliases": [], "name": "Mombum-Koneraw", "question": "language-families", "record_id": "momb1255", "source": "glottolog"}
+{"aliases": [], "name": "Mongolic-Khitan", "question": "language-families", "record_id": "mong1349", "source": "glottolog"}
+{"aliases": [], "name": "Bogia", "question": "language-families", "record_id": "monu1249", "source": "glottolog"}
+{"aliases": [], "name": "Yam", "question": "language-families", "record_id": "more1255", "source": "glottolog"}
+{"aliases": [], "name": "Muskogean", "question": "language-families", "record_id": "musk1252", "source": "glottolog"}
+{"aliases": [], "name": "Naduhup", "question": "language-families", "record_id": "nada1235", "source": "glottolog"}
+{"aliases": [], "name": "Nakh-Daghestanian", "question": "language-families", "record_id": "nakh1245", "source": "glottolog"}
+{"aliases": [], "name": "Nambiquaran", "question": "language-families", "record_id": "namb1299", "source": "glottolog"}
+{"aliases": [], "name": "Namla-Tofanma", "question": "language-families", "record_id": "naml1239", "source": "glottolog"}
+{"aliases": [], "name": "Narrow Talodi", "question": "language-families", "record_id": "narr1279", "source": "glottolog"}
+{"aliases": [], "name": "Ndu", "question": "language-families", "record_id": "nduu1242", "source": "glottolog"}
+{"aliases": [], "name": "Nilotic", "question": "language-families", "record_id": "nilo1247", "source": "glottolog"}
+{"aliases": [], "name": "Nimboranic", "question": "language-families", "record_id": "nimb1257", "source": "glottolog"}
+{"aliases": [], "name": "Nivkh", "question": "language-families", "record_id": "nivk1234", "source": "glottolog"}
+{"aliases": [], "name": "North-Eastern Tasmanian", "question": "language-families", "record_id": "nort1442", "source": "glottolog"}
+{"aliases": [], "name": "Northern Daly", "question": "language-families", "record_id": "nort1547", "source": "glottolog"}
+{"aliases": [], "name": "North Halmahera", "question": "language-families", "record_id": "nort2923", "source": "glottolog"}
+{"aliases": [], "name": "North Bougainville", "question": "language-families", "record_id": "nort2933", "source": "glottolog"}
+{"aliases": [], "name": "Nubian", "question": "language-families", "record_id": "nubi1251", "source": "glottolog"}
+{"aliases": [], "name": "Eleman", "question": "language-families", "record_id": "nucl1580", "source": "glottolog"}
+{"aliases": [], "name": "Nuclear Torricelli", "question": "language-families", "record_id": "nucl1708", "source": "glottolog"}
+{"aliases": [], "name": "Nuclear Trans New Guinea", "question": "language-families", "record_id": "nucl1709", "source": "glottolog"}
+{"aliases": [], "name": "Nuclear-Macro-Je", "question": "language-families", "record_id": "nucl1710", "source": "glottolog"}
+{"aliases": [], "name": "Nyimang", "question": "language-families", "record_id": "nyim1244", "source": "glottolog"}
+{"aliases": [], "name": "Nyulnyulan", "question": "language-families", "record_id": "nyul1248", "source": "glottolog"}
+{"aliases": [], "name": "Otomaco-Taparita", "question": "language-families", "record_id": "otom1276", "source": "glottolog"}
+{"aliases": [], "name": "Otomanguean", "question": "language-families", "record_id": "otom1299", "source": "glottolog"}
+{"aliases": [], "name": "Pahoturi", "question": "language-families", "record_id": "paho1240", "source": "glottolog"}
+{"aliases": [], "name": "Palaihnihan", "question": "language-families", "record_id": "pala1350", "source": "glottolog"}
+{"aliases": [], "name": "Pama-Nyungan", "question": "language-families", "record_id": "pama1250", "source": "glottolog"}
+{"aliases": [], "name": "Pano-Tacanan", "question": "language-families", "record_id": "pano1259", "source": "glottolog"}
+{"aliases": [], "name": "Pauwasi", "question": "language-families", "record_id": "pauw1244", "source": "glottolog"}
+{"aliases": [], "name": "Peba-Yagua", "question": "language-families", "record_id": "peba1241", "source": "glottolog"}
+{"aliases": [], "name": "Piawi", "question": "language-families", "record_id": "piaw1238", "source": "glottolog"}
+{"aliases": [], "name": "Pomoan", "question": "language-families", "record_id": "pomo1273", "source": "glottolog"}
+{"aliases": [], "name": "Quechuan", "question": "language-families", "record_id": "quec1387", "source": "glottolog"}
+{"aliases": [], "name": "Ramu", "question": "language-families", "record_id": "ramu1234", "source": "glottolog"}
+{"aliases": [], "name": "Rashad", "question": "language-families", "record_id": "rash1249", "source": "glottolog"}
+{"aliases": [], "name": "Sahaptian", "question": "language-families", "record_id": "saha1239", "source": "glottolog"}
+{"aliases": [], "name": "Saharan", "question": "language-families", "record_id": "saha1256", "source": "glottolog"}
+{"aliases": [], "name": "Salishan", "question": "language-families", "record_id": "sali1255", "source": "glottolog"}
+{"aliases": [], "name": "Saliban", "question": "language-families", "record_id": "sali1297", "source": "glottolog"}
+{"aliases": [], "name": "Senagi", "question": "language-families", "record_id": "sena1264", "source": "glottolog"}
+{"aliases": [], "name": "Sentanic", "question": "language-families", "record_id": "sent1261", "source": "glottolog"}
+{"aliases": [], "name": "Sepik", "question": "language-families", "record_id": "sepi1257", "source": "glottolog"}
+{"aliases": [], "name": "Shastan", "question": "language-families", "record_id": "shas1238", "source": "glottolog"}
+{"aliases": [], "name": "Sino-Tibetan", "question": "language-families", "record_id": "sino1245", "source": "glottolog"}
+{"aliases": [], "name": "Siouan", "question": "language-families", "record_id": "siou1252", "source": "glottolog"}
+{"aliases": [], "name": "Sko", "question": "language-families", "record_id": "skoo1245", "source": "glottolog"}
+{"aliases": [], "name": "Songhay", "question": "language-families", "record_id": "song1307", "source": "glottolog"}
+{"aliases": [], "name": "South-Eastern Tasmanian", "question": "language-families", "record_id": "sout1293", "source": "glottolog"}
+{"aliases": [], "name": "Southern Daly", "question": "language-families", "record_id": "sout2772", "source": "glottolog"}
+{"aliases": [], "name": "South Omotic", "question": "language-families", "record_id": "sout2845", "source": "glottolog"}
+{"aliases": [], "name": "South Bougainville", "question": "language-families", "record_id": "sout2948", "source": "glottolog"}
+{"aliases": [], "name": "South Bird's Head", "question": "language-families", "record_id": "sout3418", "source": "glottolog"}
+{"aliases": [], "name": "Suki-Gogodala", "question": "language-families", "record_id": "suki1244", "source": "glottolog"}
+{"aliases": [], "name": "Surmic", "question": "language-families", "record_id": "surm1244", "source": "glottolog"}
+{"aliases": [], "name": "Tai-Kadai", "question": "language-families", "record_id": "taik1256", "source": "glottolog"}
+{"aliases": [], "name": "Tamaic", "question": "language-families", "record_id": "tama1329", "source": "glottolog"}
+{"aliases": [], "name": "Tangkic", "question": "language-families", "record_id": "tang1340", "source": "glottolog"}
+{"aliases": [], "name": "Tarascan", "question": "language-families", "record_id": "tara1323", "source": "glottolog"}
+{"aliases": [], "name": "Taulil-Butam", "question": "language-families", "record_id": "taul1250", "source": "glottolog"}
+{"aliases": [], "name": "Teberan", "question": "language-families", "record_id": "tebe1251", "source": "glottolog"}
+{"aliases": [], "name": "Tegem", "question": "language-families", "record_id": "tege1244", "source": "glottolog"}
+{"aliases": [], "name": "Temeinic", "question": "language-families", "record_id": "teme1251", "source": "glottolog"}
+{"aliases": [], "name": "Tequistlatecan", "question": "language-families", "record_id": "tequ1244", "source": "glottolog"}
+{"aliases": [], "name": "Ticuna-Yuri", "question": "language-families", "record_id": "ticu1244", "source": "glottolog"}
+{"aliases": [], "name": "Timor-Alor-Pantar", "question": "language-families", "record_id": "timo1261", "source": "glottolog"}
+{"aliases": [], "name": "Tor-Orya", "question": "language-families", "record_id": "toro1256", "source": "glottolog"}
+{"aliases": [], "name": "Totonacan", "question": "language-families", "record_id": "toto1251", "source": "glottolog"}
+{"aliases": [], "name": "Tsimshian", "question": "language-families", "record_id": "tsim1258", "source": "glottolog"}
+{"aliases": [], "name": "Tucanoan", "question": "language-families", "record_id": "tuca1253", "source": "glottolog"}
+{"aliases": [], "name": "Tungusic", "question": "language-families", "record_id": "tung1282", "source": "glottolog"}
+{"aliases": [], "name": "Tupian", "question": "language-families", "record_id": "tupi1275", "source": "glottolog"}
+{"aliases": [], "name": "Turama-Kikori", "question": "language-families", "record_id": "tura1263", "source": "glottolog"}
+{"aliases": [], "name": "Turkic", "question": "language-families", "record_id": "turk1311", "source": "glottolog"}
+{"aliases": [], "name": "Tuu", "question": "language-families", "record_id": "tuuu1241", "source": "glottolog"}
+{"aliases": [], "name": "Uralic", "question": "language-families", "record_id": "ural1272", "source": "glottolog"}
+{"aliases": [], "name": "Uru-Chipaya", "question": "language-families", "record_id": "uruc1242", "source": "glottolog"}
+{"aliases": [], "name": "Uto-Aztecan", "question": "language-families", "record_id": "utoa1244", "source": "glottolog"}
+{"aliases": [], "name": "Wakashan", "question": "language-families", "record_id": "waka1280", "source": "glottolog"}
+{"aliases": [], "name": "Walioic", "question": "language-families", "record_id": "wali1264", "source": "glottolog"}
+{"aliases": [], "name": "West Bird's Head", "question": "language-families", "record_id": "west1493", "source": "glottolog"}
+{"aliases": [], "name": "Western Tasmanian", "question": "language-families", "record_id": "west1503", "source": "glottolog"}
+{"aliases": [], "name": "Western Daly", "question": "language-families", "record_id": "west2434", "source": "glottolog"}
+{"aliases": [], "name": "West Bomberai", "question": "language-families", "record_id": "west2604", "source": "glottolog"}
+{"aliases": [], "name": "Wintuan", "question": "language-families", "record_id": "wint1258", "source": "glottolog"}
+{"aliases": [], "name": "Worrorran", "question": "language-families", "record_id": "worr1236", "source": "glottolog"}
+{"aliases": [], "name": "Xincan", "question": "language-families", "record_id": "xinc1237", "source": "glottolog"}
+{"aliases": [], "name": "Yangmanic", "question": "language-families", "record_id": "yang1287", "source": "glottolog"}
+{"aliases": [], "name": "Yanomamic", "question": "language-families", "record_id": "yano1268", "source": "glottolog"}
+{"aliases": [], "name": "Yareban", "question": "language-families", "record_id": "yare1250", "source": "glottolog"}
+{"aliases": [], "name": "Yawa-Saweru", "question": "language-families", "record_id": "yawa1259", "source": "glottolog"}
+{"aliases": [], "name": "Yeniseian", "question": "language-families", "record_id": "yeni1252", "source": "glottolog"}
+{"aliases": [], "name": "Yokutsan", "question": "language-families", "record_id": "yoku1255", "source": "glottolog"}
+{"aliases": [], "name": "Yuat", "question": "language-families", "record_id": "yuat1252", "source": "glottolog"}
+{"aliases": [], "name": "Yukaghir", "question": "language-families", "record_id": "yuka1259", "source": "glottolog"}
+{"aliases": [], "name": "Yuki-Wappo", "question": "language-families", "record_id": "yuki1242", "source": "glottolog"}
+{"aliases": [], "name": "Zamucoan", "question": "language-families", "record_id": "zamu1243", "source": "glottolog"}
+{"aliases": [], "name": "Zaparoan", "question": "language-families", "record_id": "zapa1251", "source": "glottolog"}
+{"aliases": [], "name": "Aasax", "question": "languages", "record_id": "aasa1238", "source": "glottolog"}
+{"aliases": [], "name": "Abau", "question": "languages", "record_id": "abau1245", "source": "glottolog"}
+{"aliases": [], "name": "Abaza", "question": "languages", "record_id": "abaz1241", "source": "glottolog"}
+{"aliases": [], "name": "Abinomn", "question": "languages", "record_id": "abin1243", "source": "glottolog"}
+{"aliases": [], "name": "Abipon", "question": "languages", "record_id": "abip1241", "source": "glottolog"}
+{"aliases": [], "name": "Aewa", "question": "languages", "record_id": "abis1238", "source": "glottolog"}
+{"aliases": [], "name": "Abkhaz", "question": "languages", "record_id": "abkh1244", "source": "glottolog"}
+{"aliases": [], "name": "Abom", "question": "languages", "record_id": "abom1238", "source": "glottolog"}
+{"aliases": [], "name": "Abun", "question": "languages", "record_id": "abun1252", "source": "glottolog"}
+{"aliases": [], "name": "Abu", "question": "languages", "record_id": "abuu1241", "source": "glottolog"}
+{"aliases": [], "name": "Acheron", "question": "languages", "record_id": "ache1245", "source": "glottolog"}
+{"aliases": [], "name": "Achumawi", "question": "languages", "record_id": "achu1247", "source": "glottolog"}
+{"aliases": [], "name": "Achuar-Shiwiar", "question": "languages", "record_id": "achu1248", "source": "glottolog"}
+{"aliases": [], "name": "Adai", "question": "languages", "record_id": "adai1235", "source": "glottolog"}
+{"aliases": [], "name": "West Circassian", "question": "languages", "record_id": "adyg1241", "source": "glottolog"}
+{"aliases": [], "name": "Aekyom", "question": "languages", "record_id": "aeky1238", "source": "glottolog"}
+{"aliases": [], "name": "Afitti", "question": "languages", "record_id": "afit1238", "source": "glottolog"}
+{"aliases": [], "name": "Agob-Ende-Kawam", "question": "languages", "record_id": "agob1244", "source": "glottolog"}
+{"aliases": [], "name": "Aguaruna", "question": "languages", "record_id": "agua1253", "source": "glottolog"}
+{"aliases": [], "name": "Aikanã", "question": "languages", "record_id": "aika1237", "source": "glottolog"}
+{"aliases": [], "name": "Aimele", "question": "languages", "record_id": "aime1238", "source": "glottolog"}
+{"aliases": [], "name": "Hokkaido Ainu", "question": "languages", "record_id": "ainu1240", "source": "glottolog"}
+{"aliases": [], "name": "Aiome", "question": "languages", "record_id": "aiom1240", "source": "glottolog"}
+{"aliases": [], "name": "Aja (South Sudan)", "question": "languages", "record_id": "ajas1235", "source": "glottolog"}
+{"aliases": [], "name": "Aka", "question": "languages", "record_id": "akaa1242", "source": "glottolog"}
+{"aliases": [], "name": "Akabea", "question": "languages", "record_id": "akab1249", "source": "glottolog"}
+{"aliases": [], "name": "Akakede", "question": "languages", "record_id": "akak1252", "source": "glottolog"}
+{"aliases": [], "name": "Akakol", "question": "languages", "record_id": "akak1253", "source": "glottolog"}
+{"aliases": [], "name": "Akarbale", "question": "languages", "record_id": "akar1243", "source": "glottolog"}
+{"aliases": [], "name": "Akkadian", "question": "languages", "record_id": "akka1240", "source": "glottolog"}
+{"aliases": [], "name": "Ak", "question": "languages", "record_id": "akkk1240", "source": "glottolog"}
+{"aliases": [], "name": "Chini", "question": "languages", "record_id": "akru1241", "source": "glottolog"}
+{"aliases": [], "name": "Alabama", "question": "languages", "record_id": "alab1237", "source": "glottolog"}
+{"aliases": [], "name": "Alawa", "question": "languages", "record_id": "alaw1244", "source": "glottolog"}
+{"aliases": [], "name": "Aleut", "question": "languages", "record_id": "aleu1260", "source": "glottolog"}
+{"aliases": [], "name": "Alsea-Yaquina", "question": "languages", "record_id": "alse1251", "source": "glottolog"}
+{"aliases": [], "name": "Alutor", "question": "languages", "record_id": "alut1245", "source": "glottolog"}
+{"aliases": [], "name": "Amaimon", "question": "languages", "record_id": "amai1246", "source": "glottolog"}
+{"aliases": [], "name": "Amal", "question": "languages", "record_id": "amal1242", "source": "glottolog"}
+{"aliases": [], "name": "Amanab", "question": "languages", "record_id": "aman1265", "source": "glottolog"}
+{"aliases": [], "name": "Ama (Papua New Guinea)", "question": "languages", "record_id": "amap1240", "source": "glottolog"}
+{"aliases": [], "name": "Amurdak", "question": "languages", "record_id": "amar1271", "source": "glottolog"}
+{"aliases": [], "name": "Amarakaeri", "question": "languages", "record_id": "amar1274", "source": "glottolog"}
+{"aliases": [], "name": "Ama (Sudan)", "question": "languages", "record_id": "amas1236", "source": "glottolog"}
+{"aliases": [], "name": "Ambakich", "question": "languages", "record_id": "amba1269", "source": "glottolog"}
+{"aliases": [], "name": "Ambulas", "question": "languages", "record_id": "ambu1247", "source": "glottolog"}
+{"aliases": [], "name": "Amdang", "question": "languages", "record_id": "amda1238", "source": "glottolog"}
+{"aliases": [], "name": "Amto", "question": "languages", "record_id": "amto1250", "source": "glottolog"}
+{"aliases": [], "name": "Andai", "question": "languages", "record_id": "anda1283", "source": "glottolog"}
+{"aliases": [], "name": "Andarum", "question": "languages", "record_id": "anda1284", "source": "glottolog"}
+{"aliases": [], "name": "Andaqui", "question": "languages", "record_id": "anda1286", "source": "glottolog"}
+{"aliases": [], "name": "Andoque", "question": "languages", "record_id": "ando1256", "source": "glottolog"}
+{"aliases": [], "name": "Aneme Wake", "question": "languages", "record_id": "anem1248", "source": "glottolog"}
+{"aliases": [], "name": "Anem", "question": "languages", "record_id": "anem1249", "source": "glottolog"}
+{"aliases": [], "name": "Anfillo", "question": "languages", "record_id": "anfi1235", "source": "glottolog"}
+{"aliases": [], "name": "Angaataha", "question": "languages", "record_id": "anga1290", "source": "glottolog"}
+{"aliases": [], "name": "Angaité", "question": "languages", "record_id": "anga1316", "source": "glottolog"}
+{"aliases": [], "name": "Angor", "question": "languages", "record_id": "ango1254", "source": "glottolog"}
+{"aliases": [], "name": "Angoram", "question": "languages", "record_id": "ango1255", "source": "glottolog"}
+{"aliases": [], "name": "Ankave", "question": "languages", "record_id": "anka1246", "source": "glottolog"}
+{"aliases": [], "name": "Anor", "question": "languages", "record_id": "anor1241", "source": "glottolog"}
+{"aliases": [], "name": "Anserma", "question": "languages", "record_id": "anse1238", "source": "glottolog"}
+{"aliases": [], "name": "Anu-Hkongso", "question": "languages", "record_id": "anuu1241", "source": "glottolog"}
+{"aliases": [], "name": "Apalachee", "question": "languages", "record_id": "apal1237", "source": "glottolog"}
+{"aliases": [], "name": "Apalaí", "question": "languages", "record_id": "apal1257", "source": "glottolog"}
+{"aliases": [], "name": "Ap Ma", "question": "languages", "record_id": "apma1241", "source": "glottolog"}
+{"aliases": [], "name": "Apucikwar", "question": "languages", "record_id": "apuc1241", "source": "glottolog"}
+{"aliases": [], "name": "Arikem", "question": "languages", "record_id": "arik1264", "source": "glottolog"}
+{"aliases": [], "name": "Arikapú", "question": "languages", "record_id": "arik1265", "source": "glottolog"}
+{"aliases": [], "name": "Arin", "question": "languages", "record_id": "arin1243", "source": "glottolog"}
+{"aliases": [], "name": "Arawá (Amazonas State)", "question": "languages", "record_id": "arua1263", "source": "glottolog"}
+{"aliases": [], "name": "Arutani", "question": "languages", "record_id": "arut1244", "source": "glottolog"}
+{"aliases": [], "name": "Askopan", "question": "languages", "record_id": "asko1238", "source": "glottolog"}
+{"aliases": [], "name": "Asoa", "question": "languages", "record_id": "asoa1238", "source": "glottolog"}
+{"aliases": [], "name": "Atakapa", "question": "languages", "record_id": "atak1252", "source": "glottolog"}
+{"aliases": [], "name": "Atayal", "question": "languages", "record_id": "atay1247", "source": "glottolog"}
+{"aliases": [], "name": "Ati", "question": "languages", "record_id": "atii1237", "source": "glottolog"}
+{"aliases": [], "name": "Atohwaim", "question": "languages", "record_id": "atoh1238", "source": "glottolog"}
+{"aliases": [], "name": "Atsugewi", "question": "languages", "record_id": "atsu1245", "source": "glottolog"}
+{"aliases": [], "name": "Aushiri", "question": "languages", "record_id": "aush1242", "source": "glottolog"}
+{"aliases": [], "name": "Auye", "question": "languages", "record_id": "auye1238", "source": "glottolog"}
+{"aliases": [], "name": "Awa-Cuaiquer", "question": "languages", "record_id": "awac1239", "source": "glottolog"}
+{"aliases": [], "name": "Awbono", "question": "languages", "record_id": "awbo1238", "source": "glottolog"}
+{"aliases": [], "name": "Awera", "question": "languages", "record_id": "awer1241", "source": "glottolog"}
+{"aliases": [], "name": "Awjilah", "question": "languages", "record_id": "awji1241", "source": "glottolog"}
+{"aliases": [], "name": "Awngi", "question": "languages", "record_id": "awng1244", "source": "glottolog"}
+{"aliases": [], "name": "Awtuw", "question": "languages", "record_id": "awtu1239", "source": "glottolog"}
+{"aliases": [], "name": "Auwon", "question": "languages", "record_id": "awun1245", "source": "glottolog"}
+{"aliases": [], "name": "Awyi", "question": "languages", "record_id": "awyi1241", "source": "glottolog"}
+{"aliases": [], "name": "Ayoreo", "question": "languages", "record_id": "ayor1240", "source": "glottolog"}
+{"aliases": [], "name": "Baham", "question": "languages", "record_id": "baha1258", "source": "glottolog"}
+{"aliases": [], "name": "Baibai", "question": "languages", "record_id": "baib1251", "source": "glottolog"}
+{"aliases": [], "name": "Baka (South Sudan)", "question": "languages", "record_id": "baka1274", "source": "glottolog"}
+{"aliases": [], "name": "Bakairí", "question": "languages", "record_id": "baka1277", "source": "glottolog"}
+{"aliases": [], "name": "Bambassi", "question": "languages", "record_id": "bamb1262", "source": "glottolog"}
+{"aliases": [], "name": "Bamu", "question": "languages", "record_id": "bamu1257", "source": "glottolog"}
+{"aliases": [], "name": "Banaro", "question": "languages", "record_id": "bana1292", "source": "glottolog"}
+{"aliases": [], "name": "Banda (Indonesia)", "question": "languages", "record_id": "band1355", "source": "glottolog"}
+{"aliases": [], "name": "Bangime", "question": "languages", "record_id": "bang1363", "source": "glottolog"}
+{"aliases": [], "name": "Bankan Tey Dogon", "question": "languages", "record_id": "bank1259", "source": "glottolog"}
+{"aliases": [], "name": "Barapasi", "question": "languages", "record_id": "bara1375", "source": "glottolog"}
+{"aliases": [], "name": "Barbareño", "question": "languages", "record_id": "barb1263", "source": "glottolog"}
+{"aliases": [], "name": "Bardi", "question": "languages", "record_id": "bard1255", "source": "glottolog"}
+{"aliases": [], "name": "Bargam", "question": "languages", "record_id": "barg1252", "source": "glottolog"}
+{"aliases": [], "name": "Bariji", "question": "languages", "record_id": "bari1290", "source": "glottolog"}
+{"aliases": [], "name": "Barikewa", "question": "languages", "record_id": "bari1298", "source": "glottolog"}
+{"aliases": [], "name": "Baruya", "question": "languages", "record_id": "baru1267", "source": "glottolog"}
+{"aliases": [], "name": "Basque", "question": "languages", "record_id": "basq1248", "source": "glottolog"}
+{"aliases": [], "name": "Bats", "question": "languages", "record_id": "bats1242", "source": "glottolog"}
+{"aliases": [], "name": "Bauwaki", "question": "languages", "record_id": "bauw1240", "source": "glottolog"}
+{"aliases": [], "name": "Bauzi", "question": "languages", "record_id": "bauz1241", "source": "glottolog"}
+{"aliases": [], "name": "Bayali", "question": "languages", "record_id": "baya1257", "source": "glottolog"}
+{"aliases": [], "name": "Bay Miwok", "question": "languages", "record_id": "baym1241", "source": "glottolog"}
+{"aliases": [], "name": "Bayono", "question": "languages", "record_id": "bayo1260", "source": "glottolog"}
+{"aliases": [], "name": "Beami", "question": "languages", "record_id": "beam1240", "source": "glottolog"}
+{"aliases": [], "name": "Beja", "question": "languages", "record_id": "beja1238", "source": "glottolog"}
+{"aliases": [], "name": "Beli (Papua New Guinea)", "question": "languages", "record_id": "beli1258", "source": "glottolog"}
+{"aliases": [], "name": "Bella Coola", "question": "languages", "record_id": "bell1243", "source": "glottolog"}
+{"aliases": [], "name": "Bench", "question": "languages", "record_id": "benc1235", "source": "glottolog"}
+{"aliases": [], "name": "Ben-Lomond-Cape-Portland", "question": "languages", "record_id": "benl1235", "source": "glottolog"}
+{"aliases": [], "name": "Ben Tey Dogon", "question": "languages", "record_id": "bent1238", "source": "glottolog"}
+{"aliases": [], "name": "Beothuk", "question": "languages", "record_id": "beot1247", "source": "glottolog"}
+{"aliases": [], "name": "Berik", "question": "languages", "record_id": "beri1254", "source": "glottolog"}
+{"aliases": [], "name": "Berta", "question": "languages", "record_id": "bert1248", "source": "glottolog"}
+{"aliases": [], "name": "Berti", "question": "languages", "record_id": "bert1249", "source": "glottolog"}
+{"aliases": [], "name": "Biangai", "question": "languages", "record_id": "bian1252", "source": "glottolog"}
+{"aliases": [], "name": "Biao-Jiao Mien", "question": "languages", "record_id": "biao1254", "source": "glottolog"}
+{"aliases": [], "name": "Biao Mon", "question": "languages", "record_id": "biao1256", "source": "glottolog"}
+{"aliases": [], "name": "Biloxi", "question": "languages", "record_id": "bilo1248", "source": "glottolog"}
+{"aliases": [], "name": "Bilua", "question": "languages", "record_id": "bilu1245", "source": "glottolog"}
+{"aliases": [], "name": "Binahari-Neme", "question": "languages", "record_id": "bina1275", "source": "glottolog"}
+{"aliases": [], "name": "Bine", "question": "languages", "record_id": "bine1240", "source": "glottolog"}
+{"aliases": [], "name": "Ongota", "question": "languages", "record_id": "bira1253", "source": "glottolog"}
+{"aliases": [], "name": "Birked", "question": "languages", "record_id": "birk1242", "source": "glottolog"}
+{"aliases": [], "name": "Birri", "question": "languages", "record_id": "birr1240", "source": "glottolog"}
+{"aliases": [], "name": "Bissa", "question": "languages", "record_id": "biss1248", "source": "glottolog"}
+{"aliases": [], "name": "Bogaya", "question": "languages", "record_id": "boga1247", "source": "glottolog"}
+{"aliases": [], "name": "Boikin", "question": "languages", "record_id": "boik1241", "source": "glottolog"}
+{"aliases": [], "name": "Bolgarian", "question": "languages", "record_id": "bolg1250", "source": "glottolog"}
+{"aliases": [], "name": "Bongo", "question": "languages", "record_id": "bong1285", "source": "glottolog"}
+{"aliases": [], "name": "Bora", "question": "languages", "record_id": "bora1263", "source": "glottolog"}
+{"aliases": [], "name": "Borei", "question": "languages", "record_id": "bore1247", "source": "glottolog"}
+{"aliases": [], "name": "Boro (Ethiopia)", "question": "languages", "record_id": "boro1277", "source": "glottolog"}
+{"aliases": [], "name": "Bororo", "question": "languages", "record_id": "boro1282", "source": "glottolog"}
+{"aliases": [], "name": "Bouni-Bobe", "question": "languages", "record_id": "boun1246", "source": "glottolog"}
+{"aliases": [], "name": "Brahui", "question": "languages", "record_id": "brah1256", "source": "glottolog"}
+{"aliases": [], "name": "Bruny Island", "question": "languages", "record_id": "brun1235", "source": "glottolog"}
+{"aliases": [], "name": "Bugun", "question": "languages", "record_id": "bugu1246", "source": "glottolog"}
+{"aliases": [], "name": "Bunaba", "question": "languages", "record_id": "buna1275", "source": "glottolog"}
+{"aliases": [], "name": "Buna", "question": "languages", "record_id": "buna1277", "source": "glottolog"}
+{"aliases": [], "name": "Bunak", "question": "languages", "record_id": "buna1278", "source": "glottolog"}
+{"aliases": [], "name": "Bungain", "question": "languages", "record_id": "bung1270", "source": "glottolog"}
+{"aliases": [], "name": "Bunun", "question": "languages", "record_id": "bunu1267", "source": "glottolog"}
+{"aliases": [], "name": "Burarra", "question": "languages", "record_id": "bura1267", "source": "glottolog"}
+{"aliases": [], "name": "Burate", "question": "languages", "record_id": "bura1276", "source": "glottolog"}
+{"aliases": [], "name": "Burmeso", "question": "languages", "record_id": "burm1264", "source": "glottolog"}
+{"aliases": [], "name": "Burushaski", "question": "languages", "record_id": "buru1296", "source": "glottolog"}
+{"aliases": [], "name": "Northern Burun", "question": "languages", "record_id": "buru1301", "source": "glottolog"}
+{"aliases": [], "name": "Kakua", "question": "languages", "record_id": "cacu1241", "source": "glottolog"}
+{"aliases": [], "name": "Caddo", "question": "languages", "record_id": "cadd1256", "source": "glottolog"}
+{"aliases": [], "name": "Cajamarca Quechua", "question": "languages", "record_id": "caja1238", "source": "glottolog"}
+{"aliases": [], "name": "Camsá", "question": "languages", "record_id": "cams1241", "source": "glottolog"}
+{"aliases": [], "name": "Candoshi-Shapra", "question": "languages", "record_id": "cand1248", "source": "glottolog"}
+{"aliases": [], "name": "Canichana", "question": "languages", "record_id": "cani1243", "source": "glottolog"}
+{"aliases": [], "name": "Caramanta", "question": "languages", "record_id": "cara1271", "source": "glottolog"}
+{"aliases": [], "name": "Carijona", "question": "languages", "record_id": "cari1279", "source": "glottolog"}
+{"aliases": [], "name": "Car Nicobarese", "question": "languages", "record_id": "carn1240", "source": "glottolog"}
+{"aliases": [], "name": "Catawba", "question": "languages", "record_id": "cata1286", "source": "glottolog"}
+{"aliases": [], "name": "Cavineña", "question": "languages", "record_id": "cavi1250", "source": "glottolog"}
+{"aliases": [], "name": "Cayuse", "question": "languages", "record_id": "cayu1241", "source": "glottolog"}
+{"aliases": [], "name": "Cayubaba", "question": "languages", "record_id": "cayu1262", "source": "glottolog"}
+{"aliases": [], "name": "Central Khmer", "question": "languages", "record_id": "cent1989", "source": "glottolog"}
+{"aliases": [], "name": "Jalaa", "question": "languages", "record_id": "cent2045", "source": "glottolog"}
+{"aliases": [], "name": "Central Aymara", "question": "languages", "record_id": "cent2142", "source": "glottolog"}
+{"aliases": [], "name": "Chachapoyas Quechua", "question": "languages", "record_id": "chac1250", "source": "glottolog"}
+{"aliases": [], "name": "Chamorro", "question": "languages", "record_id": "cham1312", "source": "glottolog"}
+{"aliases": [], "name": "Chambri", "question": "languages", "record_id": "cham1313", "source": "glottolog"}
+{"aliases": [], "name": "Chamacoco", "question": "languages", "record_id": "cham1315", "source": "glottolog"}
+{"aliases": [], "name": "Changriwa", "question": "languages", "record_id": "chan1319", "source": "glottolog"}
+{"aliases": [], "name": "Chara", "question": "languages", "record_id": "char1269", "source": "glottolog"}
+{"aliases": [], "name": "Shawi", "question": "languages", "record_id": "chay1248", "source": "glottolog"}
+{"aliases": [], "name": "Chenapian", "question": "languages", "record_id": "chen1259", "source": "glottolog"}
+{"aliases": [], "name": "Cherokee", "question": "languages", "record_id": "cher1273", "source": "glottolog"}
+{"aliases": [], "name": "Cheyenne", "question": "languages", "record_id": "chey1247", "source": "glottolog"}
+{"aliases": [], "name": "Chiapanec", "question": "languages", "record_id": "chia1262", "source": "glottolog"}
+{"aliases": [], "name": "Chickasaw", "question": "languages", "record_id": "chic1270", "source": "glottolog"}
+{"aliases": [], "name": "Chicomuceltec", "question": "languages", "record_id": "chic1271", "source": "glottolog"}
+{"aliases": [], "name": "Chimalapa Zoque", "question": "languages", "record_id": "chim1300", "source": "glottolog"}
+{"aliases": [], "name": "Chimariko", "question": "languages", "record_id": "chim1301", "source": "glottolog"}
+{"aliases": [], "name": "Chimakum", "question": "languages", "record_id": "chim1310", "source": "glottolog"}
+{"aliases": [], "name": "Creolized Grand Ronde Chinook Jargon", "question": "languages", "record_id": "chin1272", "source": "glottolog"}
+{"aliases": [], "name": "Clatsop-Shoalwater Chinook", "question": "languages", "record_id": "chin1286", "source": "glottolog"}
+{"aliases": [], "name": "Chipaya", "question": "languages", "record_id": "chip1262", "source": "glottolog"}
+{"aliases": [], "name": "Lomeriano-Ignaciano Chiquitano", "question": "languages", "record_id": "chiq1248", "source": "glottolog"}
+{"aliases": [], "name": "Chitimacha", "question": "languages", "record_id": "chit1248", "source": "glottolog"}
+{"aliases": [], "name": "Choctaw", "question": "languages", "record_id": "choc1276", "source": "glottolog"}
+{"aliases": [], "name": "Cholón", "question": "languages", "record_id": "chol1284", "source": "glottolog"}
+{"aliases": [], "name": "Chuvash", "question": "languages", "record_id": "chuv1255", "source": "glottolog"}
+{"aliases": [], "name": "Chuvantsy", "question": "languages", "record_id": "chuv1256", "source": "glottolog"}
+{"aliases": [], "name": "Classical Quechua", "question": "languages", "record_id": "clas1251", "source": "glottolog"}
+{"aliases": [], "name": "Coahuilteco", "question": "languages", "record_id": "coah1252", "source": "glottolog"}
+{"aliases": [], "name": "Coast Miwok", "question": "languages", "record_id": "coas1301", "source": "glottolog"}
+{"aliases": [], "name": "Cochimi", "question": "languages", "record_id": "coch1272", "source": "glottolog"}
+{"aliases": [], "name": "Cofán", "question": "languages", "record_id": "cofa1242", "source": "glottolog"}
+{"aliases": [], "name": "Comecrudan", "question": "languages", "record_id": "come1251", "source": "glottolog"}
+{"aliases": [], "name": "Hanis", "question": "languages", "record_id": "coos1249", "source": "glottolog"}
+{"aliases": [], "name": "Coptic", "question": "languages", "record_id": "copt1239", "source": "glottolog"}
+{"aliases": [], "name": "Cotoname", "question": "languages", "record_id": "coto1248", "source": "glottolog"}
+{"aliases": [], "name": "Creek", "question": "languages", "record_id": "cree1270", "source": "glottolog"}
+{"aliases": [], "name": "Crow", "question": "languages", "record_id": "crow1244", "source": "glottolog"}
+{"aliases": [], "name": "Cruzeño", "question": "languages", "record_id": "cruz1243", "source": "glottolog"}
+{"aliases": [], "name": "Cua", "question": "languages", "record_id": "cuaa1241", "source": "glottolog"}
+{"aliases": [], "name": "Cuitlatec", "question": "languages", "record_id": "cuit1236", "source": "glottolog"}
+{"aliases": [], "name": "Daats'iin", "question": "languages", "record_id": "daat1234", "source": "glottolog"}
+{"aliases": [], "name": "Dacian", "question": "languages", "record_id": "daci1234", "source": "glottolog"}
+{"aliases": [], "name": "Dadibi", "question": "languages", "record_id": "dadi1250", "source": "glottolog"}
+{"aliases": [], "name": "Dagik", "question": "languages", "record_id": "dagi1241", "source": "glottolog"}
+{"aliases": [], "name": "Dagoman", "question": "languages", "record_id": "dago1245", "source": "glottolog"}
+{"aliases": [], "name": "Dahalo", "question": "languages", "record_id": "daha1245", "source": "glottolog"}
+{"aliases": [], "name": "Damal", "question": "languages", "record_id": "dama1272", "source": "glottolog"}
+{"aliases": [], "name": "Dao", "question": "languages", "record_id": "daoo1238", "source": "glottolog"}
+{"aliases": [], "name": "Paakantyi", "question": "languages", "record_id": "darl1243", "source": "glottolog"}
+{"aliases": [], "name": "Dagur", "question": "languages", "record_id": "daur1238", "source": "glottolog"}
+{"aliases": [], "name": "Dâw", "question": "languages", "record_id": "daww1239", "source": "glottolog"}
+{"aliases": [], "name": "Dazaga", "question": "languages", "record_id": "daza1242", "source": "glottolog"}
+{"aliases": [], "name": "Defaka", "question": "languages", "record_id": "defa1248", "source": "glottolog"}
+{"aliases": [], "name": "Demisa", "question": "languages", "record_id": "demi1242", "source": "glottolog"}
+{"aliases": [], "name": "Dem", "question": "languages", "record_id": "demm1245", "source": "glottolog"}
+{"aliases": [], "name": "Demta", "question": "languages", "record_id": "demt1241", "source": "glottolog"}
+{"aliases": [], "name": "Dera (Indonesia)", "question": "languages", "record_id": "dera1245", "source": "glottolog"}
+{"aliases": [], "name": "Dharumbal", "question": "languages", "record_id": "dhar1248", "source": "glottolog"}
+{"aliases": [], "name": "Dhimal", "question": "languages", "record_id": "dhim1246", "source": "glottolog"}
+{"aliases": [], "name": "Dibiyaso", "question": "languages", "record_id": "dibi1240", "source": "glottolog"}
+{"aliases": [], "name": "Tawra", "question": "languages", "record_id": "diga1241", "source": "glottolog"}
+{"aliases": [], "name": "Dima", "question": "languages", "record_id": "dima1252", "source": "glottolog"}
+{"aliases": [], "name": "Dime", "question": "languages", "record_id": "dime1235", "source": "glottolog"}
+{"aliases": [], "name": "Dizin", "question": "languages", "record_id": "dizi1235", "source": "glottolog"}
+{"aliases": [], "name": "Jaminjung-Ngaliwurru", "question": "languages", "record_id": "djam1255", "source": "glottolog"}
+{"aliases": [], "name": "Jawoyn", "question": "languages", "record_id": "djau1244", "source": "glottolog"}
+{"aliases": [], "name": "Djawi", "question": "languages", "record_id": "djaw1238", "source": "glottolog"}
+{"aliases": [], "name": "Djeebbana", "question": "languages", "record_id": "djee1236", "source": "glottolog"}
+{"aliases": [], "name": "Djeoromitxí", "question": "languages", "record_id": "djeo1235", "source": "glottolog"}
+{"aliases": [], "name": "Jingulu", "question": "languages", "record_id": "djin1251", "source": "glottolog"}
+{"aliases": [], "name": "Dogul Dom Dogon", "question": "languages", "record_id": "dogu1235", "source": "glottolog"}
+{"aliases": [], "name": "Domu", "question": "languages", "record_id": "domu1245", "source": "glottolog"}
+{"aliases": [], "name": "Donno So Dogon", "question": "languages", "record_id": "donn1239", "source": "glottolog"}
+{"aliases": [], "name": "Doromu-Koki", "question": "languages", "record_id": "doro1266", "source": "glottolog"}
+{"aliases": [], "name": "Doso", "question": "languages", "record_id": "doso1239", "source": "glottolog"}
+{"aliases": [], "name": "Dubu", "question": "languages", "record_id": "dubu1240", "source": "glottolog"}
+{"aliases": [], "name": "Duna", "question": "languages", "record_id": "duna1248", "source": "glottolog"}
+{"aliases": [], "name": "Duriankere", "question": "languages", "record_id": "duri1243", "source": "glottolog"}
+{"aliases": [], "name": "Duvle", "question": "languages", "record_id": "duvl1242", "source": "glottolog"}
+{"aliases": [], "name": "Dyaberdyaber", "question": "languages", "record_id": "dyab1238", "source": "glottolog"}
+{"aliases": [], "name": "Dyangadi", "question": "languages", "record_id": "dyan1250", "source": "glottolog"}
+{"aliases": [], "name": "Dyirbal", "question": "languages", "record_id": "dyir1250", "source": "glottolog"}
+{"aliases": [], "name": "Dyugun", "question": "languages", "record_id": "dyug1238", "source": "glottolog"}
+{"aliases": [], "name": "Dzao Min", "question": "languages", "record_id": "dzao1238", "source": "glottolog"}
+{"aliases": [], "name": "Eastern Keres", "question": "languages", "record_id": "east1472", "source": "glottolog"}
+{"aliases": [], "name": "Eastern Mari", "question": "languages", "record_id": "east2328", "source": "glottolog"}
+{"aliases": [], "name": "East Limba", "question": "languages", "record_id": "east2387", "source": "glottolog"}
+{"aliases": [], "name": "Eastern Pomo", "question": "languages", "record_id": "east2545", "source": "glottolog"}
+{"aliases": [], "name": "Eblaite", "question": "languages", "record_id": "ebla1238", "source": "glottolog"}
+{"aliases": [], "name": "Edolo", "question": "languages", "record_id": "edol1239", "source": "glottolog"}
+{"aliases": [], "name": "Ega", "question": "languages", "record_id": "egaa1242", "source": "glottolog"}
+{"aliases": [], "name": "Egyptian (Ancient)", "question": "languages", "record_id": "egyp1246", "source": "glottolog"}
+{"aliases": [], "name": "Eipomek", "question": "languages", "record_id": "eipo1242", "source": "glottolog"}
+{"aliases": [], "name": "Ekari", "question": "languages", "record_id": "ekar1243", "source": "glottolog"}
+{"aliases": [], "name": "Elamite", "question": "languages", "record_id": "elam1244", "source": "glottolog"}
+{"aliases": [], "name": "Elseng", "question": "languages", "record_id": "else1239", "source": "glottolog"}
+{"aliases": [], "name": "Emberá-Catío", "question": "languages", "record_id": "embe1260", "source": "glottolog"}
+{"aliases": [], "name": "Emumu", "question": "languages", "record_id": "emum1240", "source": "glottolog"}
+{"aliases": [], "name": "Panare", "question": "languages", "record_id": "enap1235", "source": "glottolog"}
+{"aliases": [], "name": "Enga", "question": "languages", "record_id": "enga1252", "source": "glottolog"}
+{"aliases": [], "name": "Epena", "question": "languages", "record_id": "epen1239", "source": "glottolog"}
+{"aliases": [], "name": "Erre", "question": "languages", "record_id": "erre1238", "source": "glottolog"}
+{"aliases": [], "name": "Erzya", "question": "languages", "record_id": "erzy1239", "source": "glottolog"}
+{"aliases": [], "name": "Ese", "question": "languages", "record_id": "esee1247", "source": "glottolog"}
+{"aliases": [], "name": "Esselen", "question": "languages", "record_id": "esse1238", "source": "glottolog"}
+{"aliases": [], "name": "Etruscan", "question": "languages", "record_id": "etru1241", "source": "glottolog"}
+{"aliases": [], "name": "Eyak", "question": "languages", "record_id": "eyak1241", "source": "glottolog"}
+{"aliases": [], "name": "Momu-Fas", "question": "languages", "record_id": "fass1245", "source": "glottolog"}
+{"aliases": [], "name": "Fasu", "question": "languages", "record_id": "fasu1242", "source": "glottolog"}
+{"aliases": [], "name": "Fataluku", "question": "languages", "record_id": "fata1247", "source": "glottolog"}
+{"aliases": [], "name": "Fembe", "question": "languages", "record_id": "femb1238", "source": "glottolog"}
+{"aliases": [], "name": "Fiwaga", "question": "languages", "record_id": "fiwa1240", "source": "glottolog"}
+{"aliases": [], "name": "Abawiri", "question": "languages", "record_id": "foau1240", "source": "glottolog"}
+{"aliases": [], "name": "Foi", "question": "languages", "record_id": "foii1241", "source": "glottolog"}
+{"aliases": [], "name": "Folopa", "question": "languages", "record_id": "folo1238", "source": "glottolog"}
+{"aliases": [], "name": "Fulniô", "question": "languages", "record_id": "fuln1247", "source": "glottolog"}
+{"aliases": [], "name": "Fur", "question": "languages", "record_id": "furr1244", "source": "glottolog"}
+{"aliases": [], "name": "Fuyug", "question": "languages", "record_id": "fuyu1242", "source": "glottolog"}
+{"aliases": [], "name": "Gaam", "question": "languages", "record_id": "gaam1241", "source": "glottolog"}
+{"aliases": [], "name": "Gajirrabeng", "question": "languages", "record_id": "gadj1243", "source": "glottolog"}
+{"aliases": [], "name": "Gaagudju", "question": "languages", "record_id": "gaga1251", "source": "glottolog"}
+{"aliases": [], "name": "Galibi Carib", "question": "languages", "record_id": "gali1262", "source": "glottolog"}
+{"aliases": [], "name": "Birrdhawal", "question": "languages", "record_id": "gana1268", "source": "glottolog"}
+{"aliases": [], "name": "Ganai", "question": "languages", "record_id": "gana1278", "source": "glottolog"}
+{"aliases": [], "name": "Ganggalida", "question": "languages", "record_id": "gang1267", "source": "glottolog"}
+{"aliases": [], "name": "Ganza", "question": "languages", "record_id": "ganz1246", "source": "glottolog"}
+{"aliases": [], "name": "Garrwa", "question": "languages", "record_id": "gara1269", "source": "glottolog"}
+{"aliases": [], "name": "Garig-Ilgar", "question": "languages", "record_id": "gari1253", "source": "glottolog"}
+{"aliases": [], "name": "Gata'", "question": "languages", "record_id": "gata1239", "source": "glottolog"}
+{"aliases": [], "name": "Kresh-Woro", "question": "languages", "record_id": "gbay1288", "source": "glottolog"}
+{"aliases": [], "name": "Gende", "question": "languages", "record_id": "gend1249", "source": "glottolog"}
+{"aliases": [], "name": "Ghadames", "question": "languages", "record_id": "ghad1239", "source": "glottolog"}
+{"aliases": [], "name": "Amur Nivkh", "question": "languages", "record_id": "gily1242", "source": "glottolog"}
+{"aliases": [], "name": "Ginuman", "question": "languages", "record_id": "ginu1240", "source": "glottolog"}
+{"aliases": [], "name": "Gitxsan", "question": "languages", "record_id": "gitx1241", "source": "glottolog"}
+{"aliases": [], "name": "Gizrra", "question": "languages", "record_id": "gizr1240", "source": "glottolog"}
+{"aliases": [], "name": "Gnau", "question": "languages", "record_id": "gnau1240", "source": "glottolog"}
+{"aliases": [], "name": "Gobasi", "question": "languages", "record_id": "goba1246", "source": "glottolog"}
+{"aliases": [], "name": "Gogodala", "question": "languages", "record_id": "gogo1265", "source": "glottolog"}
+{"aliases": [], "name": "Gola", "question": "languages", "record_id": "gola1255", "source": "glottolog"}
+{"aliases": [], "name": "Gongduk", "question": "languages", "record_id": "gong1251", "source": "glottolog"}
+{"aliases": [], "name": "Gooniyandi", "question": "languages", "record_id": "goon1238", "source": "glottolog"}
+{"aliases": [], "name": "Gorovu", "question": "languages", "record_id": "goro1261", "source": "glottolog"}
+{"aliases": [], "name": "Guambiano", "question": "languages", "record_id": "guam1248", "source": "glottolog"}
+{"aliases": [], "name": "Guaná (Paraguay)", "question": "languages", "record_id": "guan1268", "source": "glottolog"}
+{"aliases": [], "name": "Guanche", "question": "languages", "record_id": "guan1277", "source": "glottolog"}
+{"aliases": [], "name": "Guató", "question": "languages", "record_id": "guat1253", "source": "glottolog"}
+{"aliases": [], "name": "Guayabero", "question": "languages", "record_id": "guay1257", "source": "glottolog"}
+{"aliases": [], "name": "Gugadj", "question": "languages", "record_id": "guga1239", "source": "glottolog"}
+{"aliases": [], "name": "Guugu Yimidhirr", "question": "languages", "record_id": "gugu1255", "source": "glottolog"}
+{"aliases": [], "name": "Roth's Gugu Warra", "question": "languages", "record_id": "gugu1256", "source": "glottolog"}
+{"aliases": [], "name": "Guhu-Samane", "question": "languages", "record_id": "guhu1244", "source": "glottolog"}
+{"aliases": [], "name": "Gule", "question": "languages", "record_id": "gule1241", "source": "glottolog"}
+{"aliases": [], "name": "Northern Gumuz", "question": "languages", "record_id": "gumu1244", "source": "glottolog"}
+{"aliases": [], "name": "Bininj Kun-Wok", "question": "languages", "record_id": "gunw1252", "source": "glottolog"}
+{"aliases": [], "name": "Guragone", "question": "languages", "record_id": "gura1252", "source": "glottolog"}
+{"aliases": [], "name": "Muno", "question": "languages", "record_id": "guri1248", "source": "glottolog"}
+{"aliases": [], "name": "Hadza", "question": "languages", "record_id": "hadz1240", "source": "glottolog"}
+{"aliases": [], "name": "Haisla", "question": "languages", "record_id": "hais1244", "source": "glottolog"}
+{"aliases": [], "name": "Hamtai", "question": "languages", "record_id": "hamt1247", "source": "glottolog"}
+{"aliases": [], "name": "Hanga Hundi", "question": "languages", "record_id": "hang1263", "source": "glottolog"}
+{"aliases": [], "name": "Haruai", "question": "languages", "record_id": "haru1245", "source": "glottolog"}
+{"aliases": [], "name": "Hatam", "question": "languages", "record_id": "hata1243", "source": "glottolog"}
+{"aliases": [], "name": "Hattic", "question": "languages", "record_id": "hatt1246", "source": "glottolog"}
+{"aliases": [], "name": "Hibito", "question": "languages", "record_id": "hibi1243", "source": "glottolog"}
+{"aliases": [], "name": "Hidatsa", "question": "languages", "record_id": "hida1246", "source": "glottolog"}
+{"aliases": [], "name": "Highland Oaxaca Chontal", "question": "languages", "record_id": "high1242", "source": "glottolog"}
+{"aliases": [], "name": "Himarimã", "question": "languages", "record_id": "hima1247", "source": "glottolog"}
+{"aliases": [], "name": "Hittite", "question": "languages", "record_id": "hitt1242", "source": "glottolog"}
+{"aliases": [], "name": "Hixkaryána", "question": "languages", "record_id": "hixk1239", "source": "glottolog"}
+{"aliases": [], "name": "Amkoe", "question": "languages", "record_id": "hoaa1235", "source": "glottolog"}
+{"aliases": [], "name": "Ho-Chunk", "question": "languages", "record_id": "hoch1243", "source": "glottolog"}
+{"aliases": [], "name": "Hopi", "question": "languages", "record_id": "hopi1249", "source": "glottolog"}
+{"aliases": [], "name": "Hruso", "question": "languages", "record_id": "hrus1242", "source": "glottolog"}
+{"aliases": [], "name": "Huachipaeri", "question": "languages", "record_id": "huac1244", "source": "glottolog"}
+{"aliases": [], "name": "Huastec", "question": "languages", "record_id": "huas1242", "source": "glottolog"}
+{"aliases": [], "name": "Huehuetla Tepehua", "question": "languages", "record_id": "hueh1236", "source": "glottolog"}
+{"aliases": [], "name": "Huilliche", "question": "languages", "record_id": "huil1244", "source": "glottolog"}
+{"aliases": [], "name": "Huli", "question": "languages", "record_id": "huli1244", "source": "glottolog"}
+{"aliases": [], "name": "Humburi Senni Songhay", "question": "languages", "record_id": "humb1243", "source": "glottolog"}
+{"aliases": [], "name": "Humene", "question": "languages", "record_id": "hume1246", "source": "glottolog"}
+{"aliases": [], "name": "Hungarian", "question": "languages", "record_id": "hung1274", "source": "glottolog"}
+{"aliases": [], "name": "Hup", "question": "languages", "record_id": "hupd1244", "source": "glottolog"}
+{"aliases": [], "name": "Hurrian", "question": "languages", "record_id": "hurr1240", "source": "glottolog"}
+{"aliases": [], "name": "Iberian", "question": "languages", "record_id": "iber1250", "source": "glottolog"}
+{"aliases": [], "name": "Idi-Taeme", "question": "languages", "record_id": "idii1243", "source": "glottolog"}
+{"aliases": [], "name": "Idu", "question": "languages", "record_id": "idum1241", "source": "glottolog"}
+{"aliases": [], "name": "Iha", "question": "languages", "record_id": "ihaa1241", "source": "glottolog"}
+{"aliases": [], "name": "Ik", "question": "languages", "record_id": "ikkk1242", "source": "glottolog"}
+{"aliases": [], "name": "Ikobi", "question": "languages", "record_id": "ikob1240", "source": "glottolog"}
+{"aliases": [], "name": "Ikpeng", "question": "languages", "record_id": "ikpe1245", "source": "glottolog"}
+{"aliases": [], "name": "Itutang-Inapang", "question": "languages", "record_id": "inap1241", "source": "glottolog"}
+{"aliases": [], "name": "Ineseño", "question": "languages", "record_id": "ines1240", "source": "glottolog"}
+{"aliases": [], "name": "Iowa-Oto", "question": "languages", "record_id": "iowa1245", "source": "glottolog"}
+{"aliases": [], "name": "Ipiko", "question": "languages", "record_id": "ipik1244", "source": "glottolog"}
+{"aliases": [], "name": "Ipili", "question": "languages", "record_id": "ipil1240", "source": "glottolog"}
+{"aliases": [], "name": "Irántxe-Münkü", "question": "languages", "record_id": "iran1263", "source": "glottolog"}
+{"aliases": [], "name": "Isirawa", "question": "languages", "record_id": "isir1237", "source": "glottolog"}
+{"aliases": [], "name": "West Itelmen", "question": "languages", "record_id": "itel1242", "source": "glottolog"}
+{"aliases": [], "name": "Itik", "question": "languages", "record_id": "itik1240", "source": "glottolog"}
+{"aliases": [], "name": "Itonama", "question": "languages", "record_id": "iton1250", "source": "glottolog"}
+{"aliases": [], "name": "Iu Mien", "question": "languages", "record_id": "iumi1238", "source": "glottolog"}
+{"aliases": [], "name": "Iwaidja", "question": "languages", "record_id": "iwai1244", "source": "glottolog"}
+{"aliases": [], "name": "Iwam", "question": "languages", "record_id": "iwam1256", "source": "glottolog"}
+{"aliases": [], "name": "Madi", "question": "languages", "record_id": "jama1261", "source": "glottolog"}
+{"aliases": [], "name": "Jamsay Dogon", "question": "languages", "record_id": "jams1239", "source": "glottolog"}
+{"aliases": [], "name": "Japrería", "question": "languages", "record_id": "japr1238", "source": "glottolog"}
+{"aliases": [], "name": "Jaqaru", "question": "languages", "record_id": "jaqa1244", "source": "glottolog"}
+{"aliases": [], "name": "Jarawa (India)", "question": "languages", "record_id": "jara1245", "source": "glottolog"}
+{"aliases": [], "name": "Jebero", "question": "languages", "record_id": "jebe1250", "source": "glottolog"}
+{"aliases": [], "name": "Jejueo", "question": "languages", "record_id": "jeju1234", "source": "glottolog"}
+{"aliases": [], "name": "Towa", "question": "languages", "record_id": "jeme1245", "source": "glottolog"}
+{"aliases": [], "name": "Jiamao", "question": "languages", "record_id": "jiam1236", "source": "glottolog"}
+{"aliases": [], "name": "Juang", "question": "languages", "record_id": "juan1238", "source": "glottolog"}
+{"aliases": [], "name": "South-Eastern Ju", "question": "languages", "record_id": "juho1239", "source": "glottolog"}
+{"aliases": [], "name": "Jurchen", "question": "languages", "record_id": "jurc1239", "source": "glottolog"}
+{"aliases": [], "name": "Yudja", "question": "languages", "record_id": "juru1256", "source": "glottolog"}
+{"aliases": [], "name": "Kabardian", "question": "languages", "record_id": "kaba1278", "source": "glottolog"}
+{"aliases": [], "name": "Kaburi", "question": "languages", "record_id": "kabu1249", "source": "glottolog"}
+{"aliases": [], "name": "Kabyle", "question": "languages", "record_id": "kaby1243", "source": "glottolog"}
+{"aliases": [], "name": "Kadiwéu", "question": "languages", "record_id": "kadi1248", "source": "glottolog"}
+{"aliases": [], "name": "Kafoa", "question": "languages", "record_id": "kafo1240", "source": "glottolog"}
+{"aliases": [], "name": "Kairak", "question": "languages", "record_id": "kair1267", "source": "glottolog"}
+{"aliases": [], "name": "Kais", "question": "languages", "record_id": "kais1235", "source": "glottolog"}
+{"aliases": [], "name": "Kaki Ae", "question": "languages", "record_id": "kaki1249", "source": "glottolog"}
+{"aliases": [], "name": "Kakwa", "question": "languages", "record_id": "kakw1240", "source": "glottolog"}
+{"aliases": [], "name": "Kalabra", "question": "languages", "record_id": "kala1256", "source": "glottolog"}
+{"aliases": [], "name": "Kala Lagaw Ya", "question": "languages", "record_id": "kala1377", "source": "glottolog"}
+{"aliases": [], "name": "Central Kalapuya", "question": "languages", "record_id": "kala1400", "source": "glottolog"}
+{"aliases": [], "name": "Kalkatungu", "question": "languages", "record_id": "kalk1246", "source": "glottolog"}
+{"aliases": [], "name": "Kamakan", "question": "languages", "record_id": "kama1372", "source": "glottolog"}
+{"aliases": [], "name": "Kamu", "question": "languages", "record_id": "kamu1258", "source": "glottolog"}
+{"aliases": [], "name": "Kamula", "question": "languages", "record_id": "kamu1260", "source": "glottolog"}
+{"aliases": [], "name": "Kanasi", "question": "languages", "record_id": "kana1288", "source": "glottolog"}
+{"aliases": [], "name": "Katukína-Kanamarí", "question": "languages", "record_id": "kana1291", "source": "glottolog"}
+{"aliases": [], "name": "Kanoé", "question": "languages", "record_id": "kano1245", "source": "glottolog"}
+{"aliases": [], "name": "Kapori", "question": "languages", "record_id": "kapo1250", "source": "glottolog"}
+{"aliases": [], "name": "Karankawa", "question": "languages", "record_id": "kara1289", "source": "glottolog"}
+{"aliases": [], "name": "Karawa", "question": "languages", "record_id": "kara1495", "source": "glottolog"}
+{"aliases": [], "name": "Karami", "question": "languages", "record_id": "kara1497", "source": "glottolog"}
+{"aliases": [], "name": "Kalamang", "question": "languages", "record_id": "kara1499", "source": "glottolog"}
+{"aliases": [], "name": "Karajá", "question": "languages", "record_id": "kara1500", "source": "glottolog"}
+{"aliases": [], "name": "Karitiana", "question": "languages", "record_id": "kari1311", "source": "glottolog"}
+{"aliases": [], "name": "Karkar-Yuri", "question": "languages", "record_id": "kark1258", "source": "glottolog"}
+{"aliases": [], "name": "Karkin", "question": "languages", "record_id": "kark1259", "source": "glottolog"}
+{"aliases": [], "name": "Karon Dori", "question": "languages", "record_id": "karo1303", "source": "glottolog"}
+{"aliases": [], "name": "Karuk", "question": "languages", "record_id": "karo1304", "source": "glottolog"}
+{"aliases": [], "name": "Karo (Brazil)", "question": "languages", "record_id": "karo1305", "source": "glottolog"}
+{"aliases": [], "name": "Kasua", "question": "languages", "record_id": "kasu1251", "source": "glottolog"}
+{"aliases": [], "name": "Katawixi", "question": "languages", "record_id": "kata1270", "source": "glottolog"}
+{"aliases": [], "name": "Katla", "question": "languages", "record_id": "katl1237", "source": "glottolog"}
+{"aliases": [], "name": "Kaure-Narau", "question": "languages", "record_id": "kaur1271", "source": "glottolog"}
+{"aliases": [], "name": "Kawacha", "question": "languages", "record_id": "kawa1276", "source": "glottolog"}
+{"aliases": [], "name": "Kaxuiâna", "question": "languages", "record_id": "kaxu1237", "source": "glottolog"}
+{"aliases": [], "name": "Kayagar", "question": "languages", "record_id": "kaya1328", "source": "glottolog"}
+{"aliases": [], "name": "Kehu", "question": "languages", "record_id": "kehu1238", "source": "glottolog"}
+{"aliases": [], "name": "Keiga", "question": "languages", "record_id": "keig1242", "source": "glottolog"}
+{"aliases": [], "name": "Kelo", "question": "languages", "record_id": "kelo1246", "source": "glottolog"}
+{"aliases": [], "name": "Kembra", "question": "languages", "record_id": "kemb1250", "source": "glottolog"}
+{"aliases": [], "name": "Kenaboi", "question": "languages", "record_id": "kena1236", "source": "glottolog"}
+{"aliases": [], "name": "Kenati", "question": "languages", "record_id": "kena1250", "source": "glottolog"}
+{"aliases": [], "name": "Kenuzi-Dongola", "question": "languages", "record_id": "kenu1236", "source": "glottolog"}
+{"aliases": [], "name": "Keoru-Ahia", "question": "languages", "record_id": "keor1235", "source": "glottolog"}
+{"aliases": [], "name": "Kepkiriwát", "question": "languages", "record_id": "kepk1241", "source": "glottolog"}
+{"aliases": [], "name": "Kerewo", "question": "languages", "record_id": "kere1286", "source": "glottolog"}
+{"aliases": [], "name": "Ketengban", "question": "languages", "record_id": "kete1254", "source": "glottolog"}
+{"aliases": [], "name": "Ket", "question": "languages", "record_id": "kett1243", "source": "glottolog"}
+{"aliases": [], "name": "Kharia", "question": "languages", "record_id": "khar1287", "source": "glottolog"}
+{"aliases": [], "name": "Khinalug", "question": "languages", "record_id": "khin1240", "source": "glottolog"}
+{"aliases": [], "name": "Khirwar", "question": "languages", "record_id": "khir1237", "source": "glottolog"}
+{"aliases": [], "name": "Kibet", "question": "languages", "record_id": "kibe1241", "source": "glottolog"}
+{"aliases": [], "name": "Kibiri", "question": "languages", "record_id": "kibi1239", "source": "glottolog"}
+{"aliases": [], "name": "Kiliwa", "question": "languages", "record_id": "kili1268", "source": "glottolog"}
+{"aliases": [], "name": "Kimaama", "question": "languages", "record_id": "kima1246", "source": "glottolog"}
+{"aliases": [], "name": "Kimki", "question": "languages", "record_id": "kimk1238", "source": "glottolog"}
+{"aliases": [], "name": "Kim Mun", "question": "languages", "record_id": "kimm1245", "source": "glottolog"}
+{"aliases": [], "name": "Kiowa", "question": "languages", "record_id": "kiow1266", "source": "glottolog"}
+{"aliases": [], "name": "Kire", "question": "languages", "record_id": "kire1240", "source": "glottolog"}
+{"aliases": [], "name": "Kitan", "question": "languages", "record_id": "kita1247", "source": "glottolog"}
+{"aliases": [], "name": "Kitja", "question": "languages", "record_id": "kitj1240", "source": "glottolog"}
+{"aliases": [], "name": "Klamath-Modoc", "question": "languages", "record_id": "klam1254", "source": "glottolog"}
+{"aliases": [], "name": "Koalib-Rere", "question": "languages", "record_id": "koal1240", "source": "glottolog"}
+{"aliases": [], "name": "Koasati", "question": "languages", "record_id": "koas1236", "source": "glottolog"}
+{"aliases": [], "name": "Koiwat", "question": "languages", "record_id": "koiw1243", "source": "glottolog"}
+{"aliases": [], "name": "Kol (Papua New Guinea)", "question": "languages", "record_id": "kolp1236", "source": "glottolog"}
+{"aliases": [], "name": "Konai", "question": "languages", "record_id": "kona1242", "source": "glottolog"}
+{"aliases": [], "name": "Yaben (Konda)", "question": "languages", "record_id": "kond1303", "source": "glottolog"}
+{"aliases": [], "name": "Koneraw", "question": "languages", "record_id": "kone1241", "source": "glottolog"}
+{"aliases": [], "name": "Ko", "question": "languages", "record_id": "kooo1244", "source": "glottolog"}
+{"aliases": [], "name": "Kopar", "question": "languages", "record_id": "kopa1248", "source": "glottolog"}
+{"aliases": [], "name": "Korean", "question": "languages", "record_id": "kore1280", "source": "glottolog"}
+{"aliases": [], "name": "Korupun-Sela", "question": "languages", "record_id": "koru1245", "source": "glottolog"}
+{"aliases": [], "name": "Kosadle", "question": "languages", "record_id": "kosa1251", "source": "glottolog"}
+{"aliases": [], "name": "Kott-Assan", "question": "languages", "record_id": "kott1239", "source": "glottolog"}
+{"aliases": [], "name": "Koyra Chiini Songhay", "question": "languages", "record_id": "koyr1240", "source": "glottolog"}
+{"aliases": [], "name": "Koyraboro Senni Songhai", "question": "languages", "record_id": "koyr1242", "source": "glottolog"}
+{"aliases": [], "name": "Borum", "question": "languages", "record_id": "kren1239", "source": "glottolog"}
+{"aliases": [], "name": "I'saka", "question": "languages", "record_id": "kris1246", "source": "glottolog"}
+{"aliases": [], "name": "Kubo", "question": "languages", "record_id": "kubo1242", "source": "glottolog"}
+{"aliases": [], "name": "Kuikúro-Kalapálo", "question": "languages", "record_id": "kuik1246", "source": "glottolog"}
+{"aliases": [], "name": "Kujarge", "question": "languages", "record_id": "kuja1239", "source": "glottolog"}
+{"aliases": [], "name": "Kula (Indonesia)", "question": "languages", "record_id": "kula1280", "source": "glottolog"}
+{"aliases": [], "name": "Pazeh-Kahabu", "question": "languages", "record_id": "kulo1237", "source": "glottolog"}
+{"aliases": [], "name": "Kulon", "question": "languages", "record_id": "kulo1238", "source": "glottolog"}
+{"aliases": [], "name": "Kunama", "question": "languages", "record_id": "kuna1268", "source": "glottolog"}
+{"aliases": [], "name": "Kunbarlang", "question": "languages", "record_id": "kunb1251", "source": "glottolog"}
+{"aliases": [], "name": "Kungarakany", "question": "languages", "record_id": "kung1259", "source": "glottolog"}
+{"aliases": [], "name": "North-Central Ju", "question": "languages", "record_id": "kung1261", "source": "glottolog"}
+{"aliases": [], "name": "Kunimaipa", "question": "languages", "record_id": "kuni1267", "source": "glottolog"}
+{"aliases": [], "name": "Kunza", "question": "languages", "record_id": "kunz1244", "source": "glottolog"}
+{"aliases": [], "name": "Kuot", "question": "languages", "record_id": "kuot1243", "source": "glottolog"}
+{"aliases": [], "name": "Kuruáya", "question": "languages", "record_id": "kuru1309", "source": "glottolog"}
+{"aliases": [], "name": "Kusunda", "question": "languages", "record_id": "kusu1250", "source": "glottolog"}
+{"aliases": [], "name": "Kutenai", "question": "languages", "record_id": "kute1249", "source": "glottolog"}
+{"aliases": [], "name": "Kuwaa", "question": "languages", "record_id": "kuwa1247", "source": "glottolog"}
+{"aliases": [], "name": "Kwadi", "question": "languages", "record_id": "kwad1244", "source": "glottolog"}
+{"aliases": [], "name": "Gwama", "question": "languages", "record_id": "kwam1249", "source": "glottolog"}
+{"aliases": [], "name": "Kwanga", "question": "languages", "record_id": "kwan1278", "source": "glottolog"}
+{"aliases": [], "name": "Kwaza", "question": "languages", "record_id": "kwaz1243", "source": "glottolog"}
+{"aliases": [], "name": "Kwesten", "question": "languages", "record_id": "kwes1245", "source": "glottolog"}
+{"aliases": [], "name": "Kwoma", "question": "languages", "record_id": "kwom1262", "source": "glottolog"}
+{"aliases": [], "name": "Kyaka", "question": "languages", "record_id": "kyak1244", "source": "glottolog"}
+{"aliases": [], "name": "Kyenele", "question": "languages", "record_id": "kyen1243", "source": "glottolog"}
+{"aliases": [], "name": "Laal", "question": "languages", "record_id": "laal1242", "source": "glottolog"}
+{"aliases": [], "name": "Laeko-Libuat", "question": "languages", "record_id": "laek1243", "source": "glottolog"}
+{"aliases": [], "name": "Lafofa", "question": "languages", "record_id": "lafo1243", "source": "glottolog"}
+{"aliases": [], "name": "Lake Miwok", "question": "languages", "record_id": "lake1258", "source": "glottolog"}
+{"aliases": [], "name": "Lak", "question": "languages", "record_id": "lakk1252", "source": "glottolog"}
+{"aliases": [], "name": "Lambayeque Quechua", "question": "languages", "record_id": "lamb1276", "source": "glottolog"}
+{"aliases": [], "name": "Pondi", "question": "languages", "record_id": "lang1328", "source": "glottolog"}
+{"aliases": [], "name": "Laragia", "question": "languages", "record_id": "lara1258", "source": "glottolog"}
+{"aliases": [], "name": "Lardil", "question": "languages", "record_id": "lard1243", "source": "glottolog"}
+{"aliases": [], "name": "Laua", "question": "languages", "record_id": "laua1245", "source": "glottolog"}
+{"aliases": [], "name": "Lavukaleve", "question": "languages", "record_id": "lavu1241", "source": "glottolog"}
+{"aliases": [], "name": "Leco", "question": "languages", "record_id": "leco1242", "source": "glottolog"}
+{"aliases": [], "name": "Lembena", "question": "languages", "record_id": "lemb1266", "source": "glottolog"}
+{"aliases": [], "name": "Lendu", "question": "languages", "record_id": "lend1245", "source": "glottolog"}
+{"aliases": [], "name": "Lepcha", "question": "languages", "record_id": "lepc1244", "source": "glottolog"}
+{"aliases": [], "name": "Lepki", "question": "languages", "record_id": "lepk1238", "source": "glottolog"}
+{"aliases": [], "name": "Lhokpu", "question": "languages", "record_id": "lhok1238", "source": "glottolog"}
+{"aliases": [], "name": "Lilau", "question": "languages", "record_id": "lila1246", "source": "glottolog"}
+{"aliases": [], "name": "Logorik", "question": "languages", "record_id": "logo1261", "source": "glottolog"}
+{"aliases": [], "name": "Lombi", "question": "languages", "record_id": "lomb1254", "source": "glottolog"}
+{"aliases": [], "name": "Lower-Nosop", "question": "languages", "record_id": "lowe1407", "source": "glottolog"}
+{"aliases": [], "name": "Lowland Oaxaca Chontal", "question": "languages", "record_id": "lowl1260", "source": "glottolog"}
+{"aliases": [], "name": "Lule", "question": "languages", "record_id": "lule1238", "source": "glottolog"}
+{"aliases": [], "name": "Lumun", "question": "languages", "record_id": "lumu1239", "source": "glottolog"}
+{"aliases": [], "name": "Hitnu", "question": "languages", "record_id": "maca1259", "source": "glottolog"}
+{"aliases": [], "name": "Maká", "question": "languages", "record_id": "maca1260", "source": "glottolog"}
+{"aliases": [], "name": "Maco", "question": "languages", "record_id": "maco1239", "source": "glottolog"}
+{"aliases": [], "name": "Ma'di", "question": "languages", "record_id": "madi1260", "source": "glottolog"}
+{"aliases": [], "name": "Madngele", "question": "languages", "record_id": "madn1237", "source": "glottolog"}
+{"aliases": [], "name": "Maybrat", "question": "languages", "record_id": "maib1239", "source": "glottolog"}
+{"aliases": [], "name": "Mailu", "question": "languages", "record_id": "mail1248", "source": "glottolog"}
+{"aliases": [], "name": "Maiwa (Papua New Guinea)", "question": "languages", "record_id": "maiw1251", "source": "glottolog"}
+{"aliases": [], "name": "Majang", "question": "languages", "record_id": "maja1242", "source": "glottolog"}
+{"aliases": [], "name": "Makasae-Makalero", "question": "languages", "record_id": "maka1316", "source": "glottolog"}
+{"aliases": [], "name": "Maklew", "question": "languages", "record_id": "makl1246", "source": "glottolog"}
+{"aliases": [], "name": "Makolkol", "question": "languages", "record_id": "mako1250", "source": "glottolog"}
+{"aliases": [], "name": "Máku", "question": "languages", "record_id": "maku1246", "source": "glottolog"}
+{"aliases": [], "name": "Makuráp", "question": "languages", "record_id": "maku1278", "source": "glottolog"}
+{"aliases": [], "name": "Maléku Jaíka", "question": "languages", "record_id": "male1297", "source": "glottolog"}
+{"aliases": [], "name": "Mamvu", "question": "languages", "record_id": "mamv1243", "source": "glottolog"}
+{"aliases": [], "name": "Manambu", "question": "languages", "record_id": "mana1298", "source": "glottolog"}
+{"aliases": [], "name": "Mandari", "question": "languages", "record_id": "mand1425", "source": "glottolog"}
+{"aliases": [], "name": "Mander", "question": "languages", "record_id": "mand1443", "source": "glottolog"}
+{"aliases": [], "name": "Mandan", "question": "languages", "record_id": "mand1446", "source": "glottolog"}
+{"aliases": [], "name": "Mang", "question": "languages", "record_id": "mang1378", "source": "glottolog"}
+{"aliases": [], "name": "Mangarrayi", "question": "languages", "record_id": "mang1381", "source": "glottolog"}
+{"aliases": [], "name": "Mangerr", "question": "languages", "record_id": "mang1382", "source": "glottolog"}
+{"aliases": [], "name": "Mangbetu", "question": "languages", "record_id": "mang1394", "source": "glottolog"}
+{"aliases": [], "name": "Sougb", "question": "languages", "record_id": "mani1235", "source": "glottolog"}
+{"aliases": [], "name": "Manipuri", "question": "languages", "record_id": "mani1292", "source": "glottolog"}
+{"aliases": [], "name": "Mansoanka", "question": "languages", "record_id": "mans1259", "source": "glottolog"}
+{"aliases": [], "name": "Mapudungun", "question": "languages", "record_id": "mapu1245", "source": "glottolog"}
+{"aliases": [], "name": "Ye'kwana", "question": "languages", "record_id": "maqu1238", "source": "glottolog"}
+{"aliases": [], "name": "Marra", "question": "languages", "record_id": "mara1385", "source": "glottolog"}
+{"aliases": [], "name": "Maranunggu", "question": "languages", "record_id": "mara1386", "source": "glottolog"}
+{"aliases": [], "name": "Mararit", "question": "languages", "record_id": "mara1396", "source": "glottolog"}
+{"aliases": [], "name": "Maremgi", "question": "languages", "record_id": "mare1261", "source": "glottolog"}
+{"aliases": [], "name": "Margu", "question": "languages", "record_id": "marg1251", "source": "glottolog"}
+{"aliases": [], "name": "Marimanindji", "question": "languages", "record_id": "mari1417", "source": "glottolog"}
+{"aliases": [], "name": "Maring", "question": "languages", "record_id": "mari1435", "source": "glottolog"}
+{"aliases": [], "name": "Maria (Papua New Guinea)", "question": "languages", "record_id": "mari1438", "source": "glottolog"}
+{"aliases": [], "name": "Massep", "question": "languages", "record_id": "mass1263", "source": "glottolog"}
+{"aliases": [], "name": "Matipuhy", "question": "languages", "record_id": "mati1253", "source": "glottolog"}
+{"aliases": [], "name": "Mator-Taigi-Karagas", "question": "languages", "record_id": "mato1250", "source": "glottolog"}
+{"aliases": [], "name": "Mato Grosso Arára", "question": "languages", "record_id": "mato1253", "source": "glottolog"}
+{"aliases": [], "name": "Mawng", "question": "languages", "record_id": "maun1240", "source": "glottolog"}
+{"aliases": [], "name": "Mawes", "question": "languages", "record_id": "mawe1251", "source": "glottolog"}
+{"aliases": [], "name": "Mbara-Yanga", "question": "languages", "record_id": "mbar1254", "source": "glottolog"}
+{"aliases": [], "name": "Mednyj Aleut", "question": "languages", "record_id": "medn1235", "source": "glottolog"}
+{"aliases": [], "name": "Mehek", "question": "languages", "record_id": "mehe1243", "source": "glottolog"}
+{"aliases": [], "name": "Mekmek", "question": "languages", "record_id": "mekm1240", "source": "glottolog"}
+{"aliases": [], "name": "Mekwei", "question": "languages", "record_id": "mekw1241", "source": "glottolog"}
+{"aliases": [], "name": "Mende (Papua New Guinea)", "question": "languages", "record_id": "mend1268", "source": "glottolog"}
+{"aliases": [], "name": "Menominee", "question": "languages", "record_id": "meno1252", "source": "glottolog"}
+{"aliases": [], "name": "Menya", "question": "languages", "record_id": "meny1245", "source": "glottolog"}
+{"aliases": [], "name": "Meriam", "question": "languages", "record_id": "meri1244", "source": "glottolog"}
+{"aliases": [], "name": "Meroitic", "question": "languages", "record_id": "mero1237", "source": "glottolog"}
+{"aliases": [], "name": "Mer", "question": "languages", "record_id": "merr1239", "source": "glottolog"}
+{"aliases": [], "name": "Messapic", "question": "languages", "record_id": "mess1244", "source": "glottolog"}
+{"aliases": [], "name": "Middle Mongol", "question": "languages", "record_id": "midd1351", "source": "glottolog"}
+{"aliases": [], "name": "Midob", "question": "languages", "record_id": "mido1240", "source": "glottolog"}
+{"aliases": [], "name": "Kman", "question": "languages", "record_id": "miju1243", "source": "glottolog"}
+{"aliases": [], "name": "Mikasuki", "question": "languages", "record_id": "mika1239", "source": "glottolog"}
+{"aliases": [], "name": "Miluk", "question": "languages", "record_id": "milu1241", "source": "glottolog"}
+{"aliases": [], "name": "Minkin", "question": "languages", "record_id": "mink1237", "source": "glottolog"}
+{"aliases": [], "name": "Miriwung", "question": "languages", "record_id": "miri1266", "source": "glottolog"}
+{"aliases": [], "name": "Mískito", "question": "languages", "record_id": "misk1235", "source": "glottolog"}
+{"aliases": [], "name": "Mlap", "question": "languages", "record_id": "mlap1238", "source": "glottolog"}
+{"aliases": [], "name": "Mochica", "question": "languages", "record_id": "moch1259", "source": "glottolog"}
+{"aliases": [], "name": "Mogholi", "question": "languages", "record_id": "mogh1245", "source": "glottolog"}
+{"aliases": [], "name": "Moi (Indonesia)", "question": "languages", "record_id": "moii1235", "source": "glottolog"}
+{"aliases": [], "name": "Moikodi", "question": "languages", "record_id": "moik1239", "source": "glottolog"}
+{"aliases": [], "name": "Moksha", "question": "languages", "record_id": "moks1248", "source": "glottolog"}
+{"aliases": [], "name": "Molale", "question": "languages", "record_id": "mola1238", "source": "glottolog"}
+{"aliases": [], "name": "Molo", "question": "languages", "record_id": "molo1257", "source": "glottolog"}
+{"aliases": [], "name": "Molof", "question": "languages", "record_id": "molo1262", "source": "glottolog"}
+{"aliases": [], "name": "Momuna", "question": "languages", "record_id": "momu1241", "source": "glottolog"}
+{"aliases": [], "name": "Mwakai", "question": "languages", "record_id": "mong1344", "source": "glottolog"}
+{"aliases": [], "name": "Mangue", "question": "languages", "record_id": "moni1237", "source": "glottolog"}
+{"aliases": [], "name": "Moni", "question": "languages", "record_id": "moni1261", "source": "glottolog"}
+{"aliases": [], "name": "Mon", "question": "languages", "record_id": "monn1252", "source": "glottolog"}
+{"aliases": [], "name": "Moraid", "question": "languages", "record_id": "mora1239", "source": "glottolog"}
+{"aliases": [], "name": "Morawa", "question": "languages", "record_id": "mora1273", "source": "glottolog"}
+{"aliases": [], "name": "Mor (Bomberai Peninsula)", "question": "languages", "record_id": "morb1239", "source": "glottolog"}
+{"aliases": [], "name": "Morigi", "question": "languages", "record_id": "mori1271", "source": "glottolog"}
+{"aliases": [], "name": "Moro", "question": "languages", "record_id": "moro1285", "source": "glottolog"}
+{"aliases": [], "name": "Marori", "question": "languages", "record_id": "moro1289", "source": "glottolog"}
+{"aliases": [], "name": "Moru", "question": "languages", "record_id": "moru1253", "source": "glottolog"}
+{"aliases": [], "name": "Mosetén-Chimané", "question": "languages", "record_id": "mose1249", "source": "glottolog"}
+{"aliases": [], "name": "Mouwase", "question": "languages", "record_id": "mouw1234", "source": "glottolog"}
+{"aliases": [], "name": "Movima", "question": "languages", "record_id": "movi1243", "source": "glottolog"}
+{"aliases": [], "name": "Mpur", "question": "languages", "record_id": "mpur1239", "source": "glottolog"}
+{"aliases": [], "name": "Mru", "question": "languages", "record_id": "mruu1242", "source": "glottolog"}
+{"aliases": [], "name": "Muinane", "question": "languages", "record_id": "muin1242", "source": "glottolog"}
+{"aliases": [], "name": "Mulaha", "question": "languages", "record_id": "mula1254", "source": "glottolog"}
+{"aliases": [], "name": "Mullukmulluk", "question": "languages", "record_id": "mull1237", "source": "glottolog"}
+{"aliases": [], "name": "Mundurukú", "question": "languages", "record_id": "mund1330", "source": "glottolog"}
+{"aliases": [], "name": "Muniche", "question": "languages", "record_id": "muni1258", "source": "glottolog"}
+{"aliases": [], "name": "Murik (Papua New Guinea)", "question": "languages", "record_id": "muri1260", "source": "glottolog"}
+{"aliases": [], "name": "Murkim", "question": "languages", "record_id": "murk1238", "source": "glottolog"}
+{"aliases": [], "name": "Murriny Patha", "question": "languages", "record_id": "murr1258", "source": "glottolog"}
+{"aliases": [], "name": "Mutsun", "question": "languages", "record_id": "muts1243", "source": "glottolog"}
+{"aliases": [], "name": "Nadëb", "question": "languages", "record_id": "nade1244", "source": "glottolog"}
+{"aliases": [], "name": "Nafusi", "question": "languages", "record_id": "nafu1238", "source": "glottolog"}
+{"aliases": [], "name": "Nai", "question": "languages", "record_id": "naii1241", "source": "glottolog"}
+{"aliases": [], "name": "Nakara", "question": "languages", "record_id": "naka1260", "source": "glottolog"}
+{"aliases": [], "name": "Namia", "question": "languages", "record_id": "nami1256", "source": "glottolog"}
+{"aliases": [], "name": "Namla", "question": "languages", "record_id": "naml1240", "source": "glottolog"}
+{"aliases": [], "name": "Nanai", "question": "languages", "record_id": "nana1257", "source": "glottolog"}
+{"aliases": [], "name": "Nangikurrunggurr", "question": "languages", "record_id": "nang1259", "source": "glottolog"}
+{"aliases": [], "name": "Nanga", "question": "languages", "record_id": "nang1261", "source": "glottolog"}
+{"aliases": [], "name": "Nanubae-Imangae", "question": "languages", "record_id": "nanu1240", "source": "glottolog"}
+{"aliases": [], "name": "Nara", "question": "languages", "record_id": "nara1262", "source": "glottolog"}
+{"aliases": [], "name": "Natchez", "question": "languages", "record_id": "natc1249", "source": "glottolog"}
+{"aliases": [], "name": "Nawaru", "question": "languages", "record_id": "nawa1258", "source": "glottolog"}
+{"aliases": [], "name": "Nayi", "question": "languages", "record_id": "nayi1243", "source": "glottolog"}
+{"aliases": [], "name": "Nding", "question": "languages", "record_id": "ndin1245", "source": "glottolog"}
+{"aliases": [], "name": "Ndom", "question": "languages", "record_id": "ndom1245", "source": "glottolog"}
+{"aliases": [], "name": "Ndo", "question": "languages", "record_id": "ndoo1242", "source": "glottolog"}
+{"aliases": [], "name": "Ndrulo", "question": "languages", "record_id": "ndru1234", "source": "glottolog"}
+{"aliases": [], "name": "Nduga", "question": "languages", "record_id": "ndug1245", "source": "glottolog"}
+{"aliases": [], "name": "North Midlands Tasmanian", "question": "languages", "record_id": "neta1235", "source": "glottolog"}
+{"aliases": [], "name": "Nez Perce", "question": "languages", "record_id": "nezp1238", "source": "glottolog"}
+{"aliases": [], "name": "Ngalkbun", "question": "languages", "record_id": "ngal1292", "source": "glottolog"}
+{"aliases": [], "name": "Ngalakgan", "question": "languages", "record_id": "ngal1293", "source": "glottolog"}
+{"aliases": [], "name": "Ngala", "question": "languages", "record_id": "ngal1300", "source": "glottolog"}
+{"aliases": [], "name": "Nganasan", "question": "languages", "record_id": "ngan1291", "source": "glottolog"}
+{"aliases": [], "name": "Ngandi", "question": "languages", "record_id": "ngan1295", "source": "glottolog"}
+{"aliases": [], "name": "Nganyaywana", "question": "languages", "record_id": "ngan1296", "source": "glottolog"}
+{"aliases": [], "name": "Ngarnka", "question": "languages", "record_id": "ngar1283", "source": "glottolog"}
+{"aliases": [], "name": "Ngarinyin", "question": "languages", "record_id": "ngar1284", "source": "glottolog"}
+{"aliases": [], "name": "Nggem", "question": "languages", "record_id": "ngge1241", "source": "glottolog"}
+{"aliases": [], "name": "Ngile", "question": "languages", "record_id": "ngil1242", "source": "glottolog"}
+{"aliases": [], "name": "Ngiti", "question": "languages", "record_id": "ngit1239", "source": "glottolog"}
+{"aliases": [], "name": "Ngumbarl", "question": "languages", "record_id": "ngum1253", "source": "glottolog"}
+{"aliases": [], "name": "Nihali", "question": "languages", "record_id": "niha1238", "source": "glottolog"}
+{"aliases": [], "name": "Nii", "question": "languages", "record_id": "niii1240", "source": "glottolog"}
+{"aliases": [], "name": "Nimanbur", "question": "languages", "record_id": "nima1245", "source": "glottolog"}
+{"aliases": [], "name": "Ninam", "question": "languages", "record_id": "nina1238", "source": "glottolog"}
+{"aliases": [], "name": "Ningera", "question": "languages", "record_id": "ning1275", "source": "glottolog"}
+{"aliases": [], "name": "Nisa-Anasi", "question": "languages", "record_id": "nisa1239", "source": "glottolog"}
+{"aliases": [], "name": "Nisenan", "question": "languages", "record_id": "nise1244", "source": "glottolog"}
+{"aliases": [], "name": "Nisga'a", "question": "languages", "record_id": "nisg1240", "source": "glottolog"}
+{"aliases": [], "name": "Nivaclé", "question": "languages", "record_id": "niva1238", "source": "glottolog"}
+{"aliases": [], "name": "Nonuya", "question": "languages", "record_id": "nonu1241", "source": "glottolog"}
+{"aliases": [], "name": "Northern Khmer", "question": "languages", "record_id": "nort2684", "source": "glottolog"}
+{"aliases": [], "name": "Northern Yukaghir", "question": "languages", "record_id": "nort2745", "source": "glottolog"}
+{"aliases": [], "name": "North Wahgi", "question": "languages", "record_id": "nort2921", "source": "glottolog"}
+{"aliases": [], "name": "Northeast Kiwai", "question": "languages", "record_id": "nort2930", "source": "glottolog"}
+{"aliases": [], "name": "Northern Haida", "question": "languages", "record_id": "nort2938", "source": "glottolog"}
+{"aliases": [], "name": "Northwest Maidu", "question": "languages", "record_id": "nort2951", "source": "glottolog"}
+{"aliases": [], "name": "Northeast Maidu", "question": "languages", "record_id": "nort2952", "source": "glottolog"}
+{"aliases": [], "name": "Northeastern Russian River Pomo", "question": "languages", "record_id": "nort2967", "source": "glottolog"}
+{"aliases": [], "name": "San Francisco Bay Ohlone", "question": "languages", "record_id": "nort2969", "source": "glottolog"}
+{"aliases": [], "name": "Enlhet Norte", "question": "languages", "record_id": "nort2971", "source": "glottolog"}
+{"aliases": [], "name": "Northwestern Tasmanian", "question": "languages", "record_id": "nort3415", "source": "glottolog"}
+{"aliases": [], "name": "Nottoway", "question": "languages", "record_id": "nott1246", "source": "glottolog"}
+{"aliases": [], "name": "Limilngan", "question": "languages", "record_id": "nucl1327", "source": "glottolog"}
+{"aliases": [], "name": "Temein", "question": "languages", "record_id": "nucl1339", "source": "glottolog"}
+{"aliases": [], "name": "Mombum", "question": "languages", "record_id": "nucl1452", "source": "glottolog"}
+{"aliases": [], "name": "Walio", "question": "languages", "record_id": "nucl1453", "source": "glottolog"}
+{"aliases": [], "name": "Central-North Yawa", "question": "languages", "record_id": "nucl1454", "source": "glottolog"}
+{"aliases": [], "name": "Monumbo", "question": "languages", "record_id": "nucl1458", "source": "glottolog"}
+{"aliases": [], "name": "Kwomtari", "question": "languages", "record_id": "nucl1593", "source": "glottolog"}
+{"aliases": [], "name": "Mairasi", "question": "languages", "record_id": "nucl1594", "source": "glottolog"}
+{"aliases": [], "name": "Wahgi", "question": "languages", "record_id": "nucl1620", "source": "glottolog"}
+{"aliases": [], "name": "Nimboran", "question": "languages", "record_id": "nucl1633", "source": "glottolog"}
+{"aliases": [], "name": "Skou", "question": "languages", "record_id": "nucl1634", "source": "glottolog"}
+{"aliases": [], "name": "Southern-Coastal Tsimshian", "question": "languages", "record_id": "nucl1649", "source": "glottolog"}
+{"aliases": [], "name": "Nukak Makú", "question": "languages", "record_id": "nuka1242", "source": "glottolog"}
+{"aliases": [], "name": "Nungali", "question": "languages", "record_id": "nung1291", "source": "glottolog"}
+{"aliases": [], "name": "Nüpode Huitoto", "question": "languages", "record_id": "nupo1240", "source": "glottolog"}
+{"aliases": [], "name": "Nuu-chah-nulth", "question": "languages", "record_id": "nuuc1236", "source": "glottolog"}
+{"aliases": [], "name": "Nyahkur", "question": "languages", "record_id": "nyah1250", "source": "glottolog"}
+{"aliases": [], "name": "Nyang'i", "question": "languages", "record_id": "nyan1313", "source": "glottolog"}
+{"aliases": [], "name": "Nyawaygi", "question": "languages", "record_id": "nyaw1247", "source": "glottolog"}
+{"aliases": [], "name": "Nyigina", "question": "languages", "record_id": "nyig1240", "source": "glottolog"}
+{"aliases": [], "name": "Nyulnyul", "question": "languages", "record_id": "nyul1247", "source": "glottolog"}
+{"aliases": [], "name": "Nyunga", "question": "languages", "record_id": "nyun1247", "source": "glottolog"}
+{"aliases": [], "name": "Obispeño", "question": "languages", "record_id": "obis1242", "source": "glottolog"}
+{"aliases": [], "name": "Ocaina", "question": "languages", "record_id": "ocai1244", "source": "glottolog"}
+{"aliases": [], "name": "Odiai", "question": "languages", "record_id": "odia1239", "source": "glottolog"}
+{"aliases": [], "name": "Odoodee", "question": "languages", "record_id": "odoo1238", "source": "glottolog"}
+{"aliases": [], "name": "Ofayé", "question": "languages", "record_id": "ofay1240", "source": "glottolog"}
+{"aliases": [], "name": "Ofo", "question": "languages", "record_id": "ofoo1242", "source": "glottolog"}
+{"aliases": [], "name": "Oirata", "question": "languages", "record_id": "oira1263", "source": "glottolog"}
+{"aliases": [], "name": "Okojuwoi", "question": "languages", "record_id": "okoj1239", "source": "glottolog"}
+{"aliases": [], "name": "Old Chinese", "question": "languages", "record_id": "oldc1244", "source": "glottolog"}
+{"aliases": [], "name": "Old Hungarian", "question": "languages", "record_id": "oldh1242", "source": "glottolog"}
+{"aliases": [], "name": "Old Japanese", "question": "languages", "record_id": "oldj1239", "source": "glottolog"}
+{"aliases": [], "name": "Old Khmer", "question": "languages", "record_id": "oldk1249", "source": "glottolog"}
+{"aliases": [], "name": "Old Mon", "question": "languages", "record_id": "oldm1242", "source": "glottolog"}
+{"aliases": [], "name": "Old Turkic", "question": "languages", "record_id": "oldu1238", "source": "glottolog"}
+{"aliases": [], "name": "Olekha", "question": "languages", "record_id": "olek1239", "source": "glottolog"}
+{"aliases": [], "name": "Olu'bo", "question": "languages", "record_id": "olub1238", "source": "glottolog"}
+{"aliases": [], "name": "Oluta Popoluca", "question": "languages", "record_id": "olut1240", "source": "glottolog"}
+{"aliases": [], "name": "Omaha-Ponca", "question": "languages", "record_id": "omah1247", "source": "glottolog"}
+{"aliases": [], "name": "Ömie", "question": "languages", "record_id": "omie1241", "source": "glottolog"}
+{"aliases": [], "name": "Omotik", "question": "languages", "record_id": "omot1239", "source": "glottolog"}
+{"aliases": [], "name": "Omurano", "question": "languages", "record_id": "omur1241", "source": "glottolog"}
+{"aliases": [], "name": "Selk'nam", "question": "languages", "record_id": "onaa1245", "source": "glottolog"}
+{"aliases": [], "name": "Önge", "question": "languages", "record_id": "onge1236", "source": "glottolog"}
+{"aliases": [], "name": "Onjob", "question": "languages", "record_id": "onjo1240", "source": "glottolog"}
+{"aliases": [], "name": "Onobasulu", "question": "languages", "record_id": "onob1238", "source": "glottolog"}
+{"aliases": [], "name": "Opao", "question": "languages", "record_id": "opao1240", "source": "glottolog"}
+{"aliases": [], "name": "Orokolo", "question": "languages", "record_id": "orok1267", "source": "glottolog"}
+{"aliases": [], "name": "Orya", "question": "languages", "record_id": "orya1242", "source": "glottolog"}
+{"aliases": [], "name": "Oti", "question": "languages", "record_id": "otii1244", "source": "glottolog"}
+{"aliases": [], "name": "Otuke", "question": "languages", "record_id": "otuk1240", "source": "glottolog"}
+{"aliases": [], "name": "Owiniga", "question": "languages", "record_id": "owin1240", "source": "glottolog"}
+{"aliases": [], "name": "Oyster Bay-Big River-Little Swanport", "question": "languages", "record_id": "oyst1235", "source": "glottolog"}
+{"aliases": [], "name": "Pacaraos Quechua", "question": "languages", "record_id": "paca1245", "source": "glottolog"}
+{"aliases": [], "name": "Pacoh", "question": "languages", "record_id": "paco1243", "source": "glottolog"}
+{"aliases": [], "name": "Páez", "question": "languages", "record_id": "paez1247", "source": "glottolog"}
+{"aliases": [], "name": "Pahi", "question": "languages", "record_id": "pahi1246", "source": "glottolog"}
+{"aliases": [], "name": "Paiwan", "question": "languages", "record_id": "paiw1248", "source": "glottolog"}
+{"aliases": [], "name": "Palauan", "question": "languages", "record_id": "pala1344", "source": "glottolog"}
+{"aliases": [], "name": "Palikúr", "question": "languages", "record_id": "pali1279", "source": "glottolog"}
+{"aliases": [], "name": "Papi", "question": "languages", "record_id": "papi1255", "source": "glottolog"}
+{"aliases": [], "name": "Pará Arára", "question": "languages", "record_id": "para1310", "source": "glottolog"}
+{"aliases": [], "name": "Pare", "question": "languages", "record_id": "pare1271", "source": "glottolog"}
+{"aliases": [], "name": "Patwin", "question": "languages", "record_id": "patw1250", "source": "glottolog"}
+{"aliases": [], "name": "Paumari", "question": "languages", "record_id": "paum1247", "source": "glottolog"}
+{"aliases": [], "name": "Pawaia", "question": "languages", "record_id": "pawa1255", "source": "glottolog"}
+{"aliases": [], "name": "Pear", "question": "languages", "record_id": "pear1247", "source": "glottolog"}
+{"aliases": [], "name": "Pech", "question": "languages", "record_id": "pech1241", "source": "glottolog"}
+{"aliases": [], "name": "Pei", "question": "languages", "record_id": "peii1238", "source": "glottolog"}
+{"aliases": [], "name": "Pele-Ata", "question": "languages", "record_id": "pele1245", "source": "glottolog"}
+{"aliases": [], "name": "Piaroa", "question": "languages", "record_id": "piar1243", "source": "glottolog"}
+{"aliases": [], "name": "Pinai-Hagahai", "question": "languages", "record_id": "pina1252", "source": "glottolog"}
+{"aliases": [], "name": "Pirahã", "question": "languages", "record_id": "pira1253", "source": "glottolog"}
+{"aliases": [], "name": "Piro", "question": "languages", "record_id": "piro1248", "source": "glottolog"}
+{"aliases": [], "name": "Pisaflores Tepehua", "question": "languages", "record_id": "pisa1237", "source": "glottolog"}
+{"aliases": [], "name": "Plains Miwok", "question": "languages", "record_id": "plai1259", "source": "glottolog"}
+{"aliases": [], "name": "Port Sorell", "question": "languages", "record_id": "port1278", "source": "glottolog"}
+{"aliases": [], "name": "Pouye", "question": "languages", "record_id": "pouy1238", "source": "glottolog"}
+{"aliases": [], "name": "Puare", "question": "languages", "record_id": "puar1240", "source": "glottolog"}
+{"aliases": [], "name": "Puelche", "question": "languages", "record_id": "puel1244", "source": "glottolog"}
+{"aliases": [], "name": "Puinave", "question": "languages", "record_id": "puin1248", "source": "glottolog"}
+{"aliases": [], "name": "Pumé", "question": "languages", "record_id": "pume1238", "source": "glottolog"}
+{"aliases": [], "name": "Pumpokol", "question": "languages", "record_id": "pump1237", "source": "glottolog"}
+{"aliases": [], "name": "Puquina", "question": "languages", "record_id": "puqu1242", "source": "glottolog"}
+{"aliases": [], "name": "Iwaro", "question": "languages", "record_id": "pura1253", "source": "glottolog"}
+{"aliases": [], "name": "Purari", "question": "languages", "record_id": "pura1257", "source": "glottolog"}
+{"aliases": [], "name": "Purepecha", "question": "languages", "record_id": "pure1242", "source": "glottolog"}
+{"aliases": [], "name": "Purisimeño", "question": "languages", "record_id": "puri1259", "source": "glottolog"}
+{"aliases": [], "name": "Puri-Coroado", "question": "languages", "record_id": "puri1262", "source": "glottolog"}
+{"aliases": [], "name": "Puruborá", "question": "languages", "record_id": "puru1264", "source": "glottolog"}
+{"aliases": [], "name": "Puyuma", "question": "languages", "record_id": "puyu1239", "source": "glottolog"}
+{"aliases": [], "name": "Pyu", "question": "languages", "record_id": "pyuu1245", "source": "glottolog"}
+{"aliases": [], "name": "Qaqet", "question": "languages", "record_id": "qaqe1238", "source": "glottolog"}
+{"aliases": [], "name": "Qawasqar", "question": "languages", "record_id": "qawa1238", "source": "glottolog"}
+{"aliases": [], "name": "Quapaw", "question": "languages", "record_id": "quap1242", "source": "glottolog"}
+{"aliases": [], "name": "Quileute", "question": "languages", "record_id": "quil1240", "source": "glottolog"}
+{"aliases": [], "name": "Raji", "question": "languages", "record_id": "raji1240", "source": "glottolog"}
+{"aliases": [], "name": "Rama", "question": "languages", "record_id": "rama1270", "source": "glottolog"}
+{"aliases": [], "name": "Ramopa", "question": "languages", "record_id": "ramo1245", "source": "glottolog"}
+{"aliases": [], "name": "Rao", "question": "languages", "record_id": "raoo1244", "source": "glottolog"}
+{"aliases": [], "name": "Rapoisi", "question": "languages", "record_id": "rapo1238", "source": "glottolog"}
+{"aliases": [], "name": "Rawang", "question": "languages", "record_id": "rawa1265", "source": "glottolog"}
+{"aliases": [], "name": "Rejang", "question": "languages", "record_id": "reja1240", "source": "glottolog"}
+{"aliases": [], "name": "Rembarrnga", "question": "languages", "record_id": "remb1249", "source": "glottolog"}
+{"aliases": [], "name": "Riantana", "question": "languages", "record_id": "rian1263", "source": "glottolog"}
+{"aliases": [], "name": "Rikbaktsa", "question": "languages", "record_id": "rikb1245", "source": "glottolog"}
+{"aliases": [], "name": "Rotokas", "question": "languages", "record_id": "roto1249", "source": "glottolog"}
+{"aliases": [], "name": "Rukai", "question": "languages", "record_id": "ruka1240", "source": "glottolog"}
+{"aliases": [], "name": "Rumu", "question": "languages", "record_id": "rumu1243", "source": "glottolog"}
+{"aliases": [], "name": "Runga", "question": "languages", "record_id": "rung1258", "source": "glottolog"}
+{"aliases": [], "name": "Sabanê", "question": "languages", "record_id": "saba1268", "source": "glottolog"}
+{"aliases": [], "name": "Safeyoka", "question": "languages", "record_id": "safe1240", "source": "glottolog"}
+{"aliases": [], "name": "Saisiyat", "question": "languages", "record_id": "sais1237", "source": "glottolog"}
+{"aliases": [], "name": "Sajolang", "question": "languages", "record_id": "saja1240", "source": "glottolog"}
+{"aliases": [], "name": "Salamãi", "question": "languages", "record_id": "sala1273", "source": "glottolog"}
+{"aliases": [], "name": "Salinan", "question": "languages", "record_id": "sali1253", "source": "glottolog"}
+{"aliases": [], "name": "Sáliba", "question": "languages", "record_id": "sali1298", "source": "glottolog"}
+{"aliases": [], "name": "Samo", "question": "languages", "record_id": "samo1303", "source": "glottolog"}
+{"aliases": [], "name": "Sanapaná", "question": "languages", "record_id": "sana1298", "source": "glottolog"}
+{"aliases": [], "name": "Sandawe", "question": "languages", "record_id": "sand1273", "source": "glottolog"}
+{"aliases": [], "name": "San Dionisio del Mar Huave", "question": "languages", "record_id": "sand1278", "source": "glottolog"}
+{"aliases": [], "name": "San Francisco del Mar Huave", "question": "languages", "record_id": "sanf1258", "source": "glottolog"}
+{"aliases": [], "name": "Saniyo-Hiyewe", "question": "languages", "record_id": "sani1270", "source": "glottolog"}
+{"aliases": [], "name": "San Mateo del Mar Huave", "question": "languages", "record_id": "sanm1287", "source": "glottolog"}
+{"aliases": [], "name": "San Martín Quechua", "question": "languages", "record_id": "sanm1289", "source": "glottolog"}
+{"aliases": [], "name": "Santa María del Mar Huave", "question": "languages", "record_id": "sant1422", "source": "glottolog"}
+{"aliases": [], "name": "Sanumá", "question": "languages", "record_id": "sanu1240", "source": "glottolog"}
+{"aliases": [], "name": "Sapé", "question": "languages", "record_id": "sape1238", "source": "glottolog"}
+{"aliases": [], "name": "Sateré-Mawé", "question": "languages", "record_id": "sate1243", "source": "glottolog"}
+{"aliases": [], "name": "Sause", "question": "languages", "record_id": "saus1247", "source": "glottolog"}
+{"aliases": [], "name": "Savosavo", "question": "languages", "record_id": "savo1255", "source": "glottolog"}
+{"aliases": [], "name": "Saweru", "question": "languages", "record_id": "sawe1240", "source": "glottolog"}
+{"aliases": [], "name": "Sayula Popoluca", "question": "languages", "record_id": "sayu1241", "source": "glottolog"}
+{"aliases": [], "name": "Seget", "question": "languages", "record_id": "sege1235", "source": "glottolog"}
+{"aliases": [], "name": "Semimi", "question": "languages", "record_id": "semi1264", "source": "glottolog"}
+{"aliases": [], "name": "Sengo", "question": "languages", "record_id": "seng1284", "source": "glottolog"}
+{"aliases": [], "name": "Sepik Iwam", "question": "languages", "record_id": "sepi1255", "source": "glottolog"}
+{"aliases": [], "name": "Seri", "question": "languages", "record_id": "seri1257", "source": "glottolog"}
+{"aliases": [], "name": "Seta", "question": "languages", "record_id": "seta1245", "source": "glottolog"}
+{"aliases": [], "name": "Seti", "question": "languages", "record_id": "seti1248", "source": "glottolog"}
+{"aliases": [], "name": "Shabo", "question": "languages", "record_id": "shab1252", "source": "glottolog"}
+{"aliases": [], "name": "Shasta", "question": "languages", "record_id": "shas1239", "source": "glottolog"}
+{"aliases": [], "name": "Shatt", "question": "languages", "record_id": "shat1244", "source": "glottolog"}
+{"aliases": [], "name": "Sheko", "question": "languages", "record_id": "shek1245", "source": "glottolog"}
+{"aliases": [], "name": "Shom Peng", "question": "languages", "record_id": "shom1245", "source": "glottolog"}
+{"aliases": [], "name": "Shwai", "question": "languages", "record_id": "shwa1239", "source": "glottolog"}
+{"aliases": [], "name": "Siamou", "question": "languages", "record_id": "siam1242", "source": "glottolog"}
+{"aliases": [], "name": "Siawi", "question": "languages", "record_id": "siaw1243", "source": "glottolog"}
+{"aliases": [], "name": "Sibe (Nasioi)", "question": "languages", "record_id": "sibe1248", "source": "glottolog"}
+{"aliases": [], "name": "Siksika", "question": "languages", "record_id": "siks1238", "source": "glottolog"}
+{"aliases": [], "name": "Siliput", "question": "languages", "record_id": "sili1247", "source": "glottolog"}
+{"aliases": [], "name": "Silimo", "question": "languages", "record_id": "sili1249", "source": "glottolog"}
+{"aliases": [], "name": "Simbari", "question": "languages", "record_id": "simb1255", "source": "glottolog"}
+{"aliases": [], "name": "Sinyar", "question": "languages", "record_id": "siny1243", "source": "glottolog"}
+{"aliases": [], "name": "Sirayaic", "question": "languages", "record_id": "sira1267", "source": "glottolog"}
+{"aliases": [], "name": "Old Sirenik", "question": "languages", "record_id": "sire1246", "source": "glottolog"}
+{"aliases": [], "name": "Siuslaw", "question": "languages", "record_id": "sius1254", "source": "glottolog"}
+{"aliases": [], "name": "Siwai", "question": "languages", "record_id": "siwa1245", "source": "glottolog"}
+{"aliases": [], "name": "Smärky Kanum", "question": "languages", "record_id": "smar1235", "source": "glottolog"}
+{"aliases": [], "name": "Soo", "question": "languages", "record_id": "sooo1256", "source": "glottolog"}
+{"aliases": [], "name": "South-Eastern-Tasmanian-Hinterland", "question": "languages", "record_id": "sout1439", "source": "glottolog"}
+{"aliases": [], "name": "South Estonian", "question": "languages", "record_id": "sout2679", "source": "glottolog"}
+{"aliases": [], "name": "Southern Yukaghir", "question": "languages", "record_id": "sout2750", "source": "glottolog"}
+{"aliases": [], "name": "Southern Ma'di", "question": "languages", "record_id": "sout2828", "source": "glottolog"}
+{"aliases": [], "name": "Southern Kiwai", "question": "languages", "record_id": "sout2949", "source": "glottolog"}
+{"aliases": [], "name": "Southern Haida", "question": "languages", "record_id": "sout2956", "source": "glottolog"}
+{"aliases": [], "name": "Southeastern Pomo", "question": "languages", "record_id": "sout2982", "source": "glottolog"}
+{"aliases": [], "name": "Enxet Sur", "question": "languages", "record_id": "sout2989", "source": "glottolog"}
+{"aliases": [], "name": "Southern Nambikuára", "question": "languages", "record_id": "sout2994", "source": "glottolog"}
+{"aliases": [], "name": "Southern Aymara", "question": "languages", "record_id": "sout2996", "source": "glottolog"}
+{"aliases": [], "name": "Southwestern Tasmanian", "question": "languages", "record_id": "sout3391", "source": "glottolog"}
+{"aliases": [], "name": "Suabo", "question": "languages", "record_id": "suab1238", "source": "glottolog"}
+{"aliases": [], "name": "Asabano", "question": "languages", "record_id": "suar1238", "source": "glottolog"}
+{"aliases": [], "name": "Subtiaba", "question": "languages", "record_id": "subt1250", "source": "glottolog"}
+{"aliases": [], "name": "Suki", "question": "languages", "record_id": "suki1245", "source": "glottolog"}
+{"aliases": [], "name": "Sulka", "question": "languages", "record_id": "sulk1246", "source": "glottolog"}
+{"aliases": [], "name": "Sumerian", "question": "languages", "record_id": "sume1241", "source": "glottolog"}
+{"aliases": [], "name": "Sundanese", "question": "languages", "record_id": "sund1252", "source": "glottolog"}
+{"aliases": [], "name": "Suruí", "question": "languages", "record_id": "suru1262", "source": "glottolog"}
+{"aliases": [], "name": "Suruahá", "question": "languages", "record_id": "suru1263", "source": "glottolog"}
+{"aliases": [], "name": "Svan", "question": "languages", "record_id": "svan1243", "source": "glottolog"}
+{"aliases": [], "name": "Tabla", "question": "languages", "record_id": "tabl1243", "source": "glottolog"}
+{"aliases": [], "name": "Tabo", "question": "languages", "record_id": "tabo1241", "source": "glottolog"}
+{"aliases": [], "name": "Tabriak", "question": "languages", "record_id": "tabr1243", "source": "glottolog"}
+{"aliases": [], "name": "Tagoi", "question": "languages", "record_id": "tago1246", "source": "glottolog"}
+{"aliases": [], "name": "Tahaggart Tamahaq", "question": "languages", "record_id": "taha1241", "source": "glottolog"}
+{"aliases": [], "name": "Taiap", "question": "languages", "record_id": "taia1239", "source": "glottolog"}
+{"aliases": [], "name": "Taikat", "question": "languages", "record_id": "taik1255", "source": "glottolog"}
+{"aliases": [], "name": "Tairuma", "question": "languages", "record_id": "tair1256", "source": "glottolog"}
+{"aliases": [], "name": "Takelma", "question": "languages", "record_id": "take1257", "source": "glottolog"}
+{"aliases": [], "name": "Tasomi-Tata", "question": "languages", "record_id": "talo1250", "source": "glottolog"}
+{"aliases": [], "name": "Tamagario", "question": "languages", "record_id": "tama1336", "source": "glottolog"}
+{"aliases": [], "name": "Tamanaku", "question": "languages", "record_id": "tama1338", "source": "glottolog"}
+{"aliases": [], "name": "Tambora", "question": "languages", "record_id": "tamb1257", "source": "glottolog"}
+{"aliases": [], "name": "Tanahmerah", "question": "languages", "record_id": "tana1288", "source": "glottolog"}
+{"aliases": [], "name": "Tanguat", "question": "languages", "record_id": "tang1356", "source": "glottolog"}
+{"aliases": [], "name": "Tapachultec", "question": "languages", "record_id": "tapa1260", "source": "glottolog"}
+{"aliases": [], "name": "Tapei", "question": "languages", "record_id": "tape1242", "source": "glottolog"}
+{"aliases": [], "name": "Seediq", "question": "languages", "record_id": "taro1264", "source": "glottolog"}
+{"aliases": [], "name": "Taruma", "question": "languages", "record_id": "taru1236", "source": "glottolog"}
+{"aliases": [], "name": "Tauade", "question": "languages", "record_id": "taua1242", "source": "glottolog"}
+{"aliases": [], "name": "Taulil", "question": "languages", "record_id": "taul1251", "source": "glottolog"}
+{"aliases": [], "name": "Taushiro", "question": "languages", "record_id": "taus1253", "source": "glottolog"}
+{"aliases": [], "name": "Taworta", "question": "languages", "record_id": "tawo1244", "source": "glottolog"}
+{"aliases": [], "name": "Tedaga", "question": "languages", "record_id": "teda1241", "source": "glottolog"}
+{"aliases": [], "name": "Tefaro", "question": "languages", "record_id": "tefa1238", "source": "glottolog"}
+{"aliases": [], "name": "Tegali", "question": "languages", "record_id": "tega1236", "source": "glottolog"}
+{"aliases": [], "name": "Tehit", "question": "languages", "record_id": "tehi1237", "source": "glottolog"}
+{"aliases": [], "name": "Tehuelche", "question": "languages", "record_id": "tehu1242", "source": "glottolog"}
+{"aliases": [], "name": "Terei", "question": "languages", "record_id": "tere1278", "source": "glottolog"}
+{"aliases": [], "name": "Tese", "question": "languages", "record_id": "tese1238", "source": "glottolog"}
+{"aliases": [], "name": "Tetserret", "question": "languages", "record_id": "tets1235", "source": "glottolog"}
+{"aliases": [], "name": "Rio Grande Tewa", "question": "languages", "record_id": "tewa1260", "source": "glottolog"}
+{"aliases": [], "name": "Thao", "question": "languages", "record_id": "thao1240", "source": "glottolog"}
+{"aliases": [], "name": "Thracian", "question": "languages", "record_id": "thra1250", "source": "glottolog"}
+{"aliases": [], "name": "Ticuna", "question": "languages", "record_id": "ticu1245", "source": "glottolog"}
+{"aliases": [], "name": "Tillamook", "question": "languages", "record_id": "till1254", "source": "glottolog"}
+{"aliases": [], "name": "Tima", "question": "languages", "record_id": "tima1241", "source": "glottolog"}
+{"aliases": [], "name": "Timucua", "question": "languages", "record_id": "timu1245", "source": "glottolog"}
+{"aliases": [], "name": "Tinigua", "question": "languages", "record_id": "tini1245", "source": "glottolog"}
+{"aliases": [], "name": "Tira", "question": "languages", "record_id": "tira1254", "source": "glottolog"}
+{"aliases": [], "name": "Tiranige Diga Dogon", "question": "languages", "record_id": "tira1258", "source": "glottolog"}
+{"aliases": [], "name": "Tiwi", "question": "languages", "record_id": "tiwi1244", "source": "glottolog"}
+{"aliases": [], "name": "Tlachichilco Tepehua", "question": "languages", "record_id": "tlac1235", "source": "glottolog"}
+{"aliases": [], "name": "Tlingit", "question": "languages", "record_id": "tlin1245", "source": "glottolog"}
+{"aliases": [], "name": "Toaripi", "question": "languages", "record_id": "toar1246", "source": "glottolog"}
+{"aliases": [], "name": "Toba-Enenlhet", "question": "languages", "record_id": "toba1268", "source": "glottolog"}
+{"aliases": [], "name": "Tocho", "question": "languages", "record_id": "toch1257", "source": "glottolog"}
+{"aliases": [], "name": "Tofanma", "question": "languages", "record_id": "tofa1246", "source": "glottolog"}
+{"aliases": [], "name": "Tol", "question": "languages", "record_id": "toll1241", "source": "glottolog"}
+{"aliases": [], "name": "Tommo So Dogon", "question": "languages", "record_id": "tomm1242", "source": "glottolog"}
+{"aliases": [], "name": "Tondi Songway Kiini", "question": "languages", "record_id": "tond1249", "source": "glottolog"}
+{"aliases": [], "name": "Tonkawa", "question": "languages", "record_id": "tonk1249", "source": "glottolog"}
+{"aliases": [], "name": "Torá", "question": "languages", "record_id": "tora1263", "source": "glottolog"}
+{"aliases": [], "name": "Torona", "question": "languages", "record_id": "toro1251", "source": "glottolog"}
+{"aliases": [], "name": "Toro So Dogon", "question": "languages", "record_id": "toro1252", "source": "glottolog"}
+{"aliases": [], "name": "Toro Tegu Dogon", "question": "languages", "record_id": "toro1253", "source": "glottolog"}
+{"aliases": [], "name": "Toto", "question": "languages", "record_id": "toto1302", "source": "glottolog"}
+{"aliases": [], "name": "Totoro", "question": "languages", "record_id": "toto1306", "source": "glottolog"}
+{"aliases": [], "name": "Touo", "question": "languages", "record_id": "touo1238", "source": "glottolog"}
+{"aliases": [], "name": "Towei", "question": "languages", "record_id": "towe1240", "source": "glottolog"}
+{"aliases": [], "name": "Trumai", "question": "languages", "record_id": "trum1247", "source": "glottolog"}
+{"aliases": [], "name": "Tsou", "question": "languages", "record_id": "tsou1248", "source": "glottolog"}
+{"aliases": [], "name": "Tualatin-Yamhill", "question": "languages", "record_id": "tual1242", "source": "glottolog"}
+{"aliases": [], "name": "Tübatulabal", "question": "languages", "record_id": "tuba1278", "source": "glottolog"}
+{"aliases": [], "name": "Tubar", "question": "languages", "record_id": "tuba1279", "source": "glottolog"}
+{"aliases": [], "name": "Tulishi", "question": "languages", "record_id": "tuli1249", "source": "glottolog"}
+{"aliases": [], "name": "Tunggare", "question": "languages", "record_id": "tung1293", "source": "glottolog"}
+{"aliases": [], "name": "Tunica", "question": "languages", "record_id": "tuni1252", "source": "glottolog"}
+{"aliases": [], "name": "Turaka", "question": "languages", "record_id": "tura1265", "source": "glottolog"}
+{"aliases": [], "name": "Khalaj Turkic", "question": "languages", "record_id": "turk1303", "source": "glottolog"}
+{"aliases": [], "name": "Turumsa", "question": "languages", "record_id": "turu1250", "source": "glottolog"}
+{"aliases": [], "name": "Tuscarora", "question": "languages", "record_id": "tusc1257", "source": "glottolog"}
+{"aliases": [], "name": "Tutelo", "question": "languages", "record_id": "tute1247", "source": "glottolog"}
+{"aliases": [], "name": "Tuwari", "question": "languages", "record_id": "tuwa1242", "source": "glottolog"}
+{"aliases": [], "name": "Tyaraity", "question": "languages", "record_id": "tyar1236", "source": "glottolog"}
+{"aliases": [], "name": "Uare", "question": "languages", "record_id": "uare1241", "source": "glottolog"}
+{"aliases": [], "name": "Ubykh", "question": "languages", "record_id": "ubyk1235", "source": "glottolog"}
+{"aliases": [], "name": "Udmurt", "question": "languages", "record_id": "udmu1245", "source": "glottolog"}
+{"aliases": [], "name": "Uisai", "question": "languages", "record_id": "uisa1238", "source": "glottolog"}
+{"aliases": [], "name": "Umanakaina", "question": "languages", "record_id": "uman1240", "source": "glottolog"}
+{"aliases": [], "name": "Umbugarla", "question": "languages", "record_id": "umbu1235", "source": "glottolog"}
+{"aliases": [], "name": "Umotína", "question": "languages", "record_id": "umot1240", "source": "glottolog"}
+{"aliases": [], "name": "Una", "question": "languages", "record_id": "unaa1239", "source": "glottolog"}
+{"aliases": [], "name": "Unggumi", "question": "languages", "record_id": "ungg1243", "source": "glottolog"}
+{"aliases": [], "name": "Uni", "question": "languages", "record_id": "unii1234", "source": "glottolog"}
+{"aliases": [], "name": "Ura (Papua New Guinea)", "question": "languages", "record_id": "urap1240", "source": "glottolog"}
+{"aliases": [], "name": "Urartian", "question": "languages", "record_id": "urar1245", "source": "glottolog"}
+{"aliases": [], "name": "Urarina", "question": "languages", "record_id": "urar1246", "source": "glottolog"}
+{"aliases": [], "name": "Urat", "question": "languages", "record_id": "urat1244", "source": "glottolog"}
+{"aliases": [], "name": "Urim", "question": "languages", "record_id": "urim1252", "source": "glottolog"}
+{"aliases": [], "name": "Urningangg", "question": "languages", "record_id": "urni1239", "source": "glottolog"}
+{"aliases": [], "name": "Urumi", "question": "languages", "record_id": "urum1250", "source": "glottolog"}
+{"aliases": [], "name": "Uru", "question": "languages", "record_id": "uruu1244", "source": "glottolog"}
+{"aliases": [], "name": "Usku", "question": "languages", "record_id": "usku1243", "source": "glottolog"}
+{"aliases": [], "name": "Valley Maidu", "question": "languages", "record_id": "vall1252", "source": "glottolog"}
+{"aliases": [], "name": "Northern Ju", "question": "languages", "record_id": "vase1234", "source": "glottolog"}
+{"aliases": [], "name": "Ventureño", "question": "languages", "record_id": "vent1242", "source": "glottolog"}
+{"aliases": [], "name": "Vilela", "question": "languages", "record_id": "vile1241", "source": "glottolog"}
+{"aliases": [], "name": "Waboda", "question": "languages", "record_id": "wabo1241", "source": "glottolog"}
+{"aliases": [], "name": "Wadjiginy", "question": "languages", "record_id": "wadj1254", "source": "glottolog"}
+{"aliases": [], "name": "Wageman", "question": "languages", "record_id": "wage1238", "source": "glottolog"}
+{"aliases": [], "name": "Waimiri-Atroari", "question": "languages", "record_id": "waim1253", "source": "glottolog"}
+{"aliases": [], "name": "Waiwai", "question": "languages", "record_id": "waiw1244", "source": "glottolog"}
+{"aliases": [], "name": "Wambayan", "question": "languages", "record_id": "wamb1258", "source": "glottolog"}
+{"aliases": [], "name": "Wanap", "question": "languages", "record_id": "wana1268", "source": "glottolog"}
+{"aliases": [], "name": "Wandarang", "question": "languages", "record_id": "wand1263", "source": "glottolog"}
+{"aliases": [], "name": "Wano", "question": "languages", "record_id": "wano1243", "source": "glottolog"}
+{"aliases": [], "name": "Wanyi", "question": "languages", "record_id": "wany1247", "source": "glottolog"}
+{"aliases": [], "name": "Waorani", "question": "languages", "record_id": "waor1240", "source": "glottolog"}
+{"aliases": [], "name": "Wappo", "question": "languages", "record_id": "wapp1239", "source": "glottolog"}
+{"aliases": [], "name": "Bauni", "question": "languages", "record_id": "wara1302", "source": "glottolog"}
+{"aliases": [], "name": "Warao", "question": "languages", "record_id": "wara1303", "source": "glottolog"}
+{"aliases": [], "name": "Wardaman", "question": "languages", "record_id": "ward1246", "source": "glottolog"}
+{"aliases": [], "name": "Warnang", "question": "languages", "record_id": "warn1244", "source": "glottolog"}
+{"aliases": [], "name": "Warrgamay", "question": "languages", "record_id": "warr1255", "source": "glottolog"}
+{"aliases": [], "name": "Warrwa", "question": "languages", "record_id": "warr1258", "source": "glottolog"}
+{"aliases": [], "name": "Warumungu", "question": "languages", "record_id": "waru1265", "source": "glottolog"}
+{"aliases": [], "name": "Upper Chinook", "question": "languages", "record_id": "wasc1239", "source": "glottolog"}
+{"aliases": [], "name": "Washo", "question": "languages", "record_id": "wash1253", "source": "glottolog"}
+{"aliases": [], "name": "Waxianghua", "question": "languages", "record_id": "waxi1236", "source": "glottolog"}
+{"aliases": [], "name": "Wayana", "question": "languages", "record_id": "waya1269", "source": "glottolog"}
+{"aliases": [], "name": "Weri", "question": "languages", "record_id": "weri1253", "source": "glottolog"}
+{"aliases": [], "name": "Western Mari", "question": "languages", "record_id": "west2392", "source": "glottolog"}
+{"aliases": [], "name": "West Yugur", "question": "languages", "record_id": "west2402", "source": "glottolog"}
+{"aliases": [], "name": "West-Central Limba", "question": "languages", "record_id": "west2450", "source": "glottolog"}
+{"aliases": [], "name": "Western Dani", "question": "languages", "record_id": "west2594", "source": "glottolog"}
+{"aliases": [], "name": "West Makian", "question": "languages", "record_id": "west2600", "source": "glottolog"}
+{"aliases": [], "name": "Western Highland Purepecha", "question": "languages", "record_id": "west2631", "source": "glottolog"}
+{"aliases": [], "name": "Western Keres", "question": "languages", "record_id": "west2632", "source": "glottolog"}
+{"aliases": [], "name": "Wichita", "question": "languages", "record_id": "wich1260", "source": "glottolog"}
+{"aliases": [], "name": "Wilawila", "question": "languages", "record_id": "wila1240", "source": "glottolog"}
+{"aliases": [], "name": "Wintu", "question": "languages", "record_id": "wint1259", "source": "glottolog"}
+{"aliases": [], "name": "Wipi", "question": "languages", "record_id": "wipi1242", "source": "glottolog"}
+{"aliases": [], "name": "Wiru", "question": "languages", "record_id": "wiru1244", "source": "glottolog"}
+{"aliases": [], "name": "Wiyot", "question": "languages", "record_id": "wiyo1248", "source": "glottolog"}
+{"aliases": [], "name": "Woccon", "question": "languages", "record_id": "wocc1242", "source": "glottolog"}
+{"aliases": [], "name": "Wogamusin", "question": "languages", "record_id": "woga1249", "source": "glottolog"}
+{"aliases": [], "name": "Wolani", "question": "languages", "record_id": "wola1243", "source": "glottolog"}
+{"aliases": [], "name": "Wom (Papua New Guinea)", "question": "languages", "record_id": "womp1235", "source": "glottolog"}
+{"aliases": [], "name": "Woria", "question": "languages", "record_id": "wori1246", "source": "glottolog"}
+{"aliases": [], "name": "Worrorra", "question": "languages", "record_id": "worr1237", "source": "glottolog"}
+{"aliases": [], "name": "Woun Meu", "question": "languages", "record_id": "woun1238", "source": "glottolog"}
+{"aliases": [], "name": "Wulguru", "question": "languages", "record_id": "wulg1239", "source": "glottolog"}
+{"aliases": [], "name": "Wulna", "question": "languages", "record_id": "wuln1239", "source": "glottolog"}
+{"aliases": [], "name": "Wunambal", "question": "languages", "record_id": "wuna1249", "source": "glottolog"}
+{"aliases": [], "name": "Wurrugu", "question": "languages", "record_id": "wurr1238", "source": "glottolog"}
+{"aliases": [], "name": "Huron-Wyandot", "question": "languages", "record_id": "wyan1247", "source": "glottolog"}
+{"aliases": [], "name": "/Xam", "question": "languages", "record_id": "xamm1241", "source": "glottolog"}
+{"aliases": [], "name": "Xipaya", "question": "languages", "record_id": "xipa1240", "source": "glottolog"}
+{"aliases": [], "name": "Xukurú", "question": "languages", "record_id": "xuku1239", "source": "glottolog"}
+{"aliases": [], "name": "Yafi", "question": "languages", "record_id": "yafi1240", "source": "glottolog"}
+{"aliases": [], "name": "Yagua", "question": "languages", "record_id": "yagu1244", "source": "glottolog"}
+{"aliases": [], "name": "Yagwoia", "question": "languages", "record_id": "yagw1240", "source": "glottolog"}
+{"aliases": [], "name": "Yahadian", "question": "languages", "record_id": "yaha1248", "source": "glottolog"}
+{"aliases": [], "name": "Yalarnnga", "question": "languages", "record_id": "yala1262", "source": "glottolog"}
+{"aliases": [], "name": "Yale", "question": "languages", "record_id": "yale1246", "source": "glottolog"}
+{"aliases": [], "name": "Yámana", "question": "languages", "record_id": "yama1264", "source": "glottolog"}
+{"aliases": [], "name": "Yamben", "question": "languages", "record_id": "yamb1257", "source": "glottolog"}
+{"aliases": [], "name": "Yameo", "question": "languages", "record_id": "yame1242", "source": "glottolog"}
+{"aliases": [], "name": "Yana", "question": "languages", "record_id": "yana1271", "source": "glottolog"}
+{"aliases": [], "name": "Yangman", "question": "languages", "record_id": "yang1288", "source": "glottolog"}
+{"aliases": [], "name": "Nhangu", "question": "languages", "record_id": "yann1237", "source": "glottolog"}
+{"aliases": [], "name": "Yanyuwa", "question": "languages", "record_id": "yany1243", "source": "glottolog"}
+{"aliases": [], "name": "Yareba", "question": "languages", "record_id": "yare1248", "source": "glottolog"}
+{"aliases": [], "name": "Ulwa (Papua New Guinea)", "question": "languages", "record_id": "yaul1241", "source": "glottolog"}
+{"aliases": [], "name": "Yawiyo", "question": "languages", "record_id": "yawi1238", "source": "glottolog"}
+{"aliases": [], "name": "Yawuru", "question": "languages", "record_id": "yawu1244", "source": "glottolog"}
+{"aliases": [], "name": "Yecuatla Totonac", "question": "languages", "record_id": "yecu1235", "source": "glottolog"}
+{"aliases": [], "name": "Yei", "question": "languages", "record_id": "yeii1239", "source": "glottolog"}
+{"aliases": [], "name": "Yekora", "question": "languages", "record_id": "yeko1240", "source": "glottolog"}
+{"aliases": [], "name": "Yele", "question": "languages", "record_id": "yele1255", "source": "glottolog"}
+{"aliases": [], "name": "Southern Yelmek", "question": "languages", "record_id": "yelm1242", "source": "glottolog"}
+{"aliases": [], "name": "Yalaku", "question": "languages", "record_id": "yelo1243", "source": "glottolog"}
+{"aliases": [], "name": "Yemsa", "question": "languages", "record_id": "yems1235", "source": "glottolog"}
+{"aliases": [], "name": "Yerakai", "question": "languages", "record_id": "yera1243", "source": "glottolog"}
+{"aliases": [], "name": "Yessan-Mayo", "question": "languages", "record_id": "yess1239", "source": "glottolog"}
+{"aliases": [], "name": "Yetfa", "question": "languages", "record_id": "yetf1238", "source": "glottolog"}
+{"aliases": [], "name": "Yimas", "question": "languages", "record_id": "yima1243", "source": "glottolog"}
+{"aliases": [], "name": "Yinggarda", "question": "languages", "record_id": "ying1247", "source": "glottolog"}
+{"aliases": [], "name": "Yoncalla", "question": "languages", "record_id": "yonc1234", "source": "glottolog"}
+{"aliases": [], "name": "Younuo Bunu", "question": "languages", "record_id": "youn1235", "source": "glottolog"}
+{"aliases": [], "name": "Yuchi", "question": "languages", "record_id": "yuch1247", "source": "glottolog"}
+{"aliases": [], "name": "Yugh", "question": "languages", "record_id": "yugh1239", "source": "glottolog"}
+{"aliases": [], "name": "Yuhup", "question": "languages", "record_id": "yuhu1238", "source": "glottolog"}
+{"aliases": [], "name": "Malyj Anjuj Omok", "question": "languages", "record_id": "yuka1240", "source": "glottolog"}
+{"aliases": [], "name": "Northern Yukian", "question": "languages", "record_id": "yuki1243", "source": "glottolog"}
+{"aliases": [], "name": "Yukpa", "question": "languages", "record_id": "yukp1241", "source": "glottolog"}
+{"aliases": [], "name": "Yulu-Binga", "question": "languages", "record_id": "yulu1243", "source": "glottolog"}
+{"aliases": [], "name": "Yuracaré", "question": "languages", "record_id": "yura1255", "source": "glottolog"}
+{"aliases": [], "name": "Yurok", "question": "languages", "record_id": "yuro1248", "source": "glottolog"}
+{"aliases": [], "name": "Yuru", "question": "languages", "record_id": "yuru1264", "source": "glottolog"}
+{"aliases": [], "name": "Hoti", "question": "languages", "record_id": "yuwa1244", "source": "glottolog"}
+{"aliases": [], "name": "Beria", "question": "languages", "record_id": "zagh1240", "source": "glottolog"}
+{"aliases": [], "name": "Zakhring", "question": "languages", "record_id": "zakh1243", "source": "glottolog"}
+{"aliases": [], "name": "Záparo", "question": "languages", "record_id": "zapa1253", "source": "glottolog"}
+{"aliases": [], "name": "Zenaga", "question": "languages", "record_id": "zena1248", "source": "glottolog"}
+{"aliases": [], "name": "Zuni", "question": "languages", "record_id": "zuni1245", "source": "glottolog"}
+{"aliases": [], "name": "Adamorobe Sign Language", "question": "sign-languages", "record_id": "adam1238", "source": "glottolog"}
+{"aliases": [], "name": "Afghan Sign Language", "question": "sign-languages", "record_id": "afgh1239", "source": "glottolog"}
+{"aliases": [], "name": "Albanian Sign Language", "question": "sign-languages", "record_id": "alba1271", "source": "glottolog"}
+{"aliases": [], "name": "Albarradas Sign Language", "question": "sign-languages", "record_id": "alba1273", "source": "glottolog"}
+{"aliases": [], "name": "Al-Sayyid Bedouin Sign Language", "question": "sign-languages", "record_id": "alsa1242", "source": "glottolog"}
+{"aliases": [], "name": "Amami O Shima Sign Language", "question": "sign-languages", "record_id": "amam1247", "source": "glottolog"}
+{"aliases": [], "name": "Argentine Sign Language", "question": "sign-languages", "record_id": "arge1236", "source": "glottolog"}
+{"aliases": [], "name": "Baraninsky Armenian Sign Language", "question": "sign-languages", "record_id": "arme1259", "source": "glottolog"}
+{"aliases": [], "name": "Australian Aborigines Sign Language", "question": "sign-languages", "record_id": "aust1253", "source": "glottolog"}
+{"aliases": [], "name": "Langue de Signes Malienne", "question": "sign-languages", "record_id": "bama1249", "source": "glottolog"}
+{"aliases": [], "name": "Ban Khor Sign Language", "question": "sign-languages", "record_id": "bank1251", "source": "glottolog"}
+{"aliases": [], "name": "Kata Kolok", "question": "sign-languages", "record_id": "beng1239", "source": "glottolog"}
+{"aliases": [], "name": "Bhutanese Sign Language", "question": "sign-languages", "record_id": "bhut1234", "source": "glottolog"}
+{"aliases": [], "name": "Bribri Sign Language", "question": "sign-languages", "record_id": "brib1244", "source": "glottolog"}
+{"aliases": [], "name": "Brunca Sign Language", "question": "sign-languages", "record_id": "brun1247", "source": "glottolog"}
+{"aliases": [], "name": "Cambodian Sign Language", "question": "sign-languages", "record_id": "camb1244", "source": "glottolog"}
+{"aliases": [], "name": "Chilean Sign Language", "question": "sign-languages", "record_id": "chil1264", "source": "glottolog"}
+{"aliases": [], "name": "Cuba Sign Language", "question": "sign-languages", "record_id": "cuba1235", "source": "glottolog"}
+{"aliases": [], "name": "Ghandruk Sign Language", "question": "sign-languages", "record_id": "ghan1245", "source": "glottolog"}
+{"aliases": [], "name": "Ghardaia Sign Language", "question": "sign-languages", "record_id": "ghar1240", "source": "glottolog"}
+{"aliases": [], "name": "Guatemalan Sign Language", "question": "sign-languages", "record_id": "guat1249", "source": "glottolog"}
+{"aliases": [], "name": "Guinea-Bissau Sign Language", "question": "sign-languages", "record_id": "guin1260", "source": "glottolog"}
+{"aliases": [], "name": "Hausa Sign Language", "question": "sign-languages", "record_id": "haus1246", "source": "glottolog"}
+{"aliases": [], "name": "Hawai'i Sign Language", "question": "sign-languages", "record_id": "hawa1235", "source": "glottolog"}
+{"aliases": [], "name": "International Sign", "question": "sign-languages", "record_id": "inte1259", "source": "glottolog"}
+{"aliases": [], "name": "Inuit Sign Language", "question": "sign-languages", "record_id": "inui1247", "source": "glottolog"}
+{"aliases": [], "name": "Jamaican Country Sign Language", "question": "sign-languages", "record_id": "jama1256", "source": "glottolog"}
+{"aliases": [], "name": "Jhyankot Sign Language", "question": "sign-languages", "record_id": "jhan1234", "source": "glottolog"}
+{"aliases": [], "name": "Jumla Sign Language", "question": "sign-languages", "record_id": "juml1239", "source": "glottolog"}
+{"aliases": [], "name": "Kafr Qasem Sign Language", "question": "sign-languages", "record_id": "kafr1234", "source": "glottolog"}
+{"aliases": [], "name": "Kenya-Somali Sign Language", "question": "sign-languages", "record_id": "keny1241", "source": "glottolog"}
+{"aliases": [], "name": "Latvian Sign Language", "question": "sign-languages", "record_id": "latv1245", "source": "glottolog"}
+{"aliases": [], "name": "Malawian Sign Language", "question": "sign-languages", "record_id": "mala1549", "source": "glottolog"}
+{"aliases": [], "name": "Maltese Sign Language", "question": "sign-languages", "record_id": "malt1238", "source": "glottolog"}
+{"aliases": [], "name": "Mardin Sign Language", "question": "sign-languages", "record_id": "mard1245", "source": "glottolog"}
+{"aliases": [], "name": "Mauritian Sign Language", "question": "sign-languages", "record_id": "maur1240", "source": "glottolog"}
+{"aliases": [], "name": "Miriwoong Sign Language", "question": "sign-languages", "record_id": "miri1273", "source": "glottolog"}
+{"aliases": [], "name": "Miyakubo Sign Language", "question": "sign-languages", "record_id": "miya1268", "source": "glottolog"}
+{"aliases": [], "name": "Monastic Sign Language", "question": "sign-languages", "record_id": "mona1241", "source": "glottolog"}
+{"aliases": [], "name": "Mozambican Sign Language", "question": "sign-languages", "record_id": "moza1235", "source": "glottolog"}
+{"aliases": [], "name": "Nicaraguan Sign Language", "question": "sign-languages", "record_id": "nica1238", "source": "glottolog"}
+{"aliases": [], "name": "Paraguayan Sign Language", "question": "sign-languages", "record_id": "para1318", "source": "glottolog"}
+{"aliases": [], "name": "Penang Sign Language", "question": "sign-languages", "record_id": "pena1248", "source": "glottolog"}
+{"aliases": [], "name": "Zaban Eshareh Irani", "question": "sign-languages", "record_id": "pers1244", "source": "glottolog"}
+{"aliases": [], "name": "Plains Indian Sign Language", "question": "sign-languages", "record_id": "plai1235", "source": "glottolog"}
+{"aliases": [], "name": "Portuguese Sign Language", "question": "sign-languages", "record_id": "port1277", "source": "glottolog"}
+{"aliases": [], "name": "Salvadoran Sign Language", "question": "sign-languages", "record_id": "salv1237", "source": "glottolog"}
+{"aliases": [], "name": "Seychelles Sign Language", "question": "sign-languages", "record_id": "seyc1234", "source": "glottolog"}
+{"aliases": [], "name": "Sivia Sign Language", "question": "sign-languages", "record_id": "sivi1235", "source": "glottolog"}
+{"aliases": [], "name": "Tanzanian Sign Language", "question": "sign-languages", "record_id": "tanz1238", "source": "glottolog"}
+{"aliases": [], "name": "Tebul Sign Language", "question": "sign-languages", "record_id": "tebu1240", "source": "glottolog"}
+{"aliases": [], "name": "Tibetan Sign Language", "question": "sign-languages", "record_id": "tibe1277", "source": "glottolog"}
+{"aliases": [], "name": "Turkish Sign Language", "question": "sign-languages", "record_id": "turk1288", "source": "glottolog"}
+{"aliases": [], "name": "Urubú-Kaapor Sign Language", "question": "sign-languages", "record_id": "urub1243", "source": "glottolog"}
+{"aliases": [], "name": "Uruguayan Sign Language", "question": "sign-languages", "record_id": "urug1238", "source": "glottolog"}
+{"aliases": [], "name": "Yolngu Sign Language", "question": "sign-languages", "record_id": "yoln1234", "source": "glottolog"}
+{"aliases": [], "name": "Zambian Sign Language", "question": "sign-languages", "record_id": "zamb1239", "source": "glottolog"}
+{"aliases": [], "name": "Zimbabwe Sign Language", "question": "sign-languages", "record_id": "zimb1247", "source": "glottolog"}

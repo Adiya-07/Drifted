@@ -1,0 +1,31 @@
+{
+  "sources": {
+    "wikidata-music-composers": {
+      "sha256": "49d0f95fe9475ffd2c5c8285915de0637c5e4625a28ca554d9ad492bb6a4636e"
+    },
+    "wikidata-music-drummers": {
+      "sha256": "1d60a561d36f692b91d6518c0de6f95d52a7bdfb1bc8c82701874e393e416f75"
+    },
+    "wikidata-music-genres": {
+      "sha256": "928fb2a96d3ed24c9c04d474c56842fbf6bc19c7bc7f0d34f028eb4050e84348"
+    },
+    "wikidata-music-groups": {
+      "sha256": "3d5847457c531e59914d9e1e7aaf98b5a855532842120f4da6f890b0c5facc58"
+    },
+    "wikidata-music-guitarists": {
+      "sha256": "be7b1d5eb352126fe215f28101fde757e2145ecc8d1bdb5aa6e18a24a38d5f91"
+    },
+    "wikidata-music-highlights": {
+      "sha256": "781a7c87a03767926c920e2bc13d9c2f814f9c8c6211885f0debde9fe136ca24"
+    },
+    "wikidata-music-pianists": {
+      "sha256": "136d23592322dc1974f01d9987ce74830464b9f2ec67299e2a43c01f8dd61e6e"
+    },
+    "wikidata-music-rappers": {
+      "sha256": "7e7969320da443565834906f787c0273eda539616e5d464fb2772fdb6f6a4ac0"
+    },
+    "wikidata-music-singers": {
+      "sha256": "ff0a01b6f4ec54dee1b4f327c9b524351efde6d3e0e3534f1fcbf3992b73f6c5"
+    }
+  }
+}

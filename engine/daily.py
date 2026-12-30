@@ -275,10 +275,53 @@ def balanced_questions(questions, seed, *, last_seen=None):
     return [q["id"] for q in ordered]
 
 
+# Preserve the old reference calendar through December 29 (IST).
+COMMON_DAILY_START = date(2026, 12, 30)
+
+
+def common_questions(questions, seed, *, last_seen=None):
+    """Globally accessible, non-specialist prompts only; no regional fallback."""
+    pool = sorted((q for q in questions if round_pool(q)
+                   and not specialist_question(q)
+                   and rotation_focus(q) in {"general", "international"}), key=lambda q: q["id"])
+    random.Random(seed).shuffle(pool)
+    last_seen = last_seen or {}
+    pool.sort(key=lambda q: last_seen.get(q["id"], 0))
+    result = []
+    categories = {}
+    families = set()
+    # Prefer a fresh and distinct category, then two per category.
+    # Relax cooldown only if the bank cannot fill a seven-question round.
+    for fresh, cap, distinct_family in ((True,1,True),(True,2,True),
+                                        (True,7,True),(True,7,False),
+                                        (False,2,True),(False,7,False)):
+        for q in pool:
+            qid, cat = q["id"], question_category(q)
+            family = FAMILY.get(qid)
+            if qid in result or categories.get(cat,0) >= cap:
+                continue
+            if fresh and last_seen.get(qid,0) >= seed-ROTATION_COOLDOWN_DAYS:
+                continue
+            if distinct_family and family is not None and family in families:
+                continue
+            result.append(qid)
+            categories[cat] = categories.get(cat,0)+1
+            if family is not None:
+                families.add(family)
+            if len(result) == DEFAULT_QUESTIONS:
+                return result
+    return result
+
+
+def _plan_for_day(questions, day, *, last_seen=None):
+    planner = common_questions if day >= COMMON_DAILY_START else balanced_questions
+    return planner([q for q in questions if not q.get("review_only")], day.toordinal(), last_seen=last_seen)
+
+
 def _rotation_signature(catalog):
     """The rotation depends only on selection metadata, never on answer text."""
     return tuple(sorted((q["id"], question_category(q), round_pool(q) or "",
-                         specialist_question(q), rotation_focus(q)) for q in catalog["questions"]))
+                         specialist_question(q), rotation_focus(q)) for q in catalog["questions"] if not q.get("review_only")))
 
 
 @lru_cache(maxsize=24)
@@ -301,7 +344,7 @@ def _rotation_year(signature, year):
     plans = []
     while day.year == year:
         seed = day.toordinal()
-        ids = tuple(balanced_questions(pool,seed,last_seen=last_seen))
+        ids = tuple(_plan_for_day(pool,day,last_seen=last_seen))
         plans.append(ids)
         last_seen.update({qid:seed for qid in ids})
         if day == date.max:
@@ -336,8 +379,7 @@ def default_questions(catalog, day, *, recent=None):
         # If the reference plan already respects actual history, leave its
         # stable order intact. Otherwise choose least recently seen prompts.
         if any(qid in last_seen for qid in planned):
-            planned = balanced_questions(catalog["questions"],day.toordinal(),
-                                         last_seen=last_seen)
+            planned = _plan_for_day(catalog["questions"],day,last_seen=last_seen)
     if not planned:
         raise ValueError("No questions available")
     return list(planned)
@@ -397,8 +439,10 @@ def _publish(connection,catalog,day,question_ids,instant,policy=DAILY_POLICY):
         raise ValueError("Choose 1–10 distinct question IDs")
     slots=[]
     for qid in qids:
-        snap=rarity._freeze(connection,catalog,qid)
         question=rarity._question(catalog,qid)
+        if question.get("review_only"):
+            raise ValueError("Review-only questions cannot be published")
+        snap=rarity._freeze(connection,catalog,qid)
         slots.append({"question_id":qid,"question_version":snap["question_version"],
                       "snapshot_id":snap["snapshot_id"],"ranked":snap["ranked"],
                       "prompt":question["prompt"],"category":question_category(question)})

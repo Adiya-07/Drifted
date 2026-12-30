@@ -1,0 +1,58 @@
+question_id,input,expected
+religion-tamil-temples,meenachi amman temple,Meenakshi Amman Temple
+culture-mosques,Kabuli Bagh Mosque Panipat,Kabuli Bagh Mosque Panipat
+religion-tamil-temples,Taj Mahal,
+culture-mosques,Golden Temple,
+culture-classical-dance,Bharatanatyam,Bharatanatyam
+culture-classical-dance,Ballet,
+culture-harvest-festivals,Pongal,Pongal
+casual-indian-snacks,thattu vada set,Thattu Vada Set|Thattu Vadai Set
+p42-south-payasam,paasi parupu,Moong Dal Payasam|Parippu payasam
+india-street-food,kaalan,Kaalan
+india-tamil-food,kambu koozh,Kambu Koozh
+india-kerala-food,puttu,Puttu
+india-karnataka-food,bisi bele bath,Bisi Bele Bath
+india-street-food,Mount Everest,
+india-kerala-food,Japanese sushi,
+india-punjab-food,Meenakshi temple,
+india-mountains,Anamudi,Anamudi|Anai Mudi
+india-mountains,Kilimanjaro,
+india-beaches,Marina Beach,Marina Beach
+india-dams,Mettur Dam,Mettur Dam
+india-airports,Sitra airport,Coimbatore International Airport
+india-airports,Heathrow Airport,
+india-railway-stations,Coimbatore Junction,Coimbatore Junction|Coimbatore Junction Railway Station
+india-islands,Greenland,
+india-films-tamil,Mankatha,Mankatha
+india-films-tamil,Sholay,
+india-films-hindi,Sholay,Sholay
+india-film-director,Mani Ratnam,Mani Ratnam
+india-films-malayalam,Manjummel Boys,Manjummel Boys
+india-films-malayalam,The Godfather,
+india-film-actor,Tom Hanks,
+india-films-sports,Dangal,Dangal
+p41-south-singers,Paal Dabba,Paal Dabba
+p41-south-singers,asal kolaru,Asal Kolaar
+india-music-occupation-rapper,Divine,Divine
+india-music-composer-tamil,Santhosh Narayanan,Santhosh Narayanan
+india-music-raga,Kalyani,Kalyani
+india-music-player-sitar,Ravi Shankar,Ravi Shankar
+india-music-raga,hip hop,
+india-music-composer-tamil,Mozart,
+india-sports-football,Sunil Chhetri,Sunil Chhetri
+india-sports-boxing,Mary Kom,Mary Kom
+india-sports-women-cricket,Smriti Mandhana,Smriti Mandhana
+india-sports-chess,Praggnanandhaa,Rameshbabu Praggnanandhaa|Praggnanandhaa
+india-sports-badminton,PV Sindhu,P. V. Sindhu|Pusarla Venkata Sindhu
+india-sports-football,Lionel Messi,
+india-sports-women-cricket,Virat Kohli,
+india-sports-chess,Michael Jordan,
+india-lifestyle-software,TCS,Tata Consultancy Services
+india-lifestyle-bank,SBI,State Bank of India
+india-lifestyle-automotive,Tata Motors,Tata Motors|Tata Motors Limited
+india-lifestyle-newspaper,Dinamalar,Dinamalar
+india-lifestyle-university,Anna University,Anna University
+india-lifestyle-bus-company,TNSTC,Tamil Nadu State Transport Corporation
+india-lifestyle-bank,Marina Beach,
+india-lifestyle-university,Harvard University,
+india-lifestyle-automotive,Apple Inc,

@@ -1,0 +1,29 @@
+question_id,input,expected
+culture-mosques,Jama Masjid Delhi,"Jama Masjid Delhi|Jama Masjid, Delhi"
+religion-tamil-temples,Ramanathaswamy temple,Ramanathaswamy Temple|Ramanathaswamy Temple Rameswaram
+culture-harvest-festivals,Baisakhi,Baisakhi|Vaisakhi
+culture-mosques,St Paul's Cathedral,
+india-street-food,dabeli,Dabeli|Kutchi dabeli
+india-tamil-food,kothu parotta,Kothu Parotta|Kothu parotta
+india-kerala-food,appam,Appam
+india-street-food,raw rice,
+india-mountains,Doddabetta,Doddabetta|Doda Betta
+india-waterfalls,Jog Falls,Jog Falls|Gersoppa Falls
+india-airports,Trichy airport,Tiruchirappalli International Airport|Tiruchirappalli Airport
+india-dams,Hoover Dam,
+india-films-tamil,Anbe Sivam,Anbe Sivam
+india-films-malayalam,Kumbalangi Nights,Kumbalangi Nights
+india-film-director,Vetrimaaran,Vetrimaaran|Vetri Maaran
+india-films-tamil,Avatar,
+india-music-composer-tamil,GV Prakash,G. V. Prakash Kumar|G V Prakash Kumar
+india-music-raga,Shankarabharanam,Shankarabharanam|Sankarabharanam|Dheerasankarabharanam
+india-music-player-flute,Hariprasad Chaurasia,Hariprasad Chaurasia
+india-music-player-flute,Maradona,
+india-sports-shooting-occupation,Abhinav Bindra,Abhinav Bindra
+india-sports-chess,Vishy Anand,Viswanathan Anand
+india-sports-women-cricket,Mithali Raj,Mithali Raj
+india-sports-tennis,Usain Bolt,
+india-lifestyle-bank,HDFC Bank,HDFC Bank
+india-lifestyle-automotive,Mahindra and Mahindra,Mahindra & Mahindra|Mahindra and Mahindra|Mahindra & Mahindra Limited
+india-lifestyle-software,Infosys,Infosys|Infosys Limited
+india-lifestyle-bank,Manchester United,

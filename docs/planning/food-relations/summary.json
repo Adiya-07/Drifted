@@ -1,0 +1,643 @@
+{
+  "active_import": false,
+  "candidate_sha256": "d34ef78460f88f8af7d9dc2f7ba88a65b58fc5cc8bd0b40b0a67a295640b95de",
+  "claim_response_sha256": [
+    "4ca46afa510416991703f70ac27cdbedc9a521170889fb40587547dca5847daf",
+    "23c88b51c67d71428d0a085702b8a168143b54a539c71f7ca47307a8394d7454",
+    "7baf659927d8626630ade8d791dcaede6ef83199281603f76561b6ec38f1edfe",
+    "a43f13dd929c6dd5588ec2bcde564911073192e9ed9f57015ea9b06871ebeddb",
+    "3c1937c029dd5ab50847bab4d937a172f72ce78c46dd68c24d1b8292db49f803",
+    "2ba8077ea488e412c77ed939a16107546aa02e534dce66db2f833c79e4e2bd29",
+    "5b50ea1532512fc4d324e9636a6c902805c772d2ba11f6fb6683e4ce00059aab",
+    "4d1142d99c985ac000db80747e0b656afdb33bef3c3b9197bc4c87637536a05f"
+  ],
+  "collected_at_utc": "2026-12-28T12:46:13+00:00",
+  "entities_queried": 392,
+  "entities_with_at_least_one_relation": 373,
+  "food_candidate_ids_total": 392,
+  "label_response_sha256": [
+    "db2799ea75e4548b2615ac8552980760e93e3566bb7de62c0a0d5b495ab6048a",
+    "b575b8e390cb7db7627e8cd0b4a3720675ca6bc846bd30f0bc81b62a9260b8c0",
+    "5f9d4af99deb75c48d8669dad23ce999f74b831e63aae47158d6319ecfde46a5",
+    "81226772e7d1eeb2876f82894ce8a91c816c547f1c99f7833ca7d56ef382b1c7",
+    "9bbc54ed903838d7a2f6355a9be1d513c29a7b4c3d2c31fb4f5e3a81594ed083",
+    "2983c4c26e8eb94c4657bbcc538750ceeea2f1f64e141bd2c72a0eee6c311e7c",
+    "6cc3d53512e9ec1766a9423469733074ab7e7072edb9db04d1abec464eb89811"
+  ],
+  "license": "CC0",
+  "note": "Statement hints only. Cuisine is not exclusive nationality; parts/materials can be minor ingredients. Missing claims are not rejection evidence.",
+  "relation_counts": {
+    "classification": 306,
+    "cuisine": 71,
+    "listed_ingredient": 1,
+    "material": 369,
+    "origin": 320,
+    "part_or_component": 165
+  },
+  "requested_entity_cap": 500,
+  "schema_version": "india-source-candidates-v1",
+  "source": "https://www.wikidata.org/w/api.php",
+  "statement_count": 1232,
+  "top_relation_clusters": [
+    {
+      "candidate_count": 281,
+      "property": "P495",
+      "target_id": "wd:Q668",
+      "target_label": "India"
+    },
+    {
+      "candidate_count": 59,
+      "property": "P31",
+      "target_id": "wd:Q746549",
+      "target_label": "dish"
+    },
+    {
+      "candidate_count": 27,
+      "property": "P31",
+      "target_id": "wd:Q2095",
+      "target_label": "food"
+    },
+    {
+      "candidate_count": 26,
+      "property": "P31",
+      "target_id": "wd:Q749316",
+      "target_label": "snack"
+    },
+    {
+      "candidate_count": 25,
+      "property": "P31",
+      "target_id": "wd:Q5159627",
+      "target_label": "confectionery"
+    },
+    {
+      "candidate_count": 21,
+      "property": "P2012",
+      "target_id": "wd:Q192087",
+      "target_label": "Indian cuisine"
+    },
+    {
+      "candidate_count": 21,
+      "property": "P31",
+      "target_id": "wd:Q8195619",
+      "target_label": "human food"
+    },
+    {
+      "candidate_count": 20,
+      "property": "P186",
+      "target_id": "wd:Q5090",
+      "target_label": "rice"
+    },
+    {
+      "candidate_count": 17,
+      "property": "P31",
+      "target_id": "wd:Q182940",
+      "target_label": "dessert"
+    },
+    {
+      "candidate_count": 16,
+      "property": "P31",
+      "target_id": "wd:Q40050",
+      "target_label": "drink"
+    },
+    {
+      "candidate_count": 15,
+      "property": "P186",
+      "target_id": "wd:Q11002",
+      "target_label": "sugar"
+    },
+    {
+      "candidate_count": 14,
+      "property": "P527",
+      "target_id": "wd:Q5090",
+      "target_label": "rice"
+    },
+    {
+      "candidate_count": 12,
+      "property": "P186",
+      "target_id": "wd:Q8495",
+      "target_label": "milk"
+    },
+    {
+      "candidate_count": 11,
+      "property": "P186",
+      "target_id": "wd:Q1269205",
+      "target_label": "rice flour"
+    },
+    {
+      "candidate_count": 11,
+      "property": "P186",
+      "target_id": "wd:Q2249305",
+      "target_label": "wheat flour"
+    },
+    {
+      "candidate_count": 11,
+      "property": "P31",
+      "target_id": "wd:Q21976260",
+      "target_label": "rice dish"
+    },
+    {
+      "candidate_count": 10,
+      "property": "P186",
+      "target_id": "wd:Q864693",
+      "target_label": "chicken as food"
+    },
+    {
+      "candidate_count": 10,
+      "property": "P31",
+      "target_id": "wd:Q153584",
+      "target_label": "chaat"
+    },
+    {
+      "candidate_count": 9,
+      "property": "P186",
+      "target_id": "wd:Q10998",
+      "target_label": "potato"
+    },
+    {
+      "candidate_count": 9,
+      "property": "P186",
+      "target_id": "wd:Q323225",
+      "target_label": "ghee"
+    },
+    {
+      "candidate_count": 8,
+      "property": "P31",
+      "target_id": "wd:Q19861951",
+      "target_label": "type of food or dish"
+    },
+    {
+      "candidate_count": 8,
+      "property": "P527",
+      "target_id": "wd:Q11002",
+      "target_label": "sugar"
+    },
+    {
+      "candidate_count": 7,
+      "property": "P186",
+      "target_id": "wd:Q1148077",
+      "target_label": "jaggery"
+    },
+    {
+      "candidate_count": 7,
+      "property": "P31",
+      "target_id": "wd:Q2382369",
+      "target_label": "sweet dish"
+    },
+    {
+      "candidate_count": 7,
+      "property": "P495",
+      "target_id": "wd:Q902",
+      "target_label": "Bangladesh"
+    },
+    {
+      "candidate_count": 6,
+      "property": "P186",
+      "target_id": "wd:Q11004",
+      "target_label": "vegetable"
+    },
+    {
+      "candidate_count": 6,
+      "property": "P186",
+      "target_id": "wd:Q3342808",
+      "target_label": "coconut"
+    },
+    {
+      "candidate_count": 6,
+      "property": "P186",
+      "target_id": "wd:Q42527",
+      "target_label": "spice"
+    },
+    {
+      "candidate_count": 6,
+      "property": "P186",
+      "target_id": "wd:Q5094870",
+      "target_label": "chhena"
+    },
+    {
+      "candidate_count": 6,
+      "property": "P186",
+      "target_id": "wd:Q61505177",
+      "target_label": "lentil"
+    },
+    {
+      "candidate_count": 6,
+      "property": "P186",
+      "target_id": "wd:Q643419",
+      "target_label": "lamb meat"
+    },
+    {
+      "candidate_count": 6,
+      "property": "P186",
+      "target_id": "wd:Q651829",
+      "target_label": "besan"
+    },
+    {
+      "candidate_count": 6,
+      "property": "P527",
+      "target_id": "wd:Q1269205",
+      "target_label": "rice flour"
+    },
+    {
+      "candidate_count": 5,
+      "property": "P186",
+      "target_id": "wd:Q13317",
+      "target_label": "yogurt"
+    },
+    {
+      "candidate_count": 5,
+      "property": "P186",
+      "target_id": "wd:Q16587531",
+      "target_label": "potato"
+    },
+    {
+      "candidate_count": 5,
+      "property": "P186",
+      "target_id": "wd:Q21156930",
+      "target_label": "chickpea"
+    },
+    {
+      "candidate_count": 5,
+      "property": "P186",
+      "target_id": "wd:Q3406628",
+      "target_label": "onion"
+    },
+    {
+      "candidate_count": 5,
+      "property": "P186",
+      "target_id": "wd:Q36465",
+      "target_label": "flour"
+    },
+    {
+      "candidate_count": 5,
+      "property": "P186",
+      "target_id": "wd:Q381350",
+      "target_label": "semolina"
+    },
+    {
+      "candidate_count": 5,
+      "property": "P2012",
+      "target_id": "wd:Q2152857",
+      "target_label": "Kashmiri cuisine"
+    },
+    {
+      "candidate_count": 5,
+      "property": "P2012",
+      "target_id": "wd:Q5192776",
+      "target_label": "Karnataka cuisine"
+    },
+    {
+      "candidate_count": 5,
+      "property": "P31",
+      "target_id": "wd:Q666242",
+      "target_label": "flatbread"
+    },
+    {
+      "candidate_count": 5,
+      "property": "P495",
+      "target_id": "wd:Q843",
+      "target_label": "Pakistan"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P186",
+      "target_id": "wd:Q10990",
+      "target_label": "meat"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P186",
+      "target_id": "wd:Q11254",
+      "target_label": "table salt"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P186",
+      "target_id": "wd:Q14625808",
+      "target_label": "cardamom"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P186",
+      "target_id": "wd:Q152",
+      "target_label": "fish"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P186",
+      "target_id": "wd:Q165199",
+      "target_label": "chili pepper"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P186",
+      "target_id": "wd:Q20638126",
+      "target_label": "tomato"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P186",
+      "target_id": "wd:Q25434",
+      "target_label": "saffron"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P186",
+      "target_id": "wd:Q369447",
+      "target_label": "Vigna mungo"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P186",
+      "target_id": "wd:Q484447",
+      "target_label": "Vigna radiata"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P2012",
+      "target_id": "wd:Q7601803",
+      "target_label": "Maharashtrian cuisine"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P527",
+      "target_id": "wd:Q11004",
+      "target_label": "vegetable"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P527",
+      "target_id": "wd:Q1148077",
+      "target_label": "jaggery"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P527",
+      "target_id": "wd:Q3342808",
+      "target_label": "coconut"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P527",
+      "target_id": "wd:Q36465",
+      "target_label": "flour"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P527",
+      "target_id": "wd:Q42527",
+      "target_label": "spice"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P527",
+      "target_id": "wd:Q5094870",
+      "target_label": "chhena"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P527",
+      "target_id": "wd:Q61505177",
+      "target_label": "lentil"
+    },
+    {
+      "candidate_count": 4,
+      "property": "P527",
+      "target_id": "wd:Q8495",
+      "target_label": "milk"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P186",
+      "target_id": "wd:Q12533094",
+      "target_label": "eggplant"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P186",
+      "target_id": "wd:Q14566073",
+      "target_label": "mutton"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P186",
+      "target_id": "wd:Q15046077",
+      "target_label": "ginger"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P186",
+      "target_id": "wd:Q1987316",
+      "target_label": "maida flour"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P186",
+      "target_id": "wd:Q283",
+      "target_label": "water"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P186",
+      "target_id": "wd:Q37937",
+      "target_label": "sweet potato"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P186",
+      "target_id": "wd:Q9017517",
+      "target_label": "khoa"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P186",
+      "target_id": "wd:Q93189",
+      "target_label": "egg as food"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P2012",
+      "target_id": "wd:Q2732159",
+      "target_label": "Gujarati cuisine"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P2012",
+      "target_id": "wd:Q3595259",
+      "target_label": "Kerala cuisine"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P2012",
+      "target_id": "wd:Q4855470",
+      "target_label": "Bangladeshi cuisine"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P495",
+      "target_id": "wd:Q33296",
+      "target_label": "Mughal Empire"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P495",
+      "target_id": "wd:Q80338",
+      "target_label": "Bengal"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P527",
+      "target_id": "wd:Q154092",
+      "target_label": "puffed rice"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P527",
+      "target_id": "wd:Q283",
+      "target_label": "water"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P527",
+      "target_id": "wd:Q381350",
+      "target_label": "semolina"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P527",
+      "target_id": "wd:Q47469439",
+      "target_label": "dahi"
+    },
+    {
+      "candidate_count": 3,
+      "property": "P527",
+      "target_id": "wd:Q651829",
+      "target_label": "besan"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q1058410",
+      "target_label": "prawn"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q1139389",
+      "target_label": "dal"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q145909",
+      "target_label": "legume"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q165308",
+      "target_label": "pumpkin"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q184357",
+      "target_label": "almond"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q192628",
+      "target_label": "beef"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q2007388",
+      "target_label": "poppy seed"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q23900272",
+      "target_label": "cauliflower"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q34007",
+      "target_label": "Cashew"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q4817854",
+      "target_label": "atta"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q523224",
+      "target_label": "cooked rice"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q841779",
+      "target_label": "coconut milk"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P186",
+      "target_id": "wd:Q918148",
+      "target_label": "papad"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P2012",
+      "target_id": "wd:Q2721553",
+      "target_label": "Telugu cuisine"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P2012",
+      "target_id": "wd:Q3595662",
+      "target_label": "North Indian cuisine"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P2012",
+      "target_id": "wd:Q3954967",
+      "target_label": "cuisine of Odisha"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P31",
+      "target_id": "wd:Q15075508",
+      "target_label": "beer brand"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P31",
+      "target_id": "wd:Q16323605",
+      "target_label": "food brand"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P31",
+      "target_id": "wd:Q1778821",
+      "target_label": "cuisine"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P31",
+      "target_id": "wd:Q1940734",
+      "target_label": "single malt whisky"
+    },
+    {
+      "candidate_count": 2,
+      "property": "P31",
+      "target_id": "wd:Q25403900",
+      "target_label": "food ingredient"
+    }
+  ]
+}

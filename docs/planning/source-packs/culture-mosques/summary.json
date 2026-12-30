@@ -1,0 +1,46 @@
+{
+  "active_import": false,
+  "ambiguous_keys": 1,
+  "candidate_sha256": "5ebbc7cf268e3e37ac9a5dd7247179191f8805aaada0b39a0a5ff01c1a58b5ba",
+  "collected_at_utc": "2026-12-28T12:32:15+00:00",
+  "entity_endpoint": "https://www.wikidata.org/w/api.php",
+  "entity_response_sha256": [
+    "a3d3fbc79d7834b327971f4263748b50d70c3a6a2f76ce3d4abde581989648d9",
+    "733f3c55aaac135e0c05bcc1bd8426315173f925ec67ced0c6fa7f99c74c2792",
+    "b220f3a774fa2b1c623aaa3bca7bbc5bb6f6ad28386371a55efe7f9b0c3c0813"
+  ],
+  "exhaustive": false,
+  "exported_entities": 147,
+  "language_label_counts": {
+    "as": 5,
+    "bn": 50,
+    "en": 147,
+    "gu": 1,
+    "hi": 19,
+    "kn": 1,
+    "ml": 6,
+    "mr": 4,
+    "or": 1,
+    "pa": 3,
+    "ta": 9,
+    "te": 14,
+    "ur": 23
+  },
+  "license": "CC0",
+  "limit_reached": true,
+  "missing_english_labels": [
+    "Q12497287",
+    "Q13057356",
+    "Q131194850"
+  ],
+  "normalized_keys": 384,
+  "query": "SELECT DISTINCT ?item WHERE { ?item wdt:P17 wd:Q668; wdt:P31 wd:Q32815. } ORDER BY ?item LIMIT 150",
+  "query_response_sha256": "eceb74d487b8b543eb71488b5382c73b588c232db4d2a5772474695ef8772ea7",
+  "recipe": "culture-mosques",
+  "requested_limit": 150,
+  "returned_ids": 150,
+  "schema_version": "india-source-candidates-v1",
+  "scope_hint": "Indian items explicitly typed as mosques; check building, age, and location",
+  "source": "https://query.wikidata.org/sparql",
+  "theme": "culture"
+}

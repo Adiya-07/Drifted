@@ -1,0 +1,172 @@
+{"aliases": ["Adlam script"], "name": "Adlam", "question": "scripts", "record_id": "Adlm", "source": "unicode"}
+{"aliases": ["Caucasian Albanian script"], "name": "Caucasian Albanian", "question": "scripts", "record_id": "Aghb", "source": "unicode"}
+{"aliases": ["Ahom script"], "name": "Ahom", "question": "scripts", "record_id": "Ahom", "source": "unicode"}
+{"aliases": ["Arabic script"], "name": "Arabic", "question": "scripts", "record_id": "Arab", "source": "unicode"}
+{"aliases": ["Imperial Aramaic script"], "name": "Imperial Aramaic", "question": "scripts", "record_id": "Armi", "source": "unicode"}
+{"aliases": ["Armenian script"], "name": "Armenian", "question": "scripts", "record_id": "Armn", "source": "unicode"}
+{"aliases": ["Avestan script"], "name": "Avestan", "question": "scripts", "record_id": "Avst", "source": "unicode"}
+{"aliases": ["Balinese script"], "name": "Balinese", "question": "scripts", "record_id": "Bali", "source": "unicode"}
+{"aliases": ["Bamum script"], "name": "Bamum", "question": "scripts", "record_id": "Bamu", "source": "unicode"}
+{"aliases": ["Bassa Vah script"], "name": "Bassa Vah", "question": "scripts", "record_id": "Bass", "source": "unicode"}
+{"aliases": ["Batak script"], "name": "Batak", "question": "scripts", "record_id": "Batk", "source": "unicode"}
+{"aliases": ["Bengali script"], "name": "Bengali", "question": "scripts", "record_id": "Beng", "source": "unicode"}
+{"aliases": ["Beria Erfe script"], "name": "Beria Erfe", "question": "scripts", "record_id": "Berf", "source": "unicode"}
+{"aliases": ["Bhaiksuki script"], "name": "Bhaiksuki", "question": "scripts", "record_id": "Bhks", "source": "unicode"}
+{"aliases": ["Bopomofo script"], "name": "Bopomofo", "question": "scripts", "record_id": "Bopo", "source": "unicode"}
+{"aliases": ["Brahmi script"], "name": "Brahmi", "question": "scripts", "record_id": "Brah", "source": "unicode"}
+{"aliases": ["Braille script"], "name": "Braille", "question": "scripts", "record_id": "Brai", "source": "unicode"}
+{"aliases": ["Buginese script"], "name": "Buginese", "question": "scripts", "record_id": "Bugi", "source": "unicode"}
+{"aliases": ["Buhid script"], "name": "Buhid", "question": "scripts", "record_id": "Buhd", "source": "unicode"}
+{"aliases": ["Chakma script"], "name": "Chakma", "question": "scripts", "record_id": "Cakm", "source": "unicode"}
+{"aliases": ["Canadian Aboriginal script"], "name": "Canadian Aboriginal", "question": "scripts", "record_id": "Cans", "source": "unicode"}
+{"aliases": ["Carian script"], "name": "Carian", "question": "scripts", "record_id": "Cari", "source": "unicode"}
+{"aliases": ["Cham script"], "name": "Cham", "question": "scripts", "record_id": "Cham", "source": "unicode"}
+{"aliases": ["Cherokee script"], "name": "Cherokee", "question": "scripts", "record_id": "Cher", "source": "unicode"}
+{"aliases": ["Chorasmian script"], "name": "Chorasmian", "question": "scripts", "record_id": "Chrs", "source": "unicode"}
+{"aliases": ["Coptic script"], "name": "Coptic", "question": "scripts", "record_id": "Copt", "source": "unicode"}
+{"aliases": ["Cypro Minoan script"], "name": "Cypro Minoan", "question": "scripts", "record_id": "Cpmn", "source": "unicode"}
+{"aliases": ["Cypriot script"], "name": "Cypriot", "question": "scripts", "record_id": "Cprt", "source": "unicode"}
+{"aliases": ["Cyrillic script"], "name": "Cyrillic", "question": "scripts", "record_id": "Cyrl", "source": "unicode"}
+{"aliases": ["Devanagari script"], "name": "Devanagari", "question": "scripts", "record_id": "Deva", "source": "unicode"}
+{"aliases": ["Dives Akuru script"], "name": "Dives Akuru", "question": "scripts", "record_id": "Diak", "source": "unicode"}
+{"aliases": ["Dogra script"], "name": "Dogra", "question": "scripts", "record_id": "Dogr", "source": "unicode"}
+{"aliases": ["Deseret script"], "name": "Deseret", "question": "scripts", "record_id": "Dsrt", "source": "unicode"}
+{"aliases": ["Duployan script"], "name": "Duployan", "question": "scripts", "record_id": "Dupl", "source": "unicode"}
+{"aliases": ["Egyptian Hieroglyphs script"], "name": "Egyptian Hieroglyphs", "question": "scripts", "record_id": "Egyp", "source": "unicode"}
+{"aliases": ["Elbasan script"], "name": "Elbasan", "question": "scripts", "record_id": "Elba", "source": "unicode"}
+{"aliases": ["Elymaic script"], "name": "Elymaic", "question": "scripts", "record_id": "Elym", "source": "unicode"}
+{"aliases": ["Ethiopic script"], "name": "Ethiopic", "question": "scripts", "record_id": "Ethi", "source": "unicode"}
+{"aliases": ["Garay script"], "name": "Garay", "question": "scripts", "record_id": "Gara", "source": "unicode"}
+{"aliases": ["Georgian script"], "name": "Georgian", "question": "scripts", "record_id": "Geor", "source": "unicode"}
+{"aliases": ["Glagolitic script"], "name": "Glagolitic", "question": "scripts", "record_id": "Glag", "source": "unicode"}
+{"aliases": ["Gunjala Gondi script"], "name": "Gunjala Gondi", "question": "scripts", "record_id": "Gong", "source": "unicode"}
+{"aliases": ["Masaram Gondi script"], "name": "Masaram Gondi", "question": "scripts", "record_id": "Gonm", "source": "unicode"}
+{"aliases": ["Gothic script"], "name": "Gothic", "question": "scripts", "record_id": "Goth", "source": "unicode"}
+{"aliases": ["Grantha script"], "name": "Grantha", "question": "scripts", "record_id": "Gran", "source": "unicode"}
+{"aliases": ["Greek script"], "name": "Greek", "question": "scripts", "record_id": "Grek", "source": "unicode"}
+{"aliases": ["Gujarati script"], "name": "Gujarati", "question": "scripts", "record_id": "Gujr", "source": "unicode"}
+{"aliases": ["Gurung Khema script"], "name": "Gurung Khema", "question": "scripts", "record_id": "Gukh", "source": "unicode"}
+{"aliases": ["Gurmukhi script"], "name": "Gurmukhi", "question": "scripts", "record_id": "Guru", "source": "unicode"}
+{"aliases": ["Hangul script"], "name": "Hangul", "question": "scripts", "record_id": "Hang", "source": "unicode"}
+{"aliases": ["Han script"], "name": "Han", "question": "scripts", "record_id": "Hani", "source": "unicode"}
+{"aliases": ["Hanunoo script"], "name": "Hanunoo", "question": "scripts", "record_id": "Hano", "source": "unicode"}
+{"aliases": ["Hatran script"], "name": "Hatran", "question": "scripts", "record_id": "Hatr", "source": "unicode"}
+{"aliases": ["Hebrew script"], "name": "Hebrew", "question": "scripts", "record_id": "Hebr", "source": "unicode"}
+{"aliases": ["Hiragana script"], "name": "Hiragana", "question": "scripts", "record_id": "Hira", "source": "unicode"}
+{"aliases": ["Anatolian Hieroglyphs script"], "name": "Anatolian Hieroglyphs", "question": "scripts", "record_id": "Hluw", "source": "unicode"}
+{"aliases": ["Pahawh Hmong script"], "name": "Pahawh Hmong", "question": "scripts", "record_id": "Hmng", "source": "unicode"}
+{"aliases": ["Nyiakeng Puachue Hmong script"], "name": "Nyiakeng Puachue Hmong", "question": "scripts", "record_id": "Hmnp", "source": "unicode"}
+{"aliases": ["Old Hungarian script"], "name": "Old Hungarian", "question": "scripts", "record_id": "Hung", "source": "unicode"}
+{"aliases": ["Old Italic script"], "name": "Old Italic", "question": "scripts", "record_id": "Ital", "source": "unicode"}
+{"aliases": ["Javanese script"], "name": "Javanese", "question": "scripts", "record_id": "Java", "source": "unicode"}
+{"aliases": ["Kayah Li script"], "name": "Kayah Li", "question": "scripts", "record_id": "Kali", "source": "unicode"}
+{"aliases": ["Katakana script"], "name": "Katakana", "question": "scripts", "record_id": "Kana", "source": "unicode"}
+{"aliases": ["Kawi script"], "name": "Kawi", "question": "scripts", "record_id": "Kawi", "source": "unicode"}
+{"aliases": ["Kharoshthi script"], "name": "Kharoshthi", "question": "scripts", "record_id": "Khar", "source": "unicode"}
+{"aliases": ["Khmer script"], "name": "Khmer", "question": "scripts", "record_id": "Khmr", "source": "unicode"}
+{"aliases": ["Khojki script"], "name": "Khojki", "question": "scripts", "record_id": "Khoj", "source": "unicode"}
+{"aliases": ["Khitan Small Script script"], "name": "Khitan Small Script", "question": "scripts", "record_id": "Kits", "source": "unicode"}
+{"aliases": ["Kannada script"], "name": "Kannada", "question": "scripts", "record_id": "Knda", "source": "unicode"}
+{"aliases": ["Kirat Rai script"], "name": "Kirat Rai", "question": "scripts", "record_id": "Krai", "source": "unicode"}
+{"aliases": ["Kaithi script"], "name": "Kaithi", "question": "scripts", "record_id": "Kthi", "source": "unicode"}
+{"aliases": ["Tai Tham script"], "name": "Tai Tham", "question": "scripts", "record_id": "Lana", "source": "unicode"}
+{"aliases": ["Lao script"], "name": "Lao", "question": "scripts", "record_id": "Laoo", "source": "unicode"}
+{"aliases": ["Latin script"], "name": "Latin", "question": "scripts", "record_id": "Latn", "source": "unicode"}
+{"aliases": ["Lepcha script"], "name": "Lepcha", "question": "scripts", "record_id": "Lepc", "source": "unicode"}
+{"aliases": ["Limbu script"], "name": "Limbu", "question": "scripts", "record_id": "Limb", "source": "unicode"}
+{"aliases": ["Linear A script"], "name": "Linear A", "question": "scripts", "record_id": "Lina", "source": "unicode"}
+{"aliases": ["Linear B script"], "name": "Linear B", "question": "scripts", "record_id": "Linb", "source": "unicode"}
+{"aliases": ["Lisu script"], "name": "Lisu", "question": "scripts", "record_id": "Lisu", "source": "unicode"}
+{"aliases": ["Lycian script"], "name": "Lycian", "question": "scripts", "record_id": "Lyci", "source": "unicode"}
+{"aliases": ["Lydian script"], "name": "Lydian", "question": "scripts", "record_id": "Lydi", "source": "unicode"}
+{"aliases": ["Mahajani script"], "name": "Mahajani", "question": "scripts", "record_id": "Mahj", "source": "unicode"}
+{"aliases": ["Makasar script"], "name": "Makasar", "question": "scripts", "record_id": "Maka", "source": "unicode"}
+{"aliases": ["Mandaic script"], "name": "Mandaic", "question": "scripts", "record_id": "Mand", "source": "unicode"}
+{"aliases": ["Manichaean script"], "name": "Manichaean", "question": "scripts", "record_id": "Mani", "source": "unicode"}
+{"aliases": ["Marchen script"], "name": "Marchen", "question": "scripts", "record_id": "Marc", "source": "unicode"}
+{"aliases": ["Medefaidrin script"], "name": "Medefaidrin", "question": "scripts", "record_id": "Medf", "source": "unicode"}
+{"aliases": ["Mende Kikakui script"], "name": "Mende Kikakui", "question": "scripts", "record_id": "Mend", "source": "unicode"}
+{"aliases": ["Meroitic Cursive script"], "name": "Meroitic Cursive", "question": "scripts", "record_id": "Merc", "source": "unicode"}
+{"aliases": ["Meroitic Hieroglyphs script"], "name": "Meroitic Hieroglyphs", "question": "scripts", "record_id": "Mero", "source": "unicode"}
+{"aliases": ["Malayalam script"], "name": "Malayalam", "question": "scripts", "record_id": "Mlym", "source": "unicode"}
+{"aliases": ["Modi script"], "name": "Modi", "question": "scripts", "record_id": "Modi", "source": "unicode"}
+{"aliases": ["Mongolian script"], "name": "Mongolian", "question": "scripts", "record_id": "Mong", "source": "unicode"}
+{"aliases": ["Mro script"], "name": "Mro", "question": "scripts", "record_id": "Mroo", "source": "unicode"}
+{"aliases": ["Meetei Mayek script"], "name": "Meetei Mayek", "question": "scripts", "record_id": "Mtei", "source": "unicode"}
+{"aliases": ["Multani script"], "name": "Multani", "question": "scripts", "record_id": "Mult", "source": "unicode"}
+{"aliases": ["Myanmar script"], "name": "Myanmar", "question": "scripts", "record_id": "Mymr", "source": "unicode"}
+{"aliases": ["Nag Mundari script"], "name": "Nag Mundari", "question": "scripts", "record_id": "Nagm", "source": "unicode"}
+{"aliases": ["Nandinagari script"], "name": "Nandinagari", "question": "scripts", "record_id": "Nand", "source": "unicode"}
+{"aliases": ["Old North Arabian script"], "name": "Old North Arabian", "question": "scripts", "record_id": "Narb", "source": "unicode"}
+{"aliases": ["Nabataean script"], "name": "Nabataean", "question": "scripts", "record_id": "Nbat", "source": "unicode"}
+{"aliases": ["Newa script"], "name": "Newa", "question": "scripts", "record_id": "Newa", "source": "unicode"}
+{"aliases": ["Nko script"], "name": "Nko", "question": "scripts", "record_id": "Nkoo", "source": "unicode"}
+{"aliases": ["Nushu script"], "name": "Nushu", "question": "scripts", "record_id": "Nshu", "source": "unicode"}
+{"aliases": ["Ogham script"], "name": "Ogham", "question": "scripts", "record_id": "Ogam", "source": "unicode"}
+{"aliases": ["Ol Chiki script"], "name": "Ol Chiki", "question": "scripts", "record_id": "Olck", "source": "unicode"}
+{"aliases": ["Ol Onal script"], "name": "Ol Onal", "question": "scripts", "record_id": "Onao", "source": "unicode"}
+{"aliases": ["Old Turkic script"], "name": "Old Turkic", "question": "scripts", "record_id": "Orkh", "source": "unicode"}
+{"aliases": ["Oriya script"], "name": "Oriya", "question": "scripts", "record_id": "Orya", "source": "unicode"}
+{"aliases": ["Osage script"], "name": "Osage", "question": "scripts", "record_id": "Osge", "source": "unicode"}
+{"aliases": ["Osmanya script"], "name": "Osmanya", "question": "scripts", "record_id": "Osma", "source": "unicode"}
+{"aliases": ["Old Uyghur script"], "name": "Old Uyghur", "question": "scripts", "record_id": "Ougr", "source": "unicode"}
+{"aliases": ["Palmyrene script"], "name": "Palmyrene", "question": "scripts", "record_id": "Palm", "source": "unicode"}
+{"aliases": ["Pau Cin Hau script"], "name": "Pau Cin Hau", "question": "scripts", "record_id": "Pauc", "source": "unicode"}
+{"aliases": ["Old Permic script"], "name": "Old Permic", "question": "scripts", "record_id": "Perm", "source": "unicode"}
+{"aliases": ["Phags Pa script"], "name": "Phags Pa", "question": "scripts", "record_id": "Phag", "source": "unicode"}
+{"aliases": ["Inscriptional Pahlavi script"], "name": "Inscriptional Pahlavi", "question": "scripts", "record_id": "Phli", "source": "unicode"}
+{"aliases": ["Psalter Pahlavi script"], "name": "Psalter Pahlavi", "question": "scripts", "record_id": "Phlp", "source": "unicode"}
+{"aliases": ["Phoenician script"], "name": "Phoenician", "question": "scripts", "record_id": "Phnx", "source": "unicode"}
+{"aliases": ["Miao script"], "name": "Miao", "question": "scripts", "record_id": "Plrd", "source": "unicode"}
+{"aliases": ["Inscriptional Parthian script"], "name": "Inscriptional Parthian", "question": "scripts", "record_id": "Prti", "source": "unicode"}
+{"aliases": ["Rejang script"], "name": "Rejang", "question": "scripts", "record_id": "Rjng", "source": "unicode"}
+{"aliases": ["Hanifi Rohingya script"], "name": "Hanifi Rohingya", "question": "scripts", "record_id": "Rohg", "source": "unicode"}
+{"aliases": ["Runic script"], "name": "Runic", "question": "scripts", "record_id": "Runr", "source": "unicode"}
+{"aliases": ["Samaritan script"], "name": "Samaritan", "question": "scripts", "record_id": "Samr", "source": "unicode"}
+{"aliases": ["Old South Arabian script"], "name": "Old South Arabian", "question": "scripts", "record_id": "Sarb", "source": "unicode"}
+{"aliases": ["Saurashtra script"], "name": "Saurashtra", "question": "scripts", "record_id": "Saur", "source": "unicode"}
+{"aliases": ["SignWriting script"], "name": "SignWriting", "question": "scripts", "record_id": "Sgnw", "source": "unicode"}
+{"aliases": ["Shavian script"], "name": "Shavian", "question": "scripts", "record_id": "Shaw", "source": "unicode"}
+{"aliases": ["Sharada script"], "name": "Sharada", "question": "scripts", "record_id": "Shrd", "source": "unicode"}
+{"aliases": ["Siddham script"], "name": "Siddham", "question": "scripts", "record_id": "Sidd", "source": "unicode"}
+{"aliases": ["Sidetic script"], "name": "Sidetic", "question": "scripts", "record_id": "Sidt", "source": "unicode"}
+{"aliases": ["Khudawadi script"], "name": "Khudawadi", "question": "scripts", "record_id": "Sind", "source": "unicode"}
+{"aliases": ["Sinhala script"], "name": "Sinhala", "question": "scripts", "record_id": "Sinh", "source": "unicode"}
+{"aliases": ["Sogdian script"], "name": "Sogdian", "question": "scripts", "record_id": "Sogd", "source": "unicode"}
+{"aliases": ["Old Sogdian script"], "name": "Old Sogdian", "question": "scripts", "record_id": "Sogo", "source": "unicode"}
+{"aliases": ["Sora Sompeng script"], "name": "Sora Sompeng", "question": "scripts", "record_id": "Sora", "source": "unicode"}
+{"aliases": ["Soyombo script"], "name": "Soyombo", "question": "scripts", "record_id": "Soyo", "source": "unicode"}
+{"aliases": ["Sundanese script"], "name": "Sundanese", "question": "scripts", "record_id": "Sund", "source": "unicode"}
+{"aliases": ["Sunuwar script"], "name": "Sunuwar", "question": "scripts", "record_id": "Sunu", "source": "unicode"}
+{"aliases": ["Syloti Nagri script"], "name": "Syloti Nagri", "question": "scripts", "record_id": "Sylo", "source": "unicode"}
+{"aliases": ["Syriac script"], "name": "Syriac", "question": "scripts", "record_id": "Syrc", "source": "unicode"}
+{"aliases": ["Tagbanwa script"], "name": "Tagbanwa", "question": "scripts", "record_id": "Tagb", "source": "unicode"}
+{"aliases": ["Takri script"], "name": "Takri", "question": "scripts", "record_id": "Takr", "source": "unicode"}
+{"aliases": ["Tai Le script"], "name": "Tai Le", "question": "scripts", "record_id": "Tale", "source": "unicode"}
+{"aliases": ["New Tai Lue script"], "name": "New Tai Lue", "question": "scripts", "record_id": "Talu", "source": "unicode"}
+{"aliases": ["Tamil script"], "name": "Tamil", "question": "scripts", "record_id": "Taml", "source": "unicode"}
+{"aliases": ["Tangut script"], "name": "Tangut", "question": "scripts", "record_id": "Tang", "source": "unicode"}
+{"aliases": ["Tai Viet script"], "name": "Tai Viet", "question": "scripts", "record_id": "Tavt", "source": "unicode"}
+{"aliases": ["Tai Yo script"], "name": "Tai Yo", "question": "scripts", "record_id": "Tayo", "source": "unicode"}
+{"aliases": ["Telugu script"], "name": "Telugu", "question": "scripts", "record_id": "Telu", "source": "unicode"}
+{"aliases": ["Tifinagh script"], "name": "Tifinagh", "question": "scripts", "record_id": "Tfng", "source": "unicode"}
+{"aliases": ["Tagalog script"], "name": "Tagalog", "question": "scripts", "record_id": "Tglg", "source": "unicode"}
+{"aliases": ["Thaana script"], "name": "Thaana", "question": "scripts", "record_id": "Thaa", "source": "unicode"}
+{"aliases": ["Thai script"], "name": "Thai", "question": "scripts", "record_id": "Thai", "source": "unicode"}
+{"aliases": ["Tibetan script"], "name": "Tibetan", "question": "scripts", "record_id": "Tibt", "source": "unicode"}
+{"aliases": ["Tirhuta script"], "name": "Tirhuta", "question": "scripts", "record_id": "Tirh", "source": "unicode"}
+{"aliases": ["Tangsa script"], "name": "Tangsa", "question": "scripts", "record_id": "Tnsa", "source": "unicode"}
+{"aliases": ["Todhri script"], "name": "Todhri", "question": "scripts", "record_id": "Todr", "source": "unicode"}
+{"aliases": ["Tolong Siki script"], "name": "Tolong Siki", "question": "scripts", "record_id": "Tols", "source": "unicode"}
+{"aliases": ["Toto script"], "name": "Toto", "question": "scripts", "record_id": "Toto", "source": "unicode"}
+{"aliases": ["Tulu Tigalari script"], "name": "Tulu Tigalari", "question": "scripts", "record_id": "Tutg", "source": "unicode"}
+{"aliases": ["Ugaritic script"], "name": "Ugaritic", "question": "scripts", "record_id": "Ugar", "source": "unicode"}
+{"aliases": ["Vai script"], "name": "Vai", "question": "scripts", "record_id": "Vaii", "source": "unicode"}
+{"aliases": ["Vithkuqi script"], "name": "Vithkuqi", "question": "scripts", "record_id": "Vith", "source": "unicode"}
+{"aliases": ["Warang Citi script"], "name": "Warang Citi", "question": "scripts", "record_id": "Wara", "source": "unicode"}
+{"aliases": ["Wancho script"], "name": "Wancho", "question": "scripts", "record_id": "Wcho", "source": "unicode"}
+{"aliases": ["Old Persian script"], "name": "Old Persian", "question": "scripts", "record_id": "Xpeo", "source": "unicode"}
+{"aliases": ["Cuneiform script"], "name": "Cuneiform", "question": "scripts", "record_id": "Xsux", "source": "unicode"}
+{"aliases": ["Yezidi script"], "name": "Yezidi", "question": "scripts", "record_id": "Yezi", "source": "unicode"}
+{"aliases": ["Yi script"], "name": "Yi", "question": "scripts", "record_id": "Yiii", "source": "unicode"}
+{"aliases": ["Zanabazar Square script"], "name": "Zanabazar Square", "question": "scripts", "record_id": "Zanb", "source": "unicode"}

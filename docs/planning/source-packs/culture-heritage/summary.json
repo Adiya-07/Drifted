@@ -1,0 +1,41 @@
+{
+  "active_import": false,
+  "ambiguous_keys": 6,
+  "candidate_sha256": "b45a238759f26c9a209931b349315df6f56792d4e8c2fd9ac3f651666e991ecb",
+  "collected_at_utc": "2026-12-28T12:31:55+00:00",
+  "entity_endpoint": "https://www.wikidata.org/w/api.php",
+  "entity_response_sha256": [
+    "836bc3a0fe0b3595158cc82435929c4787803abbb617d07c3d1d512542c49f22",
+    "42189fe5e1a118fb21a5e69e54dfef3e5fcca94f3734d35d8efef79a727cbf7b"
+  ],
+  "exhaustive": false,
+  "exported_entities": 57,
+  "language_label_counts": {
+    "as": 47,
+    "bn": 48,
+    "en": 57,
+    "gu": 33,
+    "hi": 53,
+    "kn": 37,
+    "ml": 47,
+    "mr": 47,
+    "or": 25,
+    "pa": 35,
+    "ta": 47,
+    "te": 53,
+    "ur": 49
+  },
+  "license": "CC0",
+  "limit_reached": false,
+  "missing_english_labels": [],
+  "normalized_keys": 924,
+  "query": "SELECT DISTINCT ?item WHERE { ?item wdt:P17 wd:Q668; wdt:P1435 wd:Q9259. } ORDER BY ?item LIMIT 150",
+  "query_response_sha256": "b008ae69de4c06a325ba88ebf8068d01a8b249e4d34db44a1057eb5b05bf9695",
+  "recipe": "culture-heritage",
+  "requested_limit": 150,
+  "returned_ids": 57,
+  "schema_version": "india-source-candidates-v1",
+  "scope_hint": "Indian World Heritage designation candidates; cultural category/component must be independently checked",
+  "source": "https://query.wikidata.org/sparql",
+  "theme": "culture"
+}

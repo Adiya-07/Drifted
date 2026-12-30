@@ -455,3 +455,29 @@ button:disabled{cursor:default;opacity:.56}
 @media(prefers-reduced-motion:reduce){.theme-card{transition:none}.theme-card:hover:not(:disabled){transform:none}}
 
 .stage[data-screen="end"] .menu-panel{left:auto;right:0}
+
+.explore-pools{display:flex;gap:.65rem;margin:1rem 0 .5rem;flex-wrap:wrap}
+.explore-pools button{font:inherit;font-weight:700;color:inherit;background:#10283d;border:1px solid #376174;border-radius:999px;padding:.65rem 1.15rem;cursor:pointer}
+.explore-pools button[aria-pressed="true"]{background:#b1f2e9;color:#0c2533;border-color:#b1f2e9}
+.explore-pools button:disabled{opacity:.65;cursor:wait}
+
+/* Two clear routes into the game, within the original surface scene. */
+.intro .cta{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:570px;margin:auto}
+.home-dive{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:10px;border-radius:14px;padding:20px 22px;min-width:0;min-height:150px;border:1px solid #ffffff50;transition:transform .18s,box-shadow .18s}
+.home-dive strong{font:700 clamp(24px,4vw,30px)/1.1 var(--display);letter-spacing:-.025em}
+.home-dive small{font:13px/1.45 var(--sans);white-space:normal}
+.daily-entry{color:#152b39;background:linear-gradient(140deg,#ffd89e,#f5ab67);box-shadow:0 10px 32px #0d263c44}
+.explore-entry{color:#f0f7f5;background:linear-gradient(135deg,#143f53e8,#0c293be8);border-color:#8ed7d98c}
+.home-dive .entry-action{margin-top:auto;font-size:13px;font-weight:700}
+.home-dive:hover:not(:disabled){transform:translateY(-3px);box-shadow:0 12px 35px #061a2d66}
+.explore-pools{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
+.explore-pools button{display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-align:left;padding:15px 18px;border-radius:11px}
+.explore-pools button strong{font-size:19px}
+.explore-pools button small{font-size:12px;font-weight:400}
+@media(max-width:480px){.intro .cta{grid-template-columns:1fr;max-width:330px;gap:10px}.home-dive{min-height:110px;padding:14px 18px;gap:6px}.intro{transform:none}.explore-pools button{padding:12px}.explore-pools button small{font-size:11px}}
+.duel-choice,.duel-result{display:flex;align-items:center;gap:12px;padding:14px 18px;border:1px solid #487783;border-radius:12px;background:#092334;color:#cffdf4}
+.duel-choice{cursor:pointer}
+.duel-choice input{accent-color:#48f5cf;width:20px;height:20px;flex:none}
+.duel-result{justify-content:center;color:#ffd489;font-weight:700}
+#s-pass{text-align:center;margin-block:auto}
+#pass-start{background:#ffbd60;color:#092334}

@@ -1,0 +1,2013 @@
+{
+  "schema": "wordnet-food-review-v1",
+  "source": "https://github.com/globalwordnet/english-wordnet/blob/main/src/yaml/noun.food.yaml",
+  "blob_sha1": "953e1f0e94b6177eaa423e8dbb2ede6d75df2b62",
+  "raw_sha256": "ee8a038454b171dff98ae54f49da415193e87354d5893d650596cd0552760b71",
+  "licence": "CC-BY-4.0 + Princeton WordNet License",
+  "rows": [
+    {
+      "question": "p4-breads",
+      "synset": "07697100-n",
+      "path": [
+        "07697100-n",
+        "07695101-n"
+      ],
+      "members": [
+        "caraway seed bread"
+      ],
+      "selected": [
+        "caraway seed bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07698697-n",
+      "path": [
+        "07698697-n",
+        "07695101-n"
+      ],
+      "members": [
+        "gluten bread"
+      ],
+      "selected": [
+        "gluten bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07701766-n",
+      "path": [
+        "07701766-n",
+        "07701475-n",
+        "07695101-n"
+      ],
+      "members": [
+        "Jewish rye bread",
+        "Jewish rye"
+      ],
+      "selected": [
+        "Jewish rye bread",
+        "Jewish rye"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07701947-n",
+      "path": [
+        "07701947-n",
+        "07701475-n",
+        "07695101-n"
+      ],
+      "members": [
+        "limpa"
+      ],
+      "selected": [
+        "limpa"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07702044-n",
+      "path": [
+        "07702044-n",
+        "07701475-n",
+        "07695101-n"
+      ],
+      "members": [
+        "Swedish rye bread",
+        "Swedish rye"
+      ],
+      "selected": [
+        "Swedish rye bread",
+        "Swedish rye"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07700683-n",
+      "path": [
+        "07700683-n",
+        "07700345-n",
+        "07695101-n"
+      ],
+      "members": [
+        "banana bread"
+      ],
+      "selected": [
+        "banana bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07700776-n",
+      "path": [
+        "07700776-n",
+        "07700345-n",
+        "07695101-n"
+      ],
+      "members": [
+        "date bread"
+      ],
+      "selected": [
+        "date bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07700863-n",
+      "path": [
+        "07700863-n",
+        "07700345-n",
+        "07695101-n"
+      ],
+      "members": [
+        "date-nut bread"
+      ],
+      "selected": [
+        "date-nut bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07700963-n",
+      "path": [
+        "07700963-n",
+        "07700345-n",
+        "07695101-n"
+      ],
+      "members": [
+        "nut bread"
+      ],
+      "selected": [
+        "nut bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07701144-n",
+      "path": [
+        "07701144-n",
+        "07700345-n",
+        "07695101-n"
+      ],
+      "members": [
+        "Irish soda bread"
+      ],
+      "selected": [
+        "Irish soda bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07703214-n",
+      "path": [
+        "07703214-n",
+        "07702956-n",
+        "07695101-n"
+      ],
+      "members": [
+        "French bread"
+      ],
+      "selected": [
+        "French bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07703371-n",
+      "path": [
+        "07703371-n",
+        "07702956-n",
+        "07695101-n"
+      ],
+      "members": [
+        "Italian bread"
+      ],
+      "selected": [
+        "Italian bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07699010-n",
+      "path": [
+        "07699010-n",
+        "07698369-n",
+        "07695101-n"
+      ],
+      "members": [
+        "flatbrod"
+      ],
+      "selected": [
+        "flatbrod"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07698784-n",
+      "path": [
+        "07698784-n",
+        "07698061-n",
+        "07695101-n"
+      ],
+      "members": [
+        "graham bread"
+      ],
+      "selected": [
+        "graham bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07697009-n",
+      "path": [
+        "07697009-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "tea bread"
+      ],
+      "selected": [
+        "tea bread"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07705764-n",
+      "path": [
+        "07705764-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "frankfurter bun",
+        "hotdog bun"
+      ],
+      "selected": [
+        "frankfurter bun",
+        "hotdog bun"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07705897-n",
+      "path": [
+        "07705897-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "hamburger bun",
+        "hamburger roll"
+      ],
+      "selected": [
+        "hamburger bun",
+        "hamburger roll"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07707608-n",
+      "path": [
+        "07707608-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "soft roll"
+      ],
+      "selected": [
+        "soft roll"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07707699-n",
+      "path": [
+        "07707699-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "kaiser roll"
+      ],
+      "selected": [
+        "kaiser roll"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07707859-n",
+      "path": [
+        "07707859-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "Parker House roll"
+      ],
+      "selected": [
+        "Parker House roll"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07707993-n",
+      "path": [
+        "07707993-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "clover-leaf roll"
+      ],
+      "selected": [
+        "clover-leaf roll"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07708150-n",
+      "path": [
+        "07708150-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "onion roll"
+      ],
+      "selected": [
+        "onion roll"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07709634-n",
+      "path": [
+        "07709634-n",
+        "07709470-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "onion bagel"
+      ],
+      "selected": [
+        "onion bagel"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07706982-n",
+      "path": [
+        "07706982-n",
+        "07708359-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "cross bun",
+        "hot cross bun"
+      ],
+      "selected": [
+        "hot cross bun",
+        "cross bun"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07708793-n",
+      "path": [
+        "07708793-n",
+        "07708359-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "cinnamon roll",
+        "cinnamon bun",
+        "cinnamon snail"
+      ],
+      "selected": [
+        "cinnamon roll",
+        "cinnamon bun"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07708262-n",
+      "path": [
+        "07708262-n",
+        "07708150-n",
+        "07696677-n",
+        "07695101-n"
+      ],
+      "members": [
+        "bialy",
+        "bialystoker"
+      ],
+      "selected": [
+        "bialy",
+        "bialystoker"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07702465-n",
+      "path": [
+        "07702465-n",
+        "07695101-n"
+      ],
+      "members": [
+        "sour bread",
+        "sourdough bread"
+      ],
+      "selected": [
+        "sourdough bread"
+      ],
+      "existing_target": "Sourdough"
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07697195-n",
+      "path": [
+        "07697195-n",
+        "07695101-n"
+      ],
+      "members": [
+        "challah",
+        "hallah"
+      ],
+      "selected": [
+        "hallah"
+      ],
+      "existing_target": "Challah"
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07699909-n",
+      "path": [
+        "07699909-n",
+        "07695101-n"
+      ],
+      "members": [
+        "matzo",
+        "matzoh",
+        "matzah",
+        "unleavened bread"
+      ],
+      "selected": [
+        "matzoh",
+        "matzah"
+      ],
+      "existing_target": "Matzo"
+    },
+    {
+      "question": "p4-breads",
+      "synset": "07699362-n",
+      "path": [
+        "07699362-n",
+        "07698369-n",
+        "07695101-n"
+      ],
+      "members": [
+        "pita",
+        "pocket bread"
+      ],
+      "selected": [
+        "pocket bread"
+      ],
+      "existing_target": "Pita"
+    },
+    {
+      "question": "p6-cheeses",
+      "synset": "07867617-n",
+      "path": [
+        "07867617-n",
+        "07866305-n"
+      ],
+      "members": [
+        "triple cream",
+        "triple creme"
+      ],
+      "selected": [
+        "triple cream",
+        "triple creme"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p6-cheeses",
+      "synset": "07867419-n",
+      "path": [
+        "07867419-n",
+        "07867274-n",
+        "07866305-n"
+      ],
+      "members": [
+        "double cream"
+      ],
+      "selected": [
+        "double cream"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p6-cheeses",
+      "synset": "07869536-n",
+      "path": [
+        "07869536-n",
+        "07866305-n"
+      ],
+      "members": [
+        "goat cheese",
+        "chevre"
+      ],
+      "selected": [
+        "chevre"
+      ],
+      "existing_target": "Goat cheese"
+    },
+    {
+      "question": "p6-cheeses",
+      "synset": "07869624-n",
+      "path": [
+        "07869624-n",
+        "07866305-n"
+      ],
+      "members": [
+        "Gouda",
+        "Gouda cheese"
+      ],
+      "selected": [
+        "Gouda cheese"
+      ],
+      "existing_target": "Gouda"
+    },
+    {
+      "question": "p6-cheeses",
+      "synset": "07870958-n",
+      "path": [
+        "07870958-n",
+        "07870789-n",
+        "07866305-n"
+      ],
+      "members": [
+        "Emmenthal",
+        "Emmental",
+        "Emmenthaler",
+        "Emmentaler"
+      ],
+      "selected": [
+        "Emmentaler",
+        "Emmenthaler"
+      ],
+      "existing_target": "Emmental"
+    },
+    {
+      "question": "p6-cheeses",
+      "synset": "07870431-n",
+      "path": [
+        "07870431-n",
+        "07866305-n"
+      ],
+      "members": [
+        "quark cheese",
+        "quark"
+      ],
+      "selected": [
+        "quark"
+      ],
+      "existing_target": "Quark cheese"
+    },
+    {
+      "question": "p7-cakes",
+      "synset": "07645507-n",
+      "path": [
+        "07645507-n",
+        "07645406-n",
+        "07644479-n"
+      ],
+      "members": [
+        "baba au rhum",
+        "rum baba"
+      ],
+      "selected": [
+        "baba au rhum",
+        "rum baba"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p7-cakes",
+      "synset": "07649249-n",
+      "path": [
+        "07649249-n",
+        "07644479-n"
+      ],
+      "members": [
+        "petit four"
+      ],
+      "selected": [
+        "petit four"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p7-cakes",
+      "synset": "07657679-n",
+      "path": [
+        "07657679-n",
+        "07644479-n"
+      ],
+      "members": [
+        "rock cake"
+      ],
+      "selected": [
+        "rock cake"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p7-cakes",
+      "synset": "07648124-n",
+      "path": [
+        "07648124-n",
+        "07647646-n",
+        "07644479-n"
+      ],
+      "members": [
+        "Madeira cake",
+        "Madeira sponge"
+      ],
+      "selected": [
+        "Madeira sponge"
+      ],
+      "existing_target": "Madeira cake"
+    },
+    {
+      "question": "p6-pasta-shapes",
+      "synset": "07717460-n",
+      "path": [
+        "07717460-n",
+        "07717938-n",
+        "07714660-n"
+      ],
+      "members": [
+        "gnocchi"
+      ],
+      "selected": [
+        "gnocchi"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p6-pasta-shapes",
+      "synset": "07715175-n",
+      "path": [
+        "07715175-n",
+        "07714660-n"
+      ],
+      "members": [
+        "farfalle",
+        "bowtie pasta"
+      ],
+      "selected": [
+        "bowtie pasta"
+      ],
+      "existing_target": "Farfalle"
+    },
+    {
+      "question": "p6-pasta-shapes",
+      "synset": "07716284-n",
+      "path": [
+        "07716284-n",
+        "07714660-n"
+      ],
+      "members": [
+        "linguine",
+        "linguini"
+      ],
+      "selected": [
+        "linguini"
+      ],
+      "existing_target": "Linguine"
+    },
+    {
+      "question": "p6-pasta-shapes",
+      "synset": "07716383-n",
+      "path": [
+        "07716383-n",
+        "07714660-n"
+      ],
+      "members": [
+        "fettuccine",
+        "fettuccini"
+      ],
+      "selected": [
+        "fettuccini"
+      ],
+      "existing_target": "Fettuccine"
+    },
+    {
+      "question": "p6-pasta-shapes",
+      "synset": "07716798-n",
+      "path": [
+        "07716798-n",
+        "07714660-n"
+      ],
+      "members": [
+        "lasagna",
+        "lasagne"
+      ],
+      "selected": [
+        "lasagne"
+      ],
+      "existing_target": "Lasagna"
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07846666-n",
+      "path": [
+        "07846666-n",
+        "07845388-n"
+      ],
+      "members": [
+        "hard sauce"
+      ],
+      "selected": [
+        "hard sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07846817-n",
+      "path": [
+        "07846817-n",
+        "07845388-n"
+      ],
+      "members": [
+        "horseradish sauce",
+        "sauce Albert"
+      ],
+      "selected": [
+        "horseradish sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07847797-n",
+      "path": [
+        "07847797-n",
+        "07845388-n"
+      ],
+      "members": [
+        "marchand de vin",
+        "mushroom wine sauce"
+      ],
+      "selected": [
+        "marchand de vin"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07848178-n",
+      "path": [
+        "07848178-n",
+        "07845388-n"
+      ],
+      "members": [
+        "peach sauce"
+      ],
+      "selected": [
+        "peach sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07848283-n",
+      "path": [
+        "07848283-n",
+        "07845388-n"
+      ],
+      "members": [
+        "apricot sauce"
+      ],
+      "selected": [
+        "apricot sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07851897-n",
+      "path": [
+        "07851897-n",
+        "07845388-n"
+      ],
+      "members": [
+        "bourguignon",
+        "bourguignon sauce",
+        "Burgundy sauce"
+      ],
+      "selected": [
+        "bourguignon sauce",
+        "Burgundy sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07852432-n",
+      "path": [
+        "07852432-n",
+        "07845388-n"
+      ],
+      "members": [
+        "Chinese brown sauce",
+        "brown sauce"
+      ],
+      "selected": [
+        "Chinese brown sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07854209-n",
+      "path": [
+        "07854209-n",
+        "07845388-n"
+      ],
+      "members": [
+        "spaghetti sauce",
+        "pasta sauce"
+      ],
+      "selected": [
+        "spaghetti sauce",
+        "pasta sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07855031-n",
+      "path": [
+        "07855031-n",
+        "07845388-n"
+      ],
+      "members": [
+        "Nantua",
+        "shrimp sauce"
+      ],
+      "selected": [
+        "Nantua"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07855148-n",
+      "path": [
+        "07855148-n",
+        "07845388-n"
+      ],
+      "members": [
+        "Hungarian sauce",
+        "paprika sauce"
+      ],
+      "selected": [
+        "Hungarian sauce",
+        "paprika sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07855569-n",
+      "path": [
+        "07855569-n",
+        "07845388-n"
+      ],
+      "members": [
+        "Smitane"
+      ],
+      "selected": [
+        "Smitane"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07855840-n",
+      "path": [
+        "07855840-n",
+        "07845388-n"
+      ],
+      "members": [
+        "Lyonnaise sauce",
+        "brown onion sauce"
+      ],
+      "selected": [
+        "Lyonnaise sauce",
+        "brown onion sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07856100-n",
+      "path": [
+        "07856100-n",
+        "07845388-n"
+      ],
+      "members": [
+        "allemande",
+        "allemande sauce"
+      ],
+      "selected": [
+        "allemande sauce",
+        "allemande"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07856280-n",
+      "path": [
+        "07856280-n",
+        "07845388-n"
+      ],
+      "members": [
+        "poulette"
+      ],
+      "selected": [
+        "poulette"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07856371-n",
+      "path": [
+        "07856371-n",
+        "07845388-n"
+      ],
+      "members": [
+        "curry sauce"
+      ],
+      "selected": [
+        "curry sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07886710-n",
+      "path": [
+        "07886710-n",
+        "07845388-n"
+      ],
+      "members": [
+        "Newburg sauce"
+      ],
+      "selected": [
+        "Newburg sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07846962-n",
+      "path": [
+        "07846962-n",
+        "07854209-n",
+        "07845388-n"
+      ],
+      "members": [
+        "bolognese pasta sauce"
+      ],
+      "selected": [
+        "bolognese pasta sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07847243-n",
+      "path": [
+        "07847243-n",
+        "07854209-n",
+        "07845388-n"
+      ],
+      "members": [
+        "tomato sauce"
+      ],
+      "selected": [
+        "tomato sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07852707-n",
+      "path": [
+        "07852707-n",
+        "07853338-n",
+        "07845388-n"
+      ],
+      "members": [
+        "cheese sauce"
+      ],
+      "selected": [
+        "cheese sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07853521-n",
+      "path": [
+        "07853521-n",
+        "07853338-n",
+        "07845388-n"
+      ],
+      "members": [
+        "cream sauce"
+      ],
+      "selected": [
+        "cream sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07853606-n",
+      "path": [
+        "07853606-n",
+        "07852707-n",
+        "07853338-n",
+        "07845388-n"
+      ],
+      "members": [
+        "Mornay sauce"
+      ],
+      "selected": [
+        "Mornay sauce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07848568-n",
+      "path": [
+        "07848568-n",
+        "07845388-n"
+      ],
+      "members": [
+        "ravigote",
+        "ravigotte"
+      ],
+      "selected": [
+        "ravigotte"
+      ],
+      "existing_target": "Ravigote"
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07856496-n",
+      "path": [
+        "07856496-n",
+        "07845388-n"
+      ],
+      "members": [
+        "Worcester sauce",
+        "Worcestershire",
+        "Worcestershire sauce"
+      ],
+      "selected": [
+        "Worcester sauce"
+      ],
+      "existing_target": "Worcestershire sauce"
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07738411-n",
+      "path": [
+        "07738411-n",
+        "07737962-n",
+        "07723196-n"
+      ],
+      "members": [
+        "Vidalia onion"
+      ],
+      "selected": [
+        "Vidalia onion"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07738508-n",
+      "path": [
+        "07738508-n",
+        "07737962-n",
+        "07723196-n"
+      ],
+      "members": [
+        "Spanish onion"
+      ],
+      "selected": [
+        "Spanish onion"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07734416-n",
+      "path": [
+        "07734416-n",
+        "07734217-n",
+        "07723196-n"
+      ],
+      "members": [
+        "gherkin"
+      ],
+      "selected": [
+        "gherkin"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07733155-n",
+      "path": [
+        "07733155-n",
+        "07732815-n",
+        "07731306-n",
+        "07723196-n"
+      ],
+      "members": [
+        "acorn squash"
+      ],
+      "selected": [
+        "acorn squash"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07733459-n",
+      "path": [
+        "07733459-n",
+        "07732815-n",
+        "07731306-n",
+        "07723196-n"
+      ],
+      "members": [
+        "hubbard squash"
+      ],
+      "selected": [
+        "hubbard squash"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07733603-n",
+      "path": [
+        "07733603-n",
+        "07732815-n",
+        "07731306-n",
+        "07723196-n"
+      ],
+      "members": [
+        "turban squash"
+      ],
+      "selected": [
+        "turban squash"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07733940-n",
+      "path": [
+        "07733940-n",
+        "07732815-n",
+        "07731306-n",
+        "07723196-n"
+      ],
+      "members": [
+        "cushaw"
+      ],
+      "selected": [
+        "cushaw"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07733813-n",
+      "path": [
+        "07733813-n",
+        "07733603-n",
+        "07732815-n",
+        "07731306-n",
+        "07723196-n"
+      ],
+      "members": [
+        "buttercup squash"
+      ],
+      "selected": [
+        "buttercup squash"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07731779-n",
+      "path": [
+        "07731779-n",
+        "07731466-n",
+        "07731306-n",
+        "07723196-n"
+      ],
+      "members": [
+        "yellow squash"
+      ],
+      "selected": [
+        "yellow squash"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07732249-n",
+      "path": [
+        "07732249-n",
+        "07731466-n",
+        "07731306-n",
+        "07723196-n"
+      ],
+      "members": [
+        "marrow",
+        "vegetable marrow"
+      ],
+      "selected": [
+        "marrow",
+        "vegetable marrow"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07732394-n",
+      "path": [
+        "07732394-n",
+        "07731466-n",
+        "07731306-n",
+        "07723196-n"
+      ],
+      "members": [
+        "cocozelle"
+      ],
+      "selected": [
+        "cocozelle"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07731152-n",
+      "path": [
+        "07731152-n",
+        "07729140-n",
+        "07723196-n"
+      ],
+      "members": [
+        "broccoli rabe",
+        "broccoli raab"
+      ],
+      "selected": [
+        "broccoli rabe",
+        "broccoli raab"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07730640-n",
+      "path": [
+        "07730640-n",
+        "07730316-n",
+        "07729640-n",
+        "07729140-n",
+        "07723196-n"
+      ],
+      "members": [
+        "savoy cabbage",
+        "savoy"
+      ],
+      "selected": [
+        "savoy cabbage",
+        "savoy"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07734803-n",
+      "path": [
+        "07734803-n",
+        "07726028-n",
+        "07723196-n"
+      ],
+      "members": [
+        "Jerusalem artichoke",
+        "sunchoke"
+      ],
+      "selected": [
+        "Jerusalem artichoke",
+        "sunchoke"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07751270-n",
+      "path": [
+        "07751270-n",
+        "07751028-n",
+        "07726028-n",
+        "07723196-n"
+      ],
+      "members": [
+        "scorzonera",
+        "black salsify"
+      ],
+      "selected": [
+        "scorzonera",
+        "black salsify"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07735829-n",
+      "path": [
+        "07735829-n",
+        "07735584-n",
+        "07726028-n",
+        "07723196-n"
+      ],
+      "members": [
+        "sugar beet"
+      ],
+      "selected": [
+        "sugar beet"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07750159-n",
+      "path": [
+        "07750159-n",
+        "07749993-n",
+        "07725752-n",
+        "07723196-n"
+      ],
+      "members": [
+        "beefsteak tomato"
+      ],
+      "selected": [
+        "beefsteak tomato"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07750393-n",
+      "path": [
+        "07750393-n",
+        "07750268-n",
+        "07749993-n",
+        "07725752-n",
+        "07723196-n"
+      ],
+      "members": [
+        "plum tomato"
+      ],
+      "selected": [
+        "plum tomato"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07737423-n",
+      "path": [
+        "07737423-n",
+        "07737201-n",
+        "07737070-n",
+        "07736187-n",
+        "07725752-n",
+        "07723196-n"
+      ],
+      "members": [
+        "jalapeno",
+        "jalapeno pepper"
+      ],
+      "selected": [
+        "jalapeno",
+        "jalapeno pepper"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07736940-n",
+      "path": [
+        "07736940-n",
+        "07736360-n",
+        "07736187-n",
+        "07725752-n",
+        "07723196-n"
+      ],
+      "members": [
+        "pimento",
+        "pimiento"
+      ],
+      "selected": [
+        "pimento",
+        "pimiento"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07752232-n",
+      "path": [
+        "07752232-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "turnip greens"
+      ],
+      "selected": [
+        "turnip greens"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07740564-n",
+      "path": [
+        "07740564-n",
+        "07739075-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "celtuce"
+      ],
+      "selected": [
+        "celtuce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07748981-n",
+      "path": [
+        "07748981-n",
+        "07748723-n",
+        "07739075-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "garden cress"
+      ],
+      "selected": [
+        "garden cress"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07749100-n",
+      "path": [
+        "07749100-n",
+        "07748723-n",
+        "07739075-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "winter cress"
+      ],
+      "selected": [
+        "winter cress"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07747743-n",
+      "path": [
+        "07747743-n",
+        "07747563-n",
+        "07739075-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "Belgian endive",
+        "French endive",
+        "witloof"
+      ],
+      "selected": [
+        "Belgian endive",
+        "witloof"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07739498-n",
+      "path": [
+        "07739498-n",
+        "07739304-n",
+        "07739075-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "butterhead lettuce"
+      ],
+      "selected": [
+        "butterhead lettuce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07740014-n",
+      "path": [
+        "07740014-n",
+        "07739304-n",
+        "07739075-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "crisphead lettuce",
+        "iceberg lettuce",
+        "iceberg"
+      ],
+      "selected": [
+        "iceberg lettuce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07740237-n",
+      "path": [
+        "07740237-n",
+        "07739304-n",
+        "07739075-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "cos",
+        "cos lettuce",
+        "romaine",
+        "romaine lettuce"
+      ],
+      "selected": [
+        "romaine lettuce",
+        "cos lettuce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07740399-n",
+      "path": [
+        "07740399-n",
+        "07739304-n",
+        "07739075-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "leaf lettuce",
+        "loose-leaf lettuce"
+      ],
+      "selected": [
+        "leaf lettuce",
+        "loose-leaf lettuce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07739823-n",
+      "path": [
+        "07739823-n",
+        "07739498-n",
+        "07739304-n",
+        "07739075-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "Bibb lettuce"
+      ],
+      "selected": [
+        "Bibb lettuce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07739918-n",
+      "path": [
+        "07739918-n",
+        "07739498-n",
+        "07739304-n",
+        "07739075-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "Boston lettuce"
+      ],
+      "selected": [
+        "Boston lettuce"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07735501-n",
+      "path": [
+        "07735501-n",
+        "07735182-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "alfalfa sprout"
+      ],
+      "selected": [
+        "alfalfa sprout"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07730193-n",
+      "path": [
+        "07730193-n",
+        "07729640-n",
+        "07729140-n",
+        "07723196-n"
+      ],
+      "members": [
+        "bok choy",
+        "bok choi"
+      ],
+      "selected": [
+        "bok choi"
+      ],
+      "existing_target": "Bok choy"
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07749543-n",
+      "path": [
+        "07749543-n",
+        "07729140-n",
+        "07723196-n"
+      ],
+      "members": [
+        "kohlrabi",
+        "turnip cabbage"
+      ],
+      "selected": [
+        "turnip cabbage"
+      ],
+      "existing_target": "Kohlrabi"
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07752063-n",
+      "path": [
+        "07752063-n",
+        "07751779-n",
+        "07726028-n",
+        "07723196-n"
+      ],
+      "members": [
+        "rutabaga",
+        "swede",
+        "swedish turnip",
+        "yellow turnip"
+      ],
+      "selected": [
+        "yellow turnip"
+      ],
+      "existing_target": "Rutabaga"
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07736022-n",
+      "path": [
+        "07736022-n",
+        "07725078-n",
+        "07723196-n"
+      ],
+      "members": [
+        "chard",
+        "Swiss chard",
+        "spinach beet",
+        "leaf beet"
+      ],
+      "selected": [
+        "leaf beet"
+      ],
+      "existing_target": "Swiss chard"
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07750531-n",
+      "path": [
+        "07750531-n",
+        "07725752-n",
+        "07723196-n"
+      ],
+      "members": [
+        "tomatillo",
+        "husk tomato",
+        "Mexican husk tomato"
+      ],
+      "selected": [
+        "husk tomato",
+        "Mexican husk tomato"
+      ],
+      "existing_target": "Tomatillo"
+    },
+    {
+      "question": "casual-vegetables",
+      "synset": "07833847-n",
+      "path": [
+        "07833847-n",
+        "07723196-n"
+      ],
+      "members": [
+        "fennel",
+        "Florence fennel",
+        "finocchio"
+      ],
+      "selected": [
+        "finocchio",
+        "Florence fennel"
+      ],
+      "existing_target": "Fennel bulb"
+    },
+    {
+      "question": "p4-pulses",
+      "synset": "07742362-n",
+      "path": [
+        "07742362-n",
+        "07741352-n",
+        "07724543-n"
+      ],
+      "members": [
+        "field pea"
+      ],
+      "selected": [
+        "field pea"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-pulses",
+      "synset": "07740921-n",
+      "path": [
+        "07740921-n",
+        "07740688-n",
+        "07724543-n"
+      ],
+      "members": [
+        "goa bean"
+      ],
+      "selected": [
+        "goa bean"
+      ],
+      "existing_target": "Winged bean"
+    },
+    {
+      "question": "p4-pulses",
+      "synset": "07741765-n",
+      "path": [
+        "07741765-n",
+        "07741507-n",
+        "07741352-n",
+        "07724543-n"
+      ],
+      "members": [
+        "snow pea",
+        "sugar pea"
+      ],
+      "selected": [
+        "snow pea"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-pulses",
+      "synset": "07741864-n",
+      "path": [
+        "07741864-n",
+        "07741507-n",
+        "07741352-n",
+        "07724543-n"
+      ],
+      "members": [
+        "sugar snap pea"
+      ],
+      "selected": [
+        "sugar snap pea"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "p4-pulses",
+      "synset": "07743434-n",
+      "path": [
+        "07743434-n",
+        "07742772-n",
+        "07740688-n",
+        "07724543-n"
+      ],
+      "members": [
+        "black bean",
+        "turtle bean"
+      ],
+      "selected": [
+        "turtle bean"
+      ],
+      "existing_target": "Black bean"
+    },
+    {
+      "question": "p4-pulses",
+      "synset": "07741018-n",
+      "path": [
+        "07741018-n",
+        "07740688-n",
+        "07724543-n"
+      ],
+      "members": [
+        "mung bean",
+        "mung",
+        "green bean",
+        "green gram",
+        "golden gram",
+        "moong",
+        "mash bean",
+        "munggo",
+        "monggo",
+        "green soy"
+      ],
+      "selected": [
+        "golden gram",
+        "mash bean",
+        "munggo",
+        "monggo"
+      ],
+      "existing_target": "Green gram"
+    },
+    {
+      "question": "casual-spices-herbs",
+      "synset": "07828022-n",
+      "path": [
+        "07828022-n",
+        "07827392-n"
+      ],
+      "members": [
+        "fines herbes"
+      ],
+      "selected": [
+        "fines herbes"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-spices-herbs",
+      "synset": "07833575-n",
+      "path": [
+        "07833575-n",
+        "07827392-n"
+      ],
+      "members": [
+        "costmary"
+      ],
+      "selected": [
+        "costmary"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-spices-herbs",
+      "synset": "07837083-n",
+      "path": [
+        "07837083-n",
+        "07836790-n",
+        "07827392-n"
+      ],
+      "members": [
+        "winter savory",
+        "winter savoury"
+      ],
+      "selected": [
+        "winter savory",
+        "winter savoury"
+      ],
+      "existing_target": null
+    },
+    {
+      "question": "casual-spices-herbs",
+      "synset": "07836936-n",
+      "path": [
+        "07836936-n",
+        "07836790-n",
+        "07827392-n"
+      ],
+      "members": [
+        "summer savory",
+        "summer savoury"
+      ],
+      "selected": [
+        "summer savoury"
+      ],
+      "existing_target": "Savory"
+    },
+    {
+      "question": "p4-sauces",
+      "synset": "07854417-n",
+      "path": [
+        "07854417-n",
+        "07854209-n",
+        "07845388-n"
+      ],
+      "members": [
+        "marinara"
+      ],
+      "selected": [
+        "marinara"
+      ],
+      "existing_target": null,
+      "editorial_aliases": [
+        "marinara sauce"
+      ]
+    }
+  ]
+}

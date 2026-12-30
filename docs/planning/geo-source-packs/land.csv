@@ -1,0 +1,405 @@
+question_id,entity_id,canonical,alias_candidates,source_name,source_ascii,feature_code,country_code,admin1_code,modified,source_url,source_license,locator,review_status
+india-mountains,gn:11691327,Agam Pahar,Agam Pahār,Agam Pahār,Agam Pahar,T.MT,IN,21,2024-01-06,https://www.geonames.org/11691327,CC-BY-4.0,IN.txt GeoNames 11691327; T.MT,source_checked_candidate
+india-mountains,gn:1279281,Agastya Malai,,Agastya Malai,Agastya Malai,T.MT,IN,25,2020-05-19,https://www.geonames.org/1279281,CC-BY-4.0,IN.txt GeoNames 1279281; T.MT,source_checked_candidate
+india-mountains,gn:8021148,Alakjhari Pahar,Alakjhāri Pahār,Alakjhāri Pahār,Alakjhari Pahar,T.MT,IN,03,2024-01-06,https://www.geonames.org/8021148,CC-BY-4.0,IN.txt GeoNames 8021148; T.MT,source_checked_candidate
+india-mountains,gn:1278690,Anai Mudi,,Anai Mudi,Anai Mudi,T.MT,IN,13,2024-01-06,https://www.geonames.org/1278690,CC-BY-4.0,IN.txt GeoNames 1278690; T.MT,source_checked_candidate
+india-mountains,gn:11277107,Bagarapet,,Bagarapet,Bagarapet,T.MT,IN,02,2024-01-06,https://www.geonames.org/11277107,CC-BY-4.0,IN.txt GeoNames 11277107; T.MT,source_checked_candidate
+india-mountains,gn:10704600,Banbasi,Banbāsī,Banbāsī,Banbasi,T.MT,IN,37,2024-01-07,https://www.geonames.org/10704600,CC-BY-4.0,IN.txt GeoNames 10704600; T.MT,source_checked_candidate
+india-mountains,gn:11626141,Baragaon,,Baragaon,Baragaon,T.MT,IN,38,2024-01-07,https://www.geonames.org/11626141,CC-BY-4.0,IN.txt GeoNames 11626141; T.MT,source_checked_candidate
+india-mountains,gn:10168296,Baral,Barāl,Barāl,Baral,T.MT,IN,10,2016-02-11,https://www.geonames.org/10168296,CC-BY-4.0,IN.txt GeoNames 10168296; T.MT,source_checked_candidate
+india-mountains,gn:1430224,Batrai Gala,Batrāi Gāla,Batrāi Gāla,Batrai Gala,T.MT,IN,12,2024-01-06,https://www.geonames.org/1430224,CC-BY-4.0,IN.txt GeoNames 1430224; T.MT,source_checked_candidate
+india-mountains,gn:1415756,Batta Kaiyar,,Batta Kaiyar,Batta Kaiyar,T.MT,IN,52,2020-05-13,https://www.geonames.org/1415756,CC-BY-4.0,IN.txt GeoNames 1415756; T.MT,source_checked_candidate
+india-mountains,gn:10938246,Bhandecho-tembo,,Bhandecho-tembo,Bhandecho-tembo,T.MT,IN,33,2024-01-06,https://www.geonames.org/10938246,CC-BY-4.0,IN.txt GeoNames 10938246; T.MT,source_checked_candidate
+india-mountains,gn:10744362,Bihi,Bihī,Bihī,Bihi,T.MT,IN,38,2024-01-07,https://www.geonames.org/10744362,CC-BY-4.0,IN.txt GeoNames 10744362; T.MT,source_checked_candidate
+india-mountains,gn:1275413,Blue Mountain,,Blue Mountain,Blue Mountain,T.MT,IN,31,2024-01-06,https://www.geonames.org/1275413,CC-BY-4.0,IN.txt GeoNames 1275413; T.MT,source_checked_candidate
+india-mountains,gn:11623927,Burudhani,Burudhāni,Burudhāni,Burudhani,T.MT,IN,21,2024-01-06,https://www.geonames.org/11623927,CC-BY-4.0,IN.txt GeoNames 11623927; T.MT,source_checked_candidate
+india-mountains,gn:1274665,Changabang,,Changabang,Changabang,T.MT,IN,39,2024-01-07,https://www.geonames.org/1274665,CC-BY-4.0,IN.txt GeoNames 1274665; T.MT,source_checked_candidate
+india-mountains,gn:1274448,Chelliatoka Peak,Chelliātoka Peak,Chelliātoka Peak,Chelliatoka Peak,T.MT,IN,21,2024-01-06,https://www.geonames.org/1274448,CC-BY-4.0,IN.txt GeoNames 1274448; T.MT,source_checked_candidate
+india-mountains,gn:1272894,Dhar,Dhār,Dhār,Dhar,T.MT,IN,35,2024-01-06,https://www.geonames.org/1272894,CC-BY-4.0,IN.txt GeoNames 1272894; T.MT,source_checked_candidate
+india-mountains,gn:1272475,Doda Betta,,Doda Betta,Doda Betta,T.MT,IN,25,2024-01-06,https://www.geonames.org/1272475,CC-BY-4.0,IN.txt GeoNames 1272475; T.MT,source_checked_candidate
+india-mountains,gn:1283427,Domekhan,Domekhāṅ,Domekhāṅ,Domekhan,T.PK,IN,29,2024-01-06,https://www.geonames.org/1283427,CC-BY-4.0,IN.txt GeoNames 1283427; T.PK,source_checked_candidate
+india-mountains,gn:1462581,Gir Bhakar,Gir Bhākar,Gir Bhākar,Gir Bhakar,T.MT,IN,24,2024-01-06,https://www.geonames.org/1462581,CC-BY-4.0,IN.txt GeoNames 1462581; T.MT,source_checked_candidate
+india-mountains,gn:1271169,Girnar,Girnār,Girnār,Girnar,T.MT,IN,09,2024-01-06,https://www.geonames.org/1271169,CC-BY-4.0,IN.txt GeoNames 1271169; T.MT,source_checked_candidate
+india-mountains,gn:10717702,Hatidhar,Hātidhār,Hātidhār,Hatidhar,T.MT,IN,11,2024-01-06,https://www.geonames.org/10717702,CC-BY-4.0,IN.txt GeoNames 10717702; T.MT,source_checked_candidate
+india-mountains,gn:1270010,Hkayam Bum,,Hkayam Bum,Hkayam Bum,T.MT,IN,17,2024-01-06,https://www.geonames.org/1270010,CC-BY-4.0,IN.txt GeoNames 1270010; T.MT,source_checked_candidate
+india-mountains,gn:1269718,Innagluru,Innāglūru,Innāglūru,Innagluru,T.MT,IN,02,2024-01-06,https://www.geonames.org/1269718,CC-BY-4.0,IN.txt GeoNames 1269718; T.MT,source_checked_candidate
+india-mountains,gn:1269214,Japvo,Jāpvo,Jāpvo,Japvo,T.MT,IN,17,2020-06-10,https://www.geonames.org/1269214,CC-BY-4.0,IN.txt GeoNames 1269214; T.MT,source_checked_candidate
+india-mountains,gn:1269194,Jari Mura,Jāri Mura,Jāri Mura,Jari Mura,T.MT,IN,26,2024-01-06,https://www.geonames.org/1269194,CC-BY-4.0,IN.txt GeoNames 1269194; T.MT,source_checked_candidate
+india-mountains,gn:1268828,Jongsong Peak,,Jongsong Peak,Jongsong Peak,T.PK,IN,29,2023-09-23,https://www.geonames.org/1268828,CC-BY-4.0,IN.txt GeoNames 1268828; T.PK,source_checked_candidate
+india-mountains,gn:1268747,Kabbal Durga,Kabbāl Durga,Kabbāl Durga,Kabbal Durga,T.MT,IN,19,2024-01-06,https://www.geonames.org/1268747,CC-BY-4.0,IN.txt GeoNames 1268747; T.MT,source_checked_candidate
+india-mountains,gn:10747080,Kailash,Kailāsh,Kailāsh,Kailash,T.MT,IN,11,2024-01-06,https://www.geonames.org/10747080,CC-BY-4.0,IN.txt GeoNames 10747080; T.MT,source_checked_candidate
+india-mountains,gn:1268440,Kaldurg,Kāldurg,Kāldurg,Kaldurg,T.MT,IN,16,2024-01-06,https://www.geonames.org/1268440,CC-BY-4.0,IN.txt GeoNames 1268440; T.MT,source_checked_candidate
+india-mountains,gn:1268235,Kamet,Kāmet,Kāmet,Kamet,T.MT,IN,39,2024-01-07,https://www.geonames.org/1268235,CC-BY-4.0,IN.txt GeoNames 1268235; T.MT,source_checked_candidate
+india-mountains,gn:1268079,Kanggardo Rize,Kanggardo Rizê,Kanggardo Rizê,Kanggardo Rize,T.MT,IN,00,2024-05-17,https://www.geonames.org/1268079,CC-BY-4.0,IN.txt GeoNames 1268079; T.MT,source_checked_candidate
+india-mountains,gn:1267707,Karnala,Karnāla,Karnāla,Karnala,T.PK,IN,16,2024-01-06,https://www.geonames.org/1267707,CC-BY-4.0,IN.txt GeoNames 1267707; T.PK,source_checked_candidate
+india-mountains,gn:1267346,Kedarnath,,Kedarnath,Kedarnath,T.MT,IN,39,2024-01-07,https://www.geonames.org/1267346,CC-BY-4.0,IN.txt GeoNames 1267346; T.MT,source_checked_candidate
+india-mountains,gn:1267028,Khangchengyao,,Khangchengyao,Khangchengyao,T.MT,IN,29,2024-01-06,https://www.geonames.org/1267028,CC-BY-4.0,IN.txt GeoNames 1267028; T.MT,source_checked_candidate
+india-mountains,gn:1266237,Komdi,,Komdi,Komdi,T.MT,IN,30,2024-01-06,https://www.geonames.org/1266237,CC-BY-4.0,IN.txt GeoNames 1266237; T.MT,source_checked_candidate
+india-mountains,gn:1265790,Kudremukh,,Kudremukh,Kudremukh,T.MT,IN,19,2024-01-06,https://www.geonames.org/1265790,CC-BY-4.0,IN.txt GeoNames 1265790; T.MT,source_checked_candidate
+india-mountains,gn:10733798,Kumra,,Kumra,Kumra,T.MT,IN,23,2024-01-06,https://www.geonames.org/10733798,CC-BY-4.0,IN.txt GeoNames 10733798; T.MT,source_checked_candidate
+india-mountains,gn:1264462,Mahalakshmi,,Mahalakshmi,Mahalakshmi,T.PK,IN,16,2024-01-06,https://www.geonames.org/1264462,CC-BY-4.0,IN.txt GeoNames 1264462; T.PK,source_checked_candidate
+india-mountains,gn:1264159,Malangarh,,Malangarh,Malangarh,T.PK,IN,16,2024-01-06,https://www.geonames.org/1264159,CC-BY-4.0,IN.txt GeoNames 1264159; T.PK,source_checked_candidate
+india-mountains,gn:11326874,Mandewa,,Mandewa,Mandewa,T.MT,IN,34,2026-04-18,https://www.geonames.org/11326874,CC-BY-4.0,IN.txt GeoNames 11326874; T.MT,source_checked_candidate
+india-mountains,gn:1263438,Maryngksih,,Maryngksih,Maryngksih,T.MT,IN,18,2024-01-06,https://www.geonames.org/1263438,CC-BY-4.0,IN.txt GeoNames 1263438; T.MT,source_checked_candidate
+india-mountains,gn:1262834,Mol Len,,Mol Len,Mol Len,T.MT,IN,20,2024-01-06,https://www.geonames.org/1262834,CC-BY-4.0,IN.txt GeoNames 1262834; T.MT,source_checked_candidate
+india-mountains,gn:1257249,Mount Saramati,,Mount Saramati,Mount Saramati,T.MT,IN,20,2019-02-03,https://www.geonames.org/1257249,CC-BY-4.0,IN.txt GeoNames 1257249; T.MT,source_checked_candidate
+india-mountains,gn:7002908,Nagonath,Nāgonāth,Nāgonāth,Nagonath,T.MT,IN,36,2024-01-07,https://www.geonames.org/7002908,CC-BY-4.0,IN.txt GeoNames 7002908; T.MT,source_checked_candidate
+india-mountains,gn:1261386,Nalikanta,,Nalikanta,Nalikanta,T.MT,IN,39,2024-01-07,https://www.geonames.org/1261386,CC-BY-4.0,IN.txt GeoNames 1261386; T.MT,source_checked_candidate
+india-mountains,gn:1261990,Nanda Kot,,Nanda Kot,Nanda Kot,T.MT,IN,39,2024-01-07,https://www.geonames.org/1261990,CC-BY-4.0,IN.txt GeoNames 1261990; T.MT,source_checked_candidate
+india-mountains,gn:11660277,Nasivan Kombu,Nāsivan Kombu,Nāsivan Kombu,Nasivan Kombu,T.MT,IN,25,2024-01-06,https://www.geonames.org/11660277,CC-BY-4.0,IN.txt GeoNames 11660277; T.MT,source_checked_candidate
+india-mountains,gn:1261132,Nunkun,,Nunkun,Nunkun,T.PK,IN,12,2020-02-17,https://www.geonames.org/1261132,CC-BY-4.0,IN.txt GeoNames 1261132; T.PK,source_checked_candidate
+india-mountains,gn:1260027,P'ao-han-li Shan,,P'ao-han-li Shan,P'ao-han-li Shan,T.MT,IN,29,2024-01-06,https://www.geonames.org/1260027,CC-BY-4.0,IN.txt GeoNames 1260027; T.MT,source_checked_candidate
+india-mountains,gn:1430220,Panja Gala,Panjā Gāla,Panjā Gāla,Panja Gala,T.MT,IN,12,2024-01-06,https://www.geonames.org/1430220,CC-BY-4.0,IN.txt GeoNames 1430220; T.MT,source_checked_candidate
+india-mountains,gn:1259848,Pesiduvaripalli,Pesiduvāripalli,Pesiduvāripalli,Pesiduvaripalli,T.MT,IN,02,2024-01-06,https://www.geonames.org/1259848,CC-BY-4.0,IN.txt GeoNames 1259848; T.MT,source_checked_candidate
+india-mountains,gn:1257884,Saddle Peak,,Saddle Peak,Saddle Peak,T.MT,IN,01,2024-01-06,https://www.geonames.org/1257884,CC-BY-4.0,IN.txt GeoNames 1257884; T.MT,source_checked_candidate
+india-mountains,gn:10366720,Sandakphu,Sandakphū,Sandakphū,Sandakphu,T.MT,IN,28,2024-01-06,https://www.geonames.org/10366720,CC-BY-4.0,IN.txt GeoNames 10366720; T.MT,source_checked_candidate
+india-mountains,gn:1256121,Siniolchu,,Siniolchu,Siniolchu,T.MT,IN,29,2024-01-06,https://www.geonames.org/1256121,CC-BY-4.0,IN.txt GeoNames 1256121; T.MT,source_checked_candidate
+india-mountains,gn:1255091,Talun,Tāluṅ,Tāluṅ,Talun,T.MT,IN,00,2026-04-17,https://www.geonames.org/1255091,CC-BY-4.0,IN.txt GeoNames 1255091; T.MT,source_checked_candidate
+india-mountains,gn:10366738,Tanglu,Tanglū,Tanglū,Tanglu,T.MT,IN,00,2017-12-21,https://www.geonames.org/10366738,CC-BY-4.0,IN.txt GeoNames 10366738; T.MT,source_checked_candidate
+india-mountains,gn:12249845,The Twins,,The Twins,The Twins,T.PK,IN,,2021-06-14,https://www.geonames.org/12249845,CC-BY-4.0,IN.txt GeoNames 12249845; T.PK,source_checked_candidate
+india-mountains,gn:1253342,Vavulmala,,Vavulmala,Vavulmala,T.MT,IN,13,2024-01-06,https://www.geonames.org/1253342,CC-BY-4.0,IN.txt GeoNames 1253342; T.MT,source_checked_candidate
+india-mountains,gn:7536217,Wahabadar,,Wahabadar,Wahabadar,T.PK,IN,52,2020-05-13,https://www.geonames.org/7536217,CC-BY-4.0,IN.txt GeoNames 7536217; T.PK,source_checked_candidate
+india-mountain-ranges,gn:1279400,Abor Hills,,Abor Hills,Abor Hills,T.HLLS,IN,30,2017-03-25,https://www.geonames.org/1279400,CC-BY-4.0,IN.txt GeoNames 1279400; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1278691,Anaimalai Hills,,Anaimalai Hills,Anaimalai Hills,T.HLLS,IN,25,2020-05-19,https://www.geonames.org/1278691,CC-BY-4.0,IN.txt GeoNames 1278691; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:10735506,Arhwal Dongar,,Arhwal Dongar,Arhwal Dongar,T.MTS,IN,21,2018-12-07,https://www.geonames.org/10735506,CC-BY-4.0,IN.txt GeoNames 10735506; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1278252,Assam Hills,,Assam Hills,Assam Hills,T.MTS,IN,18,2012-01-18,https://www.geonames.org/1278252,CC-BY-4.0,IN.txt GeoNames 1278252; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1278213,Athara Mura Range,Āthāra Mura Range,Āthāra Mura Range,Athara Mura Range,T.MTS,IN,26,2020-05-19,https://www.geonames.org/1278213,CC-BY-4.0,IN.txt GeoNames 1278213; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1278076,Baba Budan Hills,Bāba Budan Hills,Bāba Budan Hills,Baba Budan Hills,T.MTS,IN,19,2020-05-19,https://www.geonames.org/1278076,CC-BY-4.0,IN.txt GeoNames 1278076; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1415461,Badrianki Dhar,,Badrianki Dhar,Badrianki Dhar,T.MTS,IN,52,2020-05-13,https://www.geonames.org/1415461,CC-BY-4.0,IN.txt GeoNames 1415461; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:10779824,Bailadila Range,Bailādila Range,Bailādila Range,Bailadila Range,T.MTS,IN,37,2019-02-23,https://www.geonames.org/10779824,CC-BY-4.0,IN.txt GeoNames 10779824; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:10516718,Bajarmari Pahar,Bajarmari Pahār,Bajarmari Pahār,Bajarmari Pahar,T.HLLS,IN,38,2015-08-09,https://www.geonames.org/10516718,CC-BY-4.0,IN.txt GeoNames 10516718; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1277033,Barda Hills,,Barda Hills,Barda Hills,T.HLLS,IN,09,2006-12-13,https://www.geonames.org/1277033,CC-BY-4.0,IN.txt GeoNames 1277033; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1276470,Bendi,,Bendi,Bendi,T.HLLS,IN,02,2013-02-08,https://www.geonames.org/1276470,CC-BY-4.0,IN.txt GeoNames 1276470; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1274973,Cardamom Hills,,Cardamom Hills,Cardamom Hills,T.HLLS,IN,13,2020-05-19,https://www.geonames.org/1274973,CC-BY-4.0,IN.txt GeoNames 1274973; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:10054316,Chakairi,,Chakairi,Chakairi,T.MTS,IN,11,2018-12-07,https://www.geonames.org/10054316,CC-BY-4.0,IN.txt GeoNames 10054316; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:10926340,Chhaweki Dhar,Chhaweki Dhār,Chhaweki Dhār,Chhaweki Dhar,T.MTS,IN,12,2018-12-07,https://www.geonames.org/10926340,CC-BY-4.0,IN.txt GeoNames 10926340; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:10893623,Chikka Devi Betta,,Chikka Devi Betta,Chikka Devi Betta,T.MTS,IN,19,2018-12-07,https://www.geonames.org/10893623,CC-BY-4.0,IN.txt GeoNames 10893623; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1273720,Dafla Hills,,Dafla Hills,Dafla Hills,T.MTS,IN,30,2012-01-18,https://www.geonames.org/1273720,CC-BY-4.0,IN.txt GeoNames 1273720; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1440426,Domari,Domāri,Domāri,Domari,T.MTS,IN,12,2020-06-11,https://www.geonames.org/1440426,CC-BY-4.0,IN.txt GeoNames 1440426; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1272125,Eastern Ghats,Eastern Ghāts,Eastern Ghāts,Eastern Ghats,T.MTS,IN,00,2020-06-10,https://www.geonames.org/1272125,CC-BY-4.0,IN.txt GeoNames 1272125; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1272005,Erramala Hills,,Erramala Hills,Erramala Hills,T.MTS,IN,02,2013-02-08,https://www.geonames.org/1272005,CC-BY-4.0,IN.txt GeoNames 1272005; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1271165,Gir Range,Gīr Range,Gīr Range,Gir Range,T.HLLS,IN,09,2020-06-10,https://www.geonames.org/1271165,CC-BY-4.0,IN.txt GeoNames 1271165; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1271167,Girnar Hills,Girnār Hills,Girnār Hills,Girnar Hills,T.HLLS,IN,09,2020-06-10,https://www.geonames.org/1271167,CC-BY-4.0,IN.txt GeoNames 1271167; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:6991339,Gumanganj Pahar,Gumānganj Pahār,Gumānganj Pahār,Gumanganj Pahar,T.HLLS,IN,35,2015-08-07,https://www.geonames.org/6991339,CC-BY-4.0,IN.txt GeoNames 6991339; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1344810,Harischandra Range,,Harischandra Range,Harischandra Range,T.MTS,IN,16,2016-03-10,https://www.geonames.org/1344810,CC-BY-4.0,IN.txt GeoNames 1344810; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1269130,Javad Hills,Javād Hills,Javād Hills,Javad Hills,T.HLLS,IN,25,2016-11-22,https://www.geonames.org/1269130,CC-BY-4.0,IN.txt GeoNames 1269130; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:11568788,Kannan Devan Hills Pakuti,,Kannan Devan Hills Pakuti,Kannan Devan Hills Pakuti,T.MTS,IN,13,2017-06-08,https://www.geonames.org/11568788,CC-BY-4.0,IN.txt GeoNames 11568788; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1440304,Kargilo Khann,,Kargilo Khann,Kargilo Khann,T.MTS,IN,41,2020-09-11,https://www.geonames.org/1440304,CC-BY-4.0,IN.txt GeoNames 1440304; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1430364,Kazi Nag Range,Kāzi Nāg Range,Kāzi Nāg Range,Kazi Nag Range,T.MTS,IN,12,2014-12-03,https://www.geonames.org/1430364,CC-BY-4.0,IN.txt GeoNames 1430364; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1266856,Khasi Hills,Khāsi Hills,Khāsi Hills,Khasi Hills,T.MTS,IN,18,2020-06-10,https://www.geonames.org/1266856,CC-BY-4.0,IN.txt GeoNames 1266856; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:10511674,Kubri,,Kubri,Kubri,T.HLLS,IN,36,2019-02-23,https://www.geonames.org/10511674,CC-BY-4.0,IN.txt GeoNames 10511674; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1265650,Kumon Range,,Kumon Range,Kumon Range,T.MTS,IN,00,2014-03-06,https://www.geonames.org/1265650,CC-BY-4.0,IN.txt GeoNames 1265650; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1265340,Ladakh Range,,Ladakh Range,Ladakh Range,T.MTS,IN,00,2022-04-17,https://www.geonames.org/1265340,CC-BY-4.0,IN.txt GeoNames 1265340; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1265304,Lahinpi Taung,,Lahinpi Taung,Lahinpi Taung,T.MTS,IN,00,2014-03-06,https://www.geonames.org/1265304,CC-BY-4.0,IN.txt GeoNames 1265304; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1265090,Langtarai Range,,Langtarai Range,Langtarai Range,T.MTS,IN,26,2018-12-04,https://www.geonames.org/1265090,CC-BY-4.0,IN.txt GeoNames 1265090; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1264948,Letha,,Letha,Letha,T.MTS,IN,00,2014-03-06,https://www.geonames.org/1264948,CC-BY-4.0,IN.txt GeoNames 1264948; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1264314,Maikala Range,,Maikala Range,Maikala Range,T.MTS,IN,00,2012-01-17,https://www.geonames.org/1264314,CC-BY-4.0,IN.txt GeoNames 1264314; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1263053,Mikir Hills,Mīkīr Hills,Mīkīr Hills,Mikir Hills,T.HLLS,IN,03,2012-01-17,https://www.geonames.org/1263053,CC-BY-4.0,IN.txt GeoNames 1263053; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1262964,Mizo Hills,,Mizo Hills,Mizo Hills,T.HLLS,IN,31,2012-01-17,https://www.geonames.org/1262964,CC-BY-4.0,IN.txt GeoNames 1262964; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1262742,Morara Ka Dungar,Morara Ka Dūngar,Morara Ka Dūngar,Morara Ka Dungar,T.HLLS,IN,24,2015-04-08,https://www.geonames.org/1262742,CC-BY-4.0,IN.txt GeoNames 1262742; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1262748,Morni Hill Tract,,Morni Hill Tract,Morni Hill Tract,T.HLLS,IN,10,2012-01-17,https://www.geonames.org/1262748,CC-BY-4.0,IN.txt GeoNames 1262748; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1262602,Mukandra Hills,,Mukandra Hills,Mukandra Hills,T.HLLS,IN,24,2015-05-06,https://www.geonames.org/1262602,CC-BY-4.0,IN.txt GeoNames 1262602; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1262156,Nag Tibba Range,Nāg Tibba Range,Nāg Tibba Range,Nag Tibba Range,T.MTS,IN,39,2020-06-10,https://www.geonames.org/1262156,CC-BY-4.0,IN.txt GeoNames 1262156; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1262278,Naga Hills,Nāga Hills,Nāga Hills,Naga Hills,T.MTS,IN,20,2020-06-10,https://www.geonames.org/1262278,CC-BY-4.0,IN.txt GeoNames 1262278; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1262057,Nallamala Hills,,Nallamala Hills,Nallamala Hills,T.MTS,IN,02,2012-01-17,https://www.geonames.org/1262057,CC-BY-4.0,IN.txt GeoNames 1262057; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1261390,Nilgiri Hills,Nīlgiri Hills,Nīlgiri Hills,Nilgiri Hills,T.HLLS,IN,25,2020-06-10,https://www.geonames.org/1261390,CC-BY-4.0,IN.txt GeoNames 1261390; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1260987,Pachchaimalai Hills,,Pachchaimalai Hills,Pachchaimalai Hills,T.MTS,IN,25,2017-10-04,https://www.geonames.org/1260987,CC-BY-4.0,IN.txt GeoNames 1260987; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1281681,Pangong Range,,Pangong Range,Pangong Range,T.MTS,IN,00,2012-01-18,https://www.geonames.org/1281681,CC-BY-4.0,IN.txt GeoNames 1281681; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1260453,Panna Hills,,Panna Hills,Panna Hills,T.MTS,IN,35,2012-01-17,https://www.geonames.org/1260453,CC-BY-4.0,IN.txt GeoNames 1260453; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:6991388,Parewa Pahar,Parewa Pahār,Parewa Pahār,Parewa Pahar,T.HLLS,IN,35,2015-08-07,https://www.geonames.org/6991388,CC-BY-4.0,IN.txt GeoNames 6991388; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1260098,Patkai Bum,,Patkai Bum,Patkai Bum,T.MTS,IN,00,2020-04-18,https://www.geonames.org/1260098,CC-BY-4.0,IN.txt GeoNames 1260098; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1258863,Rajgir Hills,Rājgīr Hills,Rājgīr Hills,Rajgir Hills,T.HLLS,IN,34,2016-01-07,https://www.geonames.org/1258863,CC-BY-4.0,IN.txt GeoNames 1258863; T.HLLS,source_checked_candidate
+india-mountain-ranges,gn:1258848,Rajkot,Rājkot,Rājkot,Rajkot,T.MTS,IN,09,2003-02-11,https://www.geonames.org/1258848,CC-BY-4.0,IN.txt GeoNames 1258848; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1252683,Sa-ssu-K'a-erh Shan,,Sa-ssu-K’a-erh Shan,Sa-ssu-K'a-erh Shan,T.MTS,IN,00,2026-09-11,https://www.geonames.org/1252683,CC-BY-4.0,IN.txt GeoNames 1252683; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:10693166,Sarnau Range,,Sarnau Range,Sarnau Range,T.MTS,IN,24,2018-12-07,https://www.geonames.org/10693166,CC-BY-4.0,IN.txt GeoNames 10693166; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:10714070,Shopu Dhar,Shopu Dhār,Shopu Dhār,Shopu Dhar,T.MTS,IN,11,2015-09-08,https://www.geonames.org/10714070,CC-BY-4.0,IN.txt GeoNames 10714070; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:12249988,Simhalila Dada,Simhalilā Dā̃ḍā,Simhalilā Dā̃ḍā,Simhalila Dada,T.MTS,IN,,2021-06-14,https://www.geonames.org/12249988,CC-BY-4.0,IN.txt GeoNames 12249988; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:10734994,Siwakh,,Siwakh,Siwakh,T.MTS,IN,10,2018-12-07,https://www.geonames.org/10734994,CC-BY-4.0,IN.txt GeoNames 10734994; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:11844938,Someshwar Range,,Someshwar Range,Someshwar Range,T.MTS,IN,,2018-04-09,https://www.geonames.org/11844938,CC-BY-4.0,IN.txt GeoNames 11844938; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1253158,Vindhya Range,,Vindhya Range,Vindhya Range,T.MTS,IN,00,2012-01-17,https://www.geonames.org/1253158,CC-BY-4.0,IN.txt GeoNames 1253158; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1253159,Vindhyachal Range,Vindhyāchal Range,Vindhyāchal Range,Vindhyachal Range,T.MTS,IN,00,2012-01-17,https://www.geonames.org/1253159,CC-BY-4.0,IN.txt GeoNames 1253159; T.MTS,source_checked_candidate
+india-mountain-ranges,gn:1252876,Western Ghats,Western Ghāts,Western Ghāts,Western Ghats,T.MTS,IN,00,2018-02-04,https://www.geonames.org/1252876,CC-BY-4.0,IN.txt GeoNames 1252876; T.MTS,source_checked_candidate
+india-mountain-passes,gn:1278617,Andra La,,Andra La,Andra La,T.PASS,IN,30,2024-01-06,https://www.geonames.org/1278617,CC-BY-4.0,IN.txt GeoNames 1278617; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1278608,Ane La,Āne La,Āne La,Ane La,T.PASS,IN,41,2019-10-18,https://www.geonames.org/1278608,CC-BY-4.0,IN.txt GeoNames 1278608; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10812744,Aujhi Ghati,Aujhī Ghātī,Aujhī Ghātī,Aujhi Ghati,T.PASS,IN,24,2024-01-06,https://www.geonames.org/10812744,CC-BY-4.0,IN.txt GeoNames 10812744; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10550407,Bagiya Pass,,Bagiya Pass,Bagiya Pass,T.PASS,IN,36,2024-01-07,https://www.geonames.org/10550407,CC-BY-4.0,IN.txt GeoNames 10550407; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10745809,Baglumara Ghat,Baglumarā Ghāt,Baglumarā Ghāt,Baglumara Ghat,T.PASS,IN,38,2024-01-07,https://www.geonames.org/10745809,CC-BY-4.0,IN.txt GeoNames 10745809; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10768351,Bandaraguloddi,,Bandaraguloddi,Bandaraguloddi,T.PASS,IN,02,2024-01-06,https://www.geonames.org/10768351,CC-BY-4.0,IN.txt GeoNames 10768351; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10677075,Bhurda Pass,,Bhurda Pass,Bhurda Pass,T.PASS,IN,35,2024-01-06,https://www.geonames.org/10677075,CC-BY-4.0,IN.txt GeoNames 10677075; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10772592,Boringpadar,,Boringpadar,Boringpadar,T.PASS,IN,21,2024-01-06,https://www.geonames.org/10772592,CC-BY-4.0,IN.txt GeoNames 10772592; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10882032,Chakra Ghat,,Chakra Ghat,Chakra Ghat,T.PASS,IN,34,2024-01-06,https://www.geonames.org/10882032,CC-BY-4.0,IN.txt GeoNames 10882032; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10977343,Chandkunang,,Chandkunang,Chandkunang,T.PASS,IN,19,2024-01-06,https://www.geonames.org/10977343,CC-BY-4.0,IN.txt GeoNames 10977343; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1274281,Chhotkhaga Pass,Chhotkhāga Pass,Chhotkhāga Pass,Chhotkhaga Pass,T.PASS,IN,11,2024-01-06,https://www.geonames.org/1274281,CC-BY-4.0,IN.txt GeoNames 1274281; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1273971,Chorten Nyima La,,Chorten Nyima La,Chorten Nyima La,T.PASS,IN,29,2024-01-06,https://www.geonames.org/1273971,CC-BY-4.0,IN.txt GeoNames 1273971; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1273908,Chura La,,Chura La,Chura La,T.PASS,IN,00,2014-03-06,https://www.geonames.org/1273908,CC-BY-4.0,IN.txt GeoNames 1273908; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10408847,Dalapchand,,Dalapchand,Dalapchand,T.PASS,IN,28,2024-01-06,https://www.geonames.org/10408847,CC-BY-4.0,IN.txt GeoNames 10408847; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10802388,Dani Chaotri Pass,,Dani Chaotri Pass,Dani Chaotri Pass,T.PASS,IN,09,2024-01-06,https://www.geonames.org/10802388,CC-BY-4.0,IN.txt GeoNames 10802388; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10745275,Devara Gandi,,Devara Gandi,Devara Gandi,T.PASS,IN,02,2024-01-06,https://www.geonames.org/10745275,CC-BY-4.0,IN.txt GeoNames 10745275; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1272524,Diphu Pass,,Diphu Pass,Diphu Pass,T.PASS,IN,00,2012-01-17,https://www.geonames.org/1272524,CC-BY-4.0,IN.txt GeoNames 1272524; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10314241,Dudher Pass,Dudhēr Pass,Dudhēr Pass,Dudher Pass,T.PASS,IN,12,2024-01-06,https://www.geonames.org/10314241,CC-BY-4.0,IN.txt GeoNames 10314241; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1271159,G'lei Dakhru,,G’lei Dakhru,G'lei Dakhru,T.PASS,IN,00,2020-06-10,https://www.geonames.org/1271159,CC-BY-4.0,IN.txt GeoNames 1271159; T.PASS,source_checked_candidate
+india-mountain-passes,gn:11847296,Gorkhepani Bhanjyan,Gorkhepāni̇̄ Bhañjyāṅ,Gorkhepāni̇̄ Bhañjyāṅ,Gorkhepani Bhanjyan,T.PASS,IN,,2018-04-09,https://www.geonames.org/11847296,CC-BY-4.0,IN.txt GeoNames 11847296; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1430374,Gormat Nar Gali,Gormat Nār Gali,Gormat Nār Gali,Gormat Nar Gali,T.PASS,IN,12,2024-01-06,https://www.geonames.org/1430374,CC-BY-4.0,IN.txt GeoNames 1430374; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1269778,Imis La,,Imis La,Imis La,T.PASS,IN,41,2019-10-18,https://www.geonames.org/1269778,CC-BY-4.0,IN.txt GeoNames 1269778; T.PASS,source_checked_candidate
+india-mountain-passes,gn:11847294,Jache Bhanjyan,Jā̃che Bhañjyāṅ,Jā̃che Bhañjyāṅ,Jache Bhanjyan,T.PASS,IN,,2018-04-09,https://www.geonames.org/11847294,CC-BY-4.0,IN.txt GeoNames 11847294; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1269209,Jara La,,Jara La,Jara La,T.PASS,IN,00,2014-03-06,https://www.geonames.org/1269209,CC-BY-4.0,IN.txt GeoNames 1269209; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1269083,Jelep La,,Jelep La,Jelep La,T.PASS,IN,29,2024-01-06,https://www.geonames.org/1269083,CC-BY-4.0,IN.txt GeoNames 1269083; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10669017,Kaj Gali,Kāj Gali,Kāj Gali,Kaj Gali,T.PASS,IN,12,2024-01-06,https://www.geonames.org/10669017,CC-BY-4.0,IN.txt GeoNames 10669017; T.PASS,source_checked_candidate
+india-mountain-passes,gn:11571915,Karadai Kumadu,,Karadai Kumadu,Karadai Kumadu,T.PASS,IN,13,2024-01-06,https://www.geonames.org/11571915,CC-BY-4.0,IN.txt GeoNames 11571915; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1266186,Kongra La,,Kongra La,Kongra La,T.PASS,IN,00,2014-03-06,https://www.geonames.org/1266186,CC-BY-4.0,IN.txt GeoNames 1266186; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1317974,Kumjawng Pass,,Kumjawng Pass,Kumjawng Pass,T.PASS,IN,04,2023-11-08,https://www.geonames.org/1317974,CC-BY-4.0,IN.txt GeoNames 1317974; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1265593,Kunlibinli Shankou,,Kunlibinli Shankou,Kunlibinli Shankou,T.PASS,IN,39,2024-01-07,https://www.geonames.org/1265593,CC-BY-4.0,IN.txt GeoNames 1265593; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1265838,Kunwari Khal,Kunwāri Khāl,Kunwāri Khāl,Kunwari Khal,T.PASS,IN,39,2024-01-07,https://www.geonames.org/1265838,CC-BY-4.0,IN.txt GeoNames 1265838; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1265125,Lamdo La,,Lamdo La,Lamdo La,T.PASS,IN,00,2014-03-06,https://www.geonames.org/1265125,CC-BY-4.0,IN.txt GeoNames 1265125; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1264944,Lha La,,Lha La,Lha La,T.PASS,IN,00,2014-03-06,https://www.geonames.org/1264944,CC-BY-4.0,IN.txt GeoNames 1264944; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1264883,Lipu Lekh Pass,,Lipu Lekh Pass,Lipu Lekh Pass,T.PASS,IN,39,2024-01-07,https://www.geonames.org/1264883,CC-BY-4.0,IN.txt GeoNames 1264883; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1264662,Lusha La,,Lusha La,Lusha La,T.PASS,IN,30,2024-01-06,https://www.geonames.org/1264662,CC-BY-4.0,IN.txt GeoNames 1264662; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1263956,Ma-na Shan-k'ou,,Ma-na Shan-k’ou,Ma-na Shan-k'ou,T.PASS,IN,39,2020-06-10,https://www.geonames.org/1263956,CC-BY-4.0,IN.txt GeoNames 1263956; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10708066,Malia Ghat,Malia Ghāt,Malia Ghāt,Malia Ghat,T.PASS,IN,37,2024-01-07,https://www.geonames.org/10708066,CC-BY-4.0,IN.txt GeoNames 10708066; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10314300,Marotu Gali,Marōtu Gali,Marōtu Gali,Marotu Gali,T.PASS,IN,11,2016-02-11,https://www.geonames.org/10314300,CC-BY-4.0,IN.txt GeoNames 10314300; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1261566,Na-yu Shan-k'ou,Na-yü Shan-k’ou,Na-yü Shan-k’ou,Na-yu Shan-k'ou,T.PASS,IN,00,2020-06-10,https://www.geonames.org/1261566,CC-BY-4.0,IN.txt GeoNames 1261566; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1262005,Nanaghat,Nānaghāt,Nānaghāt,Nanaghat,T.PASS,IN,16,2024-01-06,https://www.geonames.org/1262005,CC-BY-4.0,IN.txt GeoNames 1262005; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1261700,Natu La,,Natu La,Natu La,T.PASS,IN,29,2024-01-06,https://www.geonames.org/1261700,CC-BY-4.0,IN.txt GeoNames 1261700; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1261516,Nepar La,,Nepar La,Nepar La,T.PASS,IN,30,2024-01-06,https://www.geonames.org/1261516,CC-BY-4.0,IN.txt GeoNames 1261516; T.PASS,source_checked_candidate
+india-mountain-passes,gn:7896084,Nganzha La,,Nganzha La,Nganzha La,T.PASS,IN,30,2024-07-12,https://www.geonames.org/7896084,CC-BY-4.0,IN.txt GeoNames 7896084; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1261269,Ni-t'i Shan-k'ou,,Ni-t’i Shan-k’ou,Ni-t'i Shan-k'ou,T.PASS,IN,00,2020-06-10,https://www.geonames.org/1261269,CC-BY-4.0,IN.txt GeoNames 1261269; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10314326,Panjtar Gali,Panjtār Gali,Panjtār Gali,Panjtar Gali,T.PASS,IN,11,2015-06-10,https://www.geonames.org/10314326,CC-BY-4.0,IN.txt GeoNames 10314326; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1259109,Qara Tagh Pass,Qara Tāgh Pass,Qara Tāgh Pass,Qara Tagh Pass,T.PASS,IN,12,2020-06-10,https://www.geonames.org/1259109,CC-BY-4.0,IN.txt GeoNames 1259109; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1256902,Se La,Sê La,Sê La,Se La,T.PASS,IN,30,2026-10-26,https://www.geonames.org/1256902,CC-BY-4.0,IN.txt GeoNames 1256902; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1256791,Sese La,,Sese La,Sese La,T.PASS,IN,29,2024-01-06,https://www.geonames.org/1256791,CC-BY-4.0,IN.txt GeoNames 1256791; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1256681,Shalshal Pass,,Shalshal Pass,Shalshal Pass,T.PASS,IN,39,2024-01-07,https://www.geonames.org/1256681,CC-BY-4.0,IN.txt GeoNames 1256681; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1256518,Shimdang Pass,,Shimdang Pass,Shimdang Pass,T.PASS,IN,00,2012-06-05,https://www.geonames.org/1256518,CC-BY-4.0,IN.txt GeoNames 1256518; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1256500,Shingaghati Pass,Shingaghāti Pass,Shingaghāti Pass,Shingaghati Pass,T.PASS,IN,39,2024-01-07,https://www.geonames.org/1256500,CC-BY-4.0,IN.txt GeoNames 1256500; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1256440,Shoka La,,Shoka La,Shoka La,T.PASS,IN,00,2014-03-06,https://www.geonames.org/1256440,CC-BY-4.0,IN.txt GeoNames 1256440; T.PASS,source_checked_candidate
+india-mountain-passes,gn:11456817,Sispara Pass,,Sispara Pass,Sispara Pass,T.PASS,IN,25,2024-01-06,https://www.geonames.org/11456817,CC-BY-4.0,IN.txt GeoNames 11456817; T.PASS,source_checked_candidate
+india-mountain-passes,gn:10790798,Suteda Bokka,,Suteda Bokka,Suteda Bokka,T.PASS,IN,40,2016-06-08,https://www.geonames.org/10790798,CC-BY-4.0,IN.txt GeoNames 10790798; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1273461,Ta-ma Shan-k'ou,,Ta-ma Shan-k’ou,Ta-ma Shan-k'ou,T.PASS,IN,00,2020-06-10,https://www.geonames.org/1273461,CC-BY-4.0,IN.txt GeoNames 1273461; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1294877,Talu L'ka,,Talu L’ka,Talu L'ka,T.PASS,IN,04,2023-11-08,https://www.geonames.org/1294877,CC-BY-4.0,IN.txt GeoNames 1294877; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1254705,Thaga La,,Thaga La,Thaga La,T.PASS,IN,00,2014-03-06,https://www.geonames.org/1254705,CC-BY-4.0,IN.txt GeoNames 1254705; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1254100,Tulung La,,Tulung La,Tulung La,T.PASS,IN,30,2024-01-06,https://www.geonames.org/1254100,CC-BY-4.0,IN.txt GeoNames 1254100; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1254061,Tunga Pass,,Tunga Pass,Tunga Pass,T.PASS,IN,30,2024-01-06,https://www.geonames.org/1254061,CC-BY-4.0,IN.txt GeoNames 1254061; T.PASS,source_checked_candidate
+india-mountain-passes,gn:1252710,Yonggyap La,,Yonggyap La,Yonggyap La,T.PASS,IN,00,2024-07-13,https://www.geonames.org/1252710,CC-BY-4.0,IN.txt GeoNames 1252710; T.PASS,source_checked_candidate
+india-islands,gn:11496513,Abdul Kalam Island,,Abdul Kalam Island,Abdul Kalam Island,T.ISL,IN,21,2020-07-06,https://www.geonames.org/11496513,CC-BY-4.0,IN.txt GeoNames 11496513; T.ISL,source_checked_candidate
+india-islands,gn:1279278,Agatti Island,,Agatti Island,Agatti Island,T.ISL,IN,14,2020-07-03,https://www.geonames.org/1279278,CC-BY-4.0,IN.txt GeoNames 1279278; T.ISL,source_checked_candidate
+india-islands,gn:1278616,Androth Island,Andrōth Island,Andrōth Island,Androth Island,T.ISL,IN,14,2020-07-03,https://www.geonames.org/1278616,CC-BY-4.0,IN.txt GeoNames 1278616; T.ISL,source_checked_candidate
+india-islands,gn:1278587,Anjidiv Island,,Anjidiv Island,Anjidiv Island,T.ISL,IN,19,2020-07-04,https://www.geonames.org/1278587,CC-BY-4.0,IN.txt GeoNames 1278587; T.ISL,source_checked_candidate
+india-islands,gn:10507698,Banka,,Banka,Banka,T.ISL,IN,35,2018-12-07,https://www.geonames.org/10507698,CC-BY-4.0,IN.txt GeoNames 10507698; T.ISL,source_checked_candidate
+india-islands,gn:1276778,Basavrajdurg,Basavrājdurg,Basavrājdurg,Basavrajdurg,T.ISL,IN,19,2020-06-10,https://www.geonames.org/1276778,CC-BY-4.0,IN.txt GeoNames 1276778; T.ISL,source_checked_candidate
+india-islands,gn:10686963,Bela Andaura,,Bela Andaura,Bela Andaura,T.ISL,IN,11,2018-12-07,https://www.geonames.org/10686963,CC-BY-4.0,IN.txt GeoNames 10686963; T.ISL,source_checked_candidate
+india-islands,gn:1277782,Bhaidar Tapu,Bhaidar Tāpu,Bhaidar Tāpu,Bhaidar Tapu,T.ISL,IN,09,2020-06-10,https://www.geonames.org/1277782,CC-BY-4.0,IN.txt GeoNames 1277782; T.ISL,source_checked_candidate
+india-islands,gn:1275564,Bingaram Island,,Bingaram Island,Bingaram Island,T.ISL,IN,14,2017-11-27,https://www.geonames.org/1275564,CC-BY-4.0,IN.txt GeoNames 1275564; T.ISL,source_checked_candidate
+india-islands,gn:1275027,Butcher Island,,Butcher Island,Butcher Island,T.ISL,IN,16,2020-07-04,https://www.geonames.org/1275027,CC-BY-4.0,IN.txt GeoNames 1275027; T.ISL,source_checked_candidate
+india-islands,gn:1275001,Cambariem Island,,Cambariem Island,Cambariem Island,T.ISL,IN,33,2020-07-04,https://www.geonames.org/1275001,CC-BY-4.0,IN.txt GeoNames 1275001; T.ISL,source_checked_candidate
+india-islands,gn:1274998,Camorta Island,,Camorta Island,Camorta Island,T.ISL,IN,01,2012-01-18,https://www.geonames.org/1274998,CC-BY-4.0,IN.txt GeoNames 1274998; T.ISL,source_checked_candidate
+india-islands,gn:1274969,Car Nicobar Island,,Car Nicobar Island,Car Nicobar Island,T.ISL,IN,01,2020-07-03,https://www.geonames.org/1274969,CC-BY-4.0,IN.txt GeoNames 1274969; T.ISL,source_checked_candidate
+india-islands,gn:10612717,Chirana Bela,Chirāna Bela,Chirāna Bela,Chirana Bela,T.ISL,IN,12,2018-12-07,https://www.geonames.org/10612717,CC-BY-4.0,IN.txt GeoNames 10612717; T.ISL,source_checked_candidate
+india-islands,gn:1273958,Chowra Island,,Chowra Island,Chowra Island,T.ISL,IN,01,2020-07-03,https://www.geonames.org/1273958,CC-BY-4.0,IN.txt GeoNames 1273958; T.ISL,source_checked_candidate
+india-islands,gn:1273822,Corjuem,,Corjuem,Corjuem,T.ISL,IN,33,2012-01-18,https://www.geonames.org/1273822,CC-BY-4.0,IN.txt GeoNames 1273822; T.ISL,source_checked_candidate
+india-islands,gn:1344111,Cromalian Island,Cromāliān Island,Cromāliān Island,Cromalian Island,T.ISL,IN,28,2017-03-22,https://www.geonames.org/1344111,CC-BY-4.0,IN.txt GeoNames 1344111; T.ISL,source_checked_candidate
+india-islands,gn:1272503,Diu Island,,Diu Island,Diu Island,T.ISL,IN,52,2023-07-15,https://www.geonames.org/1272503,CC-BY-4.0,IN.txt GeoNames 1272503; T.ISL,source_checked_candidate
+india-islands,gn:1272073,Elephanta Island,,Elephanta Island,Elephanta Island,T.ISL,IN,16,2020-07-04,https://www.geonames.org/1272073,CC-BY-4.0,IN.txt GeoNames 1272073; T.ISL,source_checked_candidate
+india-islands,gn:10603334,Godavari Island,Godāvari Island,Godāvari Island,Godavari Island,T.ISL,IN,02,2018-12-07,https://www.geonames.org/10603334,CC-BY-4.0,IN.txt GeoNames 10603334; T.ISL,source_checked_candidate
+india-islands,gn:1270841,Grande Island,,Grande Island,Grande Island,T.ISL,IN,33,2017-07-31,https://www.geonames.org/1270841,CC-BY-4.0,IN.txt GeoNames 1270841; T.ISL,source_checked_candidate
+india-islands,gn:1270131,Henry Lawrence Island,,Henry Lawrence Island,Henry Lawrence Island,T.ISL,IN,01,2020-07-04,https://www.geonames.org/1270131,CC-BY-4.0,IN.txt GeoNames 1270131; T.ISL,source_checked_candidate
+india-islands,gn:1269996,Hog Island,,Hog Island,Hog Island,T.ISL,IN,19,2013-02-08,https://www.geonames.org/1269996,CC-BY-4.0,IN.txt GeoNames 1269996; T.ISL,source_checked_candidate
+india-islands,gn:1344001,Jambudwip,Jambudwīp,Jambudwīp,Jambudwip,T.ISL,IN,28,2017-03-21,https://www.geonames.org/1344001,CC-BY-4.0,IN.txt GeoNames 1344001; T.ISL,source_checked_candidate
+india-islands,gn:1268738,Kabra Island,Kābra Island,Kābra Island,Kabra Island,T.ISL,IN,01,2017-03-22,https://www.geonames.org/1268738,CC-BY-4.0,IN.txt GeoNames 1268738; T.ISL,source_checked_candidate
+india-islands,gn:1268668,Kadmat Island,,Kadmat Island,Kadmat Island,T.ISL,IN,14,2020-07-03,https://www.geonames.org/1268668,CC-BY-4.0,IN.txt GeoNames 1268668; T.ISL,source_checked_candidate
+india-islands,gn:1268312,Kalubhar Tapu,Kālubhār Tāpu,Kālubhār Tāpu,Kalubhar Tapu,T.ISL,IN,09,2013-02-08,https://www.geonames.org/1268312,CC-BY-4.0,IN.txt GeoNames 1268312; T.ISL,source_checked_candidate
+india-islands,gn:1267041,Khanderi Island,Khānderi Island,Khānderi Island,Khanderi Island,T.ISL,IN,16,2020-07-04,https://www.geonames.org/1267041,CC-BY-4.0,IN.txt GeoNames 1267041; T.ISL,source_checked_candidate
+india-islands,gn:1266542,Kiltan Island,Kiltān Island,Kiltān Island,Kiltan Island,T.ISL,IN,14,2020-07-03,https://www.geonames.org/1266542,CC-BY-4.0,IN.txt GeoNames 1266542; T.ISL,source_checked_candidate
+india-islands,gn:1266197,Kondul Island,,Kondul Island,Kondul Island,T.ISL,IN,01,2020-07-03,https://www.geonames.org/1266197,CC-BY-4.0,IN.txt GeoNames 1266197; T.ISL,source_checked_candidate
+india-islands,gn:1265487,Kursadi Tivu,Kursadi Tīvu,Kursadi Tīvu,Kursadi Tivu,T.ISL,IN,25,2020-06-10,https://www.geonames.org/1265487,CC-BY-4.0,IN.txt GeoNames 1265487; T.ISL,source_checked_candidate
+india-islands,gn:1264877,Little Andaman,,Little Andaman,Little Andaman,T.ISL,IN,01,2020-07-03,https://www.geonames.org/1264877,CC-BY-4.0,IN.txt GeoNames 1264877; T.ISL,source_checked_candidate
+india-islands,gn:1264874,Little Nicobar Island,,Little Nicobar Island,Little Nicobar Island,T.ISL,IN,01,2020-07-03,https://www.geonames.org/1264874,CC-BY-4.0,IN.txt GeoNames 1264874; T.ISL,source_checked_candidate
+india-islands,gn:1264230,Majuli Island,Mājuli Island,Mājuli Island,Majuli Island,T.ISL,IN,03,2020-07-08,https://www.geonames.org/1264230,CC-BY-4.0,IN.txt GeoNames 1264230; T.ISL,source_checked_candidate
+india-islands,gn:1260995,Mandal Island,Mandāl Island,Mandāl Island,Mandal Island,T.ISL,IN,19,2020-06-10,https://www.geonames.org/1260995,CC-BY-4.0,IN.txt GeoNames 1260995; T.ISL,source_checked_candidate
+india-islands,gn:1263069,Middle Andaman,,Middle Andaman,Middle Andaman,T.ISL,IN,01,2024-02-01,https://www.geonames.org/1263069,CC-BY-4.0,IN.txt GeoNames 1263069; T.ISL,source_checked_candidate
+india-islands,gn:11500769,Munro Island,,Munro Island,Munro Island,T.ISL,IN,13,2020-07-03,https://www.geonames.org/11500769,CC-BY-4.0,IN.txt GeoNames 11500769; T.ISL,source_checked_candidate
+india-islands,gn:1262054,Nalla Tanni Tivu,Nalla Tanni Tīvu,Nalla Tanni Tīvu,Nalla Tanni Tivu,T.ISL,IN,25,2020-06-10,https://www.geonames.org/1262054,CC-BY-4.0,IN.txt GeoNames 1262054; T.ISL,source_checked_candidate
+india-islands,gn:1261993,Nancowry Island,,Nancowry Island,Nancowry Island,T.ISL,IN,01,2020-07-03,https://www.geonames.org/1261993,CC-BY-4.0,IN.txt GeoNames 1261993; T.ISL,source_checked_candidate
+india-islands,gn:1259702,Netrani Island,,Netrani Island,Netrani Island,T.ISL,IN,19,2022-11-16,https://www.geonames.org/1259702,CC-BY-4.0,IN.txt GeoNames 1259702; T.ISL,source_checked_candidate
+india-islands,gn:1261467,Nhava,Nhāva,Nhāva,Nhava,T.ISL,IN,16,2020-07-04,https://www.geonames.org/1261467,CC-BY-4.0,IN.txt GeoNames 1261467; T.ISL,source_checked_candidate
+india-islands,gn:1261199,Nora Tapu,Nora Tāpu,Nora Tāpu,Nora Tapu,T.ISL,IN,00,2020-06-10,https://www.geonames.org/1261199,CC-BY-4.0,IN.txt GeoNames 1261199; T.ISL,source_checked_candidate
+india-islands,gn:1261175,North Sentinel Island,,North Sentinel Island,North Sentinel Island,T.ISL,IN,01,2024-08-16,https://www.geonames.org/1261175,CC-BY-4.0,IN.txt GeoNames 1261175; T.ISL,source_checked_candidate
+india-islands,gn:1261119,Nurrea Banga Nassi,,Nurrea Banga Nassi,Nurrea Banga Nassi,T.ISL,IN,21,2012-01-17,https://www.geonames.org/1261119,CC-BY-4.0,IN.txt GeoNames 1261119; T.ISL,source_checked_candidate
+india-islands,gn:1260626,Pamban Island,Pāmban Island,Pāmban Island,Pamban Island,T.ISL,IN,25,2020-07-04,https://www.geonames.org/1260626,CC-BY-4.0,IN.txt GeoNames 1260626; T.ISL,source_checked_candidate
+india-islands,gn:1260516,Pandyan Tivu,Pāndyan Tīvu,Pāndyan Tīvu,Pandyan Tivu,T.ISL,IN,25,2020-07-04,https://www.geonames.org/1260516,CC-BY-4.0,IN.txt GeoNames 1260516; T.ISL,source_checked_candidate
+india-islands,gn:1482867,Peacock Island,,Peacock Island,Peacock Island,T.ISL,IN,03,2018-12-06,https://www.geonames.org/1482867,CC-BY-4.0,IN.txt GeoNames 1482867; T.ISL,source_checked_candidate
+india-islands,gn:1259528,Pirotan Island,,Pirotan Island,Pirotan Island,T.ISL,IN,00,2020-07-04,https://www.geonames.org/1259528,CC-BY-4.0,IN.txt GeoNames 1259528; T.ISL,source_checked_candidate
+india-islands,gn:1258732,Ramanturuttu,Rāmanturuttu,Rāmanturuttu,Ramanturuttu,T.ISL,IN,13,2020-07-03,https://www.geonames.org/1258732,CC-BY-4.0,IN.txt GeoNames 1258732; T.ISL,source_checked_candidate
+india-islands,gn:10681703,Rupa Lank,Rupa Lānk,Rupa Lānk,Rupa Lank,T.ISL,IN,12,2018-12-07,https://www.geonames.org/10681703,CC-BY-4.0,IN.txt GeoNames 10681703; T.ISL,source_checked_candidate
+india-islands,gn:1257592,Salsette Island,,Salsette Island,Salsette Island,T.ISL,IN,16,2020-07-04,https://www.geonames.org/1257592,CC-BY-4.0,IN.txt GeoNames 1257592; T.ISL,source_checked_candidate
+india-islands,gn:10504642,Sapt Maharaj,Sapt Mahārāj,Sapt Mahārāj,Sapt Maharaj,T.ISL,IN,36,2018-12-07,https://www.geonames.org/10504642,CC-BY-4.0,IN.txt GeoNames 10504642; T.ISL,source_checked_candidate
+india-islands,gn:1256546,Shial Island,Shiāl Island,Shiāl Island,Shial Island,T.ISL,IN,00,2020-06-10,https://www.geonames.org/1256546,CC-BY-4.0,IN.txt GeoNames 1256546; T.ISL,source_checked_candidate
+india-islands,gn:1255650,Sriharikota Island,Srīharikota Island,Srīharikota Island,Sriharikota Island,T.ISL,IN,02,2020-07-03,https://www.geonames.org/1255650,CC-BY-4.0,IN.txt GeoNames 1255650; T.ISL,source_checked_candidate
+india-islands,gn:1254894,Tarasa Dwip,Tarāsa Dwīp,Tarāsa Dwīp,Tarasa Dwip,T.ISL,IN,01,2020-07-03,https://www.geonames.org/1254894,CC-BY-4.0,IN.txt GeoNames 1254894; T.ISL,source_checked_candidate
+india-islands,gn:1254477,Tillanchang Dwip,Tillanchāng Dwīp,Tillanchāng Dwīp,Tillanchang Dwip,T.ISL,IN,01,2020-07-03,https://www.geonames.org/1254477,CC-BY-4.0,IN.txt GeoNames 1254477; T.ISL,source_checked_candidate
+india-islands,gn:1254159,Trombay Island,,Trombay Island,Trombay Island,T.ISL,IN,16,2012-01-17,https://www.geonames.org/1254159,CC-BY-4.0,IN.txt GeoNames 1254159; T.ISL,source_checked_candidate
+india-islands,gn:1253714,Uppu Tanni Tivu,,Uppu Tanni Tivu,Uppu Tanni Tivu,T.ISL,IN,25,2020-07-04,https://www.geonames.org/1253714,CC-BY-4.0,IN.txt GeoNames 1253714; T.ISL,source_checked_candidate
+india-islands,gn:1253421,Van Tivu,Vān Tīvu,Vān Tīvu,Van Tivu,T.ISL,IN,25,2023-11-22,https://www.geonames.org/1253421,CC-BY-4.0,IN.txt GeoNames 1253421; T.ISL,source_checked_candidate
+india-islands,gn:1253149,Viper Island,,Viper Island,Viper Island,T.ISL,IN,01,2012-01-17,https://www.geonames.org/1253149,CC-BY-4.0,IN.txt GeoNames 1253149; T.ISL,source_checked_candidate
+india-valleys,gn:1278251,Assam Valley,,Assam Valley,Assam Valley,T.VAL,IN,03,2018-12-04,https://www.geonames.org/1278251,CC-BY-4.0,IN.txt GeoNames 1278251; T.VAL,source_checked_candidate
+india-valleys,gn:10655993,Banilmang,Bānilmang,Bānilmang,Banilmang,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10655993,CC-BY-4.0,IN.txt GeoNames 10655993; T.VAL,source_checked_candidate
+india-valleys,gn:10677668,Basnota,Basnōtā,Basnōtā,Basnota,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10677668,CC-BY-4.0,IN.txt GeoNames 10677668; T.VAL,source_checked_candidate
+india-valleys,gn:1430353,Bod Bangas,,Bod Bangas,Bod Bangas,T.VAL,IN,12,2018-12-06,https://www.geonames.org/1430353,CC-BY-4.0,IN.txt GeoNames 1430353; T.VAL,source_checked_candidate
+india-valleys,gn:10654024,Brariangan,Brariāngan,Brariāngan,Brariangan,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10654024,CC-BY-4.0,IN.txt GeoNames 10654024; T.VAL,source_checked_candidate
+india-valleys,gn:10670529,Chandren,Chandrēn,Chandrēn,Chandren,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10670529,CC-BY-4.0,IN.txt GeoNames 10670529; T.VAL,source_checked_candidate
+india-valleys,gn:10675744,Cherala,,Cherala,Cherala,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10675744,CC-BY-4.0,IN.txt GeoNames 10675744; T.VAL,source_checked_candidate
+india-valleys,gn:10653985,Chhumanal,,Chhumanal,Chhumanal,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10653985,CC-BY-4.0,IN.txt GeoNames 10653985; T.VAL,source_checked_candidate
+india-valleys,gn:10677960,Chilli,,Chilli,Chilli,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10677960,CC-BY-4.0,IN.txt GeoNames 10677960; T.VAL,source_checked_candidate
+india-valleys,gn:10672588,Dadiwanpathar,,Dadiwanpathar,Dadiwanpathar,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10672588,CC-BY-4.0,IN.txt GeoNames 10672588; T.VAL,source_checked_candidate
+india-valleys,gn:10652790,Dagawan,,Dagawan,Dagawan,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10652790,CC-BY-4.0,IN.txt GeoNames 10652790; T.VAL,source_checked_candidate
+india-valleys,gn:10314257,Dhrat,,Dhrat,Dhrat,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10314257,CC-BY-4.0,IN.txt GeoNames 10314257; T.VAL,source_checked_candidate
+india-valleys,gn:10655970,Dudh Kolyen,,Dudh Kolyen,Dudh Kolyen,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10655970,CC-BY-4.0,IN.txt GeoNames 10655970; T.VAL,source_checked_candidate
+india-valleys,gn:10314253,Dudher,Dudhēr,Dudhēr,Dudher,T.VAL,IN,12,2015-06-10,https://www.geonames.org/10314253,CC-BY-4.0,IN.txt GeoNames 10314253; T.VAL,source_checked_candidate
+india-valleys,gn:10714048,Ganar,Ganār,Ganār,Ganar,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10714048,CC-BY-4.0,IN.txt GeoNames 10714048; T.VAL,source_checked_candidate
+india-valleys,gn:10654620,Gurkum,,Gurkum,Gurkum,T.VAL,IN,41,2020-09-13,https://www.geonames.org/10654620,CC-BY-4.0,IN.txt GeoNames 10654620; T.VAL,source_checked_candidate
+india-valleys,gn:10328229,Hiundhar Valley,Hiundhār Valley,Hiundhār Valley,Hiundhar Valley,T.VAL,IN,39,2015-06-10,https://www.geonames.org/10328229,CC-BY-4.0,IN.txt GeoNames 10328229; T.VAL,source_checked_candidate
+india-valleys,gn:1269728,Indus Valley,,Indus Valley,Indus Valley,T.VAL,IN,00,2023-11-08,https://www.geonames.org/1269728,CC-BY-4.0,IN.txt GeoNames 1269728; T.VAL,source_checked_candidate
+india-valleys,gn:10872934,Jagar Valley,Jāgar Valley,Jāgar Valley,Jagar Valley,T.VAL,IN,19,2015-11-10,https://www.geonames.org/10872934,CC-BY-4.0,IN.txt GeoNames 10872934; T.VAL,source_checked_candidate
+india-valleys,gn:1268083,Kangra Valley,,Kangra Valley,Kangra Valley,T.VAL,IN,11,2018-12-04,https://www.geonames.org/1268083,CC-BY-4.0,IN.txt GeoNames 1268083; T.VAL,source_checked_candidate
+india-valleys,gn:1267578,Kashmir Valley,,Kashmir Valley,Kashmir Valley,T.VAL,IN,12,2018-10-04,https://www.geonames.org/1267578,CC-BY-4.0,IN.txt GeoNames 1267578; T.VAL,source_checked_candidate
+india-valleys,gn:10670490,Koisar,,Koisar,Koisar,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10670490,CC-BY-4.0,IN.txt GeoNames 10670490; T.VAL,source_checked_candidate
+india-valleys,gn:10677427,Kuntiwor,Kuntiwōr,Kuntiwōr,Kuntiwor,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10677427,CC-BY-4.0,IN.txt GeoNames 10677427; T.VAL,source_checked_candidate
+india-valleys,gn:10670073,Kutihar,,Kutihar,Kutihar,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10670073,CC-BY-4.0,IN.txt GeoNames 10670073; T.VAL,source_checked_candidate
+india-valleys,gn:1265291,Lahul Valley,Lāhul Valley,Lāhul Valley,Lahul Valley,T.VAL,IN,11,2020-06-10,https://www.geonames.org/1265291,CC-BY-4.0,IN.txt GeoNames 1265291; T.VAL,source_checked_candidate
+india-valleys,gn:8990171,Leepa Valley,,Leepa Valley,Leepa Valley,T.VAL,IN,12,2014-05-01,https://www.geonames.org/8990171,CC-BY-4.0,IN.txt GeoNames 8990171; T.VAL,source_checked_candidate
+india-valleys,gn:1264935,Liddar Valley,,Liddar Valley,Liddar Valley,T.VAL,IN,12,2012-01-17,https://www.geonames.org/1264935,CC-BY-4.0,IN.txt GeoNames 1264935; T.VAL,source_checked_candidate
+india-valleys,gn:1430355,Lokut Bangas,,Lokut Bangas,Lokut Bangas,T.VAL,IN,12,2018-12-06,https://www.geonames.org/1430355,CC-BY-4.0,IN.txt GeoNames 1430355; T.VAL,source_checked_candidate
+india-valleys,gn:1264802,Lolab,Lolāb,Lolāb,Lolab,T.VAL,IN,12,2006-04-18,https://www.geonames.org/1264802,CC-BY-4.0,IN.txt GeoNames 1264802; T.VAL,source_checked_candidate
+india-valleys,gn:10003111,Matsil,,Matsil,Matsil,T.VAL,IN,12,2015-02-08,https://www.geonames.org/10003111,CC-BY-4.0,IN.txt GeoNames 10003111; T.VAL,source_checked_candidate
+india-valleys,gn:10653983,Nagaberan,Nāgaberan,Nāgaberan,Nagaberan,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10653983,CC-BY-4.0,IN.txt GeoNames 10653983; T.VAL,source_checked_candidate
+india-valleys,gn:10670435,Nandmarg,,Nandmarg,Nandmarg,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10670435,CC-BY-4.0,IN.txt GeoNames 10670435; T.VAL,source_checked_candidate
+india-valleys,gn:10314322,Narangwari,Narangwāri,Narangwāri,Narangwari,T.VAL,IN,12,2015-06-10,https://www.geonames.org/10314322,CC-BY-4.0,IN.txt GeoNames 10314322; T.VAL,source_checked_candidate
+india-valleys,gn:10677969,Nili,Nīlī,Nīlī,Nili,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10677969,CC-BY-4.0,IN.txt GeoNames 10677969; T.VAL,source_checked_candidate
+india-valleys,gn:11412495,Obulam Valley,Obulām Valley,Obulām Valley,Obulam Valley,T.VAL,IN,02,2017-01-07,https://www.geonames.org/11412495,CC-BY-4.0,IN.txt GeoNames 11412495; T.VAL,source_checked_candidate
+india-valleys,gn:1260727,Palghat Gap,Pālghāt Gap,Pālghāt Gap,Palghat Gap,T.VAL,IN,13,2003-02-07,https://www.geonames.org/1260727,CC-BY-4.0,IN.txt GeoNames 1260727; T.VAL,source_checked_candidate
+india-valleys,gn:10672712,Phambar,Phāmbar,Phāmbar,Phambar,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10672712,CC-BY-4.0,IN.txt GeoNames 10672712; T.VAL,source_checked_candidate
+india-valleys,gn:10670592,Piristhan,,Piristhan,Piristhan,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10670592,CC-BY-4.0,IN.txt GeoNames 10670592; T.VAL,source_checked_candidate
+india-valleys,gn:10670588,Pugul,,Pugul,Pugul,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10670588,CC-BY-4.0,IN.txt GeoNames 10670588; T.VAL,source_checked_candidate
+india-valleys,gn:1274659,Qiangchenmo,,Qiangchenmo,Qiangchenmo,T.VAL,IN,00,2014-03-06,https://www.geonames.org/1274659,CC-BY-4.0,IN.txt GeoNames 1274659; T.VAL,source_checked_candidate
+india-valleys,gn:10672584,Rangwar,Rangwār,Rangwār,Rangwar,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10672584,CC-BY-4.0,IN.txt GeoNames 10672584; T.VAL,source_checked_candidate
+india-valleys,gn:10677314,Rinnai,,Rinnai,Rinnai,T.VAL,IN,41,2020-09-13,https://www.geonames.org/10677314,CC-BY-4.0,IN.txt GeoNames 10677314; T.VAL,source_checked_candidate
+india-valleys,gn:10654006,Ruyil,Rūyil,Rūyil,Ruyil,T.VAL,IN,41,2020-09-13,https://www.geonames.org/10654006,CC-BY-4.0,IN.txt GeoNames 10654006; T.VAL,source_checked_candidate
+india-valleys,gn:10653979,Sarai Bun,,Sarai Bun,Sarai Bun,T.VAL,IN,12,2018-12-07,https://www.geonames.org/10653979,CC-BY-4.0,IN.txt GeoNames 10653979; T.VAL,source_checked_candidate
+india-valleys,gn:10670589,Shahabad,Shāhabād,Shāhabād,Shahabad,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10670589,CC-BY-4.0,IN.txt GeoNames 10670589; T.VAL,source_checked_candidate
+india-valleys,gn:9881096,Shala Wudar,Shāla Wudar,Shāla Wudar,Shala Wudar,T.VAL,IN,12,2014-12-05,https://www.geonames.org/9881096,CC-BY-4.0,IN.txt GeoNames 9881096; T.VAL,source_checked_candidate
+india-valleys,gn:10672589,Siriyar,Sīriyar,Sīriyar,Siriyar,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10672589,CC-BY-4.0,IN.txt GeoNames 10672589; T.VAL,source_checked_candidate
+india-valleys,gn:10594510,Tosha Maidan,Tosha Maidān,Tosha Maidān,Tosha Maidan,T.VAL,IN,12,2015-08-09,https://www.geonames.org/10594510,CC-BY-4.0,IN.txt GeoNames 10594510; T.VAL,source_checked_candidate
+india-valleys,gn:10328231,Valley of Flowers,,Valley of Flowers,Valley of Flowers,T.VAL,IN,39,2018-12-07,https://www.geonames.org/10328231,CC-BY-4.0,IN.txt GeoNames 10328231; T.VAL,source_checked_candidate
+india-valleys,gn:11680950,Varushanad Valley,Varushanād Valley,Varushanād Valley,Varushanad Valley,T.VAL,IN,25,2017-09-06,https://www.geonames.org/11680950,CC-BY-4.0,IN.txt GeoNames 11680950; T.VAL,source_checked_candidate
+india-valleys,gn:10594935,Yus Maidan,Yūs Maidān,Yūs Maidān,Yus Maidan,T.VAL,IN,12,2015-08-09,https://www.geonames.org/10594935,CC-BY-4.0,IN.txt GeoNames 10594935; T.VAL,source_checked_candidate
+india-valleys,gn:10672598,Zarnag,Zarnāg,Zarnāg,Zarnag,T.VAL,IN,12,2015-09-08,https://www.geonames.org/10672598,CC-BY-4.0,IN.txt GeoNames 10672598; T.VAL,source_checked_candidate
+india-coastal-points,gn:1278000,Badchidhar Point,,Badchidhar Point,Badchidhar Point,T.PT,IN,19,2024-01-06,https://www.geonames.org/1278000,CC-BY-4.0,IN.txt GeoNames 1278000; T.PT,source_checked_candidate
+india-coastal-points,gn:10976678,Baitkal Point,,Baitkal Point,Baitkal Point,T.PT,IN,19,2024-01-06,https://www.geonames.org/10976678,CC-BY-4.0,IN.txt GeoNames 10976678; T.PT,source_checked_candidate
+india-coastal-points,gn:1277351,Bandra Point,,Bandra Point,Bandra Point,T.PT,IN,16,2024-01-06,https://www.geonames.org/1277351,CC-BY-4.0,IN.txt GeoNames 1277351; T.PT,source_checked_candidate
+india-coastal-points,gn:1276029,Bhavnagar Point,,Bhavnagar Point,Bhavnagar Point,T.PT,IN,09,2024-01-06,https://www.geonames.org/1276029,CC-BY-4.0,IN.txt GeoNames 1276029; T.PT,source_checked_candidate
+india-coastal-points,gn:1344386,Bosworth Point,,Bosworth Point,Bosworth Point,T.PT,IN,28,2024-01-06,https://www.geonames.org/1344386,CC-BY-4.0,IN.txt GeoNames 1344386; T.PT,source_checked_candidate
+india-coastal-points,gn:1275010,Cabo,,Cabo,Cabo,T.PT,IN,33,2024-01-06,https://www.geonames.org/1275010,CC-BY-4.0,IN.txt GeoNames 1275010; T.PT,source_checked_candidate
+india-coastal-points,gn:1275007,Cadell Point,,Cadell Point,Cadell Point,T.PT,IN,01,2018-12-04,https://www.geonames.org/1275007,CC-BY-4.0,IN.txt GeoNames 1275007; T.PT,source_checked_candidate
+india-coastal-points,gn:1279047,Cape Albany,,Cape Albany,Cape Albany,T.CAPE,IN,01,2024-01-06,https://www.geonames.org/1279047,CC-BY-4.0,IN.txt GeoNames 1279047; T.CAPE,source_checked_candidate
+india-coastal-points,gn:1276804,Cape Barwell,,Cape Barwell,Cape Barwell,T.CAPE,IN,01,2018-12-04,https://www.geonames.org/1276804,CC-BY-4.0,IN.txt GeoNames 1276804; T.CAPE,source_checked_candidate
+india-coastal-points,gn:1273845,Cape Comorin,,Cape Comorin,Cape Comorin,T.CAPE,IN,25,2023-09-23,https://www.geonames.org/1273845,CC-BY-4.0,IN.txt GeoNames 1273845; T.CAPE,source_checked_candidate
+india-coastal-points,gn:1258722,Cape Ramas,,Cape Ramas,Cape Ramas,T.CAPE,IN,33,2024-01-06,https://www.geonames.org/1258722,CC-BY-4.0,IN.txt GeoNames 1258722; T.CAPE,source_checked_candidate
+india-coastal-points,gn:1253221,Cape Vestal,,Cape Vestal,Cape Vestal,T.PT,IN,01,2012-01-17,https://www.geonames.org/1253221,CC-BY-4.0,IN.txt GeoNames 1253221; T.PT,source_checked_candidate
+india-coastal-points,gn:1273861,Colaba Point,Colāba Point,Colāba Point,Colaba Point,T.PT,IN,16,2024-01-06,https://www.geonames.org/1273861,CC-BY-4.0,IN.txt GeoNames 1273861; T.PT,source_checked_candidate
+india-coastal-points,gn:1273857,Coleroon Point,,Coleroon Point,Coleroon Point,T.PT,IN,25,2024-01-06,https://www.geonames.org/1273857,CC-BY-4.0,IN.txt GeoNames 1273857; T.PT,source_checked_candidate
+india-coastal-points,gn:1273274,Deni Barra,,Deni Barra,Deni Barra,T.PT,IN,00,2018-12-04,https://www.geonames.org/1273274,CC-BY-4.0,IN.txt GeoNames 1273274; T.PT,source_checked_candidate
+india-coastal-points,gn:1335898,Devaghar Point,,Devaghar Point,Devaghar Point,T.PT,IN,16,2024-01-06,https://www.geonames.org/1335898,CC-BY-4.0,IN.txt GeoNames 1335898; T.PT,source_checked_candidate
+india-coastal-points,gn:1272495,Divi Point,,Divi Point,Divi Point,T.PT,IN,02,2024-01-06,https://www.geonames.org/1272495,CC-BY-4.0,IN.txt GeoNames 1272495; T.PT,source_checked_candidate
+india-coastal-points,gn:1344108,Doagra Point,,Doagra Point,Doagra Point,T.PT,IN,28,2024-01-06,https://www.geonames.org/1344108,CC-BY-4.0,IN.txt GeoNames 1344108; T.PT,source_checked_candidate
+india-coastal-points,gn:1272386,Dongri Point,,Dongri Point,Dongri Point,T.PT,IN,16,2024-01-06,https://www.geonames.org/1272386,CC-BY-4.0,IN.txt GeoNames 1272386; T.PT,source_checked_candidate
+india-coastal-points,gn:1272078,Elattur Cape,Elattūr Cape,Elattūr Cape,Elattur Cape,T.CAPE,IN,13,2024-01-06,https://www.geonames.org/1272078,CC-BY-4.0,IN.txt GeoNames 1272078; T.CAPE,source_checked_candidate
+india-coastal-points,gn:1271962,False Divi Point,,False Divi Point,False Divi Point,T.PT,IN,02,2024-01-06,https://www.geonames.org/1271962,CC-BY-4.0,IN.txt GeoNames 1271962; T.PT,source_checked_candidate
+india-coastal-points,gn:1271960,False Point,,False Point,False Point,T.PT,IN,21,2024-01-06,https://www.geonames.org/1271960,CC-BY-4.0,IN.txt GeoNames 1271960; T.PT,source_checked_candidate
+india-coastal-points,gn:1271117,Godavari Point,,Godavari Point,Godavari Point,T.PT,IN,00,2015-09-06,https://www.geonames.org/1271117,CC-BY-4.0,IN.txt GeoNames 1271117; T.PT,source_checked_candidate
+india-coastal-points,gn:1335896,Gogul Point,,Gogul Point,Gogul Point,T.PT,IN,16,2024-01-06,https://www.geonames.org/1335896,CC-BY-4.0,IN.txt GeoNames 1335896; T.PT,source_checked_candidate
+india-coastal-points,gn:1270941,Gopnath Point,,Gopnath Point,Gopnath Point,T.PT,IN,09,2024-01-06,https://www.geonames.org/1270941,CC-BY-4.0,IN.txt GeoNames 1270941; T.PT,source_checked_candidate
+india-coastal-points,gn:1270755,Gular Point,,Gular Point,Gular Point,T.PT,IN,16,2024-01-06,https://www.geonames.org/1270755,CC-BY-4.0,IN.txt GeoNames 1270755; T.PT,source_checked_candidate
+india-coastal-points,gn:1269887,Humani Point,,Humani Point,Humani Point,T.PT,IN,09,2018-12-04,https://www.geonames.org/1269887,CC-BY-4.0,IN.txt GeoNames 1269887; T.PT,source_checked_candidate
+india-coastal-points,gn:1259116,Indira Point,,Indira Point,Indira Point,T.PT,IN,01,2024-01-06,https://www.geonames.org/1259116,CC-BY-4.0,IN.txt GeoNames 1259116; T.PT,source_checked_candidate
+india-coastal-points,gn:1268696,Kadalur Point,,Kadalur Point,Kadalur Point,T.PT,IN,13,2024-01-06,https://www.geonames.org/1268696,CC-BY-4.0,IN.txt GeoNames 1268696; T.PT,source_checked_candidate
+india-coastal-points,gn:1266395,Kodi Point,,Kodi Point,Kodi Point,T.PT,IN,14,2017-09-27,https://www.geonames.org/1266395,CC-BY-4.0,IN.txt GeoNames 1266395; T.PT,source_checked_candidate
+india-coastal-points,gn:1265895,Kovalam Point,,Kovalam Point,Kovalam Point,T.PT,IN,13,2024-01-06,https://www.geonames.org/1265895,CC-BY-4.0,IN.txt GeoNames 1265895; T.PT,source_checked_candidate
+india-coastal-points,gn:1265803,Kuda Point,,Kuda Point,Kuda Point,T.PT,IN,09,2024-01-06,https://www.geonames.org/1265803,CC-BY-4.0,IN.txt GeoNames 1265803; T.PT,source_checked_candidate
+india-coastal-points,gn:1265680,Kumbaru Point,,Kumbaru Point,Kumbaru Point,T.PT,IN,16,2018-12-04,https://www.geonames.org/1265680,CC-BY-4.0,IN.txt GeoNames 1265680; T.PT,source_checked_candidate
+india-coastal-points,gn:1265628,Kundagal Point,,Kundagal Point,Kundagal Point,T.PT,IN,25,2024-01-06,https://www.geonames.org/1265628,CC-BY-4.0,IN.txt GeoNames 1265628; T.PT,source_checked_candidate
+india-coastal-points,gn:1264799,Loliem Point,,Loliem Point,Loliem Point,T.PT,IN,33,2024-01-06,https://www.geonames.org/1264799,CC-BY-4.0,IN.txt GeoNames 1264799; T.PT,source_checked_candidate
+india-coastal-points,gn:1264721,Luhara Point,Luhāra Point,Luhāra Point,Luhara Point,T.PT,IN,09,2024-01-06,https://www.geonames.org/1264721,CC-BY-4.0,IN.txt GeoNames 1264721; T.PT,source_checked_candidate
+india-coastal-points,gn:1263954,Manappad Point,,Manappad Point,Manappad Point,T.PT,IN,25,2014-10-14,https://www.geonames.org/1263954,CC-BY-4.0,IN.txt GeoNames 1263954; T.PT,source_checked_candidate
+india-coastal-points,gn:1263492,Marmagao Point,,Marmagao Point,Marmagao Point,T.PT,IN,33,2024-01-06,https://www.geonames.org/1263492,CC-BY-4.0,IN.txt GeoNames 1263492; T.PT,source_checked_candidate
+india-coastal-points,gn:1262692,Mou-Bambu Point,,Mou-Bambu Point,Mou-Bambu Point,T.PT,IN,14,2017-09-27,https://www.geonames.org/1262692,CC-BY-4.0,IN.txt GeoNames 1262692; T.PT,source_checked_candidate
+india-coastal-points,gn:1262642,Mudwah Point,,Mudwah Point,Mudwah Point,T.PT,IN,00,2018-12-04,https://www.geonames.org/1262642,CC-BY-4.0,IN.txt GeoNames 1262642; T.PT,source_checked_candidate
+india-coastal-points,gn:1262153,Nagwa Point,,Nagwa Point,Nagwa Point,T.PT,IN,52,2024-01-07,https://www.geonames.org/1262153,CC-BY-4.0,IN.txt GeoNames 1262153; T.PT,source_checked_candidate
+india-coastal-points,gn:1261893,Nanwell Point,,Nanwell Point,Nanwell Point,T.PT,IN,16,2024-01-06,https://www.geonames.org/1261893,CC-BY-4.0,IN.txt GeoNames 1261893; T.PT,source_checked_candidate
+india-coastal-points,gn:1261849,Narasapur Point,,Narasapur Point,Narasapur Point,T.PT,IN,02,2024-01-06,https://www.geonames.org/1261849,CC-BY-4.0,IN.txt GeoNames 1261849; T.PT,source_checked_candidate
+india-coastal-points,gn:1261656,Navinal Point,Navīnāl Point,Navīnāl Point,Navinal Point,T.PT,IN,00,2020-06-10,https://www.geonames.org/1261656,CC-BY-4.0,IN.txt GeoNames 1261656; T.PT,source_checked_candidate
+india-coastal-points,gn:1261172,North West Point,,North West Point,North West Point,T.PT,IN,14,2013-01-10,https://www.geonames.org/1261172,CC-BY-4.0,IN.txt GeoNames 1261172; T.PT,source_checked_candidate
+india-coastal-points,gn:1261064,Okha Point,,Okha Point,Okha Point,T.PT,IN,00,2012-01-17,https://www.geonames.org/1261064,CC-BY-4.0,IN.txt GeoNames 1261064; T.PT,source_checked_candidate
+india-coastal-points,gn:1260854,Paidegal Point,,Paidegal Point,Paidegal Point,T.PT,IN,33,2018-12-04,https://www.geonames.org/1260854,CC-BY-4.0,IN.txt GeoNames 1260854; T.PT,source_checked_candidate
+india-coastal-points,gn:1260672,Palmyras Point,,Palmyras Point,Palmyras Point,T.PT,IN,21,2024-01-06,https://www.geonames.org/1260672,CC-BY-4.0,IN.txt GeoNames 1260672; T.PT,source_checked_candidate
+india-coastal-points,gn:1259302,Point Pudi,,Point Pudi,Point Pudi,T.PT,IN,02,2024-01-06,https://www.geonames.org/1259302,CC-BY-4.0,IN.txt GeoNames 1259302; T.PT,source_checked_candidate
+india-coastal-points,gn:1259374,Positra Point,Posītra Point,Posītra Point,Positra Point,T.PT,IN,09,2024-01-06,https://www.geonames.org/1259374,CC-BY-4.0,IN.txt GeoNames 1259374; T.PT,source_checked_candidate
+india-coastal-points,gn:1258100,Roebera Point,,Roebera Point,Roebera Point,T.PT,IN,14,2024-01-06,https://www.geonames.org/1258100,CC-BY-4.0,IN.txt GeoNames 1258100; T.PT,source_checked_candidate
+india-coastal-points,gn:1256646,Shankholia Point,,Shankholia Point,Shankholia Point,T.PT,IN,09,2024-01-06,https://www.geonames.org/1256646,CC-BY-4.0,IN.txt GeoNames 1256646; T.PT,source_checked_candidate
+india-coastal-points,gn:1255288,Suvali Point,Suvāli Point,Suvāli Point,Suvali Point,T.PT,IN,09,2024-01-06,https://www.geonames.org/1255288,CC-BY-4.0,IN.txt GeoNames 1255288; T.PT,source_checked_candidate
+india-coastal-points,gn:1254995,Tangasseri Point,,Tangasseri Point,Tangasseri Point,T.PT,IN,13,2024-01-06,https://www.geonames.org/1254995,CC-BY-4.0,IN.txt GeoNames 1254995; T.PT,source_checked_candidate
+india-coastal-points,gn:1254386,Tiruchendur,Tiruchendūr,Tiruchendūr,Tiruchendur,T.PT,IN,25,2024-01-06,https://www.geonames.org/1254386,CC-BY-4.0,IN.txt GeoNames 1254386; T.PT,source_checked_candidate
+india-coastal-points,gn:1253582,Vadhavan Point,Vādhavan Point,Vādhavan Point,Vadhavan Point,T.PT,IN,16,2024-01-06,https://www.geonames.org/1253582,CC-BY-4.0,IN.txt GeoNames 1253582; T.PT,source_checked_candidate
+india-coastal-points,gn:1253484,Valinokkam Point,,Valinokkam Point,Valinokkam Point,T.PT,IN,25,2024-01-06,https://www.geonames.org/1253484,CC-BY-4.0,IN.txt GeoNames 1253484; T.PT,source_checked_candidate
+india-coastal-points,gn:1253082,Vomani Point,,Vomani Point,Vomani Point,T.PT,IN,09,2018-12-04,https://www.geonames.org/1253082,CC-BY-4.0,IN.txt GeoNames 1253082; T.PT,source_checked_candidate
+india-coastal-points,gn:1252982,Waltair Point,,Waltair Point,Waltair Point,T.PT,IN,02,2014-10-10,https://www.geonames.org/1252982,CC-BY-4.0,IN.txt GeoNames 1252982; T.PT,source_checked_candidate
+india-coastal-points,gn:1252832,Worli Point,,Worli Point,Worli Point,T.PT,IN,16,2024-01-06,https://www.geonames.org/1252832,CC-BY-4.0,IN.txt GeoNames 1252832; T.PT,source_checked_candidate
+india-beaches,gn:7671092,Arambol Beach,,Arambol Beach,Arambol Beach,T.BCH,IN,33,2024-01-06,https://www.geonames.org/7671092,CC-BY-4.0,IN.txt GeoNames 7671092; T.BCH,source_checked_candidate
+india-beaches,gn:7289490,Arossim Beach,,Arossim Beach,Arossim Beach,T.BCH,IN,33,2024-01-06,https://www.geonames.org/7289490,CC-BY-4.0,IN.txt GeoNames 7289490; T.BCH,source_checked_candidate
+india-beaches,gn:6697164,Baga Beach,,Baga Beach,Baga Beach,T.BCH,IN,16,2008-10-07,https://www.geonames.org/6697164,CC-BY-4.0,IN.txt GeoNames 6697164; T.BCH,source_checked_candidate
+india-beaches,gn:6697163,Betalbatim Beach,,Betalbatim Beach,Betalbatim Beach,T.BCH,IN,33,2024-01-06,https://www.geonames.org/6697163,CC-BY-4.0,IN.txt GeoNames 6697163; T.BCH,source_checked_candidate
+india-beaches,gn:6619199,Chowpatty beach,,Chowpatty beach,Chowpatty beach,T.BCH,IN,16,2024-01-06,https://www.geonames.org/6619199,CC-BY-4.0,IN.txt GeoNames 6619199; T.BCH,source_checked_candidate
+india-beaches,gn:6933328,Devka Beach,,Devka Beach,Devka Beach,T.BCH,IN,52,2024-01-07,https://www.geonames.org/6933328,CC-BY-4.0,IN.txt GeoNames 6933328; T.BCH,source_checked_candidate
+india-beaches,gn:1465642,Elliot's Beach,,Elliot’s Beach,Elliot's Beach,T.BCH,IN,25,2014-10-14,https://www.geonames.org/1465642,CC-BY-4.0,IN.txt GeoNames 1465642; T.BCH,source_checked_candidate
+india-beaches,gn:1465649,Marina Beach,,Marina Beach,Marina Beach,T.BCH,IN,25,2024-01-06,https://www.geonames.org/1465649,CC-BY-4.0,IN.txt GeoNames 1465649; T.BCH,source_checked_candidate
+india-beaches,gn:7729753,Papanasam Beach,,Papanasam Beach,Papanasam Beach,T.BCH,IN,13,2024-01-06,https://www.geonames.org/7729753,CC-BY-4.0,IN.txt GeoNames 7729753; T.BCH,source_checked_candidate
+india-beaches,gn:8643144,Varca Beach,,Varca Beach,Varca Beach,T.BCH,IN,33,2024-01-06,https://www.geonames.org/8643144,CC-BY-4.0,IN.txt GeoNames 8643144; T.BCH,source_checked_candidate
+india-caves,gn:1279179,Ajanta Caves,,Ajanta Caves,Ajanta Caves,S.CAVE,IN,16,2024-01-06,https://www.geonames.org/1279179,CC-BY-4.0,IN.txt GeoNames 1279179; S.CAVE,source_checked_candidate
+india-caves,gn:1278900,Amarnath Cave,Amarnāth Cave,Amarnāth Cave,Amarnath Cave,S.CAVE,IN,41,2020-09-10,https://www.geonames.org/1278900,CC-BY-4.0,IN.txt GeoNames 1278900; S.CAVE,source_checked_candidate
+india-caves,gn:10513090,Amba Devi Cave,,Amba Devi Cave,Amba Devi Cave,S.CAVE,IN,35,2024-01-06,https://www.geonames.org/10513090,CC-BY-4.0,IN.txt GeoNames 10513090; S.CAVE,source_checked_candidate
+india-caves,gn:10376407,Aurangabad Caves,,Aurangabad Caves,Aurangabad Caves,S.CAVE,IN,16,2024-01-06,https://www.geonames.org/10376407,CC-BY-4.0,IN.txt GeoNames 10376407; S.CAVE,source_checked_candidate
+india-caves,gn:10975670,Barapedi Cave,Bārāpedi Cave,Bārāpedi Cave,Barapedi Cave,S.CAVE,IN,19,2024-01-06,https://www.geonames.org/10975670,CC-BY-4.0,IN.txt GeoNames 10975670; S.CAVE,source_checked_candidate
+india-caves,gn:10484274,Bhagirath Cave,Bhagīrath Cave,Bhagīrath Cave,Bhagirath Cave,S.CAVE,IN,36,2024-01-07,https://www.geonames.org/10484274,CC-BY-4.0,IN.txt GeoNames 10484274; S.CAVE,source_checked_candidate
+india-caves,gn:10501002,Bhimvatika Cave,Bhīmvātika Cave,Bhīmvātika Cave,Bhimvatika Cave,S.CAVE,IN,35,2024-01-06,https://www.geonames.org/10501002,CC-BY-4.0,IN.txt GeoNames 10501002; S.CAVE,source_checked_candidate
+india-caves,gn:10782423,Borra Cave,,Borra Cave,Borra Cave,S.CAVE,IN,02,2024-01-06,https://www.geonames.org/10782423,CC-BY-4.0,IN.txt GeoNames 10782423; S.CAVE,source_checked_candidate
+india-caves,gn:13680152,Edakkal Caves,,Edakkal Caves,Edakkal Caves,S.CAVE,IN,13,2026-07-23,https://www.geonames.org/13680152,CC-BY-4.0,IN.txt GeoNames 13680152; S.CAVE,source_checked_candidate
+india-caves,gn:1272058,Ellora Caves,,Ellora Caves,Ellora Caves,S.CAVE,IN,16,2024-01-06,https://www.geonames.org/1272058,CC-BY-4.0,IN.txt GeoNames 1272058; S.CAVE,source_checked_candidate
+india-caves,gn:10784790,Gupansar Cave,,Gupansar Cave,Gupansar Cave,S.CAVE,IN,37,2024-01-07,https://www.geonames.org/10784790,CC-BY-4.0,IN.txt GeoNames 10784790; S.CAVE,source_checked_candidate
+india-caves,gn:11251232,Huligavi Cave,,Huligavi Cave,Huligavi Cave,S.CAVE,IN,19,2024-01-06,https://www.geonames.org/11251232,CC-BY-4.0,IN.txt GeoNames 11251232; S.CAVE,source_checked_candidate
+india-caves,gn:10515351,Jagdaha Cave,,Jagdaha Cave,Jagdaha Cave,S.CAVE,IN,36,2024-01-07,https://www.geonames.org/10515351,CC-BY-4.0,IN.txt GeoNames 10515351; S.CAVE,source_checked_candidate
+india-caves,gn:10702573,Kachagarl Caves,Kachāgarl Caves,Kachāgarl Caves,Kachagarl Caves,S.CAVE,IN,16,2024-01-06,https://www.geonames.org/10702573,CC-BY-4.0,IN.txt GeoNames 10702573; S.CAVE,source_checked_candidate
+india-caves,gn:1268642,Kagrli Caves,Kāgrli Caves,Kāgrli Caves,Kagrli Caves,S.CAVE,IN,16,2024-01-06,https://www.geonames.org/1268642,CC-BY-4.0,IN.txt GeoNames 1268642; S.CAVE,source_checked_candidate
+india-caves,gn:13192521,Lalitankura Cave Temple (Upper Caves),,Lalitankura Cave Temple (Upper Caves),Lalitankura Cave Temple (Upper Caves),S.CAVE,IN,25,2025-03-21,https://www.geonames.org/13192521,CC-BY-4.0,IN.txt GeoNames 13192521; S.CAVE,source_checked_candidate
+india-caves,gn:10495122,Mahadev Cave,Mahādev Cave,Mahādev Cave,Mahadev Cave,S.CAVE,IN,35,2024-01-06,https://www.geonames.org/10495122,CC-BY-4.0,IN.txt GeoNames 10495122; S.CAVE,source_checked_candidate
+india-caves,gn:10508869,Marhdev Cave,,Marhdev Cave,Marhdev Cave,S.CAVE,IN,35,2024-01-06,https://www.geonames.org/10508869,CC-BY-4.0,IN.txt GeoNames 10508869; S.CAVE,source_checked_candidate
+india-caves,gn:11017236,Nagarjoni Caves,,Nagarjoni Caves,Nagarjoni Caves,S.CAVE,IN,34,2024-01-06,https://www.geonames.org/11017236,CC-BY-4.0,IN.txt GeoNames 11017236; S.CAVE,source_checked_candidate
+india-caves,gn:10165440,Naldeshwar,,Naldeshwar,Naldeshwar,S.CAVE,IN,24,2024-01-06,https://www.geonames.org/10165440,CC-BY-4.0,IN.txt GeoNames 10165440; S.CAVE,source_checked_candidate
+india-caves,gn:8131581,Pale Buddhist Caves,,Pale Buddhist Caves,Pale Buddhist Caves,S.CAVE,IN,16,2024-01-06,https://www.geonames.org/8131581,CC-BY-4.0,IN.txt GeoNames 8131581; S.CAVE,source_checked_candidate
+india-caves,gn:10707236,Rajmara Cave,Rājmāra Cave,Rājmāra Cave,Rajmara Cave,S.CAVE,IN,37,2024-01-07,https://www.geonames.org/10707236,CC-BY-4.0,IN.txt GeoNames 10707236; S.CAVE,source_checked_candidate
+india-caves,gn:10322917,Robbeis Cave,,Robbeis Cave,Robbeis Cave,S.CAVE,IN,39,2024-01-07,https://www.geonames.org/10322917,CC-BY-4.0,IN.txt GeoNames 10322917; S.CAVE,source_checked_candidate
+india-caves,gn:10376376,Sai Babas Cave,,Sai Babas Cave,Sai Babas Cave,S.CAVE,IN,16,2024-01-06,https://www.geonames.org/10376376,CC-BY-4.0,IN.txt GeoNames 10376376; S.CAVE,source_checked_candidate
+india-caves,gn:11017233,Satgharwa Caves,,Satgharwa Caves,Satgharwa Caves,S.CAVE,IN,34,2024-01-06,https://www.geonames.org/11017233,CC-BY-4.0,IN.txt GeoNames 11017233; S.CAVE,source_checked_candidate
+india-caves,gn:11028965,Sonbhandar Cave,Sonbhandār Cave,Sonbhandār Cave,Sonbhandar Cave,S.CAVE,IN,34,2024-01-06,https://www.geonames.org/11028965,CC-BY-4.0,IN.txt GeoNames 11028965; S.CAVE,source_checked_candidate
+india-caves,gn:10506029,Tilaksendur Caves,,Tilaksendur Caves,Tilaksendur Caves,S.CAVE,IN,35,2024-01-06,https://www.geonames.org/10506029,CC-BY-4.0,IN.txt GeoNames 10506029; S.CAVE,source_checked_candidate
+india-plateaus,gn:10721600,Bhelki Dadar,Bhelki Dādar,Bhelki Dādar,Bhelki Dadar,T.PLAT,IN,35,2015-09-08,https://www.geonames.org/10721600,CC-BY-4.0,IN.txt GeoNames 10721600; T.PLAT,source_checked_candidate
+india-plateaus,gn:1273962,Chota Nagpur Plateau,Chota Nāgpur Plateau,Chota Nāgpur Plateau,Chota Nagpur Plateau,T.PLAT,IN,00,2020-06-10,https://www.geonames.org/1273962,CC-BY-4.0,IN.txt GeoNames 1273962; T.PLAT,source_checked_candidate
+india-plateaus,gn:1273342,Deccan,,Deccan,Deccan,T.PLAT,IN,00,2012-01-18,https://www.geonames.org/1273342,CC-BY-4.0,IN.txt GeoNames 1273342; T.PLAT,source_checked_candidate
+india-plateaus,gn:1267820,Karauli,,Karauli,Karauli,T.PLAT,IN,24,2018-12-04,https://www.geonames.org/1267820,CC-BY-4.0,IN.txt GeoNames 1267820; T.PLAT,source_checked_candidate
+india-plateaus,gn:10897580,Kasar Sada,Kāsār Sada,Kāsār Sada,Kasar Sada,T.PLAT,IN,16,2015-11-10,https://www.geonames.org/10897580,CC-BY-4.0,IN.txt GeoNames 10897580; T.PLAT,source_checked_candidate
+india-plateaus,gn:1265341,Ladakh Plateau,Ladākh Plateau,Ladākh Plateau,Ladakh Plateau,T.PLAT,IN,12,2003-03-06,https://www.geonames.org/1265341,CC-BY-4.0,IN.txt GeoNames 1265341; T.PLAT,source_checked_candidate
+india-plateaus,gn:1264002,Malwa Plateau,Mālwa Plateau,Mālwa Plateau,Malwa Plateau,T.PLAT,IN,24,2020-06-10,https://www.geonames.org/1264002,CC-BY-4.0,IN.txt GeoNames 1264002; T.PLAT,source_checked_candidate
+india-plateaus,gn:1263206,Meghalaya Plateau,Meghālaya Plateau,Meghālaya Plateau,Meghalaya Plateau,T.PLAT,IN,00,1994-01-13,https://www.geonames.org/1263206,CC-BY-4.0,IN.txt GeoNames 1263206; T.PLAT,source_checked_candidate
+india-plateaus,gn:10846472,Meria Padavu,,Meria Padavu,Meria Padavu,T.PLAT,IN,19,2015-10-07,https://www.geonames.org/10846472,CC-BY-4.0,IN.txt GeoNames 10846472; T.PLAT,source_checked_candidate
+india-plateaus,gn:11637501,Neturhat Pat,Neturhāt Pāt,Neturhāt Pāt,Neturhat Pat,T.PLAT,IN,38,2017-08-03,https://www.geonames.org/11637501,CC-BY-4.0,IN.txt GeoNames 11637501; T.PLAT,source_checked_candidate
+india-plateaus,gn:10697252,Raigarh Plateau,,Raigarh Plateau,Raigarh Plateau,T.PLAT,IN,35,2018-12-07,https://www.geonames.org/10697252,CC-BY-4.0,IN.txt GeoNames 10697252; T.PLAT,source_checked_candidate
+india-plateaus,gn:1257836,Sagar Plateau,Sāgar Plateau,Sāgar Plateau,Sagar Plateau,T.PLAT,IN,35,2003-03-03,https://www.geonames.org/1257836,CC-BY-4.0,IN.txt GeoNames 1257836; T.PLAT,source_checked_candidate
+india-plateaus,gn:1256522,Shillong Plateau,,Shillong Plateau,Shillong Plateau,T.PLAT,IN,18,2018-12-04,https://www.geonames.org/1256522,CC-BY-4.0,IN.txt GeoNames 1256522; T.PLAT,source_checked_candidate
+india-plateaus,gn:10698386,Toranmal Plateau,Toranmāl Plateau,Toranmāl Plateau,Toranmal Plateau,T.PLAT,IN,16,2015-09-08,https://www.geonames.org/10698386,CC-BY-4.0,IN.txt GeoNames 10698386; T.PLAT,source_checked_candidate
+india-plateaus,gn:1252828,Wynaad,,Wynaad,Wynaad,T.PLAT,IN,13,2012-01-17,https://www.geonames.org/1252828,CC-BY-4.0,IN.txt GeoNames 1252828; T.PLAT,source_checked_candidate

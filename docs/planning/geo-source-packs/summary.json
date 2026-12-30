@@ -1,0 +1,164 @@
+{
+  "schema_version": "geonames-india-preview-v1",
+  "source_url": "https://download.geonames.org/export/dump/IN.zip",
+  "source_licence": "CC-BY-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "GeoNames, https://www.geonames.org/ (names and feature codes, filtered and formatted by Drifted)",
+  "feature_code_specification": "https://www.geonames.org/export/codes.html",
+  "source_file_sha256": "b50da9994ee399d87130c8f2b0b4123b5292c2ea73425bd078b7af8f5abfd9a4",
+  "rows_scanned": 660072,
+  "limit_per_question": 60,
+  "questions": {
+    "india-mountains": {
+      "eligible_after_scope_filters": 7320,
+      "excluded_collision_entities": 675,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-mountain-ranges": {
+      "eligible_after_scope_filters": 381,
+      "excluded_collision_entities": 61,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-mountain-passes": {
+      "eligible_after_scope_filters": 1007,
+      "excluded_collision_entities": 27,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-islands": {
+      "eligible_after_scope_filters": 290,
+      "excluded_collision_entities": 16,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-valleys": {
+      "eligible_after_scope_filters": 52,
+      "excluded_collision_entities": 0,
+      "candidate_memberships": 52,
+      "bounded": false
+    },
+    "india-coastal-points": {
+      "eligible_after_scope_filters": 138,
+      "excluded_collision_entities": 8,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-beaches": {
+      "eligible_after_scope_filters": 10,
+      "excluded_collision_entities": 0,
+      "candidate_memberships": 10,
+      "bounded": false
+    },
+    "india-caves": {
+      "eligible_after_scope_filters": 27,
+      "excluded_collision_entities": 0,
+      "candidate_memberships": 27,
+      "bounded": false
+    },
+    "india-plateaus": {
+      "eligible_after_scope_filters": 15,
+      "excluded_collision_entities": 0,
+      "candidate_memberships": 15,
+      "bounded": false
+    },
+    "india-lakes": {
+      "eligible_after_scope_filters": 984,
+      "excluded_collision_entities": 123,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-reservoirs": {
+      "eligible_after_scope_filters": 1077,
+      "excluded_collision_entities": 98,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-dams": {
+      "eligible_after_scope_filters": 67,
+      "excluded_collision_entities": 0,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-waterfalls": {
+      "eligible_after_scope_filters": 126,
+      "excluded_collision_entities": 6,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-glaciers": {
+      "eligible_after_scope_filters": 53,
+      "excluded_collision_entities": 0,
+      "candidate_memberships": 53,
+      "bounded": false
+    },
+    "india-canals": {
+      "eligible_after_scope_filters": 630,
+      "excluded_collision_entities": 92,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-bays-gulfs": {
+      "eligible_after_scope_filters": 75,
+      "excluded_collision_entities": 9,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-ports": {
+      "eligible_after_scope_filters": 27,
+      "excluded_collision_entities": 0,
+      "candidate_memberships": 27,
+      "bounded": false
+    },
+    "india-lighthouses": {
+      "eligible_after_scope_filters": 32,
+      "excluded_collision_entities": 0,
+      "candidate_memberships": 32,
+      "bounded": false
+    },
+    "india-bridges": {
+      "eligible_after_scope_filters": 72,
+      "excluded_collision_entities": 2,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-railway-stations": {
+      "eligible_after_scope_filters": 1778,
+      "excluded_collision_entities": 7,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-airports": {
+      "eligible_after_scope_filters": 186,
+      "excluded_collision_entities": 2,
+      "candidate_memberships": 60,
+      "bounded": true
+    },
+    "india-districts": {
+      "eligible_after_scope_filters": 763,
+      "excluded_collision_entities": 10,
+      "candidate_memberships": 60,
+      "bounded": true
+    }
+  },
+  "note": "Candidate-only geographic names; source coverage, operating status, political boundaries and aliases require review. Source alternate-name count is a discovery ordering, never a rarity metric.",
+  "files": {
+    "administrative.csv": {
+      "rows": 60,
+      "sha256": "d157fce3f0c588da50c201bd2ca8093015845924fcadfa699b34b8fad0be2cd7"
+    },
+    "infrastructure.csv": {
+      "rows": 239,
+      "sha256": "7b6a6eef44f14e90a9bf914e1d15882741316d5f5b4cf6f1c4fe810807729f74"
+    },
+    "land.csv": {
+      "rows": 404,
+      "sha256": "142e2bc01497001eb5672c4f34ad2c1f17ce6c0c1d1a3988184405f283f27cdd"
+    },
+    "water.csv": {
+      "rows": 413,
+      "sha256": "d76e79b3cb3b8ec55295042630a645bc76331ab34e4e992417b928a0aa10daa8"
+    }
+  }
+}

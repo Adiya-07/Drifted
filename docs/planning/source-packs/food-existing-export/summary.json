@@ -1,0 +1,177 @@
+{
+  "active_import": false,
+  "ambiguous_keys": 10,
+  "candidate_sha256": "607a899d32295c5f2119c2414467282e7603897ea4b3d5bcd6b6e09b10967f30",
+  "collected_at_utc": "2026-12-28T12:34:18+00:00",
+  "exported_candidates": 255,
+  "input_entities": 10082,
+  "input_filename": "dishes(1).jsonl",
+  "input_sha256": "12599fc95702b00a87b6af1890bc029a3ea8b9996187c0d78171d93858f3f9b3",
+  "language_label_counts": {
+    "as": 0,
+    "bn": 163,
+    "en": 255,
+    "gu": 45,
+    "hi": 157,
+    "kn": 125,
+    "ml": 72,
+    "mr": 53,
+    "or": 0,
+    "pa": 100,
+    "ta": 131,
+    "te": 58,
+    "ur": 0
+  },
+  "license": "CC0",
+  "normalized_keys": 1538,
+  "note": "Description/label keyword hints; not verified Indian origin or actual accepted answers. Shared South Asian dishes, ingredients, generic categories, vessels and misleading labels require review. No generated transliterations, sitelink rarity, or automatic promotion.",
+  "question_hints": [
+    {
+      "candidate_count": 4,
+      "prompt": "Name a street food commonly eaten in India.",
+      "question_id": "india-street-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 2,
+      "prompt": "Name a traditional drink from India.",
+      "question_id": "india-drinks",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 14,
+      "prompt": "Name an Indian dish made with lentils or pulses.",
+      "question_id": "india-lentil-dishes",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 5,
+      "prompt": "Name an Indian dish made with potatoes.",
+      "question_id": "india-potato-dishes",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 2,
+      "prompt": "Name an Indian dish made with paneer.",
+      "question_id": "india-paneer-dishes",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 6,
+      "prompt": "Name an Indian dish made with coconut.",
+      "question_id": "india-coconut-dishes",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 10,
+      "prompt": "Name an Indian chicken dish.",
+      "question_id": "india-chicken-dishes",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 7,
+      "prompt": "Name an Indian dish made with fish.",
+      "question_id": "india-fish-dishes",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 4,
+      "prompt": "Name an Indian dish made with mutton or goat.",
+      "question_id": "india-mutton-dishes",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 8,
+      "prompt": "Name an Indian sweet made mainly with milk or milk solids.",
+      "question_id": "india-milk-sweets",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 8,
+      "prompt": "Name a fried Indian dish.",
+      "question_id": "india-fried-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 1,
+      "prompt": "Name a steamed Indian dish.",
+      "question_id": "india-steamed-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 2,
+      "prompt": "Name a fermented Indian food.",
+      "question_id": "india-fermented-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 0,
+      "prompt": "Name a variety of Indian chaat.",
+      "question_id": "india-chaat",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 3,
+      "prompt": "Name a dish associated with Punjabi cuisine.",
+      "question_id": "india-punjab-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 6,
+      "prompt": "Name a dish associated with Gujarati cuisine.",
+      "question_id": "india-gujarat-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 34,
+      "prompt": "Name a dish associated with Bengali cuisine.",
+      "question_id": "india-bengal-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 5,
+      "prompt": "Name a dish associated with Maharashtrian cuisine.",
+      "question_id": "india-maharashtra-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 2,
+      "prompt": "Name a dish associated with Rajasthani cuisine.",
+      "question_id": "india-rajasthan-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 7,
+      "prompt": "Name a dish associated with Kashmiri cuisine.",
+      "question_id": "india-kashmir-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 6,
+      "prompt": "Name a dish associated with Goan cuisine.",
+      "question_id": "india-goa-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 7,
+      "prompt": "Name a dish associated with Odia cuisine.",
+      "question_id": "india-odisha-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 2,
+      "prompt": "Name a dish associated with Assamese cuisine.",
+      "question_id": "india-assam-food",
+      "status": "candidate_scope_not_reviewed"
+    },
+    {
+      "candidate_count": 5,
+      "prompt": "Name a dish associated with Karnataka's cuisine.",
+      "question_id": "india-karnataka-food",
+      "status": "candidate_scope_not_reviewed"
+    }
+  ],
+  "schema_version": "india-source-candidates-v1",
+  "source": "User-supplied Wikidata CC0 dish export",
+  "west_indies_or_caribbean_hints_excluded": 2
+}

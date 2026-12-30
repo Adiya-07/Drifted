@@ -1,0 +1,42 @@
+{
+  "active_import": false,
+  "ambiguous_keys": 0,
+  "candidate_sha256": "59275416e2e5eddf3bd9abe442fc7466dc030bb3ecddf3e1b00dd56780b4b3cb",
+  "collected_at_utc": "2026-12-28T12:32:21+00:00",
+  "entity_endpoint": "https://www.wikidata.org/w/api.php",
+  "entity_response_sha256": [
+    "cdcb4c0c967b313d406e8816c5de21fc390b1db6ffefa93f0fd65b5b3b312ea4"
+  ],
+  "exhaustive": false,
+  "exported_entities": 37,
+  "language_label_counts": {
+    "as": 9,
+    "bn": 21,
+    "en": 37,
+    "gu": 9,
+    "hi": 34,
+    "kn": 16,
+    "ml": 11,
+    "mr": 4,
+    "or": 6,
+    "pa": 13,
+    "ta": 15,
+    "te": 9,
+    "ur": 7
+  },
+  "license": "CC0",
+  "limit_reached": false,
+  "missing_english_labels": [
+    "Q124285478"
+  ],
+  "normalized_keys": 226,
+  "query": "SELECT DISTINCT ?item WHERE { ?item wdt:P495 wd:Q668; wdt:P31 wd:Q746549. } ORDER BY ?item LIMIT 150",
+  "query_response_sha256": "08e9db9e5edf44d6077377a6593e8234f9b7518270592c98a493119ba252b52f",
+  "recipe": "food-dishes",
+  "requested_limit": 150,
+  "returned_ids": 38,
+  "schema_version": "india-source-candidates-v1",
+  "scope_hint": "Dishes explicitly typed as dish and originating in India; incomplete by design",
+  "source": "https://query.wikidata.org/sparql",
+  "theme": "food"
+}

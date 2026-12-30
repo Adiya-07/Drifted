@@ -1,0 +1,186 @@
+[
+  {
+    "question_id": "culture-mosques",
+    "id": "culture-mosques-kabuli-bagh-panipat",
+    "name": "Kabuli Bagh Mosque Panipat",
+    "aliases": [
+      "Kabuli Bagh Mosque",
+      "Kabli Bagh Mosque",
+      "Kabul Bagh Mosque"
+    ],
+    "url": "https://haryanatourism.gov.in/places_of_interest/kabuli-bagh-mosque-panipat/",
+    "evidence": "Haryana Tourism identifies the historic mosque in Panipat and alternative spelling Kabli Bagh."
+  },
+  {
+    "question_id": "p41-south-singers",
+    "id": "p41-south-singers-paal-dabba",
+    "name": "Paal Dabba",
+    "aliases": [
+      "Pal Dabba",
+      "Paal Daba"
+    ],
+    "url": "https://www.youtube.com/watch?v=UmqLMftwoUg",
+    "evidence": "Published Aavesham Galatta video credits Paal Dabba as vocalist; factual credit only."
+  },
+  {
+    "question_id": "p41-south-singers",
+    "id": "p41-south-singers-asal-kolaar",
+    "name": "Asal Kolaar",
+    "aliases": [
+      "Asal Kolaru",
+      "Asal Kolaaru",
+      "Asal Kolar"
+    ],
+    "url": "https://www.youtube.com/watch?v=LIzWTfn5mi4",
+    "evidence": "Saregama Malayalam credits Asal Kolaar as vocalist on K For Kabaradakkam; factual credit only."
+  },
+  {
+    "question_id": "india-street-food",
+    "id": "regional-repair-kaalan",
+    "name": "Kaalan",
+    "aliases": [
+      "Roadside kaalan",
+      "Kaalan masala",
+      "Roadside kaalan masala",
+      "Kalan"
+    ],
+    "url": "https://food.ndtv.com/food-drinks/roadside-kaalan-masala-a-very-popular-street-food-recipe-from-coimbatore-2465954",
+    "evidence": "NDTV Food documents the Coimbatore prepared street-food dish, not raw mushrooms."
+  },
+  {
+    "question_id": "india-tamil-food",
+    "id": "regional-repair-kambu-koozh",
+    "name": "Kambu Koozh",
+    "aliases": [
+      "Kambu koozu",
+      "Kambu kool",
+      "Kambukoozh",
+      "Pearl millet porridge"
+    ],
+    "url": "https://www.rediff.com/getahead/slide-show/slide-show-1-food-recipe-28-states-how-to-make-tamil-nadus-kambu-koozu/20140307.htm",
+    "evidence": "Rediff documents the Tamil Nadu pearl millet porridge as a traditional dish."
+  },
+  {
+    "question_id": "india-films-tamil",
+    "id": "regional-repair-mankatha",
+    "name": "Mankatha",
+    "aliases": [],
+    "url": "https://www.sunpictures.in/?sunpict_movies=mankatha",
+    "evidence": "Sun Pictures film page; original Tamil release corroborated by Sun NXT Tamil movie listing."
+  },
+  {
+    "question_id": "india-music-raga",
+    "id": "regional-repair-kalyani",
+    "name": "Kalyani",
+    "aliases": [
+      "Kalyani raga",
+      "Kalyani ragam",
+      "Kalyani raagam"
+    ],
+    "url": "https://www.carnaticheritage.in/ragams/view/5",
+    "evidence": "Carnatic Heritage identifies Kalyani as a Carnatic raga."
+  },
+  {
+    "question_id": "india-lifestyle-bank",
+    "target_id": "final-review-india-lifestyle-bank-q1340361",
+    "name": "State Bank of India",
+    "aliases": [
+      "SBI",
+      "S.B.I."
+    ],
+    "url": "https://sbi.bank.in/web/about-us/about-us",
+    "evidence": "SBI's official profile gives the name and abbreviation."
+  },
+  {
+    "question_id": "india-lifestyle-automotive",
+    "target_id": "final-review-india-lifestyle-automotive-q188514",
+    "name": "Tata Motors Limited",
+    "aliases": [
+      "Tata Motors",
+      "Tata Motors Ltd"
+    ],
+    "url": "https://www.tatamotors.com/",
+    "evidence": "Official company site gives Tata Motors brand and Indian automotive operations."
+  },
+  {
+    "question_id": "india-lifestyle-bus-company",
+    "id": "regional-repair-tnstc",
+    "name": "Tamil Nadu State Transport Corporation",
+    "aliases": [
+      "TNSTC",
+      "T.N.S.T.C.",
+      "Tamil Nadu State Transport Corporation Ltd"
+    ],
+    "url": "https://www.tnstc.in/inner_pages_2024/contactus.html",
+    "evidence": "Official TNSTC operator portal and contact directory identify the statewide bus operator."
+  },
+  {
+    "question_id": "india-tamil-food",
+    "id": "regional-repair-kothu-parotta",
+    "name": "Kothu Parotta",
+    "aliases": [
+      "Kothuparotta",
+      "Kothu parota",
+      "Kothu paratha"
+    ],
+    "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/madurai/food-and-cuisine.html",
+    "evidence": "Incredible India identifies kothuparotta as a South Indian street dish in Madurai."
+  },
+  {
+    "question_id": "india-films-tamil",
+    "id": "regional-repair-anbe-sivam",
+    "name": "Anbe Sivam",
+    "aliases": [],
+    "url": "https://tv.apple.com/in/movie/anbe-sivam/umc.cmc.29jgapw4z7fhevhvrqdwqqc0",
+    "evidence": "Apple TV lists original Tamil audio and 2003 release."
+  },
+  {
+    "question_id": "india-film-director",
+    "id": "regional-repair-vetrimaaran",
+    "name": "Vetrimaaran",
+    "aliases": [
+      "Vetri Maaran",
+      "Vetrimaran"
+    ],
+    "url": "https://ifp.world/creator/vetrimaaran/",
+    "evidence": "IFP director profile documents Tamil film directing credits."
+  },
+  {
+    "question_id": "india-music-composer-tamil",
+    "target_id": "music-review-india-music-composer-tamil-q5512526",
+    "name": "G. V. P. Prakash Kumar",
+    "canonical_replacement": "G. V. Prakash Kumar",
+    "aliases": [
+      "GV Prakash",
+      "G V Prakash",
+      "GV Prakash Kumar",
+      "G. V. P. Prakash Kumar"
+    ],
+    "url": "https://www.youtube.com/watch?v=nJOnyufuXwM",
+    "evidence": "Saregama Tamil credits G V Prakash Kumar as composer for DeAr; corrects the erroneous duplicated initial."
+  },
+  {
+    "question_id": "india-music-raga",
+    "id": "regional-repair-shankarabharanam",
+    "name": "Shankarabharanam",
+    "aliases": [
+      "Sankarabharanam",
+      "Shankarabharanam raga",
+      "Sankarabharanam ragam",
+      "Dheerasankarabharanam"
+    ],
+    "url": "https://www.carnaticheritage.in/ragams/view/22",
+    "evidence": "Carnatic Heritage identifies Shankarabharanam as a named Carnatic raga."
+  },
+  {
+    "question_id": "india-sports-chess",
+    "target_id": "final-review-india-sports-chess-q45747",
+    "name": "Viswanathan Anand",
+    "aliases": [
+      "Vishy Anand",
+      "V Anand"
+    ],
+    "url": "https://museum.fide.com/champions/viswanathan-anand",
+    "evidence": "FIDE museum identifies Indian chess player and uses Vishy Anand."
+  }
+]

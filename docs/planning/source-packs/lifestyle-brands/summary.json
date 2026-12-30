@@ -1,0 +1,40 @@
+{
+  "active_import": false,
+  "ambiguous_keys": 0,
+  "candidate_sha256": "15bfc3850fbb846b4b1ffab697a579d8d211b000b5fa68deae0f93e23a5214b3",
+  "collected_at_utc": "2026-12-28T12:33:16+00:00",
+  "entity_endpoint": "https://www.wikidata.org/w/api.php",
+  "entity_response_sha256": [
+    "b59fdfcf17c91ff93481b4853191b3d07302ba3baf26045994d55cd6f911fce9"
+  ],
+  "exhaustive": false,
+  "exported_entities": 28,
+  "language_label_counts": {
+    "as": 1,
+    "bn": 6,
+    "en": 28,
+    "gu": 0,
+    "hi": 9,
+    "kn": 1,
+    "ml": 0,
+    "mr": 2,
+    "or": 0,
+    "pa": 1,
+    "ta": 1,
+    "te": 4,
+    "ur": 2
+  },
+  "license": "CC0",
+  "limit_reached": false,
+  "missing_english_labels": [],
+  "normalized_keys": 83,
+  "query": "SELECT DISTINCT ?item WHERE { ?item wdt:P495 wd:Q668; wdt:P31 wd:Q431289. } ORDER BY ?item LIMIT 150",
+  "query_response_sha256": "24b4a64aff5d57348eb61d786b56d18a7c315c0f3862236c0d2b208214c2df12",
+  "recipe": "lifestyle-brands",
+  "requested_limit": 150,
+  "returned_ids": 28,
+  "schema_version": "india-source-candidates-v1",
+  "scope_hint": "Indian-origin brand candidates; check product scope, existence and aliases",
+  "source": "https://query.wikidata.org/sparql",
+  "theme": "lifestyle"
+}

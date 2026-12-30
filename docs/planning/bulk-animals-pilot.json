@@ -1,0 +1,487 @@
+{
+  "schema": "bulk-answer-preview-v1",
+  "sources": {
+    "mdd-v2-5": {
+      "key": "mdd-v2-5",
+      "url": "https://zenodo.org/records/21654811",
+      "publisher": "Mammal Diversity Database, American Society of Mammalogists",
+      "licence": "CC-BY-4.0",
+      "attribution": "Mammal Diversity Database (2026), version 2.5, doi:10.5281/zenodo.21654811; https://creativecommons.org/licenses/by/4.0/. The official GitHub mirror's CSV matches the released file MD5. Common/scientific names and taxonomic fields selected by Drifted.",
+      "sha256": "0d07a7e9409712fa86c1e3afadcf4c67bf4f9e16d5693a878e11ec1bf6860493",
+      "git_blob": "28c52ee773c2f2a33036721598bd313493b316e1"
+    },
+    "oewn-noun-animal": {
+      "key": "oewn-noun-animal",
+      "url": "https://github.com/globalwordnet/english-wordnet/blob/main/src/yaml/noun.animal.yaml",
+      "publisher": "Open English WordNet team; Princeton University WordNet",
+      "licence": "CC-BY-4.0 + Princeton WordNet License",
+      "attribution": "Open English WordNet https://github.com/globalwordnet/english-wordnet/blob/main/LICENSE.md; https://creativecommons.org/licenses/by/4.0/; see bundled attribution and license notices in docs/licenses/open-english-wordnet-LICENSE.md and open-english-wordnet-WNDB_License.txt.",
+      "sha256": "b6c220576edb727d7c7a24aba106d22876537396a90e4f27c8d8625b7b8bc693",
+      "git_blob": "d8cb28bd753726e17f55de23276359654af993fc"
+    }
+  },
+  "source_counts": {
+    "mdd-v2-5": {
+      "raw_rows": 6904,
+      "held_shared_alias": 507,
+      "held_ambiguous_canonical": 108,
+      "held_flagged": 224,
+      "held_extinct": 113,
+      "held_human": 1,
+      "held_domestic": 17,
+      "eligible_records": 6441
+    },
+    "oewn-noun-animal": {
+      "raw_synsets": 4646,
+      "by_question": {
+        "p4-birds": {
+          "reachable_synsets": 872,
+          "held_excluded_subtree": 8,
+          "held_fossil_descriptions": 18,
+          "held_shared_alias": 95,
+          "held_ambiguous_primary": 85,
+          "eligible_records": 761
+        },
+        "p4-fish": {
+          "reachable_synsets": 617,
+          "held_excluded_subtree": 78,
+          "held_shared_alias": 52,
+          "held_ambiguous_primary": 82,
+          "held_fossil_descriptions": 3,
+          "eligible_records": 454
+        },
+        "p4-insects": {
+          "reachable_synsets": 453,
+          "held_excluded_subtree": 6,
+          "held_shared_alias": 29,
+          "held_ambiguous_primary": 34,
+          "held_fossil_descriptions": 3,
+          "eligible_records": 410
+        },
+        "p4-reptiles": {
+          "reachable_synsets": 298,
+          "held_fossil_descriptions": 4,
+          "held_shared_alias": 15,
+          "held_ambiguous_primary": 19,
+          "held_excluded_subtree": 63,
+          "eligible_records": 212
+        }
+      }
+    }
+  },
+  "questions": {
+    "p4-birds": {
+      "eligible_records": 761,
+      "canonical_answers": 663,
+      "duplicate_name_records": 0,
+      "accepted_aliases": 662,
+      "candidate_canonical_answers": 761,
+      "candidate_aliases": 749,
+      "held_existing_name": 98,
+      "linked_existing_identities": 0,
+      "existing_canonical_answers": 123,
+      "preview_total_canonical_answers": 786
+    },
+    "p4-fish": {
+      "eligible_records": 454,
+      "canonical_answers": 427,
+      "duplicate_name_records": 0,
+      "accepted_aliases": 420,
+      "candidate_canonical_answers": 454,
+      "candidate_aliases": 440,
+      "held_existing_name": 27,
+      "linked_existing_identities": 0,
+      "existing_canonical_answers": 87,
+      "preview_total_canonical_answers": 514
+    },
+    "p4-insects": {
+      "eligible_records": 410,
+      "canonical_answers": 375,
+      "duplicate_name_records": 0,
+      "accepted_aliases": 343,
+      "candidate_canonical_answers": 410,
+      "candidate_aliases": 375,
+      "held_existing_name": 35,
+      "linked_existing_identities": 0,
+      "existing_canonical_answers": 43,
+      "preview_total_canonical_answers": 418
+    },
+    "p4-reptiles": {
+      "eligible_records": 212,
+      "canonical_answers": 179,
+      "duplicate_name_records": 0,
+      "accepted_aliases": 184,
+      "candidate_canonical_answers": 212,
+      "candidate_aliases": 217,
+      "held_existing_name": 33,
+      "linked_existing_identities": 0,
+      "existing_canonical_answers": 47,
+      "preview_total_canonical_answers": 226
+    },
+    "p4-wild-mammals": {
+      "eligible_records": 6441,
+      "canonical_answers": 6385,
+      "duplicate_name_records": 0,
+      "accepted_aliases": 13487,
+      "candidate_canonical_answers": 6441,
+      "candidate_aliases": 13612,
+      "held_existing_name": 55,
+      "linked_existing_identities": 1,
+      "existing_canonical_answers": 107,
+      "preview_total_canonical_answers": 6492
+    }
+  },
+  "verification": {
+    "p4-birds": {
+      "exact_checks": 1325,
+      "negative_probe_status": "not_found"
+    },
+    "p4-fish": {
+      "exact_checks": 847,
+      "negative_probe_status": "not_found"
+    },
+    "p4-insects": {
+      "exact_checks": 718,
+      "negative_probe_status": "not_found"
+    },
+    "p4-reptiles": {
+      "exact_checks": 363,
+      "negative_probe_status": "not_found"
+    },
+    "p4-wild-mammals": {
+      "exact_checks": 19873,
+      "negative_probe_status": "not_found"
+    }
+  },
+  "evidence_sha256": "79099c0e1f40bfee4570841d797106bb73599747f75720e05b889d289d900ed0",
+  "catalog": {
+    "baseline_questions": 172,
+    "unchanged_fingerprints": 167,
+    "isolated_repaired_questions": [
+      "p4-birds",
+      "p4-fish",
+      "p4-insects",
+      "p4-reptiles",
+      "p4-wild-mammals"
+    ],
+    "isolated_repair_answer_entries": 8029,
+    "isolated_repair_aliases": 15096,
+    "draft_questions": 0,
+    "draft_answer_entries": 0,
+    "draft_alias_candidates": 0,
+    "ranked_selection_probe_seeds": 8,
+    "active_import": false,
+    "note": "Unranked local review only. No official rarity estimates or player validation; alias acceptance is for review, not promotion.",
+    "original_inputs_preserved": 586
+  },
+  "human_reviewed": false,
+  "rarity_calibrated": false,
+  "active_import": false,
+  "editorial_probes": {
+    "p4-wild-mammals": {
+      "positive": [
+        {
+          "input": "Indian Pangolin",
+          "before": "not_found",
+          "after": "accepted"
+        },
+        {
+          "input": "Malabar Giant Squirrel",
+          "before": "not_found",
+          "after": "accepted"
+        },
+        {
+          "input": "Pygmy Slow Loris",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Himalayan Marmot",
+          "before": "not_found",
+          "after": "accepted"
+        },
+        {
+          "input": "Ornithorhynchus anatinus",
+          "before": "not_found",
+          "after": "accepted"
+        },
+        {
+          "input": "Brown Bear",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Red Panda",
+          "before": "accepted",
+          "after": "accepted"
+        }
+      ],
+      "negative": [
+        {
+          "input": "Human",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Homo sapiens",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Domestic Cat",
+          "before": "not_found",
+          "after": "confirm"
+        },
+        {
+          "input": "Domestic Dog",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Passenger Pigeon",
+          "before": "not_found",
+          "after": "not_found"
+        }
+      ],
+      "api_new_answer": "Indian Pangolin",
+      "ranked_publication_blocked": true
+    },
+    "p4-birds": {
+      "positive": [
+        {
+          "input": "Blue-footed Booby",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Shoebill",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Hoatzin",
+          "before": "not_found",
+          "after": "accepted"
+        },
+        {
+          "input": "Secretary Bird",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Kagu",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Oilbird",
+          "before": "not_found",
+          "after": "accepted"
+        }
+      ],
+      "negative": [
+        {
+          "input": "Bat",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Pterodactyl",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Butterfly",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Emperor Moth",
+          "before": "not_found",
+          "after": "not_found"
+        }
+      ],
+      "api_new_answer": "Hoatzin",
+      "ranked_publication_blocked": true
+    },
+    "p4-fish": {
+      "positive": [
+        {
+          "input": "Climbing Perch",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Leafy Seadragon",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Ocean Sunfish",
+          "before": "not_found",
+          "after": "accepted"
+        },
+        {
+          "input": "European Bream",
+          "before": "not_found",
+          "after": "accepted"
+        },
+        {
+          "input": "Coelacanth",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Tench",
+          "before": "not_found",
+          "after": "accepted"
+        }
+      ],
+      "negative": [
+        {
+          "input": "Blue Whale",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Dolphin",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Octopus",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Jellyfish",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Starfish",
+          "before": "not_found",
+          "after": "not_found"
+        }
+      ],
+      "api_new_answer": "Ocean Sunfish",
+      "ranked_publication_blocked": true
+    },
+    "p4-insects": {
+      "positive": [
+        {
+          "input": "Antlion",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Lacewing",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Goliath Beetle",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Water Strider",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Bombardier Beetle",
+          "before": "not_found",
+          "after": "accepted"
+        }
+      ],
+      "negative": [
+        {
+          "input": "Springtail",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Proturan",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Scorpion",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Tarantula",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Millipede",
+          "before": "not_found",
+          "after": "not_found"
+        }
+      ],
+      "api_new_answer": "Bombardier Beetle",
+      "ranked_publication_blocked": true
+    },
+    "p4-reptiles": {
+      "positive": [
+        {
+          "input": "Diamondback Terrapin",
+          "before": "not_found",
+          "after": "accepted"
+        },
+        {
+          "input": "Marine Iguana",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Gila Monster",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Komodo Dragon",
+          "before": "accepted",
+          "after": "accepted"
+        },
+        {
+          "input": "Green Turtle",
+          "before": "not_found",
+          "after": "accepted"
+        }
+      ],
+      "negative": [
+        {
+          "input": "Axolotl",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Salamander",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Toad",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Pteranodon",
+          "before": "not_found",
+          "after": "not_found"
+        },
+        {
+          "input": "Tyrannosaurus",
+          "before": "not_found",
+          "after": "not_found"
+        }
+      ],
+      "api_new_answer": "Diamondback Terrapin",
+      "ranked_publication_blocked": true
+    }
+  }
+}

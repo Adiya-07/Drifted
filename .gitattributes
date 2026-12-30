@@ -1,0 +1,12 @@
+# Candidate manifests hash the exact bytes of the portable source ledgers.
+# Keep their committed LF bytes unchanged on Windows checkouts.
+docs/planning/geo-source-packs/*.csv text eol=lf
+docs/planning/geo-source-packs/*.jsonl text eol=lf
+docs/planning/cinema-source-packs/*.csv text eol=lf
+docs/planning/cinema-source-packs/*.jsonl text eol=lf
+docs/planning/music-source-packs/*.jsonl text eol=lf
+docs/planning/final-source-packs/*.jsonl text eol=lf
+docs/planning/global-geography/*.json text eol=lf
+docs/planning/global-culture/*.json text eol=lf
+docs/planning/culture-multisource/*.jsonl text eol=lf
+docs/planning/culture-multisource/*.txt text eol=lf

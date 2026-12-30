@@ -55,7 +55,8 @@ async function withApp(testName,respond,fn,{animated=false,audio=false,nativeSha
     if(audio&&url.endsWith("/audio/drifted-effects.mp3"))return {ok:true,arrayBuffer:async()=>new ArrayBuffer(1)};
     const path=url.slice("/api/v1".length),body=options.body?JSON.parse(options.body):undefined;
     calls.push({path,body,headers:options.headers});
-    const data=await respond(path,body);
+    const data=path==="/practice/themes?pool=regional"&&testName!=="theme-dive"
+      ?{themes:[]}:await respond(path,body);
     return {ok:true,json:async()=>data};
   };
   try{await import("../frontend/app.mjs?"+testName);await tick();await fn({$,calls,clock:ms=>{now=ms;if(animated)frame(now);clockTick()},shared:()=>shared,nativeShared:()=>nativeShared,viewportResize:(height,scale=1)=>{visualViewport.height=height;visualViewport.scale=scale;viewportListeners.resize?.()},sounds})}
@@ -132,11 +133,11 @@ test("practice uses verified rewards and shows reveal before the next prompt",as
   await withApp("practice",async(path,body)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"spare",prompt:"Practice question",category:"cinema"},{question_id:"spare2",prompt:"Another question"}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"spare",prompt:"Practice question",category:"cinema"},{question_id:"spare2",prompt:"Another question"}]};
     if(path==="/practice/check"){assert.equal(body.question_id,"spare");return {match:{status:"accepted",answer:{name:"Correct"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"deep_cut",points:750,policy_id:"editorial-recognition-v1"},game_points:75,points_basis:"estimate"}}
     throw Error(path);
   },async({$,calls,clock})=>{
-    await $("practice").listeners.click();assert.equal($("pprac").textContent,"Practice");
+    await $("practice").listeners.click();await $("explore-random").listeners.click();assert.equal($("pprac").textContent,"Explore · Regional");
     $("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);assert.equal($("s-play").hidden,true);
     assert.equal($("depth").textContent,"750 m");assert.equal($("score").textContent,"75");assert.match($("rpts").textContent,/75 points.*750 m/);
@@ -182,11 +183,11 @@ test("animated accepted word sinks and sways in its tier color before revealing"
   await withApp("wobble",async(path,body)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"q1",prompt:"Name a title."}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"q1",prompt:"Name a title."}]};
     if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Jailer"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"common",points:100,policy_id:"editorial-recognition-v1"},game_points:10,points_basis:"estimate"};
     throw Error(path);
   },async({$,clock})=>{
-    await $("practice").listeners.click();$("ans").value="Jailer";$("f").listeners.submit({preventDefault(){}});await tick();
+    await $("practice").listeners.click();await $("explore-random").listeners.click();$("ans").value="Jailer";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("dive-word").textContent,"Jailer");
     assert.equal($("dive-progress").hidden,false);assert.equal($("reveal").hidden,true);assert.equal($("next").hidden,true);
     assert.equal($("dive-progress").style["--answer-ink"],"var(--t1)");assert.equal($("stage").attributes["data-pressure"],"none");
@@ -213,7 +214,7 @@ test("practice typo is filled without a click, stays editable, and does not rese
   await withApp("practice-correction",async(path,body)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"casual-fruits",prompt:"Name a fruit."}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"casual-fruits",prompt:"Name a fruit."}]};
     if(path==="/practice/check"){
       attempts++;
       if(attempts===1)return {match:{status:"confirm",candidates:[{name:"Mango"}]}};
@@ -222,7 +223,7 @@ test("practice typo is filled without a click, stays editable, and does not rese
     }
     throw Error(path);
   },async({$,calls,clock})=>{
-    await $("practice").listeners.click();clock(12000);
+    await $("practice").listeners.click();await $("explore-random").listeners.click();clock(12000);
     $("ans").value="mngo";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("ans").value,"Mango");
     assert.equal($("sub").textContent,"Confirm");
@@ -243,7 +244,7 @@ test("ambiguous alternatives never silently replace the submitted text",async()=
   await withApp("ambiguous-correction",async(path,body)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"q",prompt:"Name an answer."}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"q",prompt:"Name an answer."}]};
     if(path==="/practice/check"){
       attempts++;
       if(attempts===1)return {match:{status:"confirm",message:"Choose the answer you meant.",candidates:[{name:"Honey"},{name:"Pony"}]}};
@@ -252,7 +253,7 @@ test("ambiguous alternatives never silently replace the submitted text",async()=
     }
     throw Error(path);
   },async({$,calls})=>{
-    await $("practice").listeners.click();$("ans").value="hony";$("f").listeners.submit({preventDefault(){}});await tick();
+    await $("practice").listeners.click();await $("explore-random").listeners.click();$("ans").value="hony";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("ans").value,"hony");assert.equal($("suggestions").children.length,2);
     $("suggestions").children[0].listeners.click();
     assert.equal($("ans").value,"Honey");assert.equal($("sub").textContent,"Confirm");
@@ -268,7 +269,7 @@ test("single visible spelling correction is an explicit clickable submission",as
   await withApp("click-correction",async(path,body)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"fruit",prompt:"Name a fruit."}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"fruit",prompt:"Name a fruit."}]};
     if(path==="/practice/check"){
       attempts++;
       if(attempts===1)return {match:{status:"confirm",candidates:[{name:"Mango"}],message:"Confirm the suggested spelling."}};
@@ -277,7 +278,7 @@ test("single visible spelling correction is an explicit clickable submission",as
     }
     throw Error(path);
   },async({$,calls})=>{
-    await $("practice").listeners.click();
+    await $("practice").listeners.click();await $("explore-random").listeners.click();
     $("ans").value="mngo";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal(attempts,1);assert.equal($("suggestions").children[0].textContent,"Mango");
     assert.equal($("correction-from").textContent,"“mngo” →");
@@ -300,11 +301,11 @@ test("Trench reveal has a distinct emblem, completes without waiting on celebrat
   await withApp("trench-reveal",async(path,body)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"q",prompt:"Name an answer."},{question_id:"q2",prompt:"Next question"}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"q",prompt:"Name an answer."},{question_id:"q2",prompt:"Next question"}]};
     if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"A valid answer"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"},game_points:100,points_basis:"estimate"};
     throw Error(path);
   },async({$,clock})=>{
-    await $("practice").listeners.click();$("ans").value="A valid answer";$("f").listeners.submit({preventDefault(){}});await tick();
+    await $("practice").listeners.click();await $("explore-random").listeners.click();$("ans").value="A valid answer";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("progress-hud").hidden,false);assert.equal($("pcount").textContent,"Prompt 1 of 2");
     assert.equal($("prompt-track").children[0].className,"current");assert.equal($("score").textContent,"0");assert.equal($("stage").attributes["data-pressure"],"none");
     clock(3500);assert.equal($("next").hidden,true);
@@ -329,7 +330,7 @@ test("journal opens at the surface, shows unlocked finds only after reveal, and 
   await withApp("journal",async(path)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"q1",prompt:"Name a fruit."}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"q1",prompt:"Name a fruit."}]};
     if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Correct"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"},game_points:100,points_basis:"estimate"};
     throw Error(path);
   },async({$,calls,clock})=>{
@@ -338,7 +339,7 @@ test("journal opens at the surface, shows unlocked finds only after reveal, and 
     assert.equal($("journal-total").textContent,"0 / 12");assert.equal($("journal-groups").children.length,3);
     assert.equal($("journal-groups").children[0].children[1].children[0].className,"specimen locked");
     $("journal-back").listeners.click();assert.equal($("s-intro").hidden,false);
-    await $("practice").listeners.click();$("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
+    await $("practice").listeners.click();await $("explore-random").listeners.click();$("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("encounter-notice").hidden,true);assert.equal($("journal-count").textContent,"0 / 12");
     clock(4700);assert.equal($("encounter-notice").hidden,false);assert.match($("encounter-text").textContent,/Siphonophore/);
     assert.equal($("score").textContent,"100");assert.equal($("journal-count").textContent,"6 / 12");
@@ -360,12 +361,12 @@ test("practice permits reporting missing answers without advancing or restarting
   await withApp("practice-report",async(path,body)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"spare",prompt:"Name a fruit.",category:"food"}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"spare",prompt:"Name a fruit.",category:"food"}]};
     if(path==="/practice/check")return {match:{status:"not_found",message:"Not found"}};
     if(path==="/practice/report"){assert.deepEqual(body,{question_id:"spare",answer:"Missing fruit"});return {status:"submitted"}}
     throw Error(path);
   },async({$,calls,clock})=>{
-    await $("practice").listeners.click();clock(6000);
+    await $("practice").listeners.click();await $("explore-random").listeners.click();clock(6000);
     $("ans").value="Missing fruit";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("report").hidden,false);assert.match($("hint").textContent,/report it/);
     await $("report").listeners.click();await tick();
@@ -444,13 +445,13 @@ test("sound events follow correction, warning, accepted descent, settled reward,
   await withApp("sound-timing",async(path)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"s1",prompt:"Name a title."},{question_id:"s2",prompt:"Name a city."}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"s1",prompt:"Name a title."},{question_id:"s2",prompt:"Name a city."}]};
     if(path==="/practice/check"&&++tries===1)return {match:{status:"not_found",message:"Not in this answer bank yet."}};
     if(path==="/practice/check"&&tries===2)return {match:{status:"confirm",candidates:[{name:"Jailer"}]}};
     if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Jailer"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"deep_cut",points:750,policy_id:"editorial-recognition-v2"},game_points:75,points_basis:"estimate"};
     throw Error(path);
   },async({$,clock,sounds})=>{
-    await $("practice").listeners.click();await tick();
+    await $("practice").listeners.click();await $("explore-random").listeners.click();await tick();
     assert.ok(sounds.some(c=>c.synthetic&&c.length<.18));
     $("ans").value="not a title";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.ok(sounds.some(c=>c.synthetic&&c.length>.19));
@@ -473,11 +474,11 @@ test("Trench arrival starts the canyon celebration and reward audio without bloc
   await withApp("trench-canyon-arrival",async(path)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"s1",prompt:"Name a fruit."},{question_id:"s2",prompt:"Name an instrument."}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"s1",prompt:"Name a fruit."},{question_id:"s2",prompt:"Name an instrument."}]};
     if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Wood apple"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"},game_points:100,points_basis:"estimate"};
     throw Error(path);
   },async({$,clock,sounds})=>{
-    await $("practice").listeners.click();$("ans").value="Wood apple";
+    await $("practice").listeners.click();await $("explore-random").listeners.click();$("ans").value="Wood apple";
     $("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("stage").attributes["data-celebration"],"none");
     assert.equal($("stage").attributes["data-pressure"],"none");
@@ -536,11 +537,11 @@ test("results hero displays actual points and best rarity; native share contains
   await withApp("results-share",async(path)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"fruit",prompt:"Name a fruit."}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"fruit",prompt:"Name a fruit."}]};
     if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Wood apple"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"},game_points:100,points_basis:"estimate"};
     throw Error(path);
   },async({$,nativeShared,shared})=>{
-    await $("practice").listeners.click();$("ans").value="Wood apple";
+    await $("practice").listeners.click();await $("explore-random").listeners.click();$("ans").value="Wood apple";
     $("f").listeners.submit({preventDefault(){}});await tick();
     await $("next").listeners.click();
     assert.equal($("e-head").textContent,"1,000 m");
@@ -552,7 +553,7 @@ test("results hero displays actual points and best rarity; native share contains
     await $("share-native").listeners.click();
     assert.match(nativeShared().text,/🟨/);assert.match(nativeShared().text,/Trench ×1/);
     assert.doesNotMatch(nativeShared().text,/Wood apple|Name a fruit/);
-    assert.match(nativeShared().text,/Practice only/);
+    assert.match(nativeShared().text,/Explore · Regional/);
     await $("copy").listeners.click();assert.equal(shared(),nativeShared().text);
   },{nativeShare:true});
 });
@@ -563,14 +564,14 @@ test("all five animations settle exactly once and the next prompt receives its f
   await withApp("all-five-dive",async(path)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:tiers.map((_,j)=>({question_id:"q"+j,prompt:"Name an answer."}))};
+    if(path==="/practice/prompts?pool=regional")return {questions:tiers.map((_,j)=>({question_id:"q"+j,prompt:"Name an answer."}))};
     if(path==="/practice/check"){
       const [tier,points]=tiers[i++];
       return {match:{status:"accepted",answer:{name:"Answer "+i}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:tier,points:points*10,policy_id:"editorial-recognition-v2"},game_points:points,points_basis:"estimate"};
     }
     throw Error(path);
   },async({$,clock,calls})=>{
-    await $("practice").listeners.click();let now=0,total=0;
+    await $("practice").listeners.click();await $("explore-random").listeners.click();let now=0,total=0;
     for(const [tier,points,ms] of tiers){
       assert.equal($("secs").textContent,"25s");
       $("ans").value="Answer";$("f").listeners.submit({preventDefault(){}});await tick();
@@ -590,11 +591,11 @@ test("keyboard viewport changes keep correction visible and never reset the time
   await withApp("mobile-keyboard",async(path)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest"};
-    if(path==="/practice/prompts")return {questions:[{question_id:"fruit",prompt:"Name a fruit."}]};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"fruit",prompt:"Name a fruit."}]};
     if(path==="/practice/check")return {match:{status:"confirm",candidates:[{name:"Apple"}]}};
     throw Error(path);
   },async({$,viewportResize,clock})=>{
-    await $("practice").listeners.click();clock(5000);
+    await $("practice").listeners.click();await $("explore-random").listeners.click();clock(5000);
     viewportResize(365);assert.equal($("stage").attributes["data-keyboard"],"open");assert.equal($("stage").style["--keyboard-height"],"365px");
     $("ans").value="aple";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("correction-panel").hidden,false);assert.equal($("ans").value,"Apple");assert.equal($("secs").textContent,"20s");
@@ -624,8 +625,8 @@ test("hamburger Explore chooses one theme, reuses practice and labels replay/sha
   await withApp("theme-dive",async(path,body)=>{
     if(path==="/daily")return {...base,status:"published"};
     if(path==="/session")return {token:"guest-test"};
-    if(path==="/practice/themes")return {themes:[theme,{id:"sports",name:"Sports",question_count:0,dive_length:0}]};
-    if(path==="/practice/prompts?theme=science")return {questions:[{question_id:"bone",prompt:"Name a bone.",category:"science"}]};
+    if(path==="/practice/themes?pool=regional")return {themes:[theme,{id:"sports",name:"Sports",question_count:0,dive_length:0}]};
+    if(path==="/practice/prompts?theme=science&pool=regional")return {questions:[{question_id:"bone",prompt:"Name a bone.",category:"science"}]};
     if(path==="/practice/check"){assert.equal(body.question_id,"bone");return {match:{status:"accepted",answer:{name:"Femur"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"deep_cut",points:750,policy_id:"editorial-recognition-v2"},game_points:75,points_basis:"estimate"}}
     throw Error(path);
   },async({$,calls})=>{
@@ -635,28 +636,25 @@ test("hamburger Explore chooses one theme, reuses practice and labels replay/sha
     await $("explore-open").listeners.click();
     assert.equal($("menu-panel").hidden,true);
     assert.equal($("s-explore").hidden,false);
-    assert.equal($("theme-list").children.length,2);
-    const [science,sports]=$("theme-list").children;
+    assert.equal($("theme-list").children.length,1);
+    const [science]=$("theme-list").children;
     assert.equal(science.attributes["data-theme"],"science");
     assert.equal(science.children[0].className,"theme-art");
     assert.equal(science.children[0].attributes["aria-hidden"],"true");
     assert.equal(science.children[1].children[0].children[0].textContent,"Science");
     assert.equal(science.children[1].children[0].children[1].textContent,"1 available · 1 per dive");
-    assert.equal(sports.attributes["data-theme"],"sports");
-    assert.equal(sports.children[1].children[0].children[1].textContent,"No spare prompts today");
-    assert.equal(sports.disabled,true);
     await $("theme-list").children[0].listeners.click();
     assert.equal($("s-play").hidden,false);
     assert.equal($("surface-menu").hidden,true);
-    assert.equal($("pprac").textContent,"Explore · Science");
+    assert.equal($("pprac").textContent,"Explore · Regional · Science");
     assert.equal($("score-label").textContent,"Explore score");
     $("ans").value="Femur";$("f").listeners.submit({preventDefault(){}});await tick();
     await $("next").listeners.click();
     assert.equal($("s-end").hidden,false);
-    assert.match($("sharetxt").textContent,/Explore · Science/);
+    assert.match($("sharetxt").textContent,/Explore · Regional · Science/);
     assert.equal($("again").textContent,"Dive again");
     await $("again").listeners.click();
-    assert.equal(calls.filter(c=>c.path==="/practice/prompts?theme=science").length,2);
+    assert.equal(calls.filter(c=>c.path==="/practice/prompts?theme=science&pool=regional").length,2);
     assert.ok(calls.every(c=>!c.path.startsWith("/daily/")));
   });
 });
@@ -697,4 +695,30 @@ test("Dataset Lab keeps the token in memory, tests without scoring, and queues o
     assert.match($("lab-session").textContent,/2 attempts/);
     assert.ok(calls.every(c=>["questions","check","report"].includes(c.path)));
   }finally{Object.assign(globalThis,old)}
+});
+
+test("local duel waits for handoff and reuses prompts without sharing answers",async()=>{
+  await withApp("duel",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"q",prompt:"Name a fruit."}]};
+    if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Mango"}},rarity:{tier_id:"common",points:100},game_points:10,points_basis:"rarity"};
+    throw Error(path);
+  },async({$,calls,clock})=>{
+    await $("practice").listeners.click();$("duel").checked=true;
+    await $("explore-random").listeners.click();
+    assert.match($("pprac").textContent,/Player 1/);
+    $("ans").value="Mango";$("f").listeners.submit({preventDefault(){}});await tick();
+    await $("next").listeners.click();clock(50000);
+    assert.equal($("s-pass").hidden,false);
+    assert.equal($("top").hidden,true);
+    $("pass-start").listeners.click();
+    assert.match($("pprac").textContent,/Player 2/);
+    assert.equal($("ans").value,"");
+    assert.equal($("score").textContent,"0");
+    await $("skip").listeners.click();await $("next").listeners.click();
+    assert.match($("duel-result").textContent,/Player 1 wins/);
+    assert.doesNotMatch($("sharetxt").textContent,/Mango/);
+    assert.equal(calls.filter(c=>c.path.startsWith("/practice/prompts")).length,1);
+  });
 });
