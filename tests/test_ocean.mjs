@@ -246,3 +246,23 @@ test("manta glide eases into and out of movement with a continuous bank",()=>{
   const reduced=mantaMotion(.5,1000,true);
   assert.equal(reduced.glide,0);assert.equal(reduced.flap,0);assert.equal(reduced.bob,0);
 });
+
+import {fin,skins} from "../frontend/manta.mjs";
+
+test("manta skins cover a full room and fins stay attached through each stroke",()=>{
+  assert.equal(new Set(skins).size,10);
+  for(const side of [-1,1]){
+    const root=fin(0,0,0,side);
+    for(let step=0;step<=60;step++){
+      const phase=step*Math.PI/30;
+      assert.deepEqual(fin(0,phase,1,side),root);
+      let x=0;
+      for(let j=0;j<=16;j++){
+        const rib=fin(j/16,phase,1,side);
+        assert.ok(rib.x>x && rib.bottom>=rib.top);
+        x=rib.x;
+      }
+    }
+    assert.notEqual(fin(1,0,0,side).top,fin(1,Math.PI,0,side).top);
+  }
+});

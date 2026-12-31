@@ -11,10 +11,13 @@
 <header><a href="/">drifted<span>.</span></a><button id="leave">Leave room</button></header>
 <section id="setup">
 <h1>Dive Together<span>.</span></h1>
-<p>2–10 players · 7 shared prompts · Scores revealed at the end</p>
+<p>2–10 players · Scores revealed at the end</p>
 <form id="entry">
 <label>Display name<input id="nickname" autocomplete="nickname" maxlength="18" required></label>
-<fieldset><legend>Host a private room</legend>
+<label class="game-type">Host a private room
+<select id="game"><option value="classic">Dive Together</option><option value="pressure">Pressure Run</option></select></label>
+<p id="rules">Seven prompts, 25 seconds each. Highest score wins.</p>
+<fieldset>
 <select id="pool" aria-label="Question pool"><option value="regional">Regional · India</option><option value="global">Global · World</option></select>
 <button class="btn" id="host">Host room</button></fieldset>
 <fieldset><legend>Join a friend</legend>
@@ -24,10 +27,10 @@
 <section id="lobby" hidden>
 <p id="mode"></p><h1 id="pin"></h1>
 <button id="copy">Copy room code</button>
-<ul id="roster"></ul><p id="waiting"></p>
+<p id="brief"></p><ul id="roster"></ul><p id="waiting"></p>
 <button class="btn" id="start">Start dive</button></section>
 <section id="play" hidden>
-<div id="countdown"></div>
+<div id="survival" hidden><div id="hearts"></div><p id="event" role="status"></p></div><div id="countdown"></div>
 <div id="round"><div id="progress"></div><h2 id="question"></h2>
 <div class="clock"><i id="bar"></i></div><p id="time"></p>
 <form id="submit"><div id="correction" role="status"></div>

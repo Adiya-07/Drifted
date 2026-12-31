@@ -59,7 +59,7 @@ class RoomTests(unittest.TestCase):
             self.post(0, "answer", 409, turn=turn, answer="other")
             self.post(1, "skip", turn=turn)
             for user in [0,1]:
-                self.assertEqual(set(self.poll(user)), {"phase","pool","code","host","players",
+                self.assertEqual(set(self.poll(user)), {"phase","pool","code","host","players","you","colours","mode",
                                  "turn","prompt","number","starts_in","ends_in","count","locked"})
             self.advance(3)
             self.post(1, "skip", 409, turn=turn)
@@ -93,3 +93,35 @@ class RoomTests(unittest.TestCase):
         self.advance(210)
         self.assertEqual(len(self.poll(1)["results"]), 2)
         self.assertEqual(self.post(1, "rematch")["players"], ["Guest"])
+
+    def test_pressure_duplicate_shields_and_spectators(self):
+        from engine.rooms import Room
+        room = Room("ABCDEF", "global", 0, "A", 0, "pressure")
+        room.names.update({1:"B",2:"C"})
+        room.slots.update({1:1,2:2})
+        room.begin([{"prompt":"test"}]*7, 0)
+        room.picks = {0:("rare",75),1:("a",50),2:("a",50)}
+        room.advance(room.end)
+        self.assertEqual(room.lives, {0:3,1:2,2:2})
+        self.assertEqual(room.scores, {0:75,1:0,2:0})
+        self.assertEqual(room.shields, {0})
+        room.advance(room.end)
+        self.assertFalse(room.shields)
+        self.assertEqual(room.lives[0], 3)
+        room.picks = {1:("b",25)}
+        room.advance(room.end)
+        self.assertEqual(room.active(), {0,1})
+        self.assertNotIn("points", room.snapshot(2, room.start))
+        room.advance(room.end)
+        self.assertEqual(room.snapshot(1, room.end)["results"][0]["name"], "A")
+
+    def test_pressure_timeout_and_colour_stability(self):
+        self.code = self.post(0, "host", name="A", mode="pressure")["code"]
+        self.post(1, "join", name="B")
+        self.post(2, "join", name="C")
+        self.post(1, "leave")
+        self.assertEqual(self.poll(2)["colours"]["C"], 2)
+        view = self.post(0, "start")
+        self.assertEqual(view["ends_in"], 25)
+        self.advance(69)
+        self.assertEqual(self.poll(2)["phase"], "final")

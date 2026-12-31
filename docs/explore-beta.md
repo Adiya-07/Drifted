@@ -267,3 +267,20 @@ after 30 minutes without an action and disappear on server restart.
 The beta polls roughly once per second and uses one in-memory server
 process. Keep the server on a trusted network. Public hosting and
 cross-worker room storage are outside this beta.
+
+## Pressure Run
+
+Open Multiplayer and select Pressure Run before hosting. Each diver gets a
+colour that stays with them through rematches. The lobby shows the group,
+and each device follows its own manta during play.
+
+Start with three lives. The clock drops from 22 to 10 seconds over seven
+rounds. A skip, timeout or duplicate costs a life. Two spellings that match
+the same answer count as a duplicate. Only unique answers score. A unique
+Rare or Trench answer charges one shield against the next loss. Shields
+do not stack. Eliminated players can follow the remaining prompts.
+
+The game ends when at most one diver survives or the seventh round closes.
+Remaining lives determine placement, then total points. An exact tie shares
+first place. The original Dive Together mode keeps the 25-second timer and
+score-only ranking.

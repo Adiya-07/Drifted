@@ -1,3 +1,4 @@
+import {paintManta,skins,fin} from "./manta.mjs";
 // Drifted's own dusk-to-trench scene. The camera follows the displayed depth,
 // while fish occupy world coordinates (rather than being stuck to the screen).
 import {MAX_DEPTH,zoneOf,fmt} from "./result.mjs";
@@ -109,6 +110,14 @@ export function createOcean(onDepth){
   const cv=document.getElementById("sea"),cx=cv?.getContext?.("2d");
   let depth=0,target=0,from=0,start=0,duration=0,velocity=0,signal=null,reported=null,dirty=true,screen="intro";
   let horizon=.72,horizonFrom=.72,horizonTo=.72,horizonStart=0,seed=worldSeed("surface");
+  let shield=false,out=false,impact=-Infinity,depart=-Infinity;
+  function survival(protectedNow,eliminated,hit){
+    if(hit&&!RM)impact=performance.now();
+    if(eliminated&&!out&&!RM)depart=performance.now();
+    shield=protectedNow;out=eliminated;dirty=true;
+  }
+  let slot=0;
+  function setSkin(index){slot=skins[index]?index:0;dirty=true}
   let pressureKind=null,pressureRelease=null,trenchGather=false;
   function setSeed(value){const next=worldSeed(value);if(next!==seed){seed=next;dirty=true}}
   function emit(force=false){
@@ -154,7 +163,7 @@ export function createOcean(onDepth){
   }
   let W=0,H=0,DPR=1,PX=2.1,RX=30,snow=[];
   emit(true);
-  if(!cx)return {setDepth,reset,react,setScreen,setSeed,beginPressure,releasePressure,beginTrenchGather,isSettled:()=>depth===target};
+  if(!cx)return {survival,setSkin,setDepth,reset,react,setScreen,setSeed,beginPressure,releasePressure,beginTrenchGather,isSettled:()=>depth===target};
   function resize(){
     W=Math.max(1,innerWidth);H=Math.max(1,innerHeight);DPR=Math.min(1.6,devicePixelRatio||1);
     cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);cx.setTransform(DPR,0,0,DPR,0,0);
@@ -226,12 +235,15 @@ export function createOcean(onDepth){
     const motion=mantaMotion(progress,t,RM),moving=motion.glide,baseY=H*horizon+15;
     const age=signal?clamp((t-signal.at)/1100,0,1):1;
     const kick=signal&&signal.kind!=="crown"?Math.sin(age*Math.PI)*20:0;
-    const y=baseY+motion.bob+moving*48+kick;
+    const loss=clamp((t-impact)/1050,0,1);
+    const rise=out?clamp((t-depart)/1800,0,1):0;
+    if(rise>=1)return;
+    const y=baseY+motion.bob+moving*48+kick-24*Math.sin(loss*Math.PI)-rise*rise*H*.37;
     const channel=trenchChannel(depth+(y-H*horizon)/PX,W);
-    const s=Math.min(W<650?12:19,(channel.right-channel.left)/5.2);
+    const s=Math.min(W<650?17:26,(channel.right-channel.left)/5.2);
     const preferred=W*(W<650?.76:.77)-moving*W*.11;
     const x=clamp(preferred,channel.left+s*1.9,channel.right-s*1.9);
-    const flap=motion.flap*s;
+    const phase=t/510+slot*2.4;
     // Paired wingtip vortices peel away and dissolve as the ray brakes.
     if(!RM && moving>.02){
       cx.save();
@@ -242,8 +254,9 @@ export function createOcean(onDepth){
         for(let j=0;j<28;j++){
           const f=(j/28+t/1280)%1;
           const curl=Math.sin(f*8-t/430)*f*.55;
-          const dx=side*s*(1.48+f*1.25+curl);
-          const dy=flap*(1-f)-f*s*(4+moving*6);
+          const tip=fin(1,phase-f*2.5,moving,side);
+          const dx=side*s*(tip.x+f*1.25+curl);
+          const dy=tip.top*s*(1-f)-f*s*(4+moving*6);
           cx.fillStyle=rgba(ink,moving*(1-f)**2*.84);
           cx.beginPath();
           cx.arc(dx,dy,(.75+noise(j)*1.6)*(1-f*.7),0,Math.PI*2);
@@ -254,15 +267,29 @@ export function createOcean(onDepth){
     }
     if(signal&&age<1&&signal.kind!=="crown")halo(x,y,90,signal.color,.24*(1-age));
     if(trenchLight?.strength>0)halo(x,y,s*6,[255,216,104],.32*trenchLight.strength);
-    halo(x,y,s*4.3,[255,174,78],.22);
-    cx.save();cx.translate(x,y);cx.rotate(motion.bank);cx.lineWidth=1.25;
-    // Tapering whip tail and a forked diamond-shaped body, seen from above.
-    cx.strokeStyle="#b7774d";cx.beginPath();cx.moveTo(-s*.35,s*.50);cx.quadraticCurveTo(-s*.65,s*1.15,-s*.25,s*1.85);cx.quadraticCurveTo(s*.1,s*2.2,-s*.14,s*2.55);cx.stroke();
-    cx.fillStyle="#e5a14c";cx.beginPath();cx.moveTo(0,-s*.70);cx.quadraticCurveTo(s*.47,-s*.9,s*1.7,-s*.02+flap);cx.quadraticCurveTo(s*.85,s*.03,s*.36,s*.64);cx.quadraticCurveTo(0,s*.79,-s*.36,s*.64);cx.quadraticCurveTo(-s*.85,s*.03,-s*1.7,-s*.02+flap);cx.quadraticCurveTo(-s*.47,-s*.9,0,-s*.70);cx.closePath();cx.fill();
-    cx.strokeStyle="#ffdf9d";cx.stroke();cx.fillStyle="#ffd17d";cx.beginPath();cx.ellipse(0,-s*.04,s*.43,s*.60,0,0,Math.PI*2);cx.fill();
-    cx.fillStyle="#492f2e";for(const dir of [-1,1]){cx.beginPath();cx.arc(dir*s*.24,-s*.34,s*.08,0,Math.PI*2);cx.fill()}
-    cx.strokeStyle="#f7d9a5a0";cx.beginPath();cx.moveTo(-s*1.28,flap);cx.quadraticCurveTo(-s*.66,-s*.1,0,s*.35);cx.quadraticCurveTo(s*.66,-s*.1,s*1.28,flap);cx.stroke();cx.restore();
-
+    const tint=skins[slot].slice(1).match(/../g).map(hex=>parseInt(hex,16));
+    const deep=clamp(depth/3500,0,1);
+    halo(x,y,s*3.6,tint,(.2+.16*deep)*(1-rise));
+    cx.save();
+    cx.globalAlpha=1-rise;
+    if(shield){
+      const radius=s*(2.13+.055*Math.sin(t/500));
+      const glass=cx.createRadialGradient(x,y,0,x,y,radius);
+      glass.addColorStop(0,"#8fffff00");glass.addColorStop(.8,"#8fffff12");
+      glass.addColorStop(1,"#8fffff66");
+      cx.beginPath();cx.arc(x,y,radius,0,Math.PI*2);
+      cx.fillStyle=glass;cx.fill();cx.strokeStyle="#a9fffd";cx.lineWidth=1.3;cx.stroke();
+      cx.beginPath();cx.arc(x,y,radius*.91,3.55,4.47);cx.stroke();
+    }
+    if(loss<1){
+      cx.strokeStyle=rgba([255,157,165],1-loss);cx.lineWidth=2;
+      for(let j=0;j<16;j++){
+        const a=j*Math.PI/8;
+        cx.beginPath();cx.arc(x,y,s*(1.6+loss*(1+noise(j)*2)),a,a+.28*(1-loss));cx.stroke();
+      }
+    }
+    paintManta(cx,x,y,s,t,slot,moving,motion.bank,deep);
+    cx.restore();
   }
   function celebration(t){
     if(!signal)return;
@@ -464,5 +491,5 @@ export function createOcean(onDepth){
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
-  return {setDepth,reset,react,setScreen,setSeed,beginPressure,releasePressure,beginTrenchGather,isSettled:()=>depth===target};
+  return {survival,setSkin,setDepth,reset,react,setScreen,setSeed,beginPressure,releasePressure,beginTrenchGather,isSettled:()=>depth===target};
 }
