@@ -559,3 +559,17 @@ expand five existing shared questions in a separate review catalog.
 The existing `python -m tools.explore_beta` launcher attaches the versioned
 Global expansion and adds Words & Language, Gaming, and Literature & Fiction
 without changing ranked Daily or Archive. See [Phase 12 source notes](docs/global-content.md).
+
+### Global Explore replay and answer quality
+
+Explore now rotates unseen and least-recently offered questions per guest,
+across themes and shared pools. See [the quality pass and test results](docs/global-replay-quality.md).
+To run the frozen repair cases and a distinct fresh diagnostic:
+
+```sh
+python -m tools.global_coverage
+python -m tools.global_coverage --fresh
+```
+
+The fresh editorial set still falls below the release target. Player rarity is
+not calibrated from this data.

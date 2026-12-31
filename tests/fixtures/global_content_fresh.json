@@ -1,0 +1,184 @@
+{
+  "description": "Fresh editorial prompts and answers written after first repairs without inspecting the tested answer banks. Remains a small diagnostic sample, not human-validated release evidence.",
+  "groups": [
+    [
+      "cinema-cinema-country-japan",
+      [
+        "Seven Samurai",
+        "Rashomon",
+        "Spirited Away"
+      ],
+      [
+        "The Godfather",
+        "Casablanca"
+      ]
+    ],
+    [
+      "culture-religious-ceremony",
+      [
+        "baptism",
+        [
+          "communion",
+          [
+            "communion",
+            "Holy Communion",
+            "Eucharist",
+            "sacrament of the Eucharist"
+          ]
+        ],
+        "bar mitzvah"
+      ],
+      [
+        "breakfast",
+        "football"
+      ]
+    ],
+    [
+      "food-cooking-method",
+      [
+        "boiling",
+        "frying",
+        "baking"
+      ],
+      [
+        "sleeping",
+        "reading"
+      ]
+    ],
+    [
+      "gaming-gaming-fighting",
+      [
+        "Street Fighter II",
+        "Tekken 3",
+        "Mortal Kombat"
+      ],
+      [
+        "Tetris",
+        "Microsoft Excel"
+      ]
+    ],
+    [
+      "geography-cities-es",
+      [
+        "Madrid",
+        "Barcelona",
+        [
+          "Seville",
+          [
+            "Seville",
+            "Sevilla"
+          ]
+        ]
+      ],
+      [
+        "Paris",
+        "Rome"
+      ]
+    ],
+    [
+      "language-prefix-re",
+      [
+        "rewrite",
+        "return",
+        "rebuild"
+      ],
+      [
+        "apple",
+        "unhappy"
+      ]
+    ],
+    [
+      "lifestyle-clock",
+      [
+        "alarm clock",
+        "grandfather clock",
+        "cuckoo clock"
+      ],
+      [
+        "thermometer",
+        "chair"
+      ]
+    ],
+    [
+      "literature-drama",
+      [
+        "tragedy",
+        "comedy",
+        "melodrama"
+      ],
+      [
+        "dictionary",
+        "calendar"
+      ]
+    ],
+    [
+      "music-music-album-hard-rock",
+      [
+        "Back in Black",
+        "Highway to Hell",
+        "Appetite for Destruction"
+      ],
+      [
+        "trombone",
+        "refrigerator"
+      ]
+    ],
+    [
+      "nature-bird-of-prey",
+      [
+        "eagle",
+        "hawk",
+        "falcon"
+      ],
+      [
+        "penguin",
+        "ostrich"
+      ]
+    ],
+    [
+      "science-cell",
+      [
+        [
+          "red blood cell",
+          [
+            "red blood cell",
+            "erythrocyte",
+            "red blood corpuscle"
+          ]
+        ],
+        [
+          "nerve cell",
+          [
+            "nerve cell",
+            "neuron",
+            "neurone"
+          ]
+        ],
+        [
+          "sperm cell",
+          [
+            "sperm",
+            "sperm cell",
+            "spermatozoon"
+          ]
+        ]
+      ],
+      [
+        "sodium chloride",
+        "hydrogen"
+      ]
+    ],
+    [
+      "sports-sports-swimming",
+      [
+        "Katie Ledecky",
+        "Michael Phelps",
+        "Mark Spitz"
+      ],
+      [
+        "Lionel Messi",
+        "Serena Williams"
+      ]
+    ]
+  ]
+}

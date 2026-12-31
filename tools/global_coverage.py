@@ -1,0 +1,95 @@
+"""Evaluate the Phase 12 editorial holdout without tuning or writing scores."""
+import argparse
+from collections import Counter, defaultdict
+import json
+from pathlib import Path
+
+from engine import explore_match, global_content
+from engine.catalog import normalize
+from engine.practice import theme_for
+
+ROOT = Path(__file__).resolve().parents[1]
+FIXTURE = ROOT / "tests/fixtures/global_content_holdout.json"
+
+
+def cases(fixture=FIXTURE):
+    groups = json.loads(fixture.read_text(encoding="utf-8"))["groups"]
+    for suffix, positives, negatives in groups:
+        qid = "global12-" + suffix
+        for positive in positives:
+            raw, expected = (positive, [positive]) if isinstance(positive, str) else positive
+            yield qid, raw, expected
+        for raw in negatives:
+            yield qid, raw, []
+
+
+def evaluate(questions, probes=None):
+    """Report direct identity recognition, correct suggestions, and false accepts separately."""
+    question_map = {q["id"]: q for q in questions}
+    counts = defaultdict(Counter)
+    rows = []
+    by_question = defaultdict(list)
+    for qid, raw, expected in probes if probes is not None else cases():
+        if qid not in question_map:
+            raise ValueError(f"Holdout question missing: {qid}")
+        by_question[qid].append((raw, expected))
+    for qid, inputs in by_question.items():
+        q = question_map[qid]
+        matcher = explore_match.ExploreMatcher(q)
+        for raw, expected in inputs:
+            match = matcher.validate(qid, raw)
+            names = [match["answer"]["name"]] if match["status"] == "accepted" else [a["name"] for a in match.get("candidates", [])]
+            hits = set(map(normalize, expected)) & set(map(normalize, names))
+            if expected:
+                if match["status"] == "accepted":
+                    outcome = "direct_correct" if hits else "direct_identity_review"
+                elif match["status"] in {"confirm", "ambiguous"}:
+                    outcome = "correct_suggestion" if hits else "other_suggestion_review"
+                else:
+                    outcome = "not_found"
+            else:
+                outcome = ("false_accept" if match["status"] == "accepted" else
+                           "negative_suggestion" if match["status"] in {"confirm", "ambiguous"} else "negative_rejected")
+            counts[theme_for(q)][outcome] += 1
+            rows.append({"question_id":qid,"input":raw,"expect":expected,"status":match["status"],
+                         "names":names,"outcome":outcome})
+    totals = Counter()
+    for counter in counts.values():
+        totals.update(counter)
+    def metrics(counter):
+        positives = sum(counter[k] for k in ("direct_correct","direct_identity_review","correct_suggestion","other_suggestion_review","not_found"))
+        negatives = sum(counter[k] for k in ("false_accept","negative_suggestion","negative_rejected"))
+        return {"positive":positives,"negative":negatives,
+                "direct_correct":counter["direct_correct"],"correct_suggestions":counter["correct_suggestion"],
+                "recognition_pct":round(100*(counter["direct_correct"]+counter["correct_suggestion"])/positives,2) if positives else None,
+                "negative_not_directly_accepted_pct":round(100*(negatives-counter["false_accept"])/negatives,2) if negatives else None,
+                "outcomes":dict(counter)}
+    return {"scope":"editorial holdout, not independently human-reviewed", "questions":len(by_question),
+            "totals":metrics(totals), "themes":{k:metrics(v) for k,v in sorted(counts.items())},
+            "cases":rows}
+
+
+def packed_questions():
+    """Use the runtime overlay conversion, independent of the legacy catalog."""
+    catalog = {"questions":[], "sources":{}, "snapshot_date":"2026-12-31"}
+    global_content.extend(catalog,{})
+    return catalog["questions"]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out",type=Path,help="Write the case-level report to a local file")
+    parser.add_argument("--fresh",action="store_true",help="Evaluate the distinct post-repair diagnostic set")
+    args = parser.parse_args()
+    fixture = FIXTURE.with_name("global_content_fresh.json") if args.fresh else FIXTURE
+    report = evaluate(packed_questions(), cases(fixture))
+    if args.out:
+        args.out.parent.mkdir(parents=True,exist_ok=True)
+        args.out.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print(json.dumps({k:v for k,v in report.items() if k!="cases"},indent=2))
+    if report["totals"]["outcomes"].get("false_accept"):
+        raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()

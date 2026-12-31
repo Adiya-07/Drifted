@@ -88,10 +88,65 @@ def varied_questions(available, *, mixed, rng=None):
     return chosen
 
 
-def prompts(db, catalog, *, now=None, theme=None, pool=None, pool_mapping=None):
+def rotating_questions(available, *, mixed, seen, rng=None):
+    """Least-recently offered first, random ties, shared history across themes.
+
+    Derived challenges are optional and never displace unseen ordinary prompts
+    solely because they are challenges. At most one is included per dive.
+    """
+    rng = rng or SystemRandom()
+    ordinary = [q for q in available if not q.get("parent_questions")]
+    challenges = [q for q in available if q.get("parent_questions")]
+    rng.shuffle(ordinary)
+    rng.shuffle(challenges)
+    age = lambda q: seen.get(q["id"], 0)
+    ordinary.sort(key=age)
+    challenges.sort(key=age)
+    target = min(7, max([len(ordinary)] + [
+        1 + sum(q["id"] not in c["parent_questions"] for q in ordinary)
+        for c in challenges]))
+    chosen, used, represented = [], set(), set()
+
+    def use(q):
+        chosen.append(q["id"])
+        used.update([q["id"], *q.get("parent_questions", [])])
+        represented.add(theme_for(q))
+
+    # Choose a challenge only when it is as fresh as the ordinary pool and
+    # preserves the maximal number of unseen prompts and the dive length.
+    unseen = sum(age(q) == 0 for q in ordinary)
+    for c in challenges:
+        eligible = [q for q in ordinary if q["id"] not in c["parent_questions"]]
+        if 1 + len(eligible) < target:
+            continue
+        if ordinary and age(c) > age(ordinary[0]):
+            continue
+        c_unseen = (age(c) == 0) + min(target - 1, sum(age(q) == 0 for q in eligible))
+        if c_unseen < min(target, unseen):
+            continue
+        use(c)
+        break
+    while len(chosen) < target:
+        candidates = [q for q in ordinary if q["id"] not in used]
+        if not candidates:
+            break
+        freshest = age(candidates[0])
+        tied = [q for q in candidates if age(q) == freshest]
+        diverse = [q for q in tied if theme_for(q) not in represented] if mixed else []
+        use((diverse or tied)[0])
+    rng.shuffle(chosen)
+    return chosen
+
+
+def prompts(db, catalog, *, now=None, theme=None, pool=None, pool_mapping=None, rotation=None):
     available = _pool_questions(db, catalog, now, pool, pool_mapping)
     by_id = {q["id"]: q for q in available}
-    if "_explore_matcher" in catalog and (pool is not None or theme is not None):
+    if rotation is not None:
+        if theme is not None and theme not in THEME_CATEGORIES:
+            raise ValueError("Unknown practice theme")
+        eligible = [q for q in available if theme is None or theme_for(q) == theme]
+        ids = rotation(lambda seen: rotating_questions(eligible, mixed=theme is None, seen=seen))
+    elif "_explore_matcher" in catalog and (pool is not None or theme is not None):
         if theme is not None and theme not in THEME_CATEGORIES:
             raise ValueError("Unknown practice theme")
         ids = varied_questions([q for q in available if theme is None or theme_for(q) == theme],

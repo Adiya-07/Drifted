@@ -237,6 +237,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
             "Unknown Explore pool":("unknown_pool",400,"Unknown Explore pool."),
             "Explore pool inventory is unavailable":("pool_unavailable",409,"Explore pool inventory is unavailable."),
             "Unknown practice theme":("unknown_theme",400,"Unknown practice theme."),
+            "Guest session expired":("unauthorized",401,"A valid guest session is required."),
             "Practice prompt is unavailable":("practice_unavailable",409,"This practice prompt is unavailable. Start a new practice dive."),
             "Answer exploration opens after the daily closes":("exploration_locked",409,"Answer exploration opens after the daily closes."),
             "Completed dive not found":("dive_not_found",404,"Completed dive not found."),
@@ -357,8 +358,9 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
     @app.get(PREFIX+"/practice/prompts")
     def practice_prompts(player:Player,theme:Annotated[str|None,Query(max_length=32)]=None,
                          pool:Annotated[str|None,Query(max_length=16)]=None):
-        _,instant,_=player
-        return decorate({"questions":practice.prompts(game_db,practice_catalog,now=instant,theme=theme,pool=pool,pool_mapping=pool_mapping)},instant)
+        participant,instant,_=player
+        return decorate({"questions":practice.prompts(game_db,practice_catalog,now=instant,theme=theme,pool=pool,pool_mapping=pool_mapping,
+            rotation=lambda choose: store.rotate_practice(participant,choose))},instant)
 
     @app.post(PREFIX+"/practice/check")
     def practice_check(body:PracticeBody,player:Player):

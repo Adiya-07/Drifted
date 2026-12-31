@@ -40,6 +40,12 @@ def load():
 def extend(catalog, mapping):
     """Attach additions; do not change existing IDs, versions or answer banks."""
     sources,questions=load()
+    review=json.loads((ROOT/"quality-review.json").read_text(encoding="utf8"))
+    if review["schema"]!="global-quality-v1" or set(review["sources"]) & set(sources):
+        raise ValueError("Invalid Global quality review")
+    sources={**sources,**review["sources"]}
+    if set(review["questions"]) - {q["id"] for q in questions}:
+        raise ValueError("Unknown Global review question")
     mapping=dict(mapping)
     existing={q["id"] for q in catalog["questions"]}
     counts=Counter(theme_for(q) for q in catalog["questions"]
@@ -55,12 +61,33 @@ def extend(catalog, mapping):
         records=[]
         values=[]
         labels=set()
-        for source_id,name,aliases,signal in q["rows"]:
+        patch=review["questions"].get(qid,{})
+        rows=[(ident,name,list(aliases),signal,q["source"]) for ident,name,aliases,signal in q["rows"]]
+        remove=set(patch.get("remove_names",[]))
+        rename=patch.get("rename",{})
+        if remove - {r[1] for r in rows} or set(rename) - {r[0] for r in rows}:
+            raise ValueError("Global quality review no longer matches source bank")
+        updated=[]
+        for ident,name,aliases,signal,source in rows:
+            if name in remove:
+                continue
+            if ident in rename:
+                old=name
+                name=rename[ident]
+                aliases=[a for a in aliases if normalize(a)!=normalize(name)]
+                if normalize(old)!=normalize(name):
+                    aliases.append(old)
+            updated.append((ident,name,aliases,signal,source))
+        for row in patch.get("add",[]):
+            if row["source"] not in sources:
+                raise ValueError("Unknown review source")
+            updated.append((row["identity"],row["name"],row["aliases"],None,row["source"]))
+        for source_id,name,aliases,signal,source in updated:
             key=normalize(name)
             if not key or key in labels:raise ValueError("Duplicate Global canonical")
             labels.add(key)
             aid=qid+"-"+hashlib.sha256(source_id.encode()).hexdigest()[:24]
-            records.append({"id":aid,"name":name,"source_ids":[q["source"]],
+            records.append({"id":aid,"name":name,"source_ids":[source],
                             "aliases":[{"text":a,"basis":"reviewed"} for a in aliases]})
             values.append(tuple(signal) if isinstance(signal,list) else signal)
         aliases_seen=dict()
@@ -73,11 +100,11 @@ def extend(catalog, mapping):
         if len({a["id"] for a in records})!=len(records):raise ValueError("Duplicate Global answer ID")
         # Unknown familiarity is deliberately not given a fabricated ranking.
         tiers=dict(zip((a["id"] for a in records),familiarity.rank(values))) if any(v is not None for v in values) else {}
-        question={"id":qid,"version":1,"prompt":q["prompt"],"category":q["category"],
+        question={"id":qid,"version":2 if patch else 1,"prompt":q["prompt"],"category":q["category"],
                   "scope":"global","as_of":catalog["snapshot_date"],
                   "accepted_scope":"English source-backed beta bank; not exhaustive. Report missing valid answers. "+(
                       "Use a single word made of English letters." if q.get("single_word") else ""),
-                  "expected_answers":len(records),"review_only":True,"source_ids":[q["source"]],
+                  "expected_answers":len(records),"review_only":True,"source_ids":sorted({a["source_ids"][0] for a in records}),
                   "answers":records,"explore_tiers":tiers,"single_word":bool(q.get("single_word"))}
         catalog["questions"].append(question)
         mapping[qid]=q["scope"]

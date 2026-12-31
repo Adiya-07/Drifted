@@ -1,0 +1,412 @@
+{
+  "schema": "global-quality-v1",
+  "sources": {
+    "quality-nzfilm": {
+      "url": "https://www.nzfilm.co.nz/films/the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "New Zealand Film Commission"
+    },
+    "quality-paramount": {
+      "url": "https://www.paramount.com/movies/the-adventures-of-tintin",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "Paramount Pictures"
+    },
+    "quality-oscars-2002": {
+      "url": "https://www.oscars.org/oscars/ceremonies/2002",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "Academy of Motion Picture Arts and Sciences"
+    },
+    "quality-oscars-2003": {
+      "url": "https://www.oscars.org/oscars/ceremonies/2003",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "Academy of Motion Picture Arts and Sciences"
+    },
+    "quality-oscars-2004": {
+      "url": "https://www.oscars.org/oscars/ceremonies/2004",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "Academy of Motion Picture Arts and Sciences"
+    },
+    "quality-bfi-gandhi": {
+      "url": "https://www.bfi.org.uk/film/0d8de71d-68e9-5682-a0b0-cc6d9be9bba8/gandhi",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "British Film Institute"
+    },
+    "quality-bfi-oppenheimer": {
+      "url": "https://www.bfi.org.uk/sight-and-sound/reviews/oppenheimer-nolans-dazzling-expressionistic-flourishes-bring-this-sombre-chamber-drama-life",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "British Film Institute"
+    },
+    "quality-java-minecraft": {
+      "url": "https://www.java.com/en/download/help/minecraft.html",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "Oracle Java"
+    },
+    "quality-nintendo-mario": {
+      "url": "https://www.nintendo.com/jp/character/mario/en/history/smb/index.html",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "Nintendo Mario Portal"
+    },
+    "quality-cesa-zelda": {
+      "url": "https://awards.cesa.or.jp/2017/en/prize/year/01.html",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "Computer Entertainment Supplier's Association"
+    },
+    "quality-world-athletics": {
+      "url": "https://www.worldathletics.org/en/athletes/carl-lewis-14244008",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "World Athletics"
+    },
+    "quality-artesia-library": {
+      "url": "https://www.artesianm.gov/DocumentCenter/View/4319/Historical-Fiction-Reading-List-PDF",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "Artesia Public Library"
+    }
+  },
+  "questions": {
+    "global12-culture-art-form": {
+      "add": [
+        {
+          "identity": "n00936620",
+          "name": "painting",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00937656",
+          "name": "sculpture",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00903559",
+          "name": "photography",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00935940",
+          "name": "drawing",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n07020538",
+          "name": "dance",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n06123363",
+          "name": "architecture",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n07006119",
+          "name": "theatre",
+          "source": "phase12-wordnet",
+          "aliases": [
+            "theater"
+          ]
+        }
+      ]
+    },
+    "global12-culture-performing-art": {
+      "add": [
+        {
+          "identity": "n07026352",
+          "name": "opera",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n07006119",
+          "name": "theatre",
+          "source": "phase12-wordnet",
+          "aliases": [
+            "theater"
+          ]
+        }
+      ]
+    },
+    "global12-music-composition": {
+      "add": [
+        {
+          "identity": "n07044760",
+          "name": "symphony",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n07043275",
+          "name": "concerto",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n07044088",
+          "name": "sonata",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n07040820",
+          "name": "overture",
+          "source": "phase12-wordnet",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-culture-dynasty": {
+      "rename": {
+        "n08156392": "Ming dynasty",
+        "n08157672": "Romanov dynasty",
+        "n08159031": "Tudor dynasty"
+      }
+    },
+    "global12-literature-author": {
+      "rename": {
+        "n10829293": "Jane Austen",
+        "n10934410": "Charles Dickens",
+        "n11295196": "William Shakespeare"
+      }
+    },
+    "global12-science-acid": {
+      "rename": {
+        "n15093482": "sulfuric acid"
+      }
+    },
+    "global12-sports-ball-game": {
+      "remove_names": [
+        "3-hitter",
+        "ball",
+        "daisy cutter",
+        "five-hitter",
+        "four-hitter",
+        "no-hit game",
+        "one-hitter",
+        "perfect game",
+        "steal",
+        "two-hitter"
+      ],
+      "add": [
+        {
+          "identity": "n00480993",
+          "name": "basketball",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00482298",
+          "name": "tennis",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00476389",
+          "name": "cricket",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00480211",
+          "name": "volleyball",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00468480",
+          "name": "football",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00470966",
+          "name": "rugby",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00478262",
+          "name": "soccer",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00464894",
+          "name": "golf",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00499263",
+          "name": "table tennis",
+          "source": "phase12-wordnet",
+          "aliases": [
+            "ping pong"
+          ]
+        },
+        {
+          "identity": "n00479440",
+          "name": "handball",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00464478",
+          "name": "water polo",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00479887",
+          "name": "squash",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00467995",
+          "name": "field hockey",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00477639",
+          "name": "polo",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00477392",
+          "name": "lacrosse",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00499924",
+          "name": "billiards",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00501304",
+          "name": "snooker",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00461782",
+          "name": "bowling",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "n00466880",
+          "name": "croquet",
+          "source": "phase12-wordnet",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-cinema-cinema-adventure": {
+      "add": [
+        {
+          "identity": "nzfilm-lotr-2001",
+          "name": "The Lord of the Rings: The Fellowship of the Ring",
+          "source": "quality-nzfilm",
+          "aliases": []
+        },
+        {
+          "identity": "paramount-tintin-2011",
+          "name": "The Adventures of Tintin",
+          "source": "quality-paramount",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-cinema-cinema-animation": {
+      "add": [
+        {
+          "identity": "academy-2002-shrek",
+          "name": "Shrek",
+          "source": "quality-oscars-2002",
+          "aliases": []
+        },
+        {
+          "identity": "academy-2003-spirited-away",
+          "name": "Spirited Away",
+          "source": "quality-oscars-2003",
+          "aliases": []
+        },
+        {
+          "identity": "academy-2004-finding-nemo",
+          "name": "Finding Nemo",
+          "source": "quality-oscars-2004",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-cinema-cinema-biography": {
+      "add": [
+        {
+          "identity": "bfi-gandhi-1982",
+          "name": "Gandhi",
+          "source": "quality-bfi-gandhi",
+          "aliases": []
+        },
+        {
+          "identity": "bfi-oppenheimer-2023",
+          "name": "Oppenheimer",
+          "source": "quality-bfi-oppenheimer",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-gaming-all-video-games": {
+      "add": [
+        {
+          "identity": "java-minecraft",
+          "name": "Minecraft",
+          "source": "quality-java-minecraft",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-gaming-gaming-developer-nintendo": {
+      "add": [
+        {
+          "identity": "nintendo-super-mario-bros-1985",
+          "name": "Super Mario Bros.",
+          "source": "quality-nintendo-mario",
+          "aliases": []
+        },
+        {
+          "identity": "cesa-2017-botw",
+          "name": "The Legend of Zelda: Breath of the Wild",
+          "source": "quality-cesa-zelda",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-sports-sports-athletics": {
+      "add": [
+        {
+          "identity": "world-athletics-14244008",
+          "name": "Carl Lewis",
+          "source": "quality-world-athletics",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-literature-fiction": {
+      "add": [
+        {
+          "identity": "artesia-historical-fiction",
+          "name": "historical fiction",
+          "source": "quality-artesia-library",
+          "aliases": []
+        }
+      ]
+    }
+  }
+}
