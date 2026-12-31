@@ -67,6 +67,10 @@ def extend(catalog, mapping):
         rename=patch.get("rename",{})
         if remove - {r[1] for r in rows} or set(rename) - {r[0] for r in rows}:
             raise ValueError("Global quality review no longer matches source bank")
+        additions=patch.get("add_aliases",{})
+        drops=patch.get("drop_aliases",{})
+        if (set(additions) | set(drops)) - {r[0] for r in rows}:
+            raise ValueError("Unknown Global alias repair target")
         updated=[]
         for ident,name,aliases,signal,source in rows:
             if name in remove:
@@ -77,6 +81,11 @@ def extend(catalog, mapping):
                 aliases=[a for a in aliases if normalize(a)!=normalize(name)]
                 if normalize(old)!=normalize(name):
                     aliases.append(old)
+            discarded={normalize(a) for a in drops.get(ident,[])}
+            if discarded - {normalize(a) for a in aliases}:
+                raise ValueError("Global alias removal no longer matches source bank")
+            aliases=[a for a in aliases if normalize(a) not in discarded]
+            aliases.extend(additions.get(ident,[]))
             updated.append((ident,name,aliases,signal,source))
         for row in patch.get("add",[]):
             if row["source"] not in sources:
@@ -100,7 +109,7 @@ def extend(catalog, mapping):
         if len({a["id"] for a in records})!=len(records):raise ValueError("Duplicate Global answer ID")
         # Unknown familiarity is deliberately not given a fabricated ranking.
         tiers=dict(zip((a["id"] for a in records),familiarity.rank(values))) if any(v is not None for v in values) else {}
-        question={"id":qid,"version":2 if patch else 1,"prompt":q["prompt"],"category":q["category"],
+        question={"id":qid,"version":patch.get("version",2) if patch else 1,"prompt":q["prompt"],"category":q["category"],
                   "scope":"global","as_of":catalog["snapshot_date"],
                   "accepted_scope":"English source-backed beta bank; not exhaustive. Report missing valid answers. "+(
                       "Use a single word made of English letters." if q.get("single_word") else ""),

@@ -3,6 +3,7 @@ from collections import defaultdict
 from difflib import SequenceMatcher
 from functools import lru_cache
 import re
+import unicodedata
 
 from .catalog import normalize
 from .match import AnswerMatcher, one_edit_apart, suffix_forms
@@ -20,13 +21,43 @@ def fold(key):
     return key if len(key) >= 4 else None
 
 
+@lru_cache(maxsize=8192)
+def title_numbers(label):
+    """Keep numeric title distinctions, including common standalone Roman sequels."""
+    roman = {"ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7,
+             "viii": 8, "ix": 9, "x": 10, "xi": 11, "xii": 12, "xiii": 13,
+             "xiv": 14, "xv": 15, "xvi": 16, "xvii": 17, "xviii": 18,
+             "xix": 19, "xx": 20}
+    tokens = re.findall(r"\d+(?:\.\d+)?|[a-z]+", unicodedata.normalize("NFKC", label).casefold())
+    return tuple(str(int(t)) if t.isdecimal() else str(roman[t]) if t in roman else t
+                 for t in tokens if t[0].isdigit() or t in roman)
+
+
+def latin_accent_key(value):
+    """Accent-free key for advisory matching, never direct acceptance."""
+    key = normalize(value)
+    decomposed = unicodedata.normalize("NFD", key)
+    base = "".join(c for c in decomposed if not unicodedata.combining(c))
+    return base if re.fullmatch(r"[a-z0-9.]+", base) else None
+
+
 class ExploreMatcher(AnswerMatcher):
     def __init__(self, question):
         super().__init__({"questions": [question]})
         self.qid = question["id"]
+        self.numbered_titles = question["id"].startswith(("global12-gaming-", "global12-cinema-"))
+        self.title_signatures = defaultdict(set)
+        if self.numbered_titles:
+            for answer in question["answers"]:
+                for label in [answer["name"], *[a["text"] for a in answer["aliases"] if a["basis"] == "reviewed"]]:
+                    self.title_signatures[normalize(label)].add(title_numbers(label))
+        self.accents = defaultdict(dict)
         buckets = defaultdict(set)
         self.folded = defaultdict(dict)
         for key, entities in self.index[self.qid].items():
+            accent = latin_accent_key(key) if not key.isascii() else None
+            if accent and accent != key:
+                self.accents[accent].update(entities)
             forms = suffix_forms(key, self.suffixes[self.qid])
             for form in forms:
                 buckets[len(form)].add(key)
@@ -45,6 +76,9 @@ class ExploreMatcher(AnswerMatcher):
         candidates = set().union(*(self.buckets.get(n, set()) for n in lengths))
         return ((key, self.index[question_id][key]) for key in candidates)
 
+    def _allow_suggestion(self, question_id, raw, existing):
+        return not self.numbered_titles or title_numbers(raw) in self.title_signatures[existing]
+
     def _score_pair(self, query, existing):
         if len(query) < 4 or len(existing) < 3 or abs(len(existing)-len(query)) > max(2, len(query)//4):
             return None
@@ -61,6 +95,18 @@ class ExploreMatcher(AnswerMatcher):
     def validate(self, question_id, raw):
         if self.questions[question_id].get("single_word") and (not isinstance(raw, str) or not re.fullmatch(r"[A-Za-z]+", raw.strip())):
             return {"status":"invalid_input","message":"Enter one English word using letters only."}
+        # Exact resolution still wins. Prefer an exact accent-only spelling
+        # over general fuzzy alternatives, but require explicit confirmation.
+        if isinstance(raw, str) and 0 < len(raw) <= 120:
+            key = normalize(raw)
+            if not any(k in self.index[question_id] for k in suffix_forms(key, self.suffixes[question_id])):
+                accent = latin_accent_key(raw)
+                hits = {**self.accents.get(accent, {}), **self.index[question_id].get(accent, {})} if accent else {}
+                names = sorted(hits.values(), key=lambda a: a["id"])
+                if names:
+                    return {"status": "confirm", "candidates": [
+                        {**{k:v for k,v in a.items() if k != "match_basis"}, "similarity": 1.0}
+                        for a in names[:3]], "message": "Confirm the suggested spelling or edit your answer."}
         result = super().validate(question_id, raw)
         if result["status"] != "not_found":
             return result
@@ -75,6 +121,8 @@ class ExploreMatcher(AnswerMatcher):
                 continue
             for aid, variants in self.folded.get(skeleton, {}).items():
                 for form, answer in variants:
+                    if not self._allow_suggestion(question_id, raw, normalize(answer["name"])):
+                        continue
                     if abs(len(form)-len(stem)) > max(3, max(len(form),len(stem))//2):
                         continue
                     similarity = SequenceMatcher(None, stem, form, autojunk=False).ratio()

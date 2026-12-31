@@ -78,6 +78,9 @@ class AnswerMatcher:
     def _score_pair(self, query, existing):
         return suggestion_score(query, existing)
 
+    def _allow_suggestion(self, question_id, raw, existing):
+        return True
+
     def validate(self, question_id: str, raw: str) -> dict:
         if question_id not in self.questions:
             raise KeyError(f"Unknown question: {question_id}")
@@ -106,6 +109,8 @@ class AnswerMatcher:
             query_stems = keys[1:] or keys
             if any(len(stem) >= 4 for stem in query_stems):
                 for existing, entities in self._candidate_items(question_id, query_stems, keys, endings):
+                    if not self._allow_suggestion(question_id, raw, existing):
+                        continue
                     existing_keys = suffix_forms(existing, endings)
                     existing_stems = existing_keys[1:] or existing_keys
                     pairs = [(q, e) for q in query_stems for e in existing_stems]

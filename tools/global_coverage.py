@@ -79,10 +79,27 @@ def packed_questions():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out",type=Path,help="Write the case-level report to a local file")
-    parser.add_argument("--fresh",action="store_true",help="Evaluate the distinct post-repair diagnostic set")
+    group=parser.add_mutually_exclusive_group()
+    group.add_argument("--fresh",action="store_true",help="Evaluate the first post-repair diagnostic (now regression)")
+    group.add_argument("--phase13",action="store_true",help="Evaluate Phase 13 repaired diagnostic")
+    group.add_argument("--phase13-fresh",action="store_true",help="Evaluate untouched Phase 13 fresh diagnostic")
+    parser.add_argument("--beta-data",type=Path,help="Use the actual Global Explore catalog, not the packed candidate view")
     args = parser.parse_args()
     fixture = FIXTURE.with_name("global_content_fresh.json") if args.fresh else FIXTURE
-    report = evaluate(packed_questions(), cases(fixture))
+    if args.phase13:fixture=FIXTURE.with_name("global_phase13_diagnostic.json")
+    if args.phase13_fresh:fixture=FIXTURE.with_name("global_phase13_fresh.json")
+    probes=list(cases(fixture))
+    if args.beta_data:
+        from tools.global_audit import runtime_catalog
+        catalog,mapping=runtime_catalog(args.beta_data)
+        questions=[q for q in catalog["questions"] if mapping[q["id"]] in {"global","shared"}]
+        available={q["id"] for q in questions}
+        inactive=sorted({qid for qid,_,_ in probes if qid not in available})
+        report=evaluate(questions,[probe for probe in probes if probe[0] in available])
+        report["excluded_inactive_questions"]=inactive
+    else:
+        report=evaluate(packed_questions(),probes)
+        report["catalog_scope"]="packed candidate view; not all prompts are active in the 600-question pool"
     if args.out:
         args.out.parent.mkdir(parents=True,exist_ok=True)
         args.out.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

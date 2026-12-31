@@ -10,6 +10,8 @@ Phase 10 adds [provisional Explore rarity and optional private calibration](docs
 
 Phase 11 adds 19 constrained challenges, 60 optional scenario-style prompt presentations, regional spelling variants and faster advisory spelling lookup. See [the beta testing guide](docs/explore-beta.md#phase-11-explore-quality).
 
+Phase 13 adds [Global answer reliability, template-aware rotation, structural audits and private playtesting](docs/phase-13-answer-reliability.md). Global Explore has 600 ordinary questions, 50 per theme. Coverage remains below the release gate.
+
 ## Base game
 
 The catalog contains 172 date-versioned questions, 12,014 canonical answers and 7,998 alias entries (including generated title-plus-year forms). Provisional alternate spellings are enabled in playtest mode. The rarity engine, timed daily rounds and local web API are implemented; the public online game is still in development.

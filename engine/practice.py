@@ -88,6 +88,25 @@ def varied_questions(available, *, mixed, rng=None):
     return chosen
 
 
+def question_family(question):
+    """Group bulk prompt templates for rotation without altering content hashes."""
+    key=question["id"]
+    if not key.startswith("global12-"):
+        return key
+    suffix=key.removeprefix("global12-")
+    for prefix in ("cinema-cinema-country-","cinema-cinema-language-",
+                   "culture-culture-country-","geography-cities-",
+                   "gaming-gaming-developer-","gaming-gaming-platform-",
+                   "music-music-album-","sports-sports-","language-prefix-",
+                   "language-suffix-","language-double-","language-letter-",
+                   "language-length-","language-only-vowel-",
+                   "literature-subject-","literature-shelf-"):
+        if suffix.startswith(prefix):return prefix.rstrip("-")
+    for prefix in ("cinema-cinema-","gaming-gaming-","music-music-"):
+        if suffix.startswith(prefix):return prefix.rstrip("-")
+    return key
+
+
 def rotating_questions(available, *, mixed, seen, rng=None):
     """Least-recently offered first, random ties, shared history across themes.
 
@@ -105,12 +124,20 @@ def rotating_questions(available, *, mixed, seen, rng=None):
     target = min(7, max([len(ordinary)] + [
         1 + sum(q["id"] not in c["parent_questions"] for q in ordinary)
         for c in challenges]))
-    chosen, used, represented = [], set(), set()
+    chosen, used, represented, families = [], set(), set(), set()
+    cohort_total = Counter(age(q) for q in ordinary)
+    cohort_family = Counter((age(q),question_family(q)) for q in ordinary)
+    used_cohort = Counter()
+    used_family = Counter()
 
     def use(q):
         chosen.append(q["id"])
         used.update([q["id"], *q.get("parent_questions", [])])
         represented.add(theme_for(q))
+        families.add(question_family(q))
+        if not q.get("parent_questions"):
+            used_cohort[age(q)] += 1
+            used_family[age(q),question_family(q)] += 1
 
     # Choose a challenge only when it is as fresh as the ordinary pool and
     # preserves the maximal number of unseen prompts and the dive length.
@@ -133,7 +160,19 @@ def rotating_questions(available, *, mixed, seen, rng=None):
         freshest = age(candidates[0])
         tied = [q for q in candidates if age(q) == freshest]
         diverse = [q for q in tied if theme_for(q) not in represented] if mixed else []
-        use((diverse or tied)[0])
+        eligible = diverse or tied
+        if mixed:
+            novel_family = [q for q in eligible if question_family(q) not in families]
+            use((novel_family or eligible)[0])
+        else:
+            # Allocate common templates proportionally across the whole
+            # freshness cohort instead of exhausting rarer templates first.
+            # Integer deficits avoid unstable floating-point tie handling.
+            def deficit(q):
+                family = question_family(q)
+                return ((used_cohort[freshest]+1)*cohort_family[freshest,family]
+                        - used_family[freshest,family]*cohort_total[freshest])
+            use(max(eligible,key=deficit))
     rng.shuffle(chosen)
     return chosen
 
