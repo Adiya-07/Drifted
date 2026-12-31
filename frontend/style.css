@@ -493,3 +493,16 @@ button:disabled{cursor:default;opacity:.56}
 .exit-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px}
 .exit-actions .btn{flex:1;padding-inline:11px}
 @media(max-width:650px){.leave-dive{min-height:32px;padding:4px 8px;font-size:11px}.exit-dialog{padding:20px}}
+
+/* Phase 12 themes use simple original graphic treatments, not stock imagery. */
+.theme-card[data-theme="language"]{--theme-accent:#e7c18a;--theme-ink:#3a3045}
+.theme-card[data-theme="gaming"]{--theme-accent:#85ebd5;--theme-ink:#142d43}
+.theme-card[data-theme="literature"]{--theme-accent:#eeb5ca;--theme-ink:#3d263b}
+.theme-card[data-theme="language"] .theme-art,.theme-card[data-theme="gaming"] .theme-art,.theme-card[data-theme="literature"] .theme-art{background-size:100% 100%;position:relative}
+.theme-card[data-theme="language"] .theme-art{background-image:radial-gradient(ellipse at 50% 85%,#796170,transparent 65%),linear-gradient(140deg,#35243f,#172d46)}
+.theme-card[data-theme="gaming"] .theme-art{background-image:radial-gradient(ellipse at 50% 90%,#2d7a75,transparent 70%),linear-gradient(140deg,#1e223d,#194451)}
+.theme-card[data-theme="literature"] .theme-art{background-image:radial-gradient(ellipse at 50% 85%,#986d70,transparent 65%),linear-gradient(140deg,#462940,#202d43)}
+.theme-card[data-theme="language"] .theme-art::after,.theme-card[data-theme="gaming"] .theme-art::after,.theme-card[data-theme="literature"] .theme-art::after{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(48px,9vw,96px);font-family:Georgia,serif;color:var(--theme-accent);text-shadow:0 8px 30px #0008}
+.theme-card[data-theme="language"] .theme-art::after{content:"Aa"}
+.theme-card[data-theme="gaming"] .theme-art::after{content:"✥"}
+.theme-card[data-theme="literature"] .theme-art::after{content:"❦"}

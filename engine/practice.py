@@ -20,6 +20,9 @@ THEMES = (
     ("science", "Science", ("science",)),
     ("lifestyle", "Everyday life", ("lifestyle",)),
     ("culture", "Indian culture", ("culture", "religion")),
+    ("language", "Words & Language", ("language",)),
+    ("gaming", "Gaming", ("gaming",)),
+    ("literature", "Literature & Fiction", ("literature",)),
 )
 THEME_CATEGORIES = {key: categories for key, _, categories in THEMES}
 
@@ -33,7 +36,7 @@ def themes(db, catalog, *, now=None, pool=None, pool_mapping=None):
     return [{"id": key, "name": "World culture" if key == "culture" and pool == "global" else name,
              "question_count": counts[key],
              "dive_length": min(7, counts[key])}
-            for key, name, _ in THEMES]
+            for key, name, _ in THEMES if counts[key] or key not in {"language", "gaming", "literature"}]
 
 
 

@@ -151,7 +151,7 @@ def _setting(value,env,default):
 
 
 def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
-               allowed_origins=None,clock=None,limits=None,lab_token=None,practice_data_dir=None,practice_study_loader=None):
+               allowed_origins=None,clock=None,limits=None,lab_token=None,practice_data_dir=None,practice_study_loader=None,practice_expansion=False):
     """Configure private stores on the server, never through request fields."""
     data=_setting(data_dir,"TEAKADAI_DATA",Path(__file__).resolve().parent.parent/"data")
     game_db=_setting(rarity_db,"TEAKADAI_RARITY_DB","build/rarity.sqlite3")
@@ -167,6 +167,9 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
         from . import explore_aliases, explore_challenges, explore_match
         explore_aliases.apply(practice_catalog)
         pool_mapping = explore_challenges.extend(practice_catalog, pool_mapping)
+        if practice_expansion:
+            from . import global_content
+            pool_mapping = global_content.extend(practice_catalog, pool_mapping)
         explore_match.attach(practice_catalog)
     study = practice_study_loader(practice_catalog) if practice_data_dir is not None and practice_study_loader else {}
     lab_secret = lab_token if lab_token is not None else os.environ.get("DRIFTED_DATASET_LAB_TOKEN", "")

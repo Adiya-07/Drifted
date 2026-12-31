@@ -1,0 +1,181 @@
+food|soup|soup.n.1|The soup pot is ready. Name a type of soup.
+food|salad|salad.n.1|Name a type of salad.
+food|sandwich|sandwich.n.1|Name a type of sandwich.
+food|cookie|cookie.n.1|Name a type of cookie or biscuit.
+food|pie|pie.n.1|Name a type of pie.
+food|pudding|pudding.n.3|Name a kind of dessert pudding.
+food|candy|candy.n.1|Name a kind of candy or confection.
+food|pastry|pastry.n.2|Name a kind of pastry.
+food|breakfast-cereal|cereal.n.3|Name a breakfast cereal.
+food|grain|cereal.n.1|Name a cereal grain or cereal-grass variety.
+food|meat|meat.n.1|Name a kind or cut of meat.
+food|poultry|poultry.n.2|Name a kind of poultry meat.
+food|seafood|seafood.n.1|Name a type of seafood.
+food|cooking-oil|oil.n.4|Name a type of edible oil.
+food|chocolate|chocolate.n.2|Name a kind of chocolate.
+food|coffee|coffee.n.1|Name a type of coffee drink.
+food|soft-drink|soft_drink.n.1|Name a kind of soft drink.
+food|cocktail|cocktail.n.1|Name a type of cocktail.
+food|beer|beer.n.1|Name a type of beer.
+food|wine|wine.n.1|Name a type of wine.
+food|stew|stew.n.2|Name a type of stew.
+food|sausage|sausage.n.1|Name a type of sausage.
+food|spread|spread.n.5|Name a kind of food spread.
+food|dressing|dressing.n.1|Name a type of salad dressing.
+food|bread-roll|roll.n.7|Name a type of bread roll.
+food|shellfish|shellfish.n.1|Name a kind of edible shellfish.
+food|sweetener|sweetener.n.1|Name a substance used to sweeten food.
+food|berry|berry.n.1|Name an edible berry.
+food|citrus|citrus.n.1|Name a citrus fruit.
+food|root-vegetable|root_vegetable.n.1|Name an edible root or tuber.
+food|frozen-dessert|frozen_dessert.n.1|Name a type of frozen dessert.
+food|breakfast|breakfast_food.n.1|Name a food typically served at breakfast.
+food|dessert|dessert.n.1|Name a type of dessert.
+nature|bird-of-prey|bird_of_prey.n.1|Name a bird of prey.
+nature|parrot|parrot.n.1|Name a kind of parrot.
+nature|owl|owl.n.1|Name a kind of owl.
+nature|waterfowl|waterfowl.n.1|Name a kind of waterfowl.
+nature|shorebird|shorebird.n.1|Name a kind of shorebird.
+nature|beetle|beetle.n.1|Name a kind of beetle.
+nature|butterfly|butterfly.n.1|Name a kind of butterfly.
+nature|moth|moth.n.1|Name a kind of moth.
+nature|bee|bee.n.1|Name a kind of bee.
+nature|ant|ant.n.1|Name a kind of ant.
+nature|fly|fly.n.1|Name a kind of fly.
+nature|snake|snake.n.1|Name a kind of snake.
+nature|lizard|lizard.n.1|Name a kind of lizard.
+nature|turtle|turtle.n.2|Name a kind of turtle or tortoise.
+nature|frog|frog.n.1|Name a kind of frog.
+nature|salamander|salamander.n.1|Name a kind of salamander or newt.
+nature|amphibian|amphibian.n.3|Name a kind of amphibian.
+nature|rodent|rodent.n.1|Name a kind of rodent.
+nature|monkey|monkey.n.1|Name a kind of monkey.
+nature|ape|ape.n.1|Name a kind of ape.
+nature|marsupial|marsupial.n.1|Name a kind of marsupial.
+nature|whale|whale.n.2|Name a kind of whale.
+nature|dolphin|dolphin.n.2|Name a kind of dolphin.
+nature|pinniped|pinniped.n.1|Name a seal, sea lion or other pinniped.
+nature|bat|bat.n.1|Name a kind of bat.
+nature|feline|feline.n.1|Name a kind of cat in the animal family Felidae.
+nature|deer|deer.n.1|Name a kind of deer.
+nature|shark|shark.n.1|Name a kind of shark.
+nature|ray|ray.n.7|Name a kind of ray or skate.
+nature|crustacean|crustacean.n.1|Name a kind of crustacean.
+nature|mollusk|mollusk.n.1|Name a kind of mollusk.
+nature|gastropod|gastropod.n.1|Name a kind of snail, slug or other gastropod.
+nature|bivalve|bivalve.n.1|Name a kind of bivalve.
+nature|cephalopod|cephalopod.n.1|Name a kind of octopus, squid or other cephalopod.
+nature|fern|fern.n.1|Name a kind of fern.
+nature|conifer|conifer.n.1|Name a kind of conifer.
+nature|cactus|cactus.n.1|Name a kind of cactus.
+nature|palm|palm.n.3|Name a kind of palm.
+nature|orchid|orchid.n.1|Name a kind of orchid.
+nature|grass|grass.n.1|Name a kind of grass.
+nature|shrub|shrub.n.1|Name a kind of shrub.
+nature|succulent|succulent.n.1|Name a kind of succulent plant.
+nature|fungus|fungus.n.1|Name a kind of fungus.
+science|social-science|social_science.n.1|Name a branch of social science.
+science|biology|biology.n.1|Name a branch of biology.
+science|chemistry|chemistry.n.1|Name a branch of chemistry.
+science|physics|physics.n.1|Name a branch of physics.
+science|mathematics|mathematics.n.1|Name a branch of mathematics.
+science|engineering|engineering.n.2|Name a branch of engineering.
+science|compound|chemical_compound.n.1|Name a chemical compound or class of compounds.
+science|mineral|mineral.n.1|Name a mineral.
+science|rock|rock.n.2|Name a type of rock.
+science|igneous|igneous_rock.n.1|Name a type of igneous rock.
+science|sedimentary|sedimentary_rock.n.1|Name a type of sedimentary rock.
+science|acid|acid.n.1|Name a type of acid in chemistry.
+science|salt|salt.n.1|Name a type of salt in chemistry.
+science|oxide|oxide.n.1|Name an oxide.
+science|alloy|alloy.n.1|Name a metal alloy.
+science|organic|organic_compound.n.1|Name an organic compound or class of organic compounds.
+science|hydrocarbon|hydrocarbon.n.1|Name a hydrocarbon or class of hydrocarbons.
+science|alcohol|alcohol.n.2|Name an alcohol in organic chemistry.
+science|carbohydrate|carbohydrate.n.1|Name a carbohydrate or carbohydrate class.
+science|protein|protein.n.1|Name a protein or class of proteins.
+science|enzyme|enzyme.n.1|Name an enzyme.
+science|vitamin|vitamin.n.1|Name a vitamin or form of a vitamin.
+science|hormone|hormone.n.1|Name a hormone.
+science|amino-acid|amino_acid.n.1|Name an amino acid.
+science|particle|subatomic_particle.n.1|Name a subatomic particle or a class of subatomic particles.
+science|cell|cell.n.2|Name a type of biological cell.
+science|tissue|tissue.n.1|Name a type of biological tissue.
+science|organ|organ.n.1|Name a biological organ.
+science|gland|gland.n.1|Name a type of gland or a named gland.
+science|muscle|muscle.n.1|Name a muscle or type of muscle.
+science|joint|joint.n.1|Name a joint or type of anatomical joint.
+science|nerve|nerve.n.1|Name a nerve or type of nerve.
+science|artery|artery.n.1|Name an artery.
+science|vein|vein.n.1|Name a vein.
+science|metric-unit|metric_unit.n.1|Name a metric unit of measurement.
+science|length-unit|linear_unit.n.1|Name a unit of length.
+science|mass-unit|mass_unit.n.1|Name a unit of mass or weight.
+science|time-unit|time_unit.n.1|Name a unit of time.
+science|wind|wind.n.1|Name a type of wind or named wind.
+science|storm|storm.n.1|Name a type of storm.
+science|force|force.n.2|Name a physical force or type of force.
+science|wave|wave.n.3|Name a type of physical wave.
+science|polygon|polygon.n.1|Name a polygon or a type of polygon.
+science|curve|curve.n.1|Name a type of mathematical curve.
+science|angle|angle.n.1|Name a kind of angle.
+science|star|star.n.1|Name a star or a type of star.
+science|scientific-instrument|scientific_instrument.n.1|Name a scientific instrument.
+science|measuring-instrument|measuring_instrument.n.1|Name an instrument used to measure something.
+science|telescope|telescope.n.1|Name a kind of telescope.
+lifestyle|bed|bed.n.1|Name a type of bed.
+lifestyle|chair|chair.n.1|Name a type of chair.
+lifestyle|table|table.n.2|Name a type of table.
+lifestyle|lamp|lamp.n.1|Name a type of lamp.
+lifestyle|clock|clock.n.1|Name a type of clock.
+lifestyle|brush|brush.n.2|Name a kind of brush.
+lifestyle|cosmetic|cosmetic.n.1|Name a kind of cosmetic.
+lifestyle|coat|coat.n.1|Name a type of outdoor coat.
+lifestyle|jacket|jacket.n.1|Name a type of jacket.
+lifestyle|hat|hat.n.1|Name a type of hat.
+lifestyle|dress|dress.n.1|Name a type of dress.
+lifestyle|skirt|skirt.n.2|Name a type of skirt.
+lifestyle|shirt|shirt.n.1|Name a type of shirt.
+lifestyle|shoe|shoe.n.1|Name a type of shoe.
+lifestyle|fastener|fastener.n.2|Name a type of fastener used to attach things.
+lifestyle|screw|screw.n.4|Name a type of screw.
+lifestyle|saw|saw.n.2|Name a type of hand saw.
+music|string| stringed_instrument.n.1|Name a string instrument.
+music|wind|wind_instrument.n.1|Name a wind instrument.
+music|percussion|percussion_instrument.n.1|Name a percussion instrument.
+music|keyboard|keyboard_instrument.n.1|Name a keyboard instrument.
+music|brass|brass.n.2|Name a brass instrument.
+music|woodwind|woodwind.n.1|Name a woodwind instrument.
+music|vocal|vocal_music.n.2|Name a form of vocal music.
+music|song-form|song.n.1|Name a type of song.
+music|composition|musical_composition.n.1|Name a type of musical composition.
+sports|ball-game|ball_game.n.1|Name a sport played with a ball.
+sports|stroke|stroke.n.1|Name a type of stroke or shot in a ball sport.
+cinema|camera|camera.n.1|Name a type of camera.
+literature|prose|prose.n.1|Name a form of prose writing.
+literature|fiction|fiction.n.1|Name a type of fiction.
+literature|poem|poem.n.1|Name a form of poem.
+literature|author|author.n.1|Name a writer.
+literature|drama|drama.n.3|Name a genre of dramatic writing.
+language|punctuation|punctuation_mark.n.1|Name a punctuation mark.
+language|figure-of-speech|figure_of_speech.n.1|Name a figure of speech.
+food|liqueur|liqueur.n.1|Name a kind of liqueur.
+food|distilled-spirit|liquor.n.1|Name a type of distilled alcoholic drink.
+food|cooking-method|cookery.n.1|Name a method of cooking food.
+food|fish-meat|fish.n.2|Name a kind of fish used as food.
+lifestyle|tableware|tableware.n.1|Name a kind of tableware.
+lifestyle|writing-tool|writing_implement.n.1|Name a writing implement.
+lifestyle|aircraft|aircraft.n.1|Name a type of aircraft.
+lifestyle|boat|boat.n.1|Name a type of boat.
+lifestyle|ship|ship.n.1|Name a type of ship.
+lifestyle|floor-covering|floor_covering.n.1|Name a kind of floor covering.
+lifestyle|bedding|bedding.n.1|Name a type of bedding.
+lifestyle|building-material|building_material.n.1|Name a building material.
+lifestyle|shop|shop.n.1|Name a type of shop.
+lifestyle|structure|building.n.1|Name a type of building.
+lifestyle|undergarment|undergarment.n.1|Name a type of undergarment.
+culture|religious-ceremony|religious_ceremony.n.1|Name a religious ritual or ceremony.
+culture|performing-art|performing_arts.n.1|Name a form of performing art.
+culture|dynasty|dynasty.n.1|Name a historical dynasty.
+culture|flag|flag.n.1|Name a kind of flag or named flag.
+culture|art-form|art_form.n.1|Name a form of artistic expression.

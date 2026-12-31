@@ -60,7 +60,7 @@ def main():
         from tools.culture_playtest import beta_samples
         loader = partial(beta_samples, directory=args.study)
     db = out / "build"
-    app = create_app(practice_study_loader=loader, data_dir=ROOT / "data", practice_data_dir=out / "data", rarity_db=db / "rarity.sqlite3",
+    app = create_app(practice_expansion=True, practice_study_loader=loader, data_dir=ROOT / "data", practice_data_dir=out / "data", rarity_db=db / "rarity.sqlite3",
                      reviews_db=db / "reviews.sqlite3", sessions_db=db / "sessions.sqlite3")
     uvicorn.run(app, host=args.host, port=args.port, proxy_headers=False)
 

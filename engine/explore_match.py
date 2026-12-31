@@ -59,6 +59,8 @@ class ExploreMatcher(AnswerMatcher):
         return score if edit or score >= 0.84 else None
 
     def validate(self, question_id, raw):
+        if self.questions[question_id].get("single_word") and (not isinstance(raw, str) or not re.fullmatch(r"[A-Za-z]+", raw.strip())):
+            return {"status":"invalid_input","message":"Enter one English word using letters only."}
         result = super().validate(question_id, raw)
         if result["status"] != "not_found":
             return result

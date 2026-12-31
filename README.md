@@ -554,3 +554,8 @@ is activated in production or Daily Dive.
 The [Animals & Nature bulk expansion](docs/planning/bulk-animals.md) also
 uses Mammal Diversity Database v2.5 and scoped WordNet taxonomy paths to
 expand five existing shared questions in a separate review catalog.
+
+### Global content beta
+The existing `python -m tools.explore_beta` launcher attaches the versioned
+Global expansion and adds Words & Language, Gaming, and Literature & Fiction
+without changing ranked Daily or Archive. See [Phase 12 source notes](docs/global-content.md).
