@@ -8,6 +8,14 @@ from engine import explore_aliases, explore_challenges, global_content, pools, p
 from engine.catalog import build_catalog, normalize
 
 
+# A short bank is not necessarily incomplete: these prompts describe fixed,
+# bounded lists. The count is still reported, but do not pad with invalid rows.
+BOUNDED_SMALL_BANKS = {
+    'global-geo-land-names', 'global-geo-oceania',
+    'global-geo-one-neighbour', 'global-geo-south-america',
+}
+
+
 def runtime_catalog(beta_data):
     catalog=build_catalog(beta_data)
     mapping=pools.load(beta_data,catalog)
@@ -47,6 +55,8 @@ def audit(catalog,mapping):
         results[theme]={'questions':len(rows),'canonical_memberships':canonical,'reviewed_aliases':alias_count,
                         'minimum_bank':min(sizes),'small_banks_under_20':sum(n<20 for n in sizes),
                         'small_bank_questions':[{'id':q['id'],'answers':len(q['answers'])} for q in rows if len(q['answers'])<20],
+                        'bounded_small_banks':[q['id'] for q in rows if len(q['answers'])<20 and q['id'] in BOUNDED_SMALL_BANKS],
+                        'open_small_bank_questions':[q['id'] for q in rows if len(q['answers'])<20 and q['id'] not in BOUNDED_SMALL_BANKS],
                         'review_only_questions':reviewed,'template_families':len(families),
                         'largest_family':max(families.values()),'repeated_families':{k:v for k,v in families.items() if v>1}}
     return {'scope':'structural audit, not human-reviewed semantic coverage','questions':len(questions),

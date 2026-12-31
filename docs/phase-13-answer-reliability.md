@@ -117,3 +117,6 @@ banks using bounded evidence-bearing imports, add genuinely varied prompts,
 and commission a new untouched human-reviewed benchmark. Keep Daily and
 Archive stable; defer multiplayer survival and public activation until
 reliability and real playtesting support them.
+
+**Follow-up:** [Phase 13B — verified bank expansion and untouched retest](phase-13b-bank-expansion.md)
+continues this work; the quality gate is still open.

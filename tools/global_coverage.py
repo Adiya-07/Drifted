@@ -1,4 +1,4 @@
-"""Evaluate the Phase 12 editorial holdout without tuning or writing scores."""
+"""Evaluate frozen Global editorial fixtures without tuning or writing scores."""
 import argparse
 from collections import Counter, defaultdict
 import json
@@ -27,6 +27,7 @@ def evaluate(questions, probes=None):
     """Report direct identity recognition, correct suggestions, and false accepts separately."""
     question_map = {q["id"]: q for q in questions}
     counts = defaultdict(Counter)
+    question_counts = defaultdict(Counter)
     rows = []
     by_question = defaultdict(list)
     for qid, raw, expected in probes if probes is not None else cases():
@@ -51,6 +52,7 @@ def evaluate(questions, probes=None):
                 outcome = ("false_accept" if match["status"] == "accepted" else
                            "negative_suggestion" if match["status"] in {"confirm", "ambiguous"} else "negative_rejected")
             counts[theme_for(q)][outcome] += 1
+            question_counts[qid][outcome] += 1
             rows.append({"question_id":qid,"input":raw,"expect":expected,"status":match["status"],
                          "names":names,"outcome":outcome})
     totals = Counter()
@@ -66,6 +68,7 @@ def evaluate(questions, probes=None):
                 "outcomes":dict(counter)}
     return {"scope":"editorial holdout, not independently human-reviewed", "questions":len(by_question),
             "totals":metrics(totals), "themes":{k:metrics(v) for k,v in sorted(counts.items())},
+            "per_question":{k:metrics(v) for k,v in sorted(question_counts.items())},
             "cases":rows}
 
 
@@ -82,12 +85,14 @@ def main():
     group=parser.add_mutually_exclusive_group()
     group.add_argument("--fresh",action="store_true",help="Evaluate the first post-repair diagnostic (now regression)")
     group.add_argument("--phase13",action="store_true",help="Evaluate Phase 13 repaired diagnostic")
-    group.add_argument("--phase13-fresh",action="store_true",help="Evaluate untouched Phase 13 fresh diagnostic")
+    group.add_argument("--phase13-fresh",action="store_true",help="Evaluate the original Phase 13 fresh diagnostic (now a repair regression)")
+    group.add_argument("--phase13b-holdout",action="store_true",help="Evaluate the frozen Phase 13B pre-repair editorial holdout")
     parser.add_argument("--beta-data",type=Path,help="Use the actual Global Explore catalog, not the packed candidate view")
     args = parser.parse_args()
     fixture = FIXTURE.with_name("global_content_fresh.json") if args.fresh else FIXTURE
     if args.phase13:fixture=FIXTURE.with_name("global_phase13_diagnostic.json")
     if args.phase13_fresh:fixture=FIXTURE.with_name("global_phase13_fresh.json")
+    if args.phase13b_holdout:fixture=FIXTURE.with_name("global_phase13b_holdout.json")
     probes=list(cases(fixture))
     if args.beta_data:
         from tools.global_audit import runtime_catalog

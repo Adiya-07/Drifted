@@ -1,0 +1,92 @@
+"""Isolated HTTP smoke test of the real Global Explore beta (not a human playtest)."""
+import argparse
+from datetime import datetime, timezone
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from fastapi.testclient import TestClient
+
+from engine.api import PREFIX, create_app
+from engine.practice import THEME_CATEGORIES
+from engine.sessions import DEFAULT_LIMITS
+
+
+# Regression checks for known reviewed additions and removed memberships.
+# This list is not a fresh coverage benchmark.
+CHECKS = [
+    ("food-breakfast", "pancakes", True),
+    ("nature-cephalopod", "vampire squid", True),
+    ("nature-dolphin", "Risso's dolphin", True),
+    ("nature-dolphin", "beluga", False),
+    ("nature-dolphin", "vaquita", False),
+    ("food-cooking-method", "dim sum", False),
+    ("gaming-gaming-developer-blizzard", "Diablo 2", True),
+    ("sports-sports-gymnastics", "Simone Biles", True),
+    ("food-cooking-oil", "drying oil", False),
+    ("music-music-cellist", "Pablo Casals", True),
+    ("lifestyle-bed", "four-poster bed", True),
+]
+
+
+def checked(response):
+    if response.status_code not in (200, 201):
+        raise RuntimeError(f"Unexpected HTTP status {response.status_code}: {response.text}")
+    return response.json()
+
+
+def run(beta_data):
+    if not beta_data.is_dir():
+        raise FileNotFoundError("Build the isolated beta using tools.explore_beta first")
+    with TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        app = create_app(
+            practice_expansion=True,
+            practice_data_dir=beta_data,
+            data_dir=Path(__file__).resolve().parents[1] / "data",
+            rarity_db=root / "game.db", reviews_db=root / "reviews.db",
+            sessions_db=root / "sessions.db",
+            clock=lambda: datetime(2026, 12, 31, 12, tzinfo=timezone.utc),
+            # Only this isolated test client gets synthetic generous limits.
+            limits={key: (1000, seconds) for key, (_, seconds) in DEFAULT_LIMITS.items()},
+        )
+        with TestClient(app) as client:
+            session = checked(client.post(PREFIX + "/session"))
+            headers = {"Authorization": "Bearer " + session["token"]}
+            dives = 0
+            per_theme = {}
+            for theme in THEME_CATEGORIES:
+                seen = set()
+                for _ in range(7):
+                    rows = checked(client.get(
+                        PREFIX + "/practice/prompts", params={"theme": theme, "pool": "global"},
+                        headers=headers))["questions"]
+                    ids = {row["question_id"] for row in rows}
+                    if len(rows) != 7 or len(ids) != 7 or seen & ids:
+                        raise RuntimeError(f"Unexpected count or repeated prompt in {theme}")
+                    seen.update(ids)
+                    dives += 1
+                per_theme[theme] = len(seen)
+            for suffix, answer, expect in CHECKS:
+                result = checked(client.post(
+                    PREFIX + "/practice/check", headers=headers,
+                    json={"question_id": "global12-" + suffix, "answer": answer}))
+                if (result["match"]["status"] == "accepted") != expect:
+                    raise RuntimeError(f"Unexpected membership result for {suffix}: {answer}")
+        return {
+            "scope": "isolated HTTP smoke test; no real players or browser session",
+            "dives": dives,
+            "distinct_questions_per_theme": per_theme,
+            "answer_checks": len(CHECKS),
+        }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--beta-data", type=Path, default=Path("build/beta/data"))
+    args = parser.parse_args()
+    print(json.dumps(run(args.beta_data), indent=2))
+
+
+if __name__ == "__main__":
+    main()

@@ -190,6 +190,271 @@
       "url": "https://www.pgatour.com/player/08793/Tiger-Woods/bio",
       "licence": "Individual factual labels and relationships only; no source text or artwork reused",
       "attribution": "PGA Tour"
+    },
+    "quality13b-noaa-dolphins": {
+      "url": "https://www.fisheries.noaa.gov/dolphins-porpoises",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "NOAA Fisheries"
+    },
+    "quality13b-noaa-field-guide": {
+      "url": "https://www.fisheries.noaa.gov/s3/2021-07/Southwest-Region-Observer-Program-Field-Manual.pdf#page=136",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "NOAA Fisheries"
+    },
+    "quality13b-noaa-spinner": {
+      "url": "https://www.fisheries.noaa.gov/species/spinner-dolphin",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "NOAA Fisheries"
+    },
+    "quality13b-noaa-marine-list": {
+      "url": "https://media.fisheries.noaa.gov/dam-migration/plmr_list_2019.pdf#page=2",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "NOAA Fisheries"
+    },
+    "quality13b-mba-cephalopods": {
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/cephalopods",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Monterey Bay Aquarium"
+    },
+    "quality13b-mba-rays": {
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sharks",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Monterey Bay Aquarium"
+    },
+    "quality13b-uc-ants": {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/ants/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "University of California Statewide IPM Program"
+    },
+    "quality13b-uc-vineyards": {
+      "url": "https://ipm.ucanr.edu/agriculture/grape/ants/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "University of California Statewide IPM Program"
+    },
+    "quality13b-breakfast": {
+      "url": "https://www.allrecipes.com/easy-breakfast-recipes-for-two-12176560",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Allrecipes"
+    },
+    "quality13b-pancakes": {
+      "url": "https://www.allrecipes.com/gallery/oatmeal-pancakes/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Allrecipes"
+    },
+    "quality13b-porridge": {
+      "url": "https://www.bbcgoodfood.com/recipes/perfect-porridge",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Good Food"
+    },
+    "quality13b-breakfast-mains": {
+      "url": "https://www.allrecipes.com/breakfast-recipes-for-busy-mornings-12265928",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Allrecipes"
+    },
+    "quality13b-pie": {
+      "url": "https://www.kingarthurbaking.com/learn/guides/pie-baking",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "King Arthur Baking"
+    },
+    "quality13b-dressings": {
+      "url": "https://www.allrecipes.com/gallery/classic-summer-salad-dressings/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Allrecipes"
+    },
+    "quality13b-salads": {
+      "url": "https://www.allrecipes.com/article/types-of-salad/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Allrecipes"
+    },
+    "quality13b-cooking-oil": {
+      "url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/healthy-cooking-oils/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "American Heart Association"
+    },
+    "quality13b-coffee-glossary": {
+      "url": "https://www.nespresso.com/ecom/medias/sys_master/public/8842295967774/miele_built-in_user_manual_-_english.pdf",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Miele coffee machine glossary"
+    },
+    "quality13b-sous-vide": {
+      "url": "https://www.escoffieronline.com/sous-vide-cooking/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Escoffier Online"
+    },
+    "quality13b-steam": {
+      "url": "https://www.escoffieronline.com/steaming-techniques-cooking-with-steam/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Escoffier Online"
+    },
+    "quality13b-cooking-techniques": {
+      "url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/healthy-cooking-oils/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "American Heart Association"
+    },
+    "quality13b-rice-pudding": {
+      "url": "https://www.bbcgoodfood.com/recipes/a-nice-rice-pudding",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Good Food"
+    },
+    "quality13b-bread-pudding": {
+      "url": "https://www.bbcgoodfood.com/recipes/bread-butter-pudding",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Good Food"
+    },
+    "quality13b-sausage": {
+      "url": "https://www.allrecipes.com/article/different-types-of-sausage/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Allrecipes"
+    },
+    "quality13b-sandwiches": {
+      "url": "https://www.allrecipes.com/gallery/classic-deli-sandwich-recipes/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Allrecipes"
+    },
+    "quality13b-tuna": {
+      "url": "https://www.allrecipes.com/tuna-salad-sandwich-taste-test-12291586",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Allrecipes"
+    },
+    "quality13b-nintendo-history": {
+      "url": "https://www.nintendo.com/au/about/history/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Nintendo"
+    },
+    "quality13b-ps-history": {
+      "url": "https://www.playstation.com/en-in/playstation-history/1994-ps-one/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Sony Interactive Entertainment"
+    },
+    "quality13b-xbox": {
+      "url": "https://www.xbox.com/en-us/xbox-25th-anniversary",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Microsoft Xbox"
+    },
+    "quality13b-blizzard": {
+      "url": "https://www.blizzard.com/en-us/games/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Blizzard Entertainment"
+    },
+    "quality13b-diablo-ii": {
+      "url": "https://worldofwarcraft.blizzard.com/en-gb/news/23459856",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Blizzard Entertainment"
+    },
+    "quality13b-canada": {
+      "url": "https://www.canada.ca/en/services/culture/cultural-attractions/museums-galleries/national-museums.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Government of Canada"
+    },
+    "quality13b-rom": {
+      "url": "https://www.rom.on.ca/about-rom",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Royal Ontario Museum"
+    },
+    "quality13b-vancouver": {
+      "url": "https://www.vanartgallery.bc.ca/about/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Vancouver Art Gallery"
+    },
+    "quality13b-nma": {
+      "url": "https://www.nma.gov.au/about",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "National Museum of Australia"
+    },
+    "quality13b-tourism-au": {
+      "url": "https://www.australia.com/en-gb/places/melbourne-and-surrounds/best-museums-art-galleries-and-theatres.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Tourism Australia"
+    },
+    "quality13b-canberra": {
+      "url": "https://www.australia.com/en-nz/places/canberra-and-surrounds/best-museums-art-galleries-and-theatres.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Tourism Australia"
+    },
+    "quality13b-world-gymnastics": {
+      "url": "https://static.usagym.org/PDFs/Results/worlds_artistic_results_2015.pdf#page=10",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "2015 FIG Artistic Gymnastics World Championships official results"
+    },
+    "quality13b-ighof": {
+      "url": "https://mail.ighof.com/inductees/1993_Nadia_Comaneci.php",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "International Gymnastics Hall of Fame"
+    },
+    "quality13b-uci": {
+      "url": "https://www.uci.org/article/pogacar-wins-a-historic-tour-de-france/Zl6v40GITM2cp88CWOHGh",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Union Cycliste Internationale"
+    },
+    "quality13b-letour": {
+      "url": "https://www.letour.fr/en/the-race/grands-departs/grand-depart-2027",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Tour de France"
+    },
+    "quality13b-fourposter": {
+      "url": "https://www.collinsdictionary.com/dictionary/english/four-poster-bed",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Collins English Dictionary"
+    },
+    "quality13b-jane-eyre": {
+      "url": "https://www.gutenberg.org/ebooks/1260",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Project Gutenberg"
+    },
+    "quality13b-casals": {
+      "url": "https://www.paucasals.org/en/biography/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Fundació Pau Casals"
+    },
+    "quality13b-timeout": {
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/TimeOut.pdf",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Library of Congress"
+    },
+    "quality13b-sailboat": {
+      "url": "https://dictionary.cambridge.org/dictionary/english/sailboat",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Cambridge Dictionary"
+    },
+    "quality13b-ps-consoles": {
+      "url": "https://www.playstation.com/en-us/playstation-history/2000-ps2-psp/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Sony Interactive Entertainment"
+    },
+    "quality13b-sega-saturn": {
+      "url": "https://social.sega.com/articles/happy-anniversary-to-the-sega-saturn-which-was-first-available/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "SEGA"
+    },
+    "quality13b-sega-dreamcast": {
+      "url": "https://social.sega.com/games/smb_se/page/14/?t=au",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "SEGA"
+    },
+    "quality13b-parrots": {
+      "url": "https://www.audubon.org/bird-family/african-and-new-world-parrots",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Audubon"
+    },
+    "quality13b-short-eared-owl": {
+      "url": "https://www.allaboutbirds.org/guide/short-eared_owl",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Cornell Lab of Ornithology"
+    },
+    "quality13b-sticky-toffee": {
+      "url": "https://www.bbcgoodfood.com/recipes/ultimate-sticky-toffee-pudding",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Good Food"
+    },
+    "quality13b-bee-guide": {
+      "url": "https://www.fs.usda.gov/wildflowers/pollinators/documents/AttractingPollinatorsV5.pdf#page=4",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "US Forest Service"
+    },
+    "quality13b-sedimentary": {
+      "url": "https://www.usgs.gov/faqs/what-are-sedimentary-rocks",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "US Geological Survey"
     }
   },
   "questions": {
@@ -616,7 +881,7 @@
       }
     },
     "global12-food-sandwich": {
-      "version": 3,
+      "version": 4,
       "rename": {
         "n07698401": "BLT"
       },
@@ -628,6 +893,36 @@
           "aliases": [
             "grilled cheese sandwich"
           ]
+        },
+        {
+          "identity": "review13b-egg-salad-sandwich",
+          "name": "egg salad sandwich",
+          "source": "quality13b-sandwiches",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-italian-beef-sandwich",
+          "name": "Italian beef sandwich",
+          "source": "quality13b-sandwiches",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-muffuletta-sandwich",
+          "name": "muffuletta sandwich",
+          "source": "quality13b-sandwiches",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-tuna-salad-sandwich",
+          "name": "tuna salad sandwich",
+          "source": "quality13b-tuna",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-tuna-melt",
+          "name": "tuna melt",
+          "source": "quality13b-tuna",
+          "aliases": []
         }
       ]
     },
@@ -911,7 +1206,7 @@
       ]
     },
     "global12-nature-owl": {
-      "version": 3,
+      "version": 4,
       "add": [
         {
           "identity": "cornell-snowy-owl",
@@ -928,6 +1223,12 @@
           "aliases": [
             "Athene cunicularia"
           ]
+        },
+        {
+          "identity": "review13b-short-eared-owl",
+          "name": "short-eared owl",
+          "source": "quality13b-short-eared-owl",
+          "aliases": []
         }
       ]
     },
@@ -938,6 +1239,1487 @@
           "identity": "pga-tiger-woods",
           "name": "Tiger Woods",
           "source": "quality-pga-tiger-woods",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-nature-dolphin": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-atlantic-humpback-dolphin",
+          "name": "Atlantic humpback dolphin",
+          "source": "quality13b-noaa-dolphins",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-atlantic-spotted-dolphin",
+          "name": "Atlantic spotted dolphin",
+          "source": "quality13b-noaa-dolphins",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-atlantic-white-sided-dolphin",
+          "name": "Atlantic white-sided dolphin",
+          "source": "quality13b-noaa-dolphins",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-chinese-river-dolphin",
+          "name": "Chinese river dolphin",
+          "source": "quality13b-noaa-dolphins",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-clymene-dolphin",
+          "name": "Clymene dolphin",
+          "source": "quality13b-noaa-dolphins",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-fraser-s-dolphin",
+          "name": "Fraser's dolphin",
+          "source": "quality13b-noaa-dolphins",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-hector-s-dolphin",
+          "name": "Hector's dolphin",
+          "source": "quality13b-noaa-dolphins",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-indus-river-dolphin",
+          "name": "Indus River dolphin",
+          "source": "quality13b-noaa-dolphins",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-false-killer-whale",
+          "name": "false killer whale",
+          "source": "quality13b-noaa-dolphins",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-pacific-white-sided-dolphin",
+          "name": "Pacific white-sided dolphin",
+          "source": "quality13b-noaa-field-guide",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-striped-dolphin",
+          "name": "striped dolphin",
+          "source": "quality13b-noaa-field-guide",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-spinner-dolphin",
+          "name": "spinner dolphin",
+          "source": "quality13b-noaa-spinner",
+          "aliases": [
+            "Stenella longirostris"
+          ]
+        },
+        {
+          "identity": "review13b-rough-toothed-dolphin",
+          "name": "rough-toothed dolphin",
+          "source": "quality13b-noaa-marine-list",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-white-beaked-dolphin",
+          "name": "white-beaked dolphin",
+          "source": "quality13b-noaa-marine-list",
+          "aliases": []
+        }
+      ],
+      "rename": {
+        "n02071028": "Risso's dolphin"
+      },
+      "evidence_sources": {
+        "n02071028": [
+          "quality13b-noaa-field-guide"
+        ],
+        "n02071294": [
+          "quality13b-noaa-dolphins"
+        ]
+      },
+      "remove_names": [
+        "harbor porpoise",
+        "porpoise",
+        "vaquita",
+        "white whale"
+      ],
+      "drop_aliases": {
+        "n02071294": [
+          "killer",
+          "sea wolf"
+        ]
+      }
+    },
+    "global12-nature-cephalopod": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-flamboyant-cuttlefish",
+          "name": "flamboyant cuttlefish",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-north-pacific-bigeye-octopus",
+          "name": "North Pacific bigeye octopus",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-strawberry-squid",
+          "name": "strawberry squid",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-black-eyed-squid",
+          "name": "black-eyed squid",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-flapjack-octopus",
+          "name": "flapjack octopus",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-vampire-squid",
+          "name": "vampire squid",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-wunderpus",
+          "name": "wunderpus",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-common-cuttlefish",
+          "name": "common cuttlefish",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-red-octopus",
+          "name": "red octopus",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-day-octopus",
+          "name": "day octopus",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-bigfin-reef-squid",
+          "name": "bigfin reef squid",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-giant-pacific-octopus",
+          "name": "giant Pacific octopus",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-two-spot-octopus",
+          "name": "two-spot octopus",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-pharaoh-cuttlefish",
+          "name": "pharaoh cuttlefish",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-common-market-squid",
+          "name": "common market squid",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-broadclub-cuttlefish",
+          "name": "broadclub cuttlefish",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-hawaiian-bobtail-squid",
+          "name": "Hawaiian bobtail squid",
+          "source": "quality13b-mba-cephalopods",
+          "aliases": []
+        }
+      ],
+      "drop_aliases": {
+        "n01970164": [
+          "devilfish"
+        ]
+      },
+      "evidence_sources": {
+        "n01970164": [
+          "quality13b-mba-cephalopods"
+        ]
+      }
+    },
+    "global12-nature-ray": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-bluespotted-ribbontail-ray",
+          "name": "bluespotted ribbontail ray",
+          "source": "quality13b-mba-rays",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-bat-ray",
+          "name": "bat ray",
+          "source": "quality13b-mba-rays",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-pacific-electric-ray",
+          "name": "Pacific electric ray",
+          "source": "quality13b-mba-rays",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-pelagic-stingray",
+          "name": "pelagic stingray",
+          "source": "quality13b-mba-rays",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-nature-ant": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-argentine-ant",
+          "name": "Argentine ant",
+          "source": "quality13b-uc-ants",
+          "aliases": [
+            "Linepithema humile"
+          ]
+        },
+        {
+          "identity": "review13b-odorous-house-ant",
+          "name": "odorous house ant",
+          "source": "quality13b-uc-ants",
+          "aliases": [
+            "Tapinoma sessile"
+          ]
+        },
+        {
+          "identity": "review13b-thief-ant",
+          "name": "thief ant",
+          "source": "quality13b-uc-ants",
+          "aliases": [
+            "Solenopsis molesta"
+          ]
+        },
+        {
+          "identity": "review13b-southern-fire-ant",
+          "name": "southern fire ant",
+          "source": "quality13b-uc-ants",
+          "aliases": [
+            "Solenopsis xyloni"
+          ]
+        },
+        {
+          "identity": "review13b-pavement-ant",
+          "name": "pavement ant",
+          "source": "quality13b-uc-ants",
+          "aliases": [
+            "Tetramorium caespitum"
+          ]
+        },
+        {
+          "identity": "review13b-red-imported-fire-ant",
+          "name": "red imported fire ant",
+          "source": "quality13b-uc-ants",
+          "aliases": [
+            "Solenopsis invicta"
+          ]
+        },
+        {
+          "identity": "review13b-velvety-tree-ant",
+          "name": "velvety tree ant",
+          "source": "quality13b-uc-ants",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-native-gray-ant",
+          "name": "native gray ant",
+          "source": "quality13b-uc-vineyards",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-food-breakfast": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-omelette",
+          "name": "omelette",
+          "source": "quality13b-breakfast",
+          "aliases": [
+            "omelet"
+          ]
+        },
+        {
+          "identity": "review13b-yogurt-parfait",
+          "name": "yogurt parfait",
+          "source": "quality13b-breakfast",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-baked-eggs",
+          "name": "baked eggs",
+          "source": "quality13b-breakfast",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-frittata",
+          "name": "frittata",
+          "source": "quality13b-breakfast",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-oatmeal",
+          "name": "oatmeal",
+          "source": "quality13b-breakfast",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-shrimp-and-grits",
+          "name": "shrimp and grits",
+          "source": "quality13b-breakfast",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-pancake",
+          "name": "pancake",
+          "source": "quality13b-pancakes",
+          "aliases": [
+            "pancakes",
+            "hotcake",
+            "hotcakes",
+            "griddlecake"
+          ]
+        },
+        {
+          "identity": "review13b-porridge",
+          "name": "porridge",
+          "source": "quality13b-porridge",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-smoothie-bowl",
+          "name": "smoothie bowl",
+          "source": "quality13b-breakfast-mains",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-breakfast-sandwich",
+          "name": "breakfast sandwich",
+          "source": "quality13b-breakfast-mains",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-food-breakfast-cereal": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-porridge",
+          "name": "porridge",
+          "source": "quality13b-porridge",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-oatmeal",
+          "name": "oatmeal",
+          "source": "quality13b-porridge",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-food-pie": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-lemon-chess-pie",
+          "name": "lemon chess pie",
+          "source": "quality13b-pie",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-mixed-berry-pie",
+          "name": "mixed berry pie",
+          "source": "quality13b-pie",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-pumpkin-cheesecake-pie",
+          "name": "pumpkin cheesecake pie",
+          "source": "quality13b-pie",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-cherry-pie",
+          "name": "cherry pie",
+          "source": "quality13b-pie",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-peach-pie",
+          "name": "peach pie",
+          "source": "quality13b-pie",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-strawberry-rhubarb-pie",
+          "name": "strawberry-rhubarb pie",
+          "source": "quality13b-pie",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-food-dressing": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-green-goddess-dressing",
+          "name": "green goddess dressing",
+          "source": "quality13b-dressings",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-cucumber-dressing",
+          "name": "cucumber dressing",
+          "source": "quality13b-dressings",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-balsamic-vinaigrette",
+          "name": "balsamic vinaigrette",
+          "source": "quality13b-dressings",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-caesar-dressing",
+          "name": "Caesar dressing",
+          "source": "quality13b-dressings",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-honey-mustard-dressing",
+          "name": "honey mustard dressing",
+          "source": "quality13b-dressings",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-poppy-seed-dressing",
+          "name": "poppy seed dressing",
+          "source": "quality13b-dressings",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-ranch-dressing",
+          "name": "ranch dressing",
+          "source": "quality13b-dressings",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-honey-lime-vinaigrette",
+          "name": "honey lime vinaigrette",
+          "source": "quality13b-dressings",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-greek-dressing",
+          "name": "Greek dressing",
+          "source": "quality13b-dressings",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-orange-vinaigrette",
+          "name": "orange vinaigrette",
+          "source": "quality13b-dressings",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-strawberry-vinaigrette",
+          "name": "strawberry vinaigrette",
+          "source": "quality13b-dressings",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "bleu cheese dressing"
+      ],
+      "add_aliases": {
+        "n07833672": [
+          "bleu cheese dressing"
+        ]
+      },
+      "evidence_sources": {
+        "n07833672": [
+          "quality13b-dressings"
+        ]
+      }
+    },
+    "global12-food-salad": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-greek-salad",
+          "name": "Greek salad",
+          "source": "quality13b-salads",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-fattoush",
+          "name": "fattoush",
+          "source": "quality13b-salads",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-cobb-salad",
+          "name": "Cobb salad",
+          "source": "quality13b-salads",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-wedge-salad",
+          "name": "wedge salad",
+          "source": "quality13b-salads",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-caprese-salad",
+          "name": "Caprese salad",
+          "source": "quality13b-salads",
+          "aliases": [
+            "insalata caprese"
+          ]
+        },
+        {
+          "identity": "review13b-bound-salad",
+          "name": "bound salad",
+          "source": "quality13b-salads",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-composed-salad",
+          "name": "composed salad",
+          "source": "quality13b-salads",
+          "aliases": []
+        }
+      ],
+      "add_aliases": {
+        "n07807171": [
+          "Niçoise salad",
+          "Nicoise salad"
+        ]
+      },
+      "evidence_sources": {
+        "n07807171": [
+          "quality13b-salads"
+        ]
+      }
+    },
+    "global12-food-cooking-oil": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-avocado-oil",
+          "name": "avocado oil",
+          "source": "quality13b-cooking-oil",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-grapeseed-oil",
+          "name": "grapeseed oil",
+          "source": "quality13b-cooking-oil",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-rice-bran-oil",
+          "name": "rice bran oil",
+          "source": "quality13b-cooking-oil",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-vegetable-oil",
+          "name": "vegetable oil",
+          "source": "quality13b-cooking-oil",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "drying oil"
+      ]
+    },
+    "global12-food-coffee": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-americano",
+          "name": "americano",
+          "source": "quality13b-coffee-glossary",
+          "aliases": [
+            "caffè americano",
+            "caffe americano"
+          ]
+        },
+        {
+          "identity": "review13b-ristretto",
+          "name": "ristretto",
+          "source": "quality13b-coffee-glossary",
+          "aliases": [
+            "espresso ristretto"
+          ]
+        },
+        {
+          "identity": "review13b-doppio",
+          "name": "doppio",
+          "source": "quality13b-coffee-glossary",
+          "aliases": [
+            "espresso doppio"
+          ]
+        },
+        {
+          "identity": "review13b-lungo",
+          "name": "lungo",
+          "source": "quality13b-coffee-glossary",
+          "aliases": [
+            "espresso lungo"
+          ]
+        },
+        {
+          "identity": "review13b-macchiato",
+          "name": "macchiato",
+          "source": "quality13b-coffee-glossary",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "chicory",
+        "coffee substitute",
+        "Postum"
+      ]
+    },
+    "global12-food-cooking-method": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-sous-vide",
+          "name": "sous vide",
+          "source": "quality13b-sous-vide",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-steaming",
+          "name": "steaming",
+          "source": "quality13b-steam",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-grilling",
+          "name": "grilling",
+          "source": "quality13b-cooking-techniques",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-stir-frying",
+          "name": "stir-frying",
+          "source": "quality13b-cooking-techniques",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-simmering",
+          "name": "simmering",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-stewing",
+          "name": "stewing",
+          "source": "phase12-wordnet",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-saut-ing",
+          "name": "sautéing",
+          "source": "phase12-wordnet",
+          "aliases": [
+            "sauteing"
+          ]
+        }
+      ],
+      "remove_names": [
+        "cuisine",
+        "dim sum",
+        "fusion cooking",
+        "gastronomy",
+        "haute cuisine",
+        "nouvelle cuisine",
+        "percolation",
+        "rechauffe"
+      ],
+      "drop_aliases": {
+        "n00247792": [
+          "simmering",
+          "stewing"
+        ],
+        "n00246754": [
+          "grilling"
+        ],
+        "n00246940": [
+          "sauteing"
+        ]
+      }
+    },
+    "global12-food-pudding": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-rice-pudding",
+          "name": "rice pudding",
+          "source": "quality13b-rice-pudding",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-bread-and-butter-pudding",
+          "name": "bread and butter pudding",
+          "source": "quality13b-bread-pudding",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-sticky-toffee-pudding",
+          "name": "sticky toffee pudding",
+          "source": "quality13b-sticky-toffee",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "pease pudding"
+      ]
+    },
+    "global12-food-sausage": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-italian-sausage",
+          "name": "Italian sausage",
+          "source": "quality13b-sausage",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-kielbasa",
+          "name": "kielbasa",
+          "source": "quality13b-sausage",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-andouille",
+          "name": "andouille",
+          "source": "quality13b-sausage",
+          "aliases": []
+        }
+      ],
+      "drop_aliases": {
+        "n07676602": [
+          "dog"
+        ]
+      },
+      "evidence_sources": {
+        "n07676602": [
+          "quality13b-sausage"
+        ]
+      }
+    },
+    "global12-gaming-platforms": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-nintendo-gamecube",
+          "name": "Nintendo GameCube",
+          "source": "quality13b-nintendo-history",
+          "aliases": [
+            "GameCube"
+          ]
+        },
+        {
+          "identity": "review13b-game-boy-advance",
+          "name": "Game Boy Advance",
+          "source": "quality13b-nintendo-history",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-nintendo-switch",
+          "name": "Nintendo Switch",
+          "source": "quality13b-nintendo-history",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-playstation",
+          "name": "PlayStation",
+          "source": "quality13b-ps-history",
+          "aliases": [
+            "PS1",
+            "PlayStation 1",
+            "PS One"
+          ]
+        },
+        {
+          "identity": "review13b-xbox",
+          "name": "Xbox",
+          "source": "quality13b-xbox",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-xbox-360",
+          "name": "Xbox 360",
+          "source": "quality13b-xbox",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-playstation-2",
+          "name": "PlayStation 2",
+          "source": "quality13b-ps-consoles",
+          "aliases": [
+            "PS2"
+          ]
+        },
+        {
+          "identity": "review13b-playstation-3",
+          "name": "PlayStation 3",
+          "source": "quality13b-ps-consoles",
+          "aliases": [
+            "PS3"
+          ]
+        },
+        {
+          "identity": "review13b-playstation-4",
+          "name": "PlayStation 4",
+          "source": "quality13b-ps-consoles",
+          "aliases": [
+            "PS4"
+          ]
+        },
+        {
+          "identity": "review13b-playstation-5",
+          "name": "PlayStation 5",
+          "source": "quality13b-ps-consoles",
+          "aliases": [
+            "PS5"
+          ]
+        },
+        {
+          "identity": "review13b-sega-saturn",
+          "name": "Sega Saturn",
+          "source": "quality13b-sega-saturn",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-dreamcast",
+          "name": "Dreamcast",
+          "source": "quality13b-sega-dreamcast",
+          "aliases": []
+        }
+      ],
+      "add_aliases": {
+        "Q172742": [
+          "NES"
+        ],
+        "Q183259": [
+          "SNES",
+          "Super NES"
+        ],
+        "Q170325": [
+          "PSP"
+        ],
+        "Q188808": [
+          "PS Vita"
+        ]
+      },
+      "evidence_sources": {
+        "Q172742": [
+          "quality13b-nintendo-history"
+        ],
+        "Q183259": [
+          "quality13b-nintendo-history"
+        ],
+        "Q170325": [
+          "quality13b-ps-consoles"
+        ],
+        "Q188808": [
+          "quality13b-ps-consoles"
+        ]
+      }
+    },
+    "global12-gaming-gaming-developer-blizzard": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-world-of-warcraft",
+          "name": "World of Warcraft",
+          "source": "quality13b-blizzard",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-overwatch",
+          "name": "Overwatch",
+          "source": "quality13b-blizzard",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-diablo-iii",
+          "name": "Diablo III",
+          "source": "quality13b-blizzard",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-diablo-iv",
+          "name": "Diablo IV",
+          "source": "quality13b-blizzard",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-diablo",
+          "name": "Diablo",
+          "source": "quality13b-blizzard",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-starcraft-ii",
+          "name": "StarCraft II",
+          "source": "quality13b-blizzard",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-diablo-ii",
+          "name": "Diablo II",
+          "source": "quality13b-diablo-ii",
+          "aliases": [
+            "Diablo 2"
+          ]
+        }
+      ]
+    },
+    "global12-culture-culture-country-canada": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-canada-aviation-and-space-museum",
+          "name": "Canada Aviation and Space Museum",
+          "source": "quality13b-canada",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-canadian-museum-of-history",
+          "name": "Canadian Museum of History",
+          "source": "quality13b-canada",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-canadian-museum-of-nature",
+          "name": "Canadian Museum of Nature",
+          "source": "quality13b-canada",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-canadian-museum-for-human-rights",
+          "name": "Canadian Museum for Human Rights",
+          "source": "quality13b-canada",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-canada-science-and-technology-museum",
+          "name": "Canada Science and Technology Museum",
+          "source": "quality13b-canada",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-canadian-war-museum",
+          "name": "Canadian War Museum",
+          "source": "quality13b-canada",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-national-gallery-of-canada",
+          "name": "National Gallery of Canada",
+          "source": "quality13b-canada",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-royal-ontario-museum",
+          "name": "Royal Ontario Museum",
+          "source": "quality13b-rom",
+          "aliases": [
+            "ROM"
+          ]
+        },
+        {
+          "identity": "review13b-vancouver-art-gallery",
+          "name": "Vancouver Art Gallery",
+          "source": "quality13b-vancouver",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-culture-culture-country-australia": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-national-museum-of-australia",
+          "name": "National Museum of Australia",
+          "source": "quality13b-nma",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-australian-centre-for-the-moving-image",
+          "name": "Australian Centre for the Moving Image",
+          "source": "quality13b-tourism-au",
+          "aliases": [
+            "ACMI"
+          ]
+        },
+        {
+          "identity": "review13b-national-gallery-of-victoria",
+          "name": "National Gallery of Victoria",
+          "source": "quality13b-tourism-au",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-canberra-museum-and-gallery",
+          "name": "Canberra Museum and Gallery",
+          "source": "quality13b-canberra",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-sports-sports-gymnastics": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-simone-biles",
+          "name": "Simone Biles",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-kohei-uchimura",
+          "name": "Kohei Uchimura",
+          "source": "quality13b-world-gymnastics",
+          "aliases": [
+            "Kōhei Uchimura"
+          ]
+        },
+        {
+          "identity": "review13b-kenzo-shirai",
+          "name": "Kenzo Shirai",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-madison-kocian",
+          "name": "Madison Kocian",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-max-whitlock",
+          "name": "Max Whitlock",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-you-hao",
+          "name": "You Hao",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-gabrielle-douglas",
+          "name": "Gabrielle Douglas",
+          "source": "quality13b-world-gymnastics",
+          "aliases": [
+            "Gabby Douglas"
+          ]
+        },
+        {
+          "identity": "review13b-fan-yilin",
+          "name": "Fan Yilin",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-kazuma-kaya",
+          "name": "Kazuma Kaya",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-margaret-nichols",
+          "name": "Margaret Nichols",
+          "source": "quality13b-world-gymnastics",
+          "aliases": [
+            "Maggie Nichols"
+          ]
+        },
+        {
+          "identity": "review13b-louis-smith",
+          "name": "Louis Smith",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-manrique-larduet",
+          "name": "Manrique Larduet",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-deng-shudi",
+          "name": "Deng Shudi",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-brenna-dowell",
+          "name": "Brenna Dowell",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-alexandra-raisman",
+          "name": "Alexandra Raisman",
+          "source": "quality13b-world-gymnastics",
+          "aliases": [
+            "Aly Raisman"
+          ]
+        },
+        {
+          "identity": "review13b-mykayla-skinner",
+          "name": "Mykayla Skinner",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-sanne-wevers",
+          "name": "Sanne Wevers",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-pauline-schaefer",
+          "name": "Pauline Schaefer",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-maria-paseka",
+          "name": "Maria Paseka",
+          "source": "quality13b-world-gymnastics",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-nadia-comaneci",
+          "name": "Nadia Comaneci",
+          "source": "quality13b-ighof",
+          "aliases": [
+            "Nadia Comăneci"
+          ]
+        }
+      ]
+    },
+    "global12-sports-sports-cycling": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-eddy-merckx",
+          "name": "Eddy Merckx",
+          "source": "quality13b-uci",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-tadej-poga-ar",
+          "name": "Tadej Pogačar",
+          "source": "quality13b-uci",
+          "aliases": [
+            "Tadej Pogacar"
+          ]
+        },
+        {
+          "identity": "review13b-jonas-vingegaard",
+          "name": "Jonas Vingegaard",
+          "source": "quality13b-uci",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-richard-carapaz",
+          "name": "Richard Carapaz",
+          "source": "quality13b-uci",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-chris-froome",
+          "name": "Chris Froome",
+          "source": "quality13b-letour",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-bradley-wiggins",
+          "name": "Bradley Wiggins",
+          "source": "quality13b-letour",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-geraint-thomas",
+          "name": "Geraint Thomas",
+          "source": "quality13b-letour",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-lifestyle-bed": {
+      "version": 2,
+      "add_aliases": {
+        "n03388549": [
+          "four-poster bed"
+        ]
+      },
+      "evidence_sources": {
+        "n03388549": [
+          "quality13b-fourposter"
+        ]
+      }
+    },
+    "global12-literature-shelf-british-literature": {
+      "version": 2,
+      "add_aliases": {
+        "1260": [
+          "Jane Eyre"
+        ]
+      },
+      "evidence_sources": {
+        "1260": [
+          "quality13b-jane-eyre"
+        ]
+      }
+    },
+    "global12-music-music-cellist": {
+      "version": 2,
+      "add_aliases": {
+        "Q208537": [
+          "Pablo Casals"
+        ]
+      },
+      "evidence_sources": {
+        "Q208537": [
+          "quality13b-casals"
+        ]
+      }
+    },
+    "global12-music-music-album-jazz": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-time-out",
+          "name": "Time Out",
+          "source": "quality13b-timeout",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-lifestyle-boat": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-sailboat",
+          "name": "sailboat",
+          "source": "quality13b-sailboat",
+          "aliases": [
+            "sailing boat"
+          ]
+        }
+      ]
+    },
+    "global12-nature-parrot": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-blue-crowned-parakeet",
+          "name": "blue-crowned parakeet",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Thectocercus acuticaudatus"
+          ]
+        },
+        {
+          "identity": "review13b-dusky-headed-parakeet",
+          "name": "dusky-headed parakeet",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Aratinga weddellii"
+          ]
+        },
+        {
+          "identity": "review13b-green-parakeet",
+          "name": "green parakeet",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Psittacara holochlorus"
+          ]
+        },
+        {
+          "identity": "review13b-lilac-crowned-amazon",
+          "name": "lilac-crowned Amazon",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Amazona finschi"
+          ]
+        },
+        {
+          "identity": "review13b-mealy-amazon",
+          "name": "mealy Amazon",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Amazona farinosa"
+          ]
+        },
+        {
+          "identity": "review13b-mitred-parakeet",
+          "name": "mitred parakeet",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Psittacara mitratus"
+          ]
+        },
+        {
+          "identity": "review13b-monk-parakeet",
+          "name": "monk parakeet",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Myiopsitta monachus"
+          ]
+        },
+        {
+          "identity": "review13b-nanday-parakeet",
+          "name": "nanday parakeet",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Aratinga nenday"
+          ]
+        },
+        {
+          "identity": "review13b-red-crowned-amazon",
+          "name": "red-crowned Amazon",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Amazona viridigenalis"
+          ]
+        },
+        {
+          "identity": "review13b-red-lored-amazon",
+          "name": "red-lored Amazon",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Amazona autumnalis"
+          ]
+        },
+        {
+          "identity": "review13b-red-masked-parakeet",
+          "name": "red-masked parakeet",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Psittacara erythrogenys"
+          ]
+        },
+        {
+          "identity": "review13b-thick-billed-parrot",
+          "name": "thick-billed parrot",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Rhynchopsitta pachyrhyncha"
+          ]
+        },
+        {
+          "identity": "review13b-white-winged-parakeet",
+          "name": "white-winged parakeet",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Brotogeris versicolurus"
+          ]
+        },
+        {
+          "identity": "review13b-yellow-chevroned-parakeet",
+          "name": "yellow-chevroned parakeet",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Brotogeris chiriri"
+          ]
+        },
+        {
+          "identity": "review13b-yellow-headed-amazon",
+          "name": "yellow-headed Amazon",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Amazona oratrix"
+          ]
+        },
+        {
+          "identity": "review13b-yellow-naped-amazon",
+          "name": "yellow-naped Amazon",
+          "source": "quality13b-parrots",
+          "aliases": [
+            "Amazona auropalliata"
+          ]
+        }
+      ]
+    },
+    "global12-nature-bee": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-green-sweat-bee",
+          "name": "green sweat bee",
+          "source": "quality13b-bee-guide",
+          "aliases": [
+            "Agapostemon"
+          ]
+        }
+      ]
+    },
+    "global12-science-sedimentary": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13b-chert",
+          "name": "chert",
+          "source": "quality13b-sedimentary",
+          "aliases": []
+        },
+        {
+          "identity": "review13b-conglomerate",
+          "name": "conglomerate",
+          "source": "quality13b-sedimentary",
           "aliases": []
         }
       ]

@@ -69,7 +69,10 @@ def extend(catalog, mapping):
             raise ValueError("Global quality review no longer matches source bank")
         additions=patch.get("add_aliases",{})
         drops=patch.get("drop_aliases",{})
-        if (set(additions) | set(drops)) - {r[0] for r in rows}:
+        evidence=patch.get("evidence_sources",{})
+        if any(not ids or set(ids)-set(sources) for ids in evidence.values()):
+            raise ValueError("Unknown Global identity review source")
+        if (set(additions) | set(drops) | set(evidence)) - {r[0] for r in rows}:
             raise ValueError("Unknown Global alias repair target")
         updated=[]
         for ident,name,aliases,signal,source in rows:
@@ -96,7 +99,7 @@ def extend(catalog, mapping):
             if not key or key in labels:raise ValueError("Duplicate Global canonical")
             labels.add(key)
             aid=qid+"-"+hashlib.sha256(source_id.encode()).hexdigest()[:24]
-            records.append({"id":aid,"name":name,"source_ids":[source],
+            records.append({"id":aid,"name":name,"source_ids":list(dict.fromkeys([source,*evidence.get(source_id,[])])),
                             "aliases":[{"text":a,"basis":"reviewed"} for a in aliases]})
             values.append(tuple(signal) if isinstance(signal,list) else signal)
         aliases_seen=dict()
@@ -104,7 +107,7 @@ def extend(catalog, mapping):
             for alias in answer["aliases"]:
                 k=normalize(alias["text"])
                 if not k or k in labels or (k in aliases_seen and aliases_seen[k]!=answer["id"]):
-                    raise ValueError("Conflicting Global alias")
+                    raise ValueError(f"Conflicting Global alias in {qid}: {alias['text']}")
                 aliases_seen[k]=answer["id"]
         if len({a["id"] for a in records})!=len(records):raise ValueError("Duplicate Global answer ID")
         # Unknown familiarity is deliberately not given a fabricated ranking.
@@ -113,7 +116,7 @@ def extend(catalog, mapping):
                   "scope":"global","as_of":catalog["snapshot_date"],
                   "accepted_scope":"English source-backed beta bank; not exhaustive. Report missing valid answers. "+(
                       "Use a single word made of English letters." if q.get("single_word") else ""),
-                  "expected_answers":len(records),"review_only":True,"source_ids":sorted({a["source_ids"][0] for a in records}),
+                  "expected_answers":len(records),"review_only":True,"source_ids":sorted({sid for a in records for sid in a["source_ids"]}),
                   "answers":records,"explore_tiers":tiers,"single_word":bool(q.get("single_word"))}
         catalog["questions"].append(question)
         mapping[qid]=q["scope"]
