@@ -1,0 +1,538 @@
+{
+  "description": "Frozen before Phase 13C overlay repairs using only active prompt text and a disjoint question-ID list. Thirty prompts spanning twelve themes. Editorial labels, not independently human-certified; do not tune against these probes.",
+  "groups": [
+    [
+      "cinema-cinema-country-germany",
+      [
+        "Metropolis",
+        "The Lives of Others",
+        "Good Bye, Lenin!",
+        "Downfall",
+        "Run Lola Run"
+      ],
+      [
+        "Parasite",
+        "Titanic",
+        "Seven Samurai",
+        "The Godfather",
+        "The Shawshank Redemption"
+      ]
+    ],
+    [
+      "cinema-cinema-country-iran",
+      [
+        "A Separation",
+        "Children of Heaven",
+        "The Salesman",
+        "Taste of Cherry",
+        "Close-Up"
+      ],
+      [
+        "Titanic",
+        "Star Wars",
+        "Seven Samurai",
+        "Finding Nemo",
+        "Ratatouille"
+      ]
+    ],
+    [
+      "cinema-cinema-language-italian",
+      [
+        "Bicycle Thieves",
+        "Cinema Paradiso",
+        "La Dolce Vita",
+        "8½",
+        "Life Is Beautiful"
+      ],
+      [
+        "Parasite",
+        "Toy Story",
+        "Seven Samurai",
+        "Casablanca",
+        "The Matrix"
+      ]
+    ],
+    [
+      "cinema-cinema-language-cantonese",
+      [
+        "Infernal Affairs",
+        "Chungking Express",
+        "In the Mood for Love",
+        "Police Story",
+        "Shaolin Soccer"
+      ],
+      [
+        "The Godfather",
+        "The Terminator",
+        "Rashomon",
+        "A Separation",
+        "Toy Story"
+      ]
+    ],
+    [
+      "culture-culture-country-brazil",
+      [
+        "Museu Paulista",
+        "São Paulo Museum of Art",
+        "Museum of Tomorrow",
+        "National Museum of Brazil",
+        "Museum of the Portuguese Language"
+      ],
+      [
+        "Louvre",
+        "British Museum",
+        "Prado Museum",
+        "Tokyo National Museum",
+        "Australian Museum"
+      ]
+    ],
+    [
+      "culture-culture-country-china",
+      [
+        "Palace Museum",
+        "Shanghai Museum",
+        "National Museum of China",
+        "China National Silk Museum",
+        "Nanjing Museum"
+      ],
+      [
+        "Louvre",
+        "Uffizi Gallery",
+        "British Museum",
+        "Rijksmuseum",
+        "National Museum of Australia"
+      ]
+    ],
+    [
+      "food-pudding",
+      [
+        "rice pudding",
+        "bread and butter pudding",
+        "sticky toffee pudding",
+        "chocolate pudding",
+        "tapioca pudding"
+      ],
+      [
+        "beef steak",
+        "orange juice",
+        "mashed potato",
+        "spaghetti",
+        "soy sauce"
+      ]
+    ],
+    [
+      "food-soft-drink",
+      [
+        "cola",
+        "ginger ale",
+        "root beer",
+        "orange soda",
+        "cream soda"
+      ],
+      [
+        "whiskey",
+        "vodka",
+        "rum",
+        "gin",
+        "cognac"
+      ]
+    ],
+    [
+      "gaming-gaming-platform-label-game-boy",
+      [
+        "Tetris",
+        "Pokémon Red",
+        "Pokémon Blue",
+        "Super Mario Land",
+        "The Legend of Zelda: Link's Awakening"
+      ],
+      [
+        "Wii Sports",
+        "Halo 3",
+        "Grand Theft Auto V",
+        "God of War Ragnarök",
+        "Portal 2"
+      ]
+    ],
+    [
+      "gaming-gaming-platform-n64",
+      [
+        "Super Mario 64",
+        "The Legend of Zelda: Ocarina of Time",
+        "Mario Kart 64",
+        "GoldenEye 007",
+        "Star Fox 64"
+      ],
+      [
+        "Halo 3",
+        "Portal 2",
+        "Wii Sports",
+        "The Last of Us",
+        "God of War Ragnarök"
+      ]
+    ],
+    [
+      "gaming-gaming-label-real-time-strategy",
+      [
+        "StarCraft",
+        "Warcraft III: Reign of Chaos",
+        "Age of Empires II",
+        "Command & Conquer",
+        "Total Annihilation"
+      ],
+      [
+        "Tetris",
+        "Wii Sports",
+        "Gran Turismo",
+        "Pac-Man",
+        "Super Mario Bros."
+      ]
+    ],
+    [
+      "gaming-gaming-label-survival-horror",
+      [
+        "Resident Evil",
+        "Silent Hill",
+        "Dead Space",
+        "Amnesia: The Dark Descent",
+        "Alien: Isolation"
+      ],
+      [
+        "Tetris",
+        "Wii Sports",
+        "Animal Crossing: New Horizons",
+        "Mario Kart 8",
+        "FIFA 23"
+      ]
+    ],
+    [
+      "geography-cities-za",
+      [
+        "Cape Town",
+        "Johannesburg",
+        "Pretoria",
+        "Durban",
+        "Bloemfontein"
+      ],
+      [
+        "Nairobi",
+        "Cairo",
+        "Lima",
+        "Tokyo",
+        "Sydney"
+      ]
+    ],
+    [
+      "language-double-rr",
+      [
+        "carry",
+        "mirror",
+        "carrot",
+        "sorry",
+        "hurry"
+      ],
+      [
+        "banana",
+        "monkey",
+        "sudden",
+        "chess",
+        "carrrotx"
+      ]
+    ],
+    [
+      "language-figure-of-speech",
+      [
+        "metaphor",
+        "simile",
+        "personification",
+        "hyperbole",
+        "oxymoron"
+      ],
+      [
+        "paragraph",
+        "capital letter",
+        "noun",
+        "comma",
+        "alphabet"
+      ]
+    ],
+    [
+      "lifestyle-bedding",
+      [
+        "blanket",
+        "pillowcase",
+        "bed sheet",
+        "duvet",
+        "quilt"
+      ],
+      [
+        "fork",
+        "toaster",
+        "bicycle",
+        "telephone",
+        "screwdriver"
+      ]
+    ],
+    [
+      "lifestyle-cosmetic",
+      [
+        "lipstick",
+        "mascara",
+        "eyeliner",
+        "foundation",
+        "blush"
+      ],
+      [
+        "cooking oil",
+        "toothbrush",
+        "hammer",
+        "shoe",
+        "paperclip"
+      ]
+    ],
+    [
+      "lifestyle-saw",
+      [
+        "hacksaw",
+        "coping saw",
+        "tenon saw",
+        "bow saw",
+        "crosscut saw"
+      ],
+      [
+        "drill",
+        "hammer",
+        "chisel",
+        "wrench",
+        "screwdriver"
+      ]
+    ],
+    [
+      "lifestyle-dress",
+      [
+        "cocktail dress",
+        "evening gown",
+        "sundress",
+        "wrap dress",
+        "shift dress"
+      ],
+      [
+        "shorts",
+        "jeans",
+        "sweatshirt",
+        "sneakers",
+        "tie"
+      ]
+    ],
+    [
+      "literature-shelf-french-literature",
+      [
+        [
+          "Les Misérables",
+          [
+            "Les Misérables",
+            "Les Miserables"
+          ]
+        ],
+        "The Three Musketeers",
+        "Madame Bovary",
+        "The Count of Monte Cristo",
+        "Candide"
+      ],
+      [
+        "Hamlet",
+        "The Great Gatsby",
+        "Pride and Prejudice",
+        "War and Peace",
+        "Moby Dick"
+      ]
+    ],
+    [
+      "literature-shelf-american-literature",
+      [
+        "Moby Dick",
+        "The Adventures of Tom Sawyer",
+        "Adventures of Huckleberry Finn",
+        "The Scarlet Letter",
+        "Little Women"
+      ],
+      [
+        "War and Peace",
+        "Crime and Punishment",
+        "Les Misérables",
+        "The Iliad",
+        "The Odyssey"
+      ]
+    ],
+    [
+      "music-music-album-reggae",
+      [
+        "Exodus",
+        "Catch a Fire",
+        "Burnin'",
+        "Natty Dread",
+        "Kaya"
+      ],
+      [
+        "Kind of Blue",
+        "Blue Train",
+        "Nevermind",
+        "Back in Black",
+        "Thriller"
+      ]
+    ],
+    [
+      "music-music-conductor",
+      [
+        "Leonard Bernstein",
+        "Herbert von Karajan",
+        "Arturo Toscanini",
+        "Gustavo Dudamel",
+        "Simon Rattle"
+      ],
+      [
+        "William Shakespeare",
+        "Albert Einstein",
+        "Lionel Messi",
+        "Charles Darwin",
+        "Isaac Newton"
+      ]
+    ],
+    [
+      "nature-ant",
+      [
+        "Argentine ant",
+        "carpenter ant",
+        "army ant",
+        "fire ant",
+        "pharaoh ant"
+      ],
+      [
+        "termite",
+        "housefly",
+        "honeybee",
+        "mosquito",
+        "ladybug"
+      ]
+    ],
+    [
+      "nature-deer",
+      [
+        "red deer",
+        "roe deer",
+        "white-tailed deer",
+        "reindeer",
+        "moose"
+      ],
+      [
+        "lion",
+        "zebra",
+        "rhinoceros",
+        "goat",
+        "fox"
+      ]
+    ],
+    [
+      "nature-fly",
+      [
+        "housefly",
+        "fruit fly",
+        "horsefly",
+        "tsetse fly",
+        "blowfly"
+      ],
+      [
+        "honeybee",
+        "carpenter ant",
+        "cockroach",
+        "butterfly",
+        "grasshopper"
+      ]
+    ],
+    [
+      "nature-ray",
+      [
+        "manta ray",
+        "stingray",
+        "eagle ray",
+        "cownose ray",
+        "electric ray"
+      ],
+      [
+        "great white shark",
+        "salmon",
+        "clownfish",
+        "octopus",
+        "sea turtle"
+      ]
+    ],
+    [
+      "science-physics",
+      [
+        "mechanics",
+        "optics",
+        "thermodynamics",
+        "quantum mechanics",
+        "astrophysics"
+      ],
+      [
+        "botany",
+        "sociology",
+        "linguistics",
+        "poetry",
+        "accounting"
+      ]
+    ],
+    [
+      "science-social-science",
+      [
+        "economics",
+        "sociology",
+        "anthropology",
+        "political science",
+        "psychology"
+      ],
+      [
+        "organic chemistry",
+        "astrophysics",
+        "optics",
+        "calculus",
+        "botany"
+      ]
+    ],
+    [
+      "sports-sports-label-snooker",
+      [
+        "Ronnie O'Sullivan",
+        "Stephen Hendry",
+        "Steve Davis",
+        "John Higgins",
+        "Judd Trump"
+      ],
+      [
+        "Lionel Messi",
+        "Usain Bolt",
+        "Tiger Woods",
+        "Virat Kohli",
+        "Michael Phelps"
+      ]
+    ],
+    [
+      "sports-sports-field-hockey",
+      [
+        "Dhyan Chand",
+        "Balbir Singh Sr.",
+        "Jamie Dwyer",
+        "Teun de Nooijer",
+        "Luciana Aymar"
+      ],
+      [
+        "Lionel Messi",
+        "Usain Bolt",
+        "Roger Federer",
+        "Rafael Nadal",
+        "Michael Phelps"
+      ]
+    ]
+  ]
+}

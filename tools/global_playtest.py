@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter, defaultdict
 import json
+import random
 from functools import lru_cache
 from pathlib import Path
 import uuid
@@ -11,6 +12,66 @@ from engine.practice import theme_for
 from engine.explore_match import ExploreMatcher
 from tools.culture_playtest import collect
 from tools.global_audit import runtime_catalog
+
+
+# Frozen cohort from the Phase 13B runtime audit; repaired questions remain eligible.
+WEAK_COHORT = frozenset({
+    'global12-culture-flag',
+    'global12-food-beer',
+    'global12-food-breakfast-cereal',
+    'global12-food-chocolate',
+    'global12-food-citrus',
+    'global12-food-coffee',
+    'global12-food-cooking-method',
+    'global12-food-poultry',
+    'global12-food-pudding',
+    'global12-food-soft-drink',
+    'global12-language-figure-of-speech',
+    'global12-language-punctuation',
+    'global12-lifestyle-bedding',
+    'global12-lifestyle-brush',
+    'global12-lifestyle-clock',
+    'global12-lifestyle-cosmetic',
+    'global12-lifestyle-floor-covering',
+    'global12-lifestyle-saw',
+    'global12-lifestyle-screw',
+    'global12-lifestyle-skirt',
+    'global12-literature-drama',
+    'global12-music-brass',
+    'global12-music-keyboard',
+    'global12-nature-ape',
+    'global12-nature-bee',
+    'global12-nature-fly',
+    'global12-science-chemistry',
+    'global12-science-telescope',
+})
+PRIORITY_THEMES = frozenset({"nature", "lifestyle", "gaming", "cinema"})
+
+
+def sample_questions(selected, focus, limit, rng=None):
+    """Balanced random sampling across eligible themes, without revealing answers."""
+    rng = rng or random.SystemRandom()
+    groups = defaultdict(list)
+    for qid, q in selected.items():
+        theme = theme_for(q)
+        if (focus == "weak" and qid not in WEAK_COHORT) or (
+                focus == "priority" and theme not in PRIORITY_THEMES):
+            continue
+        groups[theme].append(qid)
+    for ids in groups.values():
+        rng.shuffle(ids)
+    themes = sorted(groups)
+    rng.shuffle(themes)
+    chosen = {}
+    while themes and len(chosen) < limit:
+        for theme in list(themes):
+            qid = groups[theme].pop()
+            chosen[qid] = selected[qid]
+            if not groups[theme]:
+                themes.remove(theme)
+            if len(chosen) == limit:
+                break
+    return chosen
 
 
 def summarize(catalog, selected, directory):
@@ -48,6 +109,8 @@ def main():
     parser.add_argument('--beta-data',type=Path,default=Path('build/beta/data'))
     parser.add_argument('--directory',type=Path,default=Path('local-playtests/global'))
     parser.add_argument('--theme')
+    parser.add_argument('--focus',choices=['all','weak','priority'],default='all',
+                        help='Collection only: all themes, original 28 weak banks, or four priority themes')
     parser.add_argument('--limit',type=int,default=12)
     args=parser.parse_args()
     if not 1<=args.limit<=50:parser.error('Choose 1–50 prompts')
@@ -56,7 +119,12 @@ def main():
               not q.get('parent_questions') and (args.theme is None or theme_for(q)==args.theme)}
     if not selected:parser.error('No matching Global prompts')
     if 'bulk-music-genres' in selected:selected.pop('p4-music-genres',None)
-    if args.action=='collect':collect(catalog,args.directory,select=lambda _:selected,limit=args.limit)
-    else:print(json.dumps(summarize(catalog,selected,args.directory),indent=2))
+    if args.action=='collect':
+        sampled=sample_questions(selected,args.focus,args.limit)
+        if not sampled:parser.error('No matching prompts for this study focus')
+        collect(catalog,args.directory,select=lambda _:sampled,limit=args.limit)
+    else:
+        if args.focus != 'all':parser.error('--focus applies to collect only; summaries include all current receipts')
+        print(json.dumps(summarize(catalog,selected,args.directory),indent=2))
 
 if __name__=='__main__':main()

@@ -455,6 +455,416 @@
       "url": "https://www.usgs.gov/faqs/what-are-sedimentary-rocks",
       "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
       "attribution": "US Geological Survey"
+    },
+    "quality13c-gibbons": {
+      "url": "https://portals.iucn.org/library/sites/library/files/documents/RL-1990-001.pdf#page=41",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "IUCN red list (common names only)"
+    },
+    "quality13c-native-bees": {
+      "url": "https://extension.usu.edu/planthealth/factsheets/beginner_s_guide_to_common_native_bees-original.pdf",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Utah State University Extension"
+    },
+    "quality13c-usfs-bees": {
+      "url": "https://www.fs.usda.gov/sites/default/files/k5-desert-gardeners-native-bee-handout.pdf",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "US Forest Service"
+    },
+    "quality13c-craneflies": {
+      "url": "https://apps.extension.umn.edu/garden/diagnose/insect/general-curiosity-insects/flies/small/craneflies.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "University of Minnesota Extension"
+    },
+    "quality13c-clusterflies": {
+      "url": "https://extension.psu.edu/cluster-flies",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Penn State Extension"
+    },
+    "quality13c-colossal-squid": {
+      "url": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/colossal-squid/difference-between-colossal-squid-giant-squid",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Museum of New Zealand Te Papa Tongarewa"
+    },
+    "quality13c-parrot": {
+      "url": "https://animals.sandiegozoo.org/animals/parrot",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "San Diego Zoo Wildlife Alliance"
+    },
+    "quality13c-bedlinen": {
+      "url": "https://www.ikea.com/in/en/cat/bed-linen-10651/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "IKEA bed linen catalog"
+    },
+    "quality13c-artbrushes": {
+      "url": "https://www.royaltalens.com/products/talens-art-creation-watercolour-brush-set-polyester-3-brushes",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Royal Talens"
+    },
+    "quality13c-cleaning-brushes": {
+      "url": "https://www.made-in-china.com/factory/cleaning-brush.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Cleaning brush product category guide"
+    },
+    "quality13c-atomic-clock": {
+      "url": "https://tf.nist.gov/ofm/smallclock/Q%26A.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "National Institute of Standards and Technology"
+    },
+    "quality13c-clock-history": {
+      "url": "https://repository.si.edu/server/api/core/bitstreams/6b02fbd1-c78b-4a99-b078-9be809e4c8b4/content",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Smithsonian Institution"
+    },
+    "quality13c-cosmetics": {
+      "url": "https://www.sephora.com/shop/face-makeup?sortBy=BEST_SELLING",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Sephora face makeup catalog"
+    },
+    "quality13c-flooring": {
+      "url": "https://www.floorcoveringweekly.com/Uploads/Public/Documents/media%20kit/2025%20Media%20Kit%20V2lowres.pdf#page=12",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Floor Covering Weekly resource guide"
+    },
+    "quality13c-dovetail-saw": {
+      "url": "https://support.irwin.com/hc/en-gb/articles/360061440491-What-is-the-proper-way-to-use-the-reversible-offfset-dovetail-saw-I-know-it-is-reversible-and-it-has-an-offset-What-side-needs-to-be-offset-in-relation-to-the-cut",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "IRWIN Tools"
+    },
+    "quality13c-handsaws": {
+      "url": "https://www.stanleytools.com/en-us/products/hand-tools/hand-saws",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Stanley hand saw catalog"
+    },
+    "quality13c-fasteners": {
+      "url": "https://www.fastenal.com/products/attribute/600062/3",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Fastenal screw kit classifications"
+    },
+    "quality13c-skirts": {
+      "url": "https://library.dbpolytech.edu.et/Resource/ICT/Sew%20Woven%20and%20Stretch%20Knit%20Fabrics%20.pdf#page=57",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Ministry of Labor and Skills sewing training manual"
+    },
+    "quality13c-wrapskirt": {
+      "url": "https://www.seamwork.com/pdf-sewing-patterns/laura-wrap-skirt",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Seamwork sewing pattern"
+    },
+    "quality13c-ghibli-works": {
+      "url": "https://www.ghibli.jp/works/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Studio Ghibli filmography"
+    },
+    "quality13c-zelda-nes": {
+      "url": "https://www.nintendo.com/en-gb/Games/NES/The-Legend-of-Zelda-796345.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Nintendo"
+    },
+    "quality13c-sega-genesis": {
+      "url": "https://social.sega.com/articles/the-sega-cd-hit-shelves-in-the-us-28-years/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "SEGA console history"
+    },
+    "quality13c-flag-types": {
+      "url": "https://www.flaginstitute.org/wp/wp-content/uploads/2021/02/TCOF-2015-2020.pdf#page=6",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Flag Institute terminology"
+    },
+    "quality13c-beer-styles": {
+      "url": "https://www.bjcp.org/beer-styles/beer-style-guidelines/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Beer Judge Certification Program"
+    },
+    "quality13c-cereals": {
+      "url": "https://www.wkkellogg.com/content/dam/wkkellogg-migration/pdf/WKKC_SB%20Report_2025_11_19_25_FINAL.pdf#page=4",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "WK Kellogg cereal catalog"
+    },
+    "quality13c-chocolate-types": {
+      "url": "https://www.callebaut.com/en-IN/what-are-5-colours-chocolate",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Callebaut chocolate types"
+    },
+    "quality13c-semisweet": {
+      "url": "https://guittard.com/product/baking-bars-semisweet-chocolate",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Guittard"
+    },
+    "quality13c-calamondin": {
+      "url": "https://citrusvariety.ucr.edu/crc2592",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "UC Riverside Citrus Variety Collection"
+    },
+    "quality13c-yuzu": {
+      "url": "https://citrusvariety.ucr.edu/crc1216",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "UC Riverside Citrus Variety Collection"
+    },
+    "quality13c-bergamot": {
+      "url": "https://citrusvariety.ucr.edu/crc2881",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "UC Riverside Citrus Variety Collection"
+    },
+    "quality13c-cortado": {
+      "url": "https://perfectdailygrind.com/2020/03/what-is-a-cortado/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Perfect Daily Grind"
+    },
+    "quality13c-flat-white": {
+      "url": "https://perfectdailygrind.com/2018/11/what-is-a-flat-white-how-is-it-different-from-a-latte/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Perfect Daily Grind"
+    },
+    "quality13c-deep-fry": {
+      "url": "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_06.pdf#page=10",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Escoffier professional cooking textbook"
+    },
+    "quality13c-pan-fry": {
+      "url": "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_15.pdf#page=20",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Escoffier professional cooking textbook"
+    },
+    "quality13c-poultry": {
+      "url": "https://www.aphis.usda.gov/awa/bird-standards",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "USDA APHIS poultry classifications"
+    },
+    "quality13c-steamed-pudding": {
+      "url": "https://www.bbcgoodfood.com/recipes/collection/steamed-pudding-recipes",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Good Food"
+    },
+    "quality13c-sponge-pudding": {
+      "url": "https://www.bbcgoodfood.com/recipes/collection/sponge-pudding-recipes",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Good Food"
+    },
+    "quality13c-soft-drinks": {
+      "url": "https://www.coca-colacompany.com/about-us/faq/brands",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Coca-Cola Company brand catalog"
+    },
+    "quality13c-sprite": {
+      "url": "https://www.coca-colacompany.com/brands/sparkling-soft-drinks/sprite",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Coca-Cola Company"
+    },
+    "quality13c-rhetoric": {
+      "url": "https://rhetoric.byu.edu/Figures/Groupings/of%20repitition%20%28old%292.htm",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Brigham Young University Silva Rhetoricae"
+    },
+    "quality13c-rhetoric-gorgianic": {
+      "url": "https://rhetoric.byu.edu/Figures/Groupings/Gorgianic%20Figures.htm",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Brigham Young University Silva Rhetoricae"
+    },
+    "quality13c-punctuation": {
+      "url": "https://style.mla.org/dashes-in-mla-style/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Modern Language Association"
+    },
+    "quality13c-drama": {
+      "url": "https://blogs.glowscotland.org.uk/er/public/Eastwood/uploads/sites/83/2017/02/Drama-Terminology-Booklet.pdf#page=9",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Eastwood High School drama terminology"
+    },
+    "quality13c-trumpets": {
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/trumpet/structure/structure003.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Yamaha trumpet family"
+    },
+    "quality13c-harmonium": {
+      "url": "https://www.metmuseum.org/art/collection/search/505026",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Metropolitan Museum of Art"
+    },
+    "quality13c-digital-piano": {
+      "url": "https://in.yamaha.com/en/musical-instruments/pianos/explore/musical-instrument-guide/piano/selection/selection002.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Yamaha"
+    },
+    "quality13c-chemistry-fields": {
+      "url": "https://authoringservices.acs.org/areas-of-study",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "American Chemical Society"
+    },
+    "quality13c-telescope-nasa": {
+      "url": "https://science.nasa.gov/wp-content/uploads/2023/05/swmodguide5.pdf#page=15",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "NASA education glossary"
+    },
+    "quality13c-webb-telescope": {
+      "url": "https://science.nasa.gov/wp-content/uploads/2024/08/seeingstarlightmadscience-8-11-21.pdf#page=6",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "NASA Webb education resource"
+    },
+    "quality13c-ittf-athletes": {
+      "url": "https://www.ittf.com/2025/01/01/ma-long-fan-zhendong-and-chen-meng-withdraw-from-ittf-world-rankings/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "International Table Tennis Federation"
+    },
+    "quality13c-native-bee-lab": {
+      "url": "https://beelab.umn.edu/Native-Bees",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "University of Minnesota Bee Lab"
+    },
+    "quality13c-fruit-flies": {
+      "url": "https://apps.extension.umn.edu/garden/diagnose/insect/indoor/flies/small/fruit-flies.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "University of Minnesota Extension"
+    },
+    "quality13c-macaw": {
+      "url": "https://nationalzoo.si.edu/animals/green-winged-macaw",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Smithsonian National Zoo"
+    },
+    "quality13c-brush-shapes": {
+      "url": "https://www.winsornewton.com/blogs/guides/best-paintbrush-shape-size-watercolour",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Winsor & Newton"
+    },
+    "quality13c-clock-collection": {
+      "url": "https://themccorrycollection.com/m/shop/vintage-clocks-barometers-mechanical-instruments-history-identification-and-collecting-guide/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "McCorry Collection clock identification guide"
+    },
+    "quality13c-screw-types": {
+      "url": "https://www.imscrews.com/blogs/faq/what-are-the-different-types-of-screw",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "IMSCREWS fastener selection guide"
+    },
+    "quality13c-tenon-saws": {
+      "url": "https://www.leevalley.com/en-us/tools/saws/joinery-saws/tenon-saws",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Lee Valley Tools"
+    },
+    "quality13c-cold-brew": {
+      "url": "https://athome.starbucks.com/story/cold-brew-versus-iced-coffee",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Starbucks at Home"
+    },
+    "quality13c-blanching": {
+      "url": "https://resources.escoffier.edu/textbooks/gisslen/professional_cooking_07.pdf#page=14",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Escoffier professional cooking textbook"
+    },
+    "quality13c-pudding-types": {
+      "url": "https://www.allrecipes.com/article/homemade-pudding/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Allrecipes"
+    },
+    "quality13c-trombone-family": {
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/trombone/structure/structure002.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Yamaha"
+    },
+    "quality13c-keyboard-instruments": {
+      "url": "https://bdigital.uncuyo.edu.ar/objetos_digitales/8625/englishforspecificpurposes.pdf#page=39",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Universidad Nacional de Cuyo"
+    },
+    "quality13c-gamma-telescope": {
+      "url": "https://science.nasa.gov/ems/12_gammarays/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "NASA"
+    },
+    "quality13c-wool-carder": {
+      "url": "https://extension.usu.edu/planthealth/research/beginners-guide-to-common-native-bees.pdf#page=7",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Utah State University Extension"
+    },
+    "quality13c-phorid-flies": {
+      "url": "https://apps.extension.umn.edu/garden/diagnose/insect/indoor/flies/small/humpbacked-flies.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "University of Minnesota Extension"
+    },
+    "quality13c-scarlet-macaw": {
+      "url": "https://chiangmai.zoothailand.org/en/animal_view.php?detail_id=273",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Zoological Park Organization of Thailand"
+    },
+    "quality13c-quartz-clock": {
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "NIST"
+    },
+    "quality13c-japanese-saws": {
+      "url": "https://www.leevalley.com/en-gb/discover/post-purchase/japanese-saws/different-types-of-japanese-saw",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Lee Valley Tools"
+    },
+    "quality13c-head-types": {
+      "url": "https://boltdepot.com/Fastener-Information/Printable-Tools/Fastener-Basics.pdf",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Bolt Depot fastener reference"
+    },
+    "quality13c-drama-study": {
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/74421/1/Block-1.pdf",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "IGNOU drama study guide"
+    },
+    "quality13c-melodica": {
+      "url": "https://usa.yamaha.com/news_events/2020/02112020_yamaha_red_pianica_offers_a_bright_sound.html",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Yamaha"
+    },
+    "quality13c-natural-trumpet": {
+      "url": "https://www.metmuseum.org/art/collection/search/503971",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Metropolitan Museum of Art"
+    },
+    "quality13c-blood-oranges": {
+      "url": "https://citrusvariety.ucr.edu/citrus-varieties/category-or-type/sweet-oranges/blood-pigmented",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "UC Riverside Citrus Variety Collection"
+    },
+    "quality13c-finger-lime": {
+      "url": "https://citrusvariety.ucr.edu/crc1484",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "UC Riverside Citrus Variety Collection"
+    },
+    "quality13c-trix": {
+      "url": "https://www.generalmills.com/our-food/brands/trix",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "General Mills"
+    },
+    "quality13c-butterscotch": {
+      "url": "https://www.bbcgoodfood.com/recipes/butterscotch-banana-pie",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Good Food"
+    },
+    "quality13c-uv-telescope": {
+      "url": "https://science.nasa.gov/blogs/uvex/2026/10/27/nasas-uvex-space-telescope-successfully-passes-key-milestone/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "NASA UVEX"
+    },
+    "quality13c-orangutan-species": {
+      "url": "https://www.worldwildlife.org/resources/facts/where-do-orangutans-live-and-8-other-orangutan-facts/",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "World Wildlife Fund"
+    },
+    "quality13c-masked-bees": {
+      "url": "https://apps.extension.umn.edu/environment/citizen-science/bee-atlas/bee-blocks/SpeciesDetail?speciesId=22",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "University of Minnesota Bee Atlas"
+    },
+    "quality13c-chess-clock": {
+      "url": "https://www.fide.com/FIDE/handbook/LawsOfChess.pdf#page=9",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "FIDE"
+    },
+    "quality13c-medieval-drama": {
+      "url": "https://www.middlebury.edu/cmrs-courses/courses/medieval-english-drama",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Middlebury Centre for Medieval and Renaissance Studies"
+    },
+    "quality13c-gianduja": {
+      "url": "https://www.callebaut.com/en/products/callebaut/pale-gianduja/GIA-144",
+      "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
+      "attribution": "Callebaut"
     }
   },
   "questions": {
@@ -870,7 +1280,7 @@
       ]
     },
     "global12-culture-flag": {
-      "version": 3,
+      "version": 4,
       "rename": {
         "n02847009": "Jolly Roger"
       },
@@ -878,7 +1288,33 @@
         "n02847009": [
           "blackjack"
         ]
-      }
+      },
+      "add": [
+        {
+          "identity": "review13c-civil-flag",
+          "name": "civil flag",
+          "source": "quality13c-flag-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-military-flag",
+          "name": "military flag",
+          "source": "quality13c-flag-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-white-ensign",
+          "name": "White Ensign",
+          "source": "quality13c-flag-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-blue-ensign",
+          "name": "Blue Ensign",
+          "source": "quality13c-flag-types",
+          "aliases": []
+        }
+      ]
     },
     "global12-food-sandwich": {
       "version": 4,
@@ -941,7 +1377,7 @@
       }
     },
     "global12-music-brass": {
-      "version": 3,
+      "version": 4,
       "drop_aliases": {
         "n03110669": [
           "cornet",
@@ -977,8 +1413,53 @@
           "name": "sousaphone",
           "source": "quality-yamaha-tuba",
           "aliases": []
+        },
+        {
+          "identity": "review13c-piccolo-trumpet",
+          "name": "piccolo trumpet",
+          "source": "quality13c-trumpets",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-pocket-trumpet",
+          "name": "pocket trumpet",
+          "source": "quality13c-trumpets",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-alto-trombone",
+          "name": "alto trombone",
+          "source": "quality13c-trombone-family",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-bass-trombone",
+          "name": "bass trombone",
+          "source": "quality13c-trombone-family",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-tenor-trombone",
+          "name": "tenor trombone",
+          "source": "quality13c-trombone-family",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-soprano-trombone",
+          "name": "soprano trombone",
+          "source": "quality13c-trombone-family",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-natural-trumpet",
+          "name": "natural trumpet",
+          "source": "quality13c-natural-trumpet",
+          "aliases": []
         }
-      ]
+      ],
+      "rename": {
+        "n02793089": "baritone horn"
+      }
     },
     "global12-music-percussion": {
       "version": 3,
@@ -1358,7 +1839,7 @@
       }
     },
     "global12-nature-cephalopod": {
-      "version": 2,
+      "version": 3,
       "add": [
         {
           "identity": "review13b-flamboyant-cuttlefish",
@@ -1461,6 +1942,14 @@
           "name": "Hawaiian bobtail squid",
           "source": "quality13b-mba-cephalopods",
           "aliases": []
+        },
+        {
+          "identity": "review13c-colossal-squid",
+          "name": "colossal squid",
+          "source": "quality13c-colossal-squid",
+          "aliases": [
+            "Mesonychoteuthis hamiltoni"
+          ]
         }
       ],
       "drop_aliases": {
@@ -1471,7 +1960,18 @@
       "evidence_sources": {
         "n01970164": [
           "quality13b-mba-cephalopods"
+        ],
+        "n01972131": [
+          "quality13c-colossal-squid"
         ]
+      },
+      "add_aliases": {
+        "n01972131": [
+          "Architeuthis dux"
+        ]
+      },
+      "rename": {
+        "n01972131": "giant squid"
       }
     },
     "global12-nature-ray": {
@@ -1641,7 +2141,7 @@
       ]
     },
     "global12-food-breakfast-cereal": {
-      "version": 2,
+      "version": 3,
       "add": [
         {
           "identity": "review13b-porridge",
@@ -1654,8 +2154,97 @@
           "name": "oatmeal",
           "source": "quality13b-porridge",
           "aliases": []
+        },
+        {
+          "identity": "review13c-frosted-flakes",
+          "name": "Frosted Flakes",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-froot-loops",
+          "name": "Froot Loops",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-frosted-mini-wheats",
+          "name": "Frosted Mini-Wheats",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-rice-krispies",
+          "name": "Rice Krispies",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-corn-pops",
+          "name": "Corn Pops",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-apple-jacks",
+          "name": "Apple Jacks",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-cracklin-oat-bran",
+          "name": "Cracklin’ Oat Bran",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-honey-smacks",
+          "name": "Honey Smacks",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-krave",
+          "name": "Krave",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-all-bran",
+          "name": "All-Bran",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-crispix",
+          "name": "Crispix",
+          "source": "quality13c-cereals",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-trix",
+          "name": "Trix",
+          "source": "quality13c-trix",
+          "aliases": []
         }
-      ]
+      ],
+      "remove_names": [
+        "atole"
+      ],
+      "add_aliases": {
+        "n07705303": [
+          "corn flakes",
+          "cornflakes"
+        ],
+        "n07705386": [
+          "bran flakes"
+        ]
+      },
+      "evidence_sources": {
+        "n07705303": [
+          "quality13c-cereals"
+        ]
+      }
     },
     "global12-food-pie": {
       "version": 2,
@@ -1875,7 +2464,7 @@
       ]
     },
     "global12-food-coffee": {
-      "version": 2,
+      "version": 3,
       "add": [
         {
           "identity": "review13b-americano",
@@ -1915,6 +2504,24 @@
           "name": "macchiato",
           "source": "quality13b-coffee-glossary",
           "aliases": []
+        },
+        {
+          "identity": "review13c-cortado",
+          "name": "cortado",
+          "source": "quality13c-cortado",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-flat-white",
+          "name": "flat white",
+          "source": "quality13c-flat-white",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-cold-brew",
+          "name": "cold brew",
+          "source": "quality13c-cold-brew",
+          "aliases": []
         }
       ],
       "remove_names": [
@@ -1924,7 +2531,7 @@
       ]
     },
     "global12-food-cooking-method": {
-      "version": 2,
+      "version": 3,
       "add": [
         {
           "identity": "review13b-sous-vide",
@@ -1969,6 +2576,30 @@
           "aliases": [
             "sauteing"
           ]
+        },
+        {
+          "identity": "review13c-deep-frying",
+          "name": "deep-frying",
+          "source": "quality13c-deep-fry",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-pan-frying",
+          "name": "pan-frying",
+          "source": "quality13c-pan-fry",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-blanching",
+          "name": "blanching",
+          "source": "quality13c-blanching",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-parboiling",
+          "name": "parboiling",
+          "source": "quality13c-blanching",
+          "aliases": []
         }
       ],
       "remove_names": [
@@ -1995,7 +2626,7 @@
       }
     },
     "global12-food-pudding": {
-      "version": 2,
+      "version": 3,
       "add": [
         {
           "identity": "review13b-rice-pudding",
@@ -2013,6 +2644,48 @@
           "identity": "review13b-sticky-toffee-pudding",
           "name": "sticky toffee pudding",
           "source": "quality13b-sticky-toffee",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-clootie-dumpling",
+          "name": "clootie dumpling",
+          "source": "quality13c-steamed-pudding",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-sponge-pudding",
+          "name": "sponge pudding",
+          "source": "quality13c-steamed-pudding",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-chocolate-orange-steamed-pudding",
+          "name": "chocolate-orange steamed pudding",
+          "source": "quality13c-steamed-pudding",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-treacle-sponge-pudding",
+          "name": "treacle sponge pudding",
+          "source": "quality13c-sponge-pudding",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-lemon-pudding",
+          "name": "lemon pudding",
+          "source": "quality13c-sponge-pudding",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-banana-pudding",
+          "name": "banana pudding",
+          "source": "quality13c-pudding-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-butterscotch-pudding",
+          "name": "butterscotch pudding",
+          "source": "quality13c-butterscotch",
           "aliases": []
         }
       ],
@@ -2054,7 +2727,7 @@
       }
     },
     "global12-gaming-platforms": {
-      "version": 2,
+      "version": 3,
       "add": [
         {
           "identity": "review13b-nintendo-gamecube",
@@ -2141,6 +2814,15 @@
           "name": "Dreamcast",
           "source": "quality13b-sega-dreamcast",
           "aliases": []
+        },
+        {
+          "identity": "review13c-sega-genesis",
+          "name": "Sega Genesis",
+          "source": "quality13c-sega-genesis",
+          "aliases": [
+            "Mega Drive",
+            "Sega Mega Drive"
+          ]
         }
       ],
       "add_aliases": {
@@ -2562,7 +3244,7 @@
       ]
     },
     "global12-nature-parrot": {
-      "version": 2,
+      "version": 3,
       "add": [
         {
           "identity": "review13b-blue-crowned-parakeet",
@@ -2691,11 +3373,59 @@
           "aliases": [
             "Amazona auropalliata"
           ]
+        },
+        {
+          "identity": "review13c-pesquet-s-parrot",
+          "name": "Pesquet’s parrot",
+          "source": "quality13c-parrot",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-kakapo",
+          "name": "kakapo",
+          "source": "quality13c-parrot",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-green-winged-macaw",
+          "name": "green-winged macaw",
+          "source": "quality13c-macaw",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-scarlet-macaw",
+          "name": "scarlet macaw",
+          "source": "quality13c-scarlet-macaw",
+          "aliases": [
+            "Ara macao"
+          ]
         }
-      ]
+      ],
+      "add_aliases": {
+        "n01817953": [
+          "African gray parrot"
+        ]
+      },
+      "rename": {
+        "n01817953": "African grey parrot",
+        "n01819734": "cockatiel"
+      },
+      "evidence_sources": {
+        "n01817953": [
+          "quality13c-parrot"
+        ],
+        "n01819734": [
+          "phase12-wordnet"
+        ]
+      },
+      "drop_aliases": {
+        "n01819734": [
+          "cockatoo parrot"
+        ]
+      }
     },
     "global12-nature-bee": {
-      "version": 2,
+      "version": 3,
       "add": [
         {
           "identity": "review13b-green-sweat-bee",
@@ -2704,7 +3434,51 @@
           "aliases": [
             "Agapostemon"
           ]
+        },
+        {
+          "identity": "review13c-sweat-bee",
+          "name": "sweat bee",
+          "source": "quality13c-native-bees",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-long-horned-bee",
+          "name": "long-horned bee",
+          "source": "quality13c-native-bees",
+          "aliases": [
+            "longhorn bee"
+          ]
+        },
+        {
+          "identity": "review13c-digger-bee",
+          "name": "digger bee",
+          "source": "quality13c-native-bees",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-stingless-bee",
+          "name": "stingless bee",
+          "source": "quality13c-native-bee-lab",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-wool-carder-bee",
+          "name": "wool carder bee",
+          "source": "quality13c-wool-carder",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-masked-bee",
+          "name": "masked bee",
+          "source": "quality13c-masked-bees",
+          "aliases": [
+            "yellow-faced bee",
+            "Hylaeus"
+          ]
         }
+      ],
+      "remove_names": [
+        "drone"
       ]
     },
     "global12-science-sedimentary": {
@@ -2720,6 +3494,1451 @@
           "identity": "review13b-conglomerate",
           "name": "conglomerate",
           "source": "quality13b-sedimentary",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-nature-ape": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-kloss-s-gibbon",
+          "name": "Kloss's gibbon",
+          "source": "quality13c-gibbons",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-javan-gibbon",
+          "name": "Javan gibbon",
+          "source": "quality13c-gibbons",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-pileated-gibbon",
+          "name": "pileated gibbon",
+          "source": "quality13c-gibbons",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-hoolock-gibbon",
+          "name": "hoolock gibbon",
+          "source": "quality13c-gibbons",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-bornean-orangutan",
+          "name": "Bornean orangutan",
+          "source": "quality13c-orangutan-species",
+          "aliases": [
+            "Pongo pygmaeus"
+          ]
+        },
+        {
+          "identity": "review13c-sumatran-orangutan",
+          "name": "Sumatran orangutan",
+          "source": "quality13c-orangutan-species",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-tapanuli-orangutan",
+          "name": "Tapanuli orangutan",
+          "source": "quality13c-orangutan-species",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "silverback"
+      ],
+      "drop_aliases": {
+        "n02480495": [
+          "Pongo pygmaeus"
+        ]
+      },
+      "evidence_sources": {
+        "n02480495": [
+          "quality13c-orangutan-species"
+        ]
+      }
+    },
+    "global12-nature-fly": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-crane-fly",
+          "name": "crane fly",
+          "source": "quality13c-craneflies",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-cluster-fly",
+          "name": "cluster fly",
+          "source": "quality13c-clusterflies",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-fruit-fly",
+          "name": "fruit fly",
+          "source": "quality13c-fruit-flies",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-phorid-fly",
+          "name": "phorid fly",
+          "source": "quality13c-phorid-flies",
+          "aliases": [
+            "humpbacked fly"
+          ]
+        }
+      ]
+    },
+    "global12-lifestyle-bedding": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-bed-sheet",
+          "name": "bed sheet",
+          "source": "quality13c-bedlinen",
+          "aliases": [
+            "bed sheets"
+          ]
+        },
+        {
+          "identity": "review13c-pillowcase",
+          "name": "pillowcase",
+          "source": "quality13c-bedlinen",
+          "aliases": [
+            "pillowcases"
+          ]
+        },
+        {
+          "identity": "review13c-duvet-cover",
+          "name": "duvet cover",
+          "source": "quality13c-bedlinen",
+          "aliases": [
+            "duvet covers"
+          ]
+        },
+        {
+          "identity": "review13c-fitted-sheet",
+          "name": "fitted sheet",
+          "source": "quality13c-bedlinen",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-flat-sheet",
+          "name": "flat sheet",
+          "source": "quality13c-bedlinen",
+          "aliases": []
+        }
+      ],
+      "drop_aliases": {
+        "n02849154": [
+          "cover"
+        ],
+        "n02822220": [
+          "spread"
+        ],
+        "n04033995": [
+          "comfort",
+          "puff"
+        ]
+      }
+    },
+    "global12-lifestyle-brush": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-round-brush",
+          "name": "round brush",
+          "source": "quality13c-artbrushes",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-flat-brush",
+          "name": "flat brush",
+          "source": "quality13c-artbrushes",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-liner-brush",
+          "name": "liner brush",
+          "source": "quality13c-artbrushes",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-toilet-brush",
+          "name": "toilet brush",
+          "source": "quality13c-cleaning-brushes",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-dish-brush",
+          "name": "dish brush",
+          "source": "quality13c-cleaning-brushes",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-detail-brush",
+          "name": "detail brush",
+          "source": "quality13c-cleaning-brushes",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-fan-brush",
+          "name": "fan brush",
+          "source": "quality13c-brush-shapes",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-filbert-brush",
+          "name": "filbert brush",
+          "source": "quality13c-brush-shapes",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-bright-brush",
+          "name": "bright brush",
+          "source": "quality13c-brush-shapes",
+          "aliases": []
+        }
+      ],
+      "add_aliases": {
+        "n02877642": [],
+        "n03050453": [],
+        "n03475581": [],
+        "n03805180": [],
+        "n03876231": [],
+        "n04453156": []
+      },
+      "evidence_sources": {
+        "n02877642": [
+          "phase12-wordnet"
+        ],
+        "n03050453": [
+          "phase12-wordnet"
+        ],
+        "n03475581": [
+          "phase12-wordnet"
+        ],
+        "n03805180": [
+          "phase12-wordnet"
+        ],
+        "n03876231": [
+          "phase12-wordnet"
+        ],
+        "n04453156": [
+          "phase12-wordnet"
+        ]
+      },
+      "rename": {
+        "n04122349": "sable brush"
+      }
+    },
+    "global12-lifestyle-clock": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-atomic-clock",
+          "name": "atomic clock",
+          "source": "quality13c-atomic-clock",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-mechanical-clock",
+          "name": "mechanical clock",
+          "source": "quality13c-clock-history",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-mantel-clock",
+          "name": "mantel clock",
+          "source": "quality13c-clock-collection",
+          "aliases": [
+            "mantle clock"
+          ]
+        },
+        {
+          "identity": "review13c-desk-clock",
+          "name": "desk clock",
+          "source": "quality13c-clock-collection",
+          "aliases": [
+            "table clock"
+          ]
+        },
+        {
+          "identity": "review13c-quartz-clock",
+          "name": "quartz clock",
+          "source": "quality13c-quartz-clock",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-chess-clock",
+          "name": "chess clock",
+          "source": "quality13c-chess-clock",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "Big Ben"
+      ],
+      "add_aliases": {
+        "n04502059": [
+          "tower clock"
+        ]
+      },
+      "evidence_sources": {
+        "n04502059": [
+          "phase12-wordnet"
+        ]
+      }
+    },
+    "global12-lifestyle-cosmetic": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-foundation",
+          "name": "foundation",
+          "source": "quality13c-cosmetics",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-concealer",
+          "name": "concealer",
+          "source": "quality13c-cosmetics",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-face-primer",
+          "name": "face primer",
+          "source": "quality13c-cosmetics",
+          "aliases": [
+            "primer"
+          ]
+        },
+        {
+          "identity": "review13c-bronzer",
+          "name": "bronzer",
+          "source": "quality13c-cosmetics",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-setting-spray",
+          "name": "setting spray",
+          "source": "quality13c-cosmetics",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-setting-powder",
+          "name": "setting powder",
+          "source": "quality13c-cosmetics",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-tinted-moisturizer",
+          "name": "tinted moisturizer",
+          "source": "quality13c-cosmetics",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-bb-cream",
+          "name": "BB cream",
+          "source": "quality13c-cosmetics",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-cc-cream",
+          "name": "CC cream",
+          "source": "quality13c-cosmetics",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-color-corrector",
+          "name": "color corrector",
+          "source": "quality13c-cosmetics",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-contour-makeup",
+          "name": "contour makeup",
+          "source": "quality13c-cosmetics",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "blackface",
+        "pencil"
+      ],
+      "add_aliases": {
+        "n04112752": [
+          "blush"
+        ],
+        "n03676087": []
+      },
+      "drop_aliases": {
+        "n04112752": [
+          "paint"
+        ],
+        "n03714235": [
+          "war paint"
+        ]
+      },
+      "evidence_sources": {
+        "n04112752": [
+          "quality13c-cosmetics"
+        ]
+      }
+    },
+    "global12-lifestyle-floor-covering": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-hardwood-flooring",
+          "name": "hardwood flooring",
+          "source": "quality13c-flooring",
+          "aliases": [
+            "hardwood"
+          ]
+        },
+        {
+          "identity": "review13c-laminate-flooring",
+          "name": "laminate flooring",
+          "source": "quality13c-flooring",
+          "aliases": [
+            "laminate"
+          ]
+        },
+        {
+          "identity": "review13c-vinyl-flooring",
+          "name": "vinyl flooring",
+          "source": "quality13c-flooring",
+          "aliases": [
+            "vinyl",
+            "sheet vinyl"
+          ]
+        },
+        {
+          "identity": "review13c-luxury-vinyl-tile",
+          "name": "luxury vinyl tile",
+          "source": "quality13c-flooring",
+          "aliases": [
+            "LVT"
+          ]
+        },
+        {
+          "identity": "review13c-ceramic-tile",
+          "name": "ceramic tile",
+          "source": "quality13c-flooring",
+          "aliases": [
+            "tile",
+            "tile flooring"
+          ]
+        },
+        {
+          "identity": "review13c-stone-flooring",
+          "name": "stone flooring",
+          "source": "quality13c-flooring",
+          "aliases": [
+            "stone tile"
+          ]
+        },
+        {
+          "identity": "review13c-carpet",
+          "name": "carpet",
+          "source": "quality13c-flooring",
+          "aliases": [
+            "carpeting"
+          ]
+        }
+      ],
+      "remove_names": [
+        "flying carpet",
+        "Kurdistan"
+      ],
+      "drop_aliases": {
+        "n04118021": [
+          "carpet",
+          "carpeting"
+        ]
+      }
+    },
+    "global12-lifestyle-saw": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-dovetail-saw",
+          "name": "dovetail saw",
+          "source": "quality13c-dovetail-saw",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-jab-saw",
+          "name": "jab saw",
+          "source": "quality13c-handsaws",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-wallboard-saw",
+          "name": "wallboard saw",
+          "source": "quality13c-handsaws",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-panel-saw",
+          "name": "panel saw",
+          "source": "quality13c-handsaws",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-tenon-saw",
+          "name": "tenon saw",
+          "source": "quality13c-tenon-saws",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-dozuki-saw",
+          "name": "dozuki saw",
+          "source": "quality13c-tenon-saws",
+          "aliases": [
+            "dozuki"
+          ]
+        },
+        {
+          "identity": "review13c-japanese-pull-saw",
+          "name": "Japanese pull saw",
+          "source": "quality13c-japanese-saws",
+          "aliases": [
+            "Japanese saw"
+          ]
+        },
+        {
+          "identity": "review13c-kataba-saw",
+          "name": "kataba saw",
+          "source": "quality13c-japanese-saws",
+          "aliases": [
+            "kataba"
+          ]
+        },
+        {
+          "identity": "review13c-ryoba-saw",
+          "name": "ryoba saw",
+          "source": "quality13c-japanese-saws",
+          "aliases": [
+            "ryoba"
+          ]
+        }
+      ],
+      "remove_names": [
+        "bill",
+        "pruner",
+        "crown saw"
+      ]
+    },
+    "global12-lifestyle-screw": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-concrete-screw",
+          "name": "concrete screw",
+          "source": "quality13c-fasteners",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-cabinet-screw",
+          "name": "cabinet screw",
+          "source": "quality13c-fasteners",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-security-screw",
+          "name": "security screw",
+          "source": "quality13c-fasteners",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-self-tapping-screw",
+          "name": "self-tapping screw",
+          "source": "quality13c-screw-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-self-drilling-screw",
+          "name": "self-drilling screw",
+          "source": "quality13c-screw-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-drywall-screw",
+          "name": "drywall screw",
+          "source": "quality13c-screw-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-deck-screw",
+          "name": "deck screw",
+          "source": "quality13c-screw-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-pocket-hole-screw",
+          "name": "pocket-hole screw",
+          "source": "quality13c-screw-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-flat-head-screw",
+          "name": "flat head screw",
+          "source": "quality13c-head-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-pan-head-screw",
+          "name": "pan head screw",
+          "source": "quality13c-head-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-round-head-screw",
+          "name": "round head screw",
+          "source": "quality13c-head-types",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "bolt",
+        "carriage bolt",
+        "expansion bolt",
+        "kingbolt",
+        "machine bolt",
+        "stove bolt",
+        "worm"
+      ],
+      "add_aliases": {
+        "n03752185": [
+          "sheet metal screw"
+        ],
+        "n04598136": [],
+        "n04177329": [],
+        "n04431436": [],
+        "n02697576": [
+          "socket screw",
+          "hex socket screw"
+        ]
+      },
+      "evidence_sources": {
+        "n03752185": [
+          "quality13c-fasteners"
+        ],
+        "n04598136": [
+          "quality13c-fasteners"
+        ],
+        "n02697576": [
+          "quality13c-head-types"
+        ]
+      }
+    },
+    "global12-lifestyle-skirt": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-pencil-skirt",
+          "name": "pencil skirt",
+          "source": "quality13c-skirts",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-pleated-skirt",
+          "name": "pleated skirt",
+          "source": "quality13c-skirts",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-a-line-skirt",
+          "name": "A-line skirt",
+          "source": "quality13c-skirts",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-circle-skirt",
+          "name": "circle skirt",
+          "source": "quality13c-skirts",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-tiered-skirt",
+          "name": "tiered skirt",
+          "source": "quality13c-skirts",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-midi-skirt",
+          "name": "midi skirt",
+          "source": "quality13c-skirts",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-denim-skirt",
+          "name": "denim skirt",
+          "source": "quality13c-skirts",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-button-front-skirt",
+          "name": "button-front skirt",
+          "source": "quality13c-skirts",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-wrap-skirt",
+          "name": "wrap skirt",
+          "source": "quality13c-wrapskirt",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "culotte"
+      ],
+      "rename": {
+        "n03732458": "maxi skirt"
+      },
+      "evidence_sources": {
+        "n03732458": [
+          "quality13c-skirts"
+        ]
+      }
+    },
+    "global12-cinema-cinema-language-japanese": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-spirited-away",
+          "name": "Spirited Away",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-my-neighbor-totoro",
+          "name": "My Neighbor Totoro",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-princess-mononoke",
+          "name": "Princess Mononoke",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-ponyo",
+          "name": "Ponyo",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-the-wind-rises",
+          "name": "The Wind Rises",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-whisper-of-the-heart",
+          "name": "Whisper of the Heart",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-only-yesterday",
+          "name": "Only Yesterday",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-porco-rosso",
+          "name": "Porco Rosso",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-the-tale-of-the-princess-kaguya",
+          "name": "The Tale of the Princess Kaguya",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-the-boy-and-the-heron",
+          "name": "The Boy and the Heron",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-castle-in-the-sky",
+          "name": "Castle in the Sky",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-the-cat-returns",
+          "name": "The Cat Returns",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-when-marnie-was-there",
+          "name": "When Marnie Was There",
+          "source": "quality13c-ghibli-works",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-gaming-gaming-platform-nes": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-the-legend-of-zelda",
+          "name": "The Legend of Zelda",
+          "source": "quality13c-zelda-nes",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-food-beer": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-cream-ale",
+          "name": "cream ale",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-american-wheat-beer",
+          "name": "American wheat beer",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-czech-amber-lager",
+          "name": "Czech amber lager",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-czech-dark-lager",
+          "name": "Czech dark lager",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-saison",
+          "name": "saison",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-vienna-lager",
+          "name": "Vienna lager",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-dunkel",
+          "name": "Dunkel",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-schwarzbier",
+          "name": "Schwarzbier",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-k-lsch",
+          "name": "Kölsch",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-altbier",
+          "name": "Altbier",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-american-ipa",
+          "name": "American IPA",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-double-ipa",
+          "name": "double IPA",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-english-ipa",
+          "name": "English IPA",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-belgian-dubbel",
+          "name": "Belgian dubbel",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-belgian-tripel",
+          "name": "Belgian tripel",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-gose",
+          "name": "gose",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-berliner-weisse",
+          "name": "Berliner Weisse",
+          "source": "quality13c-beer-styles",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "suds"
+      ]
+    },
+    "global12-food-chocolate": {
+      "version": 2,
+      "drop_aliases": {
+        "n07603722": [
+          "dark chocolate",
+          "semi-sweet chocolate"
+        ]
+      },
+      "evidence_sources": {
+        "n07603722": [
+          "quality13c-chocolate-types"
+        ]
+      },
+      "add": [
+        {
+          "identity": "review13c-dark-chocolate",
+          "name": "dark chocolate",
+          "source": "quality13c-chocolate-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-ruby-chocolate",
+          "name": "ruby chocolate",
+          "source": "quality13c-chocolate-types",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-gold-chocolate",
+          "name": "gold chocolate",
+          "source": "quality13c-chocolate-types",
+          "aliases": [
+            "blond chocolate",
+            "caramelized white chocolate"
+          ]
+        },
+        {
+          "identity": "review13c-semisweet-chocolate",
+          "name": "semisweet chocolate",
+          "source": "quality13c-semisweet",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-gianduja-chocolate",
+          "name": "gianduja chocolate",
+          "source": "quality13c-gianduja",
+          "aliases": [
+            "gianduja"
+          ]
+        }
+      ],
+      "remove_names": [
+        "choc",
+        "cocoa butter",
+        "cocoa powder",
+        "Dutch-processed cocoa",
+        "jimmies"
+      ]
+    },
+    "global12-food-citrus": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-calamondin",
+          "name": "calamondin",
+          "source": "quality13c-calamondin",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-yuzu",
+          "name": "yuzu",
+          "source": "quality13c-yuzu",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-bergamot",
+          "name": "bergamot",
+          "source": "quality13c-bergamot",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-blood-orange",
+          "name": "blood orange",
+          "source": "quality13c-blood-oranges",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-moro-blood-orange",
+          "name": "Moro blood orange",
+          "source": "quality13c-blood-oranges",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-tarocco-blood-orange",
+          "name": "Tarocco blood orange",
+          "source": "quality13c-blood-oranges",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-sanguinelli-blood-orange",
+          "name": "Sanguinelli blood orange",
+          "source": "quality13c-blood-oranges",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-finger-lime",
+          "name": "finger lime",
+          "source": "quality13c-finger-lime",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-food-poultry": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-quail",
+          "name": "quail",
+          "source": "quality13c-poultry",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-pheasant",
+          "name": "pheasant",
+          "source": "quality13c-poultry",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-partridge",
+          "name": "partridge",
+          "source": "quality13c-poultry",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-grouse",
+          "name": "grouse",
+          "source": "quality13c-poultry",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "Oven Stuffer",
+        "spatchcock"
+      ],
+      "add_aliases": {
+        "n07646284": [
+          "guinea fowl"
+        ]
+      },
+      "evidence_sources": {
+        "n07646284": [
+          "quality13c-poultry"
+        ]
+      }
+    },
+    "global12-food-soft-drink": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-diet-coke",
+          "name": "Diet Coke",
+          "source": "quality13c-soft-drinks",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-coke-zero",
+          "name": "Coke Zero",
+          "source": "quality13c-soft-drinks",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-sprite",
+          "name": "Sprite",
+          "source": "quality13c-soft-drinks",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-fanta",
+          "name": "Fanta",
+          "source": "quality13c-soft-drinks",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-fresca",
+          "name": "Fresca",
+          "source": "quality13c-soft-drinks",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-thums-up",
+          "name": "Thums Up",
+          "source": "quality13c-soft-drinks",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-lemon-lime-soda",
+          "name": "lemon-lime soda",
+          "source": "quality13c-sprite",
+          "aliases": []
+        }
+      ],
+      "drop_aliases": {
+        "n07927931": [
+          "dope"
+        ]
+      }
+    },
+    "global12-language-figure-of-speech": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-alliteration",
+          "name": "alliteration",
+          "source": "quality13c-rhetoric",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-assonance",
+          "name": "assonance",
+          "source": "quality13c-rhetoric",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-polyptoton",
+          "name": "polyptoton",
+          "source": "quality13c-rhetoric",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-antanaclasis",
+          "name": "antanaclasis",
+          "source": "quality13c-rhetoric",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-anaphora",
+          "name": "anaphora",
+          "source": "quality13c-rhetoric",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-epistrophe",
+          "name": "epistrophe",
+          "source": "quality13c-rhetoric",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-antithesis",
+          "name": "antithesis",
+          "source": "quality13c-rhetoric-gorgianic",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-paronomasia",
+          "name": "paronomasia",
+          "source": "quality13c-rhetoric-gorgianic",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-anadiplosis",
+          "name": "anadiplosis",
+          "source": "quality13c-rhetoric-gorgianic",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-isocolon",
+          "name": "isocolon",
+          "source": "quality13c-rhetoric-gorgianic",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-homoeoteleuton",
+          "name": "homoeoteleuton",
+          "source": "quality13c-rhetoric-gorgianic",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-language-punctuation": {
+      "version": 2,
+      "drop_aliases": {
+        "n06843148": [
+          "dash"
+        ]
+      },
+      "evidence_sources": {
+        "n06843148": [
+          "quality13c-punctuation"
+        ],
+        "n06843838": [
+          "phase12-wordnet"
+        ]
+      },
+      "add": [
+        {
+          "identity": "review13c-dash",
+          "name": "dash",
+          "source": "quality13c-punctuation",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-en-dash",
+          "name": "en dash",
+          "source": "quality13c-punctuation",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-em-dash",
+          "name": "em dash",
+          "source": "quality13c-punctuation",
+          "aliases": []
+        }
+      ],
+      "rename": {
+        "n06843838": "ellipsis"
+      }
+    },
+    "global12-literature-drama": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-satire",
+          "name": "satire",
+          "source": "quality13c-drama",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-historical-drama",
+          "name": "historical drama",
+          "source": "quality13c-drama-study",
+          "aliases": [
+            "history play"
+          ]
+        },
+        {
+          "identity": "review13c-problem-play",
+          "name": "problem play",
+          "source": "quality13c-drama-study",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-morality-play",
+          "name": "morality play",
+          "source": "quality13c-medieval-drama",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-miracle-play",
+          "name": "miracle play",
+          "source": "quality13c-medieval-drama",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-mystery-play",
+          "name": "mystery play",
+          "source": "quality13c-medieval-drama",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-masque",
+          "name": "masque",
+          "source": "quality13c-medieval-drama",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "dark comedy"
+      ],
+      "add_aliases": {
+        "n07015841": [
+          "dark comedy"
+        ]
+      }
+    },
+    "global12-music-keyboard": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-harmonium",
+          "name": "harmonium",
+          "source": "quality13c-harmonium",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-digital-piano",
+          "name": "digital piano",
+          "source": "quality13c-digital-piano",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-carillon",
+          "name": "carillon",
+          "source": "quality13c-keyboard-instruments",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-electronic-organ",
+          "name": "electronic organ",
+          "source": "quality13c-keyboard-instruments",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-melodica",
+          "name": "melodica",
+          "source": "quality13c-melodica",
+          "aliases": [
+            "Pianica"
+          ]
+        }
+      ]
+    },
+    "global12-science-chemistry": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-analytical-chemistry",
+          "name": "analytical chemistry",
+          "source": "quality13c-chemistry-fields",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-bioinorganic-chemistry",
+          "name": "bioinorganic chemistry",
+          "source": "quality13c-chemistry-fields",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-computational-chemistry",
+          "name": "computational chemistry",
+          "source": "quality13c-chemistry-fields",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-environmental-chemistry",
+          "name": "environmental chemistry",
+          "source": "quality13c-chemistry-fields",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-food-chemistry",
+          "name": "food chemistry",
+          "source": "quality13c-chemistry-fields",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-materials-chemistry",
+          "name": "materials chemistry",
+          "source": "quality13c-chemistry-fields",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-medicinal-chemistry",
+          "name": "medicinal chemistry",
+          "source": "quality13c-chemistry-fields",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-natural-product-chemistry",
+          "name": "natural product chemistry",
+          "source": "quality13c-chemistry-fields",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-polymer-chemistry",
+          "name": "polymer chemistry",
+          "source": "quality13c-chemistry-fields",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-science-telescope": {
+      "version": 2,
+      "rename": {
+        "n04068601": "reflecting telescope",
+        "n03293863": "equatorial telescope"
+      },
+      "evidence_sources": {
+        "n04068601": [
+          "quality13c-telescope-nasa"
+        ]
+      },
+      "add": [
+        {
+          "identity": "review13c-x-ray-telescope",
+          "name": "X-ray telescope",
+          "source": "quality13c-telescope-nasa",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-space-telescope",
+          "name": "space telescope",
+          "source": "quality13c-webb-telescope",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-infrared-telescope",
+          "name": "infrared telescope",
+          "source": "quality13c-webb-telescope",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-gamma-ray-telescope",
+          "name": "gamma-ray telescope",
+          "source": "quality13c-gamma-telescope",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-ultraviolet-telescope",
+          "name": "ultraviolet telescope",
+          "source": "quality13c-uv-telescope",
+          "aliases": []
+        }
+      ],
+      "remove_names": [
+        "collimator"
+      ]
+    },
+    "global12-sports-sports-table-tennis": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "review13c-fan-zhendong",
+          "name": "Fan Zhendong",
+          "source": "quality13c-ittf-athletes",
+          "aliases": []
+        },
+        {
+          "identity": "review13c-chen-meng",
+          "name": "Chen Meng",
+          "source": "quality13c-ittf-athletes",
           "aliases": []
         }
       ]

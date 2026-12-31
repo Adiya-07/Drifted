@@ -26,6 +26,15 @@ CHECKS = [
     ("food-cooking-oil", "drying oil", False),
     ("music-music-cellist", "Pablo Casals", True),
     ("lifestyle-bed", "four-poster bed", True),
+    ("nature-cephalopod", "colossal squid", True),
+    ("nature-parrot", "scarlet macaw", True),
+    ("lifestyle-skirt", "pencil skirt", True),
+    ("lifestyle-screw", "bolt", False),
+    ("lifestyle-floor-covering", "flying carpet", False),
+    ("gaming-gaming-platform-nes", "The Legend of Zelda", True),
+    ("gaming-platforms", "Mega Drive", True),
+    ("cinema-cinema-language-japanese", "My Neighbor Totoro", True),
+    ("science-chemistry", "analytical chemistry", True),
 ]
 
 
