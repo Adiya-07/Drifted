@@ -15,7 +15,8 @@
       1.5
     ],
     "ref": "europe/an.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "AE": {
     "colours": [
@@ -34,7 +35,8 @@
       54
     ],
     "ref": "middle-east/ae.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "AF": {
     "colours": [
@@ -53,7 +55,8 @@
       65
     ],
     "ref": "south-asia/af.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "AG": {
     "colours": [
@@ -108,7 +111,8 @@
       45
     ],
     "ref": "central-asia/am.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "AO": {
     "colours": [
@@ -148,7 +152,8 @@
       -64
     ],
     "ref": "south-america/ar.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "AT": {
     "colours": [
@@ -165,7 +170,8 @@
       13.33333333
     ],
     "ref": "europe/au.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "AU": {
     "colours": [
@@ -202,7 +208,8 @@
       47.5
     ],
     "ref": "central-asia/aj.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "BA": {
     "colours": [
@@ -238,7 +245,8 @@
       -59.53333333
     ],
     "ref": "central-america-n-caribbean/bb.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "BD": {
     "colours": [
@@ -273,7 +281,8 @@
       4
     ],
     "ref": "europe/be.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "BF": {
     "colours": [
@@ -311,7 +320,8 @@
       25
     ],
     "ref": "europe/bu.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "BH": {
     "colours": [
@@ -406,7 +416,8 @@
       -65
     ],
     "ref": "south-america/bl.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "BR": {
     "colours": [
@@ -430,6 +441,7 @@
   "BS": {
     "colours": [
       "black",
+      "blue",
       "gold"
     ],
     "currencies": {
@@ -443,7 +455,8 @@
       -76
     ],
     "ref": "central-america-n-caribbean/bf.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "BT": {
     "colours": [
@@ -636,7 +649,8 @@
       -5
     ],
     "ref": "africa/iv.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "CL": {
     "colours": [
@@ -674,7 +688,8 @@
       12
     ],
     "ref": "africa/cm.json",
-    "star": true
+    "star": true,
+    "three_bands": "vertical"
   },
   "CN": {
     "colours": [
@@ -709,7 +724,8 @@
       -72
     ],
     "ref": "south-america/co.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "CR": {
     "colours": [
@@ -772,6 +788,7 @@
   },
   "CY": {
     "colours": [
+      "copper",
       "green",
       "white"
     ],
@@ -821,7 +838,8 @@
       9
     ],
     "ref": "europe/gm.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "DJ": {
     "colours": [
@@ -935,7 +953,8 @@
       -77.5
     ],
     "ref": "south-america/ec.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "EE": {
     "colours": [
@@ -953,7 +972,8 @@
       26
     ],
     "ref": "europe/en.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "EG": {
     "colours": [
@@ -974,7 +994,8 @@
       30
     ],
     "ref": "africa/eg.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "ER": {
     "colours": [
@@ -1012,7 +1033,8 @@
       -4
     ],
     "ref": "europe/sp.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "ET": {
     "colours": [
@@ -1032,7 +1054,8 @@
       38
     ],
     "ref": "africa/et.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "FI": {
     "colours": [
@@ -1103,7 +1126,8 @@
       2
     ],
     "ref": "europe/fr.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "GA": {
     "colours": [
@@ -1123,7 +1147,8 @@
       11.75
     ],
     "ref": "africa/gb.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "GB": {
     "colours": [
@@ -1197,7 +1222,8 @@
       -2
     ],
     "ref": "africa/gh.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "GM": {
     "colours": [
@@ -1218,7 +1244,8 @@
       -16.56666666
     ],
     "ref": "africa/ga.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "GN": {
     "colours": [
@@ -1238,7 +1265,8 @@
       -10
     ],
     "ref": "africa/gv.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "GQ": {
     "colours": [
@@ -1262,7 +1290,8 @@
       10
     ],
     "ref": "africa/ek.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "GR": {
     "colours": [
@@ -1298,7 +1327,8 @@
       -90.25
     ],
     "ref": "central-america-n-caribbean/gt.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "GW": {
     "colours": [
@@ -1358,7 +1388,8 @@
       -86.5
     ],
     "ref": "central-america-n-caribbean/ho.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "HR": {
     "colours": [
@@ -1376,7 +1407,8 @@
       15.5
     ],
     "ref": "europe/hr.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "HT": {
     "colours": [
@@ -1412,7 +1444,8 @@
       20
     ],
     "ref": "europe/hu.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "ID": {
     "colours": [
@@ -1447,7 +1480,8 @@
       -8
     ],
     "ref": "europe/ei.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "IL": {
     "colours": [
@@ -1470,6 +1504,7 @@
     "colours": [
       "blue",
       "green",
+      "orange",
       "white"
     ],
     "currencies": {
@@ -1482,7 +1517,8 @@
       77
     ],
     "ref": "south-asia/in.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "IQ": {
     "colours": [
@@ -1501,7 +1537,8 @@
       44
     ],
     "ref": "middle-east/iz.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "IR": {
     "colours": [
@@ -1519,7 +1556,8 @@
       53
     ],
     "ref": "middle-east/ir.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "IS": {
     "colours": [
@@ -1555,7 +1593,8 @@
       12.83333333
     ],
     "ref": "europe/it.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "JM": {
     "colours": [
@@ -1592,7 +1631,8 @@
       36
     ],
     "ref": "middle-east/jo.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "JP": {
     "colours": [
@@ -1630,7 +1670,8 @@
       38
     ],
     "ref": "africa/ke.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "KG": {
     "colours": [
@@ -1667,7 +1708,8 @@
       105
     ],
     "ref": "east-n-southeast-asia/cb.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "KI": {
     "colours": [
@@ -1747,7 +1789,8 @@
       127
     ],
     "ref": "east-n-southeast-asia/kn.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "KR": {
     "colours": [
@@ -1785,7 +1828,8 @@
       47.75
     ],
     "ref": "middle-east/ku.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "KZ": {
     "colours": [
@@ -1820,7 +1864,8 @@
       105
     ],
     "ref": "east-n-southeast-asia/la.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "LB": {
     "colours": [
@@ -1838,7 +1883,8 @@
       35.83333333
     ],
     "ref": "middle-east/le.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "LC": {
     "colours": [
@@ -1881,6 +1927,7 @@
     "colours": [
       "green",
       "orange",
+      "red",
       "yellow"
     ],
     "currencies": {
@@ -1935,7 +1982,8 @@
       28.5
     ],
     "ref": "africa/lt.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "LT": {
     "colours": [
@@ -1953,7 +2001,8 @@
       24
     ],
     "ref": "europe/lh.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "LU": {
     "colours": [
@@ -1971,10 +2020,12 @@
       6.16666666
     ],
     "ref": "europe/lu.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "LV": {
     "colours": [
+      "red",
       "white"
     ],
     "currencies": {
@@ -1987,7 +2038,8 @@
       25
     ],
     "ref": "europe/lg.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "LY": {
     "colours": [
@@ -2008,7 +2060,8 @@
       17
     ],
     "ref": "africa/ly.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "MA": {
     "colours": [
@@ -2065,7 +2118,8 @@
       29
     ],
     "ref": "europe/md.json",
-    "star": true
+    "star": true,
+    "three_bands": "vertical"
   },
   "ME": {
     "colours": [
@@ -2159,7 +2213,8 @@
       -4
     ],
     "ref": "africa/ml.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "MM": {
     "colours": [
@@ -2178,7 +2233,8 @@
       98
     ],
     "ref": "east-n-southeast-asia/bm.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "MN": {
     "colours": [
@@ -2196,7 +2252,8 @@
       105
     ],
     "ref": "east-n-southeast-asia/mg.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "MR": {
     "colours": [
@@ -2292,7 +2349,8 @@
       34
     ],
     "ref": "africa/mi.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "MX": {
     "colours": [
@@ -2310,7 +2368,8 @@
       -102
     ],
     "ref": "north-america/mx.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "MY": {
     "colours": [
@@ -2353,7 +2412,8 @@
       35
     ],
     "ref": "africa/mz.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "NA": {
     "colours": [
@@ -2396,7 +2456,8 @@
       8
     ],
     "ref": "africa/ng.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "NG": {
     "colours": [
@@ -2415,7 +2476,8 @@
       8
     ],
     "ref": "africa/ni.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "NI": {
     "colours": [
@@ -2432,7 +2494,8 @@
       -85
     ],
     "ref": "central-america-n-caribbean/nu.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "NL": {
     "colours": [
@@ -2450,7 +2513,8 @@
       5.75
     ],
     "ref": "europe/nl.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "NO": {
     "colours": [
@@ -2540,7 +2604,8 @@
       57
     ],
     "ref": "middle-east/mu.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "PA": {
     "colours": [
@@ -2577,7 +2642,8 @@
       -76
     ],
     "ref": "south-america/pe.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "PG": {
     "colours": [
@@ -2670,7 +2736,8 @@
       35.2
     ],
     "ref": "Al-Quds University, 2023, p. 18",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "PT": {
     "colours": [
@@ -2724,10 +2791,12 @@
       -58
     ],
     "ref": "south-america/pa.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "QA": {
     "colours": [
+      "red",
       "white"
     ],
     "currencies": {
@@ -2758,7 +2827,8 @@
       25
     ],
     "ref": "europe/ro.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "RS": {
     "colours": [
@@ -2776,7 +2846,8 @@
       21
     ],
     "ref": "europe/ri.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "RU": {
     "colours": [
@@ -2794,7 +2865,8 @@
       100
     ],
     "ref": "central-asia/rs.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "RW": {
     "colours": [
@@ -2814,7 +2886,8 @@
       30
     ],
     "ref": "africa/rw.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "SA": {
     "colours": [
@@ -2893,7 +2966,8 @@
       30
     ],
     "ref": "africa/su.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "SE": {
     "colours": [
@@ -2945,7 +3019,8 @@
       14.81666666
     ],
     "ref": "europe/si.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "SK": {
     "colours": [
@@ -2963,7 +3038,8 @@
       19.5
     ],
     "ref": "europe/lo.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "SL": {
     "colours": [
@@ -2983,7 +3059,8 @@
       -11.5
     ],
     "ref": "africa/sl.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "SM": {
     "colours": [
@@ -3020,7 +3097,8 @@
       -14
     ],
     "ref": "africa/sg.json",
-    "star": true
+    "star": true,
+    "three_bands": "vertical"
   },
   "SO": {
     "colours": [
@@ -3081,7 +3159,8 @@
       30
     ],
     "ref": "africa/od.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "ST": {
     "colours": [
@@ -3104,7 +3183,8 @@
       7
     ],
     "ref": "africa/tp.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "SV": {
     "colours": [
@@ -3121,7 +3201,8 @@
       -88.91666666
     ],
     "ref": "central-america-n-caribbean/es.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "SY": {
     "colours": [
@@ -3140,7 +3221,8 @@
       38
     ],
     "ref": "middle-east/sy.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "SZ": {
     "colours": [
@@ -3163,7 +3245,8 @@
       31.5
     ],
     "ref": "africa/wz.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "TD": {
     "colours": [
@@ -3183,7 +3266,8 @@
       19
     ],
     "ref": "africa/cd.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "TG": {
     "colours": [
@@ -3241,7 +3325,8 @@
       71
     ],
     "ref": "central-asia/ti.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "TL": {
     "colours": [
@@ -3484,7 +3569,8 @@
       64
     ],
     "ref": "central-asia/uz.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "VA": {
     "colours": [
@@ -3519,7 +3605,8 @@
       -61.2
     ],
     "ref": "central-america-n-caribbean/vc.json",
-    "star": false
+    "star": false,
+    "three_bands": "vertical"
   },
   "VE": {
     "colours": [
@@ -3538,7 +3625,8 @@
       -66
     ],
     "ref": "south-america/ve.json",
-    "star": true
+    "star": true,
+    "three_bands": "horizontal"
   },
   "VN": {
     "colours": [
@@ -3610,7 +3698,8 @@
       48
     ],
     "ref": "middle-east/ym.json",
-    "star": false
+    "star": false,
+    "three_bands": "horizontal"
   },
   "ZA": {
     "colours": [

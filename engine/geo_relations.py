@@ -4,6 +4,8 @@ from typing import Callable
 
 FACTBOOK = 'geo-profile-v1'
 SOURCES = {
+    'geo-euro-2026': dict(url='https://www.consilium.europa.eu/en/policies/the-euro-facts-and-figures/',
+                          licence='Factual membership', attribution='Council of the European Union'),
     'geo-ps-flag': dict(url='https://www.alquds.edu/wp-content/uploads/2023/06/Why_Study_in_Palestine_Guide.pdf#page=18',
                         licence='Factual colour labels', attribution='Al-Quds University'),
     'geo-eu-languages': dict(url='https://european-union.europa.eu/principles-countries-history/languages_en',
@@ -54,8 +56,8 @@ OCEANS = {
     'indian': 'KE SO TZ MZ ZA MG KM MU SC',
     'atlantic': 'MA MR SN GM GN GW SL LR CI GH TG BJ NG CM GQ GA CG CD AO NA ZA CV ST',
 }
-FLAG_SCOPE = ('Archived flag descriptions, including the Afghan tricolour. Includes named emblem colours and Union Jack colours, '
-              'counts gold as yellow and keeps orange separate from red.')
+FLAG_SCOPE = ('Archived flag descriptions, including the Afghan tricolour. Includes named emblem colours and Union Jack colours. '
+              'Gold counts as yellow, silver as white, maroon as red, saffron as orange and aquamarine as blue.')
 HISTORY = ('First dated independence entry in the archived World Factbook. '
            'Dates can refer to declarations, unions or independence under earlier names.')
 POINT = ('Uses one representative coordinate per country. Crossing a boundary alone does not qualify.')
@@ -187,3 +189,72 @@ def additional_rules(countries, Rule):
         ('inland-sparse','without a coastline and with fewer than 25 residents per km² in 2024',inland & density(0,25),DENSITY),
     ]:
         yield make(key,'compound',desc,cond,scope)
+
+    for number in (2, 3, 4, 5):
+        comparison = 'at least' if number == 5 else 'exactly'
+        cond = Condition(lambda x,n=number: min(5, len(palette(x))) == n, (FACTBOOK,))
+        yield make(f'flag-count-{number}', 'flags',
+                   f'whose archived flag description names {comparison} {number} colours',
+                   cond, FLAG_SCOPE)
+    for direction in ('horizontal', 'vertical'):
+        cond = Condition(lambda x,d=direction: x.get('three_bands') == d, (FACTBOOK,))
+        yield make('flag-bands-' + direction, 'flags',
+                   f'whose archived flag has three main {direction} bands',
+                   cond, 'Repeated colours count as separate bands. Ignore emblems and narrow edging.')
+    for colours in ('red white blue', 'red white green', 'red yellow green'):
+        cond = Condition(lambda x,c=set(colours.split()): palette(x) == c, (FACTBOOK,))
+        label = ', '.join(colours.split()[:2]) + ' and ' + colours.split()[2]
+        yield make('flag-only-' + colours.replace(' ', '-'), 'flags',
+                   'whose archived flag description lists only ' + label, cond, FLAG_SCOPE)
+
+    euro = Condition(primary_euro, ('geo-euro-2026',))
+    yield make('euro-area', 'currencies', 'in the EU that uses the euro', eu & euro, EURO_SCOPE)
+    yield make('euro-seats', 'seat-currency', 'that uses the euro as its main currency',
+               euro, EURO_SCOPE, True)
+    yield make('eu-no-euro', 'currencies', 'in the EU that uses a national currency instead of the euro',
+               eu & Condition(lambda x: not primary_euro(x), euro.evidence), EURO_SCOPE)
+    for region in sorted(regions):
+        yield Rule('currencies-' + region.lower().replace(' ', '-'), 'currency-names',
+                   f'Name a currency listed for a country in {region} (full name or code).',
+                   CURRENCY, regions[region].test, 'currency')
+    for key, label, cond in [
+        ('islands', 'an island country', island),
+        ('landlocked', 'a landlocked country', inland),
+        ('eu', 'an EU member country', eu),
+        ('large', 'a country with at least 50 million residents in 2024', large),
+    ]:
+        yield Rule('currencies-' + key, 'currency-names',
+                   f'Name a currency listed for {label} (full name or code).',
+                   CURRENCY, cond.test, 'currency', cond.evidence, cond.population)
+
+
+def palette(row):
+    return {'yellow' if c == 'gold' else c for c in row['colours']}
+
+
+EURO_SCOPE = 'Uses the 195-country roster after Bulgaria adopted the euro in 2026. Includes only primary use.'
+
+
+def primary_euro(row):
+    # All primary users on this roster list EUR alone. Zimbabwe lists many currencies.
+    return set(row['currencies']) == {'EUR'}
+
+
+CURRENCY_ALIASES = {
+    'EUR': ['Euros'], 'USD': ['US dollar', 'US dollars', 'American dollar', 'United States dollars'],
+    'GBP': ['pound sterling', 'sterling', 'British pounds', 'UK pound'],
+    'INR': ['Indian rupees'], 'JPY': ['yen'], 'CNY': ['yuan', 'renminbi', 'RMB', 'Chinese renminbi'],
+    'CHF': ['Swiss francs'], 'XCD': ['East Caribbean dollar'],
+    'BRL': ['Brazilian reais'], 'BDT': ['taka'], 'THB': ['baht'], 'VND': ['dong'],
+    'MYR': ['ringgit'], 'IDR': ['rupiah'], 'PLN': ['zloty', 'Polish zloty'],
+    'TRY': ['Turkish lire'], 'ZAR': ['rand'], 'NGN': ['naira'], 'ILS': ['Israeli shekel'],
+    'RUB': ['Russian rouble'], 'AED': ['UAE dirham'],
+}
+
+
+def currency_choices(row):
+    for code, name in row['currencies'].items():
+        aliases = [code, *CURRENCY_ALIASES.get(code, ())]
+        if name.endswith((' dollar', ' franc', ' peso', ' rupee', ' pound', ' dinar', ' shilling')):
+            aliases.append(name + 's')
+        yield code, name, aliases

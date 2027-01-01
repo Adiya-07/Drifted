@@ -83,3 +83,44 @@ class GeoRelationTests(unittest.TestCase):
         for a in self.banks['inland-europe-small']:
             self.assertIn('geo-vatican-v1' if a['name']=='Vatican City' else 'geo-population-v1',
                           a['source_ids'])
+
+    def test_euro_roster_and_membership(self):
+        area = set('AT BE BG CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL PT SI SK'.split())
+        self.assertEqual(self.codes('euro-area'), area)
+        self.assertEqual(self.codes('euro-seats'), area | {'AD','MC','ME','SM','VA'})
+        self.assertEqual(self.codes('eu-no-euro'), set('CZ DK HU PL RO SE'.split()))
+        self.assertIn('EUR', self.rows['ZW']['currencies'])
+        self.assertFalse(geo_relations.primary_euro(self.rows['ZW']))
+
+    def test_named_colours_and_bands(self):
+        counts = Counter(code for n in range(2, 6) for code in self.codes(f'flag-count-{n}'))
+        self.assertEqual(counts, Counter(self.rows.keys()))
+        for key, included, excluded in [
+            ('flag-count-2', 'JP AT LV QA', 'IN FR'),
+            ('flag-count-3', 'BS FR IT DE CY US', 'IN JP ZA'),
+            ('flag-count-4', 'IN LK BR', 'DE FR'),
+            ('flag-count-5', 'ZA SS', 'IN'),
+            ('flag-bands-horizontal', 'IN AT MM PS RS', 'FR TH'),
+            ('flag-bands-vertical', 'FR NG IT', 'IN DE'),
+            ('flag-only-red-white-blue', 'FR US GB', 'AT IN'),
+        ]:
+            self.assertTrue(set(included.split()) <= self.codes(key), key)
+            self.assertFalse(set(excluded.split()) & self.codes(key), key)
+
+    def test_currency_code_roundtrip_and_aliases(self):
+        for key, rule in self.rules.items():
+            if rule.output != 'currency':
+                continue
+            bank = self.banks[key]
+            q = dict(id='geo-rule-' + key, answers=bank)
+            matcher = ExploreMatcher(q)
+            names = {c:n for r in self.rows.values() if rule.select(r)
+                     for c,n in r['currencies'].items()}
+            self.assertEqual(len(names), len(bank))
+            for code, name in names.items():
+                a = matcher.validate(q['id'], code.lower())
+                self.assertEqual(a['status'], 'accepted', (key, code))
+                self.assertEqual(a['answer']['id'], matcher.validate(q['id'], name)['answer']['id'])
+        self.assertEqual({a['name'] for a in self.banks['currencies-eu']},
+                         {'Euro', 'Czech koruna', 'Danish krone', 'Hungarian forint',
+                          'Polish złoty', 'Romanian leu', 'Swedish krona'})

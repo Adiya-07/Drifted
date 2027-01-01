@@ -14,7 +14,7 @@ from . import geo_relations
 
 ROOT = Path(__file__).resolve().parents[1] / 'data/geography'
 HASHES = {
-    'facts.json': '914c43bcbf956ed62a24a6771511c53b444c23632fb5627b15e978d075331c66',
+    'facts.json': '4117bad73a3d453e83c502348a815ce4aaf4dfc044410ec0e3020e381cb0acee',
     'countries.json': '8fbdf09e331c0d32ce0f93ffe5b04591f649da3a47ce8e7433bbafd6c8934a71',
     'cities.csv': 'dc9b3c019c6fad8bb9944c788fece3ada7ce9e139d01761c61645046fa931bd7',
 }
@@ -158,6 +158,8 @@ def compile_bank(rule, countries, places):
             choices = [(code, row['name'], row['aliases'])]
         elif rule.output == 'capital':
             choices = [(code + '-' + normalize(n), n, ALIASES.get(n, [])) for n in row['capitals']]
+        elif rule.output == 'currency':
+            choices = geo_relations.currency_choices(row)
         elif rule.output == 'language':
             choices = [(n, n, geo_relations.LANGUAGE_ALIASES.get(n, []))
                        for n in geo_relations.LANGUAGES[rule.key]]
@@ -210,8 +212,11 @@ def extend(catalog, mapping):
         signatures.add(signature)
         ids.add(qid)
         prompts.add(rule.prompt)
+        # Regional colour rules predate the expanded vocabulary in facts.json.
+        region_flag = rule.family == 'flags' and rule.key.split('-')[1] in {
+            r.lower().split()[0] for r in REGIONS}
         fresh.append(dict(id=qid, category='geography', scope='global', prompt=rule.prompt,
-                          geo_family=rule.family, accepted_scope=rule.scope, version=1,
+                          geo_family=rule.family, accepted_scope=rule.scope, version=2 if region_flag else 1,
                           as_of=catalog['snapshot_date'], expected_answers=len(answers), answers=answers,
                           source_ids=sorted({s for a in answers for s in a['source_ids']}),
                           review_only=True, expanded_beta=True,
@@ -224,18 +229,23 @@ def extend(catalog, mapping):
 
 
 def align_legacy(catalog):
-    """Use the same border roster before assembling derived Explore challenges."""
+    """Align border and euro rosters before assembling derived Explore challenges."""
     from .estimates import for_question
     countries, _ = read_tables()
-    predicates = {'global-geo-one-neighbour': lambda x: len(x['borders']) == 1,
+    predicates = {'global-geo-euro-countries': geo_relations.primary_euro,
+                  'global-geo-one-neighbour': lambda x: len(x['borders']) == 1,
                   'global-geo-four-neighbours': lambda x: len(x['borders']) >= 4}
     catalog['sources']['geo-country-v1'] = SOURCES['geo-country-v1']
+    catalog['sources']['geo-euro-2026'] = SOURCES['geo-euro-2026']
     for q in catalog['questions']:
         if q['id'] not in predicates and q['id'] != 'global-geo-capitals':
             continue
         tiers = for_question(q)
         if q['id'] in predicates:
-            rule = Rule(q['id'], 'borders', q['prompt'], BORDER, predicates[q['id']])
+            euro = q['id'] == 'global-geo-euro-countries'
+            rule = Rule(q['id'], 'currencies' if euro else 'borders', q['prompt'],
+                        geo_relations.EURO_SCOPE if euro else BORDER, predicates[q['id']],
+                        sources=('geo-euro-2026',) if euro else ())
             original = {normalize(a['name']): a for a in q['answers']}
             answers = []
             for a in compile_bank(rule, countries, {}):
@@ -243,7 +253,7 @@ def align_legacy(catalog):
                 if previous:
                     a = {**previous, 'source_ids': sorted(set(previous['source_ids'] + a['source_ids']))}
                 answers.append(a)
-            q.update(accepted_scope=BORDER, geo_family='borders')
+            q.update(accepted_scope=rule.scope, geo_family=rule.family)
         else:
             answers = []
             for a in q['answers']:

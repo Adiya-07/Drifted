@@ -27,7 +27,7 @@ class GeographyTests(unittest.TestCase):
     def test_coverage_and_isolation(self):
         self.assertEqual(set(self.countries), ISO)
         self.assertEqual(set(self.places), ISO)
-        self.assertEqual(len(self.q), 179)
+        self.assertEqual(len(self.q), 201)
         self.assertEqual(set(self.mapping.values()), {'global'})
         self.assertTrue(all(q['review_only'] for q in self.q.values()))
         self.assertFalse(audit(self.catalog, self.mapping)['issues'])
@@ -100,7 +100,7 @@ class GeographyTests(unittest.TestCase):
         for seed in range(10):
             seen = {}
             rng = random.Random(seed)
-            for dive in range(1,27):
+            for dive in range(1, 1 + (len(self.q) + 6) // 7):
                 ids = practice.rotating_questions(list(self.q.values()), mixed=False, seen=seen, rng=rng)
                 self.assertEqual(len(set(ids)),7)
                 self.assertEqual(len(set(ids) - seen.keys()),min(7,len(self.q)-len(seen)))

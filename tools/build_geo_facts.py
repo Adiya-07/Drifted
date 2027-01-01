@@ -11,7 +11,8 @@ from tools.build_geography import PINS
 from tools.global_geo_collect import ISO
 
 MONTHS = 'January February March April May June July August September October November December'.split()
-COLOURS = {'white','black','red','green','blue','orange','yellow','gold'}
+COLOURS = {'white','black','red','green','blue','orange','yellow','gold','copper'}
+SHADES = {'maroon':'red', 'saffron':'orange', 'aquamarine':'blue', 'silver':'white'}
 LANGUAGES = ('Portuguese',)
 
 
@@ -41,7 +42,11 @@ def extract(raw, factbook):
         row['ref'] = ref
         gov = doc['Government']
         flag = gov['Flag']['text'].split('<br>')[0].lower()
-        row['colours'] = sorted(COLOURS.intersection(re.findall(r'[a-z]+',flag)))
+        words = re.findall(r'[a-z]+', flag)
+        row['colours'] = sorted(COLOURS.intersection(SHADES.get(w, w) for w in words))
+        bands = re.search(r'^(?:<[^>]+>|description:|\s)*three (?:equal )?(horizontal|vertical) (?:bands|stripes)', flag)
+        if bands:
+            row['three_bands'] = bands.group(1)
         if 'uk flag' in flag.lower():
             row['colours'] = sorted(set(row['colours']) | {'red','white','blue'})
         row['star'] = bool(re.search(r'\b(stars?|pentagram|pentacle)\b', flag))
@@ -61,7 +66,7 @@ def extract(raw, factbook):
         raise ValueError('Unexpected World Factbook snapshot')
     if {k for k,v in rows.items() if 'ref' not in v} != {'PS'}:
         raise ValueError('Unexpected missing country profile')
-    rows['PS'].update(colours=['black','green','red','white'], star=False, ref='Al-Quds University, 2023, p. 18')
+    rows['PS'].update(three_bands='horizontal', colours=['black','green','red','white'], star=False, ref='Al-Quds University, 2023, p. 18')
     return rows
 
 

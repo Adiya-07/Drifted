@@ -93,6 +93,12 @@ GEOGRAPHY_CHECKS = [
     ("geo-rule-places-in", "Coimbatore", True), ("geo-rule-places-in", "Bangalore", True),
     ("geo-rule-places-in", "Tokyo", False), ("geo-rule-next-to-in", "Nepal", True),
     ("global-geo-four-neighbours", "Botswana", True), ("global-geo-one-neighbour", "Cuba", False),
+    ("global-geo-euro-countries", "Bulgaria", True), ("global-geo-euro-countries", "Zimbabwe", False),
+    ("geo-rule-euro-area", "Montenegro", False), ("geo-rule-euro-area", "Croatia", True),
+    ("geo-rule-flag-count-3", "France", True), ("geo-rule-flag-count-3", "India", False),
+    ("geo-rule-flag-bands-horizontal", "India", True), ("geo-rule-flag-bands-vertical", "France", True),
+    ("geo-rule-currencies-asia", "INR", True), ("geo-rule-currencies-asia", "yen", True),
+    ("geo-rule-currencies-europe", "US dollar", False), ("geo-rule-currencies-europe", "euros", True),
     ("global-geo-capitals", "Astana", True),
 ]
 
