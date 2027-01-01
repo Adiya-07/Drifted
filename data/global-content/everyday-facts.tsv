@@ -1,0 +1,1529 @@
+name	aliases	modifiers	links
+Abacus			wood:kodi
+Abandoned house	abandoned building|abandoned warehouse		hideout:familiar
+Abstract art	paint=abstract|paint=abstract painting		paint:rare
+Access card	access cards		lost:deep_cut
+Accordion book	accordion books		paper:kodi
+Acorn	acorns		pocket:kodi
+Actor	actors|video=actress|video=actresses		video:familiar
+Address	addresses		clue:deep_cut
+Air conditioner	ac|air conditioning|air conditioners		library:deep_cut soothing:deep_cut
+Airport			sing:deep_cut
+Alarm	alarm clock|alarms|phone alarm|alarm sound|wake=alarm ringing|wake=morning alarm|wake=alarm going off		wake:common
+Alibi	alibis		clue:kodi
+Alley			hideout:deep_cut
+Alphorn			blow:kodi
+Alternate dimension			hideout:kodi
+Ambulance			wake:rare street-sound:familiar
+Amulet	amulets		treasure:deep_cut magic:familiar
+Ancient coin	ancient coins		treasure:deep_cut museum:rare
+Anger	angry|mad|rage		emotion:common
+Anger and sadness			emotion:deep_cut
+Animal	animals		paint:familiar museum:rare fair:rare
+Animal transformation			power:deep_cut
+Animation	animations		video:deep_cut
+Anniversary			dance-event:familiar
+Ant	ants		under-bed:rare
+Anxiety	anxious		emotion:rare
+Apple	apples		magic:familiar paint:rare
+Aquarium	fish tank|fish bowl|aquariums		glass:rare
+Arcade	arcades		fair:deep_cut
+Arch	arches		decoration:deep_cut
+Archer	archers		castle:deep_cut
+Archive	archives		library:deep_cut
+Argue			family:rare
+Argument			wake:rare street-sound:rare
+Armor	armour|suit of armor|suit of armour		castle:familiar museum:rare
+Arrow	arrows		castle:deep_cut magic:rare museum:deep_cut
+Art	museum=art pieces		souvenir:rare museum:common
+Artifact	artefact|artefacts|artifacts|ancient artifact|ancient artefact|ancient artifacts|ancient artefacts|historical artifacts|historical artefacts		treasure:deep_cut museum:common
+Ash	ashes		clue:deep_cut
+Ashes			write:kodi
+ASMR			soothing:rare
+Atlas			library:deep_cut
+Attic			hideout:rare
+Audio guide	audio guides		museum:kodi
+Audiobook	audiobooks		library:deep_cut
+Auditorium			sing:familiar
+Awe			emotion:rare
+Baby			soothing:rare
+Baby crying	crying baby|baby|crying babies|baby screaming|baby cry		wake:common street-sound:rare
+Baby shower			dance-event:rare
+Bachelor party			dance-event:deep_cut
+Backdrop	backdrops		decoration:rare
+Backpack	school bag|rucksack|backpacks	colour age size	lost:deep_cut under-bed:rare
+Bag	bags|paper=shopping bag	colour size age	paper:common lost:familiar under-bed:familiar library:rare clue:rare magic:rare souvenir:familiar fair:rare wrap:common
+Bagpipes	blow=bagpipe		blow:rare
+Bake			listen:kodi family:rare
+Balcony			sing:rare
+Ball	balls	colour age size	glass:deep_cut under-bed:familiar dance-event:rare
+Balloon	balloons|decoration=helium balloons|decoration=birthday balloons	colour size	video:deep_cut decoration:common fair:familiar blow:familiar
+Balloon animal	balloon animals		fair:kodi
+Ballroom	ballrooms		castle:rare
+Banana leaf			wrap:deep_cut
+Band	bands|live band|rock band|music group		video:common
+Bandage	bandages		pocket:deep_cut
+Bangle	bangles		glass:rare
+Bank			hideout:rare
+Banner	banners|decoration=happy birthday banner		paper:rare write:deep_cut decoration:common fair:rare
+Banquet	banquets		castle:rare
+Bansuri			blow:deep_cut
+Bar			sing:familiar
+Bar mitzvah			dance-event:kodi
+Barbecue	family=bbq		family:rare dance-event:deep_cut
+Barcode	barcodes		library:deep_cut
+Barking	dog barking|dogs barking|barking dog|a dog barking|bark|dog barks		wake:familiar street-sound:familiar
+Barrel	barrels		wood:deep_cut
+Basement	cellar		hideout:common sing:deep_cut
+Basket	baskets		under-bed:deep_cut wrap:familiar
+Bassoon			blow:rare
+Bat	bats		castle:deep_cut
+Bathroom	bath|toilet|washroom		sing:common
+Battery	batteries		pocket:rare lost:deep_cut
+Beach	beaches		sing:rare video:rare paint:familiar
+Beaker	beakers		glass:rare
+Bean	beans		magic:deep_cut
+Bed	beds|hideout=under a bed|hideout=under the bed	colour age size	wood:common castle:familiar hideout:rare sing:deep_cut beat:rare video:rare
+Bed bug	bed bugs		under-bed:deep_cut
+Bed frame	bed frames		wood:rare
+Bed sheet	sheet|sheets|bed sheets		under-bed:rare wrap:rare
+Bedroom			sing:familiar
+Beer bottle	beer bottles		glass:rare
+Bell	bells		castle:deep_cut magic:deep_cut wake:rare beat:rare street-sound:familiar soothing:rare
+Bench	benches|park bench	colour age size	wood:familiar beat:rare fair:deep_cut
+Bengal light	bengal lights		light-up:deep_cut
+Bewilderment			emotion:kodi
+Bicycle			street-sound:familiar
+Bike	bikes	colour age size	lost:deep_cut
+Bill	bills		paper:rare
+Bird	birds|wake=birds chirping|wake=birdsong|wake=chirping|street-sound=birds chirping|street-sound=chirping|soothing=birds chirping|soothing=chirping|soothing=birdsong|soothing=birds singing|soothing=chirping birds|wake=chirping birds|street-sound=chirping birds		wake:familiar street-sound:rare paint:familiar soothing:common
+Birdhouse	birdhouses		wood:kodi paint:deep_cut
+Birdsong recording			soothing:deep_cut
+Birthday	dance-event=birthdays		dance-event:common
+Bite mark	bite marks		clue:deep_cut
+Bittersweetness			emotion:kodi
+Blackboard	chalkboard|blackboards		write:familiar beat:deep_cut
+Blanket	blankets	colour size	under-bed:familiar wrap:rare
+Blender			wake:deep_cut
+Block	blocks		wood:deep_cut
+Blood	blood stain|bloodstains|blood spatter|blood splatter|blood drops		clue:common write:rare
+Board	boards		write:rare
+Board game	board games		paper:deep_cut under-bed:deep_cut
+Boarding pass	boarding passes		souvenir:kodi
+Boat	boats	colour age size	wood:familiar sing:deep_cut video:deep_cut paint:rare
+Body	bodies		clue:familiar write:deep_cut
+Bone	bones|museum=animal bones		treasure:deep_cut museum:familiar
+Bonfire	bonfires		light-up:familiar
+Bongo	bongos		beat:deep_cut
+Book	books|library=library book|paper=exercise book cover	colour age size	paper:common lost:familiar under-bed:familiar library:common treasure:rare write:rare magic:common beat:familiar souvenir:rare museum:familiar
+Book cart	book carts		library:rare
+Book page			wrap:rare
+Book repair tape	book repair tapes		library:kodi
+Bookcase	bookcases	age size	wood:familiar library:familiar
+Bookend	bookends		library:deep_cut
+Bookmark	bookmarks		paper:rare lost:deep_cut library:rare souvenir:deep_cut
+Bookmark tab	bookmark tabs		paper:deep_cut
+Boredom	bored		emotion:rare
+Bottle	bottles	colour age size	glass:common under-bed:rare treasure:rare clue:deep_cut magic:rare beat:familiar souvenir:deep_cut blow:familiar
+Bottle cap	bottle caps		lost:deep_cut
+Bouncy castle	bouncy castles		fair:deep_cut
+Bow	bows	colour age size	castle:deep_cut magic:rare decoration:rare museum:deep_cut
+Bowl	bowls|beat=metal bowl|beat=wooden bowl|beat=plastic bowl	age size	wood:rare glass:familiar beat:rare
+Box	boxes|paper=cardboard box|paper=cardboard|beat=cardboard box|wrap=cardboard boxes|under-bed=cardboard box|wood=storage box	colour size age	wood:rare paper:familiar under-bed:common magic:rare beat:familiar decoration:rare wrap:common
+Boy	boys		video:familiar
+Bracelet	bracelets		lost:rare treasure:familiar magic:rare souvenir:rare
+Braille book	braille books		library:kodi
+Brake	brakes|screeching brakes		street-sound:rare
+Brass instrument			blow:rare
+Breathing	soothing=deep breathing		soothing:rare
+Breathing underwater	breathe underwater|underwater breathing		power:rare
+Bridge	bridges	age size	wood:deep_cut castle:deep_cut hideout:rare paint:rare
+Brochure	brochures		paper:deep_cut
+Broken glass	broken glasses		clue:rare
+Broken lock	broken locks		clue:deep_cut
+Broom	broomstick|flying broom|brooms		wood:deep_cut magic:common
+Brown bag			wrap:deep_cut
+Brown noise			soothing:kodi
+Brown paper			wrap:rare
+Bruise	bruises		clue:rare
+Brush	brushes		write:familiar
+Brush teeth			listen:rare
+Bubble	bubbles		decoration:deep_cut
+Bubble wrap			wrap:rare
+Bucket	buckets|beat=metal bucket|beat=wooden bucket|beat=plastic bucket	age size frame	under-bed:rare beat:familiar
+Bugle			blow:rare
+Build a sandcastle			family:deep_cut
+Build things			listen:deep_cut
+Building		age size	hideout:familiar video:rare paint:rare
+Bulb	bulbs		light-up:rare
+Bullet	bullets		clue:familiar
+Bumper car	bumper cars		fair:rare
+Bunker			hideout:familiar
+Bunting			decoration:rare
+Burger	burgers		fair:rare
+Burlap			wrap:kodi
+Burnt match	burnt matches		clue:kodi
+Bus	street-sound=bus engine|street-sound=buses|street-sound=bus driving	colour size	sing:familiar wake:rare street-sound:common
+Bus pass	bus passes		pocket:rare lost:rare
+Business card	business cards		paper:deep_cut pocket:rare clue:deep_cut
+Busker			street-sound:deep_cut
+Butter lamp	butter lamps		light-up:kodi
+Butterfly	butterflies		paint:rare museum:deep_cut
+Button	buttons		pocket:rare clue:deep_cut
+Cabin			hideout:rare
+Cabinet	cabinets		wood:familiar
+Cable	cables		pocket:deep_cut lost:deep_cut under-bed:rare
+Cafe			sing:rare
+Cajon	cajons		beat:deep_cut
+Cake	cakes		decoration:familiar fair:rare
+Cake candle	birthday candles|birthday candle|cake candles		light-up:familiar
+Cake topper	cake toppers		decoration:deep_cut
+Calendar	calendars		paper:rare wrap:deep_cut
+Calm	calmness|calming|emotion=soothing		emotion:familiar
+Cameo	cameos		video:kodi
+Camera	cameras	age size	library:deep_cut clue:familiar video:familiar museum:deep_cut
+Camp	camping		family:rare
+Campfire	campfires		sing:rare light-up:rare
+Campsite			sing:deep_cut
+Can	cans		beat:rare
+Candelabra	candelabras		light-up:kodi
+Candle	candles	age size	castle:rare treasure:deep_cut magic:rare decoration:familiar souvenir:deep_cut light-up:common soothing:deep_cut
+Candle boat	candle boats		light-up:kodi
+Candle holder	candle holders		glass:deep_cut
+Candy			fair:familiar
+Candy wrapper	candy wrappers		souvenir:deep_cut
+Cannon	cannons		museum:deep_cut
+Canvas			write:deep_cut wrap:deep_cut
+Cap	caps	colour age size	lost:rare souvenir:familiar
+Cape	capes		magic:rare
+Car	cars|automobile|street-sound=cars driving|street-sound=car engine|sports car|sports cars|luxury car|luxury cars|fast car	colour size age	lost:deep_cut hideout:rare sing:common wake:rare video:common street-sound:common paint:rare museum:rare soothing:deep_cut
+Car alarm			street-sound:kodi
+Car hood	car hoods		beat:kodi
+Card	cards	colour size	paper:common pocket:familiar lost:familiar write:rare decoration:rare
+Card catalogue	card catalogues		library:kodi
+Cardboard	cardboards|wrap=cardboard box		beat:deep_cut wrap:familiar
+Carnival			dance-event:rare
+Carousel	merry go round|carousels		fair:familiar
+Carpet	carpets|magic=magic carpet		castle:rare magic:familiar decoration:deep_cut
+Cart	carts		wood:rare
+Carton	cartons		paper:rare
+Castle	castles	age size	hideout:common paint:rare
+Cat	cats|soothing=cat purring		under-bed:familiar wake:rare street-sound:deep_cut paint:familiar soothing:rare
+Catacombs			hideout:deep_cut
+Catalogue	catalogues		library:rare
+Cauldron	cauldrons		magic:rare
+Cave	caves|cavern	age size	hideout:common sing:kodi
+CD	CDs		library:deep_cut
+Celebrate	family=celebrating		family:familiar
+Celebration			dance-event:common
+Cellar	cellars		castle:deep_cut
+Cellophane			wrap:rare
+Certificate	certificates		paper:deep_cut
+Chain	chains		video:rare
+Chair	chairs|library=wooden chair|library=wooden chairs|library=office chair|beat=wooden chair	colour size age	wood:common library:common beat:familiar decoration:rare museum:deep_cut
+Chalice	chalices		magic:deep_cut
+Chalk	stick of chalk|piece of chalk|chalk stick|chalk piece		write:familiar decoration:deep_cut
+Chandelier	chandeliers		glass:rare castle:rare video:deep_cut decoration:deep_cut light-up:deep_cut
+Chant			soothing:deep_cut
+Charcoal	charcoals		write:rare
+Charger	phone charger|mobile charger|charging cable|chargers		pocket:rare lost:familiar under-bed:familiar
+Charging socket	charging sockets		library:deep_cut
+Chat	listen=chatting		listen:rare
+Cheerleading			dance-event:deep_cut
+Chess piece	chess pieces		wood:kodi glass:deep_cut
+Chessboard	chessboards		wood:rare glass:deep_cut
+Chest	chests|castle=treasure chest|magic=treasure chest|wood=treasure chest	age size	wood:rare castle:rare magic:rare beat:rare
+Child	childs		paint:rare
+Children	fair=kids|fair=child|fair=kid		library:rare street-sound:rare fair:rare
+Chills			emotion:kodi
+Chime	soothing=wind chimes|soothing=wind chime		soothing:rare
+Chocolate			pocket:rare souvenir:familiar fair:rare
+Choir			sing:familiar
+Chopstick	chopsticks		wood:rare beat:deep_cut
+Christmas	dance-event=christmas party		dance-event:familiar
+Christmas tree	Christmas trees		light-up:rare
+Church	churches		hideout:rare sing:common
+Church bell			wake:deep_cut soothing:deep_cut
+Church candle	church candles		light-up:deep_cut
+Cigarette	cigarettes		pocket:rare clue:rare light-up:rare
+Circus			fair:deep_cut
+City	cities		hideout:familiar video:rare paint:rare
+Clap	clapping|clapping hands|claps		beat:rare listen:rare
+Clapping			wake:deep_cut street-sound:deep_cut
+Clarinet			blow:familiar
+Classroom			sing:rare
+Clean	cleaning|cleaning the house|housework|chores|doing chores		listen:familiar family:rare
+Clean shoes			listen:kodi
+Cloak	cloaks		magic:familiar
+Clock	clocks|wake=clock ticking|wake=ticking clock|soothing=ticking clock	age size colour	wood:rare glass:rare library:rare magic:rare wake:rare street-sound:deep_cut museum:rare soothing:deep_cut
+Clock tower			hideout:kodi
+Clog	clogs		wood:deep_cut
+Cloning	power=clone|power=duplication		power:rare
+Closet			hideout:rare
+Cloth	wrap=piece of cloth|wrap=cloth bag		wrap:familiar
+Clothes			under-bed:common clue:familiar souvenir:familiar museum:rare wrap:deep_cut
+Cloud	clouds		paint:rare
+Clown	clowns		fair:familiar
+Club	clubs|dance-event=nightclub|dance-event=clubbing		sing:familiar video:rare dance-event:familiar
+Coaster	coasters		glass:deep_cut paper:deep_cut souvenir:deep_cut
+Cockroach	cockroaches		under-bed:rare
+Coconut	coconuts		beat:deep_cut
+Code	codes|listen=coding|listen=programming		clue:deep_cut listen:rare
+Coffee			souvenir:rare paint:deep_cut
+Coffee machine			soothing:deep_cut
+Coffin	coffins		wood:rare
+Coin	coins|change|loose change|spare change	age size colour	pocket:common under-bed:familiar treasure:common magic:rare souvenir:familiar museum:familiar
+College			sing:rare
+College fest			dance-event:rare
+Comb	combs		pocket:rare lost:rare magic:deep_cut
+Comfort	emotion=comforted		emotion:familiar
+Comic	comic book|comic books|comics		paper:rare under-bed:rare library:rare wrap:deep_cut
+Commute	listen=commuting		listen:rare
+Compass	compasses		treasure:rare
+Compass needle	compass needles		treasure:deep_cut
+Computer	pc|desktop|desktop computer|computers	age size	library:common write:common
+Concert	concerts		sing:common fair:rare dance-event:common
+Conch	blow=conch shell|blow=shankh		blow:familiar
+Condom	condoms		pocket:deep_cut
+Conduct			listen:kodi
+Confetti			paper:deep_cut video:deep_cut decoration:common
+Confidence	emotion=confident		emotion:familiar
+Confusion			emotion:deep_cut
+Construction	street-sound=construction noise		wake:rare street-sound:rare
+Contact lens			lost:kodi
+Container			wrap:rare
+Cook	cooking|family=cook together|family=cooking together		listen:familiar family:common
+Cork	corks		wood:kodi
+Corn	corns		fair:rare
+Cornet			blow:deep_cut
+Costume	costumes		video:rare
+Cotton			wrap:deep_cut
+Cotton candy	candy floss|fairy floss		fair:common
+Cough			wake:deep_cut street-sound:deep_cut
+Counter	counters		beat:deep_cut
+Couple	couples		video:familiar
+Courage			emotion:deep_cut
+Courtyard	courtyards		castle:deep_cut
+Craft			fair:deep_cut
+Crash			wake:deep_cut street-sound:rare
+Crayon	crayons		write:familiar
+Creating portals			power:kodi
+Credit card	credit cards		pocket:rare lost:rare
+Credits			video:kodi
+Cricket	soothing=crickets|soothing=crickets chirping		soothing:rare
+Cricket bat	baseball bat|bat|cricket bats		wood:rare
+Crosswalk signal			street-sound:deep_cut
+Crowd			hideout:deep_cut video:familiar street-sound:rare fair:familiar
+Crown	crowns|castle=golden crown	age size	paper:deep_cut castle:common treasure:familiar magic:familiar museum:rare
+Crumb	crumbs		pocket:deep_cut under-bed:deep_cut
+Crutch	crutches		wood:deep_cut
+Cry	listen=crying		listen:rare
+Crying			wake:rare
+Crystal	crystals		treasure:rare magic:familiar
+Crystal ball	crystal balls		glass:kodi magic:familiar
+Cultural event			dance-event:deep_cut
+Cup	cups|beat=metal cup|beat=wooden cup|beat=plastic cup	age size	glass:common paper:familiar beat:rare decoration:rare souvenir:rare paint:deep_cut
+Cupboard	closet cabinet|cupboards		wood:familiar
+Curiosity			emotion:deep_cut
+Currency	currencies|souvenir=foreign currency|souvenir=local currency		souvenir:rare
+Cursed coin	cursed coins		treasure:kodi
+Cursed spindle	cursed spindles		castle:kodi
+Curtain	curtains		decoration:rare
+Cutout	cutouts		decoration:deep_cut
+Cutting board	chopping board|cutting boards		wood:rare
+Cycle	cycling		listen:rare
+Cymbal	cymbals		beat:rare
+Dagger	daggers		treasure:rare magic:deep_cut
+Dance	dancing|dances|video=choreography|video=dance moves|video=people dancing|video=group dance|video=dance routine		video:common listen:common family:familiar
+Dance battle			dance-event:deep_cut
+Dance class			dance-event:rare
+Dance competition			dance-event:familiar
+Dancer	dancers|backup dancers|background dancers		video:common paint:kodi fair:rare
+Darkness control			power:deep_cut
+Date			dance-event:rare
+Date stamp	date stamps		library:kodi
+Daydream	daydreaming		listen:rare
+Debit card	debit cards		pocket:rare lost:rare
+Decanter	decanters		glass:deep_cut
+Decorate			family:rare
+Desert	deserts		hideout:familiar video:deep_cut
+Desk	study table|desks|beat=wooden desk|library=wooden desk|beat=school desk|library=school desk	age size	wood:common library:familiar beat:common
+Determination			emotion:deep_cut
+Diamond	diamonds	colour size	treasure:common
+Diary	diaries		paper:rare under-bed:deep_cut treasure:deep_cut clue:rare
+Dice	dices		pocket:deep_cut
+Dictionary	dictionaries		library:familiar
+Didgeridoo			blow:rare
+Dimension travel			power:deep_cut
+Dining chair	dining chairs		wood:deep_cut
+Dinosaur	dinosaurs|dinosaur skeleton|dinosaur bones		museum:common
+Diorama	dioramas		museum:kodi
+Dirt	dirts		clue:rare write:rare
+Disappointment			emotion:deep_cut
+Disco			dance-event:familiar
+Disco ball	disco balls		decoration:rare light-up:deep_cut
+Disgust			emotion:deep_cut
+Display case	display cases		glass:deep_cut museum:rare
+Distant traffic			soothing:kodi
+Diwali			dance-event:familiar
+Diya	diyas|deepam|diya lamp		light-up:common
+DJ	DJs		video:deep_cut
+DNA			clue:common
+Do homework	homework|doing homework		listen:rare
+Do laundry	listen=doing laundry|listen=washing clothes		listen:rare
+Do makeup	listen=put on makeup|listen=makeup		listen:rare
+Document	documents		lost:rare treasure:deep_cut clue:rare museum:rare
+Dog	dogs		under-bed:familiar wake:common video:deep_cut street-sound:familiar paint:familiar
+Doll	dolls		wood:rare paper:deep_cut under-bed:rare souvenir:rare museum:deep_cut fair:rare
+Dome	domes		glass:deep_cut
+Door	doors|wood=front door|wake=door slamming|wake=slamming door	colour age size	wood:common glass:common library:rare castle:rare magic:rare wake:rare beat:rare street-sound:rare
+Door frame	door frames		wood:deep_cut
+Doorbell			wake:common
+Doubloon	doubloons		treasure:kodi
+Dragon	dragons		castle:common paint:deep_cut
+Draw	drawing		listen:familiar
+Drawbridge	drawbridges		castle:familiar
+Drawer	drawers		wood:rare
+Drawing			paper:rare
+Drawstring bag			wrap:deep_cut
+Dream	dreams		hideout:kodi wake:kodi paint:deep_cut
+Dream control			power:deep_cut
+Dress	dresses	colour size age	magic:rare video:familiar souvenir:rare wrap:rare
+Drill			wake:rare street-sound:rare
+Drink	drinks|listen=drinking		listen:rare fair:rare
+Dripping tap			wake:kodi soothing:deep_cut
+Drive	driving|driving a car|family=go for a drive|family=go on a drive|family=long drive|family=go for a long drive		listen:common family:rare
+Drone	drones		video:kodi
+Drum	drums|drum kit|drum set|beat=metal drum|beat=wooden drum|beat=plastic drum	age size	wood:rare wake:deep_cut beat:common video:familiar street-sound:deep_cut
+Drumstick	drumsticks		wood:kodi beat:rare
+Duduk			blow:kodi
+Due date slip	due date slips		library:kodi
+Dungeon	dungeons		castle:familiar hideout:rare
+Dunk tank	dunk tanks		fair:kodi
+Dust			under-bed:common library:rare clue:deep_cut
+Dust bunny	dust bunnies		under-bed:kodi
+DVD	DVDs		library:deep_cut
+Earbuds	airpods|earbud		pocket:familiar lost:familiar under-bed:rare
+Earphones	earphone		pocket:rare lost:familiar under-bed:rare
+Earring			pocket:deep_cut lost:rare treasure:rare clue:deep_cut souvenir:deep_cut
+Earth control			power:rare
+Earthquake			wake:kodi
+Easel	easels		wood:kodi
+Eat	eating|eat food|eating food|family=dinner together|family=eat together|family=eating together|family=have a meal|family=family dinner		listen:familiar family:common
+Eat out	go out to eat|dinner|have dinner|go out for dinner		family:rare
+Eclipse	eclipses		paint:kodi
+Edit videos			listen:rare
+Egyptian mummy	Egyptian mummies		museum:deep_cut
+Elasticity			power:rare
+Electricity			power:rare
+Elemental powers			power:rare
+Elephant	elephants		paint:deep_cut
+Elevator			sing:deep_cut
+Email	emails		write:rare
+Embarrassment			emotion:deep_cut
+Emerald	emeralds		treasure:familiar
+Emotion	emotions		paint:deep_cut
+Empathy			emotion:deep_cut
+Empty parking lot			sing:kodi
+Enchanted rose	enchanted roses		castle:kodi magic:kodi
+Encyclopedia	encyclopaedia|encyclopedias		library:rare
+Energy	energetic|energized		emotion:familiar
+Engagement			dance-event:rare
+Engine			street-sound:familiar
+English horn			blow:kodi
+Enhanced senses			power:deep_cut
+Envelope	envelopes	age size	paper:familiar write:rare wrap:familiar
+Envy			emotion:deep_cut
+Eraser	erasers		lost:rare
+Euphonium			blow:kodi
+Euphoria			emotion:deep_cut
+Exam paper			paper:rare
+Excitement	excited		emotion:common
+Exercise	exercising|working out|work out|gym|going to the gym		listen:common
+Explosion			wake:rare
+Eye	eyes		paint:rare
+Eye patch	eye patches		treasure:deep_cut
+Eyedropper	eyedroppers		glass:deep_cut
+Fabric	fabrics|wrap=textile	colour size	clue:rare write:deep_cut decoration:rare wrap:familiar
+Face	faces|paint=human face|someone's face|a person's face|person's face|woman's face|man's face		paint:common
+Face paint			fair:rare
+Factory			hideout:rare
+Fairy	fairies		castle:rare
+Fairy lights	string lights|christmas lights		decoration:familiar light-up:familiar
+Falling object			wake:deep_cut
+False bottom	false bottoms		treasure:kodi
+Family	families		paint:rare fair:rare
+Family gathering			dance-event:rare
+Fan	fans		paper:deep_cut library:rare souvenir:deep_cut soothing:familiar
+Fantasy	fantasies		paint:deep_cut
+Farewell			dance-event:rare
+Farm			hideout:deep_cut
+Father	dad|appa		wake:rare
+Fear	scared|afraid		emotion:familiar
+Feast	feasts		castle:deep_cut
+Feather	feathers		pocket:deep_cut treasure:deep_cut write:rare magic:rare decoration:deep_cut souvenir:deep_cut
+Fence	fences		wood:rare
+Ferris wheel	giant wheel|big wheel|Ferris wheels		fair:common
+Festival	dance-event=festivals		sing:rare dance-event:common
+Festival procession			dance-event:kodi
+Fibre	fiber|fibers|fibres		clue:deep_cut
+Field	fields		paint:rare
+Fight	fights		video:rare
+Figurine	figurines|souvenir=miniature|souvenir=miniatures		souvenir:rare
+File	files		lost:rare
+Fine	fines		library:deep_cut
+Finger	fingers|fingertips		write:familiar beat:familiar blow:rare
+Finger nail	finger nails		clue:deep_cut
+Fingerprint	fingerprints		clue:common
+Fire	soothing=fire crackling|soothing=crackling fire		video:rare light-up:familiar soothing:rare
+Fire alarm			wake:rare
+Fire control	fire|fire powers|control fire|shoot fire|fireballs|power=pyrokinesis		power:familiar
+Fire engine	fire truck		street-sound:rare
+Fire pit	fire pits		light-up:deep_cut
+Firecracker	firecrackers|crackers|cracker|light-up=pataka		light-up:common
+Firecracker chain	firecracker chains		light-up:deep_cut
+Fireplace	fireplaces		castle:rare light-up:deep_cut soothing:deep_cut
+Firework	fireworks		light-up:common
+Fireworks	firework		wake:rare video:deep_cut street-sound:deep_cut fair:rare
+Fish			family:deep_cut paint:deep_cut
+Flag	flags|souvenir=national flag	colour age size	castle:familiar treasure:rare decoration:familiar souvenir:familiar museum:rare fair:rare
+Flare	flares		light-up:rare
+Flash mob			dance-event:deep_cut
+Flashlight	flashlights		under-bed:deep_cut
+Flask	flasks		glass:rare
+Flintlock	flintlocks		treasure:deep_cut
+Floating lantern	floating lanterns		light-up:deep_cut
+Floor	floors|wood=flooring		wood:familiar beat:familiar
+Flower	flowers|decoration=bouquet	colour age size	paper:rare pocket:deep_cut magic:rare video:rare decoration:common souvenir:deep_cut paint:common
+Flower wall	flower walls		decoration:kodi
+Flute	flutes		wood:deep_cut magic:rare soothing:rare blow:common
+Fly kites			family:kodi
+Flyer	flyers|paper=flier|paper=leaflet|paper=leaflets		paper:rare
+Flying	fly|flight|ability to fly		power:common
+Flying carpet	flying carpets		magic:kodi
+Fog machine	fog machines		decoration:deep_cut
+Foil	wrap=aluminium foil|wrap=aluminum foil|wrap=tin foil		wrap:familiar
+Folder	folders		paper:rare
+Food	fair=street food|souvenir=local food|souvenir=local snack|souvenir=local snacks|souvenir=local delicacies|souvenir=snacks		souvenir:familiar paint:deep_cut fair:common
+Food truck	food trucks		fair:deep_cut
+Foot	feet		beat:common
+Footprint	footprints|bloody footprint|bloody footprints|muddy footprint|muddy footprints|footprints in the mud		clue:common
+Footsteps	footstep|people walking		wake:rare street-sound:familiar soothing:deep_cut
+Force field			power:rare
+Foreign currency	foreign currencies		pocket:kodi
+Forest	woods|the woods|forests		hideout:common sing:deep_cut video:deep_cut paint:familiar soothing:deep_cut
+Fork	forks		beat:deep_cut
+Fort			hideout:deep_cut
+Fortune cookie slip	fortune cookie slips		paper:kodi pocket:kodi
+Fortune teller	fortune tellers		paper:kodi fair:kodi
+Fossil	fossils|museum=dinosaur fossil|museum=dinosaur fossils		museum:common
+Fountain	fountains		castle:deep_cut soothing:rare
+Fountain firework	fountain fireworks		light-up:rare
+Frame	frames	age colour size	glass:rare souvenir:rare
+Freedom			emotion:rare
+French horn			blow:rare
+Friend	friends		paint:rare fair:rare
+Fries	french fries		fair:rare
+Fruit	paint=fruits|paint=fruit bowl|paint=bowl of fruit		paint:familiar
+Frustration			emotion:rare
+Fun			emotion:rare
+Funeral			sing:deep_cut dance-event:deep_cut
+Furniture			wood:common museum:deep_cut
+Furoshiki			wrap:kodi
+Game	games|fair=carnival games		fair:common
+Garage			hideout:rare sing:deep_cut
+Garbage truck			wake:kodi street-sound:deep_cut
+Garden	gardens		castle:rare hideout:deep_cut sing:rare listen:deep_cut family:deep_cut paint:familiar
+Garden light	garden lights		light-up:deep_cut
+Gargoyle	gargoyles		castle:kodi
+Garland	garlands|flower garland	colour size	paper:deep_cut decoration:familiar
+Gas lamp	gas lamps		light-up:rare
+Gate	gates		castle:familiar
+Gavel	gavels		wood:kodi
+Gem	gems	colour size	treasure:familiar magic:familiar museum:rare
+Generator	generators		fair:deep_cut
+Get dressed			listen:rare
+Ghost	ghosts		under-bed:rare castle:rare
+Gift	gifts|souvenir=presents		decoration:rare souvenir:common
+Gift bag	wrap=gift bags		wrap:familiar
+Gift box			wrap:rare
+Gift tag	gift tags		paper:deep_cut
+Girl	girls		video:familiar
+Give gifts			family:rare
+Glass	glass=drinking glass|glass=drinking glasses|glass=tumbler|clue=glass shard|clue=shards of glass	age size colour	glass:common clue:rare write:rare beat:familiar museum:familiar
+Glass bottle	blow=glass bottles		blow:rare
+Glass breaking			wake:rare street-sound:kodi
+Glass slipper	glass shoe|glass shoes|glass slippers		magic:rare
+Glasses	spectacles|specs|eyeglasses		pocket:rare lost:common under-bed:deep_cut
+Glasses case	spectacles case|glasses cases		lost:rare
+Glitter			decoration:familiar
+Globe	globes		library:rare
+Glove	gloves		lost:rare clue:familiar
+Glow stick	glow sticks		decoration:deep_cut light-up:rare
+Go boating			family:deep_cut
+Go for a walk	family=walking|family=walk		family:rare
+Go on a safari			family:kodi
+Go on a trip	trip|vacation|road trip|go on vacation		family:familiar
+Go out	family=going out		family:familiar
+Go sightseeing	sightseeing		family:rare
+Go skiing			family:deep_cut
+Go to a fair			family:deep_cut
+Go to a museum			family:deep_cut
+Go to a park	family=park|family=go to the park		family:rare
+Go to church			family:rare
+Go to mosque			family:rare
+Go to temple	family=visit temple|family=go to the temple		family:rare
+Go to the beach	beach|going to the beach		family:familiar
+Goblet	goblets		castle:deep_cut treasure:rare magic:deep_cut
+God	gods|paint=goddess		paint:rare
+Gold	gold pieces|treasure=bag of gold|treasure=pile of gold|treasure=gold bullion bars		castle:familiar treasure:common video:rare
+Gold bar	gold bars|gold bullion		treasure:rare
+Gold chain	gold chains		treasure:rare
+Gold coin	gold coins|golden coins|golden coin		treasure:familiar
+Gold cup	gold cups		treasure:rare
+Golden egg	golden eggs		magic:kodi
+Gong	gongs		beat:deep_cut
+Goosebumps			emotion:rare
+Graduation	dance-event=graduation party		dance-event:familiar
+Grass	blow=blade of grass		blow:deep_cut
+Gratitude			emotion:deep_cut
+Graveyard			hideout:rare
+Gravity control			power:deep_cut
+Green screen	green screens		video:kodi
+Greenhouse	greenhouses		glass:deep_cut
+Greeting card	greeting cards|birthday card|birthday cards|christmas card|christmas cards|wedding card		paper:rare
+Grief	emotion=sorrow		emotion:rare
+Grill	grills		light-up:rare
+Growing			power:rare
+Guard	guards		castle:familiar
+Guide	guides		museum:rare
+Guilt			emotion:deep_cut
+Guitar	electric guitar|acoustic guitar|guitars	colour size	wood:rare magic:deep_cut wake:deep_cut beat:familiar video:common street-sound:deep_cut paint:deep_cut soothing:familiar
+Guitar pick	guitar picks		pocket:kodi lost:kodi
+Gum	chewing gum|bubble gum		pocket:familiar
+Gun	guns|clue=pistol|clue=handgun		treasure:rare clue:common museum:rare
+Gym			sing:deep_cut
+Hail			wake:deep_cut
+Hair	strand of hair|hair strand|strands of hair		under-bed:rare clue:common
+Hair clip	hair clips		lost:deep_cut
+Hair tie	hairband|hair ties		pocket:rare lost:rare
+Hall	halls		castle:rare sing:rare
+Halloween			dance-event:rare
+Hammer	hammers|clue=bloody hammer		wood:deep_cut clue:rare street-sound:deep_cut
+Hand	hands|palms|palm|beat=clap hands|beat=clapping hands together|blow=cupped hands		write:deep_cut beat:common blow:familiar
+Handbag	handbags		souvenir:deep_cut
+Handicraft	handicrafts		souvenir:deep_cut fair:deep_cut
+Handkerchief	hanky|hankie|handkerchiefs	colour size	pocket:familiar lost:familiar wrap:rare
+Handle	handles		wood:rare
+Handmade paper			wrap:kodi
+Handprint	handprints		clue:rare
+Handwriting			clue:deep_cut
+Hanger	hangers		wood:deep_cut
+Hanging pompom	hanging pompoms		decoration:kodi
+Happiness	happy|feeling happy		emotion:common dance-event:deep_cut
+Harmonica	blow=mouth organ|blow=mouth harp		blow:common
+Harp	harps		magic:deep_cut soothing:rare
+Hat	hats	colour age size	lost:rare treasure:rare magic:familiar video:rare souvenir:familiar
+Haunted house	haunted houses|fair=ghost house		hideout:deep_cut fair:deep_cut
+Have fun			family:rare
+Head	heads		beat:rare
+Headbang			listen:deep_cut
+Headphones	headphone|wireless headphones|bluetooth headphones		pocket:rare lost:familiar library:rare video:deep_cut
+Healing	heal|heal people|healing powers		power:familiar
+Hearing aid	hearing aids		lost:kodi
+Heart	hearts		decoration:rare
+Heartbeat			soothing:rare
+Heartbreak	heartbroken|emotion=broken heart		emotion:familiar
+Helicopter	helicopters		video:deep_cut
+Helmet	helmets		beat:deep_cut
+Hiding child	hiding childs		under-bed:deep_cut
+Highlighter	highlighters		write:rare
+Hike	hiking		listen:deep_cut family:rare
+History			museum:familiar
+Hockey stick	hockey sticks		wood:deep_cut
+Holi			dance-event:familiar
+Holiday			dance-event:rare
+Hollow tree			hideout:deep_cut
+Home	house|at home|my house		sing:common
+Homecoming			dance-event:kodi
+Homesickness			emotion:deep_cut
+Hope	emotion=hopeful		emotion:familiar
+Horn	car horn|horns|car horns|honking|car honking|cars honking|honks|street-sound=honking horns|street-sound=honking cars|street-sound=horn honking|street-sound=beeping		wake:familiar street-sound:common blow:common
+Horse	horses		castle:familiar video:deep_cut street-sound:deep_cut paint:rare fair:rare
+Hospital			hideout:rare sing:deep_cut
+Hot dog	hot dogs		fair:rare
+Hot water bottle	hot water bottles		under-bed:kodi
+Hotel			hideout:rare sing:rare
+Hotel soap	hotel soaps		souvenir:kodi
+Hourglass	hourglasses		glass:deep_cut treasure:deep_cut magic:deep_cut
+House	houses|wood=cabin|wood=log cabin|hideout=home|hideout=haunted mansion|hideout=safe house	colour size age	wood:familiar hideout:common video:rare paint:common
+House party			dance-event:deep_cut
+Housewarming			dance-event:deep_cut
+Hum	humming|hum along		listen:familiar
+Humming			soothing:rare
+Hunting horn			blow:deep_cut
+Hut			hideout:deep_cut
+Hype	emotion=hyped		emotion:rare
+Hypnosis			power:rare
+Ice			write:deep_cut
+Ice cream			fair:familiar
+Ice cream truck			street-sound:deep_cut
+Ice powers	ice|freeze|freezing		power:familiar
+Ice sculpture	ice sculptures		decoration:deep_cut
+ID card	id|identification card|identity card|ID cards		pocket:familiar lost:familiar library:rare clue:rare
+Illusion			power:deep_cut
+Immortality	immortal|live forever		power:familiar
+Incense	incense stick|incense sticks|agarbatti		light-up:familiar
+Ink	inks		write:familiar
+Insect	insects		museum:deep_cut
+Inside a painting			hideout:kodi
+Inspiration	emotion=inspired		emotion:rare
+Instrument	musical instrument|musical instruments|instruments		video:rare
+Invincibility			power:rare
+Invisibility	invisible|turn invisible|become invisible		power:common
+Invisible ink	invisible inks		write:kodi
+Invitation	invitations		paper:rare
+Iron clothes	listen=ironing		listen:deep_cut
+Island	islands		hideout:common paint:deep_cut
+Jacket	jackets	colour age size	lost:rare
+Jackhammer			street-sound:kodi
+Jar	jars|glass=glass jar		glass:familiar beat:deep_cut wrap:deep_cut
+Jealousy			emotion:rare
+Jester	jesters		castle:rare
+Jewel	jewels|precious stone|precious stones		castle:rare treasure:common museum:familiar
+Jewellery	jewelry|jewellry		lost:deep_cut treasure:familiar clue:rare video:rare souvenir:familiar museum:rare fair:deep_cut
+Jog	listen=jogging		listen:rare
+Journal	journals		library:rare
+Joy	joyful		emotion:common
+Jug	jugs		glass:rare blow:deep_cut
+Juggler	jugglers		fair:deep_cut
+Jungle	hideout=jungle hideout		hideout:familiar
+Jute bag			wrap:rare
+Kaleidoscope	kaleidoscopes		glass:kodi
+Karaoke	karaoke bar|karaoke night|karaoke room		sing:familiar family:deep_cut dance-event:deep_cut
+Kazoo			blow:rare
+Key	keys|car key|car keys|house keys|house key|bike key|bike keys	colour age size	pocket:common lost:common under-bed:rare castle:deep_cut treasure:familiar clue:familiar magic:familiar
+Keyboard	keyboards		write:common beat:rare
+Keychain	key ring|key rings|keychains	age size	pocket:rare magic:rare souvenir:common
+King	kings		castle:common paint:deep_cut
+Kiss	kisses		video:rare
+Kitchen			sing:familiar
+Kite	kites		paper:rare
+Knee	knees		beat:familiar
+Knife	knives|pocket=pocket knife|pocket=penknife|clue=bloody knife		pocket:rare treasure:rare clue:common write:rare beat:deep_cut
+Knight	knights|knight in armor|knight in armour|knights in armor|knights in armour		castle:common
+Knit			listen:deep_cut
+Knock	knocking|knock on the door|knocking on the door|door knocking|wake=someone knocking		wake:familiar
+Label	labels		paper:rare
+Laboratory	lab|secret lab		hideout:familiar
+Ladder	ladders		wood:rare library:rare
+Lair	secret lair|hideout|secret hideout		hideout:common
+Lake	lakes		paint:rare soothing:deep_cut
+Lamp	lamps|magic=magic lamp|library=reading lamp|library=desk lamp|library=table lamp	colour size age	glass:rare library:rare magic:familiar paint:deep_cut light-up:common museum:rare
+Landscape	landscapes|scenery		paint:familiar
+Lantern	lanterns|decoration=paper lanterns|decoration=paper lantern|decoration=chinese lanterns	colour size	paper:deep_cut magic:deep_cut decoration:familiar light-up:familiar
+Laptop	laptops	age size	library:rare clue:rare write:familiar beat:deep_cut
+Laser	lasers		write:deep_cut video:deep_cut
+Laser eyes	heat vision|laser vision		power:familiar
+Laugh			family:rare
+Laughing			wake:deep_cut
+Laughter	laughing|people laughing		street-sound:rare soothing:rare
+Laundromat			sing:kodi
+Laundry			under-bed:rare
+Leaf	leaves		souvenir:deep_cut blow:rare wrap:deep_cut
+Leaves	soothing=rustling leaves|soothing=leaves rustling		soothing:rare
+LED	LEDs		decoration:rare light-up:rare
+Leg	legs		beat:familiar
+Lego	lego brick|lego bricks|legos		under-bed:deep_cut
+Lemon juice			write:kodi
+Lemonade	lemonades		fair:rare
+Lens			glass:familiar
+Letter	letters	age size colour	paper:common treasure:rare clue:familiar write:rare
+Librarian	librarians		library:common
+Library	libraries	age size	castle:rare hideout:deep_cut
+Library card	library pass|library cards		library:familiar
+Lid	lids|beat=metal lid|beat=wooden lid|beat=plastic lid		beat:rare
+Lie down	listen=lying down		listen:rare
+Light	lights|lighting|video=stage lights|video=stage light	colour size	library:familiar video:familiar decoration:common paint:deep_cut light-up:familiar fair:familiar
+Light bulb	bulb|bulbs|light bulbs		glass:familiar
+Light control			power:deep_cut
+Lighter	lighters		pocket:familiar lost:deep_cut light-up:rare
+Lighthouse			hideout:deep_cut
+Lightning			power:familiar
+Lint	lints		pocket:rare
+Lion	lions		paint:deep_cut
+Lip balm	chapstick|lip balms		pocket:familiar lost:rare
+Lip sync			listen:kodi
+Lips	blow=lip		blow:rare
+Lipstick			clue:deep_cut write:rare
+Listen to music	listening to music		family:rare
+Living room			sing:rare
+Lizard	lizards		under-bed:deep_cut
+Local newspaper	local newspapers		souvenir:kodi
+Locker	lockers		library:deep_cut
+Locker key	locker keys		lost:kodi
+Locket	lockets		treasure:rare magic:rare
+Log	logs		wood:rare
+Loneliness	lonely		emotion:familiar
+Longing	emotion=missing someone		emotion:rare
+Look at photo albums			family:kodi
+Loud noise	loud bang|bang|sudden noise|loud noises|loud sound|loud sounds|banging|noise		wake:familiar
+Love	emotion=in love|emotion=loved		emotion:common paint:rare
+Love letter	love letters		under-bed:kodi
+Luck			power:deep_cut
+Lucky coin	lucky coins		pocket:kodi
+Luggage tag	luggage tags		lost:kodi souvenir:deep_cut
+Lullaby			soothing:rare
+Luminaria	luminarias		light-up:kodi
+Lunch box	lunch boxes		lost:rare
+Lute	lutes		magic:rare
+Machine	machines		museum:rare
+Magazine	magazines	age colour size	paper:familiar under-bed:rare library:familiar wrap:rare
+Magic			power:familiar
+Magic wand	magic wands		treasure:deep_cut
+Magician	magicians		fair:deep_cut
+Magnet	fridge magnet|fridge magnets|refrigerator magnet|refrigerator magnets|magnets		souvenir:common
+Magnifying glass	magnifying glasses		glass:rare
+Maid	maids		castle:rare
+Make crafts			family:deep_cut
+Make rangoli			family:kodi
+Mall			sing:rare
+Mallet	mallets		wood:deep_cut
+Man	men		paint:familiar
+Mansion			hideout:rare
+Manuscript	manuscripts		museum:deep_cut
+Map	maps	age size	paper:rare library:rare treasure:common clue:deep_cut magic:rare souvenir:rare museum:familiar wrap:rare
+Marble	marbles		glass:rare pocket:deep_cut under-bed:deep_cut souvenir:deep_cut
+Marionette	marionettes		wood:kodi
+Marker	markers	colour age size	write:common
+Market			sing:deep_cut street-sound:deep_cut
+Marquee letter	marquee letters		decoration:kodi
+Mask	masks		paper:deep_cut pocket:rare lost:rare under-bed:deep_cut clue:rare magic:rare video:deep_cut decoration:deep_cut souvenir:deep_cut museum:deep_cut fair:rare
+Masquerade			dance-event:kodi
+Matchbox	matchboxes		pocket:rare clue:deep_cut souvenir:kodi
+Matchstick	matches|match|matchsticks		wood:rare light-up:familiar
+Mattress	mattresses		under-bed:deep_cut
+May Day			dance-event:kodi
+Medallion	medallions		treasure:rare
+Medicine	medicines		pocket:rare lost:deep_cut
+Meditate	listen=meditating		listen:rare
+Mehndi			dance-event:deep_cut
+Melancholy			emotion:rare
+Melodica			blow:kodi
+Memory	memories		souvenir:rare paint:deep_cut
+Memory card	memory cards		lost:kodi
+Memory manipulation			power:kodi
+Menorah	menorahs		light-up:kodi
+Menu	menus		paper:rare
+Message	messages		clue:familiar
+Message in a bottle	message in a bottles		treasure:kodi
+Metal	metals		beat:rare
+Metal control			power:deep_cut
+Meteorite	meteorites		museum:deep_cut
+Metronome	metronomes		wood:kodi
+Microfilm	microfilms		library:deep_cut
+Microphone	mic|mics|mike|microphones		video:familiar
+Microscope slide	microscope slides		glass:kodi
+Military base			hideout:deep_cut
+Mind control	control minds		power:familiar
+Mind reading	read minds|reading minds|telepathy		power:common
+Mine			hideout:deep_cut
+Mint	mints		pocket:rare
+Mirror	mirrors|magic=magic mirror|magic=talking mirror|magic=enchanted mirror|magic=magical mirror	age size colour	glass:common pocket:deep_cut castle:rare treasure:deep_cut write:rare magic:common video:deep_cut decoration:rare paint:deep_cut
+Mirror maze	mirror mazes		fair:deep_cut
+Mirror world			hideout:kodi
+Mixer			wake:deep_cut
+Moat	moats		castle:familiar
+Model	models		souvenir:deep_cut museum:rare
+Money	cash|banknote|banknotes|currency notes|currency note|paper money|rupees|dollars		paper:common pocket:common lost:common under-bed:common treasure:common video:rare
+Monster	monsters		under-bed:common castle:rare
+Monument	monuments		museum:rare
+Moon	moons		hideout:deep_cut paint:rare
+Morse code	morse codes		write:kodi
+Mosque			sing:rare
+Mosquito			wake:rare
+Mother	mom|mum|mom yelling|mother shouting|amma|wake=mom calling|wake=my mom calling		wake:familiar
+Motivation	motivated		emotion:familiar
+Motorbike helmet	motorbike helmets		video:deep_cut
+Motorcycle	motorbike|bike|motorbikes|bikes|motorcycles		wake:rare video:rare street-sound:common
+Mountain	mountains|hill|hills		hideout:familiar sing:deep_cut video:rare paint:common
+Mountain range	mountain ranges		paint:deep_cut
+Mouse	mice		lost:deep_cut under-bed:rare
+Mouth			blow:familiar
+Mud	muds		clue:rare write:rare
+Muddy boots			clue:deep_cut
+Mug	mugs	age size	glass:familiar beat:deep_cut souvenir:familiar
+Mummy	mummies		museum:familiar
+Museum			hideout:deep_cut
+Music	wake=loud music|soothing=soft music|soothing=classical music|soothing=lofi|soothing=relaxing music		library:rare wake:common street-sound:familiar fair:familiar soothing:common
+Music box	music boxes		treasure:kodi magic:deep_cut
+Music festival			dance-event:rare
+Music player			street-sound:deep_cut
+Music room			sing:deep_cut
+Musical instrument	musical instruments		museum:deep_cut
+Musician	musicians		video:familiar
+Nadaswaram			blow:deep_cut
+Nail	nails		pocket:deep_cut write:rare
+Name tag	name tags		lost:deep_cut
+Napkin	napkins		paper:familiar decoration:rare wrap:deep_cut
+Nature	natures|paint=natural scenery		paint:common soothing:familiar
+Navratri			dance-event:rare
+Necklace	necklaces	colour age size	glass:deep_cut pocket:deep_cut lost:rare treasure:familiar magic:familiar souvenir:rare
+Needle	needles		lost:deep_cut write:deep_cut magic:deep_cut
+Neighbour	neighbor|neighbors		wake:rare
+Neon sign	neon signs		decoration:deep_cut light-up:rare
+New Year	dance-event=new years eve|dance-event=new years|dance-event=new year party		dance-event:familiar
+Newspaper	newspapers|wrap=old newspaper		paper:common library:familiar wrap:common
+Night out			dance-event:rare
+Night sounds			soothing:deep_cut
+Night vision			power:rare
+Nightmare	nightmares		paint:kodi
+Nose			blow:rare
+Nostalgia	nostalgic|emotion=memories		emotion:common
+Note	notes		paper:familiar pocket:rare clue:familiar
+Notebook	exercise book|notepad|rough notebook|notebooks	colour size age	paper:common lost:rare under-bed:rare library:rare write:familiar
+Notice board	notice boards		library:rare
+Notification	message notification|notification sound		wake:familiar
+Novel	novels		library:familiar
+Oar	oars		wood:deep_cut
+Oboe			blow:rare
+Ocarina			blow:deep_cut
+Ocean	sea|oceans|soothing=ocean sounds|soothing=sea waves crashing		hideout:rare video:rare paint:familiar soothing:common
+Office			hideout:rare sing:rare
+Office party			dance-event:deep_cut
+Oil lamp	oil lamps		light-up:rare
+Old atlas			wrap:kodi
+Old things	antiques|antique|old items|historical objects		museum:familiar
+Onam			dance-event:rare
+Open presents			family:rare
+Opera house			sing:deep_cut
+Optical fibre	optical fiber|optical fibres		glass:kodi
+Orb	orbs		magic:rare
+Origami			paper:familiar decoration:kodi
+Ornament	ornaments		glass:rare decoration:rare
+Pack			listen:deep_cut
+Package			wrap:rare
+Paddle	paddles		wood:deep_cut
+Page turning			soothing:deep_cut
+Pain			emotion:rare
+Paint	paints|listen=painting		clue:deep_cut write:familiar listen:rare
+Paintbrush	paintbrushes		write:rare magic:deep_cut
+Painting	museum=paintings|museum=artwork|museum=artworks	age size	paper:rare castle:rare magic:deep_cut souvenir:rare paint:rare museum:common fair:deep_cut
+Palace			hideout:rare
+Pan	pans|frying pan|beat=metal pan|beat=wooden pan|beat=plastic pan		beat:familiar
+Pan flute	blow=pan pipes		blow:rare
+Paper	piece of paper|sheet of paper|scrap of paper|sheets of paper|blow=coloured paper|blow=colored paper|blow=plain paper|wrap=coloured paper|wrap=colored paper|wrap=plain paper|piece of scrap paper|scraps of paper	colour size age	wood:rare pocket:familiar under-bed:rare library:familiar clue:familiar write:common decoration:familiar blow:rare wrap:common
+Paper bag	paper bags		paper:familiar wrap:rare
+Paper boat	paper boats|paper=boat		paper:rare
+Paper chain	paper chains		paper:kodi decoration:kodi
+Paper clip	paper clips		pocket:deep_cut write:deep_cut
+Paper crane	paper cranes		paper:kodi
+Paper flower	paper flowers		decoration:rare
+Paper lantern	paper lanterns		light-up:rare
+Paper plane	paper airplane|paper aeroplane|aeroplane|airplane|plane|paper planes		paper:familiar
+Paper quilling			paper:kodi
+Paper straw	paper straws		paper:deep_cut
+Paper towel	paper towels		paper:rare
+Paperweight	paperweights		glass:deep_cut
+Papier mache	papier maches		paper:deep_cut
+Parade			dance-event:rare
+Parallel universe			hideout:kodi
+Parcel			wrap:deep_cut
+Park	parks		hideout:rare sing:rare paint:rare
+Parking ticket	parking tickets		pocket:deep_cut lost:deep_cut
+Party	parties|dance-event=birthday party|dance-event=birthday parties		sing:familiar wake:deep_cut video:familiar listen:rare family:rare dance-event:common
+Party blower			blow:deep_cut
+Party hat	party hats		paper:deep_cut decoration:rare
+Party horn	blow=party horn blower		blow:rare
+Passport	passports		paper:rare pocket:deep_cut lost:rare
+Password	passwords		lost:rare
+Patch	patches		souvenir:deep_cut
+Pavement	pavements		write:deep_cut
+Peace	peaceful|emotion=peace of mind|sense of peace|feeling of peace|inner peace		emotion:familiar
+Peacock	peacocks		paint:deep_cut
+Pearl	pearls		treasure:familiar
+Pebble	pebbles		pocket:rare souvenir:deep_cut
+Peg	pegs		wood:kodi
+Pen	ballpoint pen|ball pen|ink pen|fountain pen|pens	colour size age	pocket:common lost:common under-bed:familiar library:familiar write:common magic:rare beat:common souvenir:rare
+Pen cap	pen caps		lost:deep_cut
+Pencil	pencils|lead pencil|mechanical pencil|colored pencil|coloured pencil	colour size age	wood:common pocket:familiar lost:familiar under-bed:rare library:familiar write:common magic:rare beat:common
+Pencil case	pencil cases		beat:kodi
+Pencil scratching			soothing:kodi
+Pendant	pendants		treasure:rare magic:rare
+Pendulum	pendulums		museum:kodi
+Penny whistle	tin whistle|tin whistles|penny whistles		blow:deep_cut
+People	person|persons|human|humans|street-sound=pedestrians		library:rare video:common street-sound:common museum:familiar fair:common
+Performance			dance-event:rare
+Perfume			pocket:deep_cut clue:kodi souvenir:rare
+Perfume bottle	perfume bottles		glass:rare
+Person	people|human|humans|someone|paint=human being		paint:common
+Petri dish	petri dishes		glass:kodi
+Phone	cellphone|mobile|mobile phone|smartphone|iphone|cell phones|mobiles|mobile phones|smartphones|phones|lost=cell|wake=phone ringing|wake=ringing phone|wake=phone call|wake=phone alarm sound|lost=android phone	colour age size	pocket:common lost:common under-bed:familiar clue:familiar write:common wake:common beat:rare street-sound:rare
+Phone screen	mobile screen|mobile phone screen|phone screens		glass:familiar
+Photo	photograph|photographs|picture|pictures|photos	age size	decoration:familiar souvenir:common
+Photo booth	photo booths		decoration:kodi fair:deep_cut
+Photocopier	xerox machine|copy machine|photocopiers		library:rare
+Photograph	photo|photos|photographs	age size colour	paper:rare under-bed:deep_cut treasure:deep_cut clue:familiar museum:rare
+Photographic lens			glass:deep_cut
+Piano	pianos		wood:rare beat:rare video:familiar soothing:familiar
+Piano bar			sing:rare
+Piccolo			blow:rare
+Picnic	have a picnic|go on a picnic|picnics		family:familiar
+Picture frame	photo frame|picture frames		wood:rare
+Piece of eight	piece of eights		treasure:kodi
+Pigeon			street-sound:kodi
+Piggy bank	piggy banks		under-bed:kodi
+Pillow	pillows		under-bed:familiar beat:rare
+Pillowcase	wrap=pillow cover		wrap:deep_cut
+Pin	pins		souvenir:rare
+Pinata	piñata|pinatas		decoration:deep_cut
+Pink noise			soothing:kodi
+Pinwheel	pinwheels|light-up=chakra|light-up=ground spinner		paper:deep_cut light-up:deep_cut
+Pipe	pipes		beat:rare blow:familiar
+Pipette	pipettes		glass:kodi
+Pitcher	pitchers		glass:rare
+Pizza	pizzas		fair:rare
+Plane	planes		hideout:rare wake:rare video:deep_cut street-sound:rare museum:rare
+Planet	planets		hideout:rare museum:deep_cut
+Plank	planks		wood:rare
+Plant	plants		library:rare decoration:rare
+Plant control			power:deep_cut
+Plastic	plastics|wrap=plastic wrap|wrap=cling film|wrap=cling wrap		beat:rare wrap:familiar
+Plastic bag			wrap:rare
+Plastic tube			blow:deep_cut
+Plate	plates|beat=metal plate|beat=wooden plate|beat=plastic plate	age size	glass:familiar paper:familiar beat:rare decoration:rare souvenir:deep_cut
+Play air guitar	listen=air guitar		listen:deep_cut
+Play an instrument	listen=play guitar|listen=playing an instrument		listen:rare
+Play board games	family=board games		family:rare
+Play cards	family=cards		family:rare
+Play charades			family:kodi
+Play cricket			family:deep_cut
+Play football			family:deep_cut
+Play games	gaming|playing games|games|listen=playing video games|listen=video games|family=play|family=playing|family=play together|family=playing together|family=playing games together		listen:familiar family:common
+Play sports	sports|playing sports		listen:deep_cut family:rare
+Play video games			family:deep_cut
+Playground			sing:deep_cut
+Playing card	playing cards		paper:deep_cut
+Pocket dimension			hideout:kodi
+Pocket watch	pocket watches		magic:deep_cut
+Poison	poisons		clue:rare
+Poison apple	poison apples		castle:kodi magic:kodi
+Poison immunity			power:deep_cut
+Police			street-sound:rare
+Police whistle			blow:deep_cut
+Pollen	pollens		clue:kodi
+Pongal			dance-event:rare
+Pool	pools		sing:deep_cut video:deep_cut
+Popcorn			fair:familiar
+Portcullis	portcullises		castle:kodi
+Portrait	portraits		paint:familiar museum:familiar
+Postcard	postcards		paper:rare souvenir:common
+Poster	posters		paper:familiar library:rare write:deep_cut decoration:familiar souvenir:rare museum:rare fair:deep_cut wrap:deep_cut
+Pot	pots|cooking pot|beat=metal pot|beat=wooden pot|beat=plastic pot		beat:familiar
+Potion	potions		castle:deep_cut treasure:deep_cut magic:common
+Pottery	museum=pot|museum=pots		souvenir:deep_cut museum:familiar
+Pouch			wrap:rare
+Power absorption			power:deep_cut
+Pray	family=praying		listen:deep_cut family:familiar
+Pressed penny	pressed pennies		souvenir:kodi
+Pressure cooker			wake:deep_cut
+Pretend to be in a music video			listen:kodi
+Pride			emotion:rare
+Prince	princes		castle:common
+Princess	princesses		castle:common
+Princess dress	princess dresses		castle:rare
+Printer	printers		library:rare write:deep_cut
+Prism	prisms		glass:deep_cut
+Prison			hideout:deep_cut
+Prisoner	prisoners		castle:deep_cut
+Prize	prizes		fair:rare
+Prize fish			fair:kodi
+Probability control			power:kodi
+Product placement	product placements		video:kodi
+Projector	projectors		decoration:deep_cut
+Prom	dance-event=prom night		dance-event:familiar
+Proposal			dance-event:deep_cut
+Pub			sing:rare
+Pumpkin	pumpkins		magic:deep_cut
+Puppet	puppets		wood:deep_cut fair:deep_cut
+Puppet show	puppet shows		fair:deep_cut
+Purring			soothing:rare
+Purse	purses		lost:deep_cut under-bed:deep_cut
+Puzzle	puzzles		paper:deep_cut
+Queen	queens		castle:common paint:deep_cut
+Queue	line|lines|queues		fair:deep_cut
+Quill	quill pen|quills		write:familiar
+Quinceañera			dance-event:kodi
+Radiator	radiators		beat:kodi
+Radio			street-sound:rare
+Railings			beat:kodi
+Railway sleeper	railway sleepers		wood:kodi
+Rain	raining|rainfall|soothing=raindrops|soothing=rain sounds|soothing=sound of rain|dance-event=raindrops|dance-event=rain sounds|dance-event=sound of rain		wake:familiar video:rare street-sound:rare paint:rare soothing:common dance-event:deep_cut
+Rainbow	rainbows		paint:kodi
+Rainforest			soothing:rare
+Rap			listen:deep_cut
+Rapper	rappers		video:rare
+Rare manuscript	rare manuscripts		library:kodi
+Rat	rats		under-bed:deep_cut castle:deep_cut
+Read	listen=reading|listen=read a book|listen=reading a book|listen=reading books		listen:familiar family:deep_cut
+Reader	readers		library:familiar
+Reading glasses			library:deep_cut
+Reality warping			power:kodi
+Receipt	receipts	age size	paper:familiar pocket:familiar lost:rare under-bed:deep_cut library:deep_cut clue:rare
+Reception	dance-event=wedding reception		dance-event:familiar
+Record store			sing:kodi
+Recorder			blow:familiar
+Recording			clue:rare
+Recording studio	recording studios		video:deep_cut
+Recycled paper			wrap:deep_cut
+Reed			blow:deep_cut
+Referee whistle			blow:rare
+Reflection	reflections		paint:kodi
+Regeneration			power:rare
+Regret			emotion:rare
+Relax	relaxing|chill|chilling		listen:familiar family:familiar
+Relaxation	relaxed|relaxing		emotion:familiar
+Relic	relics		treasure:deep_cut museum:rare
+Relief			emotion:deep_cut
+Religious ceremony			dance-event:deep_cut
+Remote	remote control|tv remote|tv remote control|remotes		lost:common under-bed:familiar
+Remote battery	remote batteries		lost:deep_cut
+Rest			family:rare
+Restaurant			sing:rare
+Resurrection			power:deep_cut
+Return box	return boxes		library:deep_cut
+Reunion			dance-event:rare
+Ribbon	ribbons	colour size	decoration:common wrap:familiar
+Rice lights			light-up:deep_cut
+Rickshaw	auto|auto rickshaw|tuk tuk		street-sound:rare
+Ride	rides|amusement rides|fair=amusement park rides		fair:common
+Ride a bike	listen=riding a bike		listen:rare family:deep_cut
+Ring	wedding ring|diamond ring|magic=magic ring	colour age size	pocket:rare lost:familiar under-bed:deep_cut castle:deep_cut treasure:familiar clue:rare magic:common souvenir:rare
+Ring box	ring boxes		lost:deep_cut
+Ring toss	ring tosses		fair:deep_cut
+Ringtone			wake:familiar
+River	rivers|soothing=river flowing|soothing=flowing river|soothing=sound of a river		paint:familiar soothing:familiar
+Road	roads		sing:rare paint:rare
+Roadwork			street-sound:deep_cut
+Robot	robots		museum:rare
+Rock	rocks	age size	pocket:rare write:deep_cut beat:rare souvenir:rare museum:rare
+Rocket	rockets		light-up:rare
+Rocking chair	rocking chairs		wood:deep_cut
+Roller coaster	roller coasters		fair:familiar
+Rolling pin	rolling pins		wood:rare
+Romance	emotion=romantic		emotion:rare
+Roof	roofs		wood:rare sing:deep_cut
+Rooftop			hideout:rare
+Room	hideout=dark room		hideout:familiar sing:rare
+Rooster	rooster crowing|roosters crowing|cock crowing|crowing rooster		wake:familiar
+Rope	ropes		treasure:rare clue:rare magic:deep_cut
+Rose	roses	colour size	magic:rare video:rare decoration:rare paint:rare
+Rubber band	rubber bands		pocket:deep_cut
+Ruby	rubies		treasure:familiar
+Ruins			hideout:rare
+Ruler	rulers		wood:rare lost:rare beat:rare
+Rum	rums		treasure:rare
+Run	running|go for a run		listen:familiar
+Running			street-sound:rare
+Running water			soothing:deep_cut
+Rustling paper			soothing:deep_cut
+Sadness	sad|feeling sad|emotion=depressed|emotion=depression		emotion:common
+Sadness and happiness			emotion:rare
+Safety pin	safety pins		pocket:deep_cut under-bed:kodi
+Saliva	salivas		clue:deep_cut
+Sand			pocket:deep_cut under-bed:rare write:rare souvenir:rare
+Sand timer	sand timers		glass:kodi
+Sandal	sandals		wood:deep_cut
+Sangeet			dance-event:rare
+Sanitizer	sanitizers		pocket:rare
+Sapphire	sapphires		treasure:rare
+Sarcophagus			museum:kodi
+Sari	saris|wrap=saree		souvenir:deep_cut wrap:rare
+Saxophone	soothing=sax|blow=sax		soothing:deep_cut blow:common
+Scanner	scanners		library:deep_cut
+Scarf	scarfs|silk scarf|scarves|wool scarf|cotton scarf	age colour size	lost:rare souvenir:rare wrap:rare
+Scenery			video:rare
+Scented candle	scented candles		decoration:deep_cut light-up:rare
+School			hideout:rare sing:familiar
+School annual day			dance-event:rare
+School assembly			sing:rare
+School bus			wake:deep_cut
+School dance			dance-event:rare
+School function	dance-event=school event		dance-event:familiar
+Scissors			lost:rare magic:deep_cut
+Scooter			street-sound:rare
+Scrapbook page			wrap:kodi
+Scratch	scratches		clue:rare
+Scratch mark	scratch marks		clue:deep_cut
+Scream	screaming|screams		wake:familiar street-sound:rare
+Screen	screens		glass:familiar write:deep_cut
+Screen protector	screen protectors		glass:rare
+Screw	screws		pocket:deep_cut lost:deep_cut
+Scroll	scrolls|listen=scrolling|listen=scrolling reels|listen=scrolling through social media		castle:deep_cut treasure:rare magic:rare listen:rare museum:rare
+Sculpture	sculptures		museum:familiar
+Sea breeze			soothing:rare
+Seashell	seashells		pocket:kodi treasure:deep_cut
+Secret compartment	secret compartments		clue:kodi
+Secret passage	secret passages		castle:deep_cut
+Secret room			hideout:rare
+Secret staircase	secret staircases		castle:kodi
+Secret stash	secret stashes		under-bed:kodi
+Security footage	cctv|cctv footage|camera footage|surveillance footage|security footages		clue:deep_cut
+Security guard	security guards		library:deep_cut museum:rare fair:deep_cut
+Seeing the future	see the future|predict the future		power:rare
+Self portrait	self portraits		paint:familiar
+Sequin	sequins		decoration:deep_cut
+Serenity			emotion:kodi
+Servant	servants		castle:rare
+Seven league boots			magic:kodi
+Sew			listen:deep_cut
+Sewer			hideout:familiar
+Shadow	shadows		paint:kodi
+Shakuhachi			blow:kodi
+Shape shifting	shapeshift|shapeshifter|change shape		power:familiar
+Shed			hideout:rare
+Sheet music			wrap:kodi
+Shehnai			blow:deep_cut
+Shelf	bookshelf|shelves|book shelves	colour size	wood:familiar glass:rare library:common
+Shell	seashell|seashells|shells		souvenir:familiar museum:deep_cut blow:rare
+Shell casing	bullet casing|bullet casings		clue:rare
+Shield	shields		castle:familiar magic:rare museum:deep_cut
+Ship	pirate ship|ships|hideout=boat	age size	hideout:familiar paint:rare museum:rare
+Ship log	ship logs		treasure:kodi
+Shipwreck			hideout:deep_cut
+Shirt	shirts	colour age size	under-bed:rare souvenir:rare wrap:rare
+Shoe	shoes|sneaker|sneakers|magic=boots|pair of shoes|lost=one shoe|under-bed=pair of sneakers	colour size age	lost:familiar under-bed:common clue:rare magic:familiar beat:rare souvenir:deep_cut museum:deep_cut
+Shoe box	shoe boxes		under-bed:deep_cut wrap:deep_cut
+Shoe print	shoe prints		clue:familiar
+Shofar			blow:kodi
+Shop	shops|family=shopping|family=go shopping		hideout:rare listen:rare family:common fair:familiar
+Shopping cart			street-sound:deep_cut
+Shopping list	shopping lists		lost:deep_cut
+Shot glass	shot glasses		souvenir:deep_cut
+Shouting	yelling|people shouting|wake=someone shouting		wake:familiar street-sound:familiar
+Show	shows		fair:rare dance-event:rare
+Shower	listen=showering|listen=take a shower|listen=taking a shower|listen=bathing		sing:common listen:familiar
+Shower door	shower doors		glass:rare
+Shrinking			power:rare
+Sibling			wake:deep_cut
+Sign	signs|library=silence sign|library=quiet sign		wood:deep_cut library:rare write:deep_cut decoration:rare museum:rare
+Silence			library:familiar soothing:familiar
+Silent disco			dance-event:kodi
+Silk			wrap:deep_cut
+Silver			treasure:familiar
+Silver coin	silver coins		treasure:rare
+Sim card	sim cards		pocket:deep_cut lost:kodi
+Sing	singing|sing along|singing along|sing along to it|listen=singing along to the song		listen:common family:familiar
+Singer	singers|artist|artists|vocalist		video:common fair:rare
+Singing	people singing		wake:rare street-sound:rare soothing:familiar
+Singing bowl			soothing:kodi
+Siren	police siren|ambulance siren|sirens|police sirens|street-sound=ambulance sirens		wake:familiar street-sound:familiar
+Sit	listen=sitting		listen:rare
+Skate			listen:deep_cut
+Skateboard	skateboards		wood:deep_cut street-sound:rare
+Skeleton	skeletons|museum=human skeleton		under-bed:deep_cut castle:rare paint:deep_cut museum:common
+Skidding			street-sound:deep_cut
+Skull	skulls		treasure:rare
+Sky	paint=night sky|paint=blue sky		write:deep_cut video:rare paint:familiar
+Sky lantern	sky lanterns		light-up:rare
+Skylight	skylights		glass:deep_cut
+Skywriting			write:kodi
+Sled	sleds		wood:deep_cut
+Sleep	sleeping|nap|take a nap|napping		listen:common family:common
+Sleepiness	sleepy		emotion:rare
+Slide whistle			blow:deep_cut
+Slipper	slippers|flip flops		lost:rare under-bed:familiar magic:rare
+Slow motion	slow motions		video:kodi
+Smartwatch	smartwatches		write:deep_cut
+Smell	smells		clue:rare
+Smile	listen=smiling		listen:rare
+Smoke			video:rare
+Smoke bomb	smoke bombs		light-up:deep_cut
+Smoke detector			wake:kodi
+Smoke signal	smoke signals		write:kodi
+Snack	snacks|fair=snack food		pocket:rare under-bed:rare fair:rare
+Snake	snakes		under-bed:rare
+Sneeze			wake:deep_cut
+Snoring			wake:familiar
+Snow			write:rare
+Snow globe	snow globes		glass:deep_cut souvenir:familiar
+Snowflake	snowflakes		decoration:deep_cut
+Soap	soaps		write:rare
+Socks	sock|pair of socks|under-bed=lost sock|under-bed=lost socks|single sock|one sock	colour age size	pocket:deep_cut lost:familiar under-bed:common wrap:rare
+Sofa	sofas		library:rare
+Soil sample	soil samples		clue:kodi
+Solve puzzles			listen:kodi
+Song			soothing:rare
+Song lyrics	lyrics|video=words|video=text		video:familiar
+Sound control			power:deep_cut
+Sousaphone			blow:kodi
+Space			hideout:rare
+Spacecraft	spacecrafts		museum:deep_cut
+Spaceship			hideout:deep_cut
+Sparkler	sparklers		light-up:common
+Spatula	spatulas		wood:deep_cut
+Speaker	speakers		wake:rare street-sound:rare fair:deep_cut
+Spear	spears		castle:deep_cut museum:deep_cut
+Spectacles	glasses|eyeglasses|reading glasses|specs		glass:familiar
+Spell book	book of spells|magic book|spell books		castle:deep_cut magic:familiar
+Spice	spices		souvenir:rare
+Spider	spiders	colour size	under-bed:familiar castle:deep_cut
+Spider web	cobweb|cobwebs|spider webs		under-bed:deep_cut
+Spindle	spindles		magic:kodi
+Spinning wheel	spinning wheels		magic:deep_cut
+Spoon	spoons|beat=metal spoon	age size colour	wood:rare beat:familiar souvenir:rare
+Sports event			dance-event:rare
+Spotlight	spotlights		light-up:deep_cut
+Spray paint	spray paints		write:rare
+Spyglass	spyglasses		treasure:deep_cut
+Stables			castle:deep_cut
+Stadium			sing:rare
+Staff	staffs		magic:familiar
+Stage	stages		sing:common video:familiar decoration:rare fair:rare
+Stage light	stage lights		light-up:deep_cut
+Stain	stains		clue:rare
+Stairs	staircase|stairway|steps		wood:rare castle:familiar
+Stairwell			sing:kodi
+Stall	stalls|food stall|food stalls|fair=booth|fair=booths		fair:common
+Stamp	stamps		paper:deep_cut library:rare souvenir:rare museum:deep_cut
+Star	stars		decoration:rare paint:rare
+Stare out the window			listen:deep_cut
+Statue	statues	age size	wood:deep_cut castle:rare magic:deep_cut decoration:deep_cut souvenir:familiar museum:common
+Steam	steams		write:kodi
+Steering wheel	steering wheels		beat:deep_cut
+Stick	wooden stick|sticks|beat=two sticks|beat=metal stick|beat=plastic stick		wood:familiar write:familiar beat:familiar
+Sticker	stickers		paper:rare decoration:familiar souvenir:rare
+Sticky note	sticky notes		paper:rare write:rare
+Still life			paint:rare
+Stilt walker	stilt walkers		fair:kodi
+Stomach	stomaches		beat:deep_cut
+Stone	stones	age size	castle:deep_cut write:rare magic:familiar beat:rare souvenir:rare museum:rare
+Stool	stools	colour size	wood:familiar library:deep_cut beat:deep_cut
+Stopping time	stop time|freeze time|time stop		power:rare
+Stove	stoves		light-up:rare
+Straw	straws		glass:deep_cut paper:rare blow:rare
+Stream	soothing=flowing stream|soothing=running stream		soothing:rare
+Streamer	streamers|decoration=party streamers		decoration:common
+Street	streets		sing:familiar video:rare paint:deep_cut
+Street lamp	street lamps		light-up:deep_cut
+Street performance			dance-event:deep_cut
+Street sweeper			street-sound:kodi
+Street vendor	vendors|vendor|hawker|hawkers		street-sound:rare
+Stress			emotion:rare
+Stretch			listen:deep_cut
+String			wrap:deep_cut
+Strobe light	strobe lights		video:deep_cut
+Strongman	strongmen		fair:kodi
+Student	students|library=pupil|library=pupils		library:common
+Studio	recording studio|music studio		sing:familiar
+Study	studying|revise|revising|listen=studying for exams		listen:common
+Study maths			listen:deep_cut
+Study room	study rooms		library:deep_cut
+Stylus			write:rare
+Submarine			hideout:deep_cut
+Suit	suits		video:rare
+Suitcase	luggage|suitcases	age colour size	under-bed:familiar beat:kodi
+Sun			paint:familiar
+Sundial	sundials		museum:kodi
+Sunglasses			glass:rare pocket:rare lost:familiar video:rare
+Sunrise	sunrises		paint:deep_cut
+Sunset	sunsets|setting sun|paint=sunset over the sea|paint=sunset over the ocean|paint=sunset at the beach		video:rare paint:common
+Super hearing			power:familiar
+Super intelligence	power=intelligence|power=genius		power:rare
+Super jump	power=jump high		power:rare
+Super speed	speed|fast|run fast|super fast|running fast|superhuman speed|super fast running|running really fast		power:common
+Super strength	strength|strong|super strong|superhuman strength		power:common
+Surprise			emotion:rare
+Swamp			hideout:deep_cut
+Sweet	sweets|candy|candies|mithai		pocket:familiar souvenir:rare
+Swim	swimming		listen:deep_cut family:rare
+Swing			wood:deep_cut
+Sword	swords|cutlass|magic=enchanted sword|magic=magic sword|magic=magical sword	colour age size	under-bed:deep_cut castle:familiar treasure:familiar magic:common museum:familiar
+Syringe	syringes		glass:deep_cut
+T shirt	t shirts|souvenir=tee shirt		souvenir:common wrap:rare
+Table	tables|wood=dining table|wood=coffee table|beat=metal table|beat=wooden table|beat=plastic table	colour age size	wood:common glass:familiar library:common castle:rare beat:common decoration:rare
+Tablecloth	tablecloths		decoration:familiar
+Tablet	tablets		write:familiar
+Tabletop	tabletops		glass:rare
+Take photos	take pictures|taking photos|taking pictures|click pictures		listen:deep_cut family:familiar
+Talent show			sing:deep_cut dance-event:rare
+Talk	talking		listen:deep_cut family:familiar
+Talking	people talking|voices|conversation|chatter|street-sound=people chatting		wake:rare street-sound:common
+Talking portrait	talking portraits		castle:kodi magic:kodi
+Talking to animals	talk to animals|animal communication		power:rare
+Talking to the dead			power:deep_cut
+Tambourine	tambourines		beat:rare
+Tap feet	tap foot|tap my feet|tapping feet|tapping my feet|foot tapping		listen:rare
+Tape			wrap:deep_cut
+Tapestry	tapestries		castle:rare museum:deep_cut
+Taxi			sing:deep_cut street-sound:rare
+Tea			souvenir:rare
+Tea cup	tea cups		glass:rare magic:deep_cut
+Tea towel			wrap:kodi
+Tealight	tealights		light-up:rare
+Teeth	teeths		beat:deep_cut
+Telekinesis	move things with your mind|moving objects with your mind		power:familiar
+Teleportation	teleport|teleporting		power:common
+Telescope	telescopes		treasure:deep_cut magic:deep_cut museum:kodi
+Tell stories			family:deep_cut
+Temple	temples		hideout:deep_cut sing:familiar paint:rare
+Temple bell			wake:kodi street-sound:kodi
+Tension			emotion:deep_cut
+Tent	tents		fair:rare
+Terrace			sing:rare
+Test tube	test tubes		glass:rare
+Text	listen=texting		listen:rare
+Text message	sms|text|text messages		write:rare
+Textbook	textbooks		paper:rare library:familiar
+Theatre	theater|theaters		sing:rare
+Thermometer	thermometers		glass:deep_cut
+Thigh	thighs		beat:rare
+Thimble	thimbles		pocket:kodi
+Think	thinking		listen:familiar
+Thread	threads		pocket:deep_cut clue:deep_cut write:deep_cut
+Throne	thrones|castle=royal throne		castle:common museum:deep_cut
+Throne room	throne rooms		castle:rare
+Throwing game	throwing games		fair:deep_cut
+Thunder	thunderstorm|thunderstorms|wake=thunder and lightning		wake:common street-sound:deep_cut soothing:familiar
+Thunderstorm recording			soothing:deep_cut
+Ticket	tickets|pocket=bus ticket|pocket=train ticket	age size	paper:familiar pocket:familiar lost:rare clue:rare souvenir:rare museum:rare fair:familiar
+Tile	tiles		glass:deep_cut
+Time			paint:kodi
+Time capsule	time capsules		under-bed:kodi
+Time of death	time of deaths		clue:deep_cut
+Time travel	travel through time|time travelling|time traveling		power:common
+Tin	tins		beat:deep_cut wrap:rare
+Tinsel			decoration:rare
+Tire track	tyre track|tyre tracks|tire tracks|tire marks|tyre marks		clue:rare
+Tissue	tissues|tissue paper|tissue papers		paper:common pocket:common decoration:deep_cut wrap:familiar
+Toilet paper	toilet roll		paper:familiar
+Tool	tools		clue:rare museum:rare
+Toothpick	toothpicks		wood:deep_cut pocket:deep_cut write:deep_cut
+Torch	torches		castle:deep_cut light-up:familiar
+Torn photograph	torn photographs		clue:kodi
+Tote bag			wrap:deep_cut
+Towel	towels	colour age size	lost:rare under-bed:rare souvenir:deep_cut wrap:rare
+Tower	towers		castle:familiar hideout:familiar
+Toy	toys	colour size age	wood:familiar pocket:deep_cut lost:rare under-bed:common decoration:rare souvenir:familiar museum:deep_cut fair:familiar blow:rare
+Traffic	street-sound=traffic noise		wake:familiar street-sound:common
+Train	trains	age size	hideout:rare sing:rare wake:rare video:deep_cut street-sound:rare museum:rare fair:rare soothing:rare
+Train pass	train passes		souvenir:kodi
+Train station			hideout:deep_cut
+Train whistle			blow:deep_cut
+Trampoline	trampolines		fair:rare
+Tranquility			emotion:deep_cut
+Trapdoor	trapdoors		castle:deep_cut
+Trash	garbage|rubbish|waste		under-bed:rare
+Trash can	trash cans		beat:deep_cut
+Travel	travelling|traveling|family=travel together|family=go travelling		listen:familiar family:common
+Tray	trays		wood:deep_cut beat:deep_cut
+Treasure	treasures		castle:familiar treasure:common
+Treasure map	pirate map|treasure maps		castle:deep_cut treasure:familiar
+Tree	trees	colour size	hideout:familiar magic:rare beat:deep_cut paint:common
+Trinket	trinkets		treasure:deep_cut
+Trombone			blow:familiar
+Trophy	trophies		glass:rare
+Truck			wake:rare street-sound:familiar
+Trumpet	blow=trumpets		wake:deep_cut blow:common
+Tuba			blow:familiar
+Tunnel	hideout=underground tunnel		hideout:rare sing:kodi
+Turning things into gold			power:kodi
+TV	television|televisions|wake=loud tv		wake:rare
+Typewriter	typewriters		write:familiar
+Typewriter ribbon	typewriter ribbons		write:kodi
+Typing			soothing:deep_cut
+Umbrella	umbrellas	colour age size	lost:familiar magic:deep_cut video:deep_cut
+Underground	underground bunker|underground base		hideout:familiar
+Understanding every language			power:deep_cut
+Underwater			hideout:rare
+Underwear			under-bed:rare
+Unicycle	unicycles		fair:kodi
+Uniform	uniforms		museum:deep_cut
+Unity candle	unity candles		light-up:kodi
+USB drive	thumb drive|flash drive|pendrive|usb|USB drives		pocket:rare lost:rare
+Use phone	using phone|using my phone|browse phone		listen:rare
+Vacuum cleaner			wake:deep_cut
+Vase	vases	colour age size	glass:common decoration:rare paint:rare museum:rare
+Velvet			wrap:deep_cut
+Victory	dance-event=winning|dance-event=win|dance-event=winning a game		dance-event:rare
+Video	videos		clue:familiar
+Video call			family:kodi
+Village	villages		paint:rare
+Vinyl crackle			soothing:kodi
+Violin	violins		wood:rare video:deep_cut soothing:rare
+Visit a zoo			family:deep_cut
+Visit family	visit relatives|visiting relatives|meet relatives|family gathering		family:familiar
+Visit friends			family:rare
+Voice	soothing=voices|soothing=someone talking		soothing:familiar
+Volcano			hideout:rare
+Volunteer			family:kodi
+Vulnerability			emotion:kodi
+Vuvuzela			blow:rare
+Walk	walking|go for a walk		listen:familiar
+Walking on water			power:kodi
+Walking through walls	walk through walls|phasing		power:rare
+Wall	walls		castle:familiar write:rare beat:familiar
+Wall climbing	power=climb walls		power:rare
+Wallet	wallets|pocket=purse	colour age size	pocket:common lost:common clue:rare souvenir:rare
+Wallpaper			wrap:deep_cut
+Wand	magic wand|wands|magic wands		wood:deep_cut castle:rare magic:common
+War	wars		paint:kodi
+Wardrobe	wardrobes		wood:familiar
+Warehouse			hideout:familiar
+Warmth			emotion:rare
+Wash car			listen:deep_cut
+Wash dishes	washing dishes|doing dishes|washing the dishes|doing the dishes|wash the dishes		listen:rare
+Washboard	washboards		beat:kodi
+Washing machine			wake:deep_cut
+Watch	watches	age colour size	glass:rare pocket:familiar lost:familiar under-bed:deep_cut treasure:rare clue:rare souvenir:rare
+Watch a sunset			family:deep_cut
+Watch fireworks			family:deep_cut
+Watch movies	movies|movie|watch a movie|watching movies|go to the movies|family=watch a film|family=cinema|family=watch movies together|family=watching a movie		family:common
+Watch TV	tv|watching tv|television		family:familiar
+Watch videos			listen:deep_cut
+Watchtower			hideout:deep_cut
+Water			write:deep_cut wake:deep_cut beat:deep_cut street-sound:deep_cut fair:rare soothing:common
+Water bottle	bottle of water|water bottles	colour age size	glass:rare lost:familiar under-bed:rare beat:rare blow:deep_cut
+Water control			power:familiar
+Water dispenser	water dispensers		library:deep_cut
+Waterfall	waterfalls		paint:rare soothing:familiar
+Wave	soothing=waves|soothing=ocean waves|soothing=sea waves|soothing=waves crashing|soothing=sound of waves		soothing:familiar
+Wax figure	wax figures		museum:kodi
+Weapon	weapons|clue=murder weapon|clue=murder weapons|museum=arms	age	clue:common museum:familiar
+Weather control			power:rare
+Wedding	dance-event=weddings|dance-event=marriage|dance-event=marriages|dance-event=wedding party		sing:familiar dance-event:common
+Wedding anniversary	dance-event=marriage anniversary		dance-event:deep_cut
+Whale song			soothing:kodi
+WhatsApp	WhatsApps		write:rare
+Wheel	wheels		wood:deep_cut fair:rare
+Whisper	soothing=whispering|soothing=whispers		soothing:deep_cut
+Whistle	blow=whistles|listen=whistling|wake=whistling|street-sound=whistling		wake:deep_cut street-sound:familiar listen:kodi blow:common
+White noise			soothing:rare
+Whiteboard	whiteboards		write:familiar
+Wifi	wifis		library:rare
+Wind	soothing=breeze|soothing=wind blowing		wake:rare street-sound:rare soothing:common
+Wind control			power:rare
+Wind machine	wind machines		video:kodi
+Window	window pane|window panes|windows|glass=car window|glass=car windows|glass=shop window|glass=house window	age size colour	glass:common library:rare castle:rare write:rare beat:rare paint:deep_cut
+Window frame	window frames		wood:familiar
+Windshield	windscreen|car windshield|windshields		glass:familiar
+Wine glass	wine glasses		glass:familiar
+Witch	witches		castle:rare
+Witness	witnesses		clue:familiar
+Wizard	wizards		castle:familiar
+Woman	women|lady		paint:familiar
+Wonder			emotion:rare
+Wood			write:deep_cut beat:rare
+Woodpecker			wake:kodi
+Woodwind instrument			blow:rare
+Work	working|listen=doing work		listen:common
+Worship service			sing:deep_cut
+Wrapper	wrappers		pocket:rare under-bed:rare
+Wrapping paper	wrap=gift paper|wrap=gift wrap|wrap=gift wrapping paper|wrap=gift wrapper|wrap=wrap|wrap=wrapper		paper:rare wrap:common
+Write	writing		listen:familiar
+X ray vision			power:familiar
+Xylophone	xylophones		beat:deep_cut
+Yearning			emotion:kodi
+Yo-yo	yo-yos		wood:kodi
+Yoga			listen:rare
+Zipper	zippers		beat:kodi

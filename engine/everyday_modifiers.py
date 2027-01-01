@@ -1,6 +1,9 @@
 """Reviewed adjective groups for specific everyday answers in Global Explore."""
 
 GROUPS = {
+    "material-wood": "wooden wood",
+    "material-glass": "glass",
+    "material-paper": "paper",
     "colour": "black white red blue green yellow grey gray brown orange purple pink golden",
     "size": "large big huge small little tiny long short",
     "age": "old new vintage antique",
@@ -63,11 +66,13 @@ RULES = {
 }
 
 
-def compile_modifiers(key, answers):
+def compile_modifiers(key, answers, shared):
     """Include the resolved policy in the question fingerprint for private studies."""
     names = {answer["name"] for answer in answers}
     policy = {}
-    for groups, targets in RULES.get(key.removeprefix("everyday-"), ()):
+    rules = list(RULES.get(key.removeprefix("everyday-"), ()))
+    rules.extend((" ".join(groups), name) for name, groups in shared.items())
+    for groups, targets in rules:
         for name in targets.split("|"):
             if name not in names:
                 raise ValueError(f"Unknown modifier target in {key}: {name}")

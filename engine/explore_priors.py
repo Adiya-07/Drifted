@@ -51,9 +51,16 @@ LABELS = {
     },
     "geo-rule-places-in": {
         "common": "New Delhi|Delhi|Mumbai|Chennai|Bengaluru|Kolkata|Hyderabad|Pune",
-        "familiar": "Coimbatore|Ahmedabad|Jaipur|Ooty|Agra|Kochi|Mysuru|Madurai",
-        "deep_cut": "Achalpur|Abohar",
-        "kodi": "Abdu Rahiman Nagar|Abhayāpuri",
+        "familiar": ("Coimbatore|Ahmedabad|Jaipur|Ooty|Agra|Kochi|Mysuru|Madurai|Shimla|Guwahati|Puducherry|"
+                     "Tirupati|Udaipur|Jodhpur|Gurugram|Noida|Nashik|Kozhikode|Ayodhya|Haridwar|Rishīkesh|"
+                     "Bhubaneswar|Jammu|Salem|Vijayawada|Gangtok|Shillong|Naini Tāl|Ranchi|Gwalior"),
+        "deep_cut": ("Achalpur|Abohar|Barāra|Khairtal|Kansāpur|Sisauli|Kherli|Asāra|Sārni|Vadgaon|Belpahar|"
+                     "Bhauri|Mahna|Bhuwāna|Tapa|Siraspur|Kundli|Kādīpur|Burāri|Rāni Khera|Begampur|"
+                     "Bāprola|Hashtsāl|Rijokri|Mukandpur|Tighri|Gokalpur|Mandoli|Bābarpur|Kondli|Tilpat|"
+                     "Dasnapur|Quthbullapur|Adampur|Williamnagar|Sumerpur|Mehidpur|Bada Malhera|Jirapur"),
+        "kodi": ("Abdu Rahiman Nagar|Abhayāpuri|Chāndāmeta|Wānādongri|Mūllānpur|Pehlādpur Bāngar|"
+                 "Auhammadpur Mājri|Pūth Kalān|Kamaruddinnagar|Malakpur Kohi Rangpur|Kirāri Sulemānnagar|"
+                 "Sāhibābād Daulotpur|Bhālswa Jahangirpur|Murādābād Pahāri|Jharoda Mazra Burāri"),
     },
     "global12-gaming-platforms": {
         "common": "PC|PlayStation|Xbox|PlayStation 5|Nintendo Switch",
@@ -67,6 +74,22 @@ LABELS = {
         "deep_cut": "Argentine ant|southern fire ant|slave-making ant|pharaoh ant|odorous house ant",
         "kodi": "Formica fusca|sanguinary ant|velvety tree ant|native gray ant",
     },
+}
+
+
+# Adjust recognisable titles and selected catalogue shorts independently of
+# missing sitelinks. Keep the evidence-backed baseline for all other titles.
+ANIMATION = {
+    "common": "Shrek|Frozen|Toy Story|Finding Nemo",
+    "familiar": "Spirited Away|The Hunchback of Notre Dame|Sonic the Hedgehog 3",
+    "deep_cut": ("A Greyhound of a Girl|Alien Xmas|Ana y Bruno|Blue Giant|Benny's Bathtub|Black Butterflies|"
+                 "Charlie the Wonderdog|Cliffside|Ella Bella Bingo|Endless Cookie|I Am Frankelda|"
+                 "Little Houdini|Magic Candies|Memory Hotel|Mind My Mind|Moonbound|No.7 Cherry Lane|"
+                 "Odd is an Egg|The Flying Sailor|The Czech Year|The Impossible Voyage|The Legend of the Titanic"),
+    "kodi": ("A Crab in the Pool|Atoms in search of immateriality|Auto Fairy Tales|Broken Branches|"
+             "Castle of Otranto|Deus Ex Baryon|Fifteen Children Space Adventure|Grandpa Planted a Beet|"
+             "Hiroku: Defenders of Gaia|Kiki of Montparnasse|Monkey plays chess|Oilspot and Lipstick|"
+             "The Cybernetic Grandma|The Fight Between the Snipe and the Clam"),
 }
 
 
@@ -119,3 +142,37 @@ def geography(key, answers, countries, catalog):
         return reviewed(answers, LABELS[qid], baseline)
     # Historical rules outside the casual menu keep their original estimates.
     return {a["id"]: "rare" for a in answers}
+
+
+# Only use these modifiers for reviewed source additions. Short generic answers
+# keep the original estimates. Specificity never earns Trench on its own.
+SUBTYPES = {
+    "p4-birds": {"warbler", "sparrow", "shrike", "owl", "grouse", "wren", "sandpiper",
+                 "oriole", "quail", "hawk", "thrush", "heron", "petrel", "gull", "grebe",
+                 "swallow", "pigeon", "kingbird", "gallinule", "duck", "finch"},
+    "p4-insects": {"beetle", "moth", "aphid", "louse", "weevil", "mealybug", "botfly",
+                   "spittlebug", "whitefly", "lacewing", "grasshopper", "hornet"},
+    "p4-wild-mammals": {"bat", "shrew", "myotis", "vole", "deermouse", "opossum",
+                        "mole", "lemur", "mouse", "rat", "squirrel"},
+    "global12-nature-bat": {"bat", "myotis"},
+    "global12-nature-rodent": {"vole", "deermouse", "mouse", "rat", "squirrel"},
+    "global12-nature-marsupial": {"opossum", "kangaroo", "wallaby", "bandicoot"},
+}
+GENERAL_NAMES = {"house sparrow", "barn owl", "snowy owl", "mallard duck",
+                 "wood pigeon", "dung beetle", "lady beetle", "fruit bat",
+                 "vampire bat", "house mouse", "black rat", "brown rat",
+                 "red squirrel", "gray squirrel", "ring-tailed lemur"}
+
+
+def expansion_tier(qid, name, source, transferred=None):
+    if qid == "global-culture-languages" and source == "@global-culture-sign-languages":
+        # Keep the sign language bank's independent ranking as a conservative
+        # starting point. General language recall differs from specialist recall.
+        return {"common": "rare", "familiar": "rare", "rare": "deep_cut",
+                "deep_cut": "deep_cut", "kodi": "kodi"}.get(transferred, "rare")
+    if source in {"expand-oewn-noun-animal", "expand-mdd-v2-5"}:
+        label = name.casefold()
+        words = label.split()
+        if len(words) > 1 and words[-1] in SUBTYPES.get(qid, ()) and label not in GENERAL_NAMES:
+            return "deep_cut"
+    return "rare"

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import zlib
 
-from . import estimates
+from . import estimates, explore_priors
 from .catalog import normalize
 
 PACK = Path(__file__).resolve().parents[1] / 'data/global-content/expansion.b64'
@@ -36,6 +36,7 @@ def apply(catalog, mapping):
     sources = {**catalog['sources'], **doc['sources']}
     changes = {}
     children = {}
+    child_tiers = {}
     for qid, bank in doc['banks'].items():
         q = questions.get(qid)
         if (not q or mapping.get(qid) not in {'global', 'shared'} or q.get('suffixes')
@@ -50,6 +51,7 @@ def apply(catalog, mapping):
             if sid.startswith('@'):
                 child = sid[1:]
                 if child not in children:
+                    child_tiers[sid] = estimates.for_question(questions[child])
                     children[child] = {a['id']: a for a in questions[child]['answers']}
                 row = children[child][record]
                 if row['name'] != name or aliases or target:
@@ -74,8 +76,7 @@ def apply(catalog, mapping):
                 if aid in answers:
                     raise ValueError('Duplicate expansion identity')
                 prior = dict(id=aid, name=name, aliases=[], source_ids=[])
-                # Match the existing fallback for a missing familiarity signal.
-                tiers[aid] = 'rare'
+                tiers[aid] = explore_priors.expansion_tier(qid, name, sid, child_tiers.get(sid, {}).get(record))
             answers[aid] = {**prior, 'source_ids': sorted(set(prior['source_ids']) | set(evidence)),
                             'aliases': prior['aliases'] + [dict(text=v, basis='reviewed') for v in aliases]}
         updates = dict(answers=list(answers.values()), version=q['version'] + 1,

@@ -140,6 +140,13 @@ GEOGRAPHY_CHECKS = [
 
 # Includes canonical names and aliases, with no study or live votes loaded.
 REWARDS = {
+    "everyday-wood": {"a wooden chair": 10, "guitar": 50},
+    "everyday-beat": {"my hands": 10, "chair": 25},
+    "everyday-library": {"chair": 10, "a wooden chair": 10},
+    "global12-cinema-cinema-animation": {"Frozen": 10, "A Crab in the Pool": 100},
+    "p4-birds": {"Cape May warbler": 75},
+    "p4-insects": {"almond moth": 75},
+    "p4-wild-mammals": {"Aba Horseshoe Bat": 75},
     "geo-rule-coast": {"India": 10, "Japan": 25, "Portugal": 50, "Suriname": 75, "Tuvalu": 100},
     "geo-rule-flag-symbol-star": {"USA": 10, "Tuvalu": 100},
     "geo-rule-flag-count-3": {"France": 10, "Nauru": 100},
@@ -178,7 +185,7 @@ def run(beta_data):
             sessions_db=root / "sessions.db",
             clock=lambda: now,
             # Only this isolated test client gets synthetic generous limits.
-            limits={key: (1000, seconds) for key, (_, seconds) in DEFAULT_LIMITS.items()},
+            limits={key: (2000, seconds) for key, (_, seconds) in DEFAULT_LIMITS.items()},
         )
         with TestClient(app) as client:
             session = checked(client.post(PREFIX + "/session"))
@@ -212,14 +219,6 @@ def run(beta_data):
                 if len(rows) != 7 or any(row["question_id"] not in offered[row["category"]] for row in rows):
                     raise RuntimeError("Unexpected mixed dive")
                 dives += 1
-            for qid, checks in REWARDS.items():
-                for raw, points in checks.items():
-                    receipt = checked(client.post(
-                        PREFIX + "/practice/check", headers=headers,
-                        json={"question_id": qid, "answer": raw}))
-                    if (receipt.get("game_points") != points or receipt.get("points_basis") != "estimate"
-                            or receipt["rarity"]["sample_size"] != 0):
-                        raise RuntimeError(f"Unexpected reward for {qid}: {raw} (expected {points})")
             probes = [("global12-" + suffix, answer, expect) for suffix, answer, expect in CHECKS]
             # Known editorial regression cases, separate from human playtest data.
             fixture = Path(__file__).resolve().parents[1] / "tests/fixtures/casual_global_guesses.tsv"
@@ -233,7 +232,8 @@ def run(beta_data):
                 probes.append((qid, negative, False))
                 probes.extend((qid, guess, True) for guess in valid)
             # Defer reserved IDs to tomorrow instead of bypassing Daily protection.
-            ordered = sorted(probes + GEOGRAPHY_CHECKS, key=lambda probe: probe[0] in reserved)
+            reward_probes = [(key, text, True) for key, values in REWARDS.items() for text in values]
+            ordered = sorted(probes + GEOGRAPHY_CHECKS + reward_probes, key=lambda probe: probe[0] in reserved)
             tomorrow = now + timedelta(days=1)
             for qid, answer, expect in ordered:
                 if qid in reserved and now < tomorrow:
@@ -245,6 +245,10 @@ def run(beta_data):
                     json={"question_id": qid, "answer": answer}))
                 if (result["match"]["status"] == "accepted") != expect:
                     raise RuntimeError(f"Unexpected membership result for {qid}: {answer}")
+                points = REWARDS.get(qid, {}).get(answer)
+                if points and (result.get("game_points") != points or result.get("points_basis") != "estimate"
+                               or result["rarity"]["sample_size"] != 0):
+                    raise RuntimeError(f"Unexpected reward for {qid}: {answer} (expected {points})")
         return {
             "scope": "isolated HTTP smoke test; no real players or browser session",
             "dives": dives,

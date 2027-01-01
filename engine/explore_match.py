@@ -49,7 +49,7 @@ _REASON = re.compile(
     re.I,
 )
 _GAME = re.compile(r"^(?:(?:a|the)\s+)?game of\s+", re.I)
-_DETERMINER = re.compile(r"^(?:a|an|the|my|your|our|their|his|her)\s+", re.I)
+_DETERMINER = re.compile(r"^(?:a|an|the|some|my|your|our|their|his|her)\s+", re.I)
 
 
 def everyday_label(question_id, raw, index, modifiers):
@@ -57,7 +57,7 @@ def everyday_label(question_id, raw, index, modifiers):
     if not isinstance(raw, str) or not 0 < len(raw) <= 120 or normalize(raw) in index:
         return raw
     phrase = raw.strip()
-    if question_id in {"everyday-read-spot", "everyday-hear-music"}:
+    if question_id in {"everyday-read-spot", "everyday-hear-music", "everyday-sing", "everyday-hideout"}:
         phrase = _LOCATION.sub("", phrase, count=1)
     elif question_id == "everyday-late":
         phrase = _REASON.sub("", phrase, count=1)

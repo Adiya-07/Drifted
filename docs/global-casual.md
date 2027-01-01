@@ -5,7 +5,7 @@ existing curated groups. The full catalog stays available for audits, existing
 answer checks and historical review. A generated question only enters play
 after an editor adds its ID, family and display text to the menu.
 
-The selection has 214 prompts before Daily reservations. The test date holds
+The selection has 246 prompts before Daily reservations. The test date holds
 back seven, including the expanded music genre question when its equivalent
 is reserved. These numbers describe Global Explore only.
 
@@ -13,23 +13,68 @@ is reserved. These numbers describe Global Explore only.
 |---|---:|
 | Food | 22 |
 | Cinema | 15 |
-| Music | 14 |
+| Music | 24 |
 | Geography | 28 |
 | Nature | 15 |
 | Sports | 15 |
 | Science | 15 |
-| Lifestyle | 24 |
-| Culture | 14 |
+| Lifestyle | 30 |
+| Culture | 22 |
 | Language | 22 |
 | Gaming | 16 |
-| Literature | 14 |
+| Literature | 22 |
 
 Keep the first guess familiar. Avoid prompts requiring knowledge of a source
 catalog, a technical subcategory or more than one simultaneous constraint.
 Keep the question as specific as its answers require. Review a whole
 seven-question round. Each theme now has at least two full rounds when all prompts are available. Daily reservations can shorten a rotation.
 
-## Everyday prompts
+## Shared everyday knowledge
+
+Phase 14C adds 32 Global prompts. Music, Culture and Literature now each
+support three full seven-question dives from a fresh history, including
+the two possible music reservations tested together. This does not guarantee
+a different set of questions forever.
+
+- `data/global-content/everyday-prompts.tsv` lists each reviewed question,
+  its theme and its rotation family. The key identifies a relation such as
+  material (wood), location (library), activity (listen) or situation (lost).
+- `data/global-content/everyday-facts.tsv` stores 1,528 canonical entities.
+  Each row links one answer to one or more prompts. For example,
+  `wood:common` and `beat:familiar` score Chair differently. Of the entities,
+  447 appear in multiple prompts. These links compile into 2,473 memberships
+  and 3,380 additional spellings across the new banks.
+- Separate aliases with a vertical bar. A plain alias works on every linked
+  prompt. Prefix a local variant with its prompt key and an equals sign, as
+  in `wake=phone ringing`. Keep descriptive groups limited to appropriate
+  entities. Material prompts also accept their own material adjective.
+- Add scoped positives and negatives in `tests/fixtures/everyday_guesses.tsv`.
+  Run `python -m unittest discover -s tests -p "test_everyday*.py"` and
+  `python -m tools.global_runtime_smoke`. Keep the same prompt key and canonical
+  spelling to preserve the answer ID. Scope-specific variants, scores and
+  modifier changes are included in compiled question fingerprints.
+
+The first 28 prompts accepted 213/224 editorial guesses before fixes.
+A more descriptive follow-up accepted 35/64 directly. After repairs, another
+round spanning all 32 prompts accepted 47/54 after excluding ten repeats.
+All these cases have since become regression tests. The samples differ
+in difficulty and were written by the implementer. Real-player accuracy
+remains unknown.
+
+### Phase 14C rarity review
+
+The expansion uses reviewed animal group names to recognise specific subtypes.
+Only approved sources qualify, common exceptions keep their earlier fallback,
+and specificity alone never earns Trench. Sign language transfers reuse their
+source estimates with a prompt adjustment. Animated movies and Indian cities
+received additional editorial review. These are provisional gameplay choices.
+
+The structural reward audit flagged 25 of 610 distinct prompts at 90% or more
+of their answers in one tier, down from 33 of 578. None of the 246 Global
+menu prompts crossed this threshold. Indian cities still have 2,930 of 3,707
+answers at 50 points. Do not infer calibrated rarity from tier spread.
+
+## Original everyday prompts
 
 The 27 original prompts in data/global-content/everyday.json include five
 everyday life questions, five celebration and tradition questions, six
@@ -113,7 +158,7 @@ as estimates. Internal tier keys map to Obvious (common, 10), Familiar
 - Indian cities reuse the regional India city estimates when canonical names
   match after accent folding and the source tier is unambiguous. This comparison
   never adds an accepted spelling or transfers regional player counts. Explicit
-  edits take precedence. In the full beta, 3,001 of 3,707 city answers receive
+  edits take precedence. In the full beta, 2,930 of 3,707 city answers receive
   the middle tier. Further calibration needs independent recall data.
 
 All variants of an answer share the canonical ID and reward. Existing study

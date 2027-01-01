@@ -112,6 +112,8 @@ def extend(catalog, mapping):
         if len({a["id"] for a in records})!=len(records):raise ValueError("Duplicate Global answer ID")
         # Unknown familiarity is deliberately not given a fabricated ranking.
         tiers=dict(zip((a["id"] for a in records),familiarity.rank(values))) if any(v is not None for v in values) else {}
+        if qid == "global12-cinema-cinema-animation":
+            tiers = explore_priors.reviewed(records, explore_priors.ANIMATION, tiers)
         if qid in explore_priors.LABELS:
             tiers = explore_priors.reviewed(records, explore_priors.LABELS[qid])
         question={"id":qid,"version":patch.get("version",2) if patch else 1,"prompt":q["prompt"],"category":q["category"],

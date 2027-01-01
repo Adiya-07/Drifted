@@ -20,7 +20,7 @@ class EverydayTests(unittest.TestCase):
 
     def test_global_only_and_balanced_menu(self):
         self.assertFalse(audit(self.catalog, self.mapping)['issues'])
-        self.assertEqual(len(self.by_id), 27)
+        self.assertEqual(len(self.by_id), 59)
         self.assertEqual(set(self.mapping.values()), {'global'})
         self.assertEqual({q['prompt'] for q in self.by_id.values()},
                          {casual_global.MENU[k][2] for k in self.by_id})
