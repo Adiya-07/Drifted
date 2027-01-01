@@ -18,6 +18,10 @@ from engine.sessions import DEFAULT_LIMITS
 # Regression checks for known reviewed additions and removed memberships.
 # This list is not a fresh coverage benchmark.
 CHECKS = [
+    ("gaming-gaming-platform-android", "Clash of Clans", True),
+    ("gaming-gaming-platform-android", "CoC", True),
+    ("gaming-gaming-platform-android", "Candy Crush", True),
+    ("gaming-gaming-platform-android", "Candy Crush Saga 27", False),
     ("gaming-all-video-games", "GTA V", True),
     ("gaming-all-video-games", "Genshin Impact", True),
     ("gaming-gaming-role-playing", "Skyrim", True),

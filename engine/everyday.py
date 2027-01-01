@@ -6,6 +6,7 @@ from pathlib import Path
 
 from .catalog import normalize, require_id
 from .rarity import TIER_IDS
+from .everyday_modifiers import compile_modifiers
 
 PATH = Path(__file__).resolve().parents[1] / "data/global-content/everyday.json"
 SOURCE = "drifted-everyday-v1"
@@ -35,11 +36,15 @@ def compile_question(key, row, snapshot_date):
             tiers[aid] = tier
     if not answers:
         raise ValueError(f"Empty bank: {key}")
-    return dict(id=key, category=row["category"], scope="global", prompt=row["prompt"],
+    question = dict(id=key, category=row["category"], scope="global", prompt=row["prompt"],
                 accepted_scope="Give one answer. You can report a valid guess we missed.",
                 version=row.get("version", 1), as_of=snapshot_date, expected_answers=len(answers), answers=answers,
                 source_ids=[SOURCE], review_only=True, expanded_beta=True, explore_tiers=tiers,
                 everyday=True)
+    modifiers = compile_modifiers(key, answers)
+    if modifiers:
+        question["everyday_modifiers"] = modifiers
+    return question
 
 
 def extend(catalog, mapping):

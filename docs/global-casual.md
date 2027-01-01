@@ -36,12 +36,12 @@ everyday life questions, five celebration and tradition questions, six
 reading and story questions, four music questions, three gaming questions
 and one each for Cinema, Science, Sports and Nature. Each row starts with
 the display answer followed by accepted variants. Variants share an answer
-ID and a provisional editorial tier. The catalog contains 2,544 memberships
-and 4,596 additional labels for these questions. No player counts were
+ID and a provisional editorial tier. The catalog contains 2,546 memberships
+and 4,665 additional labels for these questions. No player counts were
 generated. Avoid treating editorial tiers as measured player frequency.
 
 The matcher accepts one leading article or possessive on these questions
-only when the rest of the input is a complete listed label. For example,
+when the remaining phrase resolves to a listed answer. For example,
 “a pencil” resolves to “Pencil” and “not a pencil” does not. Location prompts can recognize “in the park” as “park”.
 The lateness prompt accepts phrases such as “because I missed the train”.
 The playground prompt accepts “a game of catch”. These shortcuts apply
@@ -59,6 +59,23 @@ a separate wording check matched 97 of 108 valid guesses and directly
 accepted none of 27 negative examples. All 11 misses were then addressed.
 The fixture includes the distinct positive examples for future regression
 testing. These are small editorial samples, not blind player measurements.
+
+### Phase 14A wording rules
+
+Eight prompts allow up to two adjectives from distinct groups in
+`engine/everyday_modifiers.py`. Each rule targets named answers within one
+prompt. A full match always wins. For example, “a wooden chair” scores as
+Chair while “an old rocking chair” scores as Rocking chair. Unknown words,
+negations and trailing text cannot be dropped by these rules. Aliases share
+the answer ID and points, including in multiplayer. The compiled rules are
+part of the question fingerprint, so earlier study rows cannot silently
+calibrate changed banks. Ranked Daily and Archive use the base matcher.
+
+A 40-guess editorial wording check included one existing fixture phrase.
+Excluding that repeat, direct matches went from 5/39 to 33/39 on the first
+pass. Six further repairs brought the regression set to 39/39. All 40
+are now in the fixture. These examples were written by the implementer
+and cannot establish independent player accuracy.
 
 Board games, card games and game genres appear in Gaming. Sports equipment
 appears in Sports. Fairy tales, epics and mythology appear in Literature.

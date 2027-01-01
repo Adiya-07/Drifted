@@ -1275,6 +1275,16 @@
       "url": "https://play.google.com/store/apps/details?id=com.roblox.client",
       "licence": "Individual factual labels and relationships only",
       "attribution": "Google Play"
+    },
+    "android-clans": {
+      "url": "https://play.google.com/store/apps/details?id=com.supercell.clashofclans",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "Supercell on Google Play"
+    },
+    "android-candy": {
+      "url": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga",
+      "licence": "Individual factual labels and relationships only; no source text or artwork reused",
+      "attribution": "King on Google Play"
     }
   },
   "questions": {
@@ -6497,7 +6507,7 @@
       ]
     },
     "global12-gaming-gaming-platform-android": {
-      "version": 2,
+      "version": 3,
       "add": [
         {
           "identity": "casual-genshin-android",
@@ -6526,8 +6536,26 @@
           "name": "Roblox",
           "source": "casual-roblox",
           "aliases": []
+        },
+        {
+          "identity": "android-clans",
+          "name": "Clash of Clans",
+          "source": "android-clans",
+          "aliases": [
+            "CoC"
+          ]
         }
-      ]
+      ],
+      "add_aliases": {
+        "Q8768018": [
+          "Candy Crush"
+        ]
+      },
+      "evidence_sources": {
+        "Q8768018": [
+          "android-candy"
+        ]
+      }
     },
     "global12-gaming-gaming-racing": {
       "version": 2,

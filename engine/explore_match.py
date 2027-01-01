@@ -52,7 +52,7 @@ _GAME = re.compile(r"^(?:(?:a|the)\s+)?game of\s+", re.I)
 _DETERMINER = re.compile(r"^(?:a|an|the|my|your|our|their|his|her)\s+", re.I)
 
 
-def everyday_label(question_id, raw, index):
+def everyday_label(question_id, raw, index, modifiers):
     """Prefer the most specific full label. Only return known, whole phrases."""
     if not isinstance(raw, str) or not 0 < len(raw) <= 120 or normalize(raw) in index:
         return raw
@@ -66,7 +66,24 @@ def everyday_label(question_id, raw, index):
     if normalize(phrase) in index:
         return phrase
     short = _DETERMINER.sub("", phrase, count=1)
-    return short if normalize(short) in index else raw
+    if normalize(short) in index:
+        return short
+    # Try the longest listed ending first. Never remove unknown words, sentence
+    # fragments, negations, or repeated adjectives of the same kind.
+    if modifiers and re.fullmatch(r"[a-zA-Z ]+", short):
+        words = short.lower().split()
+        for count in range(1, min(3, len(words))):
+            label = " ".join(words[count:])
+            matches = index.get(normalize(label))
+            if not matches:
+                continue
+            if len(matches) != 1:
+                return raw
+            name = next(iter(matches.values()))["name"]
+            allowed = modifiers.get(name, {})
+            groups = {allowed.get(word) for word in words[:count]}
+            return label if None not in groups and len(groups) == count else raw
+    return raw
 
 
 class ExploreMatcher(AnswerMatcher):
@@ -124,7 +141,8 @@ class ExploreMatcher(AnswerMatcher):
         if self.questions[question_id].get("single_word") and (not isinstance(raw, str) or not re.fullmatch(r"[A-Za-z]+", raw.strip())):
             return {"status":"invalid_input","message":"Enter one English word using letters only."}
         if self.questions[question_id].get("everyday"):
-            raw = everyday_label(question_id, raw, self.index[question_id])
+            raw = everyday_label(question_id, raw, self.index[question_id],
+                                 self.questions[question_id].get("everyday_modifiers"))
         # Exact resolution still wins. Prefer an exact accent-only spelling
         # over general fuzzy alternatives, but require explicit confirmation.
         if isinstance(raw, str) and 0 < len(raw) <= 120:

@@ -95,6 +95,62 @@ class EverydayTests(unittest.TestCase):
             for phrase in invalid:
                 self.assertNotEqual(matcher.validate(key, phrase)['status'], 'accepted', phrase)
 
+    def test_descriptions_preserve_canonical_answer_and_tier(self):
+        cases = {
+            "seat": {"a wooden chair": "Chair", "my blue plastic stool": "Stool",
+                     "a low wall": "Wall", "a fallen tree": "Log",
+                     "a red couch": "Sofa", "an old rocking chair": "Rocking chair",
+                     "a black gaming chair": "Office chair"},
+            "school-bag": {"crumpled paper": "Paper", "an old bus pass": "Bus pass",
+                           "my spare blue pen": "Pen", "a broken pencil": "Pencil",
+                           "broken pencil tip": "Broken pencil tip"},
+            "bookmark": {"a dried leaf": "Leaf", "a folded train ticket": "Train ticket"},
+            "collect": {"cool rocks": "Rock", "old tickets": "Ticket"},
+            "hotel": {"extra blankets": "Blanket", "a doorman": "Doorman"},
+            "gift": {"a stuffed toy": "Teddy bear", "a gift voucher": "Gift card",
+                     "a silver necklace": "Necklace"},
+            "festival": {"give sweets": "Give sweets", "eat sweets": "Eat sweets"},
+            "concert": {"phone flashlights": "Flashlight", "people dancing": "Dancer"},
+            "garden": {"fallen leaves": "Leaf"},
+            "reading-material": {"the back of a cereal box": "Cereal box"},
+            "play-music": {"an old radio": "Radio"},
+            "game-ruin": {"a dead controller": "Broken controller"},
+        }
+        for topic, phrases in cases.items():
+            key = "everyday-" + topic
+            question = self.by_id[key]
+            matcher = ExploreMatcher(question)
+            for raw, target in phrases.items():
+                with self.subTest(raw=raw):
+                    result = matcher.validate(key, raw)
+                    self.assertEqual(result["status"], "accepted")
+                    self.assertEqual(result["answer"]["name"], target)
+                    original = matcher.validate(key, target)["answer"]["id"]
+                    self.assertEqual(result["answer"]["id"], original)
+                    self.assertIn(original, estimates.for_question(question))
+
+    def test_descriptions_are_bounded_and_question_specific(self):
+        cases = {
+            "seat": ["not a wooden chair", "no chair", "red not chair", "wooden chair legs",
+                     "a red chair and a sofa", "a photo of a chair", "big red wooden chair",
+                     "red red chair", "blue red chair", "a toy chair", "wooden horse",
+                     "a tiny fake chair", "old broken chair leg", "chair made of lava"],
+            "school-bag": ["a red chair", "not my pen", "blue pen holder", "my missing pencil",
+                           "my my blue pencil", "red pen and notebook", "an imaginary pencil"],
+            "bookmark": ["a dried tree", "not a dried leaf", "a ticket to nowhere"],
+            "hotel": ["wooden chair", "a picture of a towel", "no extra blankets"],
+            "gift": ["a gold medal ceremony", "no gift voucher", "fake gift card"],
+            "game-ruin": ["working controller", "my controller is not broken"],
+        }
+        for topic, phrases in cases.items():
+            key = "everyday-" + topic
+            matcher = ExploreMatcher(self.by_id[key])
+            for raw in phrases:
+                self.assertNotEqual(matcher.validate(key, raw)["status"], "accepted", raw)
+        q = self.by_id["everyday-seat"]
+        other = ExploreMatcher(dict(q, everyday=False))
+        self.assertNotEqual(other.validate(q["id"], "wooden chair")["status"], "accepted")
+
     def test_invalid_label_collision_and_stable_ids(self):
         key = 'everyday-seat'
         bank = copy.deepcopy(everyday.banks()[key])

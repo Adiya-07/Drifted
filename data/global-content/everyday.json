@@ -8,7 +8,7 @@
         ["Pen", "pens", "ballpoint pen", "ballpoint pens", "ball pen", "ball pens", "ink pen", "ink pens"],
         ["Pencil", "pencils", "lead pencil", "lead pencils"],
         ["Book", "books", "school book", "school books"],
-        ["Notebook", "notebooks", "exercise book", "exercise books", "notes", "copybook", "copybooks", "copy", "exercise notebook", "exercise notebooks", "rough notebook", "rough note", "rough book", "class notebook", "classwork notebook", "notes book"],
+        ["Notebook", "notebooks", "exercise book", "exercise books", "notes", "copybook", "copybooks", "copy", "exercise notebook", "exercise notebooks", "rough notebook", "rough note", "rough book", "class notebook", "classwork notebook", "notes book", "torn notebook", "torn notebooks"],
         ["Textbook", "textbooks", "school textbook", "school textbooks"],
         ["Eraser", "erasers", "rubber", "rubbers"],
         ["Water bottle", "water bottles", "bottle", "bottles", "water"]
@@ -126,7 +126,7 @@
         ["Rubber dust", "eraser shavings", "eraser dust", "eraser crumbs"]
       ]
     },
-    "version": 2
+    "version": 3
   },
   "everyday-collect": {
     "category": "lifestyle",
@@ -164,7 +164,7 @@
         ["Pokémon card", "Pokémon cards", "pokemon card", "pokemon cards", "pokemon"],
         ["Pen", "pens"],
         ["Currency", "currencies", "foreign currency", "banknote", "banknotes", "note", "notes", "paper money"],
-        ["Ticket", "tickets", "ticket stub", "ticket stubs"]
+        ["Ticket", "tickets", "ticket stub", "ticket stubs", "movie ticket", "movie tickets", "cinema ticket", "cinema tickets", "concert ticket", "concert tickets"]
       ],
       "rare": [
         ["Pin", "pins", "badge", "badges", "enamel pin", "enamel pins"],
@@ -270,7 +270,7 @@
         ["Airline safety cards", "airplane safety cards"]
       ]
     },
-    "version": 2
+    "version": 3
   },
   "everyday-seat": {
     "category": "lifestyle",
@@ -300,7 +300,7 @@
         ["Motorcycle", "motorcycles", "motorbike", "motorbikes"],
         ["Step", "steps", "stair", "stairs", "staircase", "staircases"],
         ["Grass", "lawn", "lawns", "on grass"],
-        ["Log", "logs", "tree trunk", "tree trunks"],
+        ["Log", "logs", "tree trunk", "tree trunks", "fallen tree", "fallen trees", "fallen tree trunk", "fallen tree trunks"],
         ["Lap", "laps", "someones lap", "person's lap", "another person's lap", "friend's lap", "someone else's lap", "parents lap"],
         ["Swing", "swings"],
         ["Armchair", "armchairs"],
@@ -392,7 +392,8 @@
         ["Bale of newspapers", "stack of newspapers"],
         ["Folded camping mat", "camping mat", "sleeping mat"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-late": {
     "category": "lifestyle",
@@ -666,7 +667,7 @@
         ["Key card", "key cards", "room card", "room cards", "room key card", "room key cards", "hotel key card", "hotel key cards", "hotel card"],
         ["Lobby"],
         ["Lift", "lifts", "elevator", "elevators"],
-        ["Receptionist", "receptionists", "staff", "hotel staff"],
+        ["Receptionist", "receptionists", "staff", "hotel staff", "front desk agent", "front desk staff", "reception staff", "front desk clerk", "front desk clerks", "desk clerk", "desk clerks"],
         ["Housekeeping", "cleaner", "cleaners", "maid", "maids"],
         ["Room service"],
         ["Restaurant", "restaurants"],
@@ -682,6 +683,7 @@
         ["Safe", "safes", "locker", "lockers"]
       ],
       "rare": [
+        ["Doorman", "doormen", "door attendant", "door attendants"],
         ["Coffee", "coffee maker", "coffee makers", "coffee machine", "coffee machines"],
         ["Tea", "tea bag", "tea bags"],
         ["Kettle", "kettles", "electric kettle", "electric kettles"],
@@ -772,7 +774,7 @@
         ["Folded towel animal", "towel swan", "towel animals", "towel art"]
       ]
     },
-    "version": 2
+    "version": 3
   },
   "everyday-bookmark": {
     "category": "literature",
@@ -792,7 +794,7 @@
       "familiar": [
         ["Leaf", "leaves"],
         ["Ribbon", "ribbons"],
-        ["String", "strings", "thread", "threads"],
+        ["String", "strings", "thread", "threads", "piece of string", "piece of thread", "bit of string"],
         ["Photo", "photos", "photograph", "photographs", "picture", "pictures"],
         ["Ticket", "tickets", "bus ticket", "bus tickets"],
         ["Money", "cash", "banknote", "banknotes", "dollar bill", "dollar bills"],
@@ -863,7 +865,8 @@
         ["Pressed four leaf clover", "four leaf clover"],
         ["Lost playing card sleeve", "card sleeve"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-book-cover": {
     "category": "literature",
@@ -1343,7 +1346,7 @@
         ["Board", "boards", "blackboard", "blackboards", "whiteboard", "whiteboards"],
         ["Ingredients", "ingredient list"],
         ["Packaging"],
-        ["Cereal box"],
+        ["Cereal box", "back of a cereal box", "back of the cereal box", "back of cereal box", "cereal boxes"],
         ["Fortune cookie", "fortune cookies", "fortune", "fortunes"],
         ["Palm", "palms"],
         ["Mind", "minds"],
@@ -1382,7 +1385,7 @@
         ["Tracks", "animal tracks", "footprints"]
       ]
     },
-    "version": 2
+    "version": 3
   },
   "everyday-wedding": {
     "category": "culture",
@@ -1515,7 +1518,7 @@
         ["Toy", "toys"],
         ["Clothes", "clothing"],
         ["Watch", "watches"],
-        ["Gift card", "gift cards", "voucher", "vouchers"]
+        ["Gift card", "gift cards", "voucher", "vouchers", "gift voucher", "gift vouchers", "gift certificate", "gift certificates"]
       ],
       "familiar": [
         ["Perfume", "perfumes", "fragrance", "fragrances"],
@@ -1529,13 +1532,13 @@
         ["Phone", "phones", "mobile phone", "mobile phones", "mobile", "smartphone", "smartphones", "new phone", "new mobile phone", "new smartphone", "iphone", "new iphone"],
         ["Game", "games", "video game", "video games"],
         ["Doll", "dolls"],
-        ["Teddy bear", "teddy bears", "stuffed animal", "stuffed animals", "plush toy", "plush toys"],
+        ["Teddy bear", "teddy bears", "stuffed animal", "stuffed animals", "plush toy", "plush toys", "stuffed toy", "stuffed toys", "stuffed bear", "stuffed bears", "plushie", "plushies", "soft toy", "soft toys"],
         ["Shoe", "shoes", "sneaker", "sneakers", "pair of shoes", "pair of sneakers", "new shoes", "pair of trainers"],
         ["Bag", "bags", "handbag", "handbags"],
         ["Wallet", "wallets", "purse", "purses"],
         ["Mug", "mugs", "cup", "cups"],
         ["Pen", "pens"],
-        ["Sweet", "sweets", "candy"],
+        ["Sweet", "sweets", "candy", "box of sweets", "box of candy", "box of candies", "mithai"],
         ["Photo frame", "photo frames", "picture frame", "picture frames"],
         ["Photo", "photos", "picture", "pictures"],
         ["Plant", "plants"]
@@ -1612,7 +1615,7 @@
         ["Time capsule", "memory box"]
       ]
     },
-    "version": 2
+    "version": 3
   },
   "everyday-festival": {
     "category": "culture",
@@ -1628,9 +1631,10 @@
         ["Meet family", "family", "family gathering", "spend time with family", "visit family", "meet relatives", "visit relatives", "visit their family", "visit their relatives", "spend time with their family", "family gatherings"]
       ],
       "familiar": [
+        ["Give sweets", "giving sweets", "share sweets", "sharing sweets", "distribute sweets", "distributing sweets", "exchange sweets", "exchanging sweets", "hand out sweets", "give out sweets", "give mithai"],
         ["Give gifts", "gifts", "exchange gifts", "gifting", "give presents"],
         ["Cook", "cooking", "make food"],
-        ["Eat sweets", "sweets", "share sweets", "make sweets"],
+        ["Eat sweets", "sweets", "make sweets"],
         ["Sing", "singing"],
         ["Play music", "music", "listen to music"],
         ["Watch fireworks", "fireworks", "light fireworks", "burst crackers", "firecrackers", "crackers", "light firecrackers", "light crackers", "set off fireworks", "set off firecrackers", "burst firecrackers"],
@@ -1688,7 +1692,7 @@
         ["Paint eggs", "decorate eggs", "paint easter eggs"]
       ]
     },
-    "version": 2
+    "version": 3
   },
   "everyday-parade": {
     "category": "culture",
@@ -1802,7 +1806,7 @@
         ["Speaker", "speakers", "loudspeaker", "loudspeakers"],
         ["Drum", "drums", "drum set", "drum sets", "drum kit", "drum kits"],
         ["Musician", "musicians", "artist", "artists", "performer", "performers"],
-        ["Dancer", "dancers", "dancing"],
+        ["Dancer", "dancers", "dancing", "people dancing", "dancing people", "fans dancing", "crowd dancing"],
         ["Phone", "phones", "mobile phone", "mobile phones", "cell phone", "cell phones"],
         ["Screen", "screens", "big screen", "big screens"],
         ["Ticket", "tickets"],
@@ -1826,7 +1830,7 @@
         ["Wire", "wires", "cable", "cables"],
         ["Mic stand", "mic stands", "microphone stand", "microphone stands"],
         ["Spotlight", "spotlights"],
-        ["Flashlight", "flashlights", "phone light", "phone lights"],
+        ["Flashlight", "flashlights", "phone light", "phone lights", "phone flashlight", "phone flashlights", "phone torch", "phone torches", "mobile flashlights"],
         ["Glow stick", "glow sticks", "light stick", "light sticks"],
         ["Fireworks", "pyrotechnics"],
         ["Fire", "flames"],
@@ -1881,7 +1885,7 @@
         ["Crowd barrier water station", "water station", "water refill station"]
       ]
     },
-    "version": 2
+    "version": 3
   },
   "everyday-play-music": {
     "category": "music",
@@ -1894,7 +1898,7 @@
         ["Speaker", "speakers", "bluetooth speaker", "bluetooth speakers"],
         ["Computer", "computers", "PC", "PCs", "desktop", "desktops"],
         ["Laptop", "laptops"],
-        ["TV", "TVs", "television", "televisions"]
+        ["TV", "TVs", "television", "televisions", "smart tv", "smart television"]
       ],
       "familiar": [
         ["Tablet", "tablets", "ipad", "ipads"],
@@ -1956,7 +1960,8 @@
         ["Player piano", "self playing piano"],
         ["Floppy drive", "floppy disk drive"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-hear-music": {
     "category": "music",
@@ -2361,7 +2366,7 @@
       ],
       "rare": [
         ["Spilled drink", "Spilled drinks", "spilling drinks", "spilling a drink", "spill", "spills"],
-        ["Broken controller", "Broken controllers", "controller not working", "controller broke", "my controller broke", "controller breaking", "controller dies", "controller died", "controller disconnecting"],
+        ["Broken controller", "Broken controllers", "controller not working", "controller broke", "my controller broke", "controller breaking", "controller dies", "controller died", "controller disconnecting", "dead controller", "dead controllers", "my controller died", "controller stopped working"],
         ["Broken console", "Broken consoles", "console issues"],
         ["Update", "Updates", "game update", "game updates", "forced update", "forced updates"],
         ["Server issues", "server down", "servers down", "server crash"],
@@ -2416,7 +2421,8 @@
         ["A missing rulebook", "missing rulebook"],
         ["Corrupted save", "corrupt save file"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-playground": {
     "category": "gaming",
@@ -2904,7 +2910,8 @@
         ["Insect hotel", "Insect hotels", "bug hotel", "bug hotels"],
         ["Worm bin", "Worm bins", "worm farm", "worm farms"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-electric": {
     "category": "science",
