@@ -10,13 +10,16 @@ from pathlib import Path
 import unicodedata
 
 from .catalog import normalize, require_id
+from . import geo_relations
 
 ROOT = Path(__file__).resolve().parents[1] / 'data/geography'
 HASHES = {
+    'facts.json': '914c43bcbf956ed62a24a6771511c53b444c23632fb5627b15e978d075331c66',
     'countries.json': '8fbdf09e331c0d32ce0f93ffe5b04591f649da3a47ce8e7433bbafd6c8934a71',
     'cities.csv': 'dc9b3c019c6fad8bb9944c788fece3ada7ce9e139d01761c61645046fa931bd7',
 }
 SOURCES = {
+    **geo_relations.SOURCES,
     'geo-country-v1': dict(url='https://github.com/mledoze/countries/tree/881564c02938cf1fcd91bc427726c33879013391',
                            licence='ODbL-1.0', attribution='mledoze/countries contributors, filtered and adapted by Drifted'),
     'geo-population-v1': dict(url='https://github.com/datasets/population/tree/e610dd48ca1c9eed941e0d5da3cb2fc284545449',
@@ -51,9 +54,13 @@ def read_tables(root=ROOT):
             raise ValueError('Geography snapshot mismatch: ' + name)
         raw[name] = payload.decode('utf8')
     countries = json.loads(raw['countries.json'])
-    if len(countries) != 195:
+    facts = json.loads(raw['facts.json'])
+    if set(facts) != set(countries) or len(countries) != 195:
         raise ValueError('Incomplete country roster')
     for code, row in countries.items():
+        if facts[code].keys() & row.keys():
+            raise ValueError('Conflicting country fields')
+        row.update(facts[code])
         row['code'] = code
         borders = row['borders']
         if (code in borders or len(set(borders)) != len(borders)
@@ -78,6 +85,8 @@ class Rule:
     scope: str
     select: Callable[[dict], bool]
     output: str = 'country'
+    sources: tuple = ()
+    population: bool = False
 
 
 def rules(countries):
@@ -134,18 +143,24 @@ def rules(countries):
         yield add('places-' + code.lower(), 'cities', 'a city, town or urban district in ' + label,
                   CITY, lambda x,c=code: x['code'] == c, 'place')
 
+    yield from geo_relations.additional_rules(countries, Rule)
+
 
 def compile_bank(rule, countries, places):
     """Collapse homonyms only within this prompt. Reserve all canonical keys first."""
     records = {}
     claims = defaultdict(set)
-    for code, row in countries.items():
+    inputs = [(None, {})] if rule.output == 'language' else countries.items()
+    for code, row in inputs:
         if not rule.select(row):
             continue
         if rule.output == 'country':
             choices = [(code, row['name'], row['aliases'])]
         elif rule.output == 'capital':
             choices = [(code + '-' + normalize(n), n, ALIASES.get(n, [])) for n in row['capitals']]
+        elif rule.output == 'language':
+            choices = [(n, n, geo_relations.LANGUAGE_ALIASES.get(n, []))
+                       for n in geo_relations.LANGUAGES[rule.key]]
         elif rule.output == 'place':
             choices = [(gid, n, CITY_ALIASES.get(gid, [])) for gid,n in places[code]]
         else:
@@ -166,10 +181,13 @@ def compile_bank(rule, countries, places):
             aliases[key].append(dict(text=label, basis='reviewed'))
     answers = []
     for key, (identity, name, code) in sorted(records.items()):
-        evidence = ['geo-country-v1']
+        evidence = list(rule.sources) if rule.output == 'language' else ['geo-country-v1', *rule.sources]
+        if rule.family == 'flags' and code == 'PS':
+            evidence.remove(geo_relations.FACTBOOK)
+            evidence.append('geo-ps-flag')
         if rule.output == 'place':
             evidence.append('geo-places-v1')
-        if rule.family in ('population','capital-size'):
+        if rule.population or rule.family in ('population','capital-size'):
             evidence.append('geo-vatican-v1' if code == 'VA' else 'geo-population-v1')
         aid = 'geo-rule-' + rule.key + '-' + hashlib.sha256(identity.encode()).hexdigest()[:24]
         answers.append(dict(id=aid, name=name, aliases=aliases[key], source_ids=evidence))

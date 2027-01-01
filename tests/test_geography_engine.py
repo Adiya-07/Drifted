@@ -27,7 +27,7 @@ class GeographyTests(unittest.TestCase):
     def test_coverage_and_isolation(self):
         self.assertEqual(set(self.countries), ISO)
         self.assertEqual(set(self.places), ISO)
-        self.assertEqual(len(self.q), 70)
+        self.assertEqual(len(self.q), 179)
         self.assertEqual(set(self.mapping.values()), {'global'})
         self.assertTrue(all(q['review_only'] for q in self.q.values()))
         self.assertFalse(audit(self.catalog, self.mapping)['issues'])
@@ -100,13 +100,20 @@ class GeographyTests(unittest.TestCase):
         for seed in range(10):
             seen = {}
             rng = random.Random(seed)
-            for dive in range(1,11):
+            for dive in range(1,27):
                 ids = practice.rotating_questions(list(self.q.values()), mixed=False, seen=seen, rng=rng)
-                self.assertEqual(len(set(ids) - seen.keys()),7)
+                self.assertEqual(len(set(ids)),7)
+                self.assertEqual(len(set(ids) - seen.keys()),min(7,len(self.q)-len(seen)))
                 seen.update(dict.fromkeys(ids,dive))
-            self.assertEqual(len(seen),70)
+            self.assertEqual(len(seen),len(self.q))
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / 'countries.json').write_text('{}')
-            with self.assertRaises(ValueError):
-                geo.read_tables(root)
+            for name in geo.HASHES:
+                (root / name).write_bytes((geo.ROOT / name).read_bytes())
+            for name in geo.HASHES:
+                with self.subTest(snapshot=name):
+                    path = root / name
+                    path.write_text('{}')
+                    with self.assertRaises(ValueError):
+                        geo.read_tables(root)
+                    path.write_bytes((geo.ROOT / name).read_bytes())

@@ -32,3 +32,26 @@ names (countries.json, population.csv and world-cities.csv), then run
 build/geography with this directory. Source and output hashes are checked separately.
 Review changes to source assumptions, update both sets of pins and version affected
 questions together when refreshing the snapshot.
+
+## Additional country facts
+
+[facts.json](facts.json) extends the ODbL country table with reference coordinates,
+currencies and EU/EEA membership from the same mledoze snapshot. The
+[World Factbook archive](https://github.com/factbook/factbook.json/tree/144d6977b2b01ac1cbd220de754c0a005616760b)
+(CC0-1.0) supplies flag descriptions, dated African independence entries and
+an African Portuguese-language cross-check. Each ref identifies the profile.
+The Palestinian flag entry uses [Al-Quds University, page 18](https://www.alquds.edu/wp-content/uploads/2023/06/Why_Study_in_Palestine_Guide.pdf#page=18).
+
+Use the raw countries.json above and a clean checkout of the linked archive
+at the pinned commit with LF line endings. Run from the project root.
+
+```sh
+python -m tools.build_geo_facts /path/to/raw/countries.json /path/to/factbook.json
+cmp build/geography/facts.json data/geography/facts.json
+```
+
+The builder checks the input hashes. The engine checks the output hash.
+[Relationship rules](../../engine/geo_relations.py) hold the reviewed country
+code groups, source links, organisation languages and question conventions.
+Review those separately when refreshing data. An absent official-language
+tag only indicates a missing match in the narrow Portuguese extraction.

@@ -1,0 +1,3689 @@
+{
+  "AD": {
+    "colours": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      42.5,
+      1.5
+    ],
+    "ref": "europe/an.json",
+    "star": false
+  },
+  "AE": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "AED": "United Arab Emirates dirham"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      24,
+      54
+    ],
+    "ref": "middle-east/ae.json",
+    "star": false
+  },
+  "AF": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "AFN": "Afghan afghani"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      33,
+      65
+    ],
+    "ref": "south-asia/af.json",
+    "star": false
+  },
+  "AG": {
+    "colours": [
+      "black",
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      17.05,
+      -61.8
+    ],
+    "ref": "central-america-n-caribbean/ac.json",
+    "star": false
+  },
+  "AL": {
+    "colours": [
+      "black",
+      "red"
+    ],
+    "currencies": {
+      "ALL": "Albanian lek"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      41,
+      20
+    ],
+    "ref": "europe/al.json",
+    "star": false
+  },
+  "AM": {
+    "colours": [
+      "blue",
+      "orange",
+      "red"
+    ],
+    "currencies": {
+      "AMD": "Armenian dram"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      40,
+      45
+    ],
+    "ref": "central-asia/am.json",
+    "star": false
+  },
+  "AO": {
+    "colours": [
+      "black",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "AOA": "Angolan kwanza"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1975-11-11",
+    "official": [
+      "Portuguese"
+    ],
+    "point": [
+      -12.5,
+      18.5
+    ],
+    "ref": "africa/ao.json",
+    "star": true
+  },
+  "AR": {
+    "colours": [
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "ARS": "Argentine peso"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -34,
+      -64
+    ],
+    "ref": "south-america/ar.json",
+    "star": false
+  },
+  "AT": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      47.33333333,
+      13.33333333
+    ],
+    "ref": "europe/au.json",
+    "star": false
+  },
+  "AU": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "AUD": "Australian dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -27,
+      133
+    ],
+    "ref": "australia-oceania/as.json",
+    "star": true
+  },
+  "AZ": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "AZN": "Azerbaijani manat"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      40.5,
+      47.5
+    ],
+    "ref": "central-asia/aj.json",
+    "star": true
+  },
+  "BA": {
+    "colours": [
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "BAM": "Bosnia and Herzegovina convertible mark"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      44,
+      18
+    ],
+    "ref": "europe/bk.json",
+    "star": true
+  },
+  "BB": {
+    "colours": [
+      "black",
+      "blue",
+      "gold"
+    ],
+    "currencies": {
+      "BBD": "Barbadian dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      13.16666666,
+      -59.53333333
+    ],
+    "ref": "central-america-n-caribbean/bb.json",
+    "star": false
+  },
+  "BD": {
+    "colours": [
+      "green",
+      "red"
+    ],
+    "currencies": {
+      "BDT": "Bangladeshi taka"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      24,
+      90
+    ],
+    "ref": "south-asia/bg.json",
+    "star": false
+  },
+  "BE": {
+    "colours": [
+      "black",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      50.83333333,
+      4
+    ],
+    "ref": "europe/be.json",
+    "star": false
+  },
+  "BF": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "XOF": "West African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-08-05",
+    "official": [],
+    "point": [
+      13,
+      -2
+    ],
+    "ref": "africa/uv.json",
+    "star": true
+  },
+  "BG": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      43,
+      25
+    ],
+    "ref": "europe/bu.json",
+    "star": false
+  },
+  "BH": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "BHD": "Bahraini dinar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      26,
+      50.55
+    ],
+    "ref": "middle-east/ba.json",
+    "star": false
+  },
+  "BI": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "BIF": "Burundian franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1962-07-01",
+    "official": [],
+    "point": [
+      -3.5,
+      30
+    ],
+    "ref": "africa/by.json",
+    "star": true
+  },
+  "BJ": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "XOF": "West African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-08-01",
+    "official": [],
+    "point": [
+      9.5,
+      2.25
+    ],
+    "ref": "africa/bn.json",
+    "star": false
+  },
+  "BN": {
+    "colours": [
+      "black",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "BND": "Brunei dollar",
+      "SGD": "Singapore dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      4.5,
+      114.66666666
+    ],
+    "ref": "east-n-southeast-asia/bx.json",
+    "star": false
+  },
+  "BO": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "BOB": "Bolivian boliviano"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -17,
+      -65
+    ],
+    "ref": "south-america/bl.json",
+    "star": false
+  },
+  "BR": {
+    "colours": [
+      "blue",
+      "green",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "BRL": "Brazilian real"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -10,
+      -55
+    ],
+    "ref": "south-america/br.json",
+    "star": true
+  },
+  "BS": {
+    "colours": [
+      "black",
+      "gold"
+    ],
+    "currencies": {
+      "BSD": "Bahamian dollar",
+      "USD": "United States dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      24.25,
+      -76
+    ],
+    "ref": "central-america-n-caribbean/bf.json",
+    "star": false
+  },
+  "BT": {
+    "colours": [
+      "black",
+      "orange",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "BTN": "Bhutanese ngultrum",
+      "INR": "Indian rupee"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      27.5,
+      90.5
+    ],
+    "ref": "south-asia/bt.json",
+    "star": false
+  },
+  "BW": {
+    "colours": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "BWP": "Botswana pula"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1966-09-30",
+    "official": [],
+    "point": [
+      -22,
+      24
+    ],
+    "ref": "africa/bc.json",
+    "star": false
+  },
+  "BY": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "BYN": "Belarusian ruble"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      53,
+      28
+    ],
+    "ref": "europe/bo.json",
+    "star": false
+  },
+  "BZ": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "BZD": "Belize dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      17.25,
+      -88.75
+    ],
+    "ref": "central-america-n-caribbean/bh.json",
+    "star": false
+  },
+  "CA": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "CAD": "Canadian dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      60,
+      -95
+    ],
+    "ref": "north-america/ca.json",
+    "star": false
+  },
+  "CD": {
+    "colours": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "CDF": "Congolese franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-06-30",
+    "official": [],
+    "point": [
+      0,
+      25
+    ],
+    "ref": "africa/cg.json",
+    "star": true
+  },
+  "CF": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "XAF": "Central African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-08-13",
+    "official": [],
+    "point": [
+      7,
+      21
+    ],
+    "ref": "africa/ct.json",
+    "star": true
+  },
+  "CG": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "XAF": "Central African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-08-15",
+    "official": [],
+    "point": [
+      -1,
+      15
+    ],
+    "ref": "africa/cf.json",
+    "star": false
+  },
+  "CH": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "CHF": "Swiss franc"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      47,
+      8
+    ],
+    "ref": "europe/sz.json",
+    "star": false
+  },
+  "CI": {
+    "colours": [
+      "green",
+      "orange",
+      "white"
+    ],
+    "currencies": {
+      "XOF": "West African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-08-07",
+    "official": [],
+    "point": [
+      8,
+      -5
+    ],
+    "ref": "africa/iv.json",
+    "star": false
+  },
+  "CL": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "CLP": "Chilean peso"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -30,
+      -71
+    ],
+    "ref": "south-america/ci.json",
+    "star": true
+  },
+  "CM": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "XAF": "Central African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-01-01",
+    "official": [],
+    "point": [
+      6,
+      12
+    ],
+    "ref": "africa/cm.json",
+    "star": true
+  },
+  "CN": {
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "CNY": "Chinese yuan"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      35,
+      105
+    ],
+    "ref": "east-n-southeast-asia/ch.json",
+    "star": true
+  },
+  "CO": {
+    "colours": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "COP": "Colombian peso"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      4,
+      -72
+    ],
+    "ref": "south-america/co.json",
+    "star": false
+  },
+  "CR": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "CRC": "Costa Rican colón"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      10,
+      -84
+    ],
+    "ref": "central-america-n-caribbean/cs.json",
+    "star": false
+  },
+  "CU": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "CUP": "Cuban peso"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      21.5,
+      -80
+    ],
+    "ref": "central-america-n-caribbean/cu.json",
+    "star": true
+  },
+  "CV": {
+    "colours": [
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "CVE": "Cape Verdean escudo"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1975-07-05",
+    "official": [
+      "Portuguese"
+    ],
+    "point": [
+      16,
+      -24
+    ],
+    "ref": "africa/cv.json",
+    "star": true
+  },
+  "CY": {
+    "colours": [
+      "green",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      35,
+      33
+    ],
+    "ref": "europe/cy.json",
+    "star": false
+  },
+  "CZ": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "CZK": "Czech koruna"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      49.75,
+      15.5
+    ],
+    "ref": "europe/ez.json",
+    "star": false
+  },
+  "DE": {
+    "colours": [
+      "black",
+      "gold",
+      "red"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      51,
+      9
+    ],
+    "ref": "europe/gm.json",
+    "star": false
+  },
+  "DJ": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "DJF": "Djiboutian franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1977-06-27",
+    "official": [],
+    "point": [
+      11.5,
+      43
+    ],
+    "ref": "africa/dj.json",
+    "star": true
+  },
+  "DK": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "DKK": "Danish krone"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      56,
+      10
+    ],
+    "ref": "europe/da.json",
+    "star": false
+  },
+  "DM": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      15.41666666,
+      -61.33333333
+    ],
+    "ref": "central-america-n-caribbean/do.json",
+    "star": true
+  },
+  "DO": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "DOP": "Dominican peso"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      19,
+      -70.66666666
+    ],
+    "ref": "central-america-n-caribbean/dr.json",
+    "star": false
+  },
+  "DZ": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "DZD": "Algerian dinar"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1962-07-05",
+    "official": [],
+    "point": [
+      28,
+      3
+    ],
+    "ref": "africa/ag.json",
+    "star": true
+  },
+  "EC": {
+    "colours": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "USD": "United States dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -2,
+      -77.5
+    ],
+    "ref": "south-america/ec.json",
+    "star": false
+  },
+  "EE": {
+    "colours": [
+      "black",
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      59,
+      26
+    ],
+    "ref": "europe/en.json",
+    "star": false
+  },
+  "EG": {
+    "colours": [
+      "black",
+      "gold",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EGP": "Egyptian pound"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1922-02-28",
+    "official": [],
+    "point": [
+      27,
+      30
+    ],
+    "ref": "africa/eg.json",
+    "star": false
+  },
+  "ER": {
+    "colours": [
+      "blue",
+      "gold",
+      "green",
+      "red"
+    ],
+    "currencies": {
+      "ERN": "Eritrean nakfa"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1993-05-24",
+    "official": [],
+    "point": [
+      15,
+      39
+    ],
+    "ref": "africa/er.json",
+    "star": false
+  },
+  "ES": {
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      40,
+      -4
+    ],
+    "ref": "europe/sp.json",
+    "star": false
+  },
+  "ET": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "ETB": "Ethiopian birr"
+    },
+    "eea": false,
+    "eu": false,
+    "official": [],
+    "point": [
+      8,
+      38
+    ],
+    "ref": "africa/et.json",
+    "star": true
+  },
+  "FI": {
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      64,
+      26
+    ],
+    "ref": "europe/fi.json",
+    "star": false
+  },
+  "FJ": {
+    "colours": [
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "FJD": "Fijian dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -18,
+      175
+    ],
+    "ref": "australia-oceania/fj.json",
+    "star": false
+  },
+  "FM": {
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "USD": "United States dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      6.91666666,
+      158.25
+    ],
+    "ref": "australia-oceania/fm.json",
+    "star": true
+  },
+  "FR": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      46,
+      2
+    ],
+    "ref": "europe/fr.json",
+    "star": false
+  },
+  "GA": {
+    "colours": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "currencies": {
+      "XAF": "Central African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-08-17",
+    "official": [],
+    "point": [
+      -1,
+      11.75
+    ],
+    "ref": "africa/gb.json",
+    "star": false
+  },
+  "GB": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "GBP": "British pound"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      54,
+      -2
+    ],
+    "ref": "europe/uk.json",
+    "star": false
+  },
+  "GD": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      12.11666666,
+      -61.66666666
+    ],
+    "ref": "central-america-n-caribbean/gj.json",
+    "star": true
+  },
+  "GE": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "GEL": "lari"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      42,
+      43.5
+    ],
+    "ref": "central-asia/gg.json",
+    "star": false
+  },
+  "GH": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "GHS": "Ghanaian cedi"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1957-03-06",
+    "official": [],
+    "point": [
+      8,
+      -2
+    ],
+    "ref": "africa/gh.json",
+    "star": true
+  },
+  "GM": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "GMD": "dalasi"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1965-02-18",
+    "official": [],
+    "point": [
+      13.46666666,
+      -16.56666666
+    ],
+    "ref": "africa/ga.json",
+    "star": false
+  },
+  "GN": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "GNF": "Guinean franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1958-10-02",
+    "official": [],
+    "point": [
+      11,
+      -10
+    ],
+    "ref": "africa/gv.json",
+    "star": false
+  },
+  "GQ": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "XAF": "Central African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1968-10-12",
+    "official": [
+      "Portuguese"
+    ],
+    "point": [
+      2,
+      10
+    ],
+    "ref": "africa/ek.json",
+    "star": true
+  },
+  "GR": {
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      39,
+      22
+    ],
+    "ref": "europe/gr.json",
+    "star": false
+  },
+  "GT": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "GTQ": "Guatemalan quetzal"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      15.5,
+      -90.25
+    ],
+    "ref": "central-america-n-caribbean/gt.json",
+    "star": false
+  },
+  "GW": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "XOF": "West African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1973-09-24",
+    "official": [
+      "Portuguese"
+    ],
+    "point": [
+      12,
+      -15
+    ],
+    "ref": "africa/pu.json",
+    "star": true
+  },
+  "GY": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "GYD": "Guyanese dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      5,
+      -59
+    ],
+    "ref": "south-america/gy.json",
+    "star": false
+  },
+  "HN": {
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "HNL": "Honduran lempira"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      15,
+      -86.5
+    ],
+    "ref": "central-america-n-caribbean/ho.json",
+    "star": true
+  },
+  "HR": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      45.16666666,
+      15.5
+    ],
+    "ref": "europe/hr.json",
+    "star": false
+  },
+  "HT": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "HTG": "Haitian gourde"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      19,
+      -72.41666666
+    ],
+    "ref": "central-america-n-caribbean/ha.json",
+    "star": false
+  },
+  "HU": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "HUF": "Hungarian forint"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      47,
+      20
+    ],
+    "ref": "europe/hu.json",
+    "star": false
+  },
+  "ID": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "IDR": "Indonesian rupiah"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -5,
+      120
+    ],
+    "ref": "east-n-southeast-asia/id.json",
+    "star": false
+  },
+  "IE": {
+    "colours": [
+      "green",
+      "orange",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      53,
+      -8
+    ],
+    "ref": "europe/ei.json",
+    "star": false
+  },
+  "IL": {
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "ILS": "Israeli new shekel"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      31.47,
+      35.13
+    ],
+    "ref": "middle-east/is.json",
+    "star": true
+  },
+  "IN": {
+    "colours": [
+      "blue",
+      "green",
+      "white"
+    ],
+    "currencies": {
+      "INR": "Indian rupee"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      20,
+      77
+    ],
+    "ref": "south-asia/in.json",
+    "star": false
+  },
+  "IQ": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "IQD": "Iraqi dinar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      33,
+      44
+    ],
+    "ref": "middle-east/iz.json",
+    "star": false
+  },
+  "IR": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "IRR": "Iranian rial"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      32,
+      53
+    ],
+    "ref": "middle-east/ir.json",
+    "star": false
+  },
+  "IS": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "ISK": "Icelandic króna"
+    },
+    "eea": true,
+    "eu": false,
+    "point": [
+      65,
+      -18
+    ],
+    "ref": "europe/ic.json",
+    "star": false
+  },
+  "IT": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      42.83333333,
+      12.83333333
+    ],
+    "ref": "europe/it.json",
+    "star": false
+  },
+  "JM": {
+    "colours": [
+      "black",
+      "green",
+      "yellow"
+    ],
+    "currencies": {
+      "JMD": "Jamaican dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      18.25,
+      -77.5
+    ],
+    "ref": "central-america-n-caribbean/jm.json",
+    "star": false
+  },
+  "JO": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "JOD": "Jordanian dinar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      31,
+      36
+    ],
+    "ref": "middle-east/jo.json",
+    "star": true
+  },
+  "JP": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "JPY": "Japanese yen"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      36,
+      138
+    ],
+    "ref": "east-n-southeast-asia/ja.json",
+    "star": false
+  },
+  "KE": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "KES": "Kenyan shilling"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1963-12-12",
+    "official": [],
+    "point": [
+      1,
+      38
+    ],
+    "ref": "africa/ke.json",
+    "star": false
+  },
+  "KG": {
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "KGS": "Kyrgyzstani som"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      41,
+      75
+    ],
+    "ref": "central-asia/kg.json",
+    "star": false
+  },
+  "KH": {
+    "colours": [
+      "black",
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "KHR": "Cambodian riel",
+      "USD": "United States dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      13,
+      105
+    ],
+    "ref": "east-n-southeast-asia/cb.json",
+    "star": false
+  },
+  "KI": {
+    "colours": [
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "AUD": "Australian dollar",
+      "KID": "Kiribati dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      1.41666666,
+      173
+    ],
+    "ref": "australia-oceania/kr.json",
+    "star": false
+  },
+  "KM": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "KMF": "Comorian franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1975-07-06",
+    "official": [],
+    "point": [
+      -12.16666666,
+      44.25
+    ],
+    "ref": "africa/cn.json",
+    "star": true
+  },
+  "KN": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      17.33333333,
+      -62.75
+    ],
+    "ref": "central-america-n-caribbean/sc.json",
+    "star": true
+  },
+  "KP": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "KPW": "North Korean won"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      40,
+      127
+    ],
+    "ref": "east-n-southeast-asia/kn.json",
+    "star": true
+  },
+  "KR": {
+    "colours": [
+      "black",
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "KRW": "South Korean won"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      37,
+      127.5
+    ],
+    "ref": "east-n-southeast-asia/ks.json",
+    "star": false
+  },
+  "KW": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "KWD": "Kuwaiti dinar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      29.5,
+      47.75
+    ],
+    "ref": "middle-east/ku.json",
+    "star": false
+  },
+  "KZ": {
+    "colours": [
+      "blue",
+      "gold"
+    ],
+    "currencies": {
+      "KZT": "Kazakhstani tenge"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      48,
+      68
+    ],
+    "ref": "central-asia/kz.json",
+    "star": false
+  },
+  "LA": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "LAK": "Lao kip"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      18,
+      105
+    ],
+    "ref": "east-n-southeast-asia/la.json",
+    "star": false
+  },
+  "LB": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "LBP": "Lebanese pound"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      33.83333333,
+      35.83333333
+    ],
+    "ref": "middle-east/le.json",
+    "star": false
+  },
+  "LC": {
+    "colours": [
+      "black",
+      "blue",
+      "gold",
+      "white"
+    ],
+    "currencies": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      13.88333333,
+      -60.96666666
+    ],
+    "ref": "central-america-n-caribbean/st.json",
+    "star": false
+  },
+  "LI": {
+    "colours": [
+      "blue",
+      "gold",
+      "red"
+    ],
+    "currencies": {
+      "CHF": "Swiss franc"
+    },
+    "eea": true,
+    "eu": false,
+    "point": [
+      47.26666666,
+      9.53333333
+    ],
+    "ref": "europe/ls.json",
+    "star": false
+  },
+  "LK": {
+    "colours": [
+      "green",
+      "orange",
+      "yellow"
+    ],
+    "currencies": {
+      "LKR": "Sri Lankan rupee"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      7,
+      81
+    ],
+    "ref": "south-asia/ce.json",
+    "star": false
+  },
+  "LR": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "LRD": "Liberian dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1847-07-26",
+    "official": [],
+    "point": [
+      6.5,
+      -9.5
+    ],
+    "ref": "africa/li.json",
+    "star": true
+  },
+  "LS": {
+    "colours": [
+      "black",
+      "blue",
+      "green",
+      "white"
+    ],
+    "currencies": {
+      "LSL": "Lesotho loti",
+      "ZAR": "South African rand"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1966-10-04",
+    "official": [],
+    "point": [
+      -29.5,
+      28.5
+    ],
+    "ref": "africa/lt.json",
+    "star": false
+  },
+  "LT": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      56,
+      24
+    ],
+    "ref": "europe/lh.json",
+    "star": false
+  },
+  "LU": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      49.75,
+      6.16666666
+    ],
+    "ref": "europe/lu.json",
+    "star": false
+  },
+  "LV": {
+    "colours": [
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      57,
+      25
+    ],
+    "ref": "europe/lg.json",
+    "star": false
+  },
+  "LY": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "LYD": "Libyan dinar"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1951-12-24",
+    "official": [],
+    "point": [
+      25,
+      17
+    ],
+    "ref": "africa/ly.json",
+    "star": true
+  },
+  "MA": {
+    "colours": [
+      "green",
+      "red"
+    ],
+    "currencies": {
+      "MAD": "Moroccan dirham"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1956-03-02",
+    "official": [],
+    "point": [
+      32,
+      -5
+    ],
+    "ref": "africa/mo.json",
+    "star": true
+  },
+  "MC": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      43.73333333,
+      7.4
+    ],
+    "ref": "europe/mn.json",
+    "star": false
+  },
+  "MD": {
+    "colours": [
+      "black",
+      "blue",
+      "gold",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "MDL": "Moldovan leu"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      47,
+      29
+    ],
+    "ref": "europe/md.json",
+    "star": true
+  },
+  "ME": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      42.5,
+      19.3
+    ],
+    "ref": "europe/mj.json",
+    "star": false
+  },
+  "MG": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "MGA": "Malagasy ariary"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-06-26",
+    "official": [],
+    "point": [
+      -20,
+      47
+    ],
+    "ref": "africa/ma.json",
+    "star": false
+  },
+  "MH": {
+    "colours": [
+      "blue",
+      "orange",
+      "white"
+    ],
+    "currencies": {
+      "USD": "United States dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      9,
+      168
+    ],
+    "ref": "australia-oceania/rm.json",
+    "star": true
+  },
+  "MK": {
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "MKD": "denar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      41.83333333,
+      22
+    ],
+    "ref": "europe/mk.json",
+    "star": false
+  },
+  "ML": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "XOF": "West African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-09-22",
+    "official": [],
+    "point": [
+      17,
+      -4
+    ],
+    "ref": "africa/ml.json",
+    "star": false
+  },
+  "MM": {
+    "colours": [
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "MMK": "Burmese kyat"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      22,
+      98
+    ],
+    "ref": "east-n-southeast-asia/bm.json",
+    "star": true
+  },
+  "MN": {
+    "colours": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "MNT": "Mongolian tögrög"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      46,
+      105
+    ],
+    "ref": "east-n-southeast-asia/mg.json",
+    "star": false
+  },
+  "MR": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "MRU": "Mauritanian ouguiya"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-11-28",
+    "official": [],
+    "point": [
+      20,
+      -12
+    ],
+    "ref": "africa/mr.json",
+    "star": true
+  },
+  "MT": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      35.83333333,
+      14.58333333
+    ],
+    "ref": "europe/mt.json",
+    "star": false
+  },
+  "MU": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "MUR": "Mauritian rupee"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1968-03-12",
+    "official": [],
+    "point": [
+      -20.28333333,
+      57.55
+    ],
+    "ref": "africa/mp.json",
+    "star": false
+  },
+  "MV": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "MVR": "Maldivian rufiyaa"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      3.25,
+      73
+    ],
+    "ref": "south-asia/mv.json",
+    "star": false
+  },
+  "MW": {
+    "colours": [
+      "black",
+      "green",
+      "red"
+    ],
+    "currencies": {
+      "MWK": "Malawian kwacha"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1964-07-06",
+    "official": [],
+    "point": [
+      -13.5,
+      34
+    ],
+    "ref": "africa/mi.json",
+    "star": false
+  },
+  "MX": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "MXN": "Mexican peso"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      23,
+      -102
+    ],
+    "ref": "north-america/mx.json",
+    "star": false
+  },
+  "MY": {
+    "colours": [
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "MYR": "Malaysian ringgit"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      2.5,
+      112.5
+    ],
+    "ref": "east-n-southeast-asia/my.json",
+    "star": true
+  },
+  "MZ": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "MZN": "Mozambican metical"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1975-06-25",
+    "official": [
+      "Portuguese"
+    ],
+    "point": [
+      -18.25,
+      35
+    ],
+    "ref": "africa/mz.json",
+    "star": true
+  },
+  "NA": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "NAD": "Namibian dollar",
+      "ZAR": "South African rand"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1990-03-21",
+    "official": [],
+    "point": [
+      -22,
+      17
+    ],
+    "ref": "africa/wa.json",
+    "star": false
+  },
+  "NE": {
+    "colours": [
+      "green",
+      "orange",
+      "white"
+    ],
+    "currencies": {
+      "XOF": "West African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-08-03",
+    "official": [],
+    "point": [
+      16,
+      8
+    ],
+    "ref": "africa/ng.json",
+    "star": false
+  },
+  "NG": {
+    "colours": [
+      "green",
+      "white"
+    ],
+    "currencies": {
+      "NGN": "Nigerian naira"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-10-01",
+    "official": [],
+    "point": [
+      10,
+      8
+    ],
+    "ref": "africa/ni.json",
+    "star": false
+  },
+  "NI": {
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "NIO": "Nicaraguan córdoba"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      13,
+      -85
+    ],
+    "ref": "central-america-n-caribbean/nu.json",
+    "star": false
+  },
+  "NL": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      52.5,
+      5.75
+    ],
+    "ref": "europe/nl.json",
+    "star": false
+  },
+  "NO": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "NOK": "Norwegian krone"
+    },
+    "eea": true,
+    "eu": false,
+    "point": [
+      62,
+      10
+    ],
+    "ref": "europe/no.json",
+    "star": false
+  },
+  "NP": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "NPR": "Nepalese rupee"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      28,
+      84
+    ],
+    "ref": "south-asia/np.json",
+    "star": false
+  },
+  "NR": {
+    "colours": [
+      "blue",
+      "gold",
+      "white"
+    ],
+    "currencies": {
+      "AUD": "Australian dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -0.53333333,
+      166.91666666
+    ],
+    "ref": "australia-oceania/nr.json",
+    "star": true
+  },
+  "NZ": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "NZD": "New Zealand dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -41,
+      174
+    ],
+    "ref": "australia-oceania/nz.json",
+    "star": true
+  },
+  "OM": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "OMR": "Omani rial"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      21,
+      57
+    ],
+    "ref": "middle-east/mu.json",
+    "star": false
+  },
+  "PA": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "PAB": "Panamanian balboa",
+      "USD": "United States dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      9,
+      -80
+    ],
+    "ref": "central-america-n-caribbean/pm.json",
+    "star": true
+  },
+  "PE": {
+    "colours": [
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "PEN": "Peruvian sol"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -10,
+      -76
+    ],
+    "ref": "south-america/pe.json",
+    "star": false
+  },
+  "PG": {
+    "colours": [
+      "black",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "PGK": "Papua New Guinean kina"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -6,
+      147
+    ],
+    "ref": "east-n-southeast-asia/pp.json",
+    "star": true
+  },
+  "PH": {
+    "colours": [
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "PHP": "Philippine peso"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      13,
+      122
+    ],
+    "ref": "east-n-southeast-asia/rp.json",
+    "star": true
+  },
+  "PK": {
+    "colours": [
+      "green",
+      "white"
+    ],
+    "currencies": {
+      "PKR": "Pakistani rupee"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      30,
+      70
+    ],
+    "ref": "south-asia/pk.json",
+    "star": true
+  },
+  "PL": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "PLN": "Polish złoty"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      52,
+      20
+    ],
+    "ref": "europe/pl.json",
+    "star": false
+  },
+  "PS": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EGP": "Egyptian pound",
+      "ILS": "Israeli new shekel",
+      "JOD": "Jordanian dinar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      31.9,
+      35.2
+    ],
+    "ref": "Al-Quds University, 2023, p. 18",
+    "star": false
+  },
+  "PT": {
+    "colours": [
+      "green",
+      "red"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      39.5,
+      -8
+    ],
+    "ref": "europe/po.json",
+    "star": false
+  },
+  "PW": {
+    "colours": [
+      "blue",
+      "yellow"
+    ],
+    "currencies": {
+      "USD": "United States dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      7.5,
+      134.5
+    ],
+    "ref": "australia-oceania/ps.json",
+    "star": false
+  },
+  "PY": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "PYG": "Paraguayan guaraní"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -23,
+      -58
+    ],
+    "ref": "south-america/pa.json",
+    "star": true
+  },
+  "QA": {
+    "colours": [
+      "white"
+    ],
+    "currencies": {
+      "QAR": "Qatari riyal"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      25.5,
+      51.25
+    ],
+    "ref": "middle-east/qa.json",
+    "star": false
+  },
+  "RO": {
+    "colours": [
+      "blue",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "RON": "Romanian leu"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      46,
+      25
+    ],
+    "ref": "europe/ro.json",
+    "star": false
+  },
+  "RS": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "RSD": "Serbian dinar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      44,
+      21
+    ],
+    "ref": "europe/ri.json",
+    "star": false
+  },
+  "RU": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "RUB": "Russian ruble"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      60,
+      100
+    ],
+    "ref": "central-asia/rs.json",
+    "star": false
+  },
+  "RW": {
+    "colours": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "currencies": {
+      "RWF": "Rwandan franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1962-07-01",
+    "official": [],
+    "point": [
+      -2,
+      30
+    ],
+    "ref": "africa/rw.json",
+    "star": false
+  },
+  "SA": {
+    "colours": [
+      "green",
+      "white"
+    ],
+    "currencies": {
+      "SAR": "Saudi riyal"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      25,
+      45
+    ],
+    "ref": "middle-east/sa.json",
+    "star": false
+  },
+  "SB": {
+    "colours": [
+      "blue",
+      "green",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "SBD": "Solomon Islands dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -8,
+      159
+    ],
+    "ref": "australia-oceania/bp.json",
+    "star": true
+  },
+  "SC": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "SCR": "Seychellois rupee"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1976-06-29",
+    "official": [],
+    "point": [
+      -4.58333333,
+      55.66666666
+    ],
+    "ref": "africa/se.json",
+    "star": false
+  },
+  "SD": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "SDG": "Sudanese pound"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1956-01-01",
+    "official": [],
+    "point": [
+      15,
+      30
+    ],
+    "ref": "africa/su.json",
+    "star": false
+  },
+  "SE": {
+    "colours": [
+      "blue",
+      "yellow"
+    ],
+    "currencies": {
+      "SEK": "Swedish krona"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      62,
+      15
+    ],
+    "ref": "europe/sw.json",
+    "star": false
+  },
+  "SG": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "SGD": "Singapore dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      1.36666666,
+      103.8
+    ],
+    "ref": "east-n-southeast-asia/sn.json",
+    "star": true
+  },
+  "SI": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      46.11666666,
+      14.81666666
+    ],
+    "ref": "europe/si.json",
+    "star": true
+  },
+  "SK": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": true,
+    "eu": true,
+    "point": [
+      48.66666666,
+      19.5
+    ],
+    "ref": "europe/lo.json",
+    "star": false
+  },
+  "SL": {
+    "colours": [
+      "blue",
+      "green",
+      "white"
+    ],
+    "currencies": {
+      "SLE": "Sierra Leonean leone"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1961-04-27",
+    "official": [],
+    "point": [
+      8.5,
+      -11.5
+    ],
+    "ref": "africa/sl.json",
+    "star": false
+  },
+  "SM": {
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      43.76666666,
+      12.41666666
+    ],
+    "ref": "europe/sm.json",
+    "star": false
+  },
+  "SN": {
+    "colours": [
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "XOF": "West African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-04-04",
+    "official": [],
+    "point": [
+      14,
+      -14
+    ],
+    "ref": "africa/sg.json",
+    "star": true
+  },
+  "SO": {
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "SOS": "Somali shilling"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-07-01",
+    "official": [],
+    "point": [
+      10,
+      49
+    ],
+    "ref": "africa/so.json",
+    "star": true
+  },
+  "SR": {
+    "colours": [
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "SRD": "Surinamese dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      4,
+      -56
+    ],
+    "ref": "south-america/ns.json",
+    "star": true
+  },
+  "SS": {
+    "colours": [
+      "black",
+      "blue",
+      "gold",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "SSP": "South Sudanese pound"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "2011-07-09",
+    "official": [],
+    "point": [
+      7,
+      30
+    ],
+    "ref": "africa/od.json",
+    "star": true
+  },
+  "ST": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "STN": "São Tomé and Príncipe dobra"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1975-07-12",
+    "official": [
+      "Portuguese"
+    ],
+    "point": [
+      1,
+      7
+    ],
+    "ref": "africa/tp.json",
+    "star": true
+  },
+  "SV": {
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "currencies": {
+      "USD": "United States dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      13.83333333,
+      -88.91666666
+    ],
+    "ref": "central-america-n-caribbean/es.json",
+    "star": false
+  },
+  "SY": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "SYP": "Syrian pound"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      35,
+      38
+    ],
+    "ref": "middle-east/sy.json",
+    "star": true
+  },
+  "SZ": {
+    "colours": [
+      "black",
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "SZL": "Swazi lilangeni",
+      "ZAR": "South African rand"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1968-09-06",
+    "official": [],
+    "point": [
+      -26.5,
+      31.5
+    ],
+    "ref": "africa/wz.json",
+    "star": false
+  },
+  "TD": {
+    "colours": [
+      "blue",
+      "gold",
+      "red"
+    ],
+    "currencies": {
+      "XAF": "Central African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-08-11",
+    "official": [],
+    "point": [
+      15,
+      19
+    ],
+    "ref": "africa/cd.json",
+    "star": false
+  },
+  "TG": {
+    "colours": [
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "XOF": "West African CFA franc"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1960-04-27",
+    "official": [],
+    "point": [
+      8,
+      1.16666666
+    ],
+    "ref": "africa/to.json",
+    "star": true
+  },
+  "TH": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "THB": "Thai baht"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      15,
+      100
+    ],
+    "ref": "east-n-southeast-asia/th.json",
+    "star": false
+  },
+  "TJ": {
+    "colours": [
+      "gold",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "TJS": "Tajikistani somoni"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      39,
+      71
+    ],
+    "ref": "central-asia/ti.json",
+    "star": true
+  },
+  "TL": {
+    "colours": [
+      "black",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "USD": "United States dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -8.83333333,
+      125.91666666
+    ],
+    "ref": "east-n-southeast-asia/tt.json",
+    "star": true
+  },
+  "TM": {
+    "colours": [
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "TMT": "Turkmenistan manat"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      40,
+      60
+    ],
+    "ref": "central-asia/tx.json",
+    "star": true
+  },
+  "TN": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "TND": "Tunisian dinar"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1956-03-20",
+    "official": [],
+    "point": [
+      34,
+      9
+    ],
+    "ref": "africa/ts.json",
+    "star": true
+  },
+  "TO": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "TOP": "Tongan paʻanga"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -20,
+      -175
+    ],
+    "ref": "australia-oceania/tn.json",
+    "star": false
+  },
+  "TR": {
+    "colours": [
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "TRY": "Turkish lira"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      39,
+      35
+    ],
+    "ref": "middle-east/tu.json",
+    "star": true
+  },
+  "TT": {
+    "colours": [
+      "black",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "TTD": "Trinidad and Tobago dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      11,
+      -61
+    ],
+    "ref": "central-america-n-caribbean/td.json",
+    "star": false
+  },
+  "TV": {
+    "colours": [
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "AUD": "Australian dollar",
+      "TVD": "Tuvaluan dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -8,
+      178
+    ],
+    "ref": "australia-oceania/tv.json",
+    "star": true
+  },
+  "TZ": {
+    "colours": [
+      "black",
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "currencies": {
+      "TZS": "Tanzanian shilling"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1964-04-26",
+    "official": [],
+    "point": [
+      -6,
+      35
+    ],
+    "ref": "africa/tz.json",
+    "star": false
+  },
+  "UA": {
+    "colours": [
+      "blue",
+      "yellow"
+    ],
+    "currencies": {
+      "UAH": "Ukrainian hryvnia"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      49,
+      32
+    ],
+    "ref": "europe/up.json",
+    "star": false
+  },
+  "UG": {
+    "colours": [
+      "black",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "UGX": "Ugandan shilling"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1962-10-09",
+    "official": [],
+    "point": [
+      1,
+      32
+    ],
+    "ref": "africa/ug.json",
+    "star": false
+  },
+  "US": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "USD": "United States dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      38,
+      -97
+    ],
+    "ref": "north-america/us.json",
+    "star": true
+  },
+  "UY": {
+    "colours": [
+      "black",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "UYU": "Uruguayan peso"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -33,
+      -56
+    ],
+    "ref": "south-america/uy.json",
+    "star": false
+  },
+  "UZ": {
+    "colours": [
+      "blue",
+      "green",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "UZS": "Uzbekistani soʻm"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      41,
+      64
+    ],
+    "ref": "central-asia/uz.json",
+    "star": true
+  },
+  "VA": {
+    "colours": [
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "EUR": "Euro"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      41.9,
+      12.45
+    ],
+    "ref": "europe/vt.json",
+    "star": false
+  },
+  "VC": {
+    "colours": [
+      "blue",
+      "gold",
+      "green"
+    ],
+    "currencies": {
+      "XCD": "Eastern Caribbean dollar"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      13.25,
+      -61.2
+    ],
+    "ref": "central-america-n-caribbean/vc.json",
+    "star": false
+  },
+  "VE": {
+    "colours": [
+      "blue",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "VES": "Venezuelan bolívar soberano"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      8,
+      -66
+    ],
+    "ref": "south-america/ve.json",
+    "star": true
+  },
+  "VN": {
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "VND": "Vietnamese đồng"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      16.16666666,
+      107.83333333
+    ],
+    "ref": "east-n-southeast-asia/vm.json",
+    "star": true
+  },
+  "VU": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "currencies": {
+      "VUV": "Vanuatu vatu"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -16,
+      167
+    ],
+    "ref": "australia-oceania/nh.json",
+    "star": false
+  },
+  "WS": {
+    "colours": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "WST": "Samoan tālā"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      -13.58333333,
+      -172.33333333
+    ],
+    "ref": "australia-oceania/ws.json",
+    "star": true
+  },
+  "YE": {
+    "colours": [
+      "black",
+      "red",
+      "white"
+    ],
+    "currencies": {
+      "YER": "Yemeni rial"
+    },
+    "eea": false,
+    "eu": false,
+    "point": [
+      15,
+      48
+    ],
+    "ref": "middle-east/ym.json",
+    "star": false
+  },
+  "ZA": {
+    "colours": [
+      "black",
+      "blue",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "ZAR": "South African rand"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1910-05-31",
+    "official": [],
+    "point": [
+      -29,
+      24
+    ],
+    "ref": "africa/sf.json",
+    "star": false
+  },
+  "ZM": {
+    "colours": [
+      "black",
+      "green",
+      "orange",
+      "red"
+    ],
+    "currencies": {
+      "ZMW": "Zambian kwacha"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1964-10-24",
+    "official": [],
+    "point": [
+      -15,
+      30
+    ],
+    "ref": "africa/za.json",
+    "star": false
+  },
+  "ZW": {
+    "colours": [
+      "black",
+      "green",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "currencies": {
+      "BWP": "Botswana pula",
+      "CNY": "Chinese yuan",
+      "EUR": "Euro",
+      "GBP": "British pound",
+      "INR": "Indian rupee",
+      "JPY": "Japanese yen",
+      "USD": "United States dollar",
+      "ZAR": "South African rand",
+      "ZWG": "Zimbabwe Gold"
+    },
+    "eea": false,
+    "eu": false,
+    "event": "1980-04-18",
+    "official": [],
+    "point": [
+      -20,
+      30
+    ],
+    "ref": "africa/zi.json",
+    "star": true
+  }
+}
