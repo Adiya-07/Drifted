@@ -17,3 +17,6 @@ tests/fixtures/global_phase13d_holdout.json text eol=lf
 
 data/global-content/expansion.b64 text eol=lf
 tests/fixtures/global_phase13e_transfer.json text eol=lf
+
+data/geography/*.csv text eol=lf
+data/geography/*.json text eol=lf

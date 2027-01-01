@@ -61,6 +61,19 @@ CHECKS = [
 ]
 
 
+GEOGRAPHY_CHECKS = [
+    ("geo-rule-coast", "India", True), ("geo-rule-coast", "Nepal", False),
+    ("geo-rule-borders-3", "Finland", True), ("geo-rule-borders-3", "Belgium", False),
+    ("geo-rule-borders-4", "Belgium", True), ("geo-rule-borders-4", "Germany", False),
+    ("geo-rule-population-0", "Tuvalu", True), ("geo-rule-population-0", "Maldives", False),
+    ("geo-rule-capital-asia", "New Delhi", True), ("geo-rule-capital-asia", "Mumbai", False),
+    ("geo-rule-places-in", "Coimbatore", True), ("geo-rule-places-in", "Bangalore", True),
+    ("geo-rule-places-in", "Tokyo", False), ("geo-rule-next-to-in", "Nepal", True),
+    ("global-geo-four-neighbours", "Botswana", True), ("global-geo-one-neighbour", "Cuba", False),
+    ("global-geo-capitals", "Astana", True),
+]
+
+
 def checked(response):
     if response.status_code not in (200, 201):
         raise RuntimeError(f"Unexpected HTTP status {response.status_code}: {response.text}")
@@ -99,17 +112,18 @@ def run(beta_data):
                     seen.update(ids)
                     dives += 1
                 per_theme[theme] = len(seen)
-            for suffix, answer, expect in CHECKS:
+            probes = [("global12-" + suffix, answer, expect) for suffix, answer, expect in CHECKS]
+            for qid, answer, expect in probes + GEOGRAPHY_CHECKS:
                 result = checked(client.post(
                     PREFIX + "/practice/check", headers=headers,
-                    json={"question_id": "global12-" + suffix, "answer": answer}))
+                    json={"question_id": qid, "answer": answer}))
                 if (result["match"]["status"] == "accepted") != expect:
-                    raise RuntimeError(f"Unexpected membership result for {suffix}: {answer}")
+                    raise RuntimeError(f"Unexpected membership result for {qid}: {answer}")
         return {
             "scope": "isolated HTTP smoke test; no real players or browser session",
             "dives": dives,
             "distinct_questions_per_theme": per_theme,
-            "answer_checks": len(CHECKS),
+            "answer_checks": len(CHECKS) + len(GEOGRAPHY_CHECKS),
         }
 
 

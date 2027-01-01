@@ -22,11 +22,14 @@ def runtime_catalog(beta_data, *, expansion=True):
     if mapping is None:
         raise ValueError('Use the data directory produced by tools.explore_beta')
     explore_aliases.apply(catalog)
+    from engine import geography
+    geography.align_legacy(catalog)
     mapping=explore_challenges.extend(catalog,mapping)
     mapping=global_content.extend(catalog,mapping)
     if expansion:
         from engine import global_expansion
         global_expansion.apply(catalog, mapping)
+    geography.extend(catalog, mapping)
     return catalog,mapping
 
 
@@ -58,8 +61,8 @@ def audit(catalog,mapping):
         results[theme]={'questions':len(rows),'canonical_memberships':canonical,'reviewed_aliases':alias_count,
                         'minimum_bank':min(sizes),'small_banks_under_20':sum(n<20 for n in sizes),
                         'small_bank_questions':[{'id':q['id'],'answers':len(q['answers'])} for q in rows if len(q['answers'])<20],
-                        'bounded_small_banks':[q['id'] for q in rows if len(q['answers'])<20 and q['id'] in BOUNDED_SMALL_BANKS],
-                        'open_small_bank_questions':[q['id'] for q in rows if len(q['answers'])<20 and q['id'] not in BOUNDED_SMALL_BANKS],
+                        'bounded_small_banks':[q['id'] for q in rows if len(q['answers'])<20 and (q['id'] in BOUNDED_SMALL_BANKS or q.get('geo_family'))],
+                        'open_small_bank_questions':[q['id'] for q in rows if len(q['answers'])<20 and q['id'] not in BOUNDED_SMALL_BANKS and not q.get('geo_family')],
                         'review_only_questions':reviewed,'template_families':len(families),
                         'largest_family':max(families.values()),'repeated_families':{k:v for k,v in families.items() if v>1}}
     return {'scope':'structural audit, not human-reviewed semantic coverage','questions':len(questions),

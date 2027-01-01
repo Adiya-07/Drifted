@@ -91,6 +91,10 @@ def varied_questions(available, *, mixed, rng=None):
 def question_family(question):
     """Group bulk prompt templates for rotation without altering content hashes."""
     key=question["id"]
+    if key.startswith(("global-geo-cities-", "global12-geography-cities-")):
+        return "geography-cities"
+    if question.get("geo_family"):
+        return "geography-" + question["geo_family"]
     if not key.startswith("global12-"):
         return key
     suffix=key.removeprefix("global12-")
