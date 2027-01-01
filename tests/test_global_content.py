@@ -49,6 +49,8 @@ class GlobalContentTests(unittest.TestCase):
             if q["explore_tiers"]:
                 self.assertEqual(set(estimates.for_question(q)),{a["id"] for a in q["answers"]})
         by_id={q["id"]:q for q in added}
+        for key in ("global12-gaming-platforms", "global12-nature-ant"):
+            self.assertEqual(set(estimates.for_question(by_id[key]).values()), set(estimates.POINTS))
         for qid,raw in [
             ("global12-language-prefix-un","unhappy"),
             ("global12-food-soup","minestrone"),

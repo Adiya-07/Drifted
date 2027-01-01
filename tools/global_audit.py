@@ -4,7 +4,7 @@ from collections import Counter, defaultdict
 import json
 from pathlib import Path
 
-from engine import explore_aliases, explore_challenges, global_content, pools, practice
+from engine import casual_global, estimates, explore_aliases, explore_challenges, global_content, pools, practice
 from engine.catalog import build_catalog, normalize
 
 
@@ -71,16 +71,50 @@ def audit(catalog,mapping):
             'memberships':sum(r['canonical_memberships'] for r in results.values()),'themes':results,'issues':issues}
 
 
+def reward_audit(catalog, mapping):
+    """Check both player menus before Daily reservations. Count shared IDs once."""
+    seen = set()
+    counts = {}
+    issues = []
+    concentrated = {}
+    for pool in pools.MODES:
+        questions = pools.select(catalog["questions"], pool, mapping)
+        if pool == "global":
+            questions = list(casual_global.playable(questions, mapping))
+        if any(q["id"] == "bulk-music-genres" for q in questions):
+            questions = [q for q in questions if q["id"] != "p4-music-genres"]
+        counts[pool] = len(questions)
+        for q in questions:
+            key = q["id"]
+            if key in seen:
+                continue
+            seen.add(key)
+            tiers = estimates.for_question(q)
+            distribution = Counter(tiers.get(a["id"]) for a in q["answers"])
+            if not distribution or set(distribution) - estimates.POINTS.keys():
+                issues.append({"question": key, "kind": "missing_or_invalid_estimate"})
+            elif len(distribution) == 1:
+                issues.append({"question": key, "kind": "uniform_estimate"})
+            elif max(distribution.values()) >= 0.90 * len(q["answers"]):
+                concentrated[key] = dict(distribution)
+    return {"menus": counts, "distinct_prompts": len(seen), "issues": issues,
+            "at_least_90_percent_one_tier": concentrated}
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--beta-data',type=Path,default=Path('build/beta/data'))
     p.add_argument('--out',type=Path)
-    args=p.parse_args(); report=audit(*runtime_catalog(args.beta_data))
+    args=p.parse_args()
+    catalog, mapping = runtime_catalog(args.beta_data)
+    report = audit(catalog, mapping)
+    report["playable_rewards"] = reward_audit(catalog, mapping)
     text=json.dumps(report,indent=2,ensure_ascii=False)
     if args.out:
         args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(text+'\n',encoding='utf-8')
     print(text)
     # Ambiguities intentionally remain advisory; missing sources and empty banks are invalid.
-    if any(i['kind']!='ambiguous_labels' for i in report['issues']):raise SystemExit(1)
+    if report['playable_rewards']['issues'] or any(i['kind']!='ambiguous_labels' for i in report['issues']):
+        raise SystemExit(1)
 
 if __name__=='__main__':main()

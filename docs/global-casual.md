@@ -96,3 +96,34 @@ sample is now a regression fixture in tests/fixtures/casual_global_guesses.tsv.
 The negative examples are mostly easy to reject. This sample cannot estimate
 real-player accuracy, rarity or enjoyment. Collect new blind responses with
 `python -m tools.global_playtest collect` before claiming improvement.
+
+## Phase 14B provisional scoring
+
+The expanded Explore catalog uses `engine/explore_priors.py` for the seven
+playable generated Geography prompts, gaming platforms and the shared ant
+bank. No guesses or player counts are generated. The UI labels these rewards
+as estimates. Internal tier keys map to Obvious (common, 10), Familiar
+(familiar, 25), Uncommon (rare, 50), Rare (deep_cut, 75) and Trench (kodi, 100).
+
+- The coastline prompt starts with within-bank population ranks from the
+  pinned 2024 country table. Editorial adjustments account for places such
+  as Australia and the Maldives. Population alone is a weak proxy for recall.
+- Flags, capitals, shared currencies, platforms and ants use prompt-specific
+  editorial groups. Unassigned answers keep the middle tier.
+- Indian cities reuse the regional India city estimates when canonical names
+  match after accent folding and the source tier is unambiguous. This comparison
+  never adds an accepted spelling or transfers regional player counts. Explicit
+  edits take precedence. In the full beta, 3,001 of 3,707 city answers receive
+  the middle tier. Further calibration needs independent recall data.
+
+All variants of an answer share the canonical ID and reward. Existing study
+receipts are fingerprint-bound. A changed tier map changes the fingerprint,
+so older receipts for these questions must not be silently reused.
+
+Run `python -m tools.global_audit` after building the beta. The
+`playable_rewards` section checks Global and Regional Explore before Daily
+reservations, counting shared IDs once. The command fails for missing,
+invalid or uniform estimates in playable banks. It also lists prompts where
+at least 90% of answers share one tier for review. This metric counts answer
+entries, not guesses. The HTTP smoke test checks exact rewards, aliases,
+estimate provenance and zero observations on a fresh database.

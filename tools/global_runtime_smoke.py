@@ -138,6 +138,20 @@ GEOGRAPHY_CHECKS = [
 ]
 
 
+# Includes canonical names and aliases, with no study or live votes loaded.
+REWARDS = {
+    "geo-rule-coast": {"India": 10, "Japan": 25, "Portugal": 50, "Suriname": 75, "Tuvalu": 100},
+    "geo-rule-flag-symbol-star": {"USA": 10, "Tuvalu": 100},
+    "geo-rule-flag-count-3": {"France": 10, "Nauru": 100},
+    "geo-rule-capital-asia": {"Tokyo": 10, "Dushanbe": 100},
+    "geo-rule-capital-europe": {"Paris": 10, "Vaduz": 100},
+    "geo-rule-currency-shared-names": {"EUR": 10, "Euro": 10, "XCD": 100},
+    "geo-rule-places-in": {"Mumbai": 10, "Bombay": 10, "Kovai": 25, "Abhayapuri": 100},
+    "global12-gaming-platforms": {"PC": 10, "Dreamcast": 100},
+    "global12-nature-ant": {"fire ant": 10, "Formica fusca": 100},
+}
+
+
 def checked(response):
     if response.status_code not in (200, 201):
         raise RuntimeError(f"Unexpected HTTP status {response.status_code}: {response.text}")
@@ -198,6 +212,14 @@ def run(beta_data):
                 if len(rows) != 7 or any(row["question_id"] not in offered[row["category"]] for row in rows):
                     raise RuntimeError("Unexpected mixed dive")
                 dives += 1
+            for qid, checks in REWARDS.items():
+                for raw, points in checks.items():
+                    receipt = checked(client.post(
+                        PREFIX + "/practice/check", headers=headers,
+                        json={"question_id": qid, "answer": raw}))
+                    if (receipt.get("game_points") != points or receipt.get("points_basis") != "estimate"
+                            or receipt["rarity"]["sample_size"] != 0):
+                        raise RuntimeError(f"Unexpected reward for {qid}: {raw} (expected {points})")
             probes = [("global12-" + suffix, answer, expect) for suffix, answer, expect in CHECKS]
             # Known editorial regression cases, separate from human playtest data.
             fixture = Path(__file__).resolve().parents[1] / "tests/fixtures/casual_global_guesses.tsv"
@@ -227,6 +249,7 @@ def run(beta_data):
             "scope": "isolated HTTP smoke test; no real players or browser session",
             "dives": dives,
             "distinct_questions_per_theme": per_theme,
+            "reward_checks": sum(map(len, REWARDS.values())),
             "answer_checks": len(probes) + len(GEOGRAPHY_CHECKS),
         }
 

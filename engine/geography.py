@@ -10,7 +10,7 @@ from pathlib import Path
 import unicodedata
 
 from .catalog import normalize, require_id
-from . import geo_relations
+from . import geo_relations, explore_priors
 
 ROOT = Path(__file__).resolve().parents[1] / 'data/geography'
 HASHES = {
@@ -237,7 +237,7 @@ def extend(catalog, mapping):
                           as_of=catalog['snapshot_date'], expected_answers=len(answers), answers=answers,
                           source_ids=sorted({s for a in answers for s in a['source_ids']}),
                           review_only=True, expanded_beta=True,
-                          explore_tiers={a['id']:'rare' for a in answers}))
+                          explore_tiers=explore_priors.geography(rule.key, answers, countries, catalog)))
     if any(catalog['sources'][s] != SOURCES[s] for s in SOURCES.keys() & catalog['sources'].keys()):
         raise ValueError('Geography source conflict')
     catalog['sources'].update(SOURCES)
