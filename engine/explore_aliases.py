@@ -1,4 +1,4 @@
-"""Explicit spelling variants of existing, reviewed regional names.
+"""Explicit variants of existing reviewed Explore answers.
 
 These are editorial Roman-letter spellings of existing entries, not new
 translations collected from an external service. Reject collisions.
@@ -7,6 +7,9 @@ from .catalog import normalize
 
 # question, canonical, existing reviewed alias, additional spelling variants
 VARIANTS = (
+    # None uses the exact canonical name as the reference.
+    ("casual-film-crew", "Camera operator", None, ("cameraman", "camerawoman", "camera person")),
+    ("global-culture-costumes", "sari", None, ("saree",)),
     ("casual-fruits", "Guava", "Koyyapazham", ("Koyyapalam", "Koyya palam", "Koyya pazham")),
     ("casual-fruits", "Jackfruit", "Pala pazham", ("Pala palam", "Palaa pazham", "Palaapalam")),
     ("casual-fruits", "Custard apple", "Seethapazham", ("Seetha palam", "Seetha pazham", "Sitha pazham")),
@@ -39,8 +42,8 @@ def apply(catalog):
         if not q:
             continue
         target = next((a for a in q["answers"] if a["name"] == name), None)
-        if target is None or not any(normalize(a["text"]) == normalize(reference) and a["basis"] == "reviewed"
-                                     for a in target["aliases"]):
+        if target is None or (reference is not None and not any(normalize(a["text"]) == normalize(reference) and a["basis"] == "reviewed"
+                                     for a in target["aliases"])):
             continue
         index = {}
         for answer in q["answers"]:

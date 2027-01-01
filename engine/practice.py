@@ -57,7 +57,10 @@ def _available(db, catalog, now):
 def _pool_questions(db, catalog, now, pool, mapping):
     selected = pools.select(_available(db, catalog, now), pool, mapping)
     if mapping and pool != "regional" and "_explore_matcher" in catalog:
-        from .casual_geography import playable
+        if catalog.get("_casual_global"):
+            from .casual_global import playable
+        else:
+            from .casual_geography import playable
         selected = list(playable(selected, mapping))
     if any(q["id"] == "bulk-music-genres" for q in selected):
         selected = [q for q in selected if q["id"] != "p4-music-genres"]
@@ -93,6 +96,8 @@ def varied_questions(available, *, mixed, rng=None):
 
 def question_family(question):
     """Group bulk prompt templates for rotation without altering content hashes."""
+    if "practice_family" in question:
+        return question["practice_family"]
     key=question["id"]
     if key.startswith(("global-geo-cities-", "global12-geography-cities-")):
         return "geography-cities"

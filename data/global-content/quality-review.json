@@ -1155,6 +1155,126 @@
       "url": "https://www.kviconline.gov.in/pmegp/pmegpweb/docs/commonprojectprofile/Penmfg.pdf#page=3",
       "licence": "Individual factual names and relationships only; no article text, artwork or recordings reused",
       "attribution": "Khadi and Village Industries Commission pen manufacturing profile"
+    },
+    "casual-rowling": {
+      "url": "https://www.jkrowling.com/about/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "J.K. Rowling"
+    },
+    "casual-king": {
+      "url": "https://stephenking.com/the-author/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Stephen King"
+    },
+    "casual-horror": {
+      "url": "https://wwws.loc.gov/rr/mopic/miggen.html",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Library of Congress"
+    },
+    "casual-brain": {
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "NINDS"
+    },
+    "casual-gulab": {
+      "url": "https://www.bbcgoodfood.com/recipes/gulab-jamun",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Good Food"
+    },
+    "casual-cake": {
+      "url": "https://www.bbcgoodfood.com/videos/hacks/how-make-easy-chocolate-cake-video",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Good Food"
+    },
+    "casual-frozen": {
+      "url": "https://movies.disney.com/frozen",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Disney"
+    },
+    "casual-toy-story": {
+      "url": "https://movies.disney.com/toy-story",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Disney"
+    },
+    "casual-pc": {
+      "url": "https://www.xbox.com/en-in/games/all-games/pc",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Xbox"
+    },
+    "casual-genshin": {
+      "url": "https://www.playstation.com/en-in/games/genshin-impact/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "PlayStation"
+    },
+    "casual-genshin-android": {
+      "url": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Google Play"
+    },
+    "casual-free-fire": {
+      "url": "https://play.google.com/store/apps/details?id=com.dts.freefireth",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Google Play"
+    },
+    "casual-uncharted4": {
+      "url": "https://www.playstation.com/en-in/games/uncharted-4-a-thiefs-end/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "PlayStation"
+    },
+    "casual-witcher3": {
+      "url": "https://store.steampowered.com/app/292030/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Steam"
+    },
+    "casual-skyrim": {
+      "url": "https://store.steampowered.com/app/72850/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Steam"
+    },
+    "casual-cs": {
+      "url": "https://store.steampowered.com/app/10/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Steam"
+    },
+    "casual-cod": {
+      "url": "https://store.steampowered.com/app/2620/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Steam"
+    },
+    "casual-asphalt9": {
+      "url": "https://www.mkt-web.gameloft.com/en/game/asphalt-9/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Gameloft"
+    },
+    "casual-kart8": {
+      "url": "https://www.nintendo.com/en-gb/Games/Wii-U-games/Mario-Kart-8-765384.html",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Nintendo"
+    },
+    "casual-tekken7": {
+      "url": "https://www.bandainamcoent.com/games/tekken-7",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Bandai Namco"
+    },
+    "casual-rocket": {
+      "url": "https://www.rocketleague.com/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Rocket League"
+    },
+    "casual-fifa23": {
+      "url": "https://news.ea.com/press-releases/press-releases-details/2022/EA-SPORTS-FIFA-23-Delivers-the-Most-Complete-Interactive-Football-Experience-Yet-with-HyperMotion2-Generational-Cross-Play-Womens-Club-Football-and-Both-Mens-and-Womens-FIFA-World-Cups/",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Electronic Arts"
+    },
+    "casual-temple-run": {
+      "url": "https://play.google.com/store/apps/details?id=com.imangi.templerun",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Google Play"
+    },
+    "casual-roblox": {
+      "url": "https://play.google.com/store/apps/details?id=com.roblox.client",
+      "licence": "Individual factual labels and relationships only",
+      "attribution": "Google Play"
     }
   },
   "questions": {
@@ -1264,7 +1384,25 @@
         "n10829293": "Jane Austen",
         "n10934410": "Charles Dickens",
         "n11295196": "William Shakespeare"
-      }
+      },
+      "version": 3,
+      "add": [
+        {
+          "identity": "casual-rowling",
+          "name": "J. K. Rowling",
+          "source": "casual-rowling",
+          "aliases": [
+            "Rowling",
+            "Joanne Rowling"
+          ]
+        },
+        {
+          "identity": "casual-king",
+          "name": "Stephen King",
+          "source": "casual-king",
+          "aliases": []
+        }
+      ]
     },
     "global12-science-acid": {
       "rename": {
@@ -1438,8 +1576,21 @@
           "name": "Finding Nemo",
           "source": "quality-oscars-2004",
           "aliases": []
+        },
+        {
+          "identity": "casual-frozen",
+          "name": "Frozen",
+          "source": "casual-frozen",
+          "aliases": []
+        },
+        {
+          "identity": "casual-toy-story",
+          "name": "Toy Story",
+          "source": "casual-toy-story",
+          "aliases": []
         }
-      ]
+      ],
+      "version": 3
     },
     "global12-cinema-cinema-biography": {
       "add": [
@@ -1464,8 +1615,96 @@
           "name": "Minecraft",
           "source": "quality-java-minecraft",
           "aliases": []
+        },
+        {
+          "identity": "casual-genshin",
+          "name": "Genshin Impact",
+          "source": "casual-genshin",
+          "aliases": [
+            "Genshin"
+          ]
+        },
+        {
+          "identity": "casual-free-fire",
+          "name": "Free Fire",
+          "source": "casual-free-fire",
+          "aliases": [
+            "Garena Free Fire"
+          ]
+        },
+        {
+          "identity": "casual-uncharted4",
+          "name": "Uncharted 4: A Thief's End",
+          "source": "casual-uncharted4",
+          "aliases": [
+            "Uncharted 4"
+          ]
+        },
+        {
+          "identity": "casual-witcher3",
+          "name": "The Witcher 3: Wild Hunt",
+          "source": "casual-witcher3",
+          "aliases": [
+            "The Witcher 3",
+            "Witcher 3"
+          ]
+        },
+        {
+          "identity": "casual-skyrim",
+          "name": "The Elder Scrolls V: Skyrim",
+          "source": "casual-skyrim",
+          "aliases": [
+            "Skyrim",
+            "Elder Scrolls 5 Skyrim"
+          ]
+        },
+        {
+          "identity": "casual-cs",
+          "name": "Counter-Strike",
+          "source": "casual-cs",
+          "aliases": []
+        },
+        {
+          "identity": "casual-cod",
+          "name": "Call of Duty",
+          "source": "casual-cod",
+          "aliases": []
+        },
+        {
+          "identity": "casual-asphalt9",
+          "name": "Asphalt 9: Legends",
+          "source": "casual-asphalt9",
+          "aliases": [
+            "Asphalt 9"
+          ]
+        },
+        {
+          "identity": "casual-fifa23",
+          "name": "FIFA 23",
+          "source": "casual-fifa23",
+          "aliases": []
+        },
+        {
+          "identity": "casual-temple-run",
+          "name": "Temple Run",
+          "source": "casual-temple-run",
+          "aliases": []
+        },
+        {
+          "identity": "casual-roblox",
+          "name": "Roblox",
+          "source": "casual-roblox",
+          "aliases": []
         }
-      ]
+      ],
+      "version": 3,
+      "add_aliases": {
+        "Q17452": [
+          "GTA V",
+          "GTA 5",
+          "Grand Theft Auto 5"
+        ]
+      }
     },
     "global12-gaming-gaming-developer-nintendo": {
       "add": [
@@ -1500,8 +1739,17 @@
           "name": "historical fiction",
           "source": "quality-artesia-library",
           "aliases": []
+        },
+        {
+          "identity": "casual-horror",
+          "name": "Horror",
+          "source": "casual-horror",
+          "aliases": [
+            "horror fiction"
+          ]
         }
-      ]
+      ],
+      "version": 3
     },
     "global12-culture-religious-ceremony": {
       "version": 3,
@@ -1933,7 +2181,7 @@
       }
     },
     "global12-gaming-gaming-fighting": {
-      "version": 3,
+      "version": 4,
       "add": [
         {
           "identity": "capcom-street-fighter-ii",
@@ -1951,11 +2199,17 @@
           "aliases": [
             "Tekken III"
           ]
+        },
+        {
+          "identity": "casual-tekken7",
+          "name": "Tekken 7",
+          "source": "casual-tekken7",
+          "aliases": []
         }
       ]
     },
     "global12-gaming-gaming-first-person-shooter": {
-      "version": 3,
+      "version": 4,
       "add": [
         {
           "identity": "bethesda-doom",
@@ -1969,6 +2223,18 @@
           "identity": "halo-combat-evolved",
           "name": "Halo: Combat Evolved",
           "source": "quality-halo-combat-evolved",
+          "aliases": []
+        },
+        {
+          "identity": "casual-cs",
+          "name": "Counter-Strike",
+          "source": "casual-cs",
+          "aliases": []
+        },
+        {
+          "identity": "casual-cod",
+          "name": "Call of Duty",
+          "source": "casual-cod",
           "aliases": []
         }
       ]
@@ -3082,7 +3348,7 @@
       }
     },
     "global12-gaming-platforms": {
-      "version": 3,
+      "version": 4,
       "add": [
         {
           "identity": "review13b-nintendo-gamecube",
@@ -3177,6 +3443,14 @@
           "aliases": [
             "Mega Drive",
             "Sega Mega Drive"
+          ]
+        },
+        {
+          "identity": "casual-pc",
+          "name": "PC",
+          "source": "casual-pc",
+          "aliases": [
+            "personal computer"
           ]
         }
       ],
@@ -6135,6 +6409,158 @@
           "identity": "review13d-psychology",
           "name": "psychology",
           "source": "quality13d-social-science",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-science-organ": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "casual-brain",
+          "name": "Brain",
+          "source": "casual-brain",
+          "aliases": [
+            "human brain"
+          ]
+        }
+      ]
+    },
+    "global12-food-dessert": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "casual-gulab",
+          "name": "Gulab jamun",
+          "source": "casual-gulab",
+          "aliases": [
+            "gulab jamoon"
+          ]
+        },
+        {
+          "identity": "casual-cake",
+          "name": "Cake",
+          "source": "casual-cake",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-gaming-gaming-adventure": {
+      "version": 2,
+      "add_aliases": {
+        "Q17452": [
+          "GTA V",
+          "GTA 5",
+          "Grand Theft Auto 5"
+        ]
+      },
+      "add": [
+        {
+          "identity": "casual-uncharted4",
+          "name": "Uncharted 4: A Thief's End",
+          "source": "casual-uncharted4",
+          "aliases": [
+            "Uncharted 4"
+          ]
+        }
+      ]
+    },
+    "global12-gaming-gaming-role-playing": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "casual-genshin",
+          "name": "Genshin Impact",
+          "source": "casual-genshin",
+          "aliases": [
+            "Genshin"
+          ]
+        },
+        {
+          "identity": "casual-witcher3",
+          "name": "The Witcher 3: Wild Hunt",
+          "source": "casual-witcher3",
+          "aliases": [
+            "The Witcher 3",
+            "Witcher 3"
+          ]
+        },
+        {
+          "identity": "casual-skyrim",
+          "name": "The Elder Scrolls V: Skyrim",
+          "source": "casual-skyrim",
+          "aliases": [
+            "Skyrim",
+            "Elder Scrolls 5 Skyrim"
+          ]
+        }
+      ]
+    },
+    "global12-gaming-gaming-platform-android": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "casual-genshin-android",
+          "name": "Genshin Impact",
+          "source": "casual-genshin-android",
+          "aliases": [
+            "Genshin"
+          ]
+        },
+        {
+          "identity": "casual-free-fire",
+          "name": "Free Fire",
+          "source": "casual-free-fire",
+          "aliases": [
+            "Garena Free Fire"
+          ]
+        },
+        {
+          "identity": "casual-temple-run",
+          "name": "Temple Run",
+          "source": "casual-temple-run",
+          "aliases": []
+        },
+        {
+          "identity": "casual-roblox",
+          "name": "Roblox",
+          "source": "casual-roblox",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-gaming-gaming-racing": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "casual-asphalt9",
+          "name": "Asphalt 9: Legends",
+          "source": "casual-asphalt9",
+          "aliases": [
+            "Asphalt 9"
+          ]
+        },
+        {
+          "identity": "casual-kart8",
+          "name": "Mario Kart 8",
+          "source": "casual-kart8",
+          "aliases": []
+        }
+      ]
+    },
+    "global12-gaming-gaming-sports": {
+      "version": 2,
+      "add": [
+        {
+          "identity": "casual-rocket",
+          "name": "Rocket League",
+          "source": "casual-rocket",
+          "aliases": []
+        },
+        {
+          "identity": "casual-fifa23",
+          "name": "FIFA 23",
+          "source": "casual-fifa23",
           "aliases": []
         }
       ]

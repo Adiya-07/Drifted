@@ -1,6 +1,6 @@
 """Isolated HTTP smoke test of the real Global Explore beta (not a human playtest)."""
 import argparse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -9,7 +9,7 @@ from fastapi.testclient import TestClient
 
 from engine import daily
 from engine.catalog import build_catalog
-from engine.casual_geography import PROMPTS
+from engine.casual_global import MENU
 from engine.api import PREFIX, create_app
 from engine.practice import THEME_CATEGORIES
 from engine.sessions import DEFAULT_LIMITS
@@ -18,6 +18,25 @@ from engine.sessions import DEFAULT_LIMITS
 # Regression checks for known reviewed additions and removed memberships.
 # This list is not a fresh coverage benchmark.
 CHECKS = [
+    ("gaming-all-video-games", "GTA V", True),
+    ("gaming-all-video-games", "Genshin Impact", True),
+    ("gaming-gaming-role-playing", "Skyrim", True),
+    ("gaming-gaming-role-playing", "The Witcher 3", True),
+    ("gaming-gaming-fighting", "Tekken 7", True),
+    ("gaming-gaming-racing", "Mario Kart 8", True),
+    ("gaming-gaming-sports", "Rocket League", True),
+    ("gaming-gaming-first-person-shooter", "Counter Strike", True),
+    ("gaming-gaming-racing", "GTA V", False),
+    ("gaming-gaming-fighting", "Genshin Impact", False),
+    ("gaming-platforms", "PC", True),
+    ("cinema-cinema-animation", "Frozen", True),
+    ("cinema-cinema-animation", "Toy Story", True),
+    ("literature-author", "Stephen King", True),
+    ("literature-author", "J K Rowling", True),
+    ("literature-fiction", "horror", True),
+    ("food-dessert", "cake", True),
+    ("food-dessert", "gulab jamun", True),
+    ("science-organ", "brain", True),
     ("nature-bat", "Aba Horseshoe Bat", True),
     ("nature-bat", "Abert's Squirrel", False),
     ("nature-rodent", "Abert's Squirrel", True),
@@ -129,7 +148,10 @@ def run(beta_data):
         data = Path(__file__).resolve().parents[1] / "data"
         now = datetime(2026, 12, 31, 12, tzinfo=timezone.utc)
         reserved = daily.planned_questions(root / "game.db", build_catalog(data), now.date().isoformat())
-        offered_geo = PROMPTS.keys() - set(reserved)
+        if "p4-music-genres" in reserved:
+            reserved.append("bulk-music-genres")
+        offered = {theme: {k for k, (t, _, _) in MENU.items() if t == theme and k not in reserved}
+                   for theme in THEME_CATEGORIES}
         app = create_app(
             practice_expansion=True,
             practice_data_dir=beta_data,
@@ -145,9 +167,10 @@ def run(beta_data):
             headers = {"Authorization": "Bearer " + session["token"]}
             themes = checked(client.get(PREFIX + "/practice/themes", params={"pool": "global"},
                                         headers=headers))["themes"]
-            geo_count = next(t["question_count"] for t in themes if t["id"] == "geography")
-            if geo_count != len(offered_geo):
-                raise RuntimeError(f"Geography menu count {geo_count} differs from selection")
+            counts = {t["id"]: t["question_count"] for t in themes}
+            expected = {t: len(ids) for t, ids in offered.items()}
+            if counts != expected:
+                raise RuntimeError(f"Global menu differs from selection: {counts} vs {expected}")
             dives = 0
             per_theme = {}
             for theme in THEME_CATEGORIES:
@@ -157,17 +180,36 @@ def run(beta_data):
                         PREFIX + "/practice/prompts", params={"theme": theme, "pool": "global"},
                         headers=headers))["questions"]
                     ids = {row["question_id"] for row in rows}
-                    if theme == "geography":
-                        if not ids <= offered_geo or any(PROMPTS.get(row["question_id"]) != row["prompt"] for row in rows):
-                            raise RuntimeError("Unexpected Geography prompt")
-                    expected_new = min(7, geo_count - len(seen)) if theme == "geography" else 7
+                    if not ids <= offered[theme] or any(MENU[row["question_id"]][2] != row["prompt"] for row in rows):
+                        raise RuntimeError(f"Unexpected prompt in {theme}")
+                    expected_new = min(7, counts[theme] - len(seen))
                     if len(rows) != 7 or len(ids) != 7 or len(ids - seen) != expected_new:
                         raise RuntimeError(f"Unexpected count or premature repeat in {theme}")
                     seen.update(ids)
                     dives += 1
                 per_theme[theme] = len(seen)
+            for _ in range(12):
+                rows = checked(client.get(PREFIX + "/practice/prompts", params={"pool": "global"},
+                                          headers=headers))["questions"]
+                if len(rows) != 7 or any(row["question_id"] not in offered[row["category"]] for row in rows):
+                    raise RuntimeError("Unexpected mixed dive")
+                dives += 1
             probes = [("global12-" + suffix, answer, expect) for suffix, answer, expect in CHECKS]
-            for qid, answer, expect in probes + GEOGRAPHY_CHECKS:
+            # Known editorial regression cases, separate from human playtest data.
+            fixture = Path(__file__).resolve().parents[1] / "tests/fixtures/casual_global_guesses.tsv"
+            for line in fixture.read_text(encoding="utf-8").splitlines():
+                qid, valid, invalid = line.split("\t")
+                if qid not in MENU:
+                    raise RuntimeError(f"Review retired casual regression prompt: {qid}")
+                probes.extend([(qid, valid, True), (qid, invalid, False)])
+            # Defer reserved IDs to tomorrow instead of bypassing Daily protection.
+            ordered = sorted(probes + GEOGRAPHY_CHECKS, key=lambda probe: probe[0] in reserved)
+            tomorrow = now + timedelta(days=1)
+            for qid, answer, expect in ordered:
+                if qid in reserved and now < tomorrow:
+                    now = tomorrow
+                    session = checked(client.post(PREFIX + "/session"))
+                    headers = {"Authorization": "Bearer " + session["token"]}
                 result = checked(client.post(
                     PREFIX + "/practice/check", headers=headers,
                     json={"question_id": qid, "answer": answer}))
@@ -177,7 +219,7 @@ def run(beta_data):
             "scope": "isolated HTTP smoke test; no real players or browser session",
             "dives": dives,
             "distinct_questions_per_theme": per_theme,
-            "answer_checks": len(CHECKS) + len(GEOGRAPHY_CHECKS),
+            "answer_checks": len(probes) + len(GEOGRAPHY_CHECKS),
         }
 
 

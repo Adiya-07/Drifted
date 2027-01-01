@@ -176,6 +176,7 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
             from . import global_expansion
             global_expansion.apply(practice_catalog, pool_mapping)
             geography.extend(practice_catalog, pool_mapping)
+            practice_catalog["_casual_global"] = True
         explore_match.attach(practice_catalog)
     study = practice_study_loader(practice_catalog) if practice_data_dir is not None and practice_study_loader else {}
     lab_secret = lab_token if lab_token is not None else os.environ.get("DRIFTED_DATASET_LAB_TOKEN", "")

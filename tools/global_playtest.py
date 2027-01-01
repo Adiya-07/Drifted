@@ -8,6 +8,7 @@ from pathlib import Path
 import uuid
 
 from engine.catalog import question_fingerprint
+from engine.casual_global import MENU, playable
 from engine.practice import theme_for
 from engine.explore_match import ExploreMatcher
 from tools.culture_playtest import collect
@@ -76,6 +77,10 @@ def sample_questions(selected, focus, limit, rng=None):
     return chosen
 
 
+def menu_theme(q):
+    return MENU[q['id']][0] if q['id'] in MENU else theme_for(q)
+
+
 def summarize(catalog, selected, directory):
     """Coverage signals only: a suggestion is unresolved until human review."""
     seen=set(); stale=duplicate=0; by_theme=defaultdict(Counter); by_question=defaultdict(Counter)
@@ -97,7 +102,7 @@ def summarize(catalog, selected, directory):
             if not raw.strip():status='skipped'
             else:
                 status=matcher(qid).validate(qid,raw)['status']
-            by_question[qid][status]+=1;by_theme[theme_for(q)][status]+=1
+            by_question[qid][status]+=1;by_theme[menu_theme(q)][status]+=1
     if not seen:raise ValueError('No current valid playtest receipts')
     # No raw answers, participant IDs or individual choices leave the local study.
     return {'study':'global-voluntary-first-answer','participants':len({p for p,_ in seen}),
@@ -135,15 +140,17 @@ def main():
     args=parser.parse_args()
     if not 1<=args.limit<=50:parser.error('Choose 1–50 prompts')
     catalog,mapping=runtime_catalog(args.beta_data)
-    selected=selected_questions(catalog,mapping,args.theme)
+    selected = {k:q for k,q in selected_questions(catalog,mapping).items()
+                if args.theme is None or menu_theme(q) == args.theme}
     args.directory=private_path(args.directory)
     if not selected:parser.error('No matching Global prompts')
     if args.action=='collect':
-        from engine.casual_geography import PROMPTS, playable
-        offered = {q['id']: selected[q['id']] for q in playable(selected.values(), mapping)}
+        offered = {q['id']: q for q in playable(selected.values(), mapping)}
         sampled=sample_questions(offered,args.focus,args.limit)
         if not sampled:parser.error('No matching prompts for this study focus')
-        collect(catalog,args.directory,select=lambda _:sampled,limit=args.limit, prompts=PROMPTS)
+        prompts = {k:q['practice_prompt'] for k,q in sampled.items()}
+        originals = {k:selected[k] for k in sampled}
+        collect(catalog,args.directory,select=lambda _:originals,limit=args.limit,prompts=prompts)
     else:
         if args.focus != 'all':parser.error('--focus applies to collect only; summaries include all current receipts')
         print(json.dumps(summarize(catalog,selected,args.directory),indent=2))
