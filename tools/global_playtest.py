@@ -139,9 +139,11 @@ def main():
     args.directory=private_path(args.directory)
     if not selected:parser.error('No matching Global prompts')
     if args.action=='collect':
-        sampled=sample_questions(selected,args.focus,args.limit)
+        from engine.casual_geography import PROMPTS, playable
+        offered = {q['id']: selected[q['id']] for q in playable(selected.values(), mapping)}
+        sampled=sample_questions(offered,args.focus,args.limit)
         if not sampled:parser.error('No matching prompts for this study focus')
-        collect(catalog,args.directory,select=lambda _:sampled,limit=args.limit)
+        collect(catalog,args.directory,select=lambda _:sampled,limit=args.limit, prompts=PROMPTS)
     else:
         if args.focus != 'all':parser.error('--focus applies to collect only; summaries include all current receipts')
         print(json.dumps(summarize(catalog,selected,args.directory),indent=2))

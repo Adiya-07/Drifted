@@ -7,6 +7,9 @@ from tempfile import TemporaryDirectory
 
 from fastapi.testclient import TestClient
 
+from engine import daily
+from engine.catalog import build_catalog
+from engine.casual_geography import PROMPTS
 from engine.api import PREFIX, create_app
 from engine.practice import THEME_CATEGORIES
 from engine.sessions import DEFAULT_LIMITS
@@ -123,19 +126,28 @@ def run(beta_data):
         raise FileNotFoundError("Build the isolated beta using tools.explore_beta first")
     with TemporaryDirectory() as tmp:
         root = Path(tmp)
+        data = Path(__file__).resolve().parents[1] / "data"
+        now = datetime(2026, 12, 31, 12, tzinfo=timezone.utc)
+        reserved = daily.planned_questions(root / "game.db", build_catalog(data), now.date().isoformat())
+        offered_geo = PROMPTS.keys() - set(reserved)
         app = create_app(
             practice_expansion=True,
             practice_data_dir=beta_data,
-            data_dir=Path(__file__).resolve().parents[1] / "data",
+            data_dir=data,
             rarity_db=root / "game.db", reviews_db=root / "reviews.db",
             sessions_db=root / "sessions.db",
-            clock=lambda: datetime(2026, 12, 31, 12, tzinfo=timezone.utc),
+            clock=lambda: now,
             # Only this isolated test client gets synthetic generous limits.
             limits={key: (1000, seconds) for key, (_, seconds) in DEFAULT_LIMITS.items()},
         )
         with TestClient(app) as client:
             session = checked(client.post(PREFIX + "/session"))
             headers = {"Authorization": "Bearer " + session["token"]}
+            themes = checked(client.get(PREFIX + "/practice/themes", params={"pool": "global"},
+                                        headers=headers))["themes"]
+            geo_count = next(t["question_count"] for t in themes if t["id"] == "geography")
+            if geo_count != len(offered_geo):
+                raise RuntimeError(f"Geography menu count {geo_count} differs from selection")
             dives = 0
             per_theme = {}
             for theme in THEME_CATEGORIES:
@@ -145,8 +157,12 @@ def run(beta_data):
                         PREFIX + "/practice/prompts", params={"theme": theme, "pool": "global"},
                         headers=headers))["questions"]
                     ids = {row["question_id"] for row in rows}
-                    if len(rows) != 7 or len(ids) != 7 or seen & ids:
-                        raise RuntimeError(f"Unexpected count or repeated prompt in {theme}")
+                    if theme == "geography":
+                        if not ids <= offered_geo or any(PROMPTS.get(row["question_id"]) != row["prompt"] for row in rows):
+                            raise RuntimeError("Unexpected Geography prompt")
+                    expected_new = min(7, geo_count - len(seen)) if theme == "geography" else 7
+                    if len(rows) != 7 or len(ids) != 7 or len(ids - seen) != expected_new:
+                        raise RuntimeError(f"Unexpected count or premature repeat in {theme}")
                     seen.update(ids)
                     dives += 1
                 per_theme[theme] = len(seen)

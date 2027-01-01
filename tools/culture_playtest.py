@@ -31,7 +31,7 @@ def beta_samples(catalog, directory):
             for qid, row in report["questions"].items() if row["enough_for_initial_estimation"]}
 
 
-def collect(catalog, directory, *, select=culture_questions, limit=None):
+def collect(catalog, directory, *, select=culture_questions, limit=None, prompts=None):
     print("Voluntary blind recall test: private local answers, no feedback. Do not search.")
     print("Do not enter private personal details or contact information. Public figures are fine when the question asks for them.")
     print("Each person should participate once. Press Enter to skip a question.")
@@ -45,7 +45,8 @@ def collect(catalog, directory, *, select=culture_questions, limit=None):
     path = directory / (participant + ".jsonl")
     with path.open("x", encoding="utf-8") as f:
         for i, q in enumerate(questions, 1):
-            print(f"\n{i}/{len(questions)}: {q['prompt']}")
+            prompt = (prompts or {}).get(q["id"], q["prompt"])
+            print(f"\n{i}/{len(questions)}: {prompt}")
             print(q.get("accepted_scope", ""))
             raw = input("First answer: ").strip()[:160]
             row = dict(participant=participant, question_id=q["id"], raw=raw,

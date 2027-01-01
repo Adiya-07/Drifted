@@ -93,3 +93,19 @@ The independent expected sets in the tests include all English-first and
 Spanish-first countries in the Americas, the Pacific coast and both named
 border groups. The source build preserves the archive's conventions. Player
 recognition and rarity still require fresh human responses.
+
+## Global Explore selection
+
+The 315 ordinary Geography banks describe the development catalog. Only the
+28 prompts in engine/casual_geography.py enter regular Global Explore. Daily
+reservations can temporarily reduce this count. Mixed dives and the voluntary
+Global playtest use the same selection. New generated banks stay out of play
+until explicitly selected. Keep full-catalog audits and historical answer
+checks separate from the number of questions players can draw.
+
+Use short prompts that allow a familiar first guess and leave room for unusual
+answers. Avoid exact numeric thresholds, administrative classifications and
+multiple simultaneous conditions. Prefer a broad topic over several small
+variations of one rule. Review complete seven-question dives before promoting
+more banks. Automated tests cover selection and rotation. They cannot establish
+whether a round is fun.

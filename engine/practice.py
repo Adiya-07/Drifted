@@ -56,6 +56,9 @@ def _available(db, catalog, now):
 
 def _pool_questions(db, catalog, now, pool, mapping):
     selected = pools.select(_available(db, catalog, now), pool, mapping)
+    if mapping and pool != "regional" and "_explore_matcher" in catalog:
+        from .casual_geography import playable
+        selected = list(playable(selected, mapping))
     if any(q["id"] == "bulk-music-genres" for q in selected):
         selected = [q for q in selected if q["id"] != "p4-music-genres"]
     return selected
@@ -215,7 +218,12 @@ def prompts(db, catalog, *, now=None, theme=None, pool=None, pool_mapping=None, 
         pool = [q["id"] for q in available if theme_for(q) == theme]
         ids = SystemRandom().sample(pool, min(7, len(pool)))
     from .explore_challenges import SCENARIOS
-    return [{"question_id":q["id"], "prompt":SCENARIOS.get(q["id"], q["prompt"]) if "_explore_matcher" in catalog else q["prompt"], "category":daily.question_category(q),
+    def display_prompt(q):
+        if "_explore_matcher" in catalog:
+            return q.get("practice_prompt") or SCENARIOS.get(q["id"], q["prompt"])
+        return q["prompt"]
+
+    return [{"question_id":q["id"], "prompt":display_prompt(q), "category":daily.question_category(q),
              "accepted_scope":q.get("accepted_scope",""), "ranked":False}
             for q in (by_id[qid] for qid in ids)]
 
