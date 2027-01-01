@@ -1,0 +1,618 @@
+{
+  "description": "Phase 13D editorial holdout. Authored using active prompt text before repair inspection; includes World Culture and Geography non-overlay prompts. New question/input pairs, not independent human labels.",
+  "question_ids": "full",
+  "groups": [
+    [
+      "global-culture-architecture",
+      [
+        "Rococo architecture",
+        "Renaissance architecture",
+        "Postmodern architecture",
+        "International Style",
+        "Byzantine architecture"
+      ],
+      [
+        "Ballet",
+        "Oil painting",
+        "Hinduism",
+        "Mozart",
+        "London"
+      ]
+    ],
+    [
+      "global-culture-art-movements",
+      [
+        "Pop Art",
+        "Minimalism",
+        "Futurism",
+        "Suprematism",
+        "Constructivism"
+      ],
+      [
+        "Guitar",
+        "Opera house",
+        "Water buffalo",
+        "Jazz trumpet",
+        "Tower Bridge"
+      ]
+    ],
+    [
+      "global-culture-art-museums",
+      [
+        "Guggenheim Museum Bilbao",
+        "Museum of Modern Art",
+        "Art Institute of Chicago",
+        "National Gallery of Art",
+        "Van Gogh Museum"
+      ],
+      [
+        "Mount Fuji",
+        "Big Ben",
+        "The Great Gatsby",
+        "The Nile",
+        "Wimbledon Stadium"
+      ]
+    ],
+    [
+      "global-culture-art-techniques",
+      [
+        "Engraving",
+        "Gouache",
+        "Mosaic",
+        "Tempera",
+        "Charcoal drawing"
+      ],
+      [
+        "Tennis",
+        "Accordion",
+        "Zulu language",
+        "Roman Empire",
+        "Opera singer"
+      ]
+    ],
+    [
+      "global-culture-costumes",
+      [
+        "Cheongsam",
+        "Sherwani",
+        "Lederhosen",
+        "Dashiki",
+        "Kebaya"
+      ],
+      [
+        "Laptop",
+        "Coffee mug",
+        "Running track",
+        "Blue jay",
+        "Violin"
+      ]
+    ],
+    [
+      "global-culture-greek-myth",
+      [
+        "Apollo",
+        "Artemis",
+        "Poseidon",
+        "Demeter",
+        "Ares"
+      ],
+      [
+        "Odin",
+        "Loki",
+        "Horus",
+        "Ra",
+        "Osiris"
+      ]
+    ],
+    [
+      "global-culture-mythical-creatures",
+      [
+        "Chimera",
+        "Cerberus",
+        "Minotaur",
+        "Hydra",
+        "Pegasus"
+      ],
+      [
+        "Gorilla",
+        "Rhinoceros",
+        "Badger",
+        "Salmon",
+        "Ostrich"
+      ]
+    ],
+    [
+      "global-culture-religious-holidays",
+      [
+        "Easter",
+        "Pentecost",
+        "Yom Kippur",
+        "Eid al-Adha",
+        "Maha Shivaratri"
+      ],
+      [
+        "Tuesday",
+        "Winter Olympics",
+        "Tomato",
+        "Sydney",
+        "Jazz"
+      ]
+    ],
+    [
+      "global12-lifestyle-coat",
+      [
+        "Trench coat",
+        "Peacoat",
+        "Parka",
+        "Duffle coat",
+        "Overcoat"
+      ],
+      [
+        "Socks",
+        "Sneaker",
+        "Skirt",
+        "Towel",
+        "Dishwasher"
+      ]
+    ],
+    [
+      "global12-lifestyle-jacket",
+      [
+        "Bomber jacket",
+        "Denim jacket",
+        "Leather jacket",
+        "Windbreaker",
+        "Blazer"
+      ],
+      [
+        "Pencil skirt",
+        "Ankle socks",
+        "Teaspoon",
+        "Dining table",
+        "Sunglasses"
+      ]
+    ],
+    [
+      "global12-lifestyle-hat",
+      [
+        "Fedora",
+        "Bowler hat",
+        "Beret",
+        "Top hat",
+        "Bucket hat"
+      ],
+      [
+        "Umbrella",
+        "Shoes",
+        "Belt",
+        "Tie",
+        "Handbag"
+      ]
+    ],
+    [
+      "global12-lifestyle-lamp",
+      [
+        "Desk lamp",
+        "Floor lamp",
+        "Table lamp",
+        "Oil lamp",
+        "Hurricane lamp"
+      ],
+      [
+        "Shoe",
+        "Coffee",
+        "Door",
+        "Notebook",
+        "Toothbrush"
+      ]
+    ],
+    [
+      "global12-sports-sports-fencing",
+      [
+        "Edoardo Mangiarotti",
+        "Valentina Vezzali",
+        "Áron Szilágyi",
+        "Aldo Montano",
+        "Mariel Zagunis"
+      ],
+      [
+        "Lionel Messi",
+        "Rafael Nadal",
+        "Michael Phelps",
+        "Virat Kohli",
+        "Usain Bolt"
+      ]
+    ],
+    [
+      "global12-sports-sports-archery",
+      [
+        "Kim Woo-jin",
+        "An San",
+        "Deepika Kumari",
+        "Brady Ellison",
+        "Mete Gazoz"
+      ],
+      [
+        "LeBron James",
+        "Cristiano Ronaldo",
+        "Lewis Hamilton",
+        "Serena Williams",
+        "Roger Federer"
+      ]
+    ],
+    [
+      "global12-sports-sports-label-weightlifting",
+      [
+        "Lasha Talakhadze",
+        "Hidilyn Diaz",
+        "Mirabai Chanu",
+        "Lü Xiaojun",
+        "Naim Süleymanoğlu"
+      ],
+      [
+        "Tom Brady",
+        "Kylian Mbappé",
+        "Novak Djokovic",
+        "Neeraj Chopra",
+        "Katie Ledecky"
+      ]
+    ],
+    [
+      "global12-sports-sports-label-wrestling",
+      [
+        "Aleksandr Karelin",
+        "Yui Susaki",
+        "Jordan Burroughs",
+        "Mijaín López",
+        "Saori Yoshida"
+      ],
+      [
+        "Max Verstappen",
+        "Tiger Woods",
+        "Sunil Chhetri",
+        "Lionel Messi",
+        "Michael Phelps"
+      ]
+    ],
+    [
+      "global12-music-music-bassist",
+      [
+        "Jaco Pastorius",
+        "Paul McCartney",
+        "Flea",
+        "Geddy Lee",
+        "John Entwistle"
+      ],
+      [
+        "Albert Einstein",
+        "Marie Curie",
+        "Leonardo da Vinci",
+        "Usain Bolt",
+        "Winston Churchill"
+      ]
+    ],
+    [
+      "global12-music-music-dj",
+      [
+        "David Guetta",
+        "Calvin Harris",
+        "Tiësto",
+        "Martin Garrix",
+        "Armin van Buuren"
+      ],
+      [
+        "Isaac Newton",
+        "Roger Federer",
+        "Shakespeare",
+        "Jane Austen",
+        "Ada Lovelace"
+      ]
+    ],
+    [
+      "global12-music-music-label-clarinetist",
+      [
+        "Benny Goodman",
+        "Artie Shaw",
+        "Sabine Meyer",
+        "Richard Stoltzman",
+        "Martin Fröst"
+      ],
+      [
+        "Miles Davis",
+        "Yo-Yo Ma",
+        "Elvis Presley",
+        "Luciano Pavarotti",
+        "Jimi Hendrix"
+      ]
+    ],
+    [
+      "global12-music-music-album-hip-hop",
+      [
+        "Illmatic",
+        "The Marshall Mathers LP",
+        "The Chronic",
+        "Ready to Die",
+        "To Pimp a Butterfly"
+      ],
+      [
+        "Abbey Road",
+        "Kind of Blue",
+        "The Four Seasons",
+        "Swan Lake",
+        "Thriller"
+      ]
+    ],
+    [
+      "global12-nature-bat",
+      [
+        "Flying fox",
+        "Vampire bat",
+        "Little brown bat",
+        "Egyptian fruit bat",
+        "Greater horseshoe bat"
+      ],
+      [
+        "Sparrow",
+        "Eagle",
+        "Penguin",
+        "Ostrich",
+        "Hummingbird"
+      ]
+    ],
+    [
+      "global12-nature-butterfly",
+      [
+        "Monarch butterfly",
+        "Painted lady",
+        "Common blue",
+        "Red admiral",
+        "Peacock butterfly"
+      ],
+      [
+        "Housefly",
+        "Honeybee",
+        "Termite",
+        "Praying mantis",
+        "Cockroach"
+      ]
+    ],
+    [
+      "global12-cinema-cinema-country-australia",
+      [
+        "Mad Max",
+        "The Castle",
+        "Muriel’s Wedding",
+        "The Adventures of Priscilla, Queen of the Desert",
+        "Crocodile Dundee"
+      ],
+      [
+        "Parasite",
+        "Seven Samurai",
+        "Dangal",
+        "Spirited Away",
+        "Lagaan"
+      ]
+    ],
+    [
+      "global12-cinema-cinema-language-persian",
+      [
+        "The Salesman",
+        "About Elly",
+        "Taste of Cherry",
+        "The White Balloon",
+        "The Color of Paradise"
+      ],
+      [
+        "Toy Story",
+        "Frozen",
+        "Titanic",
+        "The Matrix",
+        "Finding Nemo"
+      ]
+    ],
+    [
+      "global12-gaming-gaming-platform-ds",
+      [
+        "Nintendogs",
+        "Mario Kart DS",
+        "New Super Mario Bros.",
+        "Professor Layton and the Curious Village",
+        "Animal Crossing: Wild World"
+      ],
+      [
+        "God of War Ragnarök",
+        "Halo Infinite",
+        "Elden Ring",
+        "The Last of Us Part II",
+        "Cyberpunk 2077"
+      ]
+    ],
+    [
+      "global12-gaming-gaming-label-tower-defense",
+      [
+        "Bloons TD 6",
+        "Plants vs. Zombies",
+        "Kingdom Rush",
+        "Defense Grid: The Awakening",
+        "GemCraft"
+      ],
+      [
+        "FIFA 23",
+        "Mario Kart 8",
+        "Street Fighter V",
+        "Tekken 7",
+        "Tetris"
+      ]
+    ],
+    [
+      "global12-language-double-nn",
+      [
+        "funny",
+        "banner",
+        "cannon",
+        "running",
+        "tunnel"
+      ],
+      [
+        "sunnyx",
+        "candy",
+        "banana",
+        "stone",
+        "morning"
+      ]
+    ],
+    [
+      "global12-language-suffix-less",
+      [
+        "careless",
+        "hopeless",
+        "fearless",
+        "endless",
+        "homeless"
+      ],
+      [
+        "careful",
+        "hopeful",
+        "fearful",
+        "ending",
+        "house"
+      ]
+    ],
+    [
+      "global12-science-measuring-instrument",
+      [
+        "Thermometer",
+        "Barometer",
+        "Anemometer",
+        "Hygrometer",
+        "Voltmeter"
+      ],
+      [
+        "Chair",
+        "Sofa",
+        "Towel",
+        "Shirt",
+        "Spoon"
+      ]
+    ],
+    [
+      "global12-science-enzyme",
+      [
+        "Amylase",
+        "Lipase",
+        "Pepsin",
+        "Trypsin",
+        "Lactase"
+      ],
+      [
+        "Sodium chloride",
+        "Glucose",
+        "Water",
+        "Calcium carbonate",
+        "Oxygen"
+      ]
+    ],
+    [
+      "global12-food-bread-roll",
+      [
+        "Brioche bun",
+        "Kaiser roll",
+        "Parker House roll",
+        "Dinner roll",
+        "Pão de queijo"
+      ],
+      [
+        "Fried rice",
+        "Apple pie",
+        "Tomato soup",
+        "Chocolate pudding",
+        "Mango"
+      ]
+    ],
+    [
+      "global12-food-frozen-dessert",
+      [
+        "Gelato",
+        "Sorbet",
+        "Frozen yogurt",
+        "Kulfi",
+        "Granita"
+      ],
+      [
+        "Bread",
+        "Tea",
+        "Boiled rice",
+        "Hot soup",
+        "Roasted chicken"
+      ]
+    ],
+    [
+      "global-geo-rivers",
+      [
+        "Yukon River",
+        "Lena River",
+        "Volga",
+        "Orinoco",
+        "Zambezi"
+      ],
+      [
+        "Pacific Ocean",
+        "Lake Victoria",
+        "Mount Everest",
+        "Sahara",
+        "Himalayas"
+      ]
+    ],
+    [
+      "global-geo-landlocked",
+      [
+        "Laos",
+        "Bolivia",
+        "Chad",
+        "Zambia",
+        "Austria"
+      ],
+      [
+        "Japan",
+        "Brazil",
+        "Australia",
+        "Portugal",
+        "New Zealand"
+      ]
+    ],
+    [
+      "global12-literature-subject-gothic-fiction",
+      [
+        "Dracula",
+        "Frankenstein",
+        "The Castle of Otranto",
+        "The Mysteries of Udolpho",
+        "The Monk"
+      ],
+      [
+        "The Origin of Species",
+        "A Treatise of Human Nature",
+        "The Art of War",
+        "The Republic",
+        "Principia Mathematica"
+      ]
+    ],
+    [
+      "global12-literature-subject-fairy-tales",
+      [
+        "The Blue Fairy Book",
+        "The Red Fairy Book",
+        "The Green Fairy Book",
+        "The Yellow Fairy Book",
+        "The Violet Fairy Book"
+      ],
+      [
+        "Moby-Dick",
+        "Pride and Prejudice",
+        "The Republic",
+        "On the Origin of Species",
+        "The Wealth of Nations"
+      ]
+    ]
+  ]
+}

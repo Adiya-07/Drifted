@@ -46,6 +46,7 @@ WEAK_COHORT = frozenset({
     'global12-science-telescope',
 })
 PRIORITY_THEMES = frozenset({"nature", "lifestyle", "gaming", "cinema"})
+RELIABILITY_THEMES = frozenset({"culture", "lifestyle", "sports", "music"})
 
 
 def sample_questions(selected, focus, limit, rng=None):
@@ -55,7 +56,8 @@ def sample_questions(selected, focus, limit, rng=None):
     for qid, q in selected.items():
         theme = theme_for(q)
         if (focus == "weak" and qid not in WEAK_COHORT) or (
-                focus == "priority" and theme not in PRIORITY_THEMES):
+                focus == "priority" and theme not in PRIORITY_THEMES) or (
+                focus == "reliability" and theme not in RELIABILITY_THEMES):
             continue
         groups[theme].append(qid)
     for ids in groups.values():
@@ -103,22 +105,39 @@ def summarize(catalog, selected, directory):
             'questions':dict(by_question),'note':'Acceptance and unresolved counts only, not verified accuracy or measured rarity.'}
 
 
+def private_path(path):
+    """Local study files must be outside the repository or in its ignored study directory."""
+    root = Path(__file__).resolve().parents[1]
+    path = path.resolve()
+    if path.is_relative_to(root) and not path.is_relative_to(root / 'local-playtests'):
+        raise ValueError('Use local-playtests/ or a private directory outside the repository')
+    return path
+
+
+def selected_questions(catalog, mapping, theme=None):
+    selected = {q['id']:q for q in catalog['questions']
+                if mapping[q['id']] in {'global','shared'} and not q.get('parent_questions')
+                and (theme is None or theme_for(q) == theme)}
+    if 'bulk-music-genres' in selected:
+        selected.pop('p4-music-genres', None)
+    return selected
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action',choices=['collect','summarize'])
     parser.add_argument('--beta-data',type=Path,default=Path('build/beta/data'))
     parser.add_argument('--directory',type=Path,default=Path('local-playtests/global'))
     parser.add_argument('--theme')
-    parser.add_argument('--focus',choices=['all','weak','priority'],default='all',
-                        help='Collection only: all themes, original 28 weak banks, or four priority themes')
+    parser.add_argument('--focus',choices=['all','weak','priority','reliability'],default='all',
+                        help='Collection only: all themes, original 28 weak banks, Phase 13C priorities, or Phase 13D reliability themes')
     parser.add_argument('--limit',type=int,default=12)
     args=parser.parse_args()
     if not 1<=args.limit<=50:parser.error('Choose 1–50 prompts')
     catalog,mapping=runtime_catalog(args.beta_data)
-    selected={q['id']:q for q in catalog['questions'] if mapping[q['id']] in {'global','shared'} and
-              not q.get('parent_questions') and (args.theme is None or theme_for(q)==args.theme)}
+    selected=selected_questions(catalog,mapping,args.theme)
+    args.directory=private_path(args.directory)
     if not selected:parser.error('No matching Global prompts')
-    if 'bulk-music-genres' in selected:selected.pop('p4-music-genres',None)
     if args.action=='collect':
         sampled=sample_questions(selected,args.focus,args.limit)
         if not sampled:parser.error('No matching prompts for this study focus')

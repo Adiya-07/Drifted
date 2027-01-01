@@ -35,6 +35,19 @@ CHECKS = [
     ("gaming-platforms", "Mega Drive", True),
     ("cinema-cinema-language-japanese", "My Neighbor Totoro", True),
     ("science-chemistry", "analytical chemistry", True),
+    ("culture-culture-country-brazil", "MASP", True),
+    ("culture-culture-country-china", "Nanjing Museum", True),
+    ("culture-culture-country-china", "Palace Museum", True),
+    ("culture-culture-country-china", "A.C. Embassy Hotel", False),
+    ("sports-sports-field-hockey", "Dhyan Chand", True),
+    ("sports-sports-label-snooker", "Stephen Hendry", True),
+    ("music-music-conductor", "Gustavo Dudamel", True),
+    ("lifestyle-dress", "cocktail dress", True),
+    ("nature-deer", "chital", True),
+    ("nature-deer", "fawn", False),
+    ("gaming-gaming-platform-n64", "GoldenEye 007", True),
+    ("gaming-gaming-label-real-time-strategy", "StarCraft", True),
+    ("literature-shelf-american-literature", "Moby Dick", True),
 ]
 
 

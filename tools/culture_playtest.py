@@ -33,7 +33,7 @@ def beta_samples(catalog, directory):
 
 def collect(catalog, directory, *, select=culture_questions, limit=None):
     print("Voluntary blind recall test: private local answers, no feedback. Do not search.")
-    print("Do not enter names, contact information or other personal data.")
+    print("Do not enter private personal details or contact information. Public figures are fine when the question asks for them.")
     print("Each person should participate once. Press Enter to skip a question.")
     if input("Consent to save anonymous answer strings for review? (yes/no): ").strip().lower() != "yes":
         return
