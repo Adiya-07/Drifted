@@ -41,6 +41,34 @@ def latin_accent_key(value):
     return base if re.fullmatch(r"[a-z0-9.]+", base) else None
 
 
+# Only remove a prompt-specific opening, never arbitrary words in a guess.
+_LOCATION = re.compile(r"^(?:in|on|at|inside|by|near)\s+", re.I)
+_REASON = re.compile(
+    r"^(?:because(?: of)?\s+|due to\s+)?"
+    r"(?:(?:i|we|he|she|they|someone)\s+(?:(?:was|were|got)\s+)?|there (?:was|is)\s+)?",
+    re.I,
+)
+_GAME = re.compile(r"^(?:(?:a|the)\s+)?game of\s+", re.I)
+_DETERMINER = re.compile(r"^(?:a|an|the|my|your|our|their|his|her)\s+", re.I)
+
+
+def everyday_label(question_id, raw, index):
+    """Prefer the most specific full label. Only return known, whole phrases."""
+    if not isinstance(raw, str) or not 0 < len(raw) <= 120 or normalize(raw) in index:
+        return raw
+    phrase = raw.strip()
+    if question_id in {"everyday-read-spot", "everyday-hear-music"}:
+        phrase = _LOCATION.sub("", phrase, count=1)
+    elif question_id == "everyday-late":
+        phrase = _REASON.sub("", phrase, count=1)
+    elif question_id == "everyday-playground":
+        phrase = _GAME.sub("", phrase, count=1)
+    if normalize(phrase) in index:
+        return phrase
+    short = _DETERMINER.sub("", phrase, count=1)
+    return short if normalize(short) in index else raw
+
+
 class ExploreMatcher(AnswerMatcher):
     def __init__(self, question):
         super().__init__({"questions": [question]})
@@ -95,15 +123,8 @@ class ExploreMatcher(AnswerMatcher):
     def validate(self, question_id, raw):
         if self.questions[question_id].get("single_word") and (not isinstance(raw, str) or not re.fullmatch(r"[A-Za-z]+", raw.strip())):
             return {"status":"invalid_input","message":"Enter one English word using letters only."}
-        # Everyday prompts accept a single leading article or possessive only
-        # when the entire remaining phrase is a reviewed label. Never match a
-        # keyword inside a sentence or drop a negation.
-        if (self.questions[question_id].get("everyday") and isinstance(raw, str)
-                and 0 < len(raw) <= 120 and normalize(raw) not in self.index[question_id]):
-            short = re.sub(r"^(?:a|an|the|my|your|our|their)\s+", "", raw.strip(),
-                           count=1, flags=re.IGNORECASE)
-            if normalize(short) in self.index[question_id]:
-                raw = short
+        if self.questions[question_id].get("everyday"):
+            raw = everyday_label(question_id, raw, self.index[question_id])
         # Exact resolution still wins. Prefer an exact accent-only spelling
         # over general fuzzy alternatives, but require explicit confirmation.
         if isinstance(raw, str) and 0 < len(raw) <= 120:

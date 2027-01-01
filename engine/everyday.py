@@ -37,7 +37,7 @@ def compile_question(key, row, snapshot_date):
         raise ValueError(f"Empty bank: {key}")
     return dict(id=key, category=row["category"], scope="global", prompt=row["prompt"],
                 accepted_scope="Give one answer. You can report a valid guess we missed.",
-                version=1, as_of=snapshot_date, expected_answers=len(answers), answers=answers,
+                version=row.get("version", 1), as_of=snapshot_date, expected_answers=len(answers), answers=answers,
                 source_ids=[SOURCE], review_only=True, expanded_beta=True, explore_tiers=tiers,
                 everyday=True)
 

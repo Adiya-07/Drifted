@@ -20,12 +20,12 @@ class EverydayTests(unittest.TestCase):
 
     def test_global_only_and_balanced_menu(self):
         self.assertFalse(audit(self.catalog, self.mapping)['issues'])
-        self.assertEqual(len(self.by_id), 20)
+        self.assertEqual(len(self.by_id), 27)
         self.assertEqual(set(self.mapping.values()), {'global'})
         self.assertEqual({q['prompt'] for q in self.by_id.values()},
                          {casual_global.MENU[k][2] for k in self.by_id})
         self.assertTrue(all(q['review_only'] and q['expanded_beta'] for q in self.by_id.values()))
-        for theme in ('music', 'literature', 'culture'):
+        for theme in practice.THEME_CATEGORIES:
             pool = [dict(id=k, category=t, practice_family=f)
                     for k,(t,f,p) in casual_global.MENU.items() if t==theme]
             seen = {}
@@ -72,6 +72,28 @@ class EverydayTests(unittest.TestCase):
                          matcher.validate(key,'pencils')['answer']['id'])
         other = ExploreMatcher(dict(q, everyday=False))
         self.assertNotEqual(other.validate(key,'my pencil')['status'],'accepted')
+
+    def test_scoped_phrases_keep_identity_and_reject_negations(self):
+        for suffix, label, phrases, invalid in [
+            ('late', 'missed train', ['I missed my train', 'they missed the train'],
+             ["I didn't miss the train", 'no missed train', 'because of nothing']),
+            ('late', 'traffic', ['there was a traffic jam', 'because of the traffic', 'due to traffic'],
+             ['there was no traffic', 'I avoided the traffic', 'not because of traffic']),
+            ('read-spot', 'library', ['at the library', 'in my library', 'inside a library'],
+             ['not at the library', 'in a library or car', 'at the the library']),
+            ('hear-music', 'concert', ['at a concert', 'at the concert'],
+             ['not at a concert', 'in the absence of a concert']),
+            ('school-bag', 'pen', ['his pen', 'their pen'],
+             ['at the pen', 'due to a pen', 'I was a pen']),
+        ]:
+            key = 'everyday-' + suffix
+            matcher = ExploreMatcher(self.by_id[key])
+            target = matcher.validate(key, label)['answer']['id']
+            for phrase in phrases:
+                with self.subTest(phrase=phrase):
+                    self.assertEqual(matcher.validate(key, phrase)['answer']['id'],target)
+            for phrase in invalid:
+                self.assertNotEqual(matcher.validate(key, phrase)['status'], 'accepted', phrase)
 
     def test_invalid_label_collision_and_stable_ids(self):
         key = 'everyday-seat'

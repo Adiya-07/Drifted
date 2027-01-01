@@ -8,7 +8,7 @@
         ["Pen", "pens", "ballpoint pen", "ballpoint pens", "ball pen", "ball pens", "ink pen", "ink pens"],
         ["Pencil", "pencils", "lead pencil", "lead pencils"],
         ["Book", "books", "school book", "school books"],
-        ["Notebook", "notebooks", "exercise book", "exercise books", "notes", "copybook", "copybooks", "copy", "exercise notebook", "exercise notebooks"],
+        ["Notebook", "notebooks", "exercise book", "exercise books", "notes", "copybook", "copybooks", "copy", "exercise notebook", "exercise notebooks", "rough notebook", "rough note", "rough book", "class notebook", "classwork notebook", "notes book"],
         ["Textbook", "textbooks", "school textbook", "school textbooks"],
         ["Eraser", "erasers", "rubber", "rubbers"],
         ["Water bottle", "water bottles", "bottle", "bottles", "water"]
@@ -25,7 +25,7 @@
         ["Marker", "markers", "sketch pen", "sketch pens"],
         ["Snack", "snacks", "chips"],
         ["Phone", "phones", "mobile", "mobile phone", "mobile phones", "cellphone", "cellphones", "smartphone", "smartphones"],
-        ["School ID", "ID card", "ID cards", "student ID", "identity card", "identity cards", "ID"],
+        ["School ID", "ID card", "ID cards", "student ID", "identity card", "identity cards", "ID", "id badge", "school badge", "student card", "identity badge", "school id card"],
         ["School diary", "diary", "diaries", "planner", "planners"]
       ],
       "rare": [
@@ -77,7 +77,9 @@
         ["Colouring book", "coloring book"],
         ["Empty bottle"],
         ["Dirty socks"],
-        ["Lost pen"]
+        ["Lost pen"],
+        ["School planner book", "student planner"],
+        ["School timetable", "class timetable", "class schedule"]
       ],
       "deep_cut": [
         ["Report card", "report cards", "mark sheet", "mark sheets"],
@@ -123,7 +125,8 @@
         ["Forgotten lunch", "old lunch", "mouldy sandwich", "moldy sandwich"],
         ["Rubber dust", "eraser shavings", "eraser dust", "eraser crumbs"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-collect": {
     "category": "lifestyle",
@@ -217,7 +220,11 @@
         ["Poster", "posters"],
         ["Phone", "phones", "mobile phone", "mobile phones"],
         ["Memory", "memories"],
-        ["Experience", "experiences"]
+        ["Experience", "experiences"],
+        ["Sports memorabilia", "memorabilia", "sports collectibles"],
+        ["Stamps from other countries", "foreign stamps"],
+        ["Vintage toys", "old toys", "antique toys"],
+        ["Baseball memorabilia"]
       ],
       "deep_cut": [
         ["Snow globe", "snow globes"],
@@ -262,7 +269,8 @@
         ["Pressed pennies", "squashed pennies", "elongated coins"],
         ["Airline safety cards", "airplane safety cards"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-seat": {
     "category": "lifestyle",
@@ -392,15 +400,15 @@
     "prompt": "Give a reason someone might be late.",
     "answers": {
       "common": [
-        ["Traffic", "traffic jam", "traffic jams", "traffic was bad", "traffic was heavy", "i was stuck in traffic", "i got stuck in traffic", "heavy traffic", "bad traffic", "stuck in traffic", "got stuck in traffic", "caught in traffic", "traffic congestion", "too much traffic", "rush hour", "got stuck in a traffic jam", "stuck in a traffic jam", "stuck in traffic jam", "stuck in heavy traffic", "traffic was terrible", "there was traffic", "got caught in traffic", "i was stuck in a traffic jam", "traffic delays", "traffic was slow"],
+        ["Traffic", "traffic jam", "traffic jams", "traffic was bad", "traffic was heavy", "i was stuck in traffic", "i got stuck in traffic", "heavy traffic", "bad traffic", "stuck in traffic", "got stuck in traffic", "caught in traffic", "traffic congestion", "too much traffic", "rush hour", "got stuck in a traffic jam", "stuck in a traffic jam", "stuck in traffic jam", "stuck in heavy traffic", "traffic was terrible", "there was traffic", "got caught in traffic", "i was stuck in a traffic jam", "traffic delays", "traffic was slow", "traffic was terrible today", "heavy traffic jam", "traffic on the way"],
         ["Oversleeping", "overslept", "oversleep", "slept in", "slept late", "woke up late", "waking up late", "got up late", "got up too late", "late wake up", "slept too long", "waking late", "slept through the alarm", "i overslept", "i slept in", "i woke up late", "sleeping in", "sleep", "sleeping", "woke up too late", "i got up late", "wake up late", "woke late", "slept too much", "oversleeping in the morning"],
-        ["Missed the bus", "missed bus", "missing the bus", "missed their school bus", "missed the school bus", "missed my bus", "i missed my bus", "i missed the bus", "missed their bus", "bus missed", "missed a bus"],
-        ["Alarm failed", "alarm did not go off", "my alarm did not go off", "alarm never went off", "alarm", "alarm clock", "alarm malfunction", "alarm clock broke", "no alarm", "alarm didn't go off", "my alarm didn't go off", "alarm didn't ring", "my alarm didn't ring", "alarm not ringing", "alarm didn't work", "forgot to set alarm", "forgot to set my alarm", "forgot to set an alarm", "forgot my alarm", "slept through alarm", "slept through my alarm", "hit snooze", "snoozed my alarm", "snoozing", "alarm went off late", "alarm clock didn’t ring", "alarm clock didn’t go off", "didn’t hear the alarm", "forgot to set the alarm", "didn’t wake up", "alarm not working", "alarm didnt sound", "alarm not going off"]
+        ["Missed the bus", "missed bus", "missing the bus", "missed their school bus", "missed the school bus", "missed my bus", "i missed my bus", "i missed the bus", "missed their bus", "bus missed", "missed a bus", "missed last bus", "missed the last bus"],
+        ["Alarm failed", "alarm did not go off", "my alarm did not go off", "alarm never went off", "alarm", "alarm clock", "alarm malfunction", "alarm clock broke", "no alarm", "alarm didn't go off", "my alarm didn't go off", "alarm didn't ring", "my alarm didn't ring", "alarm not ringing", "alarm didn't work", "forgot to set alarm", "forgot to set my alarm", "forgot to set an alarm", "forgot my alarm", "slept through alarm", "slept through my alarm", "hit snooze", "snoozed my alarm", "snoozing", "alarm went off late", "alarm clock didn’t ring", "alarm clock didn’t go off", "didn’t hear the alarm", "forgot to set the alarm", "didn’t wake up", "alarm not working", "alarm didnt sound", "alarm not going off", "forgot to set my alarm clock", "forgot to set the alarm clock", "did not hear the alarm", "did not hear my alarm", "alarm didn’t wake me up"]
       ],
       "familiar": [
-        ["Bus delay", "late bus", "bus delays", "bus late", "bus was late", "bus is late", "my bus was late", "delayed bus", "bus was delayed", "bus delayed", "bus came late", "bus didn't come", "waiting for the bus", "waiting for a bus"],
-        ["Train delay", "late train", "train late", "train was late", "train delayed", "delayed train"],
-        ["Missed train", "missed the train", "i missed the train", "missed my train"],
+        ["Bus delay", "late bus", "bus delays", "bus late", "bus was late", "bus is late", "my bus was late", "delayed bus", "bus was delayed", "bus delayed", "bus came late", "bus didn't come", "waiting for the bus", "waiting for a bus", "bus was running late", "the bus was running late", "bus is running late", "bus arrived late", "bus didn’t arrive"],
+        ["Train delay", "late train", "train late", "train was late", "train delayed", "delayed train", "train was delayed", "train is late", "train is delayed", "train was running late", "train delays", "the train got delayed", "train got delayed"],
+        ["Missed train", "missed the train", "i missed the train", "missed my train", "missed their train"],
         ["Car breakdown", "breakdown", "car trouble", "car problems", "car broke down", "my car broke down", "their car broke down", "vehicle breakdown", "car won't start", "car wouldn't start", "vehicle broke down", "broken down car", "their car broke down on the way", "car problems on the way", "broken car", "car not starting", "my car would not start"],
         ["Flat tyre", "flat tire", "flat", "puncture", "punctured tyre", "tire puncture", "got a flat tire"],
         ["Accident", "accidents", "an accident", "car accident", "car accidents", "road accident", "road accidents", "crash", "traffic accident", "got into an accident"],
@@ -456,7 +464,8 @@
         ["Family function"],
         ["School", "school work"],
         ["Studying"],
-        ["Waiting for a train"]
+        ["Waiting for a train"],
+        ["Late night", "went to sleep late", "stayed up late", "went to bed late", "was up late"]
       ],
       "deep_cut": [
         ["Railway crossing", "train crossing"],
@@ -494,7 +503,8 @@
         ["Cows blocking the road", "cow on the road", "cattle on the road", "cows on the road"],
         ["Shoe broke", "broken shoe", "broken sandal", "slipper broke"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-birthday": {
     "category": "culture",
@@ -502,7 +512,7 @@
     "prompt": "Name something you associate with birthdays.",
     "answers": {
       "common": [
-        ["Cake", "cakes", "birthday cake", "birthday cakes"],
+        ["Cake", "cakes", "birthday cake", "birthday cakes", "birthday cakes and candles", "cake and candles"],
         ["Candle", "candles", "birthday candle", "birthday candles"],
         ["Gift", "gifts", "present", "presents", "birthday gift", "birthday gifts", "birthday present", "birthday presents"],
         ["Balloon", "balloons", "birthday balloon", "birthday balloons", "party balloons"],
@@ -518,7 +528,7 @@
         ["Sweet", "sweets", "candy", "candies"],
         ["Ice cream"],
         ["Party hat", "party hats", "hat", "hats", "birthday cap", "birthday caps", "cap", "caps"],
-        ["Decoration", "decorations", "decor"],
+        ["Decoration", "decorations", "decor", "party decorations", "birthday decorations", "birthday decor", "party decor"],
         ["Confetti"],
         ["Music"],
         ["Dancing", "dance"],
@@ -575,7 +585,8 @@
         ["Birthday crown", "crown", "crowns"],
         ["Birthday bash"],
         ["Birth", "birth date", "date of birth"],
-        ["Year", "years", "another year"]
+        ["Year", "years", "another year"],
+        ["Party games for kids", "musical chairs"]
       ],
       "deep_cut": [
         ["Zodiac sign", "zodiac signs", "star sign", "star signs"],
@@ -611,7 +622,8 @@
         ["Relighting candles", "trick candles", "magic candles"],
         ["Paper crown from a restaurant", "paper crown"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-hotel": {
     "category": "lifestyle",
@@ -621,7 +633,7 @@
       "common": [
         ["Bed", "beds", "hotel bed", "hotel beds", "double bed", "king size bed", "single bed", "queen size bed", "comfortable bed", "big bed"],
         ["Pillow", "pillows"],
-        ["Towel", "towels", "fresh towels", "clean towels", "bath towels", "bath towel", "hand towel", "hand towels", "white towels"],
+        ["Towel", "towels", "fresh towels", "clean towels", "bath towels", "bath towel", "hand towel", "hand towels", "white towels", "clean towel", "fresh towel", "white towel", "hotel towel", "hotel towels"],
         ["Room", "rooms", "hotel room", "hotel rooms", "bedroom", "bedrooms"],
         ["Bathroom", "bathrooms", "washroom", "washrooms"],
         ["TV", "TVs", "television", "televisions"],
@@ -651,7 +663,7 @@
         ["Window", "windows"],
         ["Door", "doors"],
         ["Key", "keys", "room key", "room keys"],
-        ["Key card", "key cards", "room card", "room cards"],
+        ["Key card", "key cards", "room card", "room cards", "room key card", "room key cards", "hotel key card", "hotel key cards", "hotel card"],
         ["Lobby"],
         ["Lift", "lifts", "elevator", "elevators"],
         ["Receptionist", "receptionists", "staff", "hotel staff"],
@@ -716,7 +728,9 @@
         ["Camera", "cameras", "CCTV"],
         ["Plant", "plants", "flower", "flowers"],
         ["Painting", "paintings", "artwork", "artworks"],
-        ["Suite", "suites"]
+        ["Suite", "suites"],
+        ["Welcome drink", "welcome drinks"],
+        ["Room service tray", "food tray"]
       ],
       "deep_cut": [
         ["Do not disturb sign", "do not disturb signs", "dnd sign", "dnd signs"],
@@ -757,7 +771,8 @@
         ["Trouser press", "pants press"],
         ["Folded towel animal", "towel swan", "towel animals", "towel art"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-bookmark": {
     "category": "literature",
@@ -857,14 +872,14 @@
     "answers": {
       "common": [
         ["Title", "titles", "book title", "book titles", "title of the book", "name of the book", "book name"],
-        ["Author", "authors", "author name", "authors name", "name of the author", "writer", "writers", "writer name"],
-        ["Picture", "pictures", "image", "images", "illustration", "illustrations", "drawing", "drawings", "art", "artwork", "cover art", "design", "designs"],
+        ["Author", "authors", "author name", "authors name", "name of the author", "writer", "writers", "writer name", "writer's name", "writers names", "authors names", "author's full name"],
+        ["Picture", "pictures", "image", "images", "illustration", "illustrations", "drawing", "drawings", "art", "artwork", "cover art", "design", "designs", "cover illustration", "cover photo", "cover image", "cover design", "cover picture"],
         ["Name", "names"],
         ["Text", "word", "words", "writing", "letter", "letters"]
       ],
       "familiar": [
         ["Publisher", "publishers", "publishing house", "publisher name"],
-        ["Logo", "logos"],
+        ["Logo", "logos", "publisher's logo", "publishing company logo", "publisher logo"],
         ["Barcode", "barcodes"],
         ["Price", "prices", "price tag", "price tags"],
         ["Summary", "blurb", "synopsis", "description", "descriptions"],
@@ -906,7 +921,9 @@
         ["Border", "borders"],
         ["Back cover"],
         ["Details about the author", "author bio"],
-        ["Book cover", "jacket"]
+        ["Book cover", "jacket"],
+        ["Book award sticker", "award sticker"],
+        ["Price sticker"]
       ],
       "deep_cut": [
         ["QR code", "QR codes"],
@@ -927,7 +944,8 @@
         ["Illustrator credit", "illustration credit"],
         ["Debossed lettering", "debossing"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-read-spot": {
     "category": "literature",
@@ -1008,7 +1026,8 @@
         ["Treehouse", "in a treehouse"],
         ["Fishing pier", "pier", "dock"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-fairy-place": {
     "category": "literature",
@@ -1016,16 +1035,16 @@
     "prompt": "Name a place you might visit in a fairy tale.",
     "answers": {
       "common": [
-        ["Castle", "castles"],
+        ["Castle", "castles", "enchanted castle", "magic castle", "magical castle", "royal castle", "old castle", "princess castle"],
         ["Forest", "forests", "woods", "woodland", "woodlands"],
-        ["Palace", "palaces"],
+        ["Palace", "palaces", "royal palace", "magic palace"],
         ["Kingdom", "kingdoms"],
         ["Village", "villages"],
         ["Tower", "towers"],
-        ["Cottage", "cottages"]
+        ["Cottage", "cottages", "tiny cottage", "small cottage", "little cottage", "wooden cottage", "cottage in the woods"]
       ],
       "familiar": [
-        ["Magical forest", "enchanted forest", "dark forest"],
+        ["Magical forest", "enchanted forest", "dark forest", "magic forest", "enchanted woodland", "enchanted wood"],
         ["House", "houses"],
         ["Cave", "caves"],
         ["Garden", "gardens"],
@@ -1073,7 +1092,8 @@
         ["Inn", "inns"],
         ["Hill", "hills"],
         ["Road", "roads", "path", "paths"],
-        ["Rabbit hole", "rabbit holes"]
+        ["Rabbit hole", "rabbit holes"],
+        ["Enchanted woods", "magical woods"]
       ],
       "deep_cut": [
         ["Mushroom house", "mushroom houses"],
@@ -1103,7 +1123,8 @@
         ["Bottom of a well", "down a well"],
         ["Floating castle", "castle in the clouds"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-storybook": {
     "category": "literature",
@@ -1111,11 +1132,11 @@
     "prompt": "Name a character you might meet in a fairy tale.",
     "answers": {
       "common": [
-        ["Princess", "princesses"],
-        ["Prince", "princes"],
+        ["Princess", "princesses", "beautiful princess", "pretty princess"],
+        ["Prince", "princes", "handsome prince"],
         ["King", "kings"],
         ["Queen", "queens"],
-        ["Witch", "witches"],
+        ["Witch", "witches", "wicked witch", "evil witch", "old witch", "bad witch", "good witch"],
         ["Fairy", "fairies"],
         ["Dragon", "dragons"],
         ["Wizard", "wizards"],
@@ -1134,7 +1155,7 @@
         ["Goblin", "goblins"],
         ["Ogre", "ogres"],
         ["Unicorn", "unicorns"],
-        ["Frog", "frogs", "frog prince"],
+        ["Frog", "frogs", "frog prince", "talking frog", "magic frog"],
         ["Little Red Riding Hood", "red riding hood"],
         ["Rapunzel"],
         ["Sleeping Beauty", "Aurora"],
@@ -1187,7 +1208,11 @@
         ["Donkey", "donkeys"],
         ["Gnome", "gnomes"],
         ["Pirate", "pirates"],
-        ["Magical mirror", "magic mirror"]
+        ["Magical mirror", "magic mirror"],
+        ["Talking cat"],
+        ["Talking dog"],
+        ["Talking wolf"],
+        ["Talking mirror"]
       ],
       "deep_cut": [
         ["Rumpelstiltskin"],
@@ -1228,7 +1253,8 @@
         ["Fairy queen", "queen of the fairies"],
         ["Magic carpet", "flying carpet"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-reading-material": {
     "category": "literature",
@@ -1241,7 +1267,7 @@
         ["Comic", "comics", "comic strip", "comic strips", "webcomic", "webcomics", "comic books", "comic book"],
         ["Message", "messages", "text", "texts", "text message", "text messages", "sms"],
         ["Email", "emails", "mail"],
-        ["Article", "articles"],
+        ["Article", "articles", "news articles", "news article", "newspaper article", "newspaper articles", "online article", "online articles"],
         ["Sign", "signs", "road sign", "road signs", "street sign", "street signs"],
         ["Book", "books"],
         ["Novel", "novels"]
@@ -1322,7 +1348,9 @@
         ["Palm", "palms"],
         ["Mind", "minds"],
         ["Face", "faces", "facial expression", "facial expressions"],
-        ["Body language"]
+        ["Body language"],
+        ["WhatsApp message thread", "chat history"],
+        ["Comic strip collection"]
       ],
       "deep_cut": [
         ["Terms and conditions"],
@@ -1353,7 +1381,8 @@
         ["Smoke signals", "smoke signal"],
         ["Tracks", "animal tracks", "footprints"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-wedding": {
     "category": "culture",
@@ -1361,7 +1390,7 @@
     "prompt": "Name something you might see at a wedding.",
     "answers": {
       "common": [
-        ["Bride", "brides"],
+        ["Bride", "brides", "beautiful bride", "bride in a wedding dress", "bride in white"],
         ["Groom", "grooms", "bridegroom", "bridegrooms"],
         ["Ring", "rings", "wedding ring", "wedding rings"],
         ["Flower", "flowers", "bouquet", "bouquets"],
@@ -1371,7 +1400,7 @@
         ["Food"]
       ],
       "familiar": [
-        ["Dress", "dresses", "wedding dress", "gown", "gowns"],
+        ["Dress", "dresses", "wedding dress", "gown", "gowns", "wedding gown", "bridal gown", "bridal dress", "white dress", "white wedding dress"],
         ["Suit", "suits", "tuxedo", "tuxedos"],
         ["Sari", "saris", "saree", "sarees"],
         ["Veil", "veils"],
@@ -1437,7 +1466,10 @@
         ["Flower girl", "flower girls"],
         ["Ring bearer", "ring bearers"],
         ["Makeup"],
-        ["Reception", "receptions"]
+        ["Reception", "receptions"],
+        ["Wedding photos", "wedding photo", "photos", "pictures", "photographs", "wedding pictures"],
+        ["Wedding video", "videos"],
+        ["Wedding decorations", "floral decorations"]
       ],
       "deep_cut": [
         ["Decorated arch", "arch"],
@@ -1467,7 +1499,8 @@
         ["Flower cannon", "petal cannon"],
         ["Car with cans", "tin cans on a car", "cans tied to a car"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-gift": {
     "category": "culture",
@@ -1476,8 +1509,8 @@
     "answers": {
       "common": [
         ["Money", "cash"],
-        ["Flower", "flowers", "bouquet", "bouquets"],
-        ["Chocolate", "chocolates"],
+        ["Flower", "flowers", "bouquet", "bouquets", "a bunch of flowers", "bunch of flowers", "bouquet of flowers"],
+        ["Chocolate", "chocolates", "box of chocolates", "box of chocolate", "chocolate box", "chocolate bars"],
         ["Book", "books"],
         ["Toy", "toys"],
         ["Clothes", "clothing"],
@@ -1492,12 +1525,12 @@
         ["Earring", "earrings"],
         ["Bracelet", "bracelets"],
         ["Cake", "cakes"],
-        ["Card", "cards", "greeting card", "greeting cards"],
-        ["Phone", "phones", "mobile phone", "mobile phones", "mobile", "smartphone", "smartphones"],
+        ["Card", "cards", "greeting card", "greeting cards", "birthday card", "birthday cards", "christmas card", "thank you card"],
+        ["Phone", "phones", "mobile phone", "mobile phones", "mobile", "smartphone", "smartphones", "new phone", "new mobile phone", "new smartphone", "iphone", "new iphone"],
         ["Game", "games", "video game", "video games"],
         ["Doll", "dolls"],
         ["Teddy bear", "teddy bears", "stuffed animal", "stuffed animals", "plush toy", "plush toys"],
-        ["Shoe", "shoes", "sneaker", "sneakers"],
+        ["Shoe", "shoes", "sneaker", "sneakers", "pair of shoes", "pair of sneakers", "new shoes", "pair of trainers"],
         ["Bag", "bags", "handbag", "handbags"],
         ["Wallet", "wallets", "purse", "purses"],
         ["Mug", "mugs", "cup", "cups"],
@@ -1578,7 +1611,8 @@
         ["Adopted star", "star certificate", "named star"],
         ["Time capsule", "memory box"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-festival": {
     "category": "culture",
@@ -1587,11 +1621,11 @@
     "answers": {
       "common": [
         ["Celebrate", "celebrating", "celebration"],
-        ["Eat", "eating", "eat food", "feast", "feasting", "eat good food", "eating food"],
+        ["Eat", "eating", "eat food", "feast", "feasting", "eat good food", "eating food", "eat together", "share food", "eat special food", "eat with family", "have a feast", "have a meal together"],
         ["Dance", "dancing"],
         ["Pray", "praying", "worship"],
         ["Decorate", "decorating", "decorations", "decorate the house", "decorate their homes", "decorating the house"],
-        ["Meet family", "family", "family gathering", "spend time with family", "visit family", "meet relatives", "visit relatives"]
+        ["Meet family", "family", "family gathering", "spend time with family", "visit family", "meet relatives", "visit relatives", "visit their family", "visit their relatives", "spend time with their family", "family gatherings"]
       ],
       "familiar": [
         ["Give gifts", "gifts", "exchange gifts", "gifting", "give presents"],
@@ -1599,10 +1633,10 @@
         ["Eat sweets", "sweets", "share sweets", "make sweets"],
         ["Sing", "singing"],
         ["Play music", "music", "listen to music"],
-        ["Watch fireworks", "fireworks", "light fireworks", "burst crackers", "firecrackers", "crackers"],
-        ["Wear new clothes", "buy new clothes", "dress up", "dressing up"],
+        ["Watch fireworks", "fireworks", "light fireworks", "burst crackers", "firecrackers", "crackers", "light firecrackers", "light crackers", "set off fireworks", "set off firecrackers", "burst firecrackers"],
+        ["Wear new clothes", "buy new clothes", "dress up", "dressing up", "buy clothes", "buying clothes", "wear festive clothes", "wearing new clothes"],
         ["Light candles", "candles", "light lamps", "light diyas", "lighting lamps", "diyas"],
-        ["Meet friends", "see friends", "hang out with friends"],
+        ["Meet friends", "see friends", "hang out with friends", "visit friends", "meet their friends"],
         ["Party", "partying"],
         ["Shop", "shopping"],
         ["Have fun", "enjoy"],
@@ -1653,7 +1687,8 @@
         ["Make flower carpets", "flower carpet", "pookalam"],
         ["Paint eggs", "decorate eggs", "paint easter eggs"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-parade": {
     "category": "culture",
@@ -1663,7 +1698,7 @@
       "common": [
         ["Float", "floats", "parade float", "parade floats"],
         ["Band", "bands", "marching band", "marching bands"],
-        ["Flag", "flags"],
+        ["Flag", "flags", "national flags", "national flag", "country flags"],
         ["People", "crowd", "crowds", "spectators"],
         ["Dancer", "dancers", "dancing"],
         ["Balloon", "balloons"]
@@ -1671,7 +1706,7 @@
       "familiar": [
         ["Costume", "costumes", "fancy dress"],
         ["Drum", "drums", "drummer", "drummers"],
-        ["Soldier", "soldiers", "army", "military"],
+        ["Soldier", "soldiers", "army", "military", "marching soldiers", "marching soldier", "military personnel", "army soldiers"],
         ["Car", "cars", "vehicle", "vehicles"],
         ["Horse", "horses"],
         ["Marching", "marchers"],
@@ -1717,7 +1752,8 @@
         ["Performing arts", "acrobats", "acrobat"],
         ["Ribbon", "ribbons"],
         ["Ball", "balls"],
-        ["Marching feet", "boots"]
+        ["Marching feet", "boots"],
+        ["Decorated cars", "decorated vehicles", "decorated trucks"]
       ],
       "deep_cut": [
         ["Bagpipe", "bagpipes"],
@@ -1745,7 +1781,8 @@
         ["Confetti cannon", "confetti cannons"],
         ["Giant puppet", "giant puppets", "puppets"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-concert": {
     "category": "music",
@@ -1754,9 +1791,9 @@
     "answers": {
       "common": [
         ["Singer", "singers", "vocalist", "vocalists"],
-        ["Band", "bands"],
+        ["Band", "bands", "live band", "live bands", "rock band", "rock bands"],
         ["Stage", "stages"],
-        ["Crowd", "crowds", "people", "audience", "fan", "fans"],
+        ["Crowd", "crowds", "people", "audience", "fan", "fans", "huge crowd", "big crowd", "large crowd", "lots of people", "cheering crowd"],
         ["Microphone", "microphones", "mic", "mics", "mike", "mikes"],
         ["Light", "lights", "stage light", "stage lights", "lighting"],
         ["Guitar", "guitars"]
@@ -1812,7 +1849,9 @@
         ["Screaming"],
         ["Mosh pit", "mosh pits"],
         ["Smoke machine", "smoke machines"],
-        ["Strobe light", "strobe lights"]
+        ["Strobe light", "strobe lights"],
+        ["Live music", "live performance"],
+        ["Stage equipment"]
       ],
       "deep_cut": [
         ["Set list", "set lists"],
@@ -1841,7 +1880,8 @@
         ["Cable ramp", "cable protector"],
         ["Crowd barrier water station", "water station", "water refill station"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-play-music": {
     "category": "music",
@@ -2009,7 +2049,8 @@
         ["Skating rink", "ice rink", "roller rink"],
         ["Public fountain", "musical fountain", "dancing fountain"]
       ]
-    }
+    },
+    "version": 2
   },
   "everyday-song-topic": {
     "category": "music",
@@ -2051,7 +2092,7 @@
         ["Home"],
         ["Childhood", "growing up"],
         ["Memories", "memory"],
-        ["Loneliness", "being alone"],
+        ["Loneliness", "being alone", "being lonely", "feeling lonely", "feeling alone"],
         ["Missing someone"],
         ["Anger", "being angry"]
       ],
@@ -2105,7 +2146,9 @@
         ["Baby", "babies"],
         ["Christmas", "holidays"],
         ["Birthday", "birthdays"],
-        ["Celebration", "celebrations"]
+        ["Celebration", "celebrations"],
+        ["Long distance relationships", "long distance relationship"],
+        ["Relationships ending", "end of a relationship"]
       ],
       "deep_cut": [
         ["Train", "trains"],
@@ -2148,6 +2191,831 @@
         ["Homesickness", "missing home"],
         ["A missed train", "missing a train", "missed train"],
         ["Parallel universes", "parallel worlds", "alternate universes"]
+      ]
+    },
+    "version": 2
+  },
+  "everyday-game-pickups": {
+    "category": "gaming",
+    "family": "gameplay",
+    "prompt": "Name something you can pick up in a video game.",
+    "answers": {
+      "common": [
+        ["Coins", "coin", "gold coin", "gold coins", "money", "cash"],
+        ["Gold", "gold bar", "gold bars"],
+        ["Weapon", "Weapons"],
+        ["Health", "health pack", "health packs", "health pickup", "health pickups", "health kit", "health kits", "hp", "healing items", "health boost", "health boosts", "health points"],
+        ["Gem", "Gems", "jewel", "jewels"],
+        ["Key", "Keys"],
+        ["Gun", "Guns", "firearm", "firearms"]
+      ],
+      "familiar": [
+        ["Sword", "Swords"],
+        ["Ammo", "ammunition", "bullet", "bullets"],
+        ["Potion", "Potions"],
+        ["Health potion", "Health potions", "healing potion", "healing potions"],
+        ["Food"],
+        ["Power up", "Power ups", "boost", "boosts"],
+        ["Shield", "Shields"],
+        ["Armour", "armor", "body armour", "body armor", "armor plates"],
+        ["Diamond", "Diamonds"],
+        ["Heart", "Hearts"],
+        ["Star", "Stars"],
+        ["Medkit", "Medkits", "first aid kit", "first aid kits", "medical kit", "medical kits"],
+        ["Treasure", "Treasures", "loot"],
+        ["Extra life", "extra lives", "life", "lives", "1up"],
+        ["Point", "Points", "score"],
+        ["Item", "Items", "object", "objects"],
+        ["Resource", "Resources", "material", "materials"]
+      ],
+      "rare": [
+        ["Wood", "log", "logs"],
+        ["Stone", "Stones", "rock", "rocks"],
+        ["Iron"],
+        ["Ore", "Ores", "metal", "metals"],
+        ["Crystal", "Crystals"],
+        ["Ruby", "rubies"],
+        ["Emerald", "Emeralds"],
+        ["Ring", "Rings"],
+        ["Magic wand", "Magic wands", "wand", "wands"],
+        ["Bow", "Bows"],
+        ["Arrow", "Arrows"],
+        ["Axe", "Axes"],
+        ["Pickaxe", "Pickaxes"],
+        ["Knife", "knives", "dagger", "daggers"],
+        ["Bomb", "Bombs"],
+        ["Grenade", "Grenades"],
+        ["Rocket", "Rockets"],
+        ["Pistol", "Pistols"],
+        ["Rifle", "Rifles"],
+        ["Helmet", "Helmets"],
+        ["Boot", "Boots"],
+        ["Bandage", "Bandages"],
+        ["Water"],
+        ["Apple", "Apples"],
+        ["Fruit", "Fruits"],
+        ["Mushroom", "Mushrooms"],
+        ["Flower", "Flowers"],
+        ["Herb", "Herbs"],
+        ["Plant", "Plants"],
+        ["Meat"],
+        ["Fish"],
+        ["Egg", "Eggs"],
+        ["Candy", "candies"],
+        ["Map", "Maps"],
+        ["Card", "Cards"],
+        ["Note", "Notes", "letter", "letters"],
+        ["Book", "Books"],
+        ["Scroll", "Scrolls"],
+        ["Chest", "Chests", "treasure chest", "treasure chests"],
+        ["Box", "boxes", "crate", "crates", "loot box", "loot boxes", "loot crate", "loot crates", "supply crate", "supply crates"],
+        ["Bag", "Bags", "backpack", "backpacks"],
+        ["Flag", "Flags"],
+        ["Tool", "Tools"],
+        ["Block", "Blocks"],
+        ["Experience", "experience points", "xp", "exp"],
+        ["Mana", "mana potion", "mana potions"],
+        ["Energy", "energy drink", "energy drinks"],
+        ["Speed boost", "Speed boosts"],
+        ["Token", "Tokens"],
+        ["Collectible", "Collectibles", "collectable", "collectables"],
+        ["Skin", "Skins"],
+        ["Costume", "Costumes", "clothes", "outfit", "outfits"],
+        ["Car", "Cars", "vehicle", "vehicles"],
+        ["Ball", "Balls"],
+        ["Brick", "Bricks"],
+        ["Battery", "batteries"],
+        ["Fuel", "gas"],
+        ["Trap", "Traps"],
+        ["Flashlight", "Flashlights", "torch", "torches"]
+      ],
+      "deep_cut": [
+        ["Feather", "Feathers"],
+        ["Bone", "Bones"],
+        ["Dragon egg", "Dragon eggs"],
+        ["Seed", "Seeds"],
+        ["Shell", "Shells"],
+        ["Pearl", "Pearls"],
+        ["Skull", "Skulls"],
+        ["Coin purse", "Coin purses"],
+        ["Blueprint", "Blueprints"],
+        ["Lockpick", "Lockpicks"],
+        ["Rope", "Ropes"],
+        ["Artifact", "Artifacts", "artefact", "artefacts"],
+        ["Keycard", "Keycards"],
+        ["Puzzle piece", "Puzzle pieces"],
+        ["Magic spell", "Magic spells", "spell", "spells"],
+        ["Companion", "Companions", "pet", "pets"],
+        ["Enemy", "enemies"],
+        ["Souls", "soul"],
+        ["Cheese"],
+        ["Chicken", "Chickens"],
+        ["Banana", "Bananas"],
+        ["Honey"],
+        ["Stamina", "stamina potion", "stamina potions"],
+        ["Badge", "Badges"],
+        ["Scrap metal"],
+        ["Redstone"],
+        ["Pokeball", "Pokeballs", "pokéball", "pokéballs"],
+        ["Primogem", "Primogems"],
+        ["Mora"],
+        ["Power orb", "Power orbs", "orb", "orbs"]
+      ],
+      "kodi": [
+        ["Bottle cap", "Bottle caps"],
+        ["Rubber duck", "Rubber ducks"],
+        ["Audio log", "Audio logs", "audio recording", "audio recordings"],
+        ["Golden feather", "Golden feathers"],
+        ["Flaming sword", "Flaming swords"],
+        ["Lost sock", "Lost socks"]
+      ]
+    }
+  },
+  "everyday-game-ruin": {
+    "category": "gaming",
+    "family": "gameplay",
+    "prompt": "Name something that can ruin a game night.",
+    "answers": {
+      "common": [
+        ["Lag", "lagging", "game lag", "high ping", "ping", "lag spikes", "high latency", "laggy internet", "bad ping", "laggy game"],
+        ["Bad internet", "no internet", "internet", "wifi", "bad wifi", "slow internet", "poor connection", "internet issues", "internet goes out", "internet problems", "bad internet connection", "poor internet connection", "no wifi", "slow wifi", "unstable internet", "connection issues", "internet outage", "internet going out", "internet cuts out", "internet disconnecting", "wifi issues", "wifi disconnecting"],
+        ["Power cut", "Power cuts", "power outage", "power outages", "blackout", "blackouts", "no power", "power failure", "electricity cut", "power going out", "power goes out", "losing power", "loss of power", "electricity going out", "electricity going off"],
+        ["Cheating", "cheat", "cheats", "cheater", "cheaters", "someone cheating", "people cheating", "someone cheats", "a cheater", "using cheats"],
+        ["Losing", "loss", "losing the game"],
+        ["Fight", "Fights", "fighting", "argument", "arguments", "arguing", "people fighting", "friends fighting", "people arguing", "an argument", "someone arguing"]
+      ],
+      "familiar": [
+        ["Bad teammates", "bad teammate", "noob", "noobs", "teammates", "bad team"],
+        ["Sore loser", "Sore losers", "bad loser", "bad losers"],
+        ["Rage quitting", "rage quit", "quitting", "someone leaving", "someone rage quitting", "someone quits", "someone quitting", "ragequitters", "rage quitter"],
+        ["Toxic players", "toxic player", "toxicity", "trash talk", "trash talking"],
+        ["Game crash", "game crashes", "crash", "crashing", "game crashing"],
+        ["Disconnect", "disconnection", "getting disconnected", "disconnecting"],
+        ["Bugs", "bug", "glitch", "glitches"],
+        ["Hacker", "Hackers", "hacking"],
+        ["Dead battery", "low battery", "battery dying", "battery runs out"],
+        ["Parents", "parent", "mom", "dad"],
+        ["No snacks", "no food", "running out of snacks"],
+        ["Rain", "bad weather"],
+        ["Boredom", "boring games", "boring game"]
+      ],
+      "rare": [
+        ["Spilled drink", "Spilled drinks", "spilling drinks", "spilling a drink", "spill", "spills"],
+        ["Broken controller", "Broken controllers", "controller not working", "controller broke", "my controller broke", "controller breaking", "controller dies", "controller died", "controller disconnecting"],
+        ["Broken console", "Broken consoles", "console issues"],
+        ["Update", "Updates", "game update", "game updates", "forced update", "forced updates"],
+        ["Server issues", "server down", "servers down", "server crash"],
+        ["Slow downloads", "download", "downloads", "loading time", "loading times"],
+        ["Noise", "loud noise", "loud noises", "loud music"],
+        ["Bad rules", "rules", "rule dispute", "rule disputes", "confusing rules"],
+        ["Missing pieces", "missing piece", "lost pieces"],
+        ["Not enough players", "too few players", "no players"],
+        ["Someone cancelling", "cancellation", "cancellations", "no show", "no shows", "friends cancelling"],
+        ["Bad mood", "Bad moods", "anger", "getting angry"],
+        ["Interruption", "Interruptions", "getting interrupted"],
+        ["Phone call", "Phone calls", "calls"],
+        ["Work", "homework"],
+        ["Exam", "Exams", "school"],
+        ["Sleep", "sleepiness", "tiredness", "being tired"],
+        ["Hunger", "being hungry"],
+        ["Illness", "being sick", "sickness"],
+        ["Injury", "injuries"],
+        ["Bad luck"],
+        ["Bad sportsmanship", "poor sportsmanship"],
+        ["Spoiler", "Spoilers"],
+        ["Distraction", "Distractions", "phone", "phones"],
+        ["Sibling", "Siblings", "brother", "sister"],
+        ["Curfew", "bedtime"],
+        ["Time limit", "Time limits", "running out of time"],
+        ["Emergency", "emergencies"],
+        ["Drunk people", "alcohol"],
+        ["Bullying"],
+        ["Rage"],
+        ["Troll", "Trolls", "trolling"]
+      ],
+      "deep_cut": [
+        ["Missing dice", "lost dice"],
+        ["Lost cards", "missing cards"],
+        ["Broken TV"],
+        ["Overheating", "overheating computer"],
+        ["Slow player", "Slow players", "someone taking too long"],
+        ["Bad matchmaking"],
+        ["Smurf", "Smurfs", "smurfing"],
+        ["Screen peeking", "screen looking"],
+        ["Microphone feedback", "mic echo"],
+        ["Wrong password", "forgotten password"],
+        ["Someone falling asleep"],
+        ["Internet bill"],
+        ["Thunderstorm", "Thunderstorms", "storm", "storms"],
+        ["Mosquito", "Mosquitos", "mosquitoes"],
+        ["Neighbour", "Neighbours", "neighbor", "neighbors", "noise complaint", "noise complaints"]
+      ],
+      "kodi": [
+        ["Pet knocking over the board", "cat on the board"],
+        ["Sticky cards"],
+        ["A missing rulebook", "missing rulebook"],
+        ["Corrupted save", "corrupt save file"]
+      ]
+    }
+  },
+  "everyday-playground": {
+    "category": "gaming",
+    "family": "general",
+    "prompt": "Name a game kids play outside.",
+    "answers": {
+      "common": [
+        ["Tag", "tig", "touch and run"],
+        ["Hide and seek", "hide n seek", "hide & seek"],
+        ["Football", "soccer"],
+        ["Cricket"],
+        ["Catch", "playing catch"],
+        ["Hopscotch"]
+      ],
+      "familiar": [
+        ["Basketball"],
+        ["Badminton"],
+        ["Skipping", "jump rope", "skipping rope", "jumping rope"],
+        ["Dodgeball"],
+        ["Kabaddi", "kabadi"],
+        ["Kho kho"],
+        ["Tennis"],
+        ["Running race", "race", "racing", "running", "races", "running races", "foot race", "foot races", "sprinting"],
+        ["Volleyball"],
+        ["Baseball"],
+        ["Frisbee", "ultimate frisbee"],
+        ["Marbles"],
+        ["Chase", "chasing", "chasey"],
+        ["Red light green light"],
+        ["Tug of war"],
+        ["Freeze tag", "ice and water", "ice water"]
+      ],
+      "rare": [
+        ["Rounders"],
+        ["Kickball"],
+        ["Handball"],
+        ["Softball"],
+        ["Hockey", "field hockey"],
+        ["American football"],
+        ["Rugby"],
+        ["Capture the flag"],
+        ["Four square", "4 square"],
+        ["Blind man's buff", "blind man's bluff", "blindfold tag", "blindfold"],
+        ["Simon says"],
+        ["Duck duck goose"],
+        ["Musical chairs"],
+        ["Red rover"],
+        ["Leapfrog"],
+        ["Water fight", "water balloon fight", "water gun fight"],
+        ["Kite flying", "flying kites", "kites"],
+        ["Cycling", "biking", "bike race"],
+        ["Skating"],
+        ["Relay race", "relay"],
+        ["Sack race"],
+        ["Three legged race"],
+        ["Treasure hunt", "scavenger hunt"],
+        ["Stuck in the mud"],
+        ["Cops and robbers", "police and thief", "thief and police", "chor police"],
+        ["Sharks and minnows"],
+        ["Seven stones", "lagori", "pitthu", "pithoo"],
+        ["Gilli danda", "gully danda"],
+        ["Street cricket", "gully cricket"],
+        ["Throwball"],
+        ["Table tennis", "ping pong"],
+        ["Running and catching", "catch catch"],
+        ["Statue", "statues", "musical statues"],
+        ["Hide and clap"],
+        ["Spinning top", "tops", "pambaram"],
+        ["Lemon and spoon race", "egg and spoon race"],
+        ["Rock paper scissors"],
+        ["Water tag"],
+        ["Snowball fight"],
+        ["Sandcastle building", "building sandcastles"],
+        ["Jacks"]
+      ],
+      "deep_cut": [
+        ["Kick the can"],
+        ["British bulldog"],
+        ["Sardines"],
+        ["Manhunt"],
+        ["Chain tag", "chain game"],
+        ["Shadow tag"],
+        ["Marco Polo"],
+        ["What time is it Mr Wolf", "whats the time mr wolf"],
+        ["Chinese whispers", "telephone"],
+        ["Double dutch"],
+        ["Poison ball"],
+        ["King of the hill"],
+        ["Wall ball"],
+        ["Wiffle ball"],
+        ["Netball"],
+        ["Capture the base"],
+        ["Follow the leader"],
+        ["Obstacle course"],
+        ["Balloon race"],
+        ["Hula hoop", "hula hooping"],
+        ["Ring a ring o roses", "ring around the rosie"],
+        ["London bridge"],
+        ["Carrom"],
+        ["Hide and go seek in the dark", "flashlight tag"]
+      ],
+      "kodi": [
+        ["Mother may I"],
+        ["Ghost in the graveyard"],
+        ["Steal the bacon"],
+        ["Kick the wicket"],
+        ["Dog and the bone", "dog and bone"],
+        ["Four corners"]
+      ]
+    }
+  },
+  "everyday-movie-snack": {
+    "category": "cinema",
+    "family": "screen",
+    "prompt": "Name a snack or drink people have at the movies.",
+    "answers": {
+      "common": [
+        ["Popcorn", "salted popcorn", "butter popcorn", "buttered popcorn", "buttery popcorn", "butter flavored popcorn", "butter flavoured popcorn", "butter salt popcorn", "plain popcorn"],
+        ["Soda", "soft drink", "soft drinks", "fizzy drink", "fizzy drinks", "cold drink", "cold drinks", "pop"],
+        ["Coke", "coca cola", "diet coke", "coke zero"],
+        ["Chips", "potato chips", "crisps"],
+        ["Candy", "candies", "sweets"],
+        ["Chocolate", "Chocolates", "chocolate bar", "chocolate bars"],
+        ["Nachos", "nacho"]
+      ],
+      "familiar": [
+        ["Water", "bottled water", "bottle of water", "water bottle", "water bottles", "mineral water"],
+        ["Pepsi"],
+        ["Sprite"],
+        ["Juice", "fruit juice"],
+        ["Ice cream"],
+        ["Hot dog", "Hot dogs"],
+        ["Pizza", "pizza slice", "pizza slices"],
+        ["Fries", "french fries"],
+        ["Burger", "Burgers", "hamburger", "hamburgers"],
+        ["Samosa", "Samosas"],
+        ["Caramel popcorn", "caramel corn"],
+        ["Cheese popcorn", "cheesy popcorn"],
+        ["Gummy bear", "Gummy bears", "gummies"],
+        ["M and Ms", "m&ms"],
+        ["Skittles"],
+        ["Cookie", "Cookies", "biscuit", "biscuits"]
+      ],
+      "rare": [
+        ["Pretzel", "Pretzels"],
+        ["Nuts", "peanuts"],
+        ["Doritos"],
+        ["Lays"],
+        ["Pringles"],
+        ["Cheetos"],
+        ["Tortilla chips"],
+        ["Sandwich", "sandwiches"],
+        ["Chicken nugget", "Chicken nuggets", "nugget", "nuggets"],
+        ["Fried chicken"],
+        ["Chicken wings", "wings"],
+        ["Puff", "Puffs", "veg puff", "veg puffs", "egg puff", "egg puffs"],
+        ["Spring roll", "Spring rolls"],
+        ["Momo", "Momos"],
+        ["Donut", "Donuts", "doughnut", "doughnuts"],
+        ["Cake", "Cakes"],
+        ["Brownie", "Brownies"],
+        ["Cotton candy", "candy floss"],
+        ["Lollipop", "Lollipops"],
+        ["Gum", "chewing gum"],
+        ["Marshmallow", "Marshmallows"],
+        ["Jelly bean", "Jelly beans"],
+        ["Sour candy", "sour patch kids"],
+        ["Twizzlers"],
+        ["Licorice", "liquorice"],
+        ["KitKat", "KitKats"],
+        ["Snickers"],
+        ["Dairy Milk"],
+        ["Maltesers"],
+        ["Reese's", "peanut butter cups"],
+        ["Slush", "slushie", "slushies", "slushy", "slurpee"],
+        ["Lemonade"],
+        ["Milkshake", "Milkshakes", "shake", "shakes"],
+        ["Coffee"],
+        ["Tea", "chai"],
+        ["Iced tea", "ice tea"],
+        ["Fanta"],
+        ["Mountain Dew"],
+        ["7up", "seven up"],
+        ["Energy drink", "Energy drinks"],
+        ["Beer"],
+        ["Wine"]
+      ],
+      "deep_cut": [
+        ["Kettle corn"],
+        ["Masala popcorn"],
+        ["Chilli popcorn", "spicy popcorn"],
+        ["Cheese ball", "Cheese balls"],
+        ["Onion rings"],
+        ["Garlic bread"],
+        ["Churro", "Churros"],
+        ["Waffle", "Waffles"],
+        ["Trail mix"],
+        ["Fruit", "Fruits", "apple", "apples"],
+        ["Banana chips"],
+        ["Roasted corn", "corn", "sweet corn"],
+        ["Pakora", "Pakoras", "pakoda", "pakodas"],
+        ["Vada pav"],
+        ["Bhel puri"],
+        ["Pani puri"],
+        ["Murukku"],
+        ["Hot chocolate"],
+        ["Cold coffee"],
+        ["Boba", "bubble tea"],
+        ["Coconut water"],
+        ["Smoothie", "Smoothies"],
+        ["Red bull"],
+        ["Ice pop", "Ice pops", "popsicle", "popsicles"]
+      ],
+      "kodi": [
+        ["Chocolate covered raisins", "raisinets"],
+        ["Wasabi peas"],
+        ["Frozen grapes"],
+        ["Pickle", "Pickles"],
+        ["Masala peanuts"]
+      ]
+    }
+  },
+  "everyday-stadium": {
+    "category": "sports",
+    "family": "general",
+    "prompt": "Name something you see in a sports stadium.",
+    "answers": {
+      "common": [
+        ["Fan", "Fans", "crowd", "crowds", "spectator", "spectators", "people", "cheering fans", "supporters", "supporter", "audience"],
+        ["Seat", "Seats", "chair", "chairs", "stands"],
+        ["Player", "Players", "athlete", "athletes", "sportsperson", "sportspeople"],
+        ["Ball", "Balls"],
+        ["Scoreboard", "Scoreboards", "score", "scores"],
+        ["Field", "Fields", "playing field", "pitch", "ground"],
+        ["Grass", "turf"],
+        ["Flag", "Flags", "team flag", "team flags", "national flag", "national flags", "country flags"]
+      ],
+      "familiar": [
+        ["Goal", "Goals", "goalpost", "goalposts"],
+        ["Light", "Lights", "floodlight", "floodlights", "stadium lights"],
+        ["Screen", "Screens", "big screen", "big screens", "giant screen", "giant screens", "jumbotron", "jumbotrons"],
+        ["Team", "Teams"],
+        ["Referee", "Referees", "ref", "refs"],
+        ["Umpire", "Umpires"],
+        ["Coach", "coaches"],
+        ["Jersey", "Jerseys", "uniform", "uniforms", "team jerseys", "team jersey", "player jerseys", "sports jerseys"],
+        ["Banner", "Banners"],
+        ["Cheerleader", "Cheerleaders"],
+        ["Camera", "Cameras"],
+        ["Security", "security guard", "security guards", "guard", "guards"],
+        ["Ticket", "Tickets"],
+        ["Net", "Nets"],
+        ["Bench", "benches"],
+        ["Track", "Tracks", "running track", "running tracks"],
+        ["Food", "snack", "snacks"],
+        ["Water", "water bottle", "water bottles"],
+        ["Vendor", "Vendors", "food stall", "food stalls", "concession stand", "concession stands"]
+      ],
+      "rare": [
+        ["Whistle", "Whistles"],
+        ["Cricket bat", "Cricket bats", "bat", "bats"],
+        ["Wicket", "Wickets", "stump", "stumps"],
+        ["Boundary", "boundaries", "boundary rope"],
+        ["Football", "Footballs", "soccer ball", "soccer balls"],
+        ["Basketball", "Basketballs"],
+        ["Hoop", "Hoops", "basket", "baskets"],
+        ["Court", "Courts"],
+        ["Baseball", "Baseballs"],
+        ["Glove", "Gloves"],
+        ["Helmet", "Helmets"],
+        ["Pad", "Pads"],
+        ["Cap", "Caps", "hat", "hats"],
+        ["Scarf", "Scarfs", "scarves"],
+        ["Shoe", "Shoes", "boot", "boots"],
+        ["Trophy", "trophies", "cup", "cups"],
+        ["Medal", "Medals"],
+        ["Sign", "Signs"],
+        ["Advertisement", "Advertisements", "ad", "ads", "advertising board", "advertising boards"],
+        ["Sponsor", "Sponsors"],
+        ["Commentator", "Commentators", "announcer", "announcers"],
+        ["Microphone", "Microphones", "mic", "mics"],
+        ["Speaker", "Speakers", "loudspeaker", "loudspeakers"],
+        ["Photographer", "Photographers"],
+        ["Reporter", "Reporters", "journalist", "journalists"],
+        ["Mascot", "Mascots"],
+        ["Stairs", "step", "steps"],
+        ["Gate", "Gates", "entrance", "entrances", "exit", "exits"],
+        ["Toilet", "Toilets", "restroom", "restrooms", "bathroom", "bathrooms"],
+        ["Roof", "Roofs"],
+        ["Fence", "Fences"],
+        ["Railings", "railing"],
+        ["Tunnel", "Tunnels"],
+        ["Dugout", "Dugouts"],
+        ["Locker room", "Locker rooms", "changing room", "changing rooms"],
+        ["Clock", "Clocks", "timer", "timers"],
+        ["Drink", "Drinks", "beer"],
+        ["Police", "police officer", "police officers"],
+        ["Ambulance", "Ambulances"],
+        ["Doctor", "Doctors", "medic", "medics"],
+        ["First aid kit", "First aid kits"],
+        ["Fireworks"],
+        ["VIP box", "luxury box"],
+        ["Parking lot", "Parking lots", "car park", "car parks"],
+        ["Bleacher", "Bleachers"],
+        ["Manager", "Managers"]
+      ],
+      "deep_cut": [
+        ["Turnstile", "Turnstiles"],
+        ["Ticket booth", "Ticket booths"],
+        ["Corner flag", "Corner flags"],
+        ["Penalty box"],
+        ["Goal line", "Goal lines"],
+        ["White line", "White lines", "field markings"],
+        ["Chalk", "Chalks"],
+        ["Sprinkler", "Sprinklers"],
+        ["Stretcher", "Stretchers"],
+        ["Ball boy", "Ball boys", "ball girl", "ball girls", "ball kid", "ball kids"],
+        ["Substitute", "Substitutes"],
+        ["Press box"],
+        ["Replay", "Replays", "instant replay"],
+        ["Drone", "Drones"],
+        ["Confetti"],
+        ["Drum", "Drums"],
+        ["Trumpet", "Trumpets"],
+        ["Vuvuzela", "Vuvuzelas"],
+        ["Foam finger", "Foam fingers"],
+        ["Hot dog", "Hot dogs"],
+        ["Popcorn"],
+        ["Nachos"],
+        ["Water cooler", "Water coolers"],
+        ["Beer cup", "Beer cups"],
+        ["Face paint"],
+        ["Pavilion", "Pavilions"],
+        ["Podium", "Podiums"]
+      ],
+      "kodi": [
+        ["Photo finish camera", "Photo finish cameras"],
+        ["Groundskeeper", "Groundskeepers", "groundsman"],
+        ["Pitch cover", "Pitch covers"],
+        ["Pitch invader", "Pitch invaders", "streaker", "streakers"],
+        ["Kiss cam", "Kiss cams"]
+      ]
+    }
+  },
+  "everyday-garden": {
+    "category": "nature",
+    "family": "garden",
+    "prompt": "Name something you might find in a garden.",
+    "answers": {
+      "common": [
+        ["Flower", "Flowers"],
+        ["Plant", "Plants"],
+        ["Tree", "Trees"],
+        ["Grass", "lawn", "lawns"],
+        ["Soil", "dirt", "earth"],
+        ["Leaf", "leaves"],
+        ["Rose", "Roses"],
+        ["Butterfly", "butterflies"],
+        ["Bee", "Bees"]
+      ],
+      "familiar": [
+        ["Worm", "Worms", "earthworm", "earthworms"],
+        ["Insect", "Insects", "bug", "bugs"],
+        ["Ant", "Ants"],
+        ["Bird", "Birds"],
+        ["Bush", "bushes", "shrub", "shrubs"],
+        ["Pot", "Pots", "flower pot", "flower pots", "plant pot", "plant pots"],
+        ["Water"],
+        ["Rock", "Rocks", "stone", "stones"],
+        ["Vegetable", "Vegetables", "veggies"],
+        ["Fruit", "Fruits"],
+        ["Weed", "Weeds"],
+        ["Seed", "Seeds"],
+        ["Fence", "Fences"],
+        ["Bench", "benches"],
+        ["Hose", "Hoses", "garden hose", "garden hoses"],
+        ["Watering can", "Watering cans"],
+        ["Snail", "Snails"],
+        ["Spider", "Spiders"],
+        ["Frog", "Frogs"]
+      ],
+      "rare": [
+        ["Ladybug", "Ladybugs", "ladybird", "ladybirds"],
+        ["Beetle", "Beetles"],
+        ["Caterpillar", "Caterpillars"],
+        ["Mosquito", "mosquitoes"],
+        ["Fly", "flies"],
+        ["Dragonfly", "dragonflies"],
+        ["Moth", "Moths"],
+        ["Grasshopper", "Grasshoppers"],
+        ["Cricket", "Crickets"],
+        ["Wasp", "Wasps"],
+        ["Slug", "Slugs"],
+        ["Snake", "Snakes"],
+        ["Lizard", "Lizards"],
+        ["Rabbit", "Rabbits", "bunny"],
+        ["Squirrel", "Squirrels"],
+        ["Cat", "Cats"],
+        ["Dog", "Dogs"],
+        ["Hedgehog", "Hedgehogs"],
+        ["Mushroom", "Mushrooms"],
+        ["Moss"],
+        ["Vine", "Vines", "creeper", "creepers"],
+        ["Cactus", "cacti"],
+        ["Fern", "Ferns"],
+        ["Herb", "Herbs"],
+        ["Mint"],
+        ["Basil", "tulsi"],
+        ["Tomato", "tomatoes"],
+        ["Carrot", "Carrots"],
+        ["Chilli", "Chillis", "chili", "chilis", "chillies"],
+        ["Sunflower", "Sunflowers"],
+        ["Daisy", "daisies"],
+        ["Tulip", "Tulips"],
+        ["Lily", "lilies"],
+        ["Jasmine"],
+        ["Marigold", "Marigolds"],
+        ["Lotus"],
+        ["Hibiscus"],
+        ["Orchid", "Orchids"],
+        ["Lavender"],
+        ["Thorn", "Thorns"],
+        ["Branch", "branches"],
+        ["Root", "Roots"],
+        ["Mud"],
+        ["Pebble", "Pebbles"],
+        ["Sand"],
+        ["Compost"],
+        ["Fertilizer", "fertiliser"],
+        ["Shovel", "Shovels"],
+        ["Spade", "Spades"],
+        ["Rake", "Rakes"],
+        ["Garden tools", "tool", "tools"],
+        ["Glove", "Gloves", "gardening gloves"],
+        ["Sprinkler", "Sprinklers"],
+        ["Lawn mower", "Lawn mowers"],
+        ["Chair", "Chairs"],
+        ["Table", "Tables"],
+        ["Swing", "Swings"],
+        ["Pond", "Ponds"],
+        ["Fountain", "Fountains"],
+        ["Path", "Paths", "walkway", "walkways"],
+        ["Gate", "Gates"],
+        ["Nest", "Nests", "bird nest", "bird nests"],
+        ["Birdhouse", "Birdhouses"],
+        ["Bird bath", "Bird baths"],
+        ["Garden gnome", "Garden gnomes", "gnome", "gnomes"]
+      ],
+      "deep_cut": [
+        ["Wheelbarrow", "Wheelbarrows"],
+        ["Trowel", "Trowels"],
+        ["Shears", "pruning shears"],
+        ["Hoe", "Hoes"],
+        ["Mulch"],
+        ["Shed", "Sheds", "garden shed", "garden sheds"],
+        ["Greenhouse", "Greenhouses"],
+        ["Trellis"],
+        ["Arbour", "arbor"],
+        ["Pergola", "Pergolas"],
+        ["Statue", "Statues"],
+        ["Wind chime", "Wind chimes"],
+        ["Stepping stone", "Stepping stones"],
+        ["Bird feeder", "Bird feeders"],
+        ["Hammock", "Hammocks"],
+        ["Scarecrow", "Scarecrows"],
+        ["Raised bed", "Raised beds", "flower bed", "flower beds"],
+        ["Water lily"],
+        ["Waterfall", "Waterfalls"],
+        ["Hedge", "Hedges"],
+        ["Seedling", "Seedlings"],
+        ["Worm castings"],
+        ["Spider web", "Spider webs", "cobweb", "cobwebs"],
+        ["Butterfly egg", "Butterfly eggs"],
+        ["Pollen"],
+        ["Dew", "dewdrop", "dewdrops"],
+        ["Beehive", "Beehives"],
+        ["Toad", "Toads"],
+        ["Millipede", "Millipedes"],
+        ["Centipede", "Centipedes"]
+      ],
+      "kodi": [
+        ["Sundial", "Sundials"],
+        ["Rain gauge", "Rain gauges"],
+        ["Compost thermometer", "Compost thermometers"],
+        ["Insect hotel", "Insect hotels", "bug hotel", "bug hotels"],
+        ["Worm bin", "Worm bins", "worm farm", "worm farms"]
+      ]
+    }
+  },
+  "everyday-electric": {
+    "category": "science",
+    "family": "home",
+    "prompt": "Name something at home that runs on electricity.",
+    "answers": {
+      "common": [
+        ["Fan", "Fans", "ceiling fan", "ceiling fans"],
+        ["Light", "Lights", "bulb", "bulbs", "light bulb", "light bulbs", "lamp", "lamps"],
+        ["TV", "TVs", "television", "televisions"],
+        ["Fridge", "Fridges", "refrigerator", "refrigerators"],
+        ["Phone", "Phones", "mobile phone", "mobile phones", "mobile", "smartphone", "smartphones", "cell phone", "cell phones"],
+        ["Computer", "Computers", "PC", "PCs", "desktop", "desktops"],
+        ["Air conditioner", "Air conditioners", "AC", "air conditioning", "aircon"],
+        ["Washing machine", "Washing machines", "washer", "washers"]
+      ],
+      "familiar": [
+        ["Microwave", "Microwaves", "microwave oven", "microwave ovens"],
+        ["Laptop", "Laptops"],
+        ["Charger", "Chargers", "phone charger", "phone chargers"],
+        ["Iron", "Irons", "electric iron", "electric irons"],
+        ["Kettle", "Kettles", "electric kettle", "electric kettles"],
+        ["Oven", "Ovens", "electric oven", "electric ovens"],
+        ["Vacuum cleaner", "Vacuum cleaners", "vacuum", "vacuums", "hoover"],
+        ["Water heater", "Water heaters", "geyser", "geysers"],
+        ["Heater", "Heaters", "room heater", "room heaters"],
+        ["Toaster", "Toasters"],
+        ["Blender", "Blenders", "mixer", "mixers", "mixer grinder", "mixer grinders", "mixie", "mixies"],
+        ["Hair dryer", "Hair dryers", "blow dryer", "blow dryers"],
+        ["WiFi router", "WiFi routers", "router", "routers", "modem", "modems", "wifi"],
+        ["Speaker", "Speakers"],
+        ["Clock", "Clocks", "alarm clock", "alarm clocks"]
+      ],
+      "rare": [
+        ["Dishwasher", "Dishwashers"],
+        ["Dryer", "Dryers", "clothes dryer", "clothes dryers"],
+        ["Coffee maker", "Coffee makers", "coffee machine", "coffee machines"],
+        ["Rice cooker", "Rice cookers", "electric cooker", "electric cookers"],
+        ["Stove", "Stoves", "electric stove", "electric stoves", "induction stove", "induction stoves", "induction cooker", "induction cookers", "cooktop", "cooktops"],
+        ["Air fryer", "Air fryers"],
+        ["Food processor", "Food processors"],
+        ["Grinder", "Grinders", "wet grinder", "wet grinders"],
+        ["Juicer", "Juicers"],
+        ["Freezer", "Freezers"],
+        ["Water purifier", "Water purifiers", "water filter", "water filters"],
+        ["Water pump", "Water pumps", "motor", "motors"],
+        ["Air cooler", "Air coolers", "cooler", "coolers"],
+        ["Air purifier", "Air purifiers"],
+        ["Humidifier", "Humidifiers"],
+        ["Exhaust fan", "Exhaust fans"],
+        ["Tube light", "Tube lights"],
+        ["LED", "LEDs", "LED light", "LED lights"],
+        ["Night light", "Night lights"],
+        ["Torch", "torches", "flashlight", "flashlights"],
+        ["Radio", "Radios"],
+        ["Music system", "Music systems", "stereo", "stereos"],
+        ["Headphones", "earphones", "earbuds"],
+        ["Game console", "Game consoles", "gaming console", "gaming consoles", "PlayStation", "PlayStations", "Xbox", "PS5", "PS4"],
+        ["Tablet", "Tablets", "iPad", "iPads"],
+        ["Monitor", "Monitors"],
+        ["Printer", "Printers"],
+        ["Keyboard", "Keyboards"],
+        ["Mouse", "mice"],
+        ["Doorbell", "Doorbells"],
+        ["Camera", "Cameras", "CCTV"],
+        ["Electric toothbrush", "toothbrush"],
+        ["Shaver", "Shavers", "trimmer", "trimmers"],
+        ["Hair straightener", "Hair straighteners"],
+        ["Electric blanket", "Electric blankets"],
+        ["Sewing machine", "Sewing machines"],
+        ["Extension cord", "Extension cords", "power strip", "power strips"],
+        ["Battery charger", "Battery chargers"],
+        ["Inverter", "Inverters"],
+        ["Smart watch", "smart watches", "watch", "watches"],
+        ["Door lock", "Door locks", "smart lock", "smart locks"],
+        ["Projector", "Projectors"],
+        ["DVD player", "DVD players"],
+        ["Remote", "Remotes", "remote control", "remote controls"]
+      ],
+      "deep_cut": [
+        ["Aquarium pump", "Aquarium pumps", "fish tank", "fish tanks", "aquarium", "aquariums"],
+        ["Water dispenser", "Water dispensers"],
+        ["Treadmill", "Treadmills"],
+        ["Massage chair", "Massage chairs"],
+        ["Electric piano", "Electric pianos"],
+        ["Guitar amp", "Guitar amps", "amplifier", "amplifiers"],
+        ["Christmas lights", "fairy lights"],
+        ["Mosquito repellent", "mosquito bat", "mosquito bats", "bug zapper", "bug zappers"],
+        ["Security system", "Security systems", "alarm", "alarms"],
+        ["Smoke detector", "Smoke detectors"],
+        ["Electric razor", "Electric razors"],
+        ["Robot vacuum", "Robot vacuums", "roomba"],
+        ["Smart speaker", "Smart speakers", "Alexa"],
+        ["Hair clipper", "Hair clippers"],
+        ["Garbage disposal"],
+        ["Electric gate", "Electric gates", "garage door opener", "garage door openers"],
+        ["Sandwich maker", "Sandwich makers"],
+        ["Electric grill", "Electric grills"],
+        ["Waffle maker", "Waffle makers"],
+        ["Popcorn maker", "Popcorn makers"],
+        ["Food dehydrator", "Food dehydrators"],
+        ["Air freshener", "Air fresheners"],
+        ["Electric car", "Electric cars", "EV"],
+        ["Power bank", "Power banks"]
+      ],
+      "kodi": [
+        ["Heated towel rack", "Heated towel racks"],
+        ["Electric curtain", "Electric curtains", "motorized blinds"],
+        ["Pet fountain", "Pet fountains", "cat fountain", "cat fountains"],
+        ["Bread maker", "Bread makers"],
+        ["Automatic soap dispenser", "Automatic soap dispensers"]
       ]
     }
   }

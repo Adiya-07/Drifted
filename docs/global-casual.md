@@ -5,51 +5,60 @@ existing curated groups. The full catalog stays available for audits, existing
 answer checks and historical review. A generated question only enters play
 after an editor adds its ID, family and display text to the menu.
 
-The selection has 207 prompts before Daily reservations. The test date holds
+The selection has 214 prompts before Daily reservations. The test date holds
 back seven, including the expanded music genre question when its equivalent
 is reserved. These numbers describe Global Explore only.
 
 | Theme | Prompts |
 |---|---:|
 | Food | 22 |
-| Cinema | 14 |
+| Cinema | 15 |
 | Music | 14 |
 | Geography | 28 |
-| Nature | 14 |
-| Sports | 14 |
-| Science | 14 |
+| Nature | 15 |
+| Sports | 15 |
+| Science | 15 |
 | Lifestyle | 24 |
 | Culture | 14 |
 | Language | 22 |
-| Gaming | 13 |
+| Gaming | 16 |
 | Literature | 14 |
 
 Keep the first guess familiar. Avoid prompts requiring knowledge of a source
 catalog, a technical subcategory or more than one simultaneous constraint.
 Keep the question as specific as its answers require. Review a whole
-seven-question round. Literature, Culture and Music now have two full rounds
-each when all prompts are available. Daily reservations can shorten a rotation.
+seven-question round. Each theme now has at least two full rounds when all prompts are available. Daily reservations can shorten a rotation.
 
 ## Everyday prompts
 
-The 20 original prompts in data/global-content/everyday.json include five
+The 27 original prompts in data/global-content/everyday.json include five
 everyday life questions, five celebration and tradition questions, six
-reading and story questions, and four music questions. Each row starts with
+reading and story questions, four music questions, three gaming questions
+and one each for Cinema, Science, Sports and Nature. Each row starts with
 the display answer followed by accepted variants. Variants share an answer
-ID and a provisional editorial tier. The catalog contains 1,812 memberships
-and 3,244 additional labels for these questions. No player counts were
+ID and a provisional editorial tier. The catalog contains 2,544 memberships
+and 4,596 additional labels for these questions. No player counts were
 generated. Avoid treating editorial tiers as measured player frequency.
 
 The matcher accepts one leading article or possessive on these questions
 only when the rest of the input is a complete listed label. For example,
-“a pencil” resolves to “Pencil” and “not a pencil” does not. Other wordings
-must be added explicitly. Open-ended questions can still miss valid guesses.
+“a pencil” resolves to “Pencil” and “not a pencil” does not. Location prompts can recognize “in the park” as “park”.
+The lateness prompt accepts phrases such as “because I missed the train”.
+The playground prompt accepts “a game of catch”. These shortcuts apply
+only to their specific questions and never discard a negation. Open-ended questions can still miss valid guesses.
 
 The first editorial run matched 144 of 160 positives. The six requested
 prompts had 15 cases each, and each additional prompt had five. After
 repairs these guesses and 20 negative controls became a regression fixture
 in tests/fixtures/everyday_guesses.tsv. Run python -m unittest tests.test_everyday
 to check the fixture, unique labels, scores and scope.
+
+A follow-up editorial check found 46 of 80 valid guesses on the original
+20 prompts and 76 of 84 on the seven additions. After the first repairs,
+a separate wording check matched 97 of 108 valid guesses and directly
+accepted none of 27 negative examples. All 11 misses were then addressed.
+The fixture includes the distinct positive examples for future regression
+testing. These are small editorial samples, not blind player measurements.
 
 Board games, card games and game genres appear in Gaming. Sports equipment
 appears in Sports. Fairy tales, epics and mythology appear in Literature.
