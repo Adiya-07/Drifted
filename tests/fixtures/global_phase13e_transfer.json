@@ -1,0 +1,186 @@
+{
+  "description": "Targeted broad-category transfer test. Same developer, no independent adjudication. Frozen before reviewing child answers.",
+  "question_ids": "full",
+  "groups": [
+    [
+      "p4-birds",
+      [
+        "barn owl",
+        "golden eagle",
+        "peregrine falcon",
+        "scarlet macaw",
+        "snowy owl"
+      ],
+      [
+        "bat",
+        "flying squirrel",
+        "dragonfly"
+      ]
+    ],
+    [
+      "p4-insects",
+      [
+        "honey bee",
+        "monarch butterfly",
+        "fire ant",
+        "dung beetle",
+        "fruit fly"
+      ],
+      [
+        "spider",
+        "tick",
+        "centipede"
+      ]
+    ],
+    [
+      "p4-reptiles",
+      [
+        "king cobra",
+        "green iguana",
+        "Komodo dragon",
+        "garter snake",
+        "boa constrictor"
+      ],
+      [
+        "salamander",
+        "toad",
+        "eel"
+      ]
+    ],
+    [
+      "p4-wild-mammals",
+      [
+        "red deer",
+        "sperm whale",
+        "bottlenose dolphin",
+        "red kangaroo",
+        "howler monkey"
+      ],
+      [
+        "chicken",
+        "Holstein cow",
+        "budgie"
+      ]
+    ],
+    [
+      "casual-clothing",
+      [
+        "pencil skirt",
+        "wrap dress",
+        "bomber jacket",
+        "evening gown",
+        "trench coat"
+      ],
+      [
+        "wardrobe",
+        "umbrella",
+        "clothes hanger"
+      ]
+    ],
+    [
+      "casual-footwear-types",
+      [
+        "loafer",
+        "ballet flat",
+        "derby shoe",
+        "Oxford shoe",
+        "moccasin"
+      ],
+      [
+        "shoelace",
+        "anklet",
+        "doormat"
+      ]
+    ],
+    [
+      "p4-headwear",
+      [
+        "bowler hat",
+        "sun hat",
+        "beret",
+        "fedora",
+        "cowboy hat"
+      ],
+      [
+        "belt",
+        "scarf pin",
+        "sunglasses"
+      ]
+    ],
+    [
+      "global12-food-dessert",
+      [
+        "cheesecake",
+        "rice pudding",
+        "apple pie",
+        "sorbet",
+        "tiramisu"
+      ],
+      [
+        "omelette",
+        "mustard",
+        "beef stew"
+      ]
+    ],
+    [
+      "global12-food-seafood",
+      [
+        "shrimp",
+        "lobster",
+        "oyster",
+        "scallop",
+        "squid"
+      ],
+      [
+        "pork",
+        "tofu",
+        "potato"
+      ]
+    ],
+    [
+      "global12-food-meat",
+      [
+        "duck",
+        "turkey",
+        "quail",
+        "venison",
+        "chicken"
+      ],
+      [
+        "eggplant",
+        "carrot",
+        "pasta"
+      ]
+    ],
+    [
+      "global-culture-languages",
+      [
+        "Tamil",
+        "Tulu",
+        "Bhojpuri",
+        "Santali",
+        "Ladino"
+      ],
+      [
+        "JavaScript",
+        "Python",
+        "HTML"
+      ]
+    ],
+    [
+      "global-culture-sign-languages",
+      [
+        "Irish Sign Language",
+        "Korean Sign Language",
+        "Thai Sign Language",
+        "Indian Sign Language",
+        "Mexican Sign Language"
+      ],
+      [
+        "Morse code",
+        "Braille",
+        "Semaphore"
+      ]
+    ]
+  ]
+}

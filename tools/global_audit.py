@@ -16,7 +16,7 @@ BOUNDED_SMALL_BANKS = {
 }
 
 
-def runtime_catalog(beta_data):
+def runtime_catalog(beta_data, *, expansion=True):
     catalog=build_catalog(beta_data)
     mapping=pools.load(beta_data,catalog)
     if mapping is None:
@@ -24,6 +24,9 @@ def runtime_catalog(beta_data):
     explore_aliases.apply(catalog)
     mapping=explore_challenges.extend(catalog,mapping)
     mapping=global_content.extend(catalog,mapping)
+    if expansion:
+        from engine import global_expansion
+        global_expansion.apply(catalog, mapping)
     return catalog,mapping
 
 

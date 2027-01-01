@@ -90,6 +90,7 @@ def main():
     group.add_argument("--phase13b-holdout",action="store_true",help="Evaluate the frozen Phase 13B pre-repair editorial holdout")
     group.add_argument("--phase13c-holdout",action="store_true",help="Evaluate the frozen Phase 13C pre-repair editorial holdout")
     group.add_argument("--phase13d-holdout",action="store_true",help="Evaluate the frozen Phase 13D full-runtime editorial holdout")
+    group.add_argument("--phase13e-transfer",action="store_true",help="Evaluate the targeted expansion fixture")
     parser.add_argument("--beta-data",type=Path,help="Use the actual Global Explore catalog, not the packed candidate view")
     args = parser.parse_args()
     fixture = FIXTURE.with_name("global_content_fresh.json") if args.fresh else FIXTURE
@@ -100,6 +101,9 @@ def main():
     if args.phase13d_holdout:
         fixture=FIXTURE.with_name("global_phase13d_holdout.json")
         if not args.beta_data:parser.error("--phase13d-holdout requires --beta-data")
+    if args.phase13e_transfer:
+        fixture=FIXTURE.with_name("global_phase13e_transfer.json")
+        if not args.beta_data:parser.error("--phase13e-transfer requires --beta-data")
     probes=list(cases(fixture))
     if args.beta_data:
         from tools.global_audit import runtime_catalog
@@ -108,7 +112,7 @@ def main():
         questions=list(selected_questions(catalog,mapping).values())
         available={q["id"] for q in questions}
         inactive=sorted({qid for qid,_,_ in probes if qid not in available})
-        if (args.phase13c_holdout or args.phase13d_holdout) and inactive:
+        if (args.phase13c_holdout or args.phase13d_holdout or args.phase13e_transfer) and inactive:
             raise ValueError(f"Frozen holdout prompts no longer active: {inactive}")
         report=evaluate(questions,[probe for probe in probes if probe[0] in available])
         report["excluded_inactive_questions"]=inactive

@@ -15,6 +15,16 @@ from engine.sessions import DEFAULT_LIMITS
 # Regression checks for known reviewed additions and removed memberships.
 # This list is not a fresh coverage benchmark.
 CHECKS = [
+    ("nature-bat", "Aba Horseshoe Bat", True),
+    ("nature-bat", "Abert's Squirrel", False),
+    ("nature-rodent", "Abert's Squirrel", True),
+    ("nature-ape", "Agile Gibbon", True),
+    ("nature-monkey", "Agile Gibbon", False),
+    ("nature-deer", "Annamite Muntjac", True),
+    ("nature-pinniped", "Baikal Seal", True),
+    ("nature-feline", "African Golden Cat", True),
+    ("food-dessert", "Black Forest cake", True),
+    ("food-dessert", "kidney pie", False),
     ("food-breakfast", "pancakes", True),
     ("nature-cephalopod", "vampire squid", True),
     ("nature-dolphin", "Risso's dolphin", True),

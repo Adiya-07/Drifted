@@ -16,9 +16,9 @@ def _load():
     return data["questions"]
 
 def for_question(question):
-    # Only server-generated Explore challenges have this field. They inherit
-    # an identified parent's estimate without borrowing its observed counts.
-    if question["id"].startswith(("challenge-", "global12-")) and "explore_tiers" in question:
+    # Expanded beta prompts and generated Explore challenges carry
+    # provisional estimates separately from observed counts.
+    if (question.get("expanded_beta") or question["id"].startswith(("challenge-", "global12-"))) and "explore_tiers" in question:
         return familiarity.ExploreTiers(question["explore_tiers"])
     entry = _load().get(question["id"])
     if entry is None or entry["question_version"] != question["version"]:
