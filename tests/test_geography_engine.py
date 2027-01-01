@@ -27,7 +27,7 @@ class GeographyTests(unittest.TestCase):
     def test_coverage_and_isolation(self):
         self.assertEqual(set(self.countries), ISO)
         self.assertEqual(set(self.places), ISO)
-        self.assertEqual(len(self.q), 201)
+        self.assertEqual(len(self.q), 265)
         self.assertEqual(set(self.mapping.values()), {'global'})
         self.assertTrue(all(q['review_only'] for q in self.q.values()))
         self.assertFalse(audit(self.catalog, self.mapping)['issues'])

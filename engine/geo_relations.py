@@ -1,4 +1,5 @@
 """Reviewed relationships and composable predicates over the Geography snapshot."""
+from collections import Counter
 from dataclasses import dataclass
 from typing import Callable
 
@@ -226,6 +227,79 @@ def additional_rules(countries, Rule):
         yield Rule('currencies-' + key, 'currency-names',
                    f'Name a currency listed for {label} (full name or code).',
                    CURRENCY, cond.test, 'currency', cond.evidence, cond.population)
+
+    for symbol in ('crescent', 'cross', 'sun', 'star'):
+        cond = Condition(lambda x,s=symbol: x['star'] if s == 'star' else s in x['symbols'],
+                         (FACTBOOK,))
+        yield make('flag-symbol-' + symbol, 'flags',
+                   f'whose archived flag description features a {symbol}', cond,
+                   'Includes named emblem details and Union Jack crosses. The Southern Cross '
+                   'constellation alone does not count as a cross. Uses the archived Afghan tricolour.')
+
+    # Both land borders and currency listings use the same fixed roster.
+    counts = Counter(c for x in countries.values() for c in x['currencies'].keys())
+    shared = {c for c,n in counts.items() if n > 1}
+    multiple = Condition(lambda x: len(x['currencies']) > 1)
+    matching = Condition(lambda x: any(x['currencies'].keys() & countries[b]['currencies'].keys()
+                                       for b in x['borders']))
+    yield make('multiple-currencies', 'currencies', 'with several listed currencies', multiple, CURRENCY)
+    yield make('currency-neighbour', 'currencies', 'sharing a listed currency with a land neighbour',
+               matching, CURRENCY + ' Both countries must be in the 195-state roster.')
+    yield make('currency-shared', 'currencies', 'with a currency listed for another country too',
+               Condition(lambda x: bool(shared & x['currencies'].keys())), CURRENCY)
+    yield Rule('currency-shared-names', 'currency-names',
+               'Name a currency listed for at least two countries (full name or code).',
+               CURRENCY, lambda _: True, 'currency', currency_codes=frozenset(shared))
+
+    north_america = regions['North America'].test
+    south_america = regions['South America'].test
+    america = Condition(lambda x: north_america(x) or south_america(x), (FACTBOOK,))
+    pacific = america & Condition(lambda x: x['pacific'])
+    yield make('pacific-americas', 'ocean', 'in the Americas with a Pacific coast', pacific,
+               'Includes the Gulf of Fonseca. Uses the archived location description.')
+    yield make('pacific-americas-seats', 'seat-ocean', 'in the Americas with a Pacific coast', pacific,
+               'The seat itself can be inland. Includes the Gulf of Fonseca.', True)
+    for language in ('Spanish', 'English'):
+        cond = america & Condition(lambda x,l=language: x['first_language'] == l)
+        label = f'in the Americas where {language} is listed first in the World Factbook language entry'
+        scope = 'Includes the Caribbean. Archive order is independent of legal status.'
+        key = 'first-' + language.lower()
+        yield make(key, 'languages', label, cond, scope)
+        yield make('seats-' + key, 'seat-languages', label, cond, scope, True)
+        if language == 'Spanish':
+            yield make('pacific-spanish', 'languages', 'in the Americas with a Pacific coast and Spanish '
+                       'listed first in the World Factbook language entry', cond & pacific, scope)
+    for language in ('Arabic', 'French'):
+        cond = africa & Condition(lambda x,l=language: l in x['official'], (FACTBOOK,))
+        label = f'in Africa where the archived World Factbook lists {language} as official'
+        scope = 'Uses explicit official labels in the archived profile. Language laws can change.'
+        key = 'official-africa-' + language.lower()
+        yield make(key, 'official-language', label, cond, scope)
+        yield make('seats-' + key, 'seat-official-language', label, cond, scope, True)
+
+    scope = 'Land neighbours in the 195-country roster. Overseas territories are separate.'
+    for code in 'AF AT BF CD CF CM DZ ET GN HU IQ IR IT LY ML MZ NE PL RS SA SD SS TD TR TZ UA ZM'.split():
+        name = countries[code]['name']
+        if code in ('CD', 'CF'):
+            name = 'the ' + name
+        yield make('next-to-' + code.lower(), 'adjacent', 'sharing a land border with ' + name,
+                   Condition(lambda x,c=code: c in x['borders']), scope)
+    for codes in ('CN IN UZ', 'MZ NA ZM'):
+        group = frozenset(codes.split())
+        a,b,c = (countries[k]['name'] for k in codes.split())
+        yield make('two-of-' + codes.lower().replace(' ', '-'), 'border-group',
+                   f'bordering at least two of {a}, {b} and {c}',
+                   Condition(lambda x,g=group: len(g.intersection(x['borders'])) >= 2), scope)
+    for key, group, description in [
+        ('eu', eu, 'the EU'), ('nato', related['nato'], 'NATO at the end of 2024'),
+        ('inland', inland, 'the landlocked group'),
+    ]:
+        neighbours = {k for k,x in countries.items() if group.test(x)}
+        cond = Condition(lambda x,g=neighbours: len(g.intersection(x['borders'])) >= 2,
+                         group.evidence)
+        label = ('with at least two landlocked neighbours' if key == 'inland'
+                 else 'with at least two land neighbours in ' + description)
+        yield make('neighbours-' + key, 'border-group', label, cond, scope)
 
 
 def palette(row):

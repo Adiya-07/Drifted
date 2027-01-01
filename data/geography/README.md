@@ -38,8 +38,8 @@ questions together when refreshing the snapshot.
 [facts.json](facts.json) extends the ODbL country table with reference coordinates,
 currencies and EU/EEA membership from the same mledoze snapshot. The
 [World Factbook archive](https://github.com/factbook/factbook.json/tree/144d6977b2b01ac1cbd220de754c0a005616760b)
-(CC0-1.0) supplies flag descriptions, dated African independence entries and
-an African Portuguese-language cross-check. Each ref identifies the profile.
+(CC0-1.0) supplies flag descriptions, dated African independence entries, selected African
+official-language labels, and location and language entries for the Americas. Each ref identifies the profile.
 The Palestinian flag entry uses [Al-Quds University, page 18](https://www.alquds.edu/wp-content/uploads/2023/06/Why_Study_in_Palestine_Guide.pdf#page=18).
 
 Use the raw countries.json above and a clean checkout of the linked archive
@@ -54,4 +54,9 @@ The builder checks the input hashes. The engine checks the output hash.
 [Relationship rules](../../engine/geo_relations.py) hold the reviewed country
 code groups, source links, organisation languages and question conventions.
 Review those separately when refreshing data. An absent official-language
-tag only indicates a missing match in the narrow Portuguese extraction.
+tag only indicates a missing match for the selected languages (Portuguese, Arabic and French).
+American language rules use the first listed language, including entries
+without an official label. The Pacific rule uses the Location field.
+Flag symbol rules include details named in the description and crosses
+in the Union Jack. A Southern Cross constellation alone does not qualify
+as a cross-shaped design.

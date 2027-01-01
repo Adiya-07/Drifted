@@ -16,6 +16,7 @@
     ],
     "ref": "europe/an.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "AE": {
@@ -36,6 +37,7 @@
     ],
     "ref": "middle-east/ae.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "AF": {
@@ -56,6 +58,9 @@
     ],
     "ref": "south-asia/af.json",
     "star": false,
+    "symbols": [
+      "sun"
+    ],
     "three_bands": "vertical"
   },
   "AG": {
@@ -71,12 +76,17 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       17.05,
       -61.8
     ],
     "ref": "central-america-n-caribbean/ac.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "sun"
+    ]
   },
   "AL": {
     "colours": [
@@ -93,7 +103,8 @@
       20
     ],
     "ref": "europe/al.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "AM": {
     "colours": [
@@ -112,6 +123,7 @@
     ],
     "ref": "central-asia/am.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "AO": {
@@ -134,7 +146,8 @@
       18.5
     ],
     "ref": "africa/ao.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "AR": {
     "colours": [
@@ -147,12 +160,17 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": false,
     "point": [
       -34,
       -64
     ],
     "ref": "south-america/ar.json",
     "star": false,
+    "symbols": [
+      "sun"
+    ],
     "three_bands": "horizontal"
   },
   "AT": {
@@ -171,6 +189,7 @@
     ],
     "ref": "europe/au.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "AU": {
@@ -189,7 +208,10 @@
       133
     ],
     "ref": "australia-oceania/as.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "cross"
+    ]
   },
   "AZ": {
     "colours": [
@@ -209,6 +231,9 @@
     ],
     "ref": "central-asia/aj.json",
     "star": true,
+    "symbols": [
+      "crescent"
+    ],
     "three_bands": "horizontal"
   },
   "BA": {
@@ -227,7 +252,8 @@
       18
     ],
     "ref": "europe/bk.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "BB": {
     "colours": [
@@ -240,12 +266,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       13.16666666,
       -59.53333333
     ],
     "ref": "central-america-n-caribbean/bb.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "BD": {
@@ -263,7 +292,8 @@
       90
     ],
     "ref": "south-asia/bg.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "BE": {
     "colours": [
@@ -282,6 +312,7 @@
     ],
     "ref": "europe/be.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "BF": {
@@ -296,13 +327,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-08-05",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       13,
       -2
     ],
     "ref": "africa/uv.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "BG": {
     "colours": [
@@ -321,6 +355,7 @@
     ],
     "ref": "europe/bu.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "BH": {
@@ -338,7 +373,8 @@
       50.55
     ],
     "ref": "middle-east/ba.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "BI": {
     "colours": [
@@ -352,13 +388,18 @@
     "eea": false,
     "eu": false,
     "event": "1962-07-01",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       -3.5,
       30
     ],
     "ref": "africa/by.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "cross"
+    ]
   },
   "BJ": {
     "colours": [
@@ -372,13 +413,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-08-01",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       9.5,
       2.25
     ],
     "ref": "africa/bn.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "BN": {
     "colours": [
@@ -398,7 +442,10 @@
       114.66666666
     ],
     "ref": "east-n-southeast-asia/bx.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "crescent"
+    ]
   },
   "BO": {
     "colours": [
@@ -411,12 +458,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": false,
     "point": [
       -17,
       -65
     ],
     "ref": "south-america/bl.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "BR": {
@@ -431,12 +481,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Portuguese",
+    "pacific": false,
     "point": [
       -10,
       -55
     ],
     "ref": "south-america/br.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "BS": {
     "colours": [
@@ -450,12 +503,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       24.25,
       -76
     ],
     "ref": "central-america-n-caribbean/bf.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "BT": {
@@ -476,7 +532,8 @@
       90.5
     ],
     "ref": "south-asia/bt.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "BW": {
     "colours": [
@@ -496,7 +553,8 @@
       24
     ],
     "ref": "africa/bc.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "BY": {
     "colours": [
@@ -514,7 +572,8 @@
       28
     ],
     "ref": "europe/bo.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "BZ": {
     "colours": [
@@ -528,12 +587,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       17.25,
       -88.75
     ],
     "ref": "central-america-n-caribbean/bh.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "CA": {
     "colours": [
@@ -545,12 +607,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": true,
     "point": [
       60,
       -95
     ],
     "ref": "north-america/ca.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "CD": {
     "colours": [
@@ -564,13 +629,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-06-30",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       0,
       25
     ],
     "ref": "africa/cg.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "CF": {
     "colours": [
@@ -586,13 +654,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-08-13",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       7,
       21
     ],
     "ref": "africa/ct.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "CG": {
     "colours": [
@@ -606,13 +677,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-08-15",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       -1,
       15
     ],
     "ref": "africa/cf.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "CH": {
     "colours": [
@@ -629,7 +703,10 @@
       8
     ],
     "ref": "europe/sz.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "CI": {
     "colours": [
@@ -643,13 +720,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-08-07",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       8,
       -5
     ],
     "ref": "africa/iv.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "CL": {
@@ -663,12 +743,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       -30,
       -71
     ],
     "ref": "south-america/ci.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "CM": {
     "colours": [
@@ -682,13 +765,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-01-01",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       6,
       12
     ],
     "ref": "africa/cm.json",
     "star": true,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "CN": {
@@ -706,7 +792,8 @@
       105
     ],
     "ref": "east-n-southeast-asia/ch.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "CO": {
     "colours": [
@@ -719,12 +806,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       4,
       -72
     ],
     "ref": "south-america/co.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "CR": {
@@ -738,12 +828,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       10,
       -84
     ],
     "ref": "central-america-n-caribbean/cs.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "CU": {
     "colours": [
@@ -756,12 +849,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": false,
     "point": [
       21.5,
       -80
     ],
     "ref": "central-america-n-caribbean/cu.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "CV": {
     "colours": [
@@ -784,7 +880,8 @@
       -24
     ],
     "ref": "africa/cv.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "CY": {
     "colours": [
@@ -802,7 +899,8 @@
       33
     ],
     "ref": "europe/cy.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "CZ": {
     "colours": [
@@ -820,7 +918,8 @@
       15.5
     ],
     "ref": "europe/ez.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "DE": {
     "colours": [
@@ -839,6 +938,7 @@
     ],
     "ref": "europe/gm.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "DJ": {
@@ -854,13 +954,17 @@
     "eea": false,
     "eu": false,
     "event": "1977-06-27",
-    "official": [],
+    "official": [
+      "Arabic",
+      "French"
+    ],
     "point": [
       11.5,
       43
     ],
     "ref": "africa/dj.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "DK": {
     "colours": [
@@ -877,7 +981,10 @@
       10
     ],
     "ref": "europe/da.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "DM": {
     "colours": [
@@ -892,12 +999,17 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       15.41666666,
       -61.33333333
     ],
     "ref": "central-america-n-caribbean/do.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "cross"
+    ]
   },
   "DO": {
     "colours": [
@@ -910,12 +1022,17 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": false,
     "point": [
       19,
       -70.66666666
     ],
     "ref": "central-america-n-caribbean/dr.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "DZ": {
     "colours": [
@@ -929,13 +1046,18 @@
     "eea": false,
     "eu": false,
     "event": "1962-07-05",
-    "official": [],
+    "official": [
+      "Arabic"
+    ],
     "point": [
       28,
       3
     ],
     "ref": "africa/ag.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "crescent"
+    ]
   },
   "EC": {
     "colours": [
@@ -948,12 +1070,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       -2,
       -77.5
     ],
     "ref": "south-america/ec.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "EE": {
@@ -973,6 +1098,7 @@
     ],
     "ref": "europe/en.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "EG": {
@@ -988,13 +1114,16 @@
     "eea": false,
     "eu": false,
     "event": "1922-02-28",
-    "official": [],
+    "official": [
+      "Arabic"
+    ],
     "point": [
       27,
       30
     ],
     "ref": "africa/eg.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "ER": {
@@ -1010,13 +1139,16 @@
     "eea": false,
     "eu": false,
     "event": "1993-05-24",
-    "official": [],
+    "official": [
+      "Arabic"
+    ],
     "point": [
       15,
       39
     ],
     "ref": "africa/er.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "ES": {
     "colours": [
@@ -1034,6 +1166,7 @@
     ],
     "ref": "europe/sp.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "ET": {
@@ -1055,6 +1188,7 @@
     ],
     "ref": "africa/et.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "FI": {
@@ -1072,7 +1206,10 @@
       26
     ],
     "ref": "europe/fi.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "FJ": {
     "colours": [
@@ -1091,7 +1228,10 @@
       175
     ],
     "ref": "australia-oceania/fj.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "FM": {
     "colours": [
@@ -1108,7 +1248,8 @@
       158.25
     ],
     "ref": "australia-oceania/fm.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "FR": {
     "colours": [
@@ -1127,6 +1268,7 @@
     ],
     "ref": "europe/fr.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "GA": {
@@ -1141,13 +1283,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-08-17",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       -1,
       11.75
     ],
     "ref": "africa/gb.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "GB": {
@@ -1166,7 +1311,10 @@
       -2
     ],
     "ref": "europe/uk.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "GD": {
     "colours": [
@@ -1179,12 +1327,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       12.11666666,
       -61.66666666
     ],
     "ref": "central-america-n-caribbean/gj.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "GE": {
     "colours": [
@@ -1201,7 +1352,10 @@
       43.5
     ],
     "ref": "central-asia/gg.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "GH": {
     "colours": [
@@ -1223,6 +1377,7 @@
     ],
     "ref": "africa/gh.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "GM": {
@@ -1245,6 +1400,7 @@
     ],
     "ref": "africa/ga.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "GN": {
@@ -1259,13 +1415,16 @@
     "eea": false,
     "eu": false,
     "event": "1958-10-02",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       11,
       -10
     ],
     "ref": "africa/gv.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "GQ": {
@@ -1283,7 +1442,8 @@
     "eu": false,
     "event": "1968-10-12",
     "official": [
-      "Portuguese"
+      "Portuguese",
+      "French"
     ],
     "point": [
       2,
@@ -1291,6 +1451,7 @@
     ],
     "ref": "africa/ek.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "GR": {
@@ -1308,7 +1469,10 @@
       22
     ],
     "ref": "europe/gr.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "GT": {
     "colours": [
@@ -1322,12 +1486,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       15.5,
       -90.25
     ],
     "ref": "central-america-n-caribbean/gt.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "GW": {
@@ -1351,7 +1518,8 @@
       -15
     ],
     "ref": "africa/pu.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "GY": {
     "colours": [
@@ -1366,12 +1534,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       5,
       -59
     ],
     "ref": "south-america/gy.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "HN": {
     "colours": [
@@ -1383,12 +1554,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       15,
       -86.5
     ],
     "ref": "central-america-n-caribbean/ho.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "HR": {
@@ -1408,6 +1582,7 @@
     ],
     "ref": "europe/hr.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "HT": {
@@ -1421,12 +1596,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "French",
+    "pacific": false,
     "point": [
       19,
       -72.41666666
     ],
     "ref": "central-america-n-caribbean/ha.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "HU": {
     "colours": [
@@ -1445,6 +1623,7 @@
     ],
     "ref": "europe/hu.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "ID": {
@@ -1462,7 +1641,8 @@
       120
     ],
     "ref": "east-n-southeast-asia/id.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "IE": {
     "colours": [
@@ -1481,6 +1661,7 @@
     ],
     "ref": "europe/ei.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "IL": {
@@ -1498,7 +1679,8 @@
       35.13
     ],
     "ref": "middle-east/is.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "IN": {
     "colours": [
@@ -1518,6 +1700,7 @@
     ],
     "ref": "south-asia/in.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "IQ": {
@@ -1538,6 +1721,7 @@
     ],
     "ref": "middle-east/iz.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "IR": {
@@ -1557,6 +1741,7 @@
     ],
     "ref": "middle-east/ir.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "IS": {
@@ -1575,7 +1760,10 @@
       -18
     ],
     "ref": "europe/ic.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "IT": {
     "colours": [
@@ -1594,6 +1782,7 @@
     ],
     "ref": "europe/it.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "JM": {
@@ -1607,12 +1796,17 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       18.25,
       -77.5
     ],
     "ref": "central-america-n-caribbean/jm.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "JO": {
     "colours": [
@@ -1632,6 +1826,7 @@
     ],
     "ref": "middle-east/jo.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "JP": {
@@ -1649,7 +1844,10 @@
       138
     ],
     "ref": "east-n-southeast-asia/ja.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "sun"
+    ]
   },
   "KE": {
     "colours": [
@@ -1671,6 +1869,7 @@
     ],
     "ref": "africa/ke.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "KG": {
@@ -1688,7 +1887,10 @@
       75
     ],
     "ref": "central-asia/kg.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "sun"
+    ]
   },
   "KH": {
     "colours": [
@@ -1709,6 +1911,7 @@
     ],
     "ref": "east-n-southeast-asia/cb.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "KI": {
@@ -1729,7 +1932,10 @@
       173
     ],
     "ref": "australia-oceania/kr.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "sun"
+    ]
   },
   "KM": {
     "colours": [
@@ -1745,13 +1951,19 @@
     "eea": false,
     "eu": false,
     "event": "1975-07-06",
-    "official": [],
+    "official": [
+      "Arabic",
+      "French"
+    ],
     "point": [
       -12.16666666,
       44.25
     ],
     "ref": "africa/cn.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "crescent"
+    ]
   },
   "KN": {
     "colours": [
@@ -1766,12 +1978,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       17.33333333,
       -62.75
     ],
     "ref": "central-america-n-caribbean/sc.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "KP": {
     "colours": [
@@ -1790,6 +2005,7 @@
     ],
     "ref": "east-n-southeast-asia/kn.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "KR": {
@@ -1809,7 +2025,8 @@
       127.5
     ],
     "ref": "east-n-southeast-asia/ks.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "KW": {
     "colours": [
@@ -1829,6 +2046,7 @@
     ],
     "ref": "middle-east/ku.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "KZ": {
@@ -1846,7 +2064,10 @@
       68
     ],
     "ref": "central-asia/kz.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "sun"
+    ]
   },
   "LA": {
     "colours": [
@@ -1865,6 +2086,7 @@
     ],
     "ref": "east-n-southeast-asia/la.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "LB": {
@@ -1884,6 +2106,7 @@
     ],
     "ref": "middle-east/le.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "LC": {
@@ -1898,12 +2121,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       13.88333333,
       -60.96666666
     ],
     "ref": "central-america-n-caribbean/st.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "LI": {
     "colours": [
@@ -1921,7 +2147,8 @@
       9.53333333
     ],
     "ref": "europe/ls.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "LK": {
     "colours": [
@@ -1940,7 +2167,8 @@
       81
     ],
     "ref": "south-asia/ce.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "LR": {
     "colours": [
@@ -1960,7 +2188,8 @@
       -9.5
     ],
     "ref": "africa/li.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "LS": {
     "colours": [
@@ -1983,6 +2212,7 @@
     ],
     "ref": "africa/lt.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "LT": {
@@ -2002,6 +2232,7 @@
     ],
     "ref": "europe/lh.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "LU": {
@@ -2021,6 +2252,7 @@
     ],
     "ref": "europe/lu.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "LV": {
@@ -2039,6 +2271,7 @@
     ],
     "ref": "europe/lg.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "LY": {
@@ -2054,13 +2287,18 @@
     "eea": false,
     "eu": false,
     "event": "1951-12-24",
-    "official": [],
+    "official": [
+      "Arabic"
+    ],
     "point": [
       25,
       17
     ],
     "ref": "africa/ly.json",
     "star": true,
+    "symbols": [
+      "crescent"
+    ],
     "three_bands": "horizontal"
   },
   "MA": {
@@ -2074,13 +2312,16 @@
     "eea": false,
     "eu": false,
     "event": "1956-03-02",
-    "official": [],
+    "official": [
+      "Arabic"
+    ],
     "point": [
       32,
       -5
     ],
     "ref": "africa/mo.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "MC": {
     "colours": [
@@ -2097,7 +2338,8 @@
       7.4
     ],
     "ref": "europe/mn.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "MD": {
     "colours": [
@@ -2119,6 +2361,10 @@
     ],
     "ref": "europe/md.json",
     "star": true,
+    "symbols": [
+      "crescent",
+      "cross"
+    ],
     "three_bands": "vertical"
   },
   "ME": {
@@ -2138,7 +2384,8 @@
       19.3
     ],
     "ref": "europe/mj.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "MG": {
     "colours": [
@@ -2152,13 +2399,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-06-26",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       -20,
       47
     ],
     "ref": "africa/ma.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "MH": {
     "colours": [
@@ -2176,7 +2426,8 @@
       168
     ],
     "ref": "australia-oceania/rm.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "MK": {
     "colours": [
@@ -2193,7 +2444,10 @@
       22
     ],
     "ref": "europe/mk.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "sun"
+    ]
   },
   "ML": {
     "colours": [
@@ -2214,6 +2468,7 @@
     ],
     "ref": "africa/ml.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "MM": {
@@ -2234,6 +2489,7 @@
     ],
     "ref": "east-n-southeast-asia/bm.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "MN": {
@@ -2253,6 +2509,9 @@
     ],
     "ref": "east-n-southeast-asia/mg.json",
     "star": false,
+    "symbols": [
+      "sun"
+    ],
     "three_bands": "vertical"
   },
   "MR": {
@@ -2267,13 +2526,18 @@
     "eea": false,
     "eu": false,
     "event": "1960-11-28",
-    "official": [],
+    "official": [
+      "Arabic"
+    ],
     "point": [
       20,
       -12
     ],
     "ref": "africa/mr.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "crescent"
+    ]
   },
   "MT": {
     "colours": [
@@ -2290,7 +2554,10 @@
       14.58333333
     ],
     "ref": "europe/mt.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "MU": {
     "colours": [
@@ -2311,7 +2578,8 @@
       57.55
     ],
     "ref": "africa/mp.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "MV": {
     "colours": [
@@ -2329,7 +2597,10 @@
       73
     ],
     "ref": "south-asia/mv.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "crescent"
+    ]
   },
   "MW": {
     "colours": [
@@ -2350,6 +2621,9 @@
     ],
     "ref": "africa/mi.json",
     "star": false,
+    "symbols": [
+      "sun"
+    ],
     "three_bands": "horizontal"
   },
   "MX": {
@@ -2363,12 +2637,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       23,
       -102
     ],
     "ref": "north-america/mx.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "MY": {
@@ -2388,7 +2665,10 @@
       112.5
     ],
     "ref": "east-n-southeast-asia/my.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "crescent"
+    ]
   },
   "MZ": {
     "colours": [
@@ -2413,6 +2693,7 @@
     ],
     "ref": "africa/mz.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "NA": {
@@ -2436,7 +2717,8 @@
       17
     ],
     "ref": "africa/wa.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "NE": {
     "colours": [
@@ -2450,13 +2732,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-08-03",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       16,
       8
     ],
     "ref": "africa/ng.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "NG": {
@@ -2477,6 +2762,7 @@
     ],
     "ref": "africa/ni.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "NI": {
@@ -2489,12 +2775,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       13,
       -85
     ],
     "ref": "central-america-n-caribbean/nu.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "NL": {
@@ -2514,6 +2803,7 @@
     ],
     "ref": "europe/nl.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "NO": {
@@ -2532,7 +2822,10 @@
       10
     ],
     "ref": "europe/no.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "NP": {
     "colours": [
@@ -2550,7 +2843,10 @@
       84
     ],
     "ref": "south-asia/np.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "sun"
+    ]
   },
   "NR": {
     "colours": [
@@ -2568,7 +2864,8 @@
       166.91666666
     ],
     "ref": "australia-oceania/nr.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "NZ": {
     "colours": [
@@ -2586,7 +2883,10 @@
       174
     ],
     "ref": "australia-oceania/nz.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "cross"
+    ]
   },
   "OM": {
     "colours": [
@@ -2605,6 +2905,7 @@
     ],
     "ref": "middle-east/mu.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "PA": {
@@ -2619,12 +2920,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       9,
       -80
     ],
     "ref": "central-america-n-caribbean/pm.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "PE": {
     "colours": [
@@ -2637,12 +2941,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       -10,
       -76
     ],
     "ref": "south-america/pe.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "PG": {
@@ -2662,7 +2969,8 @@
       147
     ],
     "ref": "east-n-southeast-asia/pp.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "PH": {
     "colours": [
@@ -2681,7 +2989,10 @@
       122
     ],
     "ref": "east-n-southeast-asia/rp.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "sun"
+    ]
   },
   "PK": {
     "colours": [
@@ -2698,7 +3009,10 @@
       70
     ],
     "ref": "south-asia/pk.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "crescent"
+    ]
   },
   "PL": {
     "colours": [
@@ -2715,7 +3029,8 @@
       20
     ],
     "ref": "europe/pl.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "PS": {
     "colours": [
@@ -2737,6 +3052,7 @@
     ],
     "ref": "Al-Quds University, 2023, p. 18",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "PT": {
@@ -2754,7 +3070,8 @@
       -8
     ],
     "ref": "europe/po.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "PW": {
     "colours": [
@@ -2771,7 +3088,8 @@
       134.5
     ],
     "ref": "australia-oceania/ps.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "PY": {
     "colours": [
@@ -2786,12 +3104,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": false,
     "point": [
       -23,
       -58
     ],
     "ref": "south-america/pa.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "QA": {
@@ -2809,7 +3130,8 @@
       51.25
     ],
     "ref": "middle-east/qa.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "RO": {
     "colours": [
@@ -2828,6 +3150,7 @@
     ],
     "ref": "europe/ro.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "RS": {
@@ -2847,6 +3170,9 @@
     ],
     "ref": "europe/ri.json",
     "star": false,
+    "symbols": [
+      "cross"
+    ],
     "three_bands": "horizontal"
   },
   "RU": {
@@ -2866,6 +3192,7 @@
     ],
     "ref": "central-asia/rs.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "RW": {
@@ -2880,13 +3207,18 @@
     "eea": false,
     "eu": false,
     "event": "1962-07-01",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       -2,
       30
     ],
     "ref": "africa/rw.json",
     "star": false,
+    "symbols": [
+      "sun"
+    ],
     "three_bands": "horizontal"
   },
   "SA": {
@@ -2904,7 +3236,8 @@
       45
     ],
     "ref": "middle-east/sa.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "SB": {
     "colours": [
@@ -2923,7 +3256,8 @@
       159
     ],
     "ref": "australia-oceania/bp.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "SC": {
     "colours": [
@@ -2939,13 +3273,16 @@
     "eea": false,
     "eu": false,
     "event": "1976-06-29",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       -4.58333333,
       55.66666666
     ],
     "ref": "africa/se.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "SD": {
     "colours": [
@@ -2960,13 +3297,16 @@
     "eea": false,
     "eu": false,
     "event": "1956-01-01",
-    "official": [],
+    "official": [
+      "Arabic"
+    ],
     "point": [
       15,
       30
     ],
     "ref": "africa/su.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "SE": {
@@ -2984,7 +3324,10 @@
       15
     ],
     "ref": "europe/sw.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "SG": {
     "colours": [
@@ -3001,7 +3344,10 @@
       103.8
     ],
     "ref": "east-n-southeast-asia/sn.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "crescent"
+    ]
   },
   "SI": {
     "colours": [
@@ -3020,6 +3366,7 @@
     ],
     "ref": "europe/si.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "SK": {
@@ -3039,6 +3386,9 @@
     ],
     "ref": "europe/lo.json",
     "star": false,
+    "symbols": [
+      "cross"
+    ],
     "three_bands": "horizontal"
   },
   "SL": {
@@ -3060,6 +3410,7 @@
     ],
     "ref": "africa/sl.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "SM": {
@@ -3077,7 +3428,8 @@
       12.41666666
     ],
     "ref": "europe/sm.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "SN": {
     "colours": [
@@ -3091,13 +3443,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-04-04",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       14,
       -14
     ],
     "ref": "africa/sg.json",
     "star": true,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "SO": {
@@ -3111,13 +3466,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-07-01",
-    "official": [],
+    "official": [
+      "Arabic"
+    ],
     "point": [
       10,
       49
     ],
     "ref": "africa/so.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "SR": {
     "colours": [
@@ -3131,12 +3489,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Dutch",
+    "pacific": false,
     "point": [
       4,
       -56
     ],
     "ref": "south-america/ns.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "SS": {
     "colours": [
@@ -3160,6 +3521,7 @@
     ],
     "ref": "africa/od.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "ST": {
@@ -3184,6 +3546,7 @@
     ],
     "ref": "africa/tp.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "SV": {
@@ -3196,12 +3559,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": true,
     "point": [
       13.83333333,
       -88.91666666
     ],
     "ref": "central-america-n-caribbean/es.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "SY": {
@@ -3222,6 +3588,7 @@
     ],
     "ref": "middle-east/sy.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "SZ": {
@@ -3246,6 +3613,7 @@
     ],
     "ref": "africa/wz.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "TD": {
@@ -3260,13 +3628,17 @@
     "eea": false,
     "eu": false,
     "event": "1960-08-11",
-    "official": [],
+    "official": [
+      "Arabic",
+      "French"
+    ],
     "point": [
       15,
       19
     ],
     "ref": "africa/cd.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "TG": {
@@ -3282,13 +3654,16 @@
     "eea": false,
     "eu": false,
     "event": "1960-04-27",
-    "official": [],
+    "official": [
+      "French"
+    ],
     "point": [
       8,
       1.16666666
     ],
     "ref": "africa/to.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "TH": {
     "colours": [
@@ -3306,7 +3681,8 @@
       100
     ],
     "ref": "east-n-southeast-asia/th.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "TJ": {
     "colours": [
@@ -3326,6 +3702,7 @@
     ],
     "ref": "central-asia/ti.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "TL": {
@@ -3345,7 +3722,8 @@
       125.91666666
     ],
     "ref": "east-n-southeast-asia/tt.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "TM": {
     "colours": [
@@ -3363,7 +3741,10 @@
       60
     ],
     "ref": "central-asia/tx.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "crescent"
+    ]
   },
   "TN": {
     "colours": [
@@ -3376,13 +3757,18 @@
     "eea": false,
     "eu": false,
     "event": "1956-03-20",
-    "official": [],
+    "official": [
+      "Arabic"
+    ],
     "point": [
       34,
       9
     ],
     "ref": "africa/ts.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "crescent"
+    ]
   },
   "TO": {
     "colours": [
@@ -3399,7 +3785,10 @@
       -175
     ],
     "ref": "australia-oceania/tn.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "cross"
+    ]
   },
   "TR": {
     "colours": [
@@ -3416,7 +3805,10 @@
       35
     ],
     "ref": "middle-east/tu.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "crescent"
+    ]
   },
   "TT": {
     "colours": [
@@ -3429,12 +3821,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       11,
       -61
     ],
     "ref": "central-america-n-caribbean/td.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "TV": {
     "colours": [
@@ -3454,7 +3849,10 @@
       178
     ],
     "ref": "australia-oceania/tv.json",
-    "star": true
+    "star": true,
+    "symbols": [
+      "cross"
+    ]
   },
   "TZ": {
     "colours": [
@@ -3475,7 +3873,8 @@
       35
     ],
     "ref": "africa/tz.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "UA": {
     "colours": [
@@ -3492,7 +3891,8 @@
       32
     ],
     "ref": "europe/up.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "UG": {
     "colours": [
@@ -3513,7 +3913,8 @@
       32
     ],
     "ref": "africa/ug.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "US": {
     "colours": [
@@ -3526,12 +3927,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": true,
     "point": [
       38,
       -97
     ],
     "ref": "north-america/us.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "UY": {
     "colours": [
@@ -3545,12 +3949,17 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": false,
     "point": [
       -33,
       -56
     ],
     "ref": "south-america/uy.json",
-    "star": false
+    "star": false,
+    "symbols": [
+      "sun"
+    ]
   },
   "UZ": {
     "colours": [
@@ -3570,6 +3979,9 @@
     ],
     "ref": "central-asia/uz.json",
     "star": true,
+    "symbols": [
+      "crescent"
+    ],
     "three_bands": "horizontal"
   },
   "VA": {
@@ -3587,7 +3999,8 @@
       12.45
     ],
     "ref": "europe/vt.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "VC": {
     "colours": [
@@ -3600,12 +4013,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "English",
+    "pacific": false,
     "point": [
       13.25,
       -61.2
     ],
     "ref": "central-america-n-caribbean/vc.json",
     "star": false,
+    "symbols": [],
     "three_bands": "vertical"
   },
   "VE": {
@@ -3620,12 +4036,15 @@
     },
     "eea": false,
     "eu": false,
+    "first_language": "Spanish",
+    "pacific": false,
     "point": [
       8,
       -66
     ],
     "ref": "south-america/ve.json",
     "star": true,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "VN": {
@@ -3643,7 +4062,8 @@
       107.83333333
     ],
     "ref": "east-n-southeast-asia/vm.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "VU": {
     "colours": [
@@ -3662,7 +4082,8 @@
       167
     ],
     "ref": "australia-oceania/nh.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "WS": {
     "colours": [
@@ -3680,7 +4101,8 @@
       -172.33333333
     ],
     "ref": "australia-oceania/ws.json",
-    "star": true
+    "star": true,
+    "symbols": []
   },
   "YE": {
     "colours": [
@@ -3699,6 +4121,7 @@
     ],
     "ref": "middle-east/ym.json",
     "star": false,
+    "symbols": [],
     "three_bands": "horizontal"
   },
   "ZA": {
@@ -3722,7 +4145,8 @@
       24
     ],
     "ref": "africa/sf.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "ZM": {
     "colours": [
@@ -3743,7 +4167,8 @@
       30
     ],
     "ref": "africa/za.json",
-    "star": false
+    "star": false,
+    "symbols": []
   },
   "ZW": {
     "colours": [
@@ -3773,6 +4198,7 @@
       30
     ],
     "ref": "africa/zi.json",
-    "star": true
+    "star": true,
+    "symbols": []
   }
 }

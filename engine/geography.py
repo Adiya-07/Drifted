@@ -14,7 +14,7 @@ from . import geo_relations
 
 ROOT = Path(__file__).resolve().parents[1] / 'data/geography'
 HASHES = {
-    'facts.json': '4117bad73a3d453e83c502348a815ce4aaf4dfc044410ec0e3020e381cb0acee',
+    'facts.json': '975fa72c4918ca9bff839193d679974d6fbf4fcb8e70bd37e20a9d092af386e7',
     'countries.json': '8fbdf09e331c0d32ce0f93ffe5b04591f649da3a47ce8e7433bbafd6c8934a71',
     'cities.csv': 'dc9b3c019c6fad8bb9944c788fece3ada7ce9e139d01761c61645046fa931bd7',
 }
@@ -40,7 +40,8 @@ ALIASES = {
     'Sri Jayawardenepura Kotte': ['Sri Jayewardenepura Kotte', 'Kotte'],
     'Kyiv': ['Kiev'], 'Naypyidaw': ['Nay Pyi Taw'], 'Prague': ['Praha'],
     'Beijing': ['Peking'], 'Copenhagen': ['København'], 'Vienna': ['Wien'],
-    'Rome': ['Roma'], 'Lisbon': ['Lisboa'], 'Warsaw': ['Warszawa'],
+    'City of San Marino': ['San Marino'], "Saint John's": ['St Johns'],
+    "St. George's": ["Saint George's"], 'Rome': ['Roma'], 'Lisbon': ['Lisboa'], 'Warsaw': ['Warszawa'],
 }
 CITY_ALIASES = {'1277333':['Bangalore'], '1264527':['Madras'], '1275339':['Bombay'],
                 '1275004':['Calcutta'], '1261481':['New Delhi'], '1273865':['Kovai']}
@@ -87,6 +88,8 @@ class Rule:
     output: str = 'country'
     sources: tuple = ()
     population: bool = False
+    initial: str = ''
+    currency_codes: frozenset[str] | None = None
 
 
 def rules(countries):
@@ -143,6 +146,12 @@ def rules(countries):
         yield add('places-' + code.lower(), 'cities', 'a city, town or urban district in ' + label,
                   CITY, lambda x,c=code: x['code'] == c, 'place')
 
+    for letter in 'ABCDKLMNPRSTV':
+        yield Rule('seat-start-' + letter.lower(), 'seat-initial',
+                   f'Name a capital or government seat starting with {letter}.',
+                   CAP + ' The submitted spelling must start with the indicated letter.',
+                   lambda _: True, 'capital', initial=letter)
+
     yield from geo_relations.additional_rules(countries, Rule)
 
 
@@ -168,6 +177,14 @@ def compile_bank(rule, countries, places):
         else:
             raise ValueError('Unsupported Geography output')
         for identity, name, aliases in choices:
+            if rule.currency_codes is not None and identity not in rule.currency_codes:
+                continue
+            if rule.initial:
+                # Filter individual spellings, including aliases, not whole countries.
+                spellings = [s for s in [name, *aliases] if s.upper().startswith(rule.initial)]
+                if not spellings:
+                    continue
+                name, *aliases = spellings
             key = normalize(name)
             if not key or len(name) > 120:
                 raise ValueError('Invalid geography name')

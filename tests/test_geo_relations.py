@@ -116,6 +116,9 @@ class GeoRelationTests(unittest.TestCase):
             matcher = ExploreMatcher(q)
             names = {c:n for r in self.rows.values() if rule.select(r)
                      for c,n in r['currencies'].items()}
+            if key == "currency-shared-names":
+                counts = Counter(c for row in self.rows.values() for c in row["currencies"].keys())
+                names = {c:n for c,n in names.items() if counts[c] >= 2}
             self.assertEqual(len(names), len(bank))
             for code, name in names.items():
                 a = matcher.validate(q['id'], code.lower())
@@ -124,3 +127,45 @@ class GeoRelationTests(unittest.TestCase):
         self.assertEqual({a['name'] for a in self.banks['currencies-eu']},
                          {'Euro', 'Czech koruna', 'Danish krone', 'Hungarian forint',
                           'Polish złoty', 'Romanian leu', 'Swedish krona'})
+
+    def test_initial_filters_each_alias_and_each_seat(self):
+        initials = [r for r in self.rules.values() if r.initial]
+        self.assertEqual(len(initials), 13)
+        for rule in initials:
+            for answer in self.banks[rule.key]:
+                for label in [answer['name'], *(a['text'] for a in answer['aliases'])]:
+                    self.assertTrue(label.upper().startswith(rule.initial))
+        for key, yes, no in [('b', 'Beijing', 'Peking'), ('p', 'Peking', 'Beijing'),
+                             ('s', 'Sucre', 'La Paz'), ('l', 'La Paz', 'Sucre'),
+                             ('s', 'San Marino', 'City of San Marino'),
+                             ('m', 'Male', 'New Delhi'), ('n', 'New Delhi', 'Delhi')]:
+            q = dict(id='geo-rule-seat-start-' + key, answers=self.banks['seat-start-' + key])
+            matcher = ExploreMatcher(q)
+            self.assertEqual(matcher.validate(q['id'], yes)['status'], 'accepted')
+            self.assertNotEqual(matcher.validate(q['id'], no)['status'], 'accepted')
+
+    def test_multi_border_and_currency_projection(self):
+        self.assertEqual(self.codes('two-of-cn-in-uz'), set('AF BT KG KZ MM NP PK TJ'.split()))
+        self.assertEqual(self.codes('two-of-mz-na-zm'), set('AO BW MW TZ ZA ZM ZW'.split()))
+        self.assertEqual(self.codes('next-to-it'), set('AT CH FR SI SM VA'.split()))
+        self.assertIn('IN', self.codes('currency-neighbour'))
+        self.assertNotIn('JP', self.codes('currency-neighbour'))
+        self.assertIn('JP', self.codes('currency-shared'))
+        self.assertEqual(len(self.banks['currency-shared-names']), 17)
+        for k, row in self.rows.items():
+            self.assertEqual(k in self.codes('neighbours-eu'),
+                             sum(self.rows[n]['eu'] for n in row['borders']) >= 2)
+
+    def test_snapshot_symbols_and_language_scope(self):
+        for key, yes, no in [
+            ('flag-symbol-cross','AU','WS'), ('flag-symbol-cross','CH','PG'),
+            ('flag-symbol-crescent','TR','JP'), ('flag-symbol-star','US','CA'),
+            ('flag-symbol-sun','JP','CN'), ('first-english','JM','MX'),
+            ('first-spanish','MX','BR'), ('official-africa-arabic','EG','ZA'),
+            ('official-africa-french','SN','KE')]:
+            self.assertIn(yes, self.codes(key))
+            self.assertNotIn(no, self.codes(key))
+        self.assertEqual(self.codes('first-english'), set('AG BB BS BZ CA DM GD GY JM KN LC TT US VC'.split()))
+        self.assertEqual(self.codes('first-spanish'), set('AR BO CL CO CR CU DO EC GT HN MX NI PA PE PY SV UY VE'.split()))
+        self.assertEqual(self.codes('pacific-americas'), set('CA CL CO CR EC GT HN MX NI PA PE SV US'.split()))
+        self.assertEqual(self.codes('pacific-spanish'), self.codes('pacific-americas') - {'US','CA'})

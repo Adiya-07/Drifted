@@ -69,3 +69,27 @@ check that each country belongs to exactly one colour-count bank, and distinguis
 primary euro users from euro-area members. The 100 seeded rotations covered
 3,600 simulated Geography dives without early repeats. These checks do not
 estimate recognition for previously unseen player guesses.
+
+## Flag symbols, capital initials and country relationships
+
+The next 64 prompts bring Geography to 315 questions, including 265 generated
+banks. The six-answer minimum still applies. The new banks include
+
+- 13 capital initials. Test each seat and alias separately. Peking qualifies
+  for P and Beijing for B. Both point to the same city in unrestricted banks.
+- Four flag symbols from the archived descriptions. These include named
+  details in emblems, and may miss details that the text omits.
+- Four currency rules. One counts currency codes across distinct country
+  records and emits only codes listed at least twice. Another checks for
+  shared currencies across a land border. Secondary listings count.
+- Eleven language and Pacific questions. English and Spanish use first
+  position in the archived language list for the Americas. French and Arabic
+  use explicit official tags for Africa. These are snapshot conventions.
+- 27 additional single-country border prompts and five compound neighbour
+  rules. No two roster countries have six common neighbours, so the group
+  prompts require borders with at least two of three named countries.
+
+The independent expected sets in the tests include all English-first and
+Spanish-first countries in the Americas, the Pacific coast and both named
+border groups. The source build preserves the archive's conventions. Player
+recognition and rarity still require fresh human responses.

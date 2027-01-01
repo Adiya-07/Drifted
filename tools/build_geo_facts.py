@@ -13,7 +13,7 @@ from tools.global_geo_collect import ISO
 MONTHS = 'January February March April May June July August September October November December'.split()
 COLOURS = {'white','black','red','green','blue','orange','yellow','gold','copper'}
 SHADES = {'maroon':'red', 'saffron':'orange', 'aquamarine':'blue', 'silver':'white'}
-LANGUAGES = ('Portuguese',)
+LANGUAGES = ('Portuguese', 'Arabic', 'French')
 
 
 def extract(raw, factbook):
@@ -50,10 +50,19 @@ def extract(raw, factbook):
         if 'uk flag' in flag.lower():
             row['colours'] = sorted(set(row['colours']) | {'red','white','blue'})
         row['star'] = bool(re.search(r'\b(stars?|pentagram|pentacle)\b', flag))
-        if path.parent.name != 'africa':
-            continue
+        # The Southern Cross constellation isn't a cross-shaped design.
+        design = flag.replace('southern cross', '')
+        row['symbols'] = [word for word in ('crescent', 'sun', 'cross')
+                          if re.search(rf'\b{word}\b', design)
+                          or (word == 'cross' and 'uk flag' in design)]
         lang = doc['People and Society']['Languages']
         text = unescape(lang.get('Languages',lang)['text'])
+        if path.parent.name in ('north-america', 'central-america-n-caribbean', 'south-america'):
+            row['first_language'] = re.split(r'[,; (]', text.strip(), maxsplit=1)[0]
+            location = doc['Geography']['Location']['text']
+            row['pacific'] = 'Pacific Ocean' in location
+        if path.parent.name != 'africa':
+            continue
         row['official'] = [s for s in LANGUAGES if re.search(
             rf'\b{s}\b(?:\s+[\d.]+%)?\s*\(official\b', text)]
         # Restrict the historical rules to African profiles with a dated event.
@@ -66,7 +75,7 @@ def extract(raw, factbook):
         raise ValueError('Unexpected World Factbook snapshot')
     if {k for k,v in rows.items() if 'ref' not in v} != {'PS'}:
         raise ValueError('Unexpected missing country profile')
-    rows['PS'].update(three_bands='horizontal', colours=['black','green','red','white'], star=False, ref='Al-Quds University, 2023, p. 18')
+    rows['PS'].update(symbols=[], three_bands='horizontal', colours=['black','green','red','white'], star=False, ref='Al-Quds University, 2023, p. 18')
     return rows
 
 

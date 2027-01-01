@@ -99,6 +99,15 @@ GEOGRAPHY_CHECKS = [
     ("geo-rule-flag-bands-horizontal", "India", True), ("geo-rule-flag-bands-vertical", "France", True),
     ("geo-rule-currencies-asia", "INR", True), ("geo-rule-currencies-asia", "yen", True),
     ("geo-rule-currencies-europe", "US dollar", False), ("geo-rule-currencies-europe", "euros", True),
+    ("geo-rule-seat-start-b", "Beijing", True), ("geo-rule-seat-start-b", "Peking", False),
+    ("geo-rule-seat-start-p", "Peking", True), ("geo-rule-seat-start-b", "Brasilia", True),
+    ("geo-rule-flag-symbol-cross", "Australia", True), ("geo-rule-flag-symbol-cross", "Samoa", False),
+    ("geo-rule-flag-symbol-crescent", "Pakistan", True), ("geo-rule-flag-symbol-sun", "Japan", True),
+    ("geo-rule-currency-shared-names", "EUR", True), ("geo-rule-currency-shared-names", "THB", False),
+    ("geo-rule-two-of-cn-in-uz", "Nepal", True), ("geo-rule-two-of-cn-in-uz", "Bangladesh", False),
+    ("geo-rule-pacific-spanish", "Mexico", True), ("geo-rule-pacific-spanish", "Canada", False),
+    ("geo-rule-next-to-it", "Vatican City", True), ("geo-rule-next-to-it", "Germany", False),
+    ("geo-rule-first-english", "Jamaica", True), ("geo-rule-first-english", "Mexico", False),
     ("global-geo-capitals", "Astana", True),
 ]
 
