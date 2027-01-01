@@ -95,6 +95,15 @@ class ExploreMatcher(AnswerMatcher):
     def validate(self, question_id, raw):
         if self.questions[question_id].get("single_word") and (not isinstance(raw, str) or not re.fullmatch(r"[A-Za-z]+", raw.strip())):
             return {"status":"invalid_input","message":"Enter one English word using letters only."}
+        # Everyday prompts accept a single leading article or possessive only
+        # when the entire remaining phrase is a reviewed label. Never match a
+        # keyword inside a sentence or drop a negation.
+        if (self.questions[question_id].get("everyday") and isinstance(raw, str)
+                and 0 < len(raw) <= 120 and normalize(raw) not in self.index[question_id]):
+            short = re.sub(r"^(?:a|an|the|my|your|our|their)\s+", "", raw.strip(),
+                           count=1, flags=re.IGNORECASE)
+            if normalize(short) in self.index[question_id]:
+                raw = short
         # Exact resolution still wins. Prefer an exact accent-only spelling
         # over general fuzzy alternatives, but require explicit confirmation.
         if isinstance(raw, str) and 0 < len(raw) <= 120:

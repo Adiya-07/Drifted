@@ -30,6 +30,8 @@ def runtime_catalog(beta_data, *, expansion=True):
         from engine import global_expansion
         global_expansion.apply(catalog, mapping)
     geography.extend(catalog, mapping)
+    from engine import everyday
+    everyday.extend(catalog, mapping)
     return catalog,mapping
 
 

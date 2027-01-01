@@ -202,6 +202,10 @@ def run(beta_data):
                 if qid not in MENU:
                     raise RuntimeError(f"Review retired casual regression prompt: {qid}")
                 probes.extend([(qid, valid, True), (qid, invalid, False)])
+            for line in fixture.with_name("everyday_guesses.tsv").read_text(encoding="utf-8").splitlines():
+                qid, negative, *valid = line.split("\t")
+                probes.append((qid, negative, False))
+                probes.extend((qid, guess, True) for guess in valid)
             # Defer reserved IDs to tomorrow instead of bypassing Daily protection.
             ordered = sorted(probes + GEOGRAPHY_CHECKS, key=lambda probe: probe[0] in reserved)
             tomorrow = now + timedelta(days=1)
