@@ -37,6 +37,16 @@ class KnowledgeTests(TestCase):
                             ("treasure", "a picture of gold"), ("wood", "chair made of glass")):
             self.assertIsNone(check(topic, text), (topic, text))
 
+    def test_distinct_bats_and_scoped_materials(self):
+        wood = ExploreMatcher(self.compiled["everyday-wood"])
+        for raw, expected in (("a baseball bat", "Baseball bat"), ("baseball bats", "Baseball bat"),
+                              ("a cricket bat", "Cricket bat"), ("bat", "Cricket bat")):
+            self.assertEqual(wood.validate("everyday-wood", raw)["answer"]["name"], expected)
+        for key, raw in (("glass", "a plastic bottle"), ("wood", "a plastic bottle"),
+                         ("glass", "a gold necklace"), ("castle", "a baseball bat")):
+            q = self.compiled["everyday-" + key]
+            self.assertNotEqual(ExploreMatcher(q).validate(q["id"], raw)["status"], "accepted")
+
     def test_invalid_facts_are_rejected(self):
         prompt = dict(key="location", theme="music", family="events", prompt="Where?")
         fact = dict(name="Club", aliases="night club", modifiers="", links="location:rare")

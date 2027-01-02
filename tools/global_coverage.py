@@ -91,6 +91,8 @@ def main():
     group.add_argument("--phase13c-holdout",action="store_true",help="Evaluate the frozen Phase 13C pre-repair editorial holdout")
     group.add_argument("--phase13d-holdout",action="store_true",help="Evaluate the frozen Phase 13D full-runtime editorial holdout")
     group.add_argument("--phase13e-transfer",action="store_true",help="Evaluate the targeted expansion fixture")
+    group.add_argument("--everyday-descriptions", action="store_true",
+                       help="Check the Phase 14C descriptive guesses and identity regression")
     parser.add_argument("--beta-data",type=Path,help="Use the actual Global Explore catalog, not the packed candidate view")
     args = parser.parse_args()
     fixture = FIXTURE.with_name("global_content_fresh.json") if args.fresh else FIXTURE
@@ -104,6 +106,8 @@ def main():
     if args.phase13e_transfer:
         fixture=FIXTURE.with_name("global_phase13e_transfer.json")
         if not args.beta_data:parser.error("--phase13e-transfer requires --beta-data")
+    if args.everyday_descriptions:
+        fixture = FIXTURE.with_name("everyday_descriptions.json")
     probes=list(cases(fixture))
     if args.beta_data:
         from tools.global_audit import runtime_catalog
@@ -112,10 +116,15 @@ def main():
         questions=list(selected_questions(catalog,mapping).values())
         available={q["id"] for q in questions}
         inactive=sorted({qid for qid,_,_ in probes if qid not in available})
-        if (args.phase13c_holdout or args.phase13d_holdout or args.phase13e_transfer) and inactive:
+        if (args.phase13c_holdout or args.phase13d_holdout or args.phase13e_transfer or args.everyday_descriptions) and inactive:
             raise ValueError(f"Frozen holdout prompts no longer active: {inactive}")
         report=evaluate(questions,[probe for probe in probes if probe[0] in available])
         report["excluded_inactive_questions"]=inactive
+    elif args.everyday_descriptions:
+        from engine import everyday
+        questions = [everyday.compile_question(key, row, "2027-01-02")
+                     for key, row in everyday.banks().items()]
+        report = evaluate(questions, probes)
     else:
         report=evaluate(packed_questions(),probes)
         report["catalog_scope"]="packed candidate view; not all prompts are active in the 600-question pool"

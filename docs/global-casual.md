@@ -39,11 +39,11 @@ a different set of questions forever.
 - `data/global-content/everyday-prompts.tsv` lists each reviewed question,
   its theme and its rotation family. The key identifies a relation such as
   material (wood), location (library), activity (listen) or situation (lost).
-- `data/global-content/everyday-facts.tsv` stores 1,528 canonical entities.
+- `data/global-content/everyday-facts.tsv` stores 1,532 canonical entities.
   Each row links one answer to one or more prompts. For example,
   `wood:common` and `beat:familiar` score Chair differently. Of the entities,
-  447 appear in multiple prompts. These links compile into 2,473 memberships
-  and 3,380 additional spellings across the new banks.
+  447 appear in multiple prompts. These links compile into 2,477 memberships
+  and 3,470 additional spellings across the new banks.
 - Separate aliases with a vertical bar. A plain alias works on every linked
   prompt. Prefix a local variant with its prompt key and an equals sign, as
   in `wake=phone ringing`. Keep descriptive groups limited to appropriate
@@ -60,6 +60,26 @@ round spanning all 32 prompts accepted 47/54 after excluding ten repeats.
 All these cases have since become regression tests. The samples differ
 in difficulty and were written by the implementer. Real-player accuracy
 remains unknown.
+
+### Checking descriptive answers
+
+A follow-up set contained 60 guesses after excluding exact normalized repeats
+from the regression fixture. Before edits, 37 were accepted, two prompted
+confirmation and 21 were missed. These are now regression cases. Descriptions
+such as "plastic bottle" apply only where reviewed, so using a bottle as a
+drum does not make plastic an acceptable answer to the glass prompt.
+
+Run `python -m tools.global_coverage --everyday-descriptions` for a separate
+47-guess diagnostic across 31 prompts. Add `--beta-data build/beta/data` to
+check the beta catalog. This sample excluded 17 normalized repeats. Before
+fixing the baseball bat mapped to Cricket bat, 28 guesses matched the right
+identity directly, one had a correct suggestion, one matched the wrong
+identity and 17 were missed. After splitting the two answers, 29 match
+directly and one needs confirmation. All 31 negated guesses avoided direct
+acceptance, although seven triggered suggestions. These simple negatives
+do not measure rejection of plausible wrong answers. The author chose the
+expected identities after inspecting responses. Treat the sample as an
+editorial diagnostic, not independent validation.
 
 ### Phase 14C rarity review
 
