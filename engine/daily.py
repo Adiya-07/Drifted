@@ -9,7 +9,7 @@ from contextlib import contextmanager
 from functools import lru_cache
 from datetime import date, datetime, time, timedelta, timezone
 
-from . import rarity, estimates
+from . import rarity, estimates, season
 from .match import AnswerMatcher
 
 IST = timezone(timedelta(hours=5,minutes=30),"IST")
@@ -382,7 +382,7 @@ def default_questions(catalog, day, *, recent=None):
             planned = _plan_for_day(catalog["questions"],day,last_seen=last_seen)
     if not planned:
         raise ValueError("No questions available")
-    return list(planned)
+    return season.order(day, planned)
 
 
 def _planned_questions(connection,catalog,day):
@@ -446,6 +446,8 @@ def _publish(connection,catalog,day,question_ids,instant,policy=DAILY_POLICY):
         slots.append({"question_id":qid,"question_version":snap["question_version"],
                       "snapshot_id":snap["snapshot_id"],"ranked":snap["ranked"],
                       "prompt":question["prompt"],"category":question_category(question)})
+        if policy == DAILY_POLICY and (gem := season.gem(day, question)):
+            slots[-1]["gem"] = gem
         if policy==DAILY_POLICY and snap["sample_size"]<estimates.FULL_MEASURED_SAMPLE:
             tiers=estimates.for_question(question)
             if tiers:
@@ -602,6 +604,9 @@ def _card(connection,challenge,day,key,locale,instant):
         receipt=_localized_receipt(json.loads(pick["receipt"]),locale)
         outcome="timed_out" if pick["outcome"]=="passed" and receipt.get("status")=="timed_out" else pick["outcome"]
         progress.append({"position":pick["position"],"outcome":outcome,**receipt})
+        gem = challenge["slots"][pick["position"] - 1].get("gem")
+        if gem:
+            progress[-1]["gem"] = gem
     n=len(challenge["slots"])
     deadline=_deadline(connection,challenge,day,round_row,picks)
     complete=round_row["completed_at"] is not None

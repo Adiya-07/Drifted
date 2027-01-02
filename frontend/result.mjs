@@ -81,7 +81,7 @@ export function shareText(card,{practice=false,demo=false,compact=false}={}){
   const tiers=compact?"":diveHighlights(card).groups.map(t=>t.name+" ×"+t.count).join(" · ");
   const label=demo?"layout demo":card.archive_source?"archive "+card.date+(card.archive_source==="reconstructed"?" (reconstructed)":""):practice?(card.theme?"Explore · "+card.theme:"practice dive"):card.date;
   if(compact){
-    const score=s.unranked?"unranked":fmt(s.depth)+" m";
+    const score=s.unranked?"unranked":fmt(s.depth)+" m · "+s.points+"/"+s.maximum+" points";
     const note=s.estimated||s.blended?" · provisional rarity":s.starter?" · includes starter points":"";
     return "Drifted · "+label+"\n"+s.accepted+"/"+s.count+" correct · "+score+note+"\n"+bars;
   }

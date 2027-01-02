@@ -558,3 +558,22 @@ button:disabled{cursor:default;opacity:.56}
   .stage[data-screen="play"] .play-space{min-height:4px}
   .stage[data-screen="play"] .answer-dock{position:sticky;bottom:0;z-index:2}
 }
+
+/* Acknowledgement follows the server receipt. The fact lands after the tier. */
+#answer-lock{display:block;text-transform:uppercase;letter-spacing:.16em;font:700 11px/1.6 var(--sans);color:#d3fbfa;margin-bottom:6px;text-shadow:0 2px 5px #001421}
+#round-gem{width:min(100%,410px);margin:14px auto 0;color:#e0eef3;font:15px/1.45 var(--sans);text-wrap:pretty}
+#gem-answer{display:block;color:#ffda8c;margin-bottom:3px}
+#gem-note{display:block;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:no-preference){
+  .q.fresh{animation:prompt-in .32s ease-out both}
+  .timer.low{animation:clock-beat 1s ease-out infinite}
+  #answer-lock{animation:lock-in .65s ease-out both}
+  #round-gem{animation:prompt-in .35s .42s ease-out both}
+}
+@keyframes prompt-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@keyframes clock-beat{0%{transform:scale(1.12)}35%,100%{transform:none}}
+@keyframes lock-in{from{opacity:0;transform:scale(.92)}35%,80%{opacity:1;transform:none}to{opacity:.7}}
+@media(max-height:660px){
+  #round-gem{margin-top:8px;font-size:14px}
+  .reveal-screen{grid-template-rows:auto auto auto;gap:10px}
+}

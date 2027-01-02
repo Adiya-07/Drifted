@@ -84,6 +84,7 @@
 </section>
 <section id="s-reveal" class="reveal-screen" hidden>
   <div id="dive-progress" class="dive-progress" role="status">
+    <span id="answer-lock" hidden>Answer locked</span>
     <span id="dive-word" class="dive-word"></span>
   </div>
   <div class="reveal-result" id="reveal" role="status" aria-live="polite" hidden>
@@ -92,6 +93,10 @@
     <p class="ans" id="rans"></p>
     <p class="pts" id="rpts"></p>
     <p class="deep" id="rdeep"></p>
+    <div id="round-gem" hidden>
+      <strong id="gem-answer"></strong>
+      <span id="gem-note"></span>
+    </div>
     <div class="encounter-notice" id="encounter-notice" role="status" hidden><canvas id="encounter-art" class="encounter-art" aria-hidden="true"></canvas><span id="encounter-text"></span></div>
   </div>
   <button class="btn next-dive" id="next" type="button" hidden>Next prompt</button>

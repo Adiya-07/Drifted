@@ -159,7 +159,7 @@ test("practice uses verified rewards and shows reveal before the next prompt",as
 });
 test("new daily reveal holds the next question until Continue and matches score with depth",async()=>{
   const initial={...base,reveal_mode:true,phase:"question",ranked_questions:0,total_points:null,game_score:0,starter_answers:0,current_question:{...base.current_question,ranked:false}};
-  const answer={...receipt,rarity:{tier_id:"unranked",points:null},game_points:10,points_basis:"starter"};
+  const answer={...receipt,gem:{name:"Nilgiris",note:"A mountain district."},rarity:{tier_id:"unranked",points:null},game_points:10,points_basis:"starter"};
   const after={...initial,phase:"reveal",next_position:2,deadline_at:null,current_question:null,accepted:1,resolved:1,game_score:10,starter_answers:1,results:[answer]};
   const active={...after,phase:"question",current_question:{...second.current_question,ranked:false},server_time:date+"T12:02:00Z",deadline_at:date+"T12:02:25Z"};
   const complete={...after,status:"completed",phase:"complete",results:[answer,{...done.results[1],game_points:0,points_basis:"none"}]};
@@ -176,10 +176,15 @@ test("new daily reveal holds the next question until Continue and matches score 
     $("ans").value="Coimbatore";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");
     assert.equal($("s-play").hidden,true);assert.equal($("stamp").textContent,"Starter");assert.match($("rdeep").textContent,/unmeasured/);
+    assert.equal($("round-gem").hidden,false);
+    assert.match($("gem-answer").textContent,/Nilgiris/);
+    assert.equal($("gem-note").textContent,"A mountain district.");
     clock(120000);assert.ok(!calls.some(c=>c.path==="/daily/next"));
     await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
     await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"100 m");
     await $("next").listeners.click();await $("copy").listeners.click();assert.match(shared(),/100 m · 10\/200 points/);assert.match(shared(),/starter answers/);
+    assert.equal($("round-gem").hidden,true);
+    assert.doesNotMatch(shared(),/Nilgiris|mountain district/);
   });
 });
 
@@ -566,6 +571,7 @@ test("results hero displays actual points and best rarity; native share contains
     assert.equal(nativeShared().text,$("sharetxt").textContent);
     assert.match(nativeShared().text,/1\/1 correct/);
     assert.doesNotMatch(nativeShared().text,/Wood apple|Name a fruit|Trench ×1/);
+    assert.match(nativeShared().text,/100\/100 points/);
     assert.ok(nativeShared().text.length<full.length);
     $("short-share").onclick();
     assert.equal($("sharetxt").textContent,full);

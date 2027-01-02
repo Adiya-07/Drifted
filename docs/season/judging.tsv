@@ -1,0 +1,23 @@
+question	guess	verdict	status	suggestion	samples
+casual-drinks	filter kaapi	miss	not_found	—	base,season
+casual-sports	pole vault	miss	not_found	—	base,season
+p4-breads	pita bread	miss	not_found	—	base,season
+p4-cleaning	broomstick	miss	not_found	—	base,season
+p4-cleaning	scrubbing brush	miss	not_found	—	base,season
+p4-dog-breeds	indian spitz	miss	not_found	—	base,season
+p4-dosa-types	ghee roast	miss	not_found	—	base
+p4-grooming	beard trimmer	miss	not_found	—	base,season
+p4-nuts-seeds	sunflower seeds	miss	confirm	Sunflower seed	base,season
+p4-nuts-seeds	chia seeds	miss	confirm	Chia seed	base,season
+p4-sauces	tomato sauce	miss	not_found	—	base,season
+p6-jobs	software engineer	miss	not_found	—	base,season
+p6-jobs	chartered accountant	miss	not_found	—	base,season
+p4-pulses	chickpeas	miss	confirm	Chickpea	season
+p5-trousers-shorts	bell bottoms	miss	not_found	—	season
+p6-containers	mason jar	miss	not_found	—	season
+p6-household-appliances	electric kettle	miss	not_found	—	season
+p6-toys	toy truck	miss	not_found	—	season
+p7-rooms	study room	miss	not_found	—	season
+casual-spices-herbs	dried oregano	miss	not_found	—	season
+p4-pulses	black eyed peas	miss	confirm	Black-eyed pea	season
+p4-tv-genres	news bulletin	miss	not_found	—	season

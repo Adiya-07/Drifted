@@ -1,6 +1,8 @@
+import {safeStore, readJSON} from "./compat.mjs";
 import {createOcean} from "./ocean.mjs";
 
 import {paintManta,skins} from "./manta.mjs";
+const localStorage=safeStore("localStorage"), sessionStorage=safeStore("sessionStorage");
 
 const $ = id => document.getElementById(id);
 const sea = createOcean(()=>{});
@@ -15,6 +17,7 @@ function animateRoster(){
   if(state?.phase!=="lobby")return;
   for(const canvas of $("roster").querySelectorAll("canvas")){
     const c=canvas.getContext("2d"),slot=Number(canvas.dataset.slot);
+    if(!c)continue;
     const t=motion.matches?performance.now():0;
     c.clearRect(0,0,144,120);
     paintManta(c,72+8*Math.sin(t/1050+slot),40+5*Math.cos(t/850+slot),29,t,slot,0,.18);
@@ -31,9 +34,8 @@ $("leave").hidden = !code;
 async function request(path, body){
   const headers = {"Content-Type":"application/json"};
   if(token) headers.Authorization = "Bearer "+token;
-  const res = await fetch("/api/v1/"+path, {method:body?"POST":"GET", headers,
-    body:JSON.stringify(body), cache:"no-store", signal:AbortSignal.timeout(12000)});
-  const data = await res.json();
+  const {res,data} = await readJSON("/api/v1/"+path, {method:body?"POST":"GET", headers,
+    body:JSON.stringify(body), cache:"no-store"});
   if(res.status===401){token=null;localStorage.removeItem("drifted-guest")}
   if(!res.ok){
     if(res.status===409 && !body) reset();
@@ -124,7 +126,7 @@ function render(data){
       $("hearts").textContent=lives?"♥ ".repeat(lives)+"♡ ".repeat(3-lives)+(data.shield?"  ◇ Shield":""):"Spectating";
       $("event").textContent=data.event;
       if(motion.matches && lives<old?.lives?.[data.you]){
-        $("hearts").animate([{transform:"scale(1.35)",color:"#fff"},{transform:"scale(1)"}],650);
+        $("hearts").animate?.([{transform:"scale(1.35)",color:"#fff"},{transform:"scale(1)"}],650);
       }
     }
     start=performance.now()+data.starts_in*1000;
@@ -145,7 +147,7 @@ function render(data){
       const box=$("correction");box.replaceChildren();
       for(const name of data.suggestions.filter(Boolean)){
         const b=document.createElement("button");b.type="button";b.textContent=name;
-        b.onclick=()=>{$("answer").value=name;$("submit").requestSubmit()};
+        b.onclick=()=>{$("answer").value=name;$("submit").querySelector(".controls .btn").click()};
         box.append(b);
       }
       if(!box.children.length)box.textContent="Try another answer";

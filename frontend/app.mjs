@@ -1,3 +1,4 @@
+import "./compat.mjs";
 import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,driftWordPose,TIERS,diveHighlights} from "./result.mjs";
 import {createOcean,depthDuration} from "./ocean.mjs";
 import {createSound,rewardCue} from "./sound.mjs";
@@ -136,6 +137,10 @@ function finishReveal(){
   $("stage").setAttribute("data-pressure","none");
   $("stage").setAttribute("data-trench-gather","none");
   if(reactToReceipt(last,view)){const cue=rewardCue(view,last.outcome);if(cue)void sound.play(cue);}
+  const gem=last.gem;
+  $("round-gem").hidden=!gem;
+  $("gem-answer").textContent=gem?(view.answer===gem.name?"✦ You found the gem · ":"✦ Dive gem · ")+gem.name:"";
+  $("gem-note").textContent=gem?.note||"";
   const fresh=logDiscoveries(S.pending.card,S.pending.practice);
   $("encounter-notice").hidden=!fresh.length;
   if(fresh.length){
@@ -177,6 +182,8 @@ function showReveal(card,{practice=false}={}){
   $("pcount").textContent="Prompt "+r.position+" of "+card.question_count;
   renderTrack($("prompt-track"),card.question_count,card.results.slice(0,-1),r.position);
   S.trackKey=null;
+  $("answer-lock").hidden=r.outcome!=="accepted";
+  $("round-gem").hidden=true;
   $("dive-word").textContent=view.answer||view.name;
   $("dive-progress").style.setProperty("--answer-ink",view.color);
   positionWord(0);
