@@ -5,14 +5,14 @@ existing curated groups. The full catalog stays available for audits, existing
 answer checks and historical review. A generated question only enters play
 after an editor adds its ID, family and display text to the menu.
 
-The selection has 246 prompts before Daily reservations. The test date holds
+The selection has 243 prompts before Daily reservations. The test date holds
 back seven, including the expanded music genre question when its equivalent
 is reserved. These numbers describe Global Explore only.
 
 | Theme | Prompts |
 |---|---:|
 | Food | 22 |
-| Cinema | 15 |
+| Cinema | 14 |
 | Music | 24 |
 | Geography | 28 |
 | Nature | 15 |
@@ -21,13 +21,93 @@ is reserved. These numbers describe Global Explore only.
 | Lifestyle | 30 |
 | Culture | 22 |
 | Language | 22 |
-| Gaming | 16 |
+| Gaming | 14 |
 | Literature | 22 |
 
 Keep the first guess familiar. Avoid prompts requiring knowledge of a source
 catalog, a technical subcategory or more than one simultaneous constraint.
 Keep the question as specific as its answers require. Review a whole
 seven-question round. Each theme now has at least two full rounds when all prompts are available. Daily reservations can shorten a rotation.
+
+## Phase 15 answer reliability
+
+The expanded Explore beta applies `data/global-content/review-15.tsv` after the
+pinned packs. Each row explicitly names the questions where a title or answer
+belongs. An existing answer keeps its ID and estimate. New answers use a
+question-specific ID and provisional editorial estimate. Variants map to the
+same answer within each prompt. Only explicitly listed spellings are promoted
+in the beta. These additions are editorial and need independent review,
+including the regional spellings. No player counts are generated.
+
+The animation bank grew from 403 to 767 entries. The general game bank grew
+from 17,431 to 17,522. Gaming memberships and shortcuts are separately scoped
+by genre and platform. Shared everyday modifiers now cover descriptions like
+wireless earbuds. Toy cars are distinct objects, and fresh flowers are valid
+party decorations without becoming valid paper objects.
+
+### Rotation and review
+
+The expanded menu contains 243 Global and 377 Regional prompts. Counting
+shared IDs once gives 592 before Daily reservations. See `engine/explore_review.py`
+for all 18 paused IDs. Fifteen Regional banks missed five initial direct
+probes each. The animation prompt matched one of fourteen additional titles
+during development. Fighting and sports games each matched one of five later
+probes. These are editorial decisions based on small samples. The paused banks
+remain available for checks. The Indian animated bank also initially missed
+five probes and received additional memberships in the rebuild. Its coverage
+still needs review. Retest paused IDs with new cases before restoring them.
+
+### Reproducing the audit
+
+After building the beta, run the following from the repository root.
+
+```sh
+python -m tools.answer_reliability
+python -m tools.answer_reliability --diagnostic
+python -m tools.global_coverage --everyday-descriptions
+python -m tools.global_runtime_smoke
+```
+
+The regression file covers 610 original prompts with one first-choice
+guess, at least one additional guess and a negative per prompt. Extra title
+probes make the overall rate sensitive to games and animation. The implementer
+wrote guesses from prompt text, inspected matches, recorded canonical names
+and used the cases to repair the banks. The first-choice label is a proxy
+for obviousness. The active regression run recognized 1,311/1,314 directly
+including 592/592 first choices. No negative was directly accepted out of
+592. Seven triggered suggestions. Most negatives are easy. KSRTC, Phoenix
+Marketcity and Ronaldo remain unresolved. Interpret this as regression
+coverage only. The 47 descriptive guesses from 14C are also repaired cases.
+
+The separate diagnostic compares the same 117 positive and 16 negative cases
+across 16 targeted prompts including paused IDs. Three repeated title guesses
+were excluded by normalized question and guess. Direct matches went from
+43/117 on commit 844943a to 68/117. One additional suggestion matched the
+expected identity after changes. All 16 negatives avoided direct acceptance.
+The implementer knew the catalog when writing this sample. The sample has no
+obviousness labels and cannot certify any release threshold.
+
+### Independent evaluation
+
+Export an answer-free prompt list for independent reviewers. The export excludes
+paused prompts. Keep player responses private and use a separate file for
+adjudication. Do not put identities or contact information in fixtures.
+
+```sh
+python -m tools.answer_reliability --prompts /tmp/drifted-prompts.tsv
+python -m tools.answer_reliability --cases /tmp/independent.tsv
+```
+
+Use tab-separated columns `question`, `kind`, `guess`, `expected` in that
+order. The first column contains the question ID. Mark the kind as `obvious`,
+`valid` or `invalid`. Supply the expected canonical name for positive answers,
+including missing ones. Leave it blank for invalid answers. Decide obviousness
+and validity without looking at matcher output. The tool checks normalized
+uniqueness within each prompt and requires all three kinds for every active
+prompt. It exits unsuccessfully for incomplete coverage or results below 95%
+direct correct positives, 100% obvious or 99% invalid rejection. Confirmations
+never count as direct matches. A passing numeric result cannot establish who
+authored the file or how representative it is.
 
 ## Shared everyday knowledge
 
@@ -39,11 +119,11 @@ a different set of questions forever.
 - `data/global-content/everyday-prompts.tsv` lists each reviewed question,
   its theme and its rotation family. The key identifies a relation such as
   material (wood), location (library), activity (listen) or situation (lost).
-- `data/global-content/everyday-facts.tsv` stores 1,532 canonical entities.
+- `data/global-content/everyday-facts.tsv` stores 1,539 canonical entities.
   Each row links one answer to one or more prompts. For example,
   `wood:common` and `beat:familiar` score Chair differently. Of the entities,
-  447 appear in multiple prompts. These links compile into 2,477 memberships
-  and 3,470 additional spellings across the new banks.
+  452 appear in multiple prompts. These links compile into 2,496 memberships
+  and 3,595 additional spellings across the new banks.
 - Separate aliases with a vertical bar. A plain alias works on every linked
   prompt. Prefix a local variant with its prompt key and an equals sign, as
   in `wake=phone ringing`. Keep descriptive groups limited to appropriate

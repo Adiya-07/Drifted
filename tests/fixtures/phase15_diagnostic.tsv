@@ -1,0 +1,134 @@
+question	kind	guess	expected
+global12-cinema-cinema-animation	invalid	Titanic	""
+global12-cinema-cinema-animation	valid	The Hunchback of Notre Dame	The Hunchback of Notre Dame
+global12-cinema-cinema-animation	valid	Bolt	Bolt
+global12-cinema-cinema-animation	valid	The Princess and the Frog	The Princess and the Frog
+global12-cinema-cinema-animation	valid	The Road to El Dorado	The Road to El Dorado
+global12-cinema-cinema-animation	valid	A Goofy Movie	A Goofy Movie
+global12-cinema-cinema-animation	valid	The Red Shoes and the Seven Dwarfs	The Red Shoes and the Seven Dwarfs
+global12-cinema-cinema-animation	valid	Shrek Forever After	Shrek Forever After
+global12-cinema-cinema-animation	valid	Oliver and Company	Oliver & Company
+global12-cinema-cinema-animation	valid	Mickey's Christmas Carol	Mickey's Christmas Carol
+global12-cinema-cinema-animation	valid	Sinbad Legend of the Seven Seas	Sinbad Legend of the Seven Seas
+global12-cinema-cinema-animation	valid	The Adventures of Tintin	The Adventures of Tintin
+global12-cinema-cinema-animation	valid	A Monster in Paris	A Monster in Paris
+global12-cinema-cinema-animation	valid	The Prince of Egypt	The Prince of Egypt
+global12-cinema-cinema-animation	valid	Jimmy Neutron Boy Genius	Jimmy Neutron Boy Genius
+global12-cinema-cinema-animation	valid	Osmosis Jones	Osmosis Jones
+global12-cinema-cinema-animation	valid	The Great Mouse Detective	The Great Mouse Detective
+global12-cinema-cinema-animation	valid	Loving Vincent	Loving Vincent
+global12-cinema-cinema-animation	valid	The Secret of NIMH	The Secret of NIMH
+global12-cinema-cinema-animation	valid	Robin Hood	Robin Hood
+global12-cinema-cinema-animation	valid	The Fox and the Hound	The Fox and the Hound
+global12-cinema-cinema-animation	valid	Batman Beyond Return of the Joker	Batman Beyond Return of the Joker
+global12-cinema-cinema-animation	valid	Brother Bear	Brother Bear
+global12-cinema-cinema-animation	valid	The Iron Giant	The Iron Giant
+global12-cinema-cinema-animation	valid	Little Nemo Adventures in Slumberland	Little Nemo Adventures in Slumberland
+global12-cinema-cinema-animation	valid	The Nut Job 2 Nutty by Nature	The Nut Job 2 Nutty by Nature
+global12-cinema-cinema-animation	valid	Waking Life	Waking Life
+global12-cinema-cinema-animation	valid	The Tale of Despereaux	The Tale of Despereaux
+global12-gaming-all-video-games	invalid	RDR 77	""
+global12-gaming-all-video-games	valid	Silent Hill	Silent Hill
+global12-gaming-all-video-games	valid	Super Mario Odyssey	Super Mario Odyssey
+global12-gaming-all-video-games	valid	Resident Evil Village	Resident Evil Village
+global12-gaming-all-video-games	valid	Mortal Kombat 1	Mortal Kombat 1
+global12-gaming-all-video-games	valid	Horizon Zero Dawn	Horizon Zero Dawn
+global12-gaming-all-video-games	valid	Resident Evil 2	Resident Evil 2
+global12-gaming-all-video-games	valid	Horizon Forbidden West	Horizon Forbidden West
+global12-gaming-all-video-games	valid	Black Myth Wukong	Black Myth Wukong
+global12-gaming-all-video-games	valid	God of War 3	God of War 3
+global12-gaming-all-video-games	valid	Dead by Daylight	Dead by Daylight
+global12-gaming-all-video-games	valid	It Takes Two	It Takes Two
+global12-gaming-all-video-games	valid	Marvel Rivals	Marvel Rivals
+global12-gaming-all-video-games	valid	Death Stranding	Death Stranding
+global12-gaming-all-video-games	valid	Left 4 Dead 2	Left 4 Dead 2
+global12-gaming-all-video-games	valid	Sonic the Hedgehog	Sonic the Hedgehog
+global12-gaming-all-video-games	valid	The Forest	The Forest
+global12-gaming-all-video-games	valid	Far Cry Primal	Far Cry Primal
+global12-gaming-all-video-games	valid	Counter Strike Source	Counter Strike Source
+global12-gaming-all-video-games	valid	Dying Light	Dying Light
+global12-gaming-all-video-games	valid	Borderlands 2	Borderlands 2
+global12-gaming-gaming-adventure	invalid	Forza Horizon 5	""
+global12-gaming-gaming-adventure	valid	Shadow of the Colossus	Shadow of the Colossus
+global12-gaming-gaming-adventure	valid	Just Cause 3	Just Cause 3
+global12-gaming-gaming-adventure	valid	Assassins Creed Origins	Assassins Creed Origins
+global12-gaming-gaming-adventure	valid	Far Cry 3	Far Cry 3
+global12-gaming-gaming-adventure	valid	Watch Dogs 2	Watch Dogs 2
+global12-gaming-gaming-fighting	invalid	Need for Speed Heat	""
+global12-gaming-gaming-fighting	valid	Tekken 6	Tekken 6
+global12-gaming-gaming-fighting	valid	Street Fighter V	Street Fighter V
+global12-gaming-gaming-fighting	valid	Mortal Kombat 9	Mortal Kombat 9
+global12-gaming-gaming-fighting	valid	Soulcalibur VI	Soulcalibur VI
+global12-gaming-gaming-fighting	valid	Super Smash Bros Melee	Super Smash Bros Melee
+global12-gaming-gaming-first-person-shooter	invalid	Super Mario Bros	""
+global12-gaming-gaming-first-person-shooter	valid	Halo 3	Halo 3
+global12-gaming-gaming-first-person-shooter	valid	Far Cry 5	Far Cry 5
+global12-gaming-gaming-first-person-shooter	valid	Doom 3	Doom 3
+global12-gaming-gaming-first-person-shooter	valid	Battlefield 3	Battlefield 3
+global12-gaming-gaming-first-person-shooter	valid	Counter Strike Source	Counter Strike Source
+global12-gaming-gaming-platform-android	invalid	Minecraft 45	""
+global12-gaming-gaming-platform-android	valid	Angry Birds Rio	Angry Birds Rio
+global12-gaming-gaming-platform-android	valid	Bad Piggies	Bad Piggies
+global12-gaming-gaming-platform-android	valid	Geometry Dash Lite	Geometry Dash Lite
+global12-gaming-gaming-platform-android	valid	Where's My Water 2	Where's My Water 2
+global12-gaming-gaming-platform-android	valid	Mobile Legends	Mobile Legends: Bang Bang
+global12-gaming-gaming-puzzle	invalid	FIFA 21	""
+global12-gaming-gaming-puzzle	valid	Limbo	Limbo
+global12-gaming-gaming-puzzle	valid	Bejeweled	Bejeweled
+global12-gaming-gaming-puzzle	valid	Sudoku	Sudoku
+global12-gaming-gaming-puzzle	valid	Candy Crush Soda Saga	Candy Crush Soda Saga
+global12-gaming-gaming-puzzle	valid	The Room	The Room
+global12-gaming-gaming-racing	invalid	Street Fighter V	""
+global12-gaming-gaming-racing	valid	Gran Turismo 5	Gran Turismo 5
+global12-gaming-gaming-racing	valid	F1 2020	F1 2020
+global12-gaming-gaming-racing	valid	Forza Motorsport 7	Forza Motorsport 7
+global12-gaming-gaming-racing	valid	Mario Kart DS	Mario Kart DS
+global12-gaming-gaming-racing	valid	Need for Speed Underground	Need for Speed Underground
+global12-gaming-gaming-role-playing	invalid	Gran Turismo 7	""
+global12-gaming-gaming-role-playing	valid	Dragon Quest XI	Dragon Quest XI
+global12-gaming-gaming-role-playing	valid	The Outer Worlds	The Outer Worlds
+global12-gaming-gaming-role-playing	valid	Final Fantasy 7	Final Fantasy VII
+global12-gaming-gaming-role-playing	valid	Morrowind	The Elder Scrolls III: Morrowind
+global12-gaming-gaming-role-playing	valid	Persona 5 Royal	Persona 5 Royal
+global12-gaming-gaming-sports	invalid	GTA San Andreas	""
+global12-gaming-gaming-sports	valid	FIFA 14	FIFA 14
+global12-gaming-gaming-sports	valid	NBA 2K21	NBA 2K21
+global12-gaming-gaming-sports	valid	Madden NFL 24	Madden NFL 24
+global12-gaming-gaming-sports	valid	Wii Sports Resort	Wii Sports Resort
+global12-gaming-gaming-sports	valid	Pro Evolution Soccer 2013	Pro Evolution Soccer 2013
+everyday-lost	invalid	an imaginary phone	""
+everyday-lost	valid	my prescription glasses	Glasses
+everyday-lost	valid	a spare house key	Key
+everyday-lost	valid	a library card	Library card
+everyday-lost	valid	my black purse	Purse
+everyday-lost	valid	a charging cable	Charger
+everyday-under-bed	invalid	a glass ocean	""
+everyday-under-bed	valid	a tiny toy train	Toy train
+everyday-under-bed	valid	a pair of sandals	Sandals
+everyday-under-bed	valid	some old clothes	Clothes
+everyday-under-bed	valid	my missing shoes	Shoe
+everyday-under-bed	valid	a brown cardboard box	Box
+everyday-decoration	invalid	a negated balloon	""
+everyday-decoration	valid	a bunch of balloons	Balloon
+everyday-decoration	valid	fresh roses	Rose
+everyday-decoration	valid	ribbons	Ribbon
+everyday-decoration	valid	a handmade banner	Banner
+everyday-decoration	valid	paper chains	Paper chain
+casual-fruits	invalid	beans	""
+casual-fruits	valid	sapodilla	sapodilla
+casual-fruits	valid	mosambi	Sweet lime
+casual-fruits	valid	papita	Papaya
+casual-fruits	valid	papali	Papaya
+casual-fruits	valid	chikoo	Sapodilla
+casual-vegetables	invalid	peach	""
+casual-vegetables	valid	bhindi	Okra
+casual-vegetables	valid	vendakkai	Okra
+casual-vegetables	valid	kathirikka	kathirikka
+casual-vegetables	valid	gajar	Carrot
+casual-vegetables	valid	mullangi	Radish
+food-south-breakfast	invalid	chocolate mousse	""
+food-south-breakfast	valid	idly	Idli
+food-south-breakfast	valid	dosai	Dosa
+food-south-breakfast	valid	puttu	puttu
+food-south-breakfast	valid	pesarattu	pesarattu
+food-south-breakfast	valid	chapathi	Chapati

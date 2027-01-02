@@ -141,6 +141,10 @@ class ExploreMatcher(AnswerMatcher):
         if self.questions[question_id].get("single_word") and (not isinstance(raw, str) or not re.fullmatch(r"[A-Za-z]+", raw.strip())):
             return {"status":"invalid_input","message":"Enter one English word using letters only."}
         if self.questions[question_id].get("everyday"):
+            if (isinstance(raw, str) and len(raw) <= 120
+                    and re.match(r"^\s*(?:no|not|never|without)\s+", raw, re.I)
+                    and normalize(raw) not in self.index[question_id]):
+                return {"status": "not_found", "message": "Enter one answer without a negation."}
             raw = everyday_label(question_id, raw, self.index[question_id],
                                  self.questions[question_id].get("everyday_modifiers"))
         # Exact resolution still wins. Prefer an exact accent-only spelling

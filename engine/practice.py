@@ -56,6 +56,9 @@ def _available(db, catalog, now):
 
 def _pool_questions(db, catalog, now, pool, mapping):
     selected = pools.select(_available(db, catalog, now), pool, mapping)
+    if catalog.get("_casual_global"):
+        from . import explore_review
+        selected = explore_review.active(selected)
     if mapping and pool != "regional" and "_explore_matcher" in catalog:
         if catalog.get("_casual_global"):
             from .casual_global import playable

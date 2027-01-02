@@ -55,7 +55,7 @@ RULES = (
      "The cultural programme has a one-word slot. Name an Indian dance form with a one-word listed name."),
     ("multiword-saree", "p41-south-sarees", None, several_words,
      "Choose a South Indian saree variety whose listed name has two or more words."),
-    ("bank-name", "india-lifestyle-bank", None, lambda n:"bank" in n.lower().split(),
+    ("bank-name", "india-lifestyle-bank", None, lambda n:"bank" in words(n.lower()),
      "Name a bank based in India with 'Bank' as a separate word in its name."),
     ("united-club", "bulk-sports-clubs", None, lambda n:"united" in words(n.lower()),
      "Name a soccer club or team with “United” as a separate word in its name."),

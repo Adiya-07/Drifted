@@ -1,0 +1,2078 @@
+question	kind	guess	expected
+bulk-music-composers	invalid	Sachin Tendulkar	""
+bulk-music-composers	obvious	Beethoven	Ludwig van Beethoven
+bulk-music-composers	valid	Mozart	Wolfgang Amadeus Mozart
+bulk-music-drummers	invalid	Lionel Messi	""
+bulk-music-drummers	obvious	Ringo Starr	Ringo Starr
+bulk-music-drummers	valid	Dave Grohl	Dave Grohl
+bulk-music-genres	invalid	guitar	""
+bulk-music-genres	obvious	pop	pop music
+bulk-music-genres	valid	rock	rock music
+bulk-music-groups	invalid	Adele	""
+bulk-music-groups	obvious	Coldplay	Coldplay
+bulk-music-groups	valid	Queen	Queen
+bulk-music-guitarists	invalid	Cristiano Ronaldo	""
+bulk-music-guitarists	obvious	Jimi Hendrix	Jimi Hendrix
+bulk-music-guitarists	valid	Eric Clapton	Eric Clapton
+bulk-music-pianists	invalid	Usain Bolt	""
+bulk-music-pianists	obvious	Chopin	Frédéric Chopin
+bulk-music-pianists	valid	Lang Lang	Lang Lang
+bulk-music-rappers	invalid	Beethoven	""
+bulk-music-rappers	obvious	Eminem	Eminem
+bulk-music-rappers	valid	Drake	Drake
+bulk-music-singers	invalid	Mona Lisa	""
+bulk-music-singers	obvious	Taylor Swift	Taylor Swift
+bulk-music-singers	valid	Adele	Adele
+bulk-sports-baseball	invalid	MS Dhoni	""
+bulk-sports-baseball	obvious	Babe Ruth	Babe Ruth
+bulk-sports-baseball	valid	Shohei Ohtani	Shohei Ohtani
+bulk-sports-basketball	invalid	Virat Kohli	""
+bulk-sports-basketball	obvious	LeBron James	LeBron James
+bulk-sports-basketball	valid	Michael Jordan	Michael Jordan
+bulk-sports-basketball-teams	invalid	Real Madrid CF football squad	""
+bulk-sports-basketball-teams	obvious	Lakers	Los Angeles Lakers
+bulk-sports-basketball-teams	valid	Chicago Bulls	Chicago Bulls
+bulk-sports-clubs	invalid	Chicago Bulls	""
+bulk-sports-clubs	obvious	Real Madrid	Real Madrid
+bulk-sports-clubs	valid	Manchester United	Manchester United F.C.
+bulk-sports-cricket-teams	invalid	Manchester United	""
+bulk-sports-cricket-teams	obvious	India	India national cricket team
+bulk-sports-cricket-teams	valid	CSK	Chennai Super Kings
+bulk-sports-cricketers	invalid	LeBron James	""
+bulk-sports-cricketers	obvious	Virat Kohli	Virat Kohli
+bulk-sports-cricketers	valid	MS Dhoni	MS Dhoni
+bulk-sports-events	invalid	football	""
+bulk-sports-events	obvious	Olympics	Olympic Games
+bulk-sports-events	valid	FIFA World Cup	FIFA World Cup
+bulk-sports-footballers	invalid	Virat Kohli	""
+bulk-sports-footballers	obvious	Messi	Lionel Messi
+bulk-sports-footballers	valid	Ronaldo	Cristiano Ronaldo
+bulk-sports-leagues	invalid	Wimbledon	""
+bulk-sports-leagues	obvious	IPL	Indian Premier League
+bulk-sports-leagues	valid	NBA	National Basketball Association
+bulk-sports-tennis	invalid	Lionel Messi	""
+bulk-sports-tennis	obvious	Roger Federer	Roger Federer
+bulk-sports-tennis	valid	Serena Williams	Serena Williams
+bulk-world-film-action	invalid	Finding Nemo	""
+bulk-world-film-action	obvious	John Wick	John Wick
+bulk-world-film-action	valid	Die Hard	Die Hard
+bulk-world-film-actor	invalid	Eiffel Tower	""
+bulk-world-film-actor	obvious	Tom Cruise	Tom Cruise
+bulk-world-film-actor	valid	Leonardo DiCaprio	Leonardo DiCaprio
+bulk-world-film-comedy	invalid	The Exorcist	""
+bulk-world-film-comedy	obvious	Home Alone	Home Alone
+bulk-world-film-comedy	valid	The Hangover	The Hangover
+bulk-world-film-director	invalid	Big Ben	""
+bulk-world-film-director	obvious	Christopher Nolan	Christopher Nolan
+bulk-world-film-director	valid	Steven Spielberg	Steven Spielberg
+bulk-world-film-drama	invalid	Minesweeper 287	""
+bulk-world-film-drama	obvious	The Shawshank Redemption	The Shawshank Redemption
+bulk-world-film-drama	valid	Forrest Gump	Forrest Gump
+bulk-world-film-horror	invalid	Toy Story	""
+bulk-world-film-horror	obvious	The Conjuring	The Conjuring
+bulk-world-film-horror	valid	It	It!
+bulk-world-film-science-fiction	invalid	The Godfather	""
+bulk-world-film-science-fiction	obvious	Interstellar	Interstellar
+bulk-world-film-science-fiction	valid	The Matrix	The Matrix
+bulk-world-films	invalid	Titanic 47	""
+bulk-world-films	obvious	Titanic	Titanic
+bulk-world-films	valid	Avatar	Avatar
+casual-asia	invalid	Brazil	""
+casual-asia	obvious	India	India
+casual-asia	valid	Japan	Japan
+casual-clothing	invalid	spoon	""
+casual-clothing	obvious	shirt	Shirt
+casual-clothing	valid	jeans	Jeans
+casual-drinks	invalid	vodka	""
+casual-drinks	obvious	water	Water
+casual-drinks	valid	coffee	Coffee
+casual-europe	invalid	Brazil	""
+casual-europe	obvious	France	France
+casual-europe	valid	Germany	Germany
+casual-film-crew	invalid	ticket buyer	""
+casual-film-crew	obvious	director	Director
+casual-film-crew	valid	actor	Actor
+casual-film-genres	invalid	director	""
+casual-film-genres	obvious	horror	Horror
+casual-film-genres	valid	comedy	Comedy
+casual-flowers	invalid	oak	""
+casual-flowers	obvious	rose	Rose
+casual-flowers	valid	jasmine	Jasmine
+casual-footwear-types	invalid	gloves	""
+casual-footwear-types	obvious	shoes	Shoes
+casual-footwear-types	valid	sandals	Sandals
+casual-fruits	invalid	carrot	""
+casual-fruits	obvious	apple	Apple
+casual-fruits	valid	banana	Banana
+casual-instruments	invalid	sheet music	""
+casual-instruments	obvious	guitar	Guitar
+casual-instruments	valid	piano	Piano
+casual-kitchen	invalid	pillow	""
+casual-kitchen	obvious	spoon	Spoon
+casual-kitchen	valid	blender	Blender
+casual-pets	invalid	blue whale	""
+casual-pets	obvious	dog	Dog
+casual-pets	valid	cat	Cat
+casual-spices-herbs	invalid	plastic	""
+casual-spices-herbs	obvious	turmeric	Turmeric
+casual-spices-herbs	valid	pepper	Black pepper
+casual-sports	invalid	fridge	""
+casual-sports	obvious	football	Football
+casual-sports	valid	cricket	Cricket
+casual-stationery-items	invalid	apple	""
+casual-stationery-items	obvious	pen	Pen
+casual-stationery-items	valid	pencil	Pencil
+casual-vegetables	invalid	chicken	""
+casual-vegetables	obvious	carrot	Carrot
+casual-vegetables	valid	potato	Potato
+casual-vehicles	invalid	submarine	""
+casual-vehicles	obvious	car	Car
+casual-vehicles	valid	bus	Bus
+global-culture-costumes	invalid	chair	""
+global-culture-costumes	obvious	saree	sari
+global-culture-costumes	valid	kimono	kimono
+global-culture-crafts	invalid	driving	""
+global-culture-crafts	obvious	pottery	pottery
+global-culture-crafts	valid	weaving	weaving
+global-culture-epics	invalid	calculator	""
+global-culture-epics	obvious	Mahabharata	Mahabharata
+global-culture-epics	valid	Iliad	Iliad
+global-culture-fairy-tales	invalid	telephone	""
+global-culture-fairy-tales	obvious	Cinderella	Cinderella
+global-culture-fairy-tales	valid	Snow White	Snow White
+global-culture-greek-myth	invalid	Odin	""
+global-culture-greek-myth	obvious	Zeus	Zeus
+global-culture-greek-myth	valid	Athena	Athena
+global-culture-languages	invalid	Brazil	""
+global-culture-languages	obvious	English	English
+global-culture-languages	valid	Tamil	Tamil
+global-culture-mythical-creatures	invalid	house cat	""
+global-culture-mythical-creatures	obvious	dragon	dragon
+global-culture-mythical-creatures	valid	unicorn	unicorn
+global-culture-norse-myth	invalid	Zeus	""
+global-culture-norse-myth	obvious	Thor	Thor
+global-culture-norse-myth	valid	Odin	Odin
+global-culture-painters	invalid	Jupiter planet	""
+global-culture-painters	obvious	Picasso	Pablo Picasso
+global-culture-painters	valid	Van Gogh	Vincent van Gogh
+global-culture-paintings	invalid	Beethoven	""
+global-culture-paintings	obvious	Mona Lisa	Mona Lisa
+global-culture-paintings	valid	Starry Night	The Starry Night
+global-culture-religions	invalid	Canada	""
+global-culture-religions	obvious	Hinduism	Hinduism
+global-culture-religions	valid	Christianity	Christianity
+global-culture-religious-holidays	invalid	microwave	""
+global-culture-religious-holidays	obvious	Diwali	Diwali
+global-culture-religious-holidays	valid	Christmas	Christmas
+global-geo-capitals	invalid	New York	""
+global-geo-capitals	obvious	London	London
+global-geo-capitals	valid	Paris	Paris
+global-geo-cities-jp	invalid	Seoul	""
+global-geo-cities-jp	obvious	Tokyo	Tokyo
+global-geo-cities-jp	valid	Osaka	Osaka
+global-geo-cities-us	invalid	Toronto	""
+global-geo-cities-us	obvious	New York	New York City
+global-geo-cities-us	valid	Chicago	Chicago
+global-geo-deserts	invalid	Amazon rainforest	""
+global-geo-deserts	obvious	Sahara	Sahara
+global-geo-deserts	valid	Gobi	Gobi Desert
+global-geo-dollar-countries	invalid	India	""
+global-geo-dollar-countries	obvious	USA	United States
+global-geo-dollar-countries	valid	Canada	Canada
+global-geo-euro-countries	invalid	Japan	""
+global-geo-euro-countries	obvious	France	France
+global-geo-euro-countries	valid	Germany	Germany
+global-geo-ia-names	invalid	France	""
+global-geo-ia-names	obvious	India	India
+global-geo-ia-names	valid	Australia	Australia
+global-geo-island-countries	invalid	Nepal	""
+global-geo-island-countries	obvious	Japan	Japan
+global-geo-island-countries	valid	Sri Lanka	Sri Lanka
+global-geo-islands	invalid	Mount Everest	""
+global-geo-islands	obvious	Greenland	Greenland
+global-geo-islands	valid	Bali	Bali
+global-geo-lakes	invalid	Pacific Ocean	""
+global-geo-lakes	obvious	Lake Victoria	Nyanza
+global-geo-lakes	valid	Lake Superior	Superior
+global-geo-land-names	invalid	Japan	""
+global-geo-land-names	obvious	Finland	Finland
+global-geo-land-names	valid	Iceland	Iceland
+global-geo-mountains	invalid	Nile	""
+global-geo-mountains	obvious	Everest	Mount Everest
+global-geo-mountains	valid	K2	K2
+global-geo-rivers	invalid	Sahara	""
+global-geo-rivers	obvious	Nile	Nile
+global-geo-rivers	valid	Ganges	Ganges
+global-geo-s-names	invalid	India	""
+global-geo-s-names	obvious	Spain	Spain
+global-geo-s-names	valid	Singapore	Singapore
+global-geo-seas	invalid	Lake Victoria	""
+global-geo-seas	obvious	Red Sea	Red Sea
+global-geo-seas	valid	Arabian Sea	Arabian Sea
+global-geo-south-america	invalid	Mexico	""
+global-geo-south-america	obvious	Brazil	Brazil
+global-geo-south-america	valid	Argentina	Argentina
+global-geo-us-states	invalid	Toronto	""
+global-geo-us-states	obvious	Texas	Texas
+global-geo-us-states	valid	California	California
+p4-africa	invalid	India	""
+p4-africa	obvious	Egypt	Egypt
+p4-africa	valid	Kenya	Kenya
+p4-bags	invalid	keyboard	""
+p4-bags	obvious	backpack	Backpack
+p4-bags	valid	handbag	Handbag
+p4-birds	invalid	bat	""
+p4-birds	obvious	crow	Crow
+p4-birds	valid	parrot	Parrot
+p4-board-games	invalid	football	""
+p4-board-games	obvious	chess	Chess
+p4-board-games	valid	ludo	Ludo
+p4-breads	invalid	lemon	""
+p4-breads	obvious	naan	Naan
+p4-breads	valid	white bread	White bread
+p4-card-games	invalid	badminton	""
+p4-card-games	obvious	Uno	Uno
+p4-card-games	valid	poker	Poker
+p4-cleaning	invalid	television	""
+p4-cleaning	obvious	broom	Broom
+p4-cleaning	valid	mop	Mop
+p4-dairy	invalid	apple juice	""
+p4-dairy	obvious	milk	Milk
+p4-dairy	valid	butter	Butter
+p4-dog-breeds	invalid	Siamese cat	""
+p4-dog-breeds	obvious	golden retriever	Golden retriever
+p4-dog-breeds	valid	labrador	Labrador retriever
+p4-egg-dishes	invalid	boiled potato	""
+p4-egg-dishes	obvious	omelette	Omelette
+p4-egg-dishes	valid	scrambled eggs	Scrambled eggs
+p4-fish	invalid	dolphin	""
+p4-fish	obvious	salmon	Salmon
+p4-fish	valid	tuna	Tuna
+p4-furniture	invalid	bicycle	""
+p4-furniture	obvious	chair	Chair
+p4-furniture	valid	sofa	Sofa
+p4-game-genres	invalid	Nintendo	""
+p4-game-genres	obvious	RPG	Role-playing game
+p4-game-genres	valid	FPS	First-person shooter
+p4-grooming	invalid	refrigerator	""
+p4-grooming	obvious	comb	Comb
+p4-grooming	valid	razor	Razor
+p4-hand-tools	invalid	mattress	""
+p4-hand-tools	obvious	hammer	Hammer
+p4-hand-tools	valid	screwdriver	Screwdriver
+p4-headwear	invalid	boots	""
+p4-headwear	obvious	hat	Hat
+p4-headwear	valid	cap	Cap
+p4-ice-cream	invalid	gravel	""
+p4-ice-cream	obvious	vanilla	Vanilla
+p4-ice-cream	valid	chocolate	Chocolate
+p4-insects	invalid	spider	""
+p4-insects	obvious	ant	Ant
+p4-insects	valid	butterfly	Butterfly
+p4-jewellery	invalid	tomato	""
+p4-jewellery	obvious	ring	Ring
+p4-jewellery	valid	necklace	Necklace
+p4-marine-animals	invalid	camel	""
+p4-marine-animals	obvious	whale	Whale
+p4-marine-animals	valid	dolphin	Dolphin
+p4-nuts-seeds	invalid	beef	""
+p4-nuts-seeds	obvious	almond	Almond
+p4-nuts-seeds	valid	cashew	Cashew
+p4-reptiles	invalid	frog	""
+p4-reptiles	obvious	snake	Snake
+p4-reptiles	valid	lizard	Lizard
+p4-rice-dishes	invalid	plain bread	""
+p4-rice-dishes	obvious	biryani	Biryani
+p4-rice-dishes	valid	fried rice	Fried rice
+p4-sauces	invalid	hammer	""
+p4-sauces	obvious	ketchup	Tomato ketchup
+p4-sauces	valid	mint chutney	Mint chutney
+p4-trees	invalid	rose bush	""
+p4-trees	obvious	mango	Mango tree
+p4-trees	valid	oak	Oak tree
+p4-tv-genres	invalid	spoon	""
+p4-tv-genres	obvious	sitcom	Sitcom
+p4-tv-genres	valid	news	News
+p4-wild-mammals	invalid	crocodile	""
+p4-wild-mammals	obvious	tiger	Tiger
+p4-wild-mammals	valid	lion	Lion
+p5-elements	invalid	water	""
+p5-elements	obvious	oxygen	Oxygen
+p5-elements	valid	gold	Gold
+p6-cheeses	invalid	tofu	""
+p6-cheeses	obvious	cheddar	Cheddar
+p6-cheeses	valid	mozzarella	Mozzarella
+p6-containers	invalid	rainbow	""
+p6-containers	obvious	box	Box
+p6-containers	valid	jar	Jar
+p6-household-appliances	invalid	mountain	""
+p6-household-appliances	obvious	fridge	Refrigerator
+p6-household-appliances	valid	washing machine	Washing machine
+p6-human-bones	invalid	heart	""
+p6-human-bones	obvious	femur	Femur
+p6-human-bones	valid	skull	Skull
+p6-jobs	invalid	orange fruit	""
+p6-jobs	obvious	doctor	Doctor
+p6-jobs	valid	teacher	Teacher
+p6-pasta-shapes	invalid	butter	""
+p6-pasta-shapes	obvious	spaghetti	Spaghetti
+p6-pasta-shapes	valid	penne	Penne
+p6-sports-equipment	invalid	cabbage	""
+p6-sports-equipment	obvious	bat	Bat
+p6-sports-equipment	valid	racket	Racket
+p7-cakes	invalid	toaster	""
+p7-cakes	obvious	chocolate cake	Chocolate cake
+p7-cakes	valid	cheesecake	Cheesecake
+p7-fabrics	invalid	carrot	""
+p7-fabrics	obvious	cotton	Cotton
+p7-fabrics	valid	silk	Silk
+p7-rooms	invalid	car	""
+p7-rooms	obvious	bedroom	Bedroom
+p7-rooms	valid	kitchen	Kitchen
+global12-cinema-cinema-adventure	invalid	Titanic 39	""
+global12-cinema-cinema-adventure	obvious	Jurassic Park	Jurassic Park
+global12-cinema-cinema-adventure	valid	Jumanji	Jumanji
+global12-cinema-cinema-animation	invalid	The Dark Knight	""
+global12-cinema-cinema-animation	obvious	Frozen	Frozen
+global12-cinema-cinema-animation	valid	Toy Story	Toy Story
+global12-cinema-cinema-animation	valid	Frozen 2	Frozen II
+global12-cinema-cinema-animation	valid	Moana	Moana
+global12-cinema-cinema-animation	valid	Tangled	Tangled
+global12-cinema-cinema-animation	valid	Up	Up
+global12-cinema-cinema-animation	valid	Inside Out	Inside Out
+global12-cinema-cinema-animation	valid	Inside Out 2	Inside Out 2
+global12-cinema-cinema-animation	valid	Toy Story 2	Toy Story 2
+global12-cinema-cinema-animation	valid	Toy Story 3	Toy Story 3
+global12-cinema-cinema-animation	valid	Toy Story 4	Toy Story 4
+global12-cinema-cinema-animation	valid	Finding Nemo	Finding Nemo
+global12-cinema-cinema-animation	valid	Finding Dory	Finding Dory
+global12-cinema-cinema-animation	valid	Cars	Cars
+global12-cinema-cinema-animation	valid	Cars 2	Cars 2
+global12-cinema-cinema-animation	valid	Cars 3	Cars 3
+global12-cinema-cinema-animation	valid	Ratatouille	Ratatouille
+global12-cinema-cinema-animation	valid	Coco	Coco
+global12-cinema-cinema-animation	valid	WALL-E	WALL-E
+global12-cinema-cinema-animation	valid	The Incredibles	The Incredibles
+global12-cinema-cinema-animation	valid	Incredibles 2	Incredibles 2
+global12-cinema-cinema-animation	valid	Monsters Inc	Monsters, Inc.
+global12-cinema-cinema-animation	valid	Monsters University	Monsters University
+global12-cinema-cinema-animation	valid	Brave	Brave
+global12-cinema-cinema-animation	valid	Soul	Soul
+global12-cinema-cinema-animation	valid	Luca	Luca
+global12-cinema-cinema-animation	valid	Turning Red	Turning Red
+global12-cinema-cinema-animation	valid	Elemental	Elemental
+global12-cinema-cinema-animation	valid	The Lion King	The Lion King
+global12-cinema-cinema-animation	valid	Aladdin	Aladdin
+global12-cinema-cinema-animation	valid	Beauty and the Beast	Beauty and the Beast
+global12-cinema-cinema-animation	valid	Mulan	Mulan
+global12-cinema-cinema-animation	valid	Encanto	Encanto
+global12-cinema-cinema-animation	valid	Zootopia	Zootopia
+global12-cinema-cinema-animation	valid	Big Hero 6	Big Hero 6
+global12-cinema-cinema-animation	valid	Wreck It Ralph	Wreck-It Ralph
+global12-cinema-cinema-animation	valid	Ralph Breaks the Internet	Ralph Breaks the Internet
+global12-cinema-cinema-animation	valid	The Little Mermaid	The Little Mermaid
+global12-cinema-cinema-animation	valid	Bambi	Bambi
+global12-cinema-cinema-animation	valid	Cinderella	Cinderella
+global12-cinema-cinema-animation	valid	Snow White and the Seven Dwarfs	Snow White and the Seven Dwarfs
+global12-cinema-cinema-animation	valid	Sleeping Beauty	Sleeping Beauty
+global12-cinema-cinema-animation	valid	Hercules	Hercules
+global12-cinema-cinema-animation	valid	The Jungle Book	The Jungle Book
+global12-cinema-cinema-animation	valid	Lilo and Stitch	Lilo & Stitch
+global12-cinema-cinema-animation	valid	Tarzan	Tarzan
+global12-cinema-cinema-animation	valid	Shrek	Shrek
+global12-cinema-cinema-animation	valid	Shrek 2	Shrek 2
+global12-cinema-cinema-animation	valid	Shrek the Third	Shrek the Third
+global12-cinema-cinema-animation	valid	Kung Fu Panda	Kung Fu Panda
+global12-cinema-cinema-animation	valid	Kung Fu Panda 2	Kung Fu Panda 2
+global12-cinema-cinema-animation	valid	Kung Fu Panda 3	Kung Fu Panda 3
+global12-cinema-cinema-animation	valid	Kung Fu Panda 4	Kung Fu Panda 4
+global12-cinema-cinema-animation	valid	Madagascar	Madagascar
+global12-cinema-cinema-animation	valid	How to Train Your Dragon	How to Train Your Dragon
+global12-cinema-cinema-animation	valid	Megamind	Megamind
+global12-cinema-cinema-animation	valid	The Boss Baby	The Boss Baby
+global12-cinema-cinema-animation	valid	Puss in Boots	Puss in Boots
+global12-cinema-cinema-animation	valid	Puss in Boots The Last Wish	Puss in Boots: The Last Wish
+global12-cinema-cinema-animation	valid	The Wild Robot	The Wild Robot
+global12-cinema-cinema-animation	valid	Despicable Me	Despicable Me
+global12-cinema-cinema-animation	valid	Despicable Me 2	Despicable Me 2
+global12-cinema-cinema-animation	valid	Despicable Me 3	Despicable Me 3
+global12-cinema-cinema-animation	valid	Minions	Minions
+global12-cinema-cinema-animation	valid	Sing	Sing
+global12-cinema-cinema-animation	valid	Sing 2	Sing 2
+global12-cinema-cinema-animation	valid	The Secret Life of Pets	The Secret Life of Pets
+global12-cinema-cinema-animation	valid	The Super Mario Bros Movie	The Super Mario Bros. Movie
+global12-cinema-cinema-animation	valid	Ice Age	Ice Age
+global12-cinema-cinema-animation	valid	Rio	Rio
+global12-cinema-cinema-animation	valid	The Lego Movie	The Lego Movie
+global12-cinema-cinema-animation	valid	Hotel Transylvania	Hotel Transylvania
+global12-cinema-cinema-animation	valid	Coraline	Coraline
+global12-cinema-cinema-animation	valid	The Nightmare Before Christmas	The Nightmare Before Christmas
+global12-cinema-cinema-animation	valid	Spider-Man Into the Spider-Verse	Spider-Man: Into the Spider-Verse
+global12-cinema-cinema-animation	valid	Spider-Man Across the Spider-Verse	Spider-Man: Across the Spider-Verse
+global12-cinema-cinema-animation	valid	The Polar Express	The Polar Express
+global12-cinema-cinema-animation	valid	Klaus	Klaus
+global12-cinema-cinema-animation	valid	Rango	Rango
+global12-cinema-cinema-animation	valid	Happy Feet	Happy Feet
+global12-cinema-cinema-animation	valid	Spirited Away	Spirited Away
+global12-cinema-cinema-animation	valid	Your Name	Your Name
+global12-cinema-cinema-animation	valid	Weathering With You	Weathering with You
+global12-cinema-cinema-animation	valid	Suzume	Suzume
+global12-cinema-cinema-animation	valid	Princess Mononoke	Princess Mononoke
+global12-cinema-cinema-animation	valid	My Neighbor Totoro	My Neighbor Totoro
+global12-cinema-cinema-animation	valid	The Boy and the Heron	The Boy and the Heron
+global12-cinema-cinema-animation	valid	Howl's Moving Castle	Howl's Moving Castle
+global12-cinema-cinema-animation	valid	A Silent Voice	A Silent Voice
+global12-cinema-cinema-animation	valid	Akira	Akira
+global12-cinema-cinema-animation	valid	Grave of the Fireflies	Grave of the Fireflies
+global12-cinema-cinema-animation	valid	The Wind Rises	The Wind Rises
+global12-cinema-cinema-animation	valid	Ponyo	Ponyo
+global12-cinema-cinema-animation	valid	Demon Slayer Mugen Train	Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train
+global12-cinema-cinema-animation	valid	Jujutsu Kaisen 0	Jujutsu Kaisen 0
+global12-cinema-cinema-animation	valid	Hanuman	Hanuman
+global12-cinema-cinema-animation	valid	Arjun The Warrior Prince	Arjun The Warrior Prince
+global12-cinema-cinema-animation	valid	Kochadaiiyaan	Kochadaiiyaan
+global12-cinema-cinema-animation	valid	Ramayana The Legend of Prince Rama	Ramayana: The Legend of Prince Rama
+global12-cinema-cinema-animation	valid	Roadside Romeo	Roadside Romeo
+global12-cinema-cinema-animation	valid	Chhota Bheem and the Curse of Damyaan	Chhota Bheem and the Curse of Damyaan
+global12-cinema-cinema-animation	valid	The Angry Birds Movie	The Angry Birds Movie
+global12-cinema-cinema-animation	valid	The Croods	The Croods
+global12-cinema-cinema-animation	valid	The Bad Guys	The Bad Guys
+global12-cinema-cinema-crime	invalid	Frozen	""
+global12-cinema-cinema-crime	obvious	The Godfather	The Godfather
+global12-cinema-cinema-crime	valid	Goodfellas	Goodfellas
+global12-culture-art-form	invalid	aluminium atom	""
+global12-culture-art-form	obvious	painting	painting
+global12-culture-art-form	valid	sculpture	sculpture
+global12-culture-performing-art	invalid	granite rock	""
+global12-culture-performing-art	obvious	dance	dancing
+global12-culture-performing-art	valid	singing	singing
+global12-food-candy	invalid	chair	""
+global12-food-candy	obvious	chocolate	Chocolate
+global12-food-candy	valid	lollipop	lollipop
+global12-food-coffee	invalid	green tea	""
+global12-food-coffee	obvious	latte	caffe latte
+global12-food-coffee	valid	cappuccino	cappuccino
+global12-food-cookie	invalid	popcorn	""
+global12-food-cookie	obvious	chocolate chip cookie	chocolate chip cookie
+global12-food-cookie	valid	oreo	oreo
+global12-food-cooking-method	invalid	sleeping	""
+global12-food-cooking-method	obvious	frying	frying
+global12-food-cooking-method	valid	boiling	boiling
+global12-food-dessert	invalid	broccoli stem	""
+global12-food-dessert	obvious	ice cream	ice cream
+global12-food-dessert	valid	cake	Cake
+global12-food-seafood	invalid	chicken	""
+global12-food-seafood	obvious	shrimp	prawn
+global12-food-seafood	valid	crab	crab
+global12-food-soft-drink	invalid	vodka	""
+global12-food-soft-drink	obvious	Coke	Coca Cola
+global12-food-soft-drink	valid	Pepsi	Pepsi
+global12-food-soup	invalid	sandwich	""
+global12-food-soup	obvious	tomato soup	Tomato soup
+global12-food-soup	valid	chicken soup	chicken soup
+global12-gaming-all-video-games	invalid	GTA 72	""
+global12-gaming-all-video-games	obvious	Minecraft	Minecraft
+global12-gaming-all-video-games	valid	GTA 5	Grand Theft Auto V
+global12-gaming-all-video-games	valid	Roblox	Roblox
+global12-gaming-all-video-games	valid	Fortnite	Fortnite
+global12-gaming-all-video-games	valid	GTA San Andreas	Grand Theft Auto: San Andreas
+global12-gaming-all-video-games	valid	GTA Vice City	Grand Theft Auto: Vice City
+global12-gaming-all-video-games	valid	GTA 4	Grand Theft Auto IV
+global12-gaming-all-video-games	valid	GTA III	Grand Theft Auto III
+global12-gaming-all-video-games	valid	Red Dead Redemption 2	Red Dead Redemption 2
+global12-gaming-all-video-games	valid	RDR2	Red Dead Redemption 2
+global12-gaming-all-video-games	valid	Valorant	Valorant
+global12-gaming-all-video-games	valid	CS2	Counter-Strike 2
+global12-gaming-all-video-games	valid	CSGO	Counter-Strike: Global Offensive
+global12-gaming-all-video-games	valid	PUBG	PUBG: Battlegrounds
+global12-gaming-all-video-games	valid	PUBG Mobile	PUBG Mobile
+global12-gaming-all-video-games	valid	BGMI	Battlegrounds Mobile India
+global12-gaming-all-video-games	valid	Free Fire	Free Fire
+global12-gaming-all-video-games	valid	Call of Duty	Call of Duty
+global12-gaming-all-video-games	valid	Call of Duty Mobile	Call of Duty: Mobile
+global12-gaming-all-video-games	valid	COD Mobile	Call of Duty: Mobile
+global12-gaming-all-video-games	valid	Clash of Clans	Clash of Clans
+global12-gaming-all-video-games	valid	Clash Royale	Clash Royale
+global12-gaming-all-video-games	valid	Brawl Stars	Brawl Stars
+global12-gaming-all-video-games	valid	Candy Crush Saga	Candy Crush Saga
+global12-gaming-all-video-games	valid	Temple Run	Temple Run
+global12-gaming-all-video-games	valid	Temple Run 2	Temple Run 2
+global12-gaming-all-video-games	valid	Subway Surfers	Subway Surfers
+global12-gaming-all-video-games	valid	Among Us	Among Us
+global12-gaming-all-video-games	valid	Genshin Impact	Genshin Impact
+global12-gaming-all-video-games	valid	Honkai Star Rail	Honkai: Star Rail
+global12-gaming-all-video-games	valid	Wuthering Waves	Wuthering Waves
+global12-gaming-all-video-games	valid	Zenless Zone Zero	Zenless Zone Zero
+global12-gaming-all-video-games	valid	Elden Ring	Elden Ring
+global12-gaming-all-video-games	valid	Sekiro	Sekiro: Shadows Die Twice
+global12-gaming-all-video-games	valid	Dark Souls 3	Dark Souls III
+global12-gaming-all-video-games	valid	God of War	God of War
+global12-gaming-all-video-games	valid	God of War Ragnarok	God of War Ragnarök
+global12-gaming-all-video-games	valid	The Last of Us	The Last of Us
+global12-gaming-all-video-games	valid	The Last of Us Part 2	The Last of Us Part II
+global12-gaming-all-video-games	valid	The Witcher 3	The Witcher 3: Wild Hunt
+global12-gaming-all-video-games	valid	Cyberpunk 2077	Cyberpunk 2077
+global12-gaming-all-video-games	valid	Ghost of Tsushima	Ghost of Tsushima
+global12-gaming-all-video-games	valid	Assassin's Creed	Assassin's Creed
+global12-gaming-all-video-games	valid	Assassin's Creed 2	Assassin's Creed II
+global12-gaming-all-video-games	valid	Far Cry 3	Far Cry 3
+global12-gaming-all-video-games	valid	Far Cry 4	Far Cry 4
+global12-gaming-all-video-games	valid	Far Cry 5	Far Cry 5
+global12-gaming-all-video-games	valid	Apex Legends	Apex Legends
+global12-gaming-all-video-games	valid	Overwatch 2	Overwatch 2
+global12-gaming-all-video-games	valid	League of Legends	League of Legends
+global12-gaming-all-video-games	valid	Dota 2	Dota 2
+global12-gaming-all-video-games	valid	FIFA 23	FIFA 23
+global12-gaming-all-video-games	valid	EA FC 24	EA SPORTS FC 24
+global12-gaming-all-video-games	valid	Forza Horizon 5	Forza Horizon 5
+global12-gaming-all-video-games	valid	NFS Most Wanted	Need for Speed: Most Wanted
+global12-gaming-all-video-games	valid	Mario Kart 8	Mario Kart 8
+global12-gaming-all-video-games	valid	Super Mario Bros	Super Mario Bros.
+global12-gaming-all-video-games	valid	Pokemon Go	Pokémon Go
+global12-gaming-all-video-games	valid	Hollow Knight	Hollow Knight
+global12-gaming-all-video-games	valid	Stardew Valley	Stardew Valley
+global12-gaming-all-video-games	valid	Terraria	Terraria
+global12-gaming-all-video-games	valid	The Sims 4	The Sims 4
+global12-gaming-all-video-games	valid	Tetris	Tetris
+global12-gaming-all-video-games	valid	Angry Birds	Angry Birds
+global12-gaming-all-video-games	valid	Geometry Dash	Geometry Dash
+global12-gaming-all-video-games	valid	Detroit Become Human	Detroit: Become Human
+global12-gaming-all-video-games	valid	Days Gone	Days Gone
+global12-gaming-all-video-games	valid	Life is Strange	Life Is Strange
+global12-gaming-all-video-games	valid	State of Decay 2	State of Decay 2
+global12-gaming-all-video-games	valid	The Walking Dead	The Walking Dead: Season One
+global12-gaming-all-video-games	valid	The Legend of Zelda Breath of the Wild	The Legend of Zelda: Breath of the Wild
+global12-gaming-all-video-games	valid	Baldur's Gate 3	Baldur's Gate 3
+global12-gaming-gaming-adventure	invalid	FIFA 23	""
+global12-gaming-gaming-adventure	obvious	GTA V	Grand Theft Auto V
+global12-gaming-gaming-adventure	valid	Uncharted 4	Uncharted 4: A Thief's End
+global12-gaming-gaming-adventure	valid	GTA 5	Grand Theft Auto V
+global12-gaming-gaming-adventure	valid	RDR2	Red Dead Redemption 2
+global12-gaming-gaming-adventure	valid	God of War	God of War
+global12-gaming-gaming-adventure	valid	The Last of Us	The Last of Us
+global12-gaming-gaming-adventure	valid	Tomb Raider	Tomb Raider
+global12-gaming-gaming-adventure	valid	Ghost of Tsushima	Ghost of Tsushima
+global12-gaming-gaming-adventure	valid	Assassin's Creed	Assassin's Creed
+global12-gaming-gaming-adventure	valid	Days Gone	Days Gone
+global12-gaming-gaming-adventure	valid	The Legend of Zelda Breath of the Wild	The Legend of Zelda: Breath of the Wild
+global12-gaming-gaming-fighting	invalid	Candy Crush Saga	""
+global12-gaming-gaming-fighting	obvious	Tekken 8	Tekken 8
+global12-gaming-gaming-fighting	valid	Mortal Kombat	Mortal Kombat
+global12-gaming-gaming-fighting	valid	Tekken 7	Tekken 7
+global12-gaming-gaming-fighting	valid	Street Fighter 6	Street Fighter 6
+global12-gaming-gaming-fighting	valid	Mortal Kombat 11	Mortal Kombat 11
+global12-gaming-gaming-fighting	valid	Mortal Kombat X	Mortal Kombat X
+global12-gaming-gaming-fighting	valid	Super Smash Bros Ultimate	Super Smash Bros. Ultimate
+global12-gaming-gaming-fighting	valid	Brawlhalla	Brawlhalla
+global12-gaming-gaming-fighting	valid	Injustice 2	Injustice 2
+global12-gaming-gaming-fighting	valid	Dragon Ball FighterZ	Dragon Ball FighterZ
+global12-gaming-gaming-first-person-shooter	invalid	Mario Kart 8	""
+global12-gaming-gaming-first-person-shooter	obvious	Valorant	Valorant
+global12-gaming-gaming-first-person-shooter	valid	CSGO	Counter-Strike: Global Offensive
+global12-gaming-gaming-first-person-shooter	valid	CS2	Counter-Strike 2
+global12-gaming-gaming-first-person-shooter	valid	Call of Duty	Call of Duty
+global12-gaming-gaming-first-person-shooter	valid	Doom	Doom
+global12-gaming-gaming-first-person-shooter	valid	Doom Eternal	Doom Eternal
+global12-gaming-gaming-first-person-shooter	valid	Apex Legends	Apex Legends
+global12-gaming-gaming-first-person-shooter	valid	Overwatch	Overwatch
+global12-gaming-gaming-first-person-shooter	valid	Overwatch 2	Overwatch 2
+global12-gaming-gaming-first-person-shooter	valid	Halo Combat Evolved	Halo: Combat Evolved
+global12-gaming-gaming-first-person-shooter	valid	Far Cry 3	Far Cry 3
+global12-gaming-gaming-first-person-shooter	valid	Rainbow Six Siege	Tom Clancy's Rainbow Six Siege
+global12-gaming-gaming-platform-android	invalid	GTA 97	""
+global12-gaming-gaming-platform-android	obvious	Subway Surfers	Subway Surfers
+global12-gaming-gaming-platform-android	valid	Free Fire	Free Fire
+global12-gaming-gaming-platform-android	valid	BGMI	Battlegrounds Mobile India
+global12-gaming-gaming-platform-android	valid	PUBG Mobile	PUBG Mobile
+global12-gaming-gaming-platform-android	valid	COD Mobile	Call of Duty: Mobile
+global12-gaming-gaming-platform-android	valid	Clash of Clans	Clash of Clans
+global12-gaming-gaming-platform-android	valid	Genshin Impact	Genshin Impact
+global12-gaming-gaming-platform-android	valid	Temple Run	Temple Run
+global12-gaming-gaming-platform-android	valid	Minecraft	Minecraft
+global12-gaming-gaming-platform-android	valid	Roblox	Roblox
+global12-gaming-gaming-platform-android	valid	Among Us	Among Us
+global12-gaming-gaming-platform-android	valid	Candy Crush Saga	Candy Crush Saga
+global12-gaming-gaming-platform-android	valid	Ludo King	Ludo King
+global12-gaming-gaming-platform-android	valid	Brawl Stars	Brawl Stars
+global12-gaming-gaming-platform-android	valid	Clash Royale	Clash Royale
+global12-gaming-gaming-platform-android	valid	Asphalt 9	Asphalt 9: Legends
+global12-gaming-gaming-platform-android	valid	Angry Birds	Angry Birds
+global12-gaming-gaming-platform-android	valid	Fruit Ninja	Fruit Ninja
+global12-gaming-gaming-platform-android	valid	Pokemon Go	Pokémon Go
+global12-gaming-gaming-puzzle	invalid	Tekken 8	""
+global12-gaming-gaming-puzzle	obvious	Tetris	Tetris
+global12-gaming-gaming-puzzle	valid	Candy Crush	Candy Crush Saga
+global12-gaming-gaming-puzzle	valid	Candy Crush Saga	Candy Crush Saga
+global12-gaming-gaming-puzzle	valid	Portal	Portal
+global12-gaming-gaming-puzzle	valid	Portal 2	Portal 2
+global12-gaming-gaming-puzzle	valid	Cut the Rope	Cut the Rope
+global12-gaming-gaming-puzzle	valid	Monument Valley	Monument Valley
+global12-gaming-gaming-puzzle	valid	2048	2048
+global12-gaming-gaming-puzzle	valid	Angry Birds	Angry Birds
+global12-gaming-gaming-puzzle	valid	Where's My Water	Where's My Water?
+global12-gaming-gaming-racing	invalid	Minecraft	""
+global12-gaming-gaming-racing	obvious	Forza Horizon 5	Forza Horizon 5
+global12-gaming-gaming-racing	valid	Mario Kart 8	Mario Kart 8
+global12-gaming-gaming-racing	valid	Need for Speed	Need for Speed
+global12-gaming-gaming-racing	valid	NFS Most Wanted	Need for Speed: Most Wanted
+global12-gaming-gaming-racing	valid	Asphalt 8	Asphalt 8: Airborne
+global12-gaming-gaming-racing	valid	Asphalt 9	Asphalt 9: Legends
+global12-gaming-gaming-racing	valid	Real Racing 3	Real Racing 3
+global12-gaming-gaming-racing	valid	Gran Turismo 7	Gran Turismo 7
+global12-gaming-gaming-racing	valid	Hill Climb Racing	Hill Climb Racing
+global12-gaming-gaming-racing	valid	Forza Horizon 4	Forza Horizon 4
+global12-gaming-gaming-role-playing	invalid	FIFA 23	""
+global12-gaming-gaming-role-playing	obvious	Skyrim	The Elder Scrolls V: Skyrim
+global12-gaming-gaming-role-playing	valid	Genshin Impact	Genshin Impact
+global12-gaming-gaming-role-playing	valid	The Witcher 3	The Witcher 3: Wild Hunt
+global12-gaming-gaming-role-playing	valid	Elden Ring	Elden Ring
+global12-gaming-gaming-role-playing	valid	Dark Souls 3	Dark Souls III
+global12-gaming-gaming-role-playing	valid	Baldur's Gate 3	Baldur's Gate 3
+global12-gaming-gaming-role-playing	valid	Final Fantasy VII	Final Fantasy VII
+global12-gaming-gaming-role-playing	valid	Cyberpunk 2077	Cyberpunk 2077
+global12-gaming-gaming-role-playing	valid	Honkai Star Rail	Honkai: Star Rail
+global12-gaming-gaming-role-playing	valid	Fallout 4	Fallout 4
+global12-gaming-gaming-sports	invalid	Skyrim	""
+global12-gaming-gaming-sports	obvious	FIFA 23	FIFA 23
+global12-gaming-gaming-sports	valid	Wii Sports	Wii Sports
+global12-gaming-gaming-sports	valid	EA FC 24	EA SPORTS FC 24
+global12-gaming-gaming-sports	valid	NBA 2K24	NBA 2K24
+global12-gaming-gaming-sports	valid	Rocket League	Rocket League
+global12-gaming-gaming-sports	valid	Cricket 22	Cricket 22
+global12-gaming-gaming-sports	valid	WWE 2K23	WWE 2K23
+global12-gaming-gaming-sports	valid	FIFA 22	FIFA 22
+global12-gaming-gaming-sports	valid	eFootball	eFootball
+global12-gaming-platforms	invalid	banana	""
+global12-gaming-platforms	obvious	PlayStation	PlayStation
+global12-gaming-platforms	valid	Xbox	Xbox
+global12-geography-cities-fr	invalid	London	""
+global12-geography-cities-fr	obvious	Paris	Paris
+global12-geography-cities-fr	valid	Lyon	Lyon
+global12-language-double-ee	invalid	bean	""
+global12-language-double-ee	obvious	tree	tree
+global12-language-double-ee	valid	green	green
+global12-language-double-ll	invalid	apple	""
+global12-language-double-ll	obvious	ball	ball
+global12-language-double-ll	valid	hello	hello
+global12-language-double-oo	invalid	boat	""
+global12-language-double-oo	obvious	book	book
+global12-language-double-oo	valid	moon	moon
+global12-language-double-ss	invalid	apple	""
+global12-language-double-ss	obvious	kiss	kiss
+global12-language-double-ss	valid	grass	grass
+global12-language-double-tt	invalid	chair	""
+global12-language-double-tt	obvious	butter	butter
+global12-language-double-tt	valid	letter	letter
+global12-language-length-4	invalid	table	""
+global12-language-length-4	obvious	game	game
+global12-language-length-4	valid	fish	fish
+global12-language-length-5	invalid	cat	""
+global12-language-length-5	obvious	apple	apple
+global12-language-length-5	valid	water	water
+global12-language-length-7	invalid	word	""
+global12-language-length-7	obvious	picture	picture
+global12-language-length-7	valid	teacher	teacher
+global12-language-letter-j	invalid	apple	""
+global12-language-letter-j	obvious	jump	jump
+global12-language-letter-j	valid	jar	jar
+global12-language-letter-q	invalid	dog	""
+global12-language-letter-q	obvious	queen	queen
+global12-language-letter-q	valid	quick	quick
+global12-language-letter-x	invalid	chair	""
+global12-language-letter-x	obvious	box	box
+global12-language-letter-x	valid	fox	fox
+global12-language-letter-z	invalid	pot	""
+global12-language-letter-z	obvious	zoo	zoo
+global12-language-letter-z	valid	zebra	zebra
+global12-language-palindrome	invalid	apple	""
+global12-language-palindrome	obvious	level	level
+global12-language-palindrome	valid	madam	madam
+global12-language-prefix-mis	invalid	chair	""
+global12-language-prefix-mis	obvious	mistake	mistake
+global12-language-prefix-mis	valid	mislead	mislead
+global12-language-prefix-pre	invalid	train	""
+global12-language-prefix-pre	obvious	preview	preview
+global12-language-prefix-pre	valid	prefix	prefix
+global12-language-prefix-re	invalid	apple	""
+global12-language-prefix-re	obvious	redo	redo
+global12-language-prefix-re	valid	return	return
+global12-language-prefix-un	invalid	tree	""
+global12-language-prefix-un	obvious	undo	undo
+global12-language-prefix-un	valid	unhappy	unhappy
+global12-language-punctuation	invalid	letter A	""
+global12-language-punctuation	obvious	comma	comma
+global12-language-punctuation	valid	period	period
+global12-language-suffix-able	invalid	happiness	""
+global12-language-suffix-able	obvious	readable	readable
+global12-language-suffix-able	valid	table	table
+global12-language-suffix-ful	invalid	fruit	""
+global12-language-suffix-ful	obvious	helpful	helpful
+global12-language-suffix-ful	valid	beautiful	beautiful
+global12-language-suffix-less	invalid	lesser	""
+global12-language-suffix-less	obvious	useless	useless
+global12-language-suffix-less	valid	careless	careless
+global12-language-suffix-ness	invalid	running	""
+global12-language-suffix-ness	obvious	kindness	kindness
+global12-language-suffix-ness	valid	happiness	happiness
+global12-lifestyle-shop	invalid	screw	""
+global12-lifestyle-shop	obvious	bakery	bakery
+global12-lifestyle-shop	valid	bookstore	bookshop
+global12-lifestyle-structure	invalid	banana	""
+global12-lifestyle-structure	obvious	house	house
+global12-lifestyle-structure	valid	hospital	hospital
+global12-literature-author	invalid	Pacific Ocean	""
+global12-literature-author	obvious	Shakespeare	William Shakespeare
+global12-literature-author	valid	JK Rowling	J. K. Rowling
+global12-literature-fiction	invalid	newspaper	""
+global12-literature-fiction	obvious	fantasy	fantasy
+global12-literature-fiction	valid	science fiction	science fiction
+global12-literature-poem	invalid	guitar	""
+global12-literature-poem	obvious	haiku	haiku
+global12-literature-poem	valid	sonnet	sonnet
+global12-music-music-dj	invalid	Pacific Ocean	""
+global12-music-music-dj	obvious	Alan Walker	Alan Walker
+global12-music-music-dj	valid	Avicii	Avicii
+global12-nature-bird-of-prey	invalid	pigeon	""
+global12-nature-bird-of-prey	obvious	eagle	eagle
+global12-nature-bird-of-prey	valid	hawk	hawk
+global12-nature-feline	invalid	wolf	""
+global12-nature-feline	obvious	tiger	tiger
+global12-nature-feline	valid	lion	lion
+global12-nature-shark	invalid	blue whale	""
+global12-nature-shark	obvious	great white	great white shark
+global12-nature-shark	valid	hammerhead	hammerhead
+global12-nature-snake	invalid	iguana	""
+global12-nature-snake	obvious	cobra	cobra
+global12-nature-snake	valid	python	python
+global12-science-length-unit	invalid	gram	""
+global12-science-length-unit	obvious	metre	meter
+global12-science-length-unit	valid	kilometer	kilometer
+global12-science-mass-unit	invalid	litre	""
+global12-science-mass-unit	obvious	kilogram	kilogram
+global12-science-mass-unit	valid	gram	gram
+global12-science-measuring-instrument	invalid	paperweight	""
+global12-science-measuring-instrument	obvious	ruler	ruler
+global12-science-measuring-instrument	valid	thermometer	thermometer
+global12-science-mineral	invalid	wood	""
+global12-science-mineral	obvious	quartz	quartz
+global12-science-mineral	valid	diamond	Diamond
+global12-science-muscle	invalid	liver	""
+global12-science-muscle	obvious	biceps	biceps
+global12-science-muscle	valid	triceps	triceps
+global12-science-organ	invalid	femur	""
+global12-science-organ	obvious	heart	heart
+global12-science-organ	valid	liver	liver
+global12-science-polygon	invalid	circle	""
+global12-science-polygon	obvious	triangle	triangle
+global12-science-polygon	valid	square	square
+global12-science-rock	invalid	oxygen gas	""
+global12-science-rock	obvious	granite	granite
+global12-science-rock	valid	basalt	basalt
+global12-science-star	invalid	Mars	""
+global12-science-star	obvious	Sun	sun
+global12-science-star	valid	Sirius	Sirius
+global12-science-storm	invalid	rainbow	""
+global12-science-storm	obvious	hurricane	hurricane
+global12-science-storm	valid	tornado	tornado
+global12-science-time-unit	invalid	kilogram	""
+global12-science-time-unit	obvious	second	second
+global12-science-time-unit	valid	hour	hour
+global12-science-vitamin	invalid	protein	""
+global12-science-vitamin	obvious	vitamin C	vitamin C
+global12-science-vitamin	valid	vitamin D	vitamin D
+global12-sports-ball-game	invalid	swimming	""
+global12-sports-ball-game	obvious	football	football
+global12-sports-ball-game	valid	basketball	basketball
+global12-sports-sports-boxing	invalid	Sachin Tendulkar	""
+global12-sports-sports-boxing	obvious	Mike Tyson	Mike Tyson
+global12-sports-sports-boxing	valid	Muhammad Ali	Muhammad Ali
+geo-rule-coast	invalid	Nepal	""
+geo-rule-coast	obvious	India	India
+geo-rule-coast	valid	USA	United States
+geo-rule-capital-asia	invalid	London	""
+geo-rule-capital-asia	obvious	Tokyo	Tokyo
+geo-rule-capital-asia	valid	New Delhi	New Delhi
+geo-rule-capital-europe	invalid	Tokyo	""
+geo-rule-capital-europe	obvious	Paris	Paris
+geo-rule-capital-europe	valid	Berlin	Berlin
+geo-rule-places-in	invalid	Paris	""
+geo-rule-places-in	obvious	Chennai	Chennai
+geo-rule-places-in	valid	Coimbatore	Coimbatore
+geo-rule-flag-count-3	invalid	Japan	""
+geo-rule-flag-count-3	obvious	France	France
+geo-rule-flag-count-3	valid	Germany	Germany
+geo-rule-flag-symbol-star	invalid	France	""
+geo-rule-flag-symbol-star	obvious	USA	United States
+geo-rule-flag-symbol-star	valid	China	China
+geo-rule-currency-shared-names	invalid	pound of flour	""
+geo-rule-currency-shared-names	obvious	euro	Euro
+geo-rule-currency-shared-names	valid	US dollar	United States dollar
+everyday-school-bag	invalid	mountain	""
+everyday-school-bag	obvious	a pen	Pen
+everyday-school-bag	valid	geometry box	Geometry box
+everyday-collect	invalid	not coins	""
+everyday-collect	obvious	stamps	Stamp
+everyday-collect	valid	shells	Shell
+everyday-seat	invalid	lightning	""
+everyday-seat	obvious	a chair	Chair
+everyday-seat	valid	a wooden stool	Stool
+everyday-late	invalid	arrived early	""
+everyday-late	obvious	traffic	Traffic
+everyday-late	valid	missed my bus	Missed the bus
+everyday-birthday	invalid	not cake	""
+everyday-birthday	obvious	cake	Cake
+everyday-birthday	valid	presents	Gift
+everyday-hotel	invalid	active volcano	""
+everyday-hotel	obvious	bed	Bed
+everyday-hotel	valid	a clean pillow	Pillow
+everyday-bookmark	invalid	ocean	""
+everyday-bookmark	obvious	a receipt	Receipt
+everyday-bookmark	valid	a bus pass	Bus pass
+everyday-book-cover	invalid	not a title	""
+everyday-book-cover	obvious	title	Title
+everyday-book-cover	valid	author	Author
+everyday-read-spot	invalid	nowhere	""
+everyday-read-spot	obvious	in bed	Bed
+everyday-read-spot	valid	on the train	Train
+everyday-fairy-place	invalid	not a castle	""
+everyday-fairy-place	obvious	castle	Castle
+everyday-fairy-place	valid	forest	Forest
+everyday-storybook	invalid	not a princess	""
+everyday-storybook	obvious	princess	Princess
+everyday-storybook	valid	a witch	Witch
+everyday-reading-material	invalid	gravity	""
+everyday-reading-material	obvious	books	Book
+everyday-reading-material	valid	newspapers	Newspaper
+everyday-wedding	invalid	not the bride	""
+everyday-wedding	obvious	bride	Bride
+everyday-wedding	valid	wedding ring	Ring
+everyday-gift	invalid	no gift	""
+everyday-gift	obvious	flowers	Flower
+everyday-gift	valid	a watch	Watch
+everyday-festival	invalid	not dancing	""
+everyday-festival	obvious	pray	Pray
+everyday-festival	valid	light lamps	Light candles
+everyday-parade	invalid	not a flag	""
+everyday-parade	obvious	floats	Float
+everyday-parade	valid	flags	Flag
+everyday-concert	invalid	not a singer	""
+everyday-concert	obvious	singer	Singer
+everyday-concert	valid	guitar	Guitar
+everyday-play-music	invalid	pillow	""
+everyday-play-music	obvious	phone	Phone
+everyday-play-music	valid	bluetooth speaker	Speaker
+everyday-hear-music	invalid	nowhere	""
+everyday-hear-music	obvious	car	Car
+everyday-hear-music	valid	shopping mall	Mall
+everyday-song-topic	invalid	not love	""
+everyday-song-topic	obvious	love	Love
+everyday-song-topic	valid	heartbreak	Heartbreak
+everyday-game-pickups	invalid	not a coin	""
+everyday-game-pickups	obvious	coin	Coins
+everyday-game-pickups	valid	health potion	Health potion
+everyday-game-ruin	invalid	no lag	""
+everyday-game-ruin	obvious	lag	Lag
+everyday-game-ruin	valid	power cut	Power cut
+everyday-playground	invalid	sleeping	""
+everyday-playground	obvious	tag	Tag
+everyday-playground	valid	hide and seek	Hide and seek
+everyday-movie-snack	invalid	movie ticket	""
+everyday-movie-snack	obvious	popcorn	Popcorn
+everyday-movie-snack	valid	coke	Coke
+everyday-stadium	invalid	not a scoreboard	""
+everyday-stadium	obvious	crowd	Fan
+everyday-stadium	valid	scoreboard	Scoreboard
+everyday-garden	invalid	not a flower	""
+everyday-garden	obvious	flowers	Flower
+everyday-garden	valid	grass	Grass
+everyday-electric	invalid	wooden spoon	""
+everyday-electric	obvious	fan	Fan
+everyday-electric	valid	TV	TV
+everyday-wood	invalid	plastic fork	""
+everyday-wood	obvious	door	Door
+everyday-wood	valid	a wooden desk	Desk
+everyday-glass	invalid	plastic bottle	""
+everyday-glass	obvious	window	Window
+everyday-glass	valid	wine glass	Wine glass
+everyday-paper	invalid	steel fork	""
+everyday-paper	obvious	book	Book
+everyday-paper	valid	paper bag	Paper bag
+everyday-pocket	invalid	a double bed	""
+everyday-pocket	obvious	keys	Key
+everyday-pocket	valid	some coins	Coin
+everyday-lost	invalid	not keys	""
+everyday-lost	obvious	keys	Key
+everyday-lost	valid	my phone	Phone
+everyday-under-bed	invalid	a skyscraper	""
+everyday-under-bed	obvious	dust	Dust
+everyday-under-bed	valid	a toy car	Toy car
+everyday-library	invalid	not books	""
+everyday-library	obvious	books	Book
+everyday-library	valid	a librarian	Librarian
+everyday-castle	invalid	not a king	""
+everyday-castle	obvious	king	King
+everyday-castle	valid	a guard	Guard
+everyday-treasure	invalid	a skyscraper	""
+everyday-treasure	obvious	gold	Gold
+everyday-treasure	valid	jewels	Jewel
+everyday-clue	invalid	not blood	""
+everyday-clue	obvious	fingerprints	Fingerprint
+everyday-clue	valid	hair	Hair
+everyday-hideout	invalid	not a cave	""
+everyday-hideout	obvious	a cave	Cave
+everyday-hideout	valid	an abandoned building	Abandoned house
+everyday-power	invalid	not flying	""
+everyday-power	obvious	flying	Flying
+everyday-power	valid	invisibility	Invisibility
+everyday-write	invalid	ocean	""
+everyday-write	obvious	pen	Pen
+everyday-write	valid	a pencil	Pencil
+everyday-magic	invalid	not a wand	""
+everyday-magic	obvious	wand	Wand
+everyday-magic	valid	mirror	Mirror
+everyday-sing	invalid	not in church	""
+everyday-sing	obvious	in the shower	Shower
+everyday-sing	valid	at school	School
+everyday-wake	invalid	silence only	""
+everyday-wake	obvious	alarm clock	Alarm
+everyday-wake	valid	dog barking	Barking
+everyday-emotion	invalid	a screwdriver	""
+everyday-emotion	obvious	happiness	Happiness
+everyday-emotion	valid	sadness	Sadness
+everyday-beat	invalid	not a table	""
+everyday-beat	obvious	a drum	Drum
+everyday-beat	valid	a table	Table
+everyday-video	invalid	not a dancer	""
+everyday-video	obvious	dancers	Dancer
+everyday-video	valid	cars	Car
+everyday-street-sound	invalid	sunlight	""
+everyday-street-sound	obvious	horns	Horn
+everyday-street-sound	valid	traffic	Traffic
+everyday-listen	invalid	not dancing	""
+everyday-listen	obvious	dance	Dance
+everyday-listen	valid	study	Study
+everyday-decoration	invalid	not balloons	""
+everyday-decoration	obvious	balloons	Balloon
+everyday-decoration	valid	fresh flowers	Flower
+everyday-souvenir	invalid	not a magnet	""
+everyday-souvenir	obvious	magnet	Magnet
+everyday-souvenir	valid	keychain	Keychain
+everyday-family	invalid	not eating	""
+everyday-family	obvious	travel	Travel
+everyday-family	valid	eat together	Eat
+everyday-paint	invalid	not a tree	""
+everyday-paint	obvious	a landscape	Landscape
+everyday-paint	valid	a portrait	Portrait
+everyday-light-up	invalid	a puddle	""
+everyday-light-up	obvious	candles	Candle
+everyday-light-up	valid	fireworks	Firework
+everyday-museum	invalid	not a painting	""
+everyday-museum	obvious	paintings	Painting
+everyday-museum	valid	statues	Statue
+everyday-fair	invalid	not a ride	""
+everyday-fair	obvious	ferris wheel	Ferris wheel
+everyday-fair	valid	rides	Ride
+everyday-soothing	invalid	a photograph	""
+everyday-soothing	obvious	rain	Rain
+everyday-soothing	valid	waves	Wave
+everyday-dance-event	invalid	a cardboard box	""
+everyday-dance-event	obvious	weddings	Wedding
+everyday-dance-event	valid	birthdays	Birthday
+everyday-blow	invalid	a brick	""
+everyday-blow	obvious	flute	Flute
+everyday-blow	valid	whistle	Whistle
+everyday-wrap	invalid	thunder	""
+everyday-wrap	obvious	wrapping paper	Wrapping paper
+everyday-wrap	valid	newspaper	Newspaper
+casual-indian-festivals	invalid	umbrella	""
+casual-indian-festivals	obvious	Diwali	Diwali
+casual-indian-festivals	valid	Pongal	Pongal
+casual-indian-snacks	invalid	granite	""
+casual-indian-snacks	obvious	samosa	Samosa
+casual-indian-snacks	valid	murukku	Murukku
+casual-indian-sweets	invalid	steel	""
+casual-indian-sweets	obvious	gulab jamun	Gulab jamun
+casual-indian-sweets	valid	jalebi	Jalebi
+cinema-allu-arjun	invalid	Jawan	""
+cinema-allu-arjun	obvious	Pushpa	Pushpa: The Rise
+cinema-allu-arjun	valid	Arya	Arya
+cinema-anirudh-ravichander	invalid	Roja	""
+cinema-anirudh-ravichander	obvious	Leo	Leo
+cinema-anirudh-ravichander	valid	Vikram	Vikram
+cinema-devi-sri-prasad	invalid	Baahubali	""
+cinema-devi-sri-prasad	obvious	Pushpa	Pushpa: The Rise
+cinema-devi-sri-prasad	valid	Rangasthalam	Rangasthalam
+cinema-dulquer-salmaan	invalid	Premam	""
+cinema-dulquer-salmaan	obvious	Bangalore Days	Bangalore Days
+cinema-dulquer-salmaan	valid	Ustad Hotel	Ustad Hotel
+cinema-jeethu-joseph	invalid	Leo	""
+cinema-jeethu-joseph	obvious	Drishyam	Drishyam
+cinema-jeethu-joseph	valid	Drishyam 2	Drishyam 2
+cinema-kannada-2024	invalid	Kantara	""
+cinema-kannada-2024	obvious	UI	UI
+cinema-kannada-2024	valid	Max	Max
+cinema-malayalam-2024	invalid	Premam	""
+cinema-malayalam-2024	obvious	Premalu	Premalu
+cinema-malayalam-2024	valid	Aavesham	Aavesham
+cinema-mani-ratnam	invalid	Jailer	""
+cinema-mani-ratnam	obvious	Roja	Roja
+cinema-mani-ratnam	valid	Bombay	Bombay
+cinema-puneeth-rajkumar	invalid	Kantara	""
+cinema-puneeth-rajkumar	obvious	Appu	Appu
+cinema-puneeth-rajkumar	valid	James	James
+cinema-rajinikanth	invalid	Premam	""
+cinema-rajinikanth	obvious	Baasha	Baashha
+cinema-rajinikanth	valid	Jailer	Jailer
+cinema-ravi-basrur	invalid	Vikram	""
+cinema-ravi-basrur	obvious	KGF Chapter 1	K.G.F: Chapter 1
+cinema-ravi-basrur	valid	KGF Chapter 2	K.G.F: Chapter 2
+cinema-ss-rajamouli	invalid	Jawan	""
+cinema-ss-rajamouli	obvious	RRR	RRR
+cinema-ss-rajamouli	valid	Baahubali	Baahubali: The Beginning
+cinema-sushin-shyam	invalid	Bahubali	""
+cinema-sushin-shyam	obvious	Aavesham	Aavesham
+cinema-sushin-shyam	valid	Manjummel Boys	Manjummel Boys
+cinema-tamil-2024	invalid	Jailer	""
+cinema-tamil-2024	obvious	Maharaja	Maharaja
+cinema-tamil-2024	valid	Amaran	Amaran
+cinema-telugu-2024	invalid	RRR	""
+cinema-telugu-2024	obvious	Kalki 2898 AD	Kalki 2898 AD
+cinema-telugu-2024	valid	Pushpa 2	Pushpa 2: The Rule
+cinema-upendra	invalid	KGF	""
+cinema-upendra	obvious	Om	Om
+cinema-upendra	valid	Upendra	Upendra
+culture-churches	invalid	Taj Mahal	""
+culture-churches	obvious	Basilica of Bom Jesus	Basilica of Bom Jesus
+culture-churches	valid	San Thome Cathedral	San Thome Basilica
+culture-classical-dance	invalid	hip hop	""
+culture-classical-dance	obvious	Bharatanatyam	Bharatanatyam
+culture-classical-dance	valid	Kathak	Kathak
+culture-dynasties	invalid	Roman Empire	""
+culture-dynasties	obvious	Chola	Chola
+culture-dynasties	valid	Mughal	Mughal
+culture-gurdwaras	invalid	Jama Masjid	""
+culture-gurdwaras	obvious	Golden Temple	Golden Temple
+culture-gurdwaras	valid	Hemkund Sahib	Hemkund Sahib
+culture-harvest-festivals	invalid	Christmas	""
+culture-harvest-festivals	obvious	Pongal	Pongal
+culture-harvest-festivals	valid	Onam	Onam
+culture-indian-buddhist-sites	invalid	Red Fort	""
+culture-indian-buddhist-sites	obvious	Sanchi	Sanchi Stupa
+culture-indian-buddhist-sites	valid	Bodh Gaya	Mahabodhi Temple
+culture-indian-embroidery	invalid	samosa	""
+culture-indian-embroidery	obvious	Phulkari	Phulkari
+culture-indian-embroidery	valid	Chikankari	Chikankari
+culture-indian-painting	invalid	tabla	""
+culture-indian-painting	obvious	Madhubani	Madhubani
+culture-indian-painting	valid	Warli	Warli
+culture-indian-palaces	invalid	Marina Beach	""
+culture-indian-palaces	obvious	Mysore Palace	Mysore Palace
+culture-indian-palaces	valid	Hawa Mahal	Hawa Mahal
+culture-indian-pottery	invalid	silk saree	""
+culture-indian-pottery	obvious	Jaipur blue pottery	Jaipur blue pottery
+culture-indian-pottery	valid	Bankura horse	Bankura Panchmura terracotta
+culture-indian-rock-cut-caves	invalid	India Gate	""
+culture-indian-rock-cut-caves	obvious	Ajanta	Ajanta Caves
+culture-indian-rock-cut-caves	valid	Ellora	Ellora Caves
+culture-jain-sites	invalid	Golden Temple	""
+culture-jain-sites	obvious	Dilwara temples	Dilwara Temples
+culture-jain-sites	valid	Palitana	Palitana Temples
+culture-jewellery	invalid	idli	""
+culture-jewellery	obvious	jhumka	Jhumka
+culture-jewellery	valid	mangalsutra	Mangalsutra
+culture-martial-arts	invalid	tennis	""
+culture-martial-arts	obvious	Kalaripayattu	Kalaripayattu
+culture-martial-arts	valid	Silambam	Silambam
+culture-metal-crafts	invalid	cotton weaving	""
+culture-metal-crafts	obvious	Bidriware	Bidriware
+culture-metal-crafts	valid	Dhokra	Dhokra
+culture-mosques	invalid	St Paul cathedral	""
+culture-mosques	obvious	Jama Masjid	Jama Masjid Delhi
+culture-mosques	valid	Mecca Masjid	Mecca Masjid
+culture-puppetry	invalid	sitar	""
+culture-puppetry	obvious	Kathputli	Kathputli
+culture-puppetry	valid	Tholu Bommalata	Tholu Bommalata
+culture-rulers	invalid	Napoleon	""
+culture-rulers	obvious	Ashoka	Ashoka
+culture-rulers	valid	Akbar	Akbar
+culture-sacred-texts	invalid	Quran	""
+culture-sacred-texts	obvious	Bhagavad Gita	Bhagavad Gita
+culture-sacred-texts	valid	Ramayana	Ramayana
+culture-scripts	invalid	English language	""
+culture-scripts	obvious	Devanagari	Devanagari
+culture-scripts	valid	Tamil	Tamil
+culture-stepwells	invalid	Gateway of India	""
+culture-stepwells	obvious	Rani ki Vav	Rani ki Vav
+culture-stepwells	valid	Chand Baori	Chand Baori
+culture-stone-crafts	invalid	glass blowing	""
+culture-stone-crafts	obvious	Pietra dura	Pietra dura
+culture-stone-crafts	valid	Mamallapuram stone carving	Mahabalipuram Stone Sculpture
+culture-textile-printing	invalid	pottery	""
+culture-textile-printing	obvious	Bandhani	Bandhani
+culture-textile-printing	valid	Kalamkari	Kalamkari
+culture-theatre	invalid	badminton	""
+culture-theatre	obvious	Yakshagana	Yakshagana
+culture-theatre	valid	Kathakali	Kathakali
+culture-unesco-sites	invalid	Eiffel Tower	""
+culture-unesco-sites	obvious	Taj Mahal	Taj Mahal
+culture-unesco-sites	valid	Red Fort	Red Fort Complex
+culture-wood-crafts	invalid	pani puri	""
+culture-wood-crafts	obvious	Channapatna toys	Channapatna Toys
+culture-wood-crafts	valid	Kondapalli toys	Kondapalli Toys
+district-ap	invalid	Chennai	""
+district-ap	obvious	Guntur	Guntur
+district-ap	valid	Krishna	Krishna
+district-ka	invalid	Kochi	""
+district-ka	obvious	Mysuru	Mysuru
+district-ka	valid	Bengaluru Urban	Bengaluru Urban
+district-kl	invalid	Chennai	""
+district-kl	obvious	Kozhikode	Kozhikode
+district-kl	valid	Ernakulam	Ernakulam
+district-tg	invalid	Madurai	""
+district-tg	obvious	Hyderabad	Hyderabad
+district-tg	valid	Nizamabad	Nizamabad
+district-tn	invalid	Kochi	""
+district-tn	obvious	Coimbatore	Coimbatore
+district-tn	valid	Chennai	Chennai
+food-kerala-sadya	invalid	chicken tikka	""
+food-kerala-sadya	obvious	avial	Avial
+food-kerala-sadya	valid	payasam	Payasam
+food-south-breakfast	invalid	pizza	""
+food-south-breakfast	obvious	idli	Idli
+food-south-breakfast	valid	dosa	Dosa
+geo-indian-states	invalid	Nepal	""
+geo-indian-states	obvious	Tamil Nadu	Tamil Nadu
+geo-indian-states	valid	Kerala	Kerala
+geo-major-rivers	invalid	Amazon	""
+geo-major-rivers	obvious	Kaveri	Kaveri
+geo-major-rivers	valid	Godavari	Godavari
+geo-south-hill-stations	invalid	Shimla	""
+geo-south-hill-stations	obvious	Ooty	Ooty
+geo-south-hill-stations	valid	Munnar	Munnar
+india-airports	invalid	Heathrow	""
+india-airports	obvious	Chennai airport	Chennai International Airport
+india-airports	valid	Delhi airport	Indira Gandhi International Airport
+india-assam-food	invalid	sushi	""
+india-assam-food	obvious	khar	Khaar
+india-assam-food	valid	masor tenga	Masor tenga
+india-bays-gulfs	invalid	Gulf of Mexico	""
+india-bays-gulfs	obvious	Bay of Bengal	Bay of Bengal
+india-bays-gulfs	valid	Gulf of Mannar	Gulf of Mannar
+india-beaches	invalid	Bondi Beach	""
+india-beaches	obvious	Marina Beach	Marina Beach
+india-beaches	valid	Juhu Beach	Juhu Beach
+india-bengal-food	invalid	tacos	""
+india-bengal-food	obvious	machher jhol	Macher Jhol
+india-bengal-food	valid	rosogolla	Rasgulla
+india-bihar-food	invalid	pizza	""
+india-bihar-food	obvious	litti chokha	Litti chokha
+india-bihar-food	valid	thekua	Thekua
+india-bridges	invalid	Golden Gate Bridge	""
+india-bridges	obvious	Howrah Bridge	Howrah Bridge
+india-bridges	valid	Pamban Bridge	Pamban Bridge
+india-canals	invalid	Suez Canal	""
+india-canals	obvious	Indira Gandhi Canal	Indira Gandhi Canal
+india-canals	valid	Buckingham Canal	Buckingham Canal
+india-caves	invalid	Mount Everest	""
+india-caves	obvious	Ajanta	Ajanta Caves
+india-caves	valid	Ellora	Ellora Caves
+india-chicken-dishes	invalid	paneer tikka	""
+india-chicken-dishes	obvious	butter chicken	Butter chicken
+india-chicken-dishes	valid	chicken tikka	Chicken tikka
+india-coastal-points	invalid	Cape Horn	""
+india-coastal-points	obvious	Cape Comorin	Cape Comorin
+india-coastal-points	valid	Point Calimere	Point Calimere
+india-coconut-dishes	invalid	plain ice	""
+india-coconut-dishes	obvious	coconut chutney	Coconut chutney
+india-coconut-dishes	valid	avial	Avial
+india-dams	invalid	Hoover Dam	""
+india-dams	obvious	Mettur Dam	Mettur Dam
+india-dams	valid	Bhakra Dam	Bhakra Dam
+india-districts	invalid	London	""
+india-districts	obvious	Coimbatore	Coimbatore
+india-districts	valid	Mumbai Suburban	Mumbai Suburban
+india-film-actor	invalid	Eiffel Tower	""
+india-film-actor	obvious	Rajinikanth	Rajinikanth
+india-film-actor	valid	Vijay	Vijay
+india-film-cinematographer	invalid	Mona Lisa	""
+india-film-cinematographer	obvious	Santosh Sivan	Santosh Sivan
+india-film-cinematographer	valid	Ravi Varman	Ravi Varman
+india-film-director	invalid	Pacific Ocean	""
+india-film-director	obvious	Mani Ratnam	Mani Ratnam
+india-film-director	valid	Shankar	S. Shankar
+india-film-producer	invalid	Jupiter planet	""
+india-film-producer	obvious	Karan Johar	Karan Johar
+india-film-producer	valid	Gauri Khan	Gauri Khan
+india-film-screenwriter	invalid	Mount Everest	""
+india-film-screenwriter	obvious	Salim Khan	Salim Khan
+india-film-screenwriter	valid	Javed Akhtar	Javed Akhtar
+india-films-action	invalid	Finding Nemo	""
+india-films-action	obvious	Jawan	Jawan
+india-films-action	valid	War	War
+india-films-animated	invalid	Titanic	""
+india-films-animated	obvious	Hanuman	Hanuman
+india-films-animated	valid	Roadside Romeo	Roadside Romeo
+india-films-bengali	invalid	Sholay	""
+india-films-bengali	obvious	Pather Panchali	Pather Panchali
+india-films-bengali	valid	Charulata	Charulata
+india-films-comedy	invalid	Titanic	""
+india-films-comedy	obvious	Hera Pheri	Hera Pheri
+india-films-comedy	valid	Welcome	Welcome
+india-films-crime	invalid	Toy Story	""
+india-films-crime	obvious	Satya	Satya
+india-films-crime	valid	Gangs of Wasseypur	Gangs of Wasseypur
+india-films-documentary	invalid	Jawan	""
+india-films-documentary	obvious	The Elephant Whisperers	The Elephant Whisperers
+india-films-documentary	valid	All That Breathes	All That Breathes
+india-films-drama	invalid	Avatar	""
+india-films-drama	obvious	Dangal	Dangal
+india-films-drama	valid	Swades	Swades
+india-films-hindi	invalid	Kantara	""
+india-films-hindi	obvious	Sholay	Sholay
+india-films-hindi	valid	3 Idiots	3 Idiots
+india-films-horror	invalid	Finding Nemo	""
+india-films-horror	obvious	Tumbbad	Tumbbad
+india-films-horror	valid	Stree	Stree
+india-films-kannada	invalid	Premam	""
+india-films-kannada	obvious	Kantara	Kantara
+india-films-kannada	valid	KGF Chapter 1	K.G.F: Chapter 1
+india-films-malayalam	invalid	KGF	""
+india-films-malayalam	obvious	Drishyam	Drishyam
+india-films-malayalam	valid	Premam	Premam
+india-films-marathi	invalid	Jawan	""
+india-films-marathi	obvious	Sairat	Sairat
+india-films-marathi	valid	Natsamrat	Natsamrat
+india-films-punjabi	invalid	Drishyam	""
+india-films-punjabi	obvious	Jatt and Juliet	Jatt & Juliet
+india-films-punjabi	valid	Carry On Jatta	Carry On Jatta
+india-films-romance	invalid	Frozen	""
+india-films-romance	obvious	DDLJ	Dilwale Dulhania Le Jayenge
+india-films-romance	valid	Aashiqui 2	Aashiqui 2
+india-films-science-fiction	invalid	Casablanca	""
+india-films-science-fiction	obvious	Enthiran	Enthiran
+india-films-science-fiction	valid	2.0	2.0
+india-films-sports	invalid	Avatar	""
+india-films-sports	obvious	Dangal	Dangal
+india-films-sports	valid	Chak De India	Chak De! India
+india-films-tamil	invalid	Kantara	""
+india-films-tamil	obvious	Vikram	Vikram
+india-films-tamil	valid	Leo	Leo
+india-films-telugu	invalid	Jailer	""
+india-films-telugu	obvious	RRR	RRR
+india-films-telugu	valid	Pushpa	Pushpa: The Rise
+india-films-thriller	invalid	Bambi	""
+india-films-thriller	obvious	Andhadhun	Andhadhun
+india-films-thriller	valid	Kahaani	Kahaani
+india-fish-dishes	invalid	paneer	""
+india-fish-dishes	obvious	fish curry	Fish curry
+india-fish-dishes	valid	meen kuzhambu	Fish curry
+india-glaciers	invalid	Nile	""
+india-glaciers	obvious	Siachen	Siachen Glacier
+india-glaciers	valid	Gangotri	Gangotri Glacier
+india-goa-food	invalid	sushi	""
+india-goa-food	obvious	vindaloo	Pork vindaloo
+india-goa-food	valid	fish curry	Goan fish curry
+india-gujarat-food	invalid	sushi	""
+india-gujarat-food	obvious	dhokla	Dhokla
+india-gujarat-food	valid	thepla	Thepla
+india-himachal-food	invalid	sushi	""
+india-himachal-food	obvious	siddu	Siddu
+india-himachal-food	valid	dham	Himachali Dham
+india-islands	invalid	Iceland	""
+india-islands	obvious	Majuli	Majuli Island
+india-islands	valid	Elephanta Island	Elephanta Island
+india-jaggery-sweets	invalid	salt	""
+india-jaggery-sweets	obvious	chikki	Lonavala chikki
+india-jaggery-sweets	valid	sweet pongal	Sweet pongal
+india-karnataka-food	invalid	sushi	""
+india-karnataka-food	obvious	bisi bele bath	Bisi bele bath
+india-karnataka-food	valid	ragi mudde	Ragi mudde
+india-kashmir-food	invalid	sushi	""
+india-kashmir-food	obvious	rogan josh	Rogan josh
+india-kashmir-food	valid	gushtaba	Goshtaba
+india-kerala-food	invalid	pizza	""
+india-kerala-food	obvious	appam	Appam
+india-kerala-food	valid	puttu	Puttu
+india-lakes	invalid	Lake Erie	""
+india-lakes	obvious	Dal Lake	Dal Lake
+india-lakes	valid	Chilika Lake	Chilika Lake
+india-lentil-dishes	invalid	apple juice	""
+india-lentil-dishes	obvious	dal makhani	Dal makhani
+india-lentil-dishes	valid	besan ladoo	Besan ladoo
+india-lifestyle-airline	invalid	Emirates	""
+india-lifestyle-airline	obvious	IndiGo	IndiGo
+india-lifestyle-airline	valid	Air India	Air India
+india-lifestyle-amusement-park	invalid	Disneyland Paris	""
+india-lifestyle-amusement-park	obvious	Wonderla	Wonderla
+india-lifestyle-amusement-park	valid	Imagicaa	Imagicaa
+india-lifestyle-automotive	invalid	Toyota Japan	""
+india-lifestyle-automotive	obvious	Tata Motors	Tata Motors Limited
+india-lifestyle-automotive	valid	Mahindra and Mahindra	Mahindra & Mahindra
+india-lifestyle-bank	invalid	Bank of Japan	""
+india-lifestyle-bank	obvious	SBI	State Bank of India
+india-lifestyle-bank	valid	HDFC Bank	HDFC Bank‬
+india-lifestyle-bus-company	invalid	Greyhound USA	""
+india-lifestyle-bus-company	obvious	TNSTC	Tamil Nadu State Transport Corporation
+india-lifestyle-bus-company	valid	KSRTC	KSRTC
+india-lifestyle-business-school	invalid	Harvard	""
+india-lifestyle-business-school	obvious	IIM Ahmedabad	IIM Ahmedabad
+india-lifestyle-business-school	valid	IIM Bangalore	IIM Bangalore
+india-lifestyle-cooperative	invalid	Netflix	""
+india-lifestyle-cooperative	obvious	Amul	Amul
+india-lifestyle-cooperative	valid	IFFCO	IFFCO
+india-lifestyle-ecommerce	invalid	Walmart USA	""
+india-lifestyle-ecommerce	obvious	Flipkart	Flipkart
+india-lifestyle-ecommerce	valid	Meesho	Meesho
+india-lifestyle-engineering-college	invalid	MIT USA	""
+india-lifestyle-engineering-college	obvious	IIT Madras	IIT Madras
+india-lifestyle-engineering-college	valid	PSG College of Technology	PSG College of Technology
+india-lifestyle-financial	invalid	Google USA	""
+india-lifestyle-financial	obvious	Bajaj Finance	Bajaj Finance
+india-lifestyle-financial	valid	Paytm	Paytm
+india-lifestyle-food-industry	invalid	Nike	""
+india-lifestyle-food-industry	obvious	Britannia	Britannia Industries
+india-lifestyle-food-industry	valid	Parle Products	Parle Products
+india-lifestyle-hospital	invalid	Johns Hopkins Hospital	""
+india-lifestyle-hospital	obvious	Apollo Hospitals	Apollo Hospitals
+india-lifestyle-hospital	valid	AIIMS Delhi	All India Institute of Medical Sciences, New Delhi
+india-lifestyle-hotel	invalid	Burj Al Arab	""
+india-lifestyle-hotel	obvious	Taj Mahal Palace	Taj Mahal Palace Hotel
+india-lifestyle-hotel	valid	Oberoi Mumbai	The Oberoi Mumbai
+india-lifestyle-law-school	invalid	Harvard Law School	""
+india-lifestyle-law-school	obvious	NLSIU	National Law School of India University
+india-lifestyle-law-school	valid	NALSAR	Nalsar University of Law
+india-lifestyle-magazine	invalid	Time USA	""
+india-lifestyle-magazine	obvious	India Today	India Today
+india-lifestyle-magazine	valid	Ananda Vikatan	Ananda Vikatan
+india-lifestyle-mall	invalid	Dubai Mall	""
+india-lifestyle-mall	obvious	Lulu Mall Kochi	Lulu Mall Kochi
+india-lifestyle-mall	valid	Phoenix Marketcity	Phoenix Marketcity
+india-lifestyle-medical-college	invalid	Oxford University	""
+india-lifestyle-medical-college	obvious	Madras Medical College	Madras Medical College
+india-lifestyle-medical-college	valid	AIIMS Delhi	All India Institute of Medical Sciences, New Delhi
+india-lifestyle-movie-theater	invalid	Hollywood sign	""
+india-lifestyle-movie-theater	obvious	Sathyam Cinemas	Sathyam Cinemas
+india-lifestyle-movie-theater	valid	Maratha Mandir	Maratha Mandir
+india-lifestyle-newspaper	invalid	Washington Post	""
+india-lifestyle-newspaper	obvious	The Hindu	The Hindu
+india-lifestyle-newspaper	valid	Times of India	The Times of India
+india-lifestyle-online-marketplace	invalid	eBay USA	""
+india-lifestyle-online-marketplace	obvious	Flipkart	Flipkart
+india-lifestyle-online-marketplace	valid	Snapdeal	Snapdeal
+india-lifestyle-pharmaceutical	invalid	Pfizer USA	""
+india-lifestyle-pharmaceutical	obvious	Sun Pharma	Sun Pharmaceutical
+india-lifestyle-pharmaceutical	valid	Cipla	Cipla
+india-lifestyle-public-enterprise	invalid	Microsoft	""
+india-lifestyle-public-enterprise	obvious	BHEL	BHEL
+india-lifestyle-public-enterprise	valid	ONGC	ONGC
+india-lifestyle-public-library	invalid	British Library	""
+india-lifestyle-public-library	obvious	Connemara Public Library	Connemara Public Library
+india-lifestyle-public-library	valid	Anna Centenary Library	Anna Centenary Library
+india-lifestyle-publisher	invalid	Oxford University Press UK	""
+india-lifestyle-publisher	obvious	Rupa Publications	Rupa Publications
+india-lifestyle-publisher	valid	Jaico Publishing House	Jaico Publishing House
+india-lifestyle-radio-network	invalid	BBC Radio	""
+india-lifestyle-radio-network	obvious	Radio Mirchi	Radio Mirchi
+india-lifestyle-radio-network	valid	Red FM	Red FM 93.5
+india-lifestyle-radio-station	invalid	BBC Radio One	""
+india-lifestyle-radio-station	obvious	Radio City	Radio City
+india-lifestyle-radio-station	valid	Radio Mango	Radio Mango
+india-lifestyle-railway-company	invalid	Amtrak	""
+india-lifestyle-railway-company	obvious	IRCTC	IRCTC
+india-lifestyle-railway-company	valid	Konkan Railway	Konkan Railway Corporation
+india-lifestyle-restaurant-hq	invalid	McDonalds USA	""
+india-lifestyle-restaurant-hq	obvious	Saravana Bhavan	Saravanaa Bhavan
+india-lifestyle-restaurant-hq	valid	A2B	Adyar Ananda Bhavan
+india-lifestyle-retail	invalid	Walmart USA	""
+india-lifestyle-retail	obvious	DMart	DMart
+india-lifestyle-retail	valid	Reliance Fresh	Reliance Fresh
+india-lifestyle-school	invalid	Hogwarts	""
+india-lifestyle-school	obvious	Doon School	The Doon School
+india-lifestyle-school	valid	Delhi Public School RK Puram	Delhi Public School RK Puram
+india-lifestyle-software	invalid	Microsoft USA	""
+india-lifestyle-software	obvious	Infosys	Infosys
+india-lifestyle-software	valid	TCS	Tata Consultancy Services
+india-lifestyle-textile	invalid	Nike USA	""
+india-lifestyle-textile	obvious	Raymond	Raymond Ltd
+india-lifestyle-textile	valid	Arvind	Arvind
+india-lifestyle-transport-company	invalid	FedEx USA	""
+india-lifestyle-transport-company	obvious	VRL Logistics	VRL Logistics
+india-lifestyle-transport-company	valid	Blue Dart	Blue Dart
+india-lifestyle-tv-channel	invalid	BBC UK	""
+india-lifestyle-tv-channel	obvious	Sun TV	Sun TV
+india-lifestyle-tv-channel	valid	Star Plus	Star Plus
+india-lifestyle-university	invalid	Oxford University	""
+india-lifestyle-university	obvious	Anna University	Anna University
+india-lifestyle-university	valid	Delhi University	University of Delhi
+india-lifestyle-urban-park	invalid	Hyde Park London	""
+india-lifestyle-urban-park	obvious	Cubbon Park	Cubbon Park
+india-lifestyle-urban-park	valid	Lodhi Garden	Lodhi Garden
+india-lighthouses	invalid	Eiffel Tower	""
+india-lighthouses	obvious	Chennai Lighthouse	Chennai Lighthouse
+india-lighthouses	valid	Alappuzha Lighthouse	Alleppey Lighthouse
+india-maharashtra-food	invalid	sushi	""
+india-maharashtra-food	obvious	vada pav	Vada pav
+india-maharashtra-food	valid	misal pav	Misal pav
+india-milk-sweets	invalid	salt	""
+india-milk-sweets	obvious	peda	Peda
+india-milk-sweets	valid	rasgulla	Rosogolla
+india-mountain-passes	invalid	Gibraltar	""
+india-mountain-passes	obvious	Nathu La	Natu La
+india-mountain-passes	valid	Rohtang Pass	Rohtang La
+india-mountain-ranges	invalid	Andes	""
+india-mountain-ranges	obvious	Western Ghats	Western Ghats
+india-mountain-ranges	valid	Aravalli	Aravalli Range
+india-mountains	invalid	Kilimanjaro	""
+india-mountains	obvious	Kanchenjunga	Kanchenjunga
+india-mountains	valid	Nanda Devi	Nanda Devi
+india-music-band	invalid	Coldplay	""
+india-music-band	obvious	Indian Ocean	Indian Ocean
+india-music-band	valid	Agam	Agam
+india-music-composer-bengali	invalid	Mount Everest	""
+india-music-composer-bengali	obvious	RD Burman	Rahul Dev Burman
+india-music-composer-bengali	valid	Satyajit Ray	Satyajit Ray
+india-music-composer-hindi	invalid	Moon crater	""
+india-music-composer-hindi	obvious	AR Rahman	A. R. Rahman
+india-music-composer-hindi	valid	Pritam	Pritam Chakraborty
+india-music-composer-kannada	invalid	Pacific Ocean	""
+india-music-composer-kannada	obvious	Ravi Basrur	Ravi Basrur
+india-music-composer-kannada	valid	Hamsalekha	Hamsalekha
+india-music-composer-malayalam	invalid	Eiffel Tower	""
+india-music-composer-malayalam	obvious	Sushin Shyam	Sushin Shyam
+india-music-composer-malayalam	valid	Gopi Sundar	Gopi Sundar
+india-music-composer-marathi	invalid	Big Ben	""
+india-music-composer-marathi	obvious	Ajay Atul	Ajay Atul
+india-music-composer-marathi	valid	Hridaynath Mangeshkar	Hridaynath Mangeshkar
+india-music-composer-odia	invalid	Saturn planet	""
+india-music-composer-odia	obvious	Akshaya Mohanty	Akshaya Mohanty
+india-music-composer-odia	valid	Goodly Rath	Goodly Rath
+india-music-composer-punjabi	invalid	Pacific Ocean	""
+india-music-composer-punjabi	obvious	B Praak	B Praak
+india-music-composer-punjabi	valid	Jatinder Shah	Jatinder Shah
+india-music-composer-tamil	invalid	Eiffel Tower	""
+india-music-composer-tamil	obvious	Anirudh	Anirudh Ravichander
+india-music-composer-tamil	valid	Ilaiyaraaja	Ilaiyaraaja
+india-music-composer-telugu	invalid	Statue of Liberty	""
+india-music-composer-telugu	obvious	Devi Sri Prasad	Devi Sri Prasad
+india-music-composer-telugu	valid	MM Keeravani	M. M. Keeravani
+india-music-genre-carnatic	invalid	Taylor Swift	""
+india-music-genre-carnatic	obvious	MS Subbulakshmi	M. S. Subbulakshmi
+india-music-genre-carnatic	valid	Balamuralikrishna	M. Balamuralikrishna
+india-music-genre-hindustani-classical	invalid	Adele	""
+india-music-genre-hindustani-classical	obvious	Bhimsen Joshi	Bhimsen Joshi
+india-music-genre-hindustani-classical	valid	Ravi Shankar	Ravi Shankar
+india-music-genre-hip-hop	invalid	Beethoven	""
+india-music-genre-hip-hop	obvious	Divine	Divine
+india-music-genre-hip-hop	valid	Raftaar	Raftaar
+india-music-genre-indian-pop	invalid	Neil Armstrong	""
+india-music-genre-indian-pop	obvious	Daler Mehndi	Daler Mehndi
+india-music-genre-indian-pop	valid	Alisha Chinai	Alisha Chinai
+india-music-occupation-composer	invalid	Picasso	""
+india-music-occupation-composer	obvious	AR Rahman	A. R. Rahman
+india-music-occupation-composer	valid	Ilaiyaraaja	Ilaiyaraaja
+india-music-occupation-lyricist	invalid	Messi	""
+india-music-occupation-lyricist	obvious	Gulzar	Gulzar
+india-music-occupation-lyricist	valid	Vairamuthu	Ramasamy Vairamuthu
+india-music-occupation-playback-singer	invalid	Ronaldo	""
+india-music-occupation-playback-singer	obvious	Arijit Singh	Arijit Singh
+india-music-occupation-playback-singer	valid	Shreya Ghoshal	Shreya Ghoshal
+india-music-occupation-rapper	invalid	Mozart	""
+india-music-occupation-rapper	obvious	Divine	Divine
+india-music-occupation-rapper	valid	Badshah	Badshah
+india-music-player-flute	invalid	Cristiano Ronaldo	""
+india-music-player-flute	obvious	Hariprasad Chaurasia	Hariprasad Chaurasia
+india-music-player-flute	valid	Flute Mali	T. R. Mahalingam
+india-music-player-guitar	invalid	LeBron James	""
+india-music-player-guitar	obvious	Baiju Dharmajan	Baiju Dharmajan
+india-music-player-guitar	valid	Prasanna	R. Prasanna
+india-music-player-mridangam	invalid	Taylor Swift	""
+india-music-player-mridangam	obvious	Palghat Mani Iyer	Palghat Mani Iyer
+india-music-player-mridangam	valid	Umayalpuram Sivaraman	Umayalpuram K. Sivaraman
+india-music-player-piano	invalid	Beethoven	""
+india-music-player-piano	obvious	AR Rahman	A. R. Rahman
+india-music-player-piano	valid	Anil Srinivasan	Anil Srinivasan
+india-music-player-sarod	invalid	Elon Musk	""
+india-music-player-sarod	obvious	Amjad Ali Khan	Amjad Ali Khan
+india-music-player-sarod	valid	Ali Akbar Khan	Ali Akbar Khan
+india-music-player-sitar	invalid	Adele	""
+india-music-player-sitar	obvious	Ravi Shankar	Ravi Shankar
+india-music-player-sitar	valid	Anoushka Shankar	Anoushka Shankar
+india-music-player-tabla	invalid	Usain Bolt	""
+india-music-player-tabla	obvious	Zakir Hussain	Zakir Hussain
+india-music-player-tabla	valid	Alla Rakha	Alla Rakha
+india-music-player-violin	invalid	Picasso	""
+india-music-player-violin	obvious	L Subramaniam	L Subramaniam
+india-music-player-violin	valid	Lalgudi Jayaraman	Lalgudi Jayaraman
+india-music-raga	invalid	guitar	""
+india-music-raga	obvious	Yaman	Yaman
+india-music-raga	valid	Bhairavi	Bhairavi
+india-music-record-label	invalid	Sony Japan	""
+india-music-record-label	obvious	T Series	T-Series
+india-music-record-label	valid	Saregama	Saregama
+india-music-singer	invalid	Mozart	""
+india-music-singer	obvious	Arijit Singh	Arijit Singh
+india-music-singer	valid	Sonu Nigam	Sonu Nigam
+india-music-song-malayalam	invalid	Jana Gana Mana	""
+india-music-song-malayalam	obvious	Malare	Malare
+india-music-song-malayalam	valid	Jimikki Kammal	Jimikki Kammal
+india-odisha-food	invalid	sushi	""
+india-odisha-food	obvious	dalma	Dalma
+india-odisha-food	valid	pakhala	Pakhala bhata
+india-plateaus	invalid	Tibetan Plateau	""
+india-plateaus	obvious	Deccan Plateau	Deccan
+india-plateaus	valid	Chota Nagpur Plateau	Chota Nagpur Plateau
+india-ports	invalid	Singapore	""
+india-ports	obvious	Mumbai Port	Mumbai Port
+india-ports	valid	Chennai Port	Chennai Port
+india-potato-dishes	invalid	plain milk	""
+india-potato-dishes	obvious	aloo paratha	Aloo paratha
+india-potato-dishes	valid	aloo gobi	Aloo gobi
+india-punjab-food	invalid	sushi	""
+india-punjab-food	obvious	sarson ka saag	Sarson da saag
+india-punjab-food	valid	butter chicken	Butter chicken
+india-railway-stations	invalid	Paddington station	""
+india-railway-stations	obvious	Chennai Central	Chennai Central Railway Station
+india-railway-stations	valid	Howrah Junction	Howrah railway station
+india-rajasthan-food	invalid	pizza	""
+india-rajasthan-food	obvious	dal baati churma	Dal baati churma
+india-rajasthan-food	valid	gatte ki sabzi	Gatte ki sabzi
+india-reservoirs	invalid	Lake Superior	""
+india-reservoirs	obvious	Govind Sagar	Govind Sagar
+india-reservoirs	valid	Stanley Reservoir	Stanley Reservoir
+india-rice-flour-dishes	invalid	coffee	""
+india-rice-flour-dishes	obvious	idiyappam	Idiyappam
+india-rice-flour-dishes	valid	puttu	Puttu
+india-sports-archery	invalid	Lionel Messi	""
+india-sports-archery	obvious	Deepika Kumari	Deepika Kumari
+india-sports-archery	valid	Atanu Das	Atanu Das
+india-sports-arjuna	invalid	Roger Federer	""
+india-sports-arjuna	obvious	Virat Kohli	Virat Kohli
+india-sports-arjuna	valid	Saina Nehwal	Saina Nehwal
+india-sports-athletics	invalid	Usain Bolt	""
+india-sports-athletics	obvious	Neeraj Chopra	Neeraj Chopra
+india-sports-athletics	valid	PT Usha	P. T. Usha
+india-sports-auto-racing	invalid	Lewis Hamilton	""
+india-sports-auto-racing	obvious	Narain Karthikeyan	Narain Karthikeyan
+india-sports-auto-racing	valid	Karun Chandhok	Karun Chandhok
+india-sports-badminton	invalid	Lin Dan	""
+india-sports-badminton	obvious	PV Sindhu	Pusarla Venkata Sindhu
+india-sports-badminton	valid	Saina Nehwal	Saina Nehwal
+india-sports-basketball	invalid	Michael Jordan	""
+india-sports-basketball	obvious	Satnam Singh	Satnam Singh Bhamara
+india-sports-basketball	valid	Amjyot Singh	Amjyot Singh
+india-sports-bodybuilding	invalid	Arnold Schwarzenegger	""
+india-sports-bodybuilding	obvious	Suhas Khamkar	Suhas Khamkar
+india-sports-bodybuilding	valid	Manohar Aich	Manohar Aich
+india-sports-boxing	invalid	Mike Tyson	""
+india-sports-boxing	obvious	Mary Kom	Mary Kom
+india-sports-boxing	valid	Vijender Singh	Vijender Singh
+india-sports-chess	invalid	Magnus Carlsen	""
+india-sports-chess	obvious	Viswanathan Anand	Viswanathan Anand
+india-sports-chess	valid	Gukesh	Gukesh Dommaraju
+india-sports-coach	invalid	Pep Guardiola	""
+india-sports-coach	obvious	Pullela Gopichand	Pullela Gopichand
+india-sports-coach	valid	Rahul Dravid	Rahul Dravid
+india-sports-competition	invalid	Wimbledon	""
+india-sports-competition	obvious	IPL	Indian Premier League
+india-sports-competition	valid	Ranji Trophy	Ranji Trophy
+india-sports-cricket-team	invalid	Australia national team	""
+india-sports-cricket-team	obvious	CSK	Chennai Super Kings
+india-sports-cricket-team	valid	Mumbai Indians	Mumbai Indians
+india-sports-dronacharya	invalid	Messi	""
+india-sports-dronacharya	obvious	Ramakant Achrekar	Ramakant Achrekar
+india-sports-dronacharya	valid	Pullela Gopichand	Pullela Gopichand
+india-sports-federation	invalid	FIFA	""
+india-sports-federation	obvious	BCCI	Board of Control for Cricket in India
+india-sports-federation	valid	AIFF	All India Football Federation
+india-sports-football	invalid	Ronaldo	""
+india-sports-football	obvious	Sunil Chhetri	Sunil Chhetri
+india-sports-football	valid	Bhaichung Bhutia	Bhaichung Bhutia
+india-sports-football-club	invalid	Liverpool	""
+india-sports-football-club	obvious	Mohun Bagan	Mohun Bagan AC
+india-sports-football-club	valid	Kerala Blasters	Kerala Blasters FC
+india-sports-golf	invalid	Tiger Woods	""
+india-sports-golf	obvious	Jeev Milkha Singh	Jeev Milkha Singh
+india-sports-golf	valid	Anirban Lahiri	Anirban Lahiri
+india-sports-hockey-occupation	invalid	Wayne Gretzky	""
+india-sports-hockey-occupation	obvious	Dhyan Chand	Major Dhyan Chand Singh
+india-sports-hockey-occupation	valid	PR Sreejesh	PR Sreejesh
+india-sports-isl-player	invalid	Lionel Messi	""
+india-sports-isl-player	obvious	Sunil Chhetri	Sunil Chhetri
+india-sports-isl-player	valid	Sandesh Jhingan	Sandesh Jhingan
+india-sports-judo	invalid	Taylor Swift	""
+india-sports-judo	obvious	Sushila Devi Likmabam	Shushila Likmabam
+india-sports-judo	valid	Tulika Maan	Tulika Maan
+india-sports-kabaddi	invalid	Tom Brady	""
+india-sports-kabaddi	obvious	Pardeep Narwal	Pardeep Narwal
+india-sports-kabaddi	valid	Anup Kumar	Anup Kumar
+india-sports-khel-ratna	invalid	Roger Federer	""
+india-sports-khel-ratna	obvious	Sachin Tendulkar	Sachin Tendulkar
+india-sports-khel-ratna	valid	Virat Kohli	Virat Kohli
+india-sports-league	invalid	NBA	""
+india-sports-league	obvious	IPL	Indian Premier League
+india-sports-league	valid	ISL	Indian Super League
+india-sports-referee	invalid	Michael Jordan	""
+india-sports-referee	obvious	S Ravi	Sundaram Ravi
+india-sports-referee	valid	Nitin Menon	Nitin Menon
+india-sports-rowing	invalid	Cristiano Ronaldo	""
+india-sports-rowing	obvious	Dattu Bhokanal	Dattu Baban Bhokanal
+india-sports-rowing	valid	Arjun Lal Jat	Arjun Lal
+india-sports-shooting-occupation	invalid	Usain Bolt	""
+india-sports-shooting-occupation	obvious	Abhinav Bindra	Abhinav Bindra
+india-sports-shooting-occupation	valid	Manu Bhaker	Manu Bhaker
+india-sports-squash	invalid	Roger Federer	""
+india-sports-squash	obvious	Dipika Pallikal	Dipika Pallikal
+india-sports-squash	valid	Joshna Chinappa	Joshna Chinappa
+india-sports-stadium	invalid	Wembley	""
+india-sports-stadium	obvious	Wankhede Stadium	Wankhede Stadium
+india-sports-stadium	valid	Eden Gardens	Eden Gardens
+india-sports-swimming	invalid	Michael Phelps	""
+india-sports-swimming	obvious	Sajan Prakash	Sajan Prakash
+india-sports-swimming	valid	Srihari Nataraj	Srihari Nataraj
+india-sports-table-tennis	invalid	Lionel Messi	""
+india-sports-table-tennis	obvious	Manika Batra	Manika Batra
+india-sports-table-tennis	valid	Sharath Kamal	Sharath Kamal
+india-sports-tennis	invalid	Rafael Nadal	""
+india-sports-tennis	obvious	Sania Mirza	Sania Mirza
+india-sports-tennis	valid	Leander Paes	Leander Paes
+india-sports-volleyball	invalid	Messi	""
+india-sports-volleyball	obvious	Jimmy George	Jimmy George
+india-sports-volleyball	valid	Tom Joseph	Tom Joseph
+india-sports-weightlifting	invalid	Usain Bolt	""
+india-sports-weightlifting	obvious	Mirabai Chanu	Mirabai Chanu
+india-sports-weightlifting	valid	Karnam Malleswari	Karanam Malleswari
+india-sports-women-athletics	invalid	Serena Williams	""
+india-sports-women-athletics	obvious	PT Usha	P. T. Usha
+india-sports-women-athletics	valid	Hima Das	Hima Das
+india-sports-women-cricket	invalid	MS Dhoni	""
+india-sports-women-cricket	obvious	Mithali Raj	Mithali Raj
+india-sports-women-cricket	valid	Smriti Mandhana	Smriti Mandhana
+india-sports-women-football	invalid	Sunil Chhetri	""
+india-sports-women-football	obvious	Bala Devi	Ngangom Bala Devi
+india-sports-women-football	valid	Ashalata Devi	Loitongbam Ashalata Devi
+india-sports-wrestling	invalid	John Cena	""
+india-sports-wrestling	obvious	Bajrang Punia	Bajrang Punia
+india-sports-wrestling	valid	Sakshi Malik	Sakshi Malik
+india-street-food	invalid	granite	""
+india-street-food	obvious	pani puri	Pani puri
+india-street-food	valid	vada pav	Vada pav
+india-tamil-food	invalid	sushi	""
+india-tamil-food	obvious	pongal	Pongal
+india-tamil-food	valid	idli	Idli
+india-telangana-food	invalid	sushi	""
+india-telangana-food	obvious	Hyderabadi biryani	Hyderabadi biryani
+india-telangana-food	valid	sarva pindi	Sarva pindi
+india-traditional-drinks	invalid	vodka	""
+india-traditional-drinks	obvious	lassi	Lassi
+india-traditional-drinks	valid	jaljeera	Jaljeera
+india-tv-series	invalid	Breaking Bad	""
+india-tv-series	obvious	CID	CID
+india-tv-series	valid	Taarak Mehta Ka Ooltah Chashmah	Taarak Mehta Ka Ooltah Chashmah
+india-valleys	invalid	Grand Canyon	""
+india-valleys	obvious	Kashmir Valley	Kashmir Valley
+india-valleys	valid	Kullu Valley	Kullu Valley
+india-waterfalls	invalid	Niagara Falls	""
+india-waterfalls	obvious	Jog Falls	Jog Falls
+india-waterfalls	valid	Dudhsagar Falls	Dudhsagar Falls
+lifestyle-chennai-malls	invalid	Dubai Mall	""
+lifestyle-chennai-malls	obvious	Express Avenue	Express Avenue
+lifestyle-chennai-malls	valid	Phoenix Marketcity	Phoenix Marketcity
+lifestyle-south-indian-restaurants	invalid	Dominos USA	""
+lifestyle-south-indian-restaurants	obvious	Saravana Bhavan	Saravanaa Bhavan
+lifestyle-south-indian-restaurants	valid	A2B	Adyar Ananda Bhavan
+music-carnatic-instruments	invalid	mobile phone	""
+music-carnatic-instruments	obvious	veena	Veena
+music-carnatic-instruments	valid	mridangam	Mridangam
+music-female-playback-award	invalid	SPB	""
+music-female-playback-award	obvious	Shreya Ghoshal	Shreya Ghoshal
+music-female-playback-award	valid	KS Chithra	K. S. Chithra
+music-male-playback-award	invalid	Shreya Ghoshal	""
+music-male-playback-award	obvious	SP Balasubrahmanyam	S. P. Balasubrahmanyam
+music-male-playback-award	valid	KJ Yesudas	K. J. Yesudas
+p4-breakfast-india	invalid	granite	""
+p4-breakfast-india	obvious	poha	Poha
+p4-breakfast-india	valid	idli	Idli
+p4-dosa-types	invalid	pizza	""
+p4-dosa-types	obvious	masala dosa	Masala dosa
+p4-dosa-types	valid	rava dosa	Rava dosa
+p4-gemstones	invalid	cotton	""
+p4-gemstones	obvious	diamond	Diamond
+p4-gemstones	valid	ruby	Ruby
+p4-indian-dances	invalid	ballet	""
+p4-indian-dances	obvious	Kathak	Kathak
+p4-indian-dances	valid	Bharatanatyam	Bharatanatyam
+p4-indian-garments	invalid	pizza	""
+p4-indian-garments	obvious	saree	Sari
+p4-indian-garments	valid	dhoti	Dhoti
+p4-indian-languages	invalid	Martian	""
+p4-indian-languages	obvious	Tamil	Tamil
+p4-indian-languages	valid	Hindi	Hindi
+p4-indian-rivers	invalid	Nile	""
+p4-indian-rivers	obvious	Ganga	Ganga
+p4-indian-rivers	valid	Yamuna	Yamuna
+p4-south-districts	invalid	Jaipur	""
+p4-south-districts	obvious	Coimbatore	Coimbatore
+p4-south-districts	valid	Madurai	Madurai
+p4-state-capitals	invalid	New Delhi	""
+p4-state-capitals	obvious	Chennai	Chennai
+p4-state-capitals	valid	Mumbai	Mumbai
+p41-india-breads	invalid	soup	""
+p41-india-breads	obvious	naan	Naan
+p41-india-breads	valid	roti	Chapati
+p41-india-cities	invalid	London	""
+p41-india-cities	obvious	Mumbai	Mumbai
+p41-india-cities	valid	Coimbatore	Coimbatore
+p41-india-cricketers	invalid	Ricky Ponting	""
+p41-india-cricketers	obvious	Virat Kohli	Virat Kohli
+p41-india-cricketers	valid	Sachin Tendulkar	Sachin Tendulkar
+p41-india-deities	invalid	Zeus	""
+p41-india-deities	obvious	Shiva	Shiva
+p41-india-deities	valid	Vishnu	Vishnu
+p41-india-monuments	invalid	Eiffel Tower	""
+p41-india-monuments	obvious	Taj Mahal	Taj Mahal
+p41-india-monuments	valid	Qutub Minar	Qutub Minar
+p41-india-parks	invalid	Yellowstone	""
+p41-india-parks	obvious	Jim Corbett	Jim Corbett National Park
+p41-india-parks	valid	Kaziranga	Kaziranga National Park
+p41-south-actors	invalid	Nayanthara	""
+p41-south-actors	obvious	Vijay	Vijay
+p41-south-actors	valid	Rajinikanth	Rajinikanth
+p41-south-actresses	invalid	Vijay	""
+p41-south-actresses	obvious	Nayanthara	Nayanthara
+p41-south-actresses	valid	Samantha	Samantha Ruth Prabhu
+p41-south-chutneys	invalid	pizza	""
+p41-south-chutneys	obvious	coconut chutney	Coconut chutney
+p41-south-chutneys	valid	tomato chutney	Tomato chutney
+p41-south-cities	invalid	Jaipur	""
+p41-south-cities	obvious	Chennai	Chennai
+p41-south-cities	valid	Kochi	Kochi
+p41-south-coast	invalid	Delhi	""
+p41-south-coast	obvious	Kanyakumari	Kanyakumari
+p41-south-coast	valid	Varkala	Varkala
+p41-south-composers	invalid	Eiffel Tower	""
+p41-south-composers	obvious	AR Rahman	A. R. Rahman
+p41-south-composers	valid	Anirudh	Anirudh Ravichander
+p41-south-curries	invalid	sugar	""
+p41-south-curries	obvious	sambar	Sambar
+p41-south-curries	valid	rasam	Rasam
+p41-south-dances	invalid	ballet	""
+p41-south-dances	obvious	Bharatanatyam	Bharatanatyam
+p41-south-dances	valid	Kathakali	Kathakali
+p41-south-directors	invalid	Beethoven	""
+p41-south-directors	obvious	Mani Ratnam	Mani Ratnam
+p41-south-directors	valid	Shankar	Shankar
+p41-south-festivals	invalid	stone	""
+p41-south-festivals	obvious	Pongal	Pongal
+p41-south-festivals	valid	Onam	Onam
+p41-south-games	invalid	sushi	""
+p41-south-games	obvious	pallankuzhi	Pallanguzhi
+p41-south-games	valid	kabaddi	Kabaddi
+p41-south-rice	invalid	plain toast	""
+p41-south-rice	obvious	lemon rice	Lemon rice
+p41-south-rice	valid	curd rice	Curd rice
+p41-south-rivers	invalid	Nile	""
+p41-south-rivers	obvious	Kaveri	Kaveri
+p41-south-rivers	valid	Krishna	Krishna
+p41-south-sarees	invalid	denim jeans	""
+p41-south-sarees	obvious	Kanchipuram silk	Kanchipuram silk saree
+p41-south-sarees	valid	Mysore silk	Mysore silk saree
+p41-south-singers	invalid	Mona Lisa	""
+p41-south-singers	obvious	SPB	S. P. Balasubrahmanyam
+p41-south-singers	valid	Chithra	K. S. Chithra
+p41-south-snacks	invalid	sushi	""
+p41-south-snacks	obvious	murukku	Murukku
+p41-south-snacks	valid	vada	Vada
+p41-south-sweets	invalid	salt	""
+p41-south-sweets	obvious	Mysore pak	Mysore pak
+p41-south-sweets	valid	adhirasam	Adhirasam
+p41-south-temples	invalid	Golden Temple	""
+p41-south-temples	obvious	Meenakshi temple	Meenakshi Amman Temple
+p41-south-temples	valid	Tirupati	Tirumala Venkateswara Temple
+p42-biryani	invalid	pizza	""
+p42-biryani	obvious	Hyderabadi biryani	Hyderabadi biryani
+p42-biryani	valid	Ambur biryani	Ambur biryani
+p42-ipl-teams	invalid	Chennaiyin FC	""
+p42-ipl-teams	obvious	CSK	Chennai Super Kings
+p42-ipl-teams	valid	RCB	Royal Challengers Bengaluru
+p42-south-airports	invalid	Heathrow	""
+p42-south-airports	obvious	Chennai airport	Chennai International Airport
+p42-south-airports	valid	Coimbatore airport	Coimbatore International Airport
+p42-south-crafts	invalid	pizza	""
+p42-south-crafts	obvious	Channapatna toys	Channapatna toys
+p42-south-crafts	valid	Thanjavur painting	Thanjavur painting
+p42-south-forts	invalid	Red Fort Delhi	""
+p42-south-forts	obvious	Gingee Fort	Gingee Fort
+p42-south-forts	valid	Golconda Fort	Golconda Fort
+p42-south-idli	invalid	burger	""
+p42-south-idli	obvious	rava idli	Rava idli
+p42-south-idli	valid	mini idli	Mini idli
+p42-south-instruments	invalid	toaster	""
+p42-south-instruments	obvious	nadaswaram	Nadaswaram
+p42-south-instruments	valid	veena	Veena
+p42-south-lakes	invalid	Dal Lake	""
+p42-south-lakes	obvious	Vembanad	Vembanad Lake
+p42-south-lakes	valid	Ooty Lake	Ooty Lake
+p42-south-malls	invalid	Dubai Mall	""
+p42-south-malls	obvious	Brookefields	Brookefields Mall
+p42-south-malls	valid	Express Avenue	Express Avenue
+p42-south-payasam	invalid	biryani	""
+p42-south-payasam	obvious	semiya payasam	Semiya payasam
+p42-south-payasam	valid	paal payasam	Paal payasam
+p42-south-pickles	invalid	milkshake	""
+p42-south-pickles	obvious	mango pickle	Mango pickle
+p42-south-pickles	valid	lemon pickle	Lemon pickle
+p42-south-waterfalls	invalid	Niagara	""
+p42-south-waterfalls	obvious	Athirappilly Falls	Athirappilly Falls
+p42-south-waterfalls	valid	Jog Falls	Jog Falls
+p5-clothing-brands	invalid	spoon	""
+p5-clothing-brands	obvious	Zara	Zara
+p5-clothing-brands	valid	H&M	H&M
+p5-india-hill-stations	invalid	Mumbai	""
+p5-india-hill-stations	obvious	Ooty	Ooty
+p5-india-hill-stations	valid	Shimla	Shimla
+p7-south-crops	invalid	iceberg	""
+p7-south-crops	obvious	rice	Rice
+p7-south-crops	valid	coconut	Coconut
+religion-tamil-temples	invalid	Kedarnath	""
+religion-tamil-temples	obvious	Meenakshi Amman Temple	Meenakshi Amman Temple
+religion-tamil-temples	valid	Brihadeeswarar Temple	Brihadeeswarar Temple
+religion-vishnu-avatars	invalid	Shiva	""
+religion-vishnu-avatars	obvious	Rama	Rama
+religion-vishnu-avatars	valid	Krishna	Krishna
+challenge-one-word-tamil-film	invalid	Master 2	""
+challenge-one-word-tamil-film	obvious	Leo	Leo
+challenge-one-word-tamil-film	valid	Vikram	Vikram
+challenge-elements-ium	invalid	oxygen	""
+challenge-elements-ium	obvious	helium	Helium
+challenge-elements-ium	valid	sodium	Sodium
+challenge-multiword-dog	invalid	pug	""
+challenge-multiword-dog	obvious	golden retriever	Golden retriever
+challenge-multiword-dog	valid	German shepherd	German shepherd
+challenge-dosa-variety	invalid	idli	""
+challenge-dosa-variety	obvious	masala dosa	Masala dosa
+challenge-dosa-variety	valid	onion dosa	Onion dosa
+challenge-one-word-dance	invalid	ice hockey	""
+challenge-one-word-dance	obvious	Kathak	Kathak
+challenge-one-word-dance	valid	Kathakali	Kathakali
+challenge-multiword-saree	invalid	jeans	""
+challenge-multiword-saree	obvious	Mysore silk	Mysore silk saree
+challenge-multiword-saree	valid	Kanchipuram silk	Kanchipuram silk saree
+challenge-bank-name	invalid	SBI Cards	""
+challenge-bank-name	obvious	HDFC Bank	HDFC Bank‬
+challenge-bank-name	valid	Axis Bank	Axis Bank
+challenge-multiword-street-food	invalid	idli	""
+challenge-multiword-street-food	obvious	pani puri	Pani puri
+challenge-multiword-street-food	valid	pav bhaji	Pav bhaji
+global12-nature-amphibian	invalid	lizard	""
+global12-nature-amphibian	obvious	frog	frog
+global12-nature-amphibian	valid	toad	toad
+global12-nature-ant	invalid	bee	""
+global12-nature-ant	obvious	fire ant	fire ant
+global12-nature-ant	valid	carpenter ant	carpenter ant
+global12-nature-ape	invalid	baboon	""
+global12-nature-ape	obvious	gorilla	gorilla
+global12-nature-ape	valid	chimpanzee	chimpanzee
+global12-nature-bat	invalid	crow	""
+global12-nature-bat	obvious	fruit bat	fruit bat
+global12-nature-bat	valid	vampire bat	vampire bat
+global12-nature-bee	invalid	fire ant	""
+global12-nature-bee	obvious	honey bee	honeybee
+global12-nature-bee	valid	bumblebee	bumblebee
+global12-nature-beetle	invalid	mosquito	""
+global12-nature-beetle	obvious	ladybug	ladybug
+global12-nature-beetle	valid	dung beetle	dung beetle
+global12-nature-bivalve	invalid	octopus	""
+global12-nature-bivalve	obvious	oyster	oyster
+global12-nature-bivalve	valid	clam	clam
+global12-nature-butterfly	invalid	bee	""
+global12-nature-butterfly	obvious	monarch	monarch
+global12-nature-butterfly	valid	swallowtail	Swallowtail
+global12-nature-cactus	invalid	rose	""
+global12-nature-cactus	obvious	prickly pear	prickly pear
+global12-nature-cactus	valid	saguaro	saguaro
+global12-nature-cephalopod	invalid	jellyfish	""
+global12-nature-cephalopod	obvious	octopus	octopus
+global12-nature-cephalopod	valid	squid	squid
+global12-nature-conifer	invalid	mango	""
+global12-nature-conifer	obvious	pine	pine
+global12-nature-conifer	valid	fir	fir
+global12-nature-crustacean	invalid	shark	""
+global12-nature-crustacean	obvious	crab	crab
+global12-nature-crustacean	valid	lobster	lobster
+global12-nature-deer	invalid	zebra	""
+global12-nature-deer	obvious	reindeer	reindeer
+global12-nature-deer	valid	spotted deer	chital
+global12-nature-dolphin	invalid	seahorse	""
+global12-nature-dolphin	obvious	bottlenose dolphin	bottlenose dolphin
+global12-nature-dolphin	valid	spinner dolphin	spinner dolphin
+global12-nature-fern	invalid	cactus	""
+global12-nature-fern	obvious	Boston fern	Boston fern
+global12-nature-fern	valid	maidenhair fern	maidenhair
+global12-nature-fly	invalid	crab	""
+global12-nature-fly	obvious	housefly	housefly
+global12-nature-fly	valid	fruit fly	fruit fly
+global12-nature-frog	invalid	lizard	""
+global12-nature-frog	obvious	bullfrog	bullfrog
+global12-nature-frog	valid	tree frog	tree frog
+global12-nature-fungus	invalid	oak	""
+global12-nature-fungus	obvious	mushroom	mushroom
+global12-nature-fungus	valid	yeast	yeast
+global12-nature-gastropod	invalid	oyster	""
+global12-nature-gastropod	obvious	garden snail	garden snail
+global12-nature-gastropod	valid	sea slug	sea slug
+global12-nature-grass	invalid	rose	""
+global12-nature-grass	obvious	Bermuda grass	Bermuda grass
+global12-nature-grass	valid	ryegrass	rye grass
+global12-nature-lizard	invalid	cobra	""
+global12-nature-lizard	obvious	gecko	gecko
+global12-nature-lizard	valid	iguana	common iguana
+global12-nature-marsupial	invalid	tiger	""
+global12-nature-marsupial	obvious	kangaroo	kangaroo
+global12-nature-marsupial	valid	koala	koala
+global12-nature-mollusk	invalid	lobster	""
+global12-nature-mollusk	obvious	snail	snail
+global12-nature-mollusk	valid	octopus	octopus
+global12-nature-monkey	invalid	gorilla	""
+global12-nature-monkey	obvious	macaque	macaque
+global12-nature-monkey	valid	baboon	baboon
+global12-nature-moth	invalid	bee	""
+global12-nature-moth	obvious	luna moth	luna moth
+global12-nature-moth	valid	atlas moth	atlas moth
+global12-nature-orchid	invalid	sunflower	""
+global12-nature-orchid	obvious	moth orchid	moth orchid
+global12-nature-orchid	valid	vanilla orchid	vanilla orchid
+global12-nature-owl	invalid	pigeon	""
+global12-nature-owl	obvious	barn owl	barn owl
+global12-nature-owl	valid	snowy owl	snowy owl
+global12-nature-palm	invalid	banyan	""
+global12-nature-palm	obvious	coconut palm	coco palm
+global12-nature-palm	valid	date palm	date palm
+global12-nature-parrot	invalid	eagle	""
+global12-nature-parrot	obvious	macaw	macaw
+global12-nature-parrot	valid	cockatoo	cockatoo
+global12-nature-pinniped	invalid	shark	""
+global12-nature-pinniped	obvious	walrus	walrus
+global12-nature-pinniped	valid	elephant seal	elephant seal
+global12-nature-ray	invalid	dolphin	""
+global12-nature-ray	obvious	manta ray	manta ray
+global12-nature-ray	valid	stingray	stingray
+global12-nature-rodent	invalid	rabbit	""
+global12-nature-rodent	obvious	rat	rat
+global12-nature-rodent	valid	mouse	mouse
+global12-nature-salamander	invalid	cobra	""
+global12-nature-salamander	obvious	axolotl	axolotl
+global12-nature-salamander	valid	fire salamander	spotted salamander
+global12-nature-shorebird	invalid	penguin	""
+global12-nature-shorebird	obvious	sandpiper	sandpiper
+global12-nature-shorebird	valid	plover	plover
+global12-nature-shrub	invalid	coconut palm	""
+global12-nature-shrub	obvious	rose	rose
+global12-nature-shrub	valid	hibiscus	hibiscus
+global12-science-acid	invalid	sodium hydroxide	""
+global12-science-acid	obvious	hydrochloric acid	hydrochloric acid
+global12-science-acid	valid	sulfuric acid	sulfuric acid
+global12-science-alcohol	invalid	methane	""
+global12-science-alcohol	obvious	ethanol	ethanol
+global12-science-alcohol	valid	methanol	methanol
+global12-science-alloy	invalid	pure gold	""
+global12-science-alloy	obvious	steel	steel
+global12-science-alloy	valid	brass	brass
+global12-science-amino-acid	invalid	glucose	""
+global12-science-amino-acid	obvious	glycine	glycine
+global12-science-amino-acid	valid	alanine	alanine
+global12-science-angle	invalid	triangle	""
+global12-science-angle	obvious	right angle	right angle
+global12-science-angle	valid	acute angle	acute angle
+global12-science-artery	invalid	jugular vein	""
+global12-science-artery	obvious	aorta	aorta
+global12-science-artery	valid	carotid artery	carotid artery
+global12-science-biology	invalid	geometry	""
+global12-science-biology	obvious	botany	botany
+global12-science-biology	valid	zoology	zoology
+global12-science-carbohydrate	invalid	protein	""
+global12-science-carbohydrate	obvious	glucose	glucose
+global12-science-carbohydrate	valid	starch	starch
+global12-science-cell	invalid	water	""
+global12-science-cell	obvious	red blood cell	red blood cell
+global12-science-cell	valid	neuron	nerve cell
+global12-science-chemistry	invalid	geography	""
+global12-science-chemistry	obvious	organic chemistry	organic chemistry
+global12-science-chemistry	valid	inorganic chemistry	inorganic chemistry
+global12-science-compound	invalid	pure gold	""
+global12-science-compound	obvious	water	water
+global12-science-compound	valid	sodium chloride	sodium chloride
+global12-science-curve	invalid	square	""
+global12-science-curve	obvious	parabola	Parabola
+global12-science-curve	valid	circle	Circle
+global12-science-engineering	invalid	football	""
+global12-science-engineering	obvious	mechanical engineering	mechanical engineering
+global12-science-engineering	valid	civil engineering	civil engineering
+global12-science-enzyme	invalid	glucose	""
+global12-science-enzyme	obvious	amylase	amylase
+global12-science-enzyme	valid	pepsin	pepsin
+global12-science-force	invalid	kilogram	""
+global12-science-force	obvious	gravity	gravity
+global12-science-force	valid	friction	Friction
+global12-science-gland	invalid	femur	""
+global12-science-gland	obvious	pituitary gland	pituitary
+global12-science-gland	valid	thyroid gland	thyroid
+global12-science-hormone	invalid	water	""
+global12-science-hormone	obvious	insulin	insulin
+global12-science-hormone	valid	adrenaline	epinephrine
+global12-science-hydrocarbon	invalid	ethanol	""
+global12-science-hydrocarbon	obvious	methane	Methane
+global12-science-hydrocarbon	valid	ethane	ethane
+global12-science-igneous	invalid	limestone	""
+global12-science-igneous	obvious	granite	granite
+global12-science-igneous	valid	basalt	basalt
+global12-science-joint	invalid	skin	""
+global12-science-joint	obvious	knee	knee
+global12-science-joint	valid	elbow	elbow
+global12-science-mathematics	invalid	botany	""
+global12-science-mathematics	obvious	algebra	algebra
+global12-science-mathematics	valid	geometry	geometry
+global12-science-metric-unit	invalid	inch	""
+global12-science-metric-unit	obvious	metre	meter
+global12-science-metric-unit	valid	kilogram	kilogram
+global12-science-nerve	invalid	bone	""
+global12-science-nerve	obvious	optic nerve	optic nerve
+global12-science-nerve	valid	sciatic nerve	sciatic nerve
+global12-science-organic	invalid	sodium chloride	""
+global12-science-organic	obvious	ethanol	Ethanol
+global12-science-organic	valid	methane	methane
+global12-science-oxide	invalid	sodium chloride	""
+global12-science-oxide	obvious	carbon dioxide	carbon dioxide
+global12-science-oxide	valid	calcium oxide	calcium oxide
+global12-science-particle	invalid	water molecule	""
+global12-science-particle	obvious	electron	electron
+global12-science-particle	valid	proton	proton
+global12-science-physics	invalid	history	""
+global12-science-physics	obvious	mechanics	mechanics
+global12-science-physics	valid	optics	optics
+global12-science-protein	invalid	glucose	""
+global12-science-protein	obvious	haemoglobin	hemoglobin
+global12-science-protein	valid	collagen	collagen
+global12-science-salt	invalid	sugar	""
+global12-science-salt	obvious	sodium chloride	Sodium chloride
+global12-science-salt	valid	potassium chloride	potassium chloride
+global12-science-scientific-instrument	invalid	pillow	""
+global12-science-scientific-instrument	obvious	microscope	microscope
+global12-science-scientific-instrument	valid	thermometer	Thermometer
+global12-science-sedimentary	invalid	granite	""
+global12-science-sedimentary	obvious	sandstone	sandstone
+global12-science-sedimentary	valid	limestone	limestone
+global12-science-social-science	invalid	organic chemistry	""
+global12-science-social-science	obvious	sociology	sociology
+global12-science-social-science	valid	economics	economics
+global12-science-telescope	invalid	microscope	""
+global12-science-telescope	obvious	radio telescope	radio telescope
+global12-science-telescope	valid	Hubble Space Telescope	Hubble Space Telescope
+global12-science-tissue	invalid	calculator	""
+global12-science-tissue	obvious	epithelial tissue	epithelium
+global12-science-tissue	valid	muscle tissue	muscle
+global12-science-vein	invalid	aorta	""
+global12-science-vein	obvious	vena cava	vena cava
+global12-science-vein	valid	jugular vein	jugular vein
+global12-science-wave	invalid	triangle	""
+global12-science-wave	obvious	sound wave	sound wave
+global12-science-wave	valid	light wave	Light wave

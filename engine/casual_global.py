@@ -1,6 +1,6 @@
 """Selected Global prompts. Original catalog records remain intact for scoring and review."""
 
-from . import casual_geography, everyday
+from . import casual_geography, everyday, explore_review
 
 # Each group is a rotation family. The menu category can differ from the source.
 GROUPS = {
@@ -272,6 +272,13 @@ GROUPS = {
 
 for key, bank in everyday.banks().items():
     GROUPS[bank["category"]].setdefault(bank["family"], {})[key] = bank["prompt"]
+
+
+# Preserve the curated labels for future reinstatement. Only expose active rows.
+GROUPS = {theme: {family: {key: prompt for key, prompt in rows.items()
+                           if key not in explore_review.PAUSED}
+                  for family, rows in families.items()}
+          for theme, families in GROUPS.items()}
 
 
 MENU = {key: (theme, family, prompt)

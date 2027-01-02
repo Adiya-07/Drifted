@@ -4,7 +4,7 @@ from collections import Counter, defaultdict
 import json
 from pathlib import Path
 
-from engine import casual_global, estimates, explore_aliases, explore_challenges, global_content, pools, practice
+from engine import casual_global, estimates, explore_aliases, explore_challenges, explore_review, global_content, pools, practice
 from engine.catalog import build_catalog, normalize
 
 
@@ -32,6 +32,7 @@ def runtime_catalog(beta_data, *, expansion=True):
     geography.extend(catalog, mapping)
     from engine import everyday
     everyday.extend(catalog, mapping)
+    explore_review.apply(catalog)
     return catalog,mapping
 
 
@@ -79,6 +80,7 @@ def reward_audit(catalog, mapping):
     concentrated = {}
     for pool in pools.MODES:
         questions = pools.select(catalog["questions"], pool, mapping)
+        questions = explore_review.active(questions)
         if pool == "global":
             questions = list(casual_global.playable(questions, mapping))
         if any(q["id"] == "bulk-music-genres" for q in questions):

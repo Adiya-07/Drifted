@@ -12,7 +12,7 @@ Phase 11 adds 19 constrained challenges, 60 optional scenario-style prompt prese
 
 Phase 13 adds [Global answer reliability, template-aware rotation, structural audits and private playtesting](docs/phase-13-answer-reliability.md). The larger review catalog includes questions outside the player menu.
 
-The [casual Explore menu](docs/global-casual.md) offers 246 Global and 392 Regional prompts, with 610 distinct prompts before Daily reservations. The 32 new shared-knowledge prompts reuse reviewed everyday objects and activities. Recognition still needs blind human validation.
+The [casual Explore menu](docs/global-casual.md) offers 243 Global and 377 Regional prompts, with 592 distinct prompts before Daily reservations. Phase 15 pauses 18 prompts for reliability review. Run `python -m tools.answer_reliability --diagnostic` after building the expanded beta. Recognition still needs blind human validation.
 
 ## Base game
 

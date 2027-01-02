@@ -178,6 +178,8 @@ def create_app(*,data_dir=None,rarity_db=None,reviews_db=None,sessions_db=None,
             geography.extend(practice_catalog, pool_mapping)
             from . import everyday
             everyday.extend(practice_catalog, pool_mapping)
+            from . import explore_review
+            explore_review.apply(practice_catalog)
             practice_catalog["_casual_global"] = True
         explore_match.attach(practice_catalog)
     study = practice_study_loader(practice_catalog) if practice_data_dir is not None and practice_study_loader else {}

@@ -1,6 +1,12 @@
 """Reviewed adjective groups for specific everyday answers in Global Explore."""
 
 GROUPS = {
+    "audio": "wireless wired bluetooth",
+    "eyewear": "reading prescription",
+    "multicolour": "colourful colorful multicoloured multicolored",
+    "pen-type": "permanent washable whiteboard",
+    "floral": "fresh dried artificial silk",
+    "pack": "single spare extra",
     "material-wood": "wooden wood",
     "material-glass": "glass",
     "material-paper": "paper",
@@ -22,6 +28,11 @@ GROUPS = {
 
 # Each target is a canonical name. Its listed aliases share the same rules.
 RULES = {
+    "decoration": [("floral multicolour", "Flower"), ("multicolour", "Garland")],
+    "souvenir": [("floral", "Flower")],
+    "lost": [("pack", "Earbuds")],
+    "under-bed": [("pack", "Earbuds")],
+    "pocket": [("pack", "Earbuds")],
     "seat": [
         ("colour age size frame comfort", "Chair|Bench|Stool|Seat|Armchair|Office chair|Dining chair|Rocking chair|Folding chair|Bar stool|Deck chair"),
         ("colour age size fabric comfort", "Sofa|Bean bag|Recliner|Cushion|Pillow|Bed|Mattress|Ottoman|Armchair"),
