@@ -15,7 +15,7 @@ export function paintEmblem(canvas,kind,rgb){
   const size=180,ratio=2;
   canvas.width=size*ratio;canvas.height=size*ratio;
   c.setTransform(ratio,0,0,ratio,0,0);c.clearRect(0,0,size,size);
-  if(!Object.hasOwn(EMBLEMS,kind))return false;
+  if(!Object.prototype.hasOwnProperty.call(EMBLEMS,kind))return false;
   const tier=EMBLEMS[kind].intensity;
   c.translate(90,90);
   const g=c.createRadialGradient(0,0,0,0,0,88);

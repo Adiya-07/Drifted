@@ -10,3 +10,13 @@ docs/planning/global-geography/*.json text eol=lf
 docs/planning/global-culture/*.json text eol=lf
 docs/planning/culture-multisource/*.jsonl text eol=lf
 docs/planning/culture-multisource/*.txt text eol=lf
+# The pre-repair editorial holdout has a frozen byte digest.
+tests/fixtures/global_phase13b_holdout.json text eol=lf
+tests/fixtures/global_phase13c_holdout.json text eol=lf
+tests/fixtures/global_phase13d_holdout.json text eol=lf
+
+data/global-content/expansion.b64 text eol=lf
+tests/fixtures/global_phase13e_transfer.json text eol=lf
+
+data/geography/*.csv text eol=lf
+data/geography/*.json text eol=lf

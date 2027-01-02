@@ -1,0 +1,293 @@
+groups	title	aliases
+adventure	Horizon Zero Dawn
+adventure	Horizon Forbidden West
+adventure	Just Cause 2
+adventure	Just Cause 3
+adventure	Just Cause 4
+adventure	Assassin's Creed Origins	AC Origins
+adventure	Assassin's Creed Odyssey	AC Odyssey
+adventure	Assassin's Creed Valhalla	AC Valhalla
+adventure	Assassin's Creed Mirage	AC Mirage
+adventure	Assassin's Creed Unity	AC Unity
+adventure	Assassin's Creed Syndicate	AC Syndicate
+adventure	God of War II	#number|GOW 2
+adventure	God of War III	#number|GOW 3
+adventure	It Takes Two
+adventure	Resident Evil Village	Resident Evil 8
+adventure	The Legend of Zelda: The Wind Waker	Wind Waker
+adventure	The Legend of Zelda: Twilight Princess	Twilight Princess
+adventure	The Legend of Zelda: Skyward Sword	Skyward Sword
+adventure	Tomb Raider
+adventure	Uncharted 3: Drake's Deception	Uncharted 3
+adventure	Uncharted: Drake's Fortune	Uncharted 1
+adventure	The Last Guardian
+adventure	Star Wars Jedi: Fallen Order	Jedi Fallen Order
+adventure	Star Wars Jedi: Survivor	Jedi Survivor
+role-playing	Black Myth: Wukong
+role-playing	Dragon Quest XI	#number
+role-playing	The Elder Scrolls III: Morrowind	Morrowind|The Elder Scrolls 3 Morrowind
+role-playing	Persona 5 Royal
+role-playing	Final Fantasy VI	#number
+role-playing	Final Fantasy VIII	#number
+role-playing	Final Fantasy IX	#number
+role-playing	Final Fantasy XIV	Final Fantasy 14|FF14
+role-playing	Final Fantasy XVI	Final Fantasy 16|FF16
+role-playing	Dragon Age II	#number
+role-playing	Dragon Age: Inquisition
+role-playing	Dragon's Dogma 2
+role-playing	Kingdom Hearts II	#number
+role-playing	Kingdom Hearts III	#number
+role-playing	Demon's Souls
+role-playing	Monster Hunter Rise
+role-playing	Star Wars: Knights of the Old Republic	KOTOR
+role-playing	Divinity: Original Sin 2	Divinity Original Sin II
+role-playing platform-android	Pokémon Masters EX	Pokemon Masters EX
+fighting	Mortal Kombat 1	MK1
+fighting	Mortal Kombat 9	MK9|Mortal Kombat 2011
+fighting	Mortal Kombat II	#number|MK2
+fighting	Tekken 3
+fighting	Tekken 4
+fighting	Tekken 5
+fighting	Tekken 6
+fighting	Tekken Tag Tournament
+fighting	Street Fighter IV	#number|SF4
+fighting	Street Fighter V	#number|SF5
+fighting	Soulcalibur IV	#number
+fighting	Soulcalibur V	#number
+fighting	Soulcalibur VI	#number
+fighting	Super Smash Bros. Melee	Smash Melee
+fighting	Super Smash Bros. Brawl	Smash Brawl
+fighting	Injustice: Gods Among Us
+fighting	Dragon Ball: Sparking! Zero
+fighting	The King of Fighters XV	KOF XV|KOF 15|The King of Fighters 15
+fighting platform-android	Shadow Fight 4: Arena	Shadow Fight Arena
+platform-android	Geometry Dash Lite
+platform-android	Angry Birds Rio
+platform-android	Angry Birds Space
+platform-android	Angry Birds Star Wars
+platform-android	Temple Run: Brave
+platform-android	My Talking Angela
+platform-android	My Talking Tom 2
+platform-android	Clash Mini
+platform-android	Pokémon Unite	Pokemon Unite
+platform-android	Marvel Snap
+platform-android	Plants vs. Zombies Heroes	PVZ Heroes
+platform-android	Hearthstone
+platform-android	Raid: Shadow Legends
+platform-android	Archero
+platform-android	Pou
+platform-android	Dr. Driving
+platform-android	Car Parking Multiplayer
+puzzle platform-android	Where's My Water? 2
+puzzle platform-android	Candy Crush Soda Saga
+puzzle platform-android	Candy Crush Jelly Saga
+puzzle platform-android	Candy Crush Friends Saga
+puzzle platform-android	Two Dots
+puzzle platform-android	Flow Free
+puzzle platform-android	Bad Piggies
+puzzle platform-android	Limbo
+puzzle platform-android	The Room Two	The Room 2
+puzzle platform-android	Brain Out
+puzzle platform-android	Brain Test: Tricky Puzzles	Brain Test
+puzzle platform-android	Sudoku
+puzzle	The Talos Principle
+puzzle	The Talos Principle 2
+puzzle	Inside
+puzzle	Unpacking
+puzzle	Superliminal
+puzzle	Return of the Obra Dinn
+first-person-shooter	Call of Duty: Black Ops	COD Black Ops
+first-person-shooter	Call of Duty: Black Ops II	#number|COD Black Ops 2
+first-person-shooter	Call of Duty: Black Ops III	#number|COD Black Ops 3
+first-person-shooter	Call of Duty: Black Ops 6	COD Black Ops 6
+first-person-shooter	Call of Duty: Modern Warfare 2	COD MW2
+first-person-shooter	Call of Duty: Modern Warfare 3	COD MW3
+first-person-shooter	Call of Duty: World at War	COD World at War
+first-person-shooter	Call of Duty: Ghosts	COD Ghosts
+first-person-shooter	Far Cry Primal
+first-person-shooter	Halo 2
+first-person-shooter	Halo 3
+first-person-shooter	Halo 4
+first-person-shooter	Halo: Reach
+first-person-shooter	Doom 3
+first-person-shooter	Quake II	#number
+first-person-shooter	Borderlands 3
+racing	Gran Turismo 3: A-Spec	Gran Turismo 3
+racing	Gran Turismo 4
+racing	Gran Turismo 5
+racing	Gran Turismo 6
+racing	Need for Speed: Underground	NFS Underground
+racing	Need for Speed: Hot Pursuit	NFS Hot Pursuit
+racing	Forza Motorsport 6
+racing	Forza Motorsport 7
+racing	Forza Horizon 2
+racing	F1 2020
+racing	F1 2021
+racing	F1 22
+racing	F1 24
+racing platform-android	Asphalt Nitro
+racing platform-android	Asphalt Xtreme
+racing platform-android	CSR Racing 2
+sports	FIFA 12
+sports	FIFA 13
+sports	FIFA 14
+sports	FIFA 15
+sports	NBA 2K20
+sports	NBA 2K21
+sports	NBA 2K22
+sports	Madden NFL 23
+sports	Madden NFL 24
+sports	Madden NFL 25
+sports	Pro Evolution Soccer 2013	PES 2013
+sports	Pro Evolution Soccer 2017	PES 2017
+sports	Pro Evolution Soccer 2018	PES 2018
+sports	Pro Evolution Soccer 2019	PES 2019
+sports	Don Bradman Cricket 14
+sports	Don Bradman Cricket 17
+sports	Ashes Cricket
+sports	Cricket 07	EA Sports Cricket 07
+sports	Skate 3
+animation	Red Shoes and the Seven Dwarfs	The Red Shoes and the Seven Dwarfs
+animation	Mickey's Christmas Carol
+animation	A Monster in Paris
+animation	Osmosis Jones
+animation	Loving Vincent
+animation	Little Nemo: Adventures in Slumberland
+animation	The Nut Job 2: Nutty by Nature
+animation	Waking Life
+animation	Anomalisa
+animation	Mary and Max
+animation	The Adventures of Mark Twain
+animation	The Illusionist
+animation	The Secret of the Sword
+animation	Puss in Boots: The Three Diablos
+animation	Piper
+animation	Bao
+animation	For the Birds
+animation	La Luna
+animation	Luxo Jr.
+animation	Partly Cloudy
+animation	Day & Night	Day and Night
+animation	Presto
+animation	The Blue Umbrella
+animation	Geri's Game
+animation	Lava
+animation	Boundin'
+animation	Tin Toy
+animation	One Man Band
+animation	Kitbull
+animation	Loop
+animation	Paperman
+animation	Feast
+animation	Frozen Fever
+animation	Olaf's Frozen Adventure
+animation	Toy Story of Terror!
+animation	Shrek the Halls
+animation	Donkey's Christmas Shrektacular
+animation	Scared Shrekless
+animation	The Little Prince
+animation	The Sea Prince and the Fire Child
+animation	The Garden of Sinners: Overlooking View
+animation	Demon Slayer: Kimetsu no Yaiba – The Movie: Infinity Castle	Demon Slayer Infinity Castle
+animation	Dragon Ball Z: Fusion Reborn
+animation	The SpongeBob Movie: Search for SquarePants
+animation	KPop Demon Hunters
+animation	Transformers One
+animation	Teenage Mutant Ninja Turtles: Mutant Mayhem
+animation	Batman: The Long Halloween, Part One
+animation	Superman: Red Son
+animation	The Batman vs. Dracula
+animation	The Animatrix
+animation	Watership Down
+animation	The Plague Dogs
+animation	Yellow Submarine
+animation	The Last Unicorn
+animation	FernGully: The Last Rainforest
+animation	An American Tail: Fievel Goes West
+animation	All Dogs Go to Heaven 2
+animation	Monster House
+animation	Missing Link
+animation	Open Season 3
+animation	Hoodwinked Too! Hood vs. Evil
+animation	Mars Needs Moms
+animation	The Boxtrolls
+animation	The Garfield Movie
+animation	Memoir of a Snail
+animation	Wallace & Gromit: A Grand Day Out	A Grand Day Out
+animation	Wallace & Gromit: The Wrong Trousers	The Wrong Trousers
+animation	Wallace & Gromit: A Close Shave	A Close Shave
+animation	Zootopia 2	Zootropolis 2
+animation	Shin-chan: Bungle in the Jungle	Shin Chan Bungle in Jungle|Crayon Shin-chan Bungle in the Jungle|Crayon Shin-chan Jungle That Invites Storm|Shinchan Movie Bungle in the Jungle
+animation	Crayon Shin-chan: The Adult Empire Strikes Back	Shinchan The Adult Empire Strikes Back
+animation	Crayon Shin-chan: The Legend Called Buri Buri 3 Minutes Charge	Shinchan Buri Buri 3 Minutes Charge
+animation	Crayon Shin-chan: The Hidden Treasure of the Buri Buri Kingdom	Shinchan The Secret Treasure of the Buri Buri Kingdom
+animation	Doraemon: Nobita's Dinosaur	Doraemon Nobitas Dinosaur
+animation	Doraemon: Nobita's New Dinosaur
+animation	Doraemon: Nobita's Treasure Island
+animation	Doraemon: Nobita's Sky Utopia
+animation	Doraemon: Nobita's Space Heroes
+animation	Doraemon: Nobita and the Steel Troops	Doraemon Steel Troops
+animation	Doraemon: Nobita and the New Steel Troops – Winged Angels	Doraemon New Steel Troops
+animation	Doraemon: Nobita's Little Star Wars
+animation	Doraemon: Nobita's Great Adventure in the Antarctic Kachi Kochi
+animation	Doraemon: Nobita and the Birth of Japan
+animation	Doraemon: Nobita and the Kingdom of Clouds
+animation	Doraemon: Nobita's Earth Symphony
+animation	Doraemon: Nobita and the Island of Miracles – Animal Adventure
+animation	Pokémon the Movie 2000	Pokemon the Movie 2000|Pokemon 2000
+animation	Pokémon 3: The Movie	Pokemon 3 The Movie
+animation	Pokémon 4Ever	Pokemon 4Ever
+animation	Pokémon Heroes	Pokemon Heroes
+animation	Pokémon: Jirachi – Wish Maker	Pokemon Jirachi Wish Maker
+animation	Pokémon: Destiny Deoxys	Pokemon Destiny Deoxys
+animation	Pokémon: Lucario and the Mystery of Mew	Pokemon Lucario and the Mystery of Mew
+animation	Pokémon the Movie: I Choose You!	Pokemon the Movie I Choose You
+animation	Pokémon the Movie: The Power of Us	Pokemon The Movie The Power of Us
+animation	Pokémon the Movie: Secrets of the Jungle	Pokemon the Movie Secrets of the Jungle
+animation	One Piece Film: Strong World	One Piece Strong World
+animation	One Piece: Baron Omatsuri and the Secret Island
+animation	One Piece: Dead End Adventure
+animation	One Piece: The Movie
+animation	One Piece: Clockwork Island Adventure
+animation	One Piece: The Cursed Holy Sword
+animation	One Piece: Chopper's Kingdom on the Island of Strange Animals
+animation	One Piece Film: Gold
+animation	One Piece Film: Red
+animation	One Piece Film: Z
+animation	Kochadaiiyaan	Kochadaiyaan|Kochadayan|Kochadaiiyan
+racing platform-android	Danger Drive
+racing	Forza Horizon
+racing	Forza Motorsport 2
+racing	Forza Motorsport 3
+racing	Forza Motorsport 4
+racing	Forza Motorsport 5
+racing platform-android	Asphalt 8: Airborne
+racing platform-android	Asphalt Nitro 2
+racing platform-android	Asphalt 7: Heat
+racing platform-android	Asphalt 6: Adrenaline
+racing	Burnout Revenge
+racing	Mario Kart: Super Circuit	Mario Kart Super Circuit
+racing	Sonic & All-Stars Racing Transformed	Sonic and All Stars Racing Transformed
+racing	Need for Speed: Most Wanted	NFS Most Wanted
+racing	Need for Speed: Hot Pursuit	NFS Hot Pursuit
+racing	Need for Speed: Carbon	NFS Carbon
+racing	Need for Speed: Underground	NFS Underground
+racing	Need for Speed: Underground 2	NFS Underground 2
+racing	Need for Speed: The Run	NFS The Run
+racing	Need for Speed: Heat	NFS Heat
+racing	Need for Speed Unbound	NFS Unbound
+platform-android	Stack
+adventure	Grand Theft Auto: Liberty City Stories	GTA Liberty City Stories|GTA LCS
+adventure	Grand Theft Auto: Vice City Stories	GTA Vice City Stories|GTA VCS
+adventure	Grand Theft Auto IV	GTA IV|GTA 4|#number
+adventure	Grand Theft Auto III	GTA III|GTA 3|#number
+adventure	Alan Wake 2	Alan Wake II
+adventure	A Way Out
+adventure	Prince of Persia: The Sands of Time	POP The Sands of Time
+adventure	Resident Evil 7: Biohazard	RE7|Resident Evil 7
+first-person-shooter	Tom Clancy's Rainbow Six Extraction	Rainbow Six Extraction|R6 Extraction
+animation	The Ant Bully
+animation	My Life as a Zucchini	My Life as a Courgette
+animation	Arthur and the Invisibles	Arthur and the Minimoys
+animation	Rock Dog
+animation	The Princess and the Goblin

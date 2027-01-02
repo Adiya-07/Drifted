@@ -1,0 +1,913 @@
+questions	name	aliases	tier
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Grand Theft Auto V	GTA V|GTA 5|Grand Theft Auto 5|GTA Five	common
+global12-gaming-all-video-games global12-gaming-gaming-adventure global12-gaming-gaming-platform-android	Grand Theft Auto: San Andreas	GTA San Andreas|GTA SA	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure global12-gaming-gaming-platform-android	Grand Theft Auto: Vice City	GTA Vice City|GTA VC	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Grand Theft Auto IV	GTA 4|GTA IV|Grand Theft Auto 4	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure global12-gaming-gaming-platform-android	Grand Theft Auto III	GTA 3|GTA III|Grand Theft Auto 3	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Red Dead Redemption 2	RDR2|Red Dead Redemption II	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Red Dead Redemption	RDR	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Counter-Strike 2	CS2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Counter-Strike: Global Offensive	CSGO	common
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Counter-Strike	CS	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Valorant		common
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Tom Clancy's Rainbow Six Siege	Rainbow Six Siege|R6 Siege|R6S	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Overwatch		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Overwatch 2	OW2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Apex Legends		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Call of Duty	COD	common
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Call of Duty 4: Modern Warfare	COD 4|Call of Duty 4|COD4 Modern Warfare	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Call of Duty: Warzone	COD Warzone	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter global12-gaming-gaming-platform-android	Call of Duty: Mobile	COD Mobile|CODM	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Doom Eternal		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Far Cry 3		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Far Cry 4		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Far Cry 5		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Far Cry 6		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Team Fortress 2	TF2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Half-Life 2	HL2|Half Life Two|Half Life II	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Left 4 Dead 2	L4D2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Halo: Combat Evolved	Halo CE	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Halo Infinite		familiar
+global12-gaming-all-video-games	PUBG: Battlegrounds	PUBG|PlayerUnknown's Battlegrounds	familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	PUBG Mobile	PUBGM	common
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Battlegrounds Mobile India	BGMI	familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Free Fire	Garena Free Fire	common
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Free Fire MAX		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Clash of Clans	CoC	common
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Clash Royale		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Brawl Stars		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Among Us		common
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Minecraft		common
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Roblox		common
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Ludo King		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Pokémon Go	Pokemon Go	familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Subway Surfers		common
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Temple Run		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Temple Run 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Fruit Ninja		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Plants vs Zombies	Plants versus Zombies	familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Terraria		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Stardew Valley		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Mobile Legends: Bang Bang	MLBB|Mobile Legends	familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Geometry Dash		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	8 Ball Pool		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Jetpack Joyride		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Hay Day		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Dream League Soccer	DLS	familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Shadow Fight 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Hill Climb Racing 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing global12-gaming-gaming-platform-android	Genshin Impact	Genshin	common
+global12-gaming-all-video-games global12-gaming-gaming-role-playing global12-gaming-gaming-platform-android	Honkai: Star Rail	HSR	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing global12-gaming-gaming-platform-android	Zenless Zone Zero	ZZZ	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing global12-gaming-gaming-platform-android	Wuthering Waves	WuWa	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing global12-gaming-gaming-platform-android	Honkai Impact 3rd	HI3	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Elden Ring		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Dark Souls		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Dark Souls II	Dark Souls 2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Dark Souls III	Dark Souls 3|DS3	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Bloodborne		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Baldur's Gate 3	BG3|Baldur's Gate III	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Cyberpunk 2077		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Fallout 4		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Fallout: New Vegas		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Final Fantasy VII	Final Fantasy 7|FF7|FFVII	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	The Elder Scrolls V: Skyrim	Skyrim|Elder Scrolls 5 Skyrim	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	The Witcher 3: Wild Hunt	The Witcher 3|Witcher 3	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Persona 5		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Diablo IV	Diablo 4	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Mass Effect 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Hollow Knight		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Sekiro: Shadows Die Twice	Sekiro	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	God of War	GOW	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	God of War Ragnarök	God of War Ragnarok|GOW Ragnarok	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	The Last of Us	TLOU	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	The Last of Us Part II	The Last of Us Part 2|The Last of Us 2|TLOU2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Ghost of Tsushima		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Assassin's Creed II	Assassin's Creed 2|AC2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Assassin's Creed IV: Black Flag	Assassin's Creed 4|AC Black Flag	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Days Gone		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	State of Decay 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Uncharted 4: A Thief's End	Uncharted 4	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	The Legend of Zelda: Breath of the Wild	Breath of the Wild|BOTW|Zelda BOTW	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	The Legend of Zelda: Tears of the Kingdom	Tears of the Kingdom|TOTK	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Batman: Arkham City		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Marvel's Spider-Man	Spider Man PS4	familiar
+global12-gaming-all-video-games	Detroit: Become Human		familiar
+global12-gaming-all-video-games	The Walking Dead: Season One	The Walking Dead|Telltale The Walking Dead	familiar
+global12-gaming-all-video-games	League of Legends		familiar
+global12-gaming-all-video-games	Dota 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Tekken 8		familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Tekken 7		familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Super Smash Bros. Ultimate	Smash Ultimate|SSBU	familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Dragon Ball FighterZ		familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Mortal Kombat 11	MK11	familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Mortal Kombat X	MKX	familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Mortal Kombat	MK	familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Street Fighter 6	SF6	familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Street Fighter II	Street Fighter 2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting global12-gaming-gaming-platform-android	Brawlhalla		familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Injustice 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting	Guilty Gear Strive		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	Candy Crush Saga	Candy Crush	common
+global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	Angry Birds		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	Angry Birds 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	2048		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	Cut the Rope		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	Monument Valley		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	Monument Valley 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	Where's My Water?		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle	Portal		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle	Portal 2	Portal II|Portal Two	familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle	The Witness		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle	Baba Is You		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Need for Speed	NFS	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing global12-gaming-gaming-platform-android	Need for Speed: Most Wanted	NFS Most Wanted|NFS MW	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Need for Speed: Underground 2	NFS Underground 2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Need for Speed Heat	NFS Heat	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Forza Horizon 3		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Forza Horizon 4	FH4	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Forza Horizon 5	FH5	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing global12-gaming-gaming-platform-android	Asphalt 8: Airborne	Asphalt 8	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing global12-gaming-gaming-platform-android	Asphalt 9: Legends	Asphalt 9	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing global12-gaming-gaming-platform-android	Hill Climb Racing		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing global12-gaming-gaming-platform-android	Real Racing 3		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Gran Turismo 7	GT7	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Mario Kart 8		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Mario Kart 8 Deluxe		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Mario Kart Wii		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	F1 23		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	EA Sports FC 24	EA FC 24|FC 24	familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	EA Sports FC 25	EA FC 25|FC 25	familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	NBA 2K24		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	NBA 2K23		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	WWE 2K23		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	WWE 2K24		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	Cricket 22		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	Cricket 24		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	FIFA 21		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	FIFA 22		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	FIFA 23		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports global12-gaming-gaming-platform-android	eFootball		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	Rocket League		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	Wii Sports		familiar
+global12-gaming-all-video-games	Helldivers 2		familiar
+global12-gaming-all-video-games	Silent Hill 2		familiar
+global12-gaming-all-video-games	Hades		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Left 4 Dead	L4D	familiar
+global12-gaming-all-video-games	Grand Theft Auto Online	GTA Online|GTA 5 Online	familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	Cut the Rope 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-fighting global12-gaming-gaming-platform-android	Shadow Fight 3		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Mario Kart: Double Dash!!		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Mario Kart 64		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Mario Kart DS		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Mario Kart 7		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing global12-gaming-gaming-platform-android	Mario Kart Tour		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Burnout Paradise		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Forza Motorsport		familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Need for Speed Payback	NFS Payback	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Need for Speed Carbon	NFS Carbon	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Need for Speed Unbound	NFS Unbound	familiar
+global12-gaming-all-video-games global12-gaming-gaming-racing	Need for Speed Rivals	NFS Rivals	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Disco Elysium		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Starfield		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Mass Effect		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Mass Effect 3		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	World of Warcraft	WoW	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Dragon Age: Origins		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Undertale		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Final Fantasy X	Final Fantasy 10	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Final Fantasy XV	Final Fantasy 15	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Fallout 3		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Hogwarts Legacy		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	The Elder Scrolls IV: Oblivion	Oblivion	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	The Witcher		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	The Witcher 2: Assassins of Kings	The Witcher 2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Diablo III	Diablo 3	familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Path of Exile		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Monster Hunter: World		familiar
+global12-gaming-all-video-games global12-gaming-gaming-role-playing	Persona 4 Golden		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	The Last of Us Part I	The Last of Us Part 1	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	The Legend of Zelda: Ocarina of Time	Ocarina of Time	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	The Legend of Zelda: Majora's Mask	Majora's Mask	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Assassin's Creed Brotherhood		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Assassin's Creed III	AC3|Assassin's Creed 3	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Uncharted 2: Among Thieves	Uncharted 2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Red Dead Revolver		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Shadow of the Tomb Raider		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Rise of the Tomb Raider		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Batman: Arkham Asylum		familiar
+global12-gaming-all-video-games global12-gaming-gaming-adventure	Batman: Arkham Knight		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Battlefield 1		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Battlefield 4		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Battlefield V	Battlefield 5	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Battlefield 2042		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Titanfall 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Borderlands 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	BioShock		familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Counter-Strike: Source		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Alto's Adventure		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Alto's Odyssey		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	My Talking Tom		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Talking Tom Cat		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Talking Angela		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Doodle Jump		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Crossy Road		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Fall Guys		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Stumble Guys		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Fortnite		common
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	League of Legends: Wild Rift	Wild Rift	familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Call of Duty: Warzone Mobile	COD Warzone Mobile	familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Diablo Immortal		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Boom Beach		familiar
+global12-gaming-all-video-games global12-gaming-gaming-platform-android	Plants vs. Zombies 2	Plants versus Zombies 2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports global12-gaming-gaming-platform-android	World Cricket Championship 2	WCC2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports global12-gaming-gaming-platform-android	Real Cricket 24		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports global12-gaming-gaming-platform-android	FIFA Mobile	FIFA Soccer	familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	EA Sports FC 26	EA FC 26|FC26	familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	NBA 2K25		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	WWE 2K25		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	FIFA 20		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	FIFA 19		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	FIFA 18		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	FIFA 17		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	FIFA 16		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	Wii Sports Resort		familiar
+global12-gaming-all-video-games global12-gaming-gaming-sports	Tony Hawk's Pro Skater 2		familiar
+global12-cinema-cinema-animation	Suzume	Suzume no Tojimari	familiar
+global12-cinema-cinema-animation	Frozen II	Frozen 2	familiar
+global12-cinema-cinema-animation	WALL-E		familiar
+global12-cinema-cinema-animation	Monsters, Inc.	Monsters Incorporated	familiar
+global12-cinema-cinema-animation	The Incredibles	Incredibles	common
+global12-cinema-cinema-animation	Incredibles 2	The Incredibles 2	familiar
+global12-cinema-cinema-animation	The Lion King	Lion King	common
+global12-cinema-cinema-animation	Snow White and the Seven Dwarfs	Snow White	familiar
+global12-cinema-cinema-animation	The Little Mermaid	Little Mermaid	familiar
+global12-cinema-cinema-animation	The Jungle Book	Jungle Book	familiar
+global12-cinema-cinema-animation	Shrek the Third	Shrek 3	familiar
+global12-cinema-cinema-animation	Shrek Forever After	Shrek 4	familiar
+global12-cinema-cinema-animation	How to Train Your Dragon	HTTYD	familiar
+global12-cinema-cinema-animation	How to Train Your Dragon 2	HTTYD 2	familiar
+global12-cinema-cinema-animation	How to Train Your Dragon: The Hidden World	How to Train Your Dragon 3|HTTYD 3	familiar
+global12-cinema-cinema-animation	Puss in Boots: The Last Wish	Puss in Boots 2	familiar
+global12-cinema-cinema-animation	The Wild Robot	Wild Robot	familiar
+global12-cinema-cinema-animation	Minions: The Rise of Gru	Minions 2	familiar
+global12-cinema-cinema-animation	The Super Mario Bros. Movie	Super Mario Bros Movie|Super Mario Brothers Movie	familiar
+global12-cinema-cinema-animation	The Lego Movie	Lego Movie	familiar
+global12-cinema-cinema-animation	The Nightmare Before Christmas	Nightmare Before Christmas	familiar
+global12-cinema-cinema-animation	Spider-Man: Into the Spider-Verse	Into the Spider Verse|Spiderverse|ITSV	familiar
+global12-cinema-cinema-animation	Spider-Man: Across the Spider-Verse	Across the Spider Verse|ATSV	familiar
+global12-cinema-cinema-animation	Your Name	Kimi no Na wa	familiar
+global12-cinema-cinema-animation	Weathering with You	Tenki no Ko	familiar
+global12-cinema-cinema-animation	My Neighbor Totoro	My Neighbour Totoro|Totoro	familiar
+global12-cinema-cinema-animation	The Boy and the Heron	Boy and the Heron	familiar
+global12-cinema-cinema-animation	Howl's Moving Castle		familiar
+global12-cinema-cinema-animation	A Silent Voice	Koe no Katachi	familiar
+global12-cinema-cinema-animation	Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train	Demon Slayer Mugen Train|Mugen Train	familiar
+global12-cinema-cinema-animation india-films-animated	Kochadaiiyaan	Kochadaiyan	familiar
+global12-cinema-cinema-animation	Ramayana: The Legend of Prince Rama	The Legend of Prince Rama	familiar
+global12-cinema-cinema-animation	Zootopia	Zootropolis	familiar
+global12-cinema-cinema-animation	Wreck-It Ralph		familiar
+global12-cinema-cinema-animation	Lilo & Stitch	Lilo and Stitch	familiar
+global12-cinema-cinema-animation	Beauty and the Beast		familiar
+global12-cinema-cinema-animation	One Hundred and One Dalmatians	101 Dalmatians	familiar
+global12-cinema-cinema-animation	The Princess and the Frog	Princess and the Frog	familiar
+global12-cinema-cinema-animation	The Emperor's New Groove		familiar
+global12-cinema-cinema-animation	The Fox and the Hound		familiar
+global12-cinema-cinema-animation	The Sword in the Stone		familiar
+global12-cinema-cinema-animation	Winnie the Pooh		familiar
+global12-cinema-cinema-animation	Pinocchio		familiar
+global12-cinema-cinema-animation	Dumbo		familiar
+global12-cinema-cinema-animation	Peter Pan		familiar
+global12-cinema-cinema-animation	Lady and the Tramp		familiar
+global12-cinema-cinema-animation	The Aristocats		familiar
+global12-cinema-cinema-animation	The Rescuers		familiar
+global12-cinema-cinema-animation	Fantasia		familiar
+global12-cinema-cinema-animation	Robin Hood		familiar
+global12-cinema-cinema-animation	Alice in Wonderland		familiar
+global12-cinema-cinema-animation	The Lion King II: Simba's Pride	The Lion King 2	familiar
+global12-cinema-cinema-animation	The Great Mouse Detective		familiar
+global12-cinema-cinema-animation	Pocahontas		familiar
+global12-cinema-cinema-animation	Atlantis: The Lost Empire		familiar
+global12-cinema-cinema-animation	Treasure Planet		familiar
+global12-cinema-cinema-animation	Brother Bear		familiar
+global12-cinema-cinema-animation	Meet the Robinsons		familiar
+global12-cinema-cinema-animation	Chicken Little		familiar
+global12-cinema-cinema-animation	Bolt		familiar
+global12-cinema-cinema-animation	Wish		familiar
+global12-cinema-cinema-animation	Moana 2		familiar
+global12-cinema-cinema-animation	Raya and the Last Dragon		familiar
+global12-cinema-cinema-animation	Strange World		familiar
+global12-cinema-cinema-animation	Lightyear		familiar
+global12-cinema-cinema-animation	The Good Dinosaur		familiar
+global12-cinema-cinema-animation	Onward		familiar
+global12-cinema-cinema-animation	A Bug's Life		familiar
+global12-cinema-cinema-animation	Elio		familiar
+global12-cinema-cinema-animation	The Prince of Egypt		familiar
+global12-cinema-cinema-animation	The Road to El Dorado		familiar
+global12-cinema-cinema-animation	Over the Hedge		familiar
+global12-cinema-cinema-animation	Bee Movie		familiar
+global12-cinema-cinema-animation	Rise of the Guardians		familiar
+global12-cinema-cinema-animation	Monsters vs. Aliens		familiar
+global12-cinema-cinema-animation	Flushed Away		familiar
+global12-cinema-cinema-animation	Spirit: Stallion of the Cimarron		familiar
+global12-cinema-cinema-animation	Shark Tale		familiar
+global12-cinema-cinema-animation	Chicken Run		familiar
+global12-cinema-cinema-animation	Madagascar: Escape 2 Africa	Madagascar 2	familiar
+global12-cinema-cinema-animation	Madagascar 3: Europe's Most Wanted	Madagascar 3	familiar
+global12-cinema-cinema-animation	Penguins of Madagascar		familiar
+global12-cinema-cinema-animation	Trolls		familiar
+global12-cinema-cinema-animation	Trolls World Tour		familiar
+global12-cinema-cinema-animation	The Croods: A New Age	The Croods 2	familiar
+global12-cinema-cinema-animation	Captain Underpants: The First Epic Movie		familiar
+global12-cinema-cinema-animation	The Boss Baby: Family Business	The Boss Baby 2	familiar
+global12-cinema-cinema-animation	Orion and the Dark		familiar
+global12-cinema-cinema-animation	Despicable Me 4		familiar
+global12-cinema-cinema-animation	The Secret Life of Pets 2		familiar
+global12-cinema-cinema-animation	Migration		familiar
+global12-cinema-cinema-animation	The Lorax		familiar
+global12-cinema-cinema-animation	The Grinch		familiar
+global12-cinema-cinema-animation	Horton Hears a Who!		familiar
+global12-cinema-cinema-animation	Ice Age: The Meltdown	Ice Age 2	familiar
+global12-cinema-cinema-animation	Ice Age: Dawn of the Dinosaurs	Ice Age 3	familiar
+global12-cinema-cinema-animation	Ice Age: Continental Drift	Ice Age 4	familiar
+global12-cinema-cinema-animation	Ice Age: Collision Course	Ice Age 5	familiar
+global12-cinema-cinema-animation	Rio 2		familiar
+global12-cinema-cinema-animation	Robots		familiar
+global12-cinema-cinema-animation	Ferdinand		familiar
+global12-cinema-cinema-animation	Spies in Disguise		familiar
+global12-cinema-cinema-animation	Hotel Transylvania 2		familiar
+global12-cinema-cinema-animation	Hotel Transylvania 3: Summer Vacation	Hotel Transylvania 3	familiar
+global12-cinema-cinema-animation	Hotel Transylvania: Transformania	Hotel Transylvania 4	familiar
+global12-cinema-cinema-animation	Cloudy with a Chance of Meatballs		familiar
+global12-cinema-cinema-animation	Cloudy with a Chance of Meatballs 2		familiar
+global12-cinema-cinema-animation	The Mitchells vs. the Machines		familiar
+global12-cinema-cinema-animation	The Lego Batman Movie		familiar
+global12-cinema-cinema-animation	The Lego Movie 2: The Second Part	The Lego Movie 2	familiar
+global12-cinema-cinema-animation	The Iron Giant		familiar
+global12-cinema-cinema-animation	Fantastic Mr. Fox		familiar
+global12-cinema-cinema-animation	Isle of Dogs		familiar
+global12-cinema-cinema-animation	Corpse Bride		familiar
+global12-cinema-cinema-animation	ParaNorman		rare
+global12-cinema-cinema-animation	Kubo and the Two Strings		rare
+global12-cinema-cinema-animation	The Adventures of Tintin		familiar
+global12-cinema-cinema-animation	The Peanuts Movie		familiar
+global12-cinema-cinema-animation	The Sea Beast		rare
+global12-cinema-cinema-animation	Nimona		rare
+global12-cinema-cinema-animation	The Breadwinner		rare
+global12-cinema-cinema-animation	Song of the Sea		familiar
+global12-cinema-cinema-animation	Wolfwalkers		rare
+global12-cinema-cinema-animation	Kiki's Delivery Service		familiar
+global12-cinema-cinema-animation	Castle in the Sky		familiar
+global12-cinema-cinema-animation	The Tale of the Princess Kaguya		rare
+global12-cinema-cinema-animation	Whisper of the Heart		rare
+global12-cinema-cinema-animation	The Cat Returns		rare
+global12-cinema-cinema-animation	Porco Rosso		rare
+global12-cinema-cinema-animation	Nausicaä of the Valley of the Wind	Nausicaa of the Valley of the Wind	familiar
+global12-cinema-cinema-animation	Arrietty	The Secret World of Arrietty	familiar
+global12-cinema-cinema-animation	The Garden of Words		familiar
+global12-cinema-cinema-animation	5 Centimeters per Second	5 Centimetres per Second	familiar
+global12-cinema-cinema-animation	Wolf Children		familiar
+global12-cinema-cinema-animation	The Girl Who Leapt Through Time		familiar
+global12-cinema-cinema-animation	Perfect Blue		familiar
+global12-cinema-cinema-animation	Paprika		familiar
+global12-cinema-cinema-animation	Tokyo Godfathers		rare
+global12-cinema-cinema-animation	One Piece Film: Red		familiar
+global12-cinema-cinema-animation	Dragon Ball Super: Broly		familiar
+global12-cinema-cinema-animation	Pokémon: The First Movie	Pokemon The First Movie	familiar
+global12-cinema-cinema-animation india-films-animated	Return of Hanuman	Hanuman Returns	familiar
+global12-cinema-cinema-animation india-films-animated	Bal Ganesh		familiar
+global12-cinema-cinema-animation india-films-animated	Delhi Safari		rare
+global12-cinema-cinema-animation india-films-animated	Ghatothkach		rare
+global12-cinema-cinema-animation india-films-animated	Krishna Aur Kans		rare
+global12-cinema-cinema-animation india-films-animated	Mahabharat		familiar
+global12-cinema-cinema-animation india-films-animated	Bombay Rose		rare
+global12-cinema-cinema-animation india-films-animated	Chhota Bheem and the Throne of Bali		familiar
+global12-cinema-cinema-animation india-films-animated	Chhota Bheem Himalayan Adventure		familiar
+global12-cinema-cinema-animation	The Book of Life		familiar
+global12-cinema-cinema-animation	The Red Turtle		familiar
+global12-cinema-cinema-animation	Home		familiar
+global12-cinema-cinema-animation	The Boxtrolls		familiar
+global12-cinema-cinema-animation	A Shaun the Sheep Movie: Farmageddon	Farmageddon	familiar
+global12-cinema-cinema-animation	Shaun the Sheep Movie		familiar
+global12-cinema-cinema-animation	The SpongeBob SquarePants Movie	SpongeBob SquarePants Movie	familiar
+global12-cinema-cinema-animation	The SpongeBob Movie: Sponge Out of Water		familiar
+global12-cinema-cinema-animation	The SpongeBob Movie: Sponge on the Run		familiar
+global12-cinema-cinema-animation	Batman: Mask of the Phantasm		familiar
+global12-cinema-cinema-animation	Batman: Under the Red Hood		familiar
+global12-cinema-cinema-animation	Batman: The Killing Joke		familiar
+global12-cinema-cinema-animation	Batman Beyond: Return of the Joker		familiar
+global12-cinema-cinema-animation	Batman Ninja		familiar
+global12-cinema-cinema-animation	Justice League: The Flashpoint Paradox		familiar
+global12-cinema-cinema-animation	DC League of Super-Pets		familiar
+global12-cinema-cinema-animation	Teen Titans Go! To the Movies		familiar
+global12-cinema-cinema-animation	Surf's Up		familiar
+global12-cinema-cinema-animation	The Simpsons Movie	Simpsons Movie	familiar
+global12-cinema-cinema-animation	Happy Feet Two	Happy Feet 2	familiar
+global12-cinema-cinema-animation	Smallfoot		familiar
+global12-cinema-cinema-animation	Brother Bear 2		familiar
+global12-cinema-cinema-animation	Anastasia		familiar
+global12-cinema-cinema-animation	Titan A.E.		familiar
+global12-cinema-cinema-animation	An American Tail		familiar
+global12-cinema-cinema-animation	The Secret of NIMH		familiar
+global12-cinema-cinema-animation	The Land Before Time		familiar
+global12-cinema-cinema-animation	All Dogs Go to Heaven		familiar
+global12-cinema-cinema-animation	Thumbelina		familiar
+global12-cinema-cinema-animation	The Swan Princess		familiar
+global12-cinema-cinema-animation	The Brave Little Toaster		familiar
+global12-cinema-cinema-animation	The Rescuers Down Under		familiar
+global12-cinema-cinema-animation	The Black Cauldron		familiar
+global12-cinema-cinema-animation	Oliver & Company	Oliver and Company	familiar
+global12-cinema-cinema-animation	The Many Adventures of Winnie the Pooh		familiar
+global12-cinema-cinema-animation	The Tigger Movie		familiar
+global12-cinema-cinema-animation	The Jungle Book 2		familiar
+global12-cinema-cinema-animation	Return to Never Land		familiar
+global12-cinema-cinema-animation	Cinderella II: Dreams Come True	Cinderella 2	familiar
+global12-cinema-cinema-animation	The Return of Jafar	Aladdin 2	familiar
+global12-cinema-cinema-animation	Aladdin and the King of Thieves	Aladdin 3	familiar
+global12-cinema-cinema-animation	Mulan II	Mulan 2	familiar
+global12-cinema-cinema-animation	Pocahontas II: Journey to a New World	Pocahontas 2	familiar
+global12-cinema-cinema-animation	Fantasia 2000		familiar
+global12-cinema-cinema-animation	Dinosaur		familiar
+global12-cinema-cinema-animation	Home on the Range		familiar
+global12-cinema-cinema-animation	A Goofy Movie		familiar
+global12-cinema-cinema-animation	A Christmas Carol		familiar
+global12-cinema-cinema-animation	Gnomeo & Juliet	Gnomeo and Juliet	familiar
+global12-cinema-cinema-animation	Tinker Bell		familiar
+global12-cinema-cinema-animation	Planes		familiar
+global12-cinema-cinema-animation	Planes: Fire & Rescue		familiar
+global12-cinema-cinema-animation	Frankenweenie		familiar
+global12-cinema-cinema-animation	James and the Giant Peach		familiar
+global12-cinema-cinema-animation	Wallace & Gromit: The Curse of the Were-Rabbit	Wallace and Gromit The Curse of the Were Rabbit	familiar
+global12-cinema-cinema-animation	Wallace & Gromit: Vengeance Most Fowl	Wallace and Gromit Vengeance Most Fowl	familiar
+global12-cinema-cinema-animation	Chicken Run: Dawn of the Nugget	Chicken Run 2	familiar
+global12-cinema-cinema-animation	Early Man		familiar
+global12-cinema-cinema-animation	Arthur Christmas		familiar
+global12-cinema-cinema-animation	The Pirates! In an Adventure with Scientists!	The Pirates Band of Misfits	familiar
+global12-cinema-cinema-animation	The Willoughbys		familiar
+global12-cinema-cinema-animation	Over the Moon		familiar
+global12-cinema-cinema-animation	The Magician's Elephant		familiar
+global12-cinema-cinema-animation	Guillermo del Toro's Pinocchio		familiar
+global12-cinema-cinema-animation	The Monkey King		familiar
+global12-cinema-cinema-animation	Vivo		familiar
+global12-cinema-cinema-animation	Wish Dragon		familiar
+global12-cinema-cinema-animation	The Emoji Movie	Emoji Movie	familiar
+global12-cinema-cinema-animation	Open Season		familiar
+global12-cinema-cinema-animation	Open Season 2		familiar
+global12-cinema-cinema-animation	The Angry Birds Movie 2	Angry Birds 2	familiar
+global12-cinema-cinema-animation	The Smurfs: The Lost Village	Smurfs The Lost Village	familiar
+global12-cinema-cinema-animation	The Star		familiar
+global12-cinema-cinema-animation	Storks		familiar
+global12-cinema-cinema-animation	The Lego Ninjago Movie		familiar
+global12-cinema-cinema-animation	Space Jam		familiar
+global12-cinema-cinema-animation	Space Jam: A New Legacy		familiar
+global12-cinema-cinema-animation	Who Framed Roger Rabbit		familiar
+global12-cinema-cinema-animation	Antz		familiar
+global12-cinema-cinema-animation	Sinbad: Legend of the Seven Seas		familiar
+global12-cinema-cinema-animation	Abominable		familiar
+global12-cinema-cinema-animation	Turbo		familiar
+global12-cinema-cinema-animation	Mr. Peabody & Sherman	Mr Peabody and Sherman	familiar
+global12-cinema-cinema-animation	The Bad Guys 2		familiar
+global12-cinema-cinema-animation	Trolls Band Together	Trolls 3	familiar
+global12-cinema-cinema-animation	Ruby Gillman, Teenage Kraken		familiar
+global12-cinema-cinema-animation	The Secret of Kells		familiar
+global12-cinema-cinema-animation	The Triplets of Belleville		familiar
+global12-cinema-cinema-animation	Persepolis		familiar
+global12-cinema-cinema-animation	I Lost My Body		familiar
+global12-cinema-cinema-animation	Flow		familiar
+global12-cinema-cinema-animation	Robot Dreams		familiar
+global12-cinema-cinema-animation	Marcel the Shell with Shoes On		familiar
+global12-cinema-cinema-animation	The Tale of Despereaux		familiar
+global12-cinema-cinema-animation	The Nut Job		familiar
+global12-cinema-cinema-animation	Epic		familiar
+global12-cinema-cinema-animation	The Wild		familiar
+global12-cinema-cinema-animation	Barnyard		familiar
+global12-cinema-cinema-animation	Hoodwinked!		familiar
+global12-cinema-cinema-animation	Charlotte's Web		familiar
+global12-cinema-cinema-animation	The Rugrats Movie		familiar
+global12-cinema-cinema-animation	Jimmy Neutron: Boy Genius		familiar
+global12-cinema-cinema-animation	Sausage Party		familiar
+global12-cinema-cinema-animation	South Park: Bigger, Longer & Uncut	South Park: Bigger, Longer and Uncut	familiar
+global12-cinema-cinema-animation	Ghost in the Shell		familiar
+global12-cinema-cinema-animation	The End of Evangelion		familiar
+global12-cinema-cinema-animation	Millennium Actress		familiar
+global12-cinema-cinema-animation	The Place Promised in Our Early Days		familiar
+global12-cinema-cinema-animation	Belle		familiar
+global12-cinema-cinema-animation	Summer Wars		familiar
+global12-cinema-cinema-animation	The Boy and the Beast		familiar
+global12-cinema-cinema-animation	Mirai		familiar
+global12-cinema-cinema-animation	Children Who Chase Lost Voices		familiar
+global12-cinema-cinema-animation	From Up on Poppy Hill		familiar
+global12-cinema-cinema-animation	When Marnie Was There		familiar
+global12-cinema-cinema-animation	Only Yesterday		familiar
+global12-cinema-cinema-animation	Pom Poko		familiar
+global12-cinema-cinema-animation	Ocean Waves		familiar
+global12-cinema-cinema-animation	My Neighbors the Yamadas		familiar
+global12-cinema-cinema-animation	The Castle of Cagliostro		familiar
+global12-cinema-cinema-animation	Earwig and the Witch		familiar
+global12-cinema-cinema-animation	Stand by Me Doraemon		familiar
+global12-cinema-cinema-animation	Stand by Me Doraemon 2		familiar
+global12-cinema-cinema-animation	Dragon Ball Super: Super Hero		familiar
+global12-cinema-cinema-animation	Dragon Ball Z: Battle of Gods		familiar
+global12-cinema-cinema-animation	Naruto the Movie: Ninja Clash in the Land of Snow		familiar
+global12-cinema-cinema-animation	The Last: Naruto the Movie		familiar
+global12-cinema-cinema-animation	Boruto: Naruto the Movie		familiar
+global12-cinema-cinema-animation	One Piece: Stampede		familiar
+global12-cinema-cinema-animation	One Piece Film: Gold		familiar
+global12-cinema-cinema-animation	One Piece Film: Z		familiar
+global12-cinema-cinema-animation	I Want to Eat Your Pancreas		familiar
+global12-cinema-cinema-animation	Josee, the Tiger and the Fish		familiar
+global12-cinema-cinema-animation	A Whisker Away		familiar
+global12-cinema-cinema-animation	The First Slam Dunk		familiar
+global12-cinema-cinema-animation	Look Back		familiar
+global12-cinema-cinema-animation	Chainsaw Man – The Movie: Reze Arc	Chainsaw Man Reze Arc|Reze Arc	familiar
+global12-cinema-cinema-animation	The Colors Within		familiar
+global12-cinema-cinema-animation	Ballerina	Leap!	familiar
+global12-cinema-cinema-animation	The Adventures of Prince Achmed		familiar
+global12-cinema-cinema-animation	The Adventures of Ichabod and Mr. Toad		familiar
+global12-cinema-cinema-animation india-films-animated	Sons of Ram		familiar
+global12-cinema-cinema-animation india-films-animated	Jumbo		familiar
+global12-cinema-cinema-animation india-films-animated	Toonpur Ka Super Hero		familiar
+global12-cinema-cinema-animation india-films-animated	Mighty Raju Rio Calling		familiar
+global12-cinema-cinema-animation india-films-animated	Chaar Sahibzaade		familiar
+global12-cinema-cinema-animation india-films-animated	Chaar Sahibzaade: Rise of Banda Singh Bahadur		familiar
+global12-cinema-cinema-animation india-films-animated	Motu Patlu: King of Kings		familiar
+global12-cinema-cinema-animation india-films-animated	Goopi Gawaiya Bagha Bajaiya		familiar
+global12-cinema-cinema-animation	Frozen		familiar
+global12-cinema-cinema-animation	Moana		common
+global12-cinema-cinema-animation	Tangled		familiar
+global12-cinema-cinema-animation	Up		common
+global12-cinema-cinema-animation	Inside Out		common
+global12-cinema-cinema-animation	Inside Out 2		familiar
+global12-cinema-cinema-animation	Toy Story		familiar
+global12-cinema-cinema-animation	Toy Story 2		familiar
+global12-cinema-cinema-animation	Toy Story 3		familiar
+global12-cinema-cinema-animation	Toy Story 4		familiar
+global12-cinema-cinema-animation	Finding Nemo		familiar
+global12-cinema-cinema-animation	Finding Dory		familiar
+global12-cinema-cinema-animation	Cars		common
+global12-cinema-cinema-animation	Cars 2		familiar
+global12-cinema-cinema-animation	Cars 3		familiar
+global12-cinema-cinema-animation	Ratatouille		common
+global12-cinema-cinema-animation	Coco		common
+global12-cinema-cinema-animation	Monsters University		familiar
+global12-cinema-cinema-animation	Brave		familiar
+global12-cinema-cinema-animation	Soul		familiar
+global12-cinema-cinema-animation	Luca		familiar
+global12-cinema-cinema-animation	Turning Red		familiar
+global12-cinema-cinema-animation	Elemental		familiar
+global12-cinema-cinema-animation	Aladdin		familiar
+global12-cinema-cinema-animation	Mulan		familiar
+global12-cinema-cinema-animation	Encanto		familiar
+global12-cinema-cinema-animation	Big Hero 6		familiar
+global12-cinema-cinema-animation	Ralph Breaks the Internet		familiar
+global12-cinema-cinema-animation	Bambi		familiar
+global12-cinema-cinema-animation	Cinderella		familiar
+global12-cinema-cinema-animation	Sleeping Beauty		familiar
+global12-cinema-cinema-animation	Hercules		familiar
+global12-cinema-cinema-animation	Tarzan		familiar
+global12-cinema-cinema-animation	Shrek		familiar
+global12-cinema-cinema-animation	Shrek 2		familiar
+global12-cinema-cinema-animation	Kung Fu Panda		common
+global12-cinema-cinema-animation	Kung Fu Panda 2		familiar
+global12-cinema-cinema-animation	Kung Fu Panda 3		familiar
+global12-cinema-cinema-animation	Kung Fu Panda 4		familiar
+global12-cinema-cinema-animation	Madagascar		familiar
+global12-cinema-cinema-animation	Megamind		familiar
+global12-cinema-cinema-animation	The Boss Baby		familiar
+global12-cinema-cinema-animation	Puss in Boots		familiar
+global12-cinema-cinema-animation	Despicable Me		common
+global12-cinema-cinema-animation	Despicable Me 2		familiar
+global12-cinema-cinema-animation	Despicable Me 3		familiar
+global12-cinema-cinema-animation	Minions		common
+global12-cinema-cinema-animation	Sing		familiar
+global12-cinema-cinema-animation	Sing 2		familiar
+global12-cinema-cinema-animation	The Secret Life of Pets		familiar
+global12-cinema-cinema-animation	Ice Age		common
+global12-cinema-cinema-animation	Rio		familiar
+global12-cinema-cinema-animation	Hotel Transylvania		familiar
+global12-cinema-cinema-animation	Coraline		familiar
+global12-cinema-cinema-animation	The Polar Express		familiar
+global12-cinema-cinema-animation	Klaus		familiar
+global12-cinema-cinema-animation	Rango		familiar
+global12-cinema-cinema-animation	Happy Feet		familiar
+global12-cinema-cinema-animation	Spirited Away		familiar
+global12-cinema-cinema-animation	Princess Mononoke		familiar
+global12-cinema-cinema-animation	Akira		familiar
+global12-cinema-cinema-animation	Grave of the Fireflies		familiar
+global12-cinema-cinema-animation	The Wind Rises		familiar
+global12-cinema-cinema-animation	Ponyo		familiar
+global12-cinema-cinema-animation	Jujutsu Kaisen 0		familiar
+global12-cinema-cinema-animation india-films-animated	Hanuman		familiar
+global12-cinema-cinema-animation india-films-animated	Arjun The Warrior Prince		familiar
+global12-cinema-cinema-animation india-films-animated	Roadside Romeo		familiar
+global12-cinema-cinema-animation india-films-animated	Chhota Bheem and the Curse of Damyaan		familiar
+global12-cinema-cinema-animation	The Angry Birds Movie		familiar
+global12-cinema-cinema-animation	The Croods		familiar
+global12-cinema-cinema-animation	The Bad Guys		familiar
+bulk-music-pianists	Lang Lang		familiar
+bulk-sports-cricket-teams	India national cricket team	Team India|India|Indian cricket team	familiar
+bulk-world-film-action	John Wick		familiar
+global-culture-painters	Pablo Picasso	Picasso	familiar
+global-culture-painters	Vincent van Gogh	Van Gogh	familiar
+global-culture-painters	Salvador Dalí	Salvador Dali	familiar
+global-geo-cities-us	New York City	New York|NYC	familiar
+p6-sports-equipment	Bat	bats	familiar
+p6-sports-equipment	Racket	rackets|racquet|racquets	familiar
+global12-cinema-cinema-adventure	Jurassic Park		familiar
+global12-cinema-cinema-adventure	Jumanji		familiar
+global12-cinema-cinema-adventure	The Hobbit: An Unexpected Journey		familiar
+global12-cinema-cinema-crime	Goodfellas		familiar
+global12-food-candy	Chocolate		familiar
+global12-food-soup	Tomato soup		familiar
+global12-language-suffix-able	table		familiar
+global12-music-music-dj	Alan Walker		familiar
+global12-music-music-dj	Avicii		familiar
+global12-music-music-dj	David Guetta		familiar
+global12-music-music-dj	Marshmello		familiar
+global12-music-music-dj	Calvin Harris		familiar
+global12-music-music-dj	Martin Garrix		familiar
+global12-music-music-dj	DJ Snake		familiar
+global12-music-music-dj	Skrillex		familiar
+global12-music-music-dj	Tiesto		familiar
+global12-music-music-dj	Steve Aoki		familiar
+global12-music-music-dj	Zedd		familiar
+global12-music-music-dj	Diplo		familiar
+global12-music-music-dj	Kygo		familiar
+global12-music-music-dj	Armin van Buuren		familiar
+global12-music-music-dj	Afrojack		familiar
+global12-music-music-dj	Hardwell		familiar
+global12-music-music-dj	Deadmau5		familiar
+global12-music-music-dj	Alok		familiar
+global12-music-music-dj	Nucleya		familiar
+global12-music-music-dj	DJ Chetas		familiar
+global12-music-music-dj	DJ Shadow		familiar
+global12-nature-shark	great white shark	great white	familiar
+global12-science-mineral	Diamond		familiar
+cinema-allu-arjun cinema-devi-sri-prasad india-films-telugu	Pushpa: The Rise	Pushpa|Pushpa 1	familiar
+cinema-rajinikanth	Baashha	Baasha|Basha	familiar
+cinema-ss-rajamouli	Baahubali: The Beginning	Baahubali|Bahubali|Bahubali 1	familiar
+culture-churches	San Thome Basilica	San Thome Cathedral|Santhome Church	familiar
+culture-stone-crafts	Pietra dura	Parchin kari	familiar
+culture-theatre	Kathakali		familiar
+india-airports p42-south-airports	Chennai International Airport	Chennai airport|Madras airport|MAA	familiar
+india-bays-gulfs	Gulf of Mannar		familiar
+india-bengal-food	Macher Jhol	Machher Jhol|Macher Jhol curry	familiar
+india-caves	Ajanta Caves	Ajanta	familiar
+india-caves	Ellora Caves	Ellora	familiar
+india-caves	Elephanta Caves	Elephanta	familiar
+india-caves	Badami Caves	Badami cave temples	familiar
+india-chicken-dishes	Chicken tikka		familiar
+india-coconut-dishes	Coconut chutney	Thengai chutney|Thenga chutney|Kobbari pachadi|Thengai chatni	familiar
+india-film-actor	Vijay	Thalapathy Vijay|Joseph Vijay	familiar
+india-film-director	S. Shankar	Shankar	familiar
+india-film-screenwriter	Salim Khan		familiar
+india-film-screenwriter	Javed Akhtar		familiar
+india-film-screenwriter	Anurag Kashyap		familiar
+india-film-screenwriter	Gulzar		familiar
+india-films-comedy	Hera Pheri		familiar
+india-films-comedy	Welcome		familiar
+india-films-comedy	Golmaal		familiar
+india-films-crime	Gangs of Wasseypur		familiar
+india-films-horror	Stree		familiar
+india-films-marathi	Natsamrat		familiar
+india-films-punjabi	Jatt & Juliet	Jatt and Juliet	familiar
+india-films-romance	Dilwale Dulhania Le Jayenge	DDLJ	familiar
+india-films-science-fiction	Enthiran	Robot|Enthiran the Robot	familiar
+india-films-science-fiction	2.0		familiar
+india-films-thriller	Andhadhun		familiar
+india-films-thriller	Kahaani		familiar
+india-films-thriller	Drishyam		familiar
+india-films-thriller	Ratsasan		familiar
+india-films-thriller	Vikram Vedha		familiar
+india-fish-dishes	Fish curry	meen kuzhambu|meen kulambu|meen curry|chepala pulusu|meen kari	familiar
+india-fish-dishes	Fish fry	meen varuval|meen fry|meen porichathu|meen varuthathu	familiar
+india-fish-dishes	Meen pollichathu		familiar
+india-glaciers	Siachen Glacier	Siachen	familiar
+india-glaciers	Gangotri Glacier	Gangotri	familiar
+india-goa-food	Goan fish curry	fish curry	familiar
+india-himachal-food	Himachali Dham	Dham	familiar
+india-jaggery-sweets	Sweet pongal	sakkarai pongal|chakkara pongal	familiar
+india-lentil-dishes	Besan ladoo	besan laddu	familiar
+india-lifestyle-amusement-park	Wonderla		familiar
+india-lifestyle-automotive	Mahindra & Mahindra	Mahindra and Mahindra	familiar
+india-lifestyle-business-school	IIM Ahmedabad		familiar
+india-lifestyle-business-school	IIM Bangalore		familiar
+india-lifestyle-business-school	IIM Calcutta		familiar
+india-lifestyle-business-school	IIM Kozhikode		familiar
+india-lifestyle-business-school	ISB Hyderabad		familiar
+india-lifestyle-cooperative	IFFCO	Indian Farmers Fertiliser Cooperative	familiar
+india-lifestyle-ecommerce india-lifestyle-online-marketplace	Flipkart		familiar
+india-lifestyle-ecommerce india-lifestyle-online-marketplace	Meesho		familiar
+india-lifestyle-ecommerce india-lifestyle-online-marketplace	Myntra		familiar
+india-lifestyle-ecommerce	Snapdeal		familiar
+india-lifestyle-ecommerce	Nykaa		familiar
+india-lifestyle-engineering-college	IIT Madras		familiar
+india-lifestyle-engineering-college	PSG College of Technology		familiar
+india-lifestyle-engineering-college	IIT Bombay		familiar
+india-lifestyle-engineering-college	NIT Trichy		familiar
+india-lifestyle-engineering-college	IIT Delhi		familiar
+india-lifestyle-financial	Paytm		familiar
+india-lifestyle-food-industry	Britannia Industries	Britannia	familiar
+india-lifestyle-food-industry	Parle Products		familiar
+india-lifestyle-food-industry	Amul		familiar
+india-lifestyle-food-industry	ITC		familiar
+india-lifestyle-hospital	Apollo Hospitals		familiar
+india-lifestyle-hospital	CMC Vellore		familiar
+india-lifestyle-hospital	Medanta		familiar
+india-lifestyle-hospital india-lifestyle-medical-college	All India Institute of Medical Sciences, New Delhi	AIIMS Delhi|AIIMS New Delhi	familiar
+india-lifestyle-hotel	Taj Mahal Palace Hotel	Taj Mahal Palace	familiar
+india-lifestyle-hotel	The Oberoi Mumbai	Oberoi Mumbai	familiar
+india-lifestyle-hotel	ITC Grand Chola		familiar
+india-lifestyle-hotel	Taj Lands End		familiar
+india-lifestyle-law-school	National Law School of India University	NLSIU	familiar
+india-lifestyle-law-school	Nalsar University of Law	NALSAR	familiar
+india-lifestyle-law-school	National Law University Delhi		familiar
+india-lifestyle-law-school	NLIU Bhopal		familiar
+india-lifestyle-law-school	GNLU		familiar
+india-lifestyle-mall	Lulu Mall Kochi	Lulu International Shopping Mall Kochi	familiar
+india-lifestyle-mall	Brookefields Mall	Brookefields	familiar
+india-lifestyle-mall	DLF Mall of India		familiar
+india-lifestyle-movie-theater	Sathyam Cinemas		familiar
+india-lifestyle-movie-theater	Maratha Mandir		familiar
+india-lifestyle-movie-theater	Raj Mandir Cinema		familiar
+india-lifestyle-movie-theater	Devi Theatre		familiar
+india-lifestyle-movie-theater	Rohini Silver Screens		familiar
+india-lifestyle-newspaper	The Times of India	Times of India|TOI	familiar
+india-lifestyle-online-marketplace	Snapdeal		familiar
+india-lifestyle-online-marketplace	IndiaMART		familiar
+india-lifestyle-pharmaceutical	Sun Pharmaceutical	Sun Pharma	familiar
+india-lifestyle-public-enterprise	BHEL		familiar
+india-lifestyle-public-enterprise	ONGC		familiar
+india-lifestyle-public-enterprise	Indian Oil		familiar
+india-lifestyle-public-enterprise	NTPC		familiar
+india-lifestyle-public-enterprise	GAIL		familiar
+india-lifestyle-publisher	Rupa Publications		familiar
+india-lifestyle-radio-network	Red FM 93.5	Red FM	familiar
+india-lifestyle-radio-station	Radio City		familiar
+india-lifestyle-radio-station	Radio Mango		familiar
+india-lifestyle-radio-station	Radio Mirchi		familiar
+india-lifestyle-radio-station	Red FM		familiar
+india-lifestyle-radio-station	Radio One		familiar
+india-lifestyle-railway-company	IRCTC		familiar
+india-lifestyle-railway-company	Rail Vikas Nigam		familiar
+india-lifestyle-railway-company	Dedicated Freight Corridor Corporation of India		familiar
+india-lifestyle-railway-company	Konkan Railway Corporation	Konkan Railway	familiar
+india-lifestyle-restaurant-hq	Saravanaa Bhavan	Saravana Bhavan	familiar
+india-lifestyle-restaurant-hq	Adyar Ananda Bhavan	A2B	familiar
+india-lifestyle-restaurant-hq	Sangeetha		familiar
+india-lifestyle-restaurant-hq	Murugan Idli Shop		familiar
+india-lifestyle-retail	DMart		familiar
+india-lifestyle-retail	Reliance Fresh		familiar
+india-lifestyle-retail	Big Bazaar		familiar
+india-lifestyle-retail	Spencers		familiar
+india-lifestyle-school	The Doon School	Doon School	familiar
+india-lifestyle-school	Delhi Public School RK Puram		familiar
+india-lifestyle-school	The Lawrence School Lovedale		familiar
+india-lifestyle-school	La Martiniere Lucknow		familiar
+india-lifestyle-textile	Raymond Ltd	Raymond	familiar
+india-lifestyle-textile	Arvind		familiar
+india-lifestyle-textile	Welspun India		familiar
+india-lifestyle-textile	Vardhman Textiles		familiar
+india-lifestyle-textile	KPR Mill		familiar
+india-lifestyle-transport-company	VRL Logistics		familiar
+india-lifestyle-transport-company	Blue Dart		familiar
+india-lifestyle-transport-company	TCI		familiar
+india-lifestyle-transport-company	Gati		familiar
+india-lifestyle-transport-company	Delhivery		familiar
+india-lifestyle-tv-channel	Sun TV		familiar
+india-lifestyle-university	University of Delhi	Delhi University	familiar
+india-lifestyle-urban-park	Cubbon Park		familiar
+india-lifestyle-urban-park	Lodhi Garden		familiar
+india-lifestyle-urban-park	Lalbagh		familiar
+india-lifestyle-urban-park	Nehru Park Delhi		familiar
+india-lighthouses	Alleppey Lighthouse	Alappuzha Lighthouse	familiar
+india-milk-sweets	Peda		familiar
+india-music-band	Indian Ocean		familiar
+india-music-composer-bengali	Rahul Dev Burman	RD Burman	familiar
+india-music-composer-hindi	Pritam Chakraborty	Pritam	familiar
+india-music-composer-malayalam	Sushin Shyam		familiar
+india-music-composer-marathi	Ajay Atul		familiar
+india-music-composer-tamil	Anirudh Ravichander	Anirudh	familiar
+india-music-genre-carnatic	M. Balamuralikrishna	Balamuralikrishna	familiar
+india-music-genre-hip-hop	Divine		familiar
+india-music-genre-hip-hop	Raftaar		familiar
+india-music-genre-hip-hop	Badshah		familiar
+india-music-occupation-lyricist	Ramasamy Vairamuthu	Vairamuthu	familiar
+india-music-occupation-playback-singer	Shreya Ghoshal		familiar
+india-music-player-flute	TR Mahalingam	Flute Mali	familiar
+india-music-player-guitar	R. Prasanna	Prasanna	familiar
+india-music-player-mridangam	Palghat Mani Iyer		familiar
+india-music-player-mridangam	Trichy Sankaran		familiar
+india-music-player-mridangam	Umayalpuram K. Sivaraman	Umayalpuram Sivaraman	familiar
+india-music-player-sarod	Ali Akbar Khan		familiar
+india-music-player-sitar	Anoushka Shankar		familiar
+india-music-player-violin	L Subramaniam		familiar
+india-music-song-malayalam	Malare		familiar
+india-music-song-malayalam	Jimikki Kammal		familiar
+india-music-song-malayalam	Pavizha Mazha		familiar
+india-music-song-malayalam	Darshana		familiar
+india-music-song-malayalam	Manikya Malaraya Poovi		familiar
+india-odisha-food	Pakhala bhata	pakhala	familiar
+india-sports-basketball	Satnam Singh Bhamara	Satnam Singh	familiar
+india-sports-chess	Gukesh Dommaraju	Gukesh|D Gukesh	familiar
+india-sports-competition india-sports-league	Indian Premier League	IPL	familiar
+india-sports-cricket-team	Chennai Super Kings	CSK	familiar
+india-sports-federation	Board of Control for Cricket in India	BCCI	familiar
+india-sports-federation	All India Football Federation	AIFF	familiar
+india-sports-football-club	Mohun Bagan AC	Mohun Bagan	familiar
+india-sports-football-club	Kerala Blasters FC	Kerala Blasters	familiar
+india-sports-football-club	East Bengal FC	East Bengal	familiar
+india-sports-hockey-occupation	PR Sreejesh		familiar
+india-sports-isl-player	Sandesh Jhingan		familiar
+india-sports-judo	Shushila Likmabam	Sushila Devi Likmabam	familiar
+india-sports-khel-ratna	Sachin Tendulkar		familiar
+india-sports-league	Indian Super League	ISL	familiar
+india-sports-referee	Sundaram Ravi	S Ravi	familiar
+india-sports-referee	Nitin Menon		familiar
+india-sports-referee	Srinivas Venkataraghavan		familiar
+india-sports-rowing	Dattu Baban Bhokanal	Dattu Bhokanal	familiar
+india-sports-rowing	Arjun Lal	Arjun Lal Jat	familiar
+india-sports-stadium	Wankhede Stadium		familiar
+india-sports-stadium	Eden Gardens		familiar
+india-sports-stadium	MA Chidambaram Stadium		familiar
+india-sports-stadium	M Chinnaswamy Stadium	Chinnaswamy Stadium	familiar
+india-sports-weightlifting	Karanam Malleswari	Karnam Malleswari	familiar
+india-sports-women-football	Ngangom Bala Devi	Bala Devi	familiar
+india-sports-women-football	Loitongbam Ashalata Devi	Ashalata Devi	familiar
+india-sports-women-football	Oinam Bembem Devi	Bembem Devi	familiar
+india-sports-wrestling	Sakshi Malik		familiar
+india-tamil-food	Pongal		familiar
+p41-india-parks	Jim Corbett National Park	Jim Corbett	familiar
+p41-south-sarees challenge-multiword-saree	Kanchipuram silk saree	Kanchipuram silk|Kanjeevaram silk	familiar
+global12-nature-butterfly	Swallowtail		familiar
+global12-science-curve	Parabola		familiar
+global12-science-curve	Circle		familiar
+global12-science-curve	Ellipse		familiar
+global12-science-curve	Hyperbola		familiar
+global12-science-force	Friction		familiar
+global12-science-hydrocarbon	Methane		familiar
+global12-science-organic	Ethanol		familiar
+global12-science-salt	Sodium chloride	NaCl	familiar
+global12-science-scientific-instrument	Thermometer		familiar
+global12-science-telescope	Hubble Space Telescope	Hubble	familiar
+global12-science-tissue	muscle	muscle tissue	familiar
+global12-science-wave	Light wave		familiar
+casual-fruits	Banana	vazhaipazham|vazhaipalam|vaazhaipazham|vaazhai pazham|vazha pazham|arati pandu|baale hannu|kela|வாழைப்பழம்|केला	familiar
+casual-fruits	Mango	maambazham|mampazham|maampalam|maambalam|mavina hannu|mamidi pandu|aam|மாம்பழம்|आम	familiar
+casual-fruits	Guava	koyyapazham|koyyapalam|perakka|jama pandu|amrood|கொய்யா	familiar
+casual-fruits	Jackfruit	palapazham|palaa palam|chakka|panasa pandu|halasina hannu|kathal|பலாப்பழம்	familiar
+casual-fruits	Watermelon	tharpoosani|tarbooz|tarbuj|தர்பூசணி	familiar
+casual-fruits	Coconut	thengai|thenga|tenkai|nariyal|kobbari|தேங்காய்	familiar
+casual-vegetables	Brinjal	kathirikai|kathirikkai|kathirikay|vazhuthananga|vankaya|badane kayi|baingan|கத்தரிக்காய்	familiar
+casual-vegetables	Tomato	thakkali|thakali|takkali|tamatar|தக்காளி	familiar
+casual-vegetables	Potato	urulaikilangu|urulai kizhangu|urulakizhangu|bangaladumpa|aloo|உருளைக்கிழங்கு	familiar
+casual-vegetables	Onion	vengayam|vengaayam|savala|ullipaya|eerulli|pyaaz|வெங்காயம்	familiar
+casual-vegetables	Okra	vendakkai|vendakai|vendakka|bendakaya|bhindi|வெண்டைக்காய்	familiar
+casual-vegetables	Drumstick	murungakkai|murungakai|muringakka|munagakaya|முருங்கைக்காய்	familiar
+casual-pets	Cat	poonai|poona|poocha|pilli|bekku|billi|பூனை	familiar
+casual-pets	Dog	naai|naay|patti|kukka|naayi|kutta|நாய்	familiar
+casual-indian-snacks p41-south-snacks	Murukku	muruku|murruku|முறுக்கு	familiar
+casual-indian-sweets	Gulab jamun	gulab jamoon|gulaab jaamun|gulab jamun sweet	familiar
+food-south-breakfast p4-breakfast-india	Idli	idly|iddly|idlis|இட்லி|ഇഡ്ലി|ఇడ్లీ|ಇಡ್ಲಿ	familiar
+food-south-breakfast p4-breakfast-india	Dosa	dosai|dhosai|dosae|dose|dosha|தோசை|ദോശ|దోಸೆ	familiar
+food-south-breakfast	Pongal	ven pongal|venpongal dish|வெண்பொங்கல்	familiar
+food-south-breakfast	Idiyappam	idiyapam|string hoppers|இடியாப்பம்	familiar
+food-south-breakfast	Appam	aappam|ஆப்பம்	familiar
+india-tamil-food	Thayir sadam	thayir saadam|thair sadam|curd rice|தயிர் சாதம்	familiar
+india-tamil-food	Parotta	parotta bread|porotta|barotta|பரோட்டா	familiar
+india-tamil-food	Rasam	rasam soup|ரசம்	familiar
+india-tamil-food	Idli	idly|iddly|இட்லி	familiar
+p41-south-chutneys	Coconut chutney	thengai chutney|thenga chutney|thengai chatni|தேங்காய் சட்னி	familiar
+p41-south-chutneys	Tomato chutney	thakkali chutney|thakali chatni|தக்காளி சட்னி	familiar
+p41-south-curries	Sambar	sambhar|sambaar|சாம்பார்	familiar
+p41-south-rice	Lemon rice	elumichai sadam|elumichai saadam|nimmakaya pulihora|chitranna	familiar
+p41-south-sweets	Mysore pak	mysore pa|mysore paak|maisur pak	familiar
+casual-fruits	Pineapple	annasi|annasipazham|annarasi|ananas	familiar
+food-south-breakfast	Masala dosa	masal dosai|masala dosai|masal dosa	familiar
+food-south-breakfast	Rava upma	rava uppuma|rava uppittu	familiar
+food-south-breakfast	Adai	adai dosai	familiar
+food-south-breakfast	Medu vada	medu vadai|ulundu vadai	familiar
+casual-fruits	Papaya	papita|papali|pappali|pappaya|papaya pazham|பப்பாளி|पपीता	familiar
+casual-vegetables	Radish	mullangi|moolangi|mooli|മുല്ലങ്കി|முள்ளங்கி|ముల్లంగి	familiar
+casual-vegetables	Brinjal	kathirikka|kathrikka|kathrika|vankai	familiar
+global12-gaming-all-video-games	Cities: Skylines		familiar
+casual-spices-herbs	Black pepper	milagu|milaku|kurumulaku|kari menasu|kali mirch|miriyalu|மிளகு|കുരുമുളക്|మిరియాలు|काली मिर्च	familiar
+casual-spices-herbs	Cumin	jeera|jeeragam|seeragam|jeerakam|jeelakarra|jeerige|சீரகம்|ജീരകം|జీలకర్ర|ಜೀರಿಗೆ|जीरा	familiar
+casual-spices-herbs	Turmeric	manjal|manjhal|pasupu|haldi|arishina|மஞ்சள்|മഞ്ഞൾ|పసుపు|ಅರಿಶಿನ|हल्दी	familiar
+casual-spices-herbs	Mint	pudina|pudhina|pudeena|puthina|புதினா|പുതിന|పుదీనా|ಪುದೀನ|पुदीना	familiar
+casual-spices-herbs	Cardamom	elakkai|yelakkai|elakka|elaichi|elakulu|elakki|ஏலக்காய்|ഏലക്ക|इलायची	familiar
+casual-spices-herbs	Fenugreek	vendhayam|venthayam|uluva|menthulu|methi seeds|வெந்தயம்|ഉലുവ	familiar
+casual-spices-herbs	Curry leaves	karuveppilai|kariveppilai|kariveppila|karivepaku|kadi patta|கறிவேப்பிலை|కరివేపాకు	familiar
+casual-spices-herbs casual-vegetables	Ginger	inji|inchi|allam|shunti|adrak|இஞ்சி|ഇഞ്ചി|అల్లం|अदरक	familiar
+casual-spices-herbs casual-vegetables	Garlic	poondu|poondhu|vellulli|veluthulli|lahsun|lehsun|பூண்டு|വെളുത്തുള്ളി|వెల్లుల్లి|लहसुन	familiar
+casual-fruits	Sapodilla	chikoo|chiku|sapota|sapotta|sappotta|சப்போட்டா|चीकू	familiar
+casual-fruits	Watermelon	tharboosani|tarboosani|thannimathan|puchakaya|kallangadi|തണ്ണിമത്തൻ|పుచ్చకాయ	familiar
+casual-fruits	Mango	maampazham|maapazham|mambazham|mamidipandu|മാമ്പഴം|మామిడి|आम	familiar
+casual-fruits	Banana	vaazhapazham|vaazhapalam|vazhapalam|വാഴപ്പഴം|అరటిపండు|ಬಾಳೆಹಣ್ಣು|केला	familiar
+casual-fruits	Pomegranate	madhulai|mathulai|mathalam|anar|danimmakaya|மாதுளை|अनार	familiar
+casual-vegetables	Okra	vendaikkai|vendekai|vendakkay|bendekayi|വെണ്ടയ്ക്ക|బెండకాయ|ಬೆಂಡೆಕಾಯಿ|भिंडी	familiar
+casual-vegetables	Brinjal	katharikkai|kathirikkay|kathirikkai|വഴുതനങ്ങ|వంకాయ|ಬದನೆಕಾಯಿ|बैंगन	familiar
+casual-vegetables	Potato	urulaikizhangu|urulakilangu|aaloo|alugadde|ഉരുളക്കിഴങ്ങ്|బంగాళాదుంప|ಆಲೂಗಡ್ಡೆ|आलू	familiar
+casual-vegetables	Bitter gourd	pavakkai|paavakkai|pagarkai|karela|kaakarakaya|பாகற்காய்|പാവയ്ക്ക|करेला	familiar
+casual-vegetables	Bottle gourd	sorakkai|suraikkai|churakka|lauki|sorakaya|சுரைக்காய்|लौकी	familiar
+casual-vegetables	Cucumber	vellarikkai|vellarikka|kheera|soutekayi|வெள்ளரிக்காய்|വെള്ളരിക്ക|खीरा	familiar

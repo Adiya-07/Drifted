@@ -1,0 +1,197 @@
+# snapshot	verified root label	prompt
+cinema-adventure	adventure film	Name a film classified as adventure film.
+cinema-animation	animated film	Name a film classified as animated film.
+cinema-biography	biographical film	Name a film classified as biographical film.
+cinema-country-argentina	Argentina	Name a film with Argentina listed as a country of origin.
+cinema-country-australia	Australia	Name a film with Australia listed as a country of origin.
+cinema-country-brazil	Brazil	Name a film with Brazil listed as a country of origin.
+cinema-country-canada	Canada	Name a film with Canada listed as a country of origin.
+cinema-country-china	People's Republic of China	Name a film with People's Republic of China listed as a country of origin.
+cinema-country-egypt	Egypt	Name a film with Egypt listed as a country of origin.
+cinema-country-germany	Germany	Name a film with Germany listed as a country of origin.
+cinema-country-greece	Greece	Name a film with Greece listed as a country of origin.
+cinema-country-iran	Iran	Name a film with Iran listed as a country of origin.
+cinema-country-italy	Italy	Name a film with Italy listed as a country of origin.
+cinema-country-japan	Japan	Name a film with Japan listed as a country of origin.
+cinema-country-mexico	Mexico	Name a film with Mexico listed as a country of origin.
+cinema-country-south-korea	South Korea	Name a film with South Korea listed as a country of origin.
+cinema-country-spain	Spain	Name a film with Spain listed as a country of origin.
+cinema-country-sweden	Sweden	Name a film with Sweden listed as a country of origin.
+cinema-crime	crime film	Name a film classified as crime film.
+cinema-documentary	documentary film	Name a film classified as documentary film.
+cinema-drama	drama film	Name a film classified as drama film.
+cinema-fantasy	fantasy film	Name a film classified as fantasy film.
+cinema-historical	historical film	Name a film classified as historical film.
+cinema-language-arabic	Arabic	Name a film originally made in Arabic.
+cinema-language-cantonese	Cantonese	Name a film originally made in Cantonese.
+cinema-language-czech	Czech	Name a film originally made in Czech.
+cinema-language-danish	Danish	Name a film originally made in Danish.
+cinema-language-finnish	Finnish	Name a film originally made in Finnish.
+cinema-language-greek	Greek	Name a film originally made in Greek.
+cinema-language-hebrew	Hebrew	Name a film originally made in Hebrew.
+cinema-language-hungarian	Hungarian	Name a film originally made in Hungarian.
+cinema-language-italian	Italian	Name a film originally made in Italian.
+cinema-language-japanese	Japanese	Name a film originally made in Japanese.
+cinema-language-korean	Korean	Name a film originally made in Korean.
+cinema-language-mandarin	Mandarin	Name a film originally made in Mandarin.
+cinema-language-norwegian	Norwegian	Name a film originally made in Norwegian.
+cinema-language-persian	Persian	Name a film originally made in Persian.
+cinema-language-polish	Polish	Name a film originally made in Polish.
+cinema-language-portuguese	Portuguese	Name a film originally made in Portuguese.
+cinema-language-spanish	Spanish	Name a film originally made in Spanish.
+cinema-language-swedish	Swedish	Name a film originally made in Swedish.
+cinema-language-thai	Thai	Name a film originally made in Thai.
+cinema-language-turkish	Turkish	Name a film originally made in Turkish.
+cinema-musical	musical film	Name a film classified as musical film.
+cinema-mystery	mystery film	Name a film classified as mystery film.
+cinema-romance	romance film	Name a film classified as romance film.
+cinema-sports	sport film	Name a film classified as sport film.
+cinema-thriller	thriller film	Name a film classified as thriller film.
+cinema-war	war film	Name a film classified as war film.
+cinema-western	Western film	Name a film classified as Western film.
+culture-country-australia	Australia	Name a museum in Australia.
+culture-country-brazil	Brazil	Name a museum in Brazil.
+culture-country-canada	Canada	Name a museum in Canada.
+culture-country-china	People's Republic of China	Name a museum in People's Republic of China.
+culture-country-egypt	Egypt	Name a museum in Egypt.
+culture-country-france	France	Name a museum in France.
+culture-country-germany	Germany	Name a museum in Germany.
+culture-country-greece	Greece	Name a museum in Greece.
+culture-country-italy	Italy	Name a museum in Italy.
+culture-country-japan	Japan	Name a museum in Japan.
+culture-country-mexico	Mexico	Name a museum in Mexico.
+culture-country-south-korea	South Korea	Name a museum in South Korea.
+culture-country-spain	Spain	Name a museum in Spain.
+culture-country-uk	United Kingdom	Name a museum in United Kingdom.
+culture-country-us	United States	Name a museum in United States.
+gaming-action	action game	Name a video game classified as action game.
+gaming-adventure	action-adventure game	Name a video game classified as action-adventure game.
+gaming-developer-atari	Atari	Name a video game developed by Atari.
+gaming-developer-bethesda	Bethesda Softworks	Name a video game developed by Bethesda Softworks.
+gaming-developer-blizzard	Blizzard Entertainment	Name a video game developed by Blizzard Entertainment.
+gaming-developer-ea	Electronic Arts	Name a video game developed by Electronic Arts.
+gaming-developer-konami	Konami	Name a video game developed by Konami.
+gaming-developer-nintendo	Nintendo	Name a video game developed by Nintendo.
+gaming-developer-square-enix	Square Enix	Name a video game developed by Square Enix.
+gaming-developer-valve	Valve Corporation	Name a video game developed by Valve Corporation.
+gaming-fighting	fighting game	Name a video game classified as fighting game.
+gaming-first-person-shooter	first-person shooter	Name a video game classified as first-person shooter.
+gaming-label-life-simulation-game	life simulation game	Name a video game classified as life simulation game.
+gaming-label-point-and-click-adventure	point-and-click adventure	Name a video game classified as point-and-click adventure.
+gaming-label-real-time-strategy	real-time strategy	Name a video game classified as real-time strategy.
+gaming-label-rhythm-game	rhythm game	Name a video game classified as rhythm game.
+gaming-label-simulation-video-game	simulation video game	Name a video game classified as simulation video game.
+gaming-label-stealth-game	stealth game	Name a video game classified as stealth game.
+gaming-label-survival-horror	survival horror	Name a video game classified as survival horror.
+gaming-label-tactical-role-playing-game	tactical role-playing game	Name a video game classified as tactical role-playing game.
+gaming-label-tower-defense	tower defense	Name a video game classified as tower defense.
+gaming-mmorpg	massively multiplayer online role-playing game	Name a video game classified as massively multiplayer online role-playing game.
+gaming-platform	platform game	Name a video game classified as platform game.
+gaming-platform-android	Android	Name a video game released on Android.
+gaming-platform-arcade	arcade video game machine	Name a video game released on arcade video game machine.
+gaming-platform-ds	Nintendo DS	Name a video game released on Nintendo DS.
+gaming-platform-label-atari-2600	Atari 2600	Name a video game released on Atari 2600.
+gaming-platform-label-commodore-64	Commodore 64	Name a video game released on Commodore 64.
+gaming-platform-label-game-boy	Game Boy	Name a video game released on Game Boy.
+gaming-platform-label-nintendo-3ds	Nintendo 3DS	Name a video game released on Nintendo 3DS.
+gaming-platform-label-playstation-vita	PlayStation Vita	Name a video game released on PlayStation Vita.
+gaming-platform-label-wii	Wii	Name a video game released on Wii.
+gaming-platform-linux	Linux	Name a video game released on Linux.
+gaming-platform-macos	macOS	Name a video game released on macOS.
+gaming-platform-n64	Nintendo 64	Name a video game released on Nintendo 64.
+gaming-platform-nes	Nintendo Entertainment System	Name a video game released on Nintendo Entertainment System.
+gaming-platform-psp	PlayStation Portable	Name a video game released on PlayStation Portable.
+gaming-platform-snes	Super Nintendo Entertainment System	Name a video game released on Super Nintendo Entertainment System.
+gaming-platform-wiiu	Wii U	Name a video game released on Wii U.
+gaming-platform-windows	Microsoft Windows	Name a video game released on Microsoft Windows.
+gaming-puzzle	puzzle video game	Name a video game classified as puzzle video game.
+gaming-racing	racing video game	Name a video game classified as racing video game.
+gaming-role-playing	role-playing video game	Name a video game classified as role-playing video game.
+gaming-simulation	roguelike	Name a video game classified as roguelike.
+gaming-sports	sports video game	Name a video game classified as sports video game.
+gaming-strategy	strategy video game	Name a video game classified as strategy video game.
+gaming-third-person-shooter	third-person shooter	Name a video game classified as third-person shooter.
+gaming-visual-novel	visual novel	Name a video game classified as visual novel.
+music-album-alternative-rock	alternative rock	Name an album classified under alternative rock.
+music-album-ambient	ambient music	Name an album classified under ambient music.
+music-album-blues	blues	Name an album classified under blues.
+music-album-classical	classical music	Name an album classified under classical music.
+music-album-country	country music	Name an album classified under country music.
+music-album-disco	disco	Name an album classified under disco.
+music-album-electronic	electronic music	Name an album classified under electronic music.
+music-album-folk	folk music	Name an album classified under folk music.
+music-album-funk	funk	Name an album classified under funk.
+music-album-gospel	gospel music	Name an album classified under gospel music.
+music-album-hard-rock	hard rock	Name an album classified under hard rock.
+music-album-hip-hop	hip-hop	Name an album classified under hip-hop.
+music-album-indie-rock	metalcore	Name an album classified under metalcore.
+music-album-jazz	jazz	Name an album classified under jazz.
+music-album-label-blues-rock	blues rock	Name an album classified under blues rock.
+music-album-label-country-pop	country pop	Name an album classified under country pop.
+music-album-label-dance-music	dance music	Name an album classified under dance music.
+music-album-label-folk-rock	folk rock	Name an album classified under folk rock.
+music-album-label-grunge	grunge	Name an album classified under grunge.
+music-album-label-indie-rock	indie rock	Name an album classified under indie rock.
+music-album-label-jazz-fusion	jazz fusion	Name an album classified under jazz fusion.
+music-album-label-rhythm-and-blues	rhythm and blues	Name an album classified under rhythm and blues.
+music-album-label-synth-pop	synth-pop	Name an album classified under synth-pop.
+music-album-metal	heavy metal music	Name an album classified under heavy metal music.
+music-album-new-wave	new wave	Name an album classified under new wave.
+music-album-pop	pop music	Name an album classified under pop music.
+music-album-progressive-rock	progressive rock	Name an album classified under progressive rock.
+music-album-reggae	reggae	Name an album classified under reggae.
+music-album-rock	rock music	Name an album classified under rock music.
+music-bassist	bassist	Name a bassist.
+music-cellist	cellist	Name a cellist.
+music-conductor	conductor	Name a conductor.
+music-dj	disc jockey	Name a DJ.
+music-flutist	saxophonist	Name a saxophonist.
+music-label-accordionist	accordionist	Name a accordionist.
+music-label-bassoonist	bassoonist	Name a bassoonist.
+music-label-clarinetist	clarinetist	Name a clarinetist.
+music-label-flutist	flutist	Name a flutist.
+music-label-harpist	harpist	Name a harpist.
+music-label-oboist	oboist	Name a oboist.
+music-label-songwriter	songwriter	Name a songwriter.
+music-label-trombonist	trombonist	Name a trombonist.
+music-label-trumpeter	trumpeter	Name a trumpeter.
+music-opera-singer	opera singer	Name a opera singer.
+music-organist	organist	Name a organist.
+music-violinist	violinist	Name a violinist.
+sports-american-football	American football	Name an athlete who has competed in American football.
+sports-archery	archery	Name an athlete who has competed in archery.
+sports-athletics	athletics	Name an athlete who has competed in athletics.
+sports-boxing	boxing	Name an athlete who has competed in boxing.
+sports-curling	curling	Name an athlete who has competed in curling.
+sports-cycling	cycle sport	Name an athlete who has competed in cycle sport.
+sports-equestrian	equestrian sport	Name an athlete who has competed in equestrian sport.
+sports-fencing	fencing	Name an athlete who has competed in fencing.
+sports-field-hockey	field hockey	Name an athlete who has competed in field hockey.
+sports-golf	golf	Name an athlete who has competed in golf.
+sports-gymnastics	gymnastics	Name an athlete who has competed in gymnastics.
+sports-handball	handball	Name an athlete who has competed in handball.
+sports-ice-hockey	ice hockey	Name an athlete who has competed in ice hockey.
+sports-judo	judo	Name an athlete who has competed in judo.
+sports-karate	martial arts	Name an athlete who has competed in martial arts.
+sports-label-alpine-skiing	alpine skiing	Name an athlete who has competed in alpine skiing.
+sports-label-cross-country-skiing	cross-country skiing	Name an athlete who has competed in cross-country skiing.
+sports-label-darts	darts	Name an athlete who has competed in darts.
+sports-label-figure-skating	figure skating	Name an athlete who has competed in figure skating.
+sports-label-ski-jumping	ski jumping	Name an athlete who has competed in ski jumping.
+sports-label-snooker	snooker	Name an athlete who has competed in snooker.
+sports-label-snowboarding	snowboarding	Name an athlete who has competed in snowboarding.
+sports-label-speed-skating	speed skating	Name an athlete who has competed in speed skating.
+sports-label-squash	squash	Name an athlete who has competed in squash.
+sports-label-taekwondo	taekwondo	Name an athlete who has competed in taekwondo.
+sports-label-water-polo	water polo	Name an athlete who has competed in water polo.
+sports-label-weightlifting	weightlifting	Name an athlete who has competed in weightlifting.
+sports-label-wrestling	wrestling	Name an athlete who has competed in wrestling.
+sports-rugby-union	rugby union	Name an athlete who has competed in rugby union.
+sports-softball	softball	Name an athlete who has competed in softball.
+sports-speed-skating	windsurfing	Name an athlete who has competed in windsurfing.
+sports-surfing	surfing	Name an athlete who has competed in surfing.
+sports-swimming	competitive swimming	Name an athlete who has competed in competitive swimming.
+sports-table-tennis	table tennis	Name an athlete who has competed in table tennis.
+sports-taekwondo	karate	Name an athlete who has competed in karate.
+sports-triathlon	triathlon	Name an athlete who has competed in triathlon.
+sports-volleyball	volleyball	Name an athlete who has competed in volleyball.

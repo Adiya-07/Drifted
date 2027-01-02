@@ -1,0 +1,373 @@
+{
+  "description": "Frozen pre-repair editorial holdout, authored using prompt text only, not answer banks or previous case-level misses. 24 new prompts across 12 themes. Not independently human-reviewed; do not tune on these cases.",
+  "groups": [
+    [
+      "cinema-cinema-country-south-korea",
+      [
+        "Parasite",
+        "Oldboy",
+        "Train to Busan",
+        "The Handmaiden"
+      ],
+      [
+        "Seven Samurai",
+        "The Godfather",
+        "Titanic",
+        "Amélie"
+      ]
+    ],
+    [
+      "cinema-cinema-language-japanese",
+      [
+        "Seven Samurai",
+        "Rashomon",
+        "Spirited Away",
+        "My Neighbor Totoro"
+      ],
+      [
+        "Parasite",
+        "The Matrix",
+        "Cinema Paradiso",
+        "Casablanca"
+      ]
+    ],
+    [
+      "culture-culture-country-germany",
+      [
+        "Pergamon Museum",
+        "Deutsches Museum",
+        "Neues Museum",
+        "Alte Pinakothek"
+      ],
+      [
+        "British Museum",
+        "Louvre",
+        "Prado Museum",
+        "National Palace Museum"
+      ]
+    ],
+    [
+      "culture-culture-country-japan",
+      [
+        "Tokyo National Museum",
+        "Kyoto National Museum",
+        "Hiroshima Peace Memorial Museum",
+        "Ghibli Museum"
+      ],
+      [
+        "Uffizi Gallery",
+        "Musée d'Orsay",
+        "British Museum",
+        "Australian Museum"
+      ]
+    ],
+    [
+      "food-dressing",
+      [
+        "Caesar dressing",
+        "Italian dressing",
+        "thousand island dressing",
+        "ranch dressing"
+      ],
+      [
+        "apple pie",
+        "cheddar",
+        "toast",
+        "pasta"
+      ]
+    ],
+    [
+      "food-sausage",
+      [
+        "chorizo",
+        "bratwurst",
+        "andouille",
+        "kielbasa"
+      ],
+      [
+        "rice",
+        "lettuce",
+        "apple",
+        "soy milk"
+      ]
+    ],
+    [
+      "gaming-gaming-platform-nes",
+      [
+        "Super Mario Bros.",
+        "The Legend of Zelda",
+        "Metroid",
+        "Mega Man"
+      ],
+      [
+        "Halo 3",
+        "Grand Theft Auto V",
+        "Wii Sports",
+        "The Last of Us"
+      ]
+    ],
+    [
+      "gaming-platforms",
+      [
+        "PlayStation 2",
+        "Nintendo Switch",
+        "Xbox 360",
+        "Sega Genesis"
+      ],
+      [
+        "toaster",
+        "football",
+        "washing machine",
+        "office chair"
+      ]
+    ],
+    [
+      "geography-cities-id",
+      [
+        "Jakarta",
+        "Surabaya",
+        "Bandung",
+        "Yogyakarta"
+      ],
+      [
+        "Bangkok",
+        "Manila",
+        "Hanoi",
+        "Taipei"
+      ]
+    ],
+    [
+      "geography-cities-mx",
+      [
+        "Mexico City",
+        [
+          "Guadalajara",
+          [
+            "Guadalajara"
+          ]
+        ],
+        [
+          "Cancun",
+          [
+            "Cancún",
+            "Cancun"
+          ]
+        ],
+        "Monterrey"
+      ],
+      [
+        "Lima",
+        "Bogotá",
+        "Toronto",
+        "Madrid"
+      ]
+    ],
+    [
+      "language-double-mm",
+      [
+        "common",
+        "summer",
+        "hammer",
+        "swimming"
+      ],
+      [
+        "sudden",
+        "banana",
+        "hammeringg",
+        "simmerzz"
+      ]
+    ],
+    [
+      "language-letter-z",
+      [
+        "zebra",
+        "pizza",
+        "lizard",
+        "maze"
+      ],
+      [
+        "apple",
+        " banana",
+        "noodlezx",
+        "window"
+      ]
+    ],
+    [
+      "lifestyle-brush",
+      [
+        "toothbrush",
+        "hairbrush",
+        "paintbrush",
+        "nail brush"
+      ],
+      [
+        "spoon",
+        "frying pan",
+        "towel",
+        "keyboard"
+      ]
+    ],
+    [
+      "lifestyle-skirt",
+      [
+        "pencil skirt",
+        "miniskirt",
+        "pleated skirt",
+        "maxi skirt"
+      ],
+      [
+        "jeans",
+        "shorts",
+        "sweater",
+        "trousers"
+      ]
+    ],
+    [
+      "literature-subject-sonnets",
+      [
+        "Sonnets",
+        "Shakespeare's Sonnets"
+      ],
+      [
+        "Frankenstein",
+        "Moby Dick",
+        "Dracula",
+        "Treasure Island"
+      ]
+    ],
+    [
+      "literature-subject-vampires-fiction",
+      [
+        "Dracula",
+        "Carmilla",
+        "The Vampyre"
+      ],
+      [
+        "Pride and Prejudice",
+        "The Prince",
+        "The Iliad",
+        "The Federalist Papers"
+      ]
+    ],
+    [
+      "music-music-label-harpist",
+      [
+        "Marcel Grandjany",
+        "Carlos Salzedo",
+        "Nicanor Zabaleta",
+        "Alice Giles"
+      ],
+      [
+        "Jules Verne",
+        "Lionel Messi",
+        "Charles Darwin",
+        "William Shakespeare"
+      ]
+    ],
+    [
+      "music-music-album-label-grunge",
+      [
+        "Nevermind",
+        "Ten",
+        "In Utero",
+        "Superunknown"
+      ],
+      [
+        "Kind of Blue",
+        "Blue Train",
+        "Abbey Road",
+        "The Planets"
+      ]
+    ],
+    [
+      "nature-cephalopod",
+      [
+        "giant Pacific octopus",
+        "colossal squid",
+        "giant squid",
+        "common cuttlefish"
+      ],
+      [
+        "salmon",
+        "shark",
+        "starfish",
+        "sea turtle"
+      ]
+    ],
+    [
+      "nature-parrot",
+      [
+        "African grey parrot",
+        "budgerigar",
+        "cockatiel",
+        "scarlet macaw"
+      ],
+      [
+        "house sparrow",
+        "emperor penguin",
+        "barn owl",
+        "bald eagle"
+      ]
+    ],
+    [
+      "science-sedimentary",
+      [
+        "sandstone",
+        "limestone",
+        "shale",
+        "conglomerate"
+      ],
+      [
+        "granite",
+        "basalt",
+        "obsidian",
+        "gabbro"
+      ]
+    ],
+    [
+      "science-telescope",
+      [
+        "refracting telescope",
+        "reflecting telescope",
+        "radio telescope",
+        "space telescope"
+      ],
+      [
+        "barometer",
+        "thermometer",
+        "microscope",
+        "stethoscope"
+      ]
+    ],
+    [
+      "sports-sports-ice-hockey",
+      [
+        "Wayne Gretzky",
+        "Sidney Crosby",
+        "Alexander Ovechkin",
+        "Mario Lemieux"
+      ],
+      [
+        "Lionel Messi",
+        "LeBron James",
+        "Roger Federer",
+        "Virat Kohli"
+      ]
+    ],
+    [
+      "sports-sports-table-tennis",
+      [
+        "Ma Long",
+        "Fan Zhendong",
+        "Deng Yaping",
+        "Jan-Ove Waldner"
+      ],
+      [
+        "Usain Bolt",
+        "Tiger Woods",
+        "Michael Phelps",
+        "Rafael Nadal"
+      ]
+    ]
+  ]
+}

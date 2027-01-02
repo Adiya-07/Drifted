@@ -1,0 +1,565 @@
+{
+  "description": "Phase 13 pre-repair editorial diagnostic, authored from prompts only. Not independent human evaluation. Includes ordinary and uncommon examples, spelling variants, and category negatives. Three Robinsonade cases were relabelled as negatives after verifying the pinned Gutenberg subject tags; two accepted identity spellings were clarified. These corrections apply to both versions of the benchmark.",
+  "groups": [
+    [
+      "cinema-cinema-language-korean",
+      [
+        "Parasite",
+        "Train to Busan",
+        "Oldboy",
+        "The Handmaiden"
+      ],
+      [
+        "Spirited Away",
+        "The Godfather",
+        "Amelie"
+      ]
+    ],
+    [
+      "cinema-cinema-western",
+      [
+        "The Searchers",
+        "High Noon",
+        "Unforgiven",
+        [
+          "Good the Bad and the Ugly",
+          [
+            "The Good, the Bad and the Ugly",
+            "The Good, the Bad and the Ugly (1966 film)"
+          ]
+        ]
+      ],
+      [
+        "Alien",
+        "Finding Nemo",
+        "Psycho"
+      ]
+    ],
+    [
+      "cinema-cinema-musical",
+      [
+        "Singin' in the Rain",
+        "The Sound of Music",
+        "La La Land",
+        "Moulin Rouge!"
+      ],
+      [
+        "Jaws",
+        "Dunkirk",
+        "The Shining"
+      ]
+    ],
+    [
+      "culture-flag",
+      [
+        "Union Jack",
+        "Jolly Roger",
+        "white flag",
+        "pennant"
+      ],
+      [
+        "flagpole",
+        "compass",
+        "map"
+      ]
+    ],
+    [
+      "culture-culture-country-france",
+      [
+        "Louvre",
+        [
+          "Musee d'Orsay",
+          [
+            "Musee d'Orsay",
+            "Musée d’Orsay"
+          ]
+        ],
+        "Centre Pompidou",
+        "Musée Rodin"
+      ],
+      [
+        "British Museum",
+        "Prado Museum",
+        "Uffizi Gallery"
+      ]
+    ],
+    [
+      "culture-culture-country-egypt",
+      [
+        "Egyptian Museum",
+        "Grand Egyptian Museum",
+        "Coptic Museum",
+        "Nubian Museum"
+      ],
+      [
+        "Louvre",
+        "Taj Mahal",
+        "Acropolis Museum"
+      ]
+    ],
+    [
+      "food-berry",
+      [
+        "blueberry",
+        "raspberry",
+        "gooseberry",
+        [
+          "black currant",
+          [
+            "blackcurrant",
+            "black currant",
+            "European black currant"
+          ]
+        ]
+      ],
+      [
+        "potato",
+        "almond",
+        "lettuce"
+      ]
+    ],
+    [
+      "food-cooking-oil",
+      [
+        "olive oil",
+        "sunflower oil",
+        "sesame oil",
+        "coconut oil"
+      ],
+      [
+        "motor oil",
+        "kerosene",
+        "vinegar"
+      ]
+    ],
+    [
+      "food-sandwich",
+      [
+        "club sandwich",
+        "Reuben",
+        "BLT",
+        "grilled cheese"
+      ],
+      [
+        "tomato soup",
+        "apple pie",
+        "popcorn"
+      ]
+    ],
+    [
+      "gaming-gaming-first-person-shooter",
+      [
+        "Doom",
+        "Half-Life",
+        "Quake",
+        "Halo: Combat Evolved"
+      ],
+      [
+        "Tetris",
+        "The Sims",
+        "Bejeweled"
+      ]
+    ],
+    [
+      "gaming-gaming-developer-valve",
+      [
+        "Half-Life",
+        "Half-Life 2",
+        "Portal",
+        "Portal 2"
+      ],
+      [
+        "Portal 3",
+        "Super Mario Bros.",
+        "Minecraft"
+      ]
+    ],
+    [
+      "gaming-gaming-platform-snes",
+      [
+        "Super Mario World",
+        "Chrono Trigger",
+        "Super Metroid",
+        "Donkey Kong Country"
+      ],
+      [
+        "Halo 3",
+        "The Last of Us",
+        "Cyberpunk 2077"
+      ]
+    ],
+    [
+      "geography-cities-de",
+      [
+        "Berlin",
+        "Hamburg",
+        [
+          "Munich",
+          [
+            "Munich",
+            "München"
+          ]
+        ],
+        [
+          "Cologne",
+          [
+            "Cologne",
+            "Köln"
+          ]
+        ]
+      ],
+      [
+        "Vienna",
+        "Zurich",
+        "Amsterdam"
+      ]
+    ],
+    [
+      "geography-cities-br",
+      [
+        "São Paulo",
+        "Rio de Janeiro",
+        "Curitiba",
+        "Manaus"
+      ],
+      [
+        "Buenos Aires",
+        "Lima",
+        "Bogota"
+      ]
+    ],
+    [
+      "geography-southern-capitals",
+      [
+        "Canberra",
+        "Wellington",
+        [
+          "Brasilia",
+          [
+            "Brasília",
+            "Brasilia"
+          ]
+        ],
+        "Pretoria"
+      ],
+      [
+        "London",
+        "Tokyo",
+        "Rome"
+      ]
+    ],
+    [
+      "language-prefix-anti",
+      [
+        "antibiotic",
+        "antifreeze",
+        "antiseptic",
+        "antisocial"
+      ],
+      [
+        "ant",
+        "ancient",
+        "antler"
+      ]
+    ],
+    [
+      "language-suffix-ness",
+      [
+        "kindness",
+        "happiness",
+        "brightness",
+        "loneliness"
+      ],
+      [
+        "happy",
+        "mess",
+        "necessary"
+      ]
+    ],
+    [
+      "language-palindrome",
+      [
+        "level",
+        "radar",
+        "civic",
+        "rotator"
+      ],
+      [
+        "river",
+        "hello",
+        "rotorcraft"
+      ]
+    ],
+    [
+      "lifestyle-chair",
+      [
+        "rocking chair",
+        "armchair",
+        "deck chair",
+        "wheelchair"
+      ],
+      [
+        "carpet",
+        "sink",
+        "wardrobe"
+      ]
+    ],
+    [
+      "lifestyle-writing-tool",
+      [
+        "pencil",
+        "fountain pen",
+        "ballpoint pen",
+        "quill"
+      ],
+      [
+        "eraser",
+        "notebook",
+        "stapler"
+      ]
+    ],
+    [
+      "lifestyle-building-material",
+      [
+        "brick",
+        "concrete",
+        "cement",
+        "plywood"
+      ],
+      [
+        "chocolate",
+        "perfume",
+        "sugar"
+      ]
+    ],
+    [
+      "literature-poem",
+      [
+        "sonnet",
+        "haiku",
+        "limerick",
+        "ballad"
+      ],
+      [
+        "dictionary",
+        "novel",
+        "telephone"
+      ]
+    ],
+    [
+      "literature-prose",
+      [
+        "essay",
+        "novel",
+        "short story",
+        "biography"
+      ],
+      [
+        "haiku",
+        "sonnet",
+        "limerick"
+      ]
+    ],
+    [
+      "literature-subject-robinsonades",
+      [
+        "The Coral Island"
+      ],
+      [
+        "Hamlet",
+        "Pride and Prejudice",
+        "The Republic",
+        "Robinson Crusoe",
+        "The Swiss Family Robinson",
+        "The Mysterious Island"
+      ]
+    ],
+    [
+      "music-keyboard",
+      [
+        "piano",
+        "harpsichord",
+        "clavichord",
+        "accordion"
+      ],
+      [
+        "violin",
+        "trumpet",
+        "triangle"
+      ]
+    ],
+    [
+      "music-percussion",
+      [
+        "tambourine",
+        "xylophone",
+        "triangle",
+        "marimba"
+      ],
+      [
+        "clarinet",
+        "flute",
+        "cello"
+      ]
+    ],
+    [
+      "music-music-violinist",
+      [
+        "Niccolò Paganini",
+        "Itzhak Perlman",
+        "Yehudi Menuhin",
+        "Hilary Hahn"
+      ],
+      [
+        "Usain Bolt",
+        "Charles Dickens",
+        "Marie Curie"
+      ]
+    ],
+    [
+      "nature-owl",
+      [
+        "barn owl",
+        "snowy owl",
+        "great horned owl",
+        "burrowing owl"
+      ],
+      [
+        "bald eagle",
+        "kingfisher",
+        "penguin"
+      ]
+    ],
+    [
+      "nature-shark",
+      [
+        "great white shark",
+        "whale shark",
+        "tiger shark",
+        "blue shark"
+      ],
+      [
+        "blue whale",
+        "bottlenose dolphin",
+        "octopus"
+      ]
+    ],
+    [
+      "nature-conifer",
+      [
+        "pine",
+        "spruce",
+        "fir",
+        "cedar"
+      ],
+      [
+        "rose",
+        "mango",
+        "oak"
+      ]
+    ],
+    [
+      "science-amino-acid",
+      [
+        "glycine",
+        "alanine",
+        "lysine",
+        "tryptophan"
+      ],
+      [
+        "glucose",
+        "sodium chloride",
+        "water"
+      ]
+    ],
+    [
+      "science-polygon",
+      [
+        "triangle",
+        "pentagon",
+        "hexagon",
+        "octagon"
+      ],
+      [
+        "circle",
+        "sphere",
+        "ellipse"
+      ]
+    ],
+    [
+      "science-vitamin",
+      [
+        "vitamin A",
+        "vitamin C",
+        [
+          "vitamin B12",
+          [
+            "vitamin B12",
+            "cobalamin",
+            "cyanocobalamin"
+          ]
+        ],
+        [
+          "vitamin D",
+          [
+            "vitamin D",
+            "calciferol"
+          ]
+        ]
+      ],
+      [
+        "protein",
+        "sodium",
+        "glucose"
+      ]
+    ],
+    [
+      "sports-sports-golf",
+      [
+        "Tiger Woods",
+        "Jack Nicklaus",
+        "Rory McIlroy",
+        "Annika Sörenstam"
+      ],
+      [
+        "Lionel Messi",
+        "Michael Phelps",
+        "Usain Bolt"
+      ]
+    ],
+    [
+      "sports-sports-boxing",
+      [
+        "Muhammad Ali",
+        "Mike Tyson",
+        "Manny Pacquiao",
+        "Katie Taylor"
+      ],
+      [
+        "Roger Federer",
+        "Sachin Tendulkar",
+        "Lionel Messi"
+      ]
+    ],
+    [
+      "sports-sports-label-figure-skating",
+      [
+        [
+          "Yuzuru Hanyu",
+          [
+            "Yuzuru Hanyu",
+            "Yuzuru Hanyū"
+          ]
+        ],
+        "Michelle Kwan",
+        "Sonja Henie",
+        "Nathan Chen"
+      ],
+      [
+        "Michael Jordan",
+        "Tiger Woods",
+        "Lewis Hamilton"
+      ]
+    ]
+  ]
+}

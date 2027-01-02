@@ -40,7 +40,18 @@ class FrontendTests(unittest.TestCase):
             "cinema": "0 50%", "culture": "50% 50%", "nature": "100% 50%",
             "music": "0 100%", "sports": "50% 100%", "science": "100% 100%",
         }
-        self.assertEqual(set(expected), {key for key, _, _ in THEMES})
+        # The first nine themes use the shared atlas; the three newer
+        # themes intentionally have separate CSS illustrations.
+        css_themes = {"language": "Aa", "gaming": "✥", "literature": "❦"}
+        self.assertEqual(set(expected) | set(css_themes), {key for key, _, _ in THEMES})
+        self.assertFalse(set(expected) & set(css_themes))
+        self.assertEqual(len(set(css_themes.values())), len(css_themes))
+        for theme, glyph in css_themes.items():
+            with self.subTest(css_theme=theme):
+                self.assertIn(f'.theme-card[data-theme="{theme}"] .theme-art'
+                              '{background-image:radial-gradient(', css)
+                self.assertIn(f'.theme-card[data-theme="{theme}"] .theme-art::after'
+                              f'{{content:"{glyph}"}}', css)
         self.assertEqual(len(set(expected.values())), len(expected))
         for theme, position in expected.items():
             with self.subTest(theme=theme):

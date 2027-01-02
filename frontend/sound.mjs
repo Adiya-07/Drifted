@@ -13,7 +13,7 @@ const UI_CUES=Object.freeze({
   invalid:{duration:.20,from:290,to:155,level:.32}
 });
 export function uiCueSamples(name,sampleRate=22050){
-  const cue=Object.hasOwn(UI_CUES,name)?UI_CUES[name]:null;if(!cue)return null;
+  const cue=Object.prototype.hasOwnProperty.call(UI_CUES,name)?UI_CUES[name]:null;if(!cue)return null;
   const count=Math.round(sampleRate*cue.duration),samples=new Float32Array(count);
   for(let i=0;i<count;i++){
     const t=i/sampleRate,u=i/(count-1);
@@ -25,7 +25,7 @@ export function uiCueSamples(name,sampleRate=22050){
 }
 export function rewardCue(view,outcome){
   if(outcome!=="accepted")return outcome==="timed_out"?"invalid":null;
-  return Object.hasOwn(CUES,view.emblem)?view.emblem:"pearl";
+  return Object.prototype.hasOwnProperty.call(CUES,view.emblem)?view.emblem:"pearl";
 }
 export function createSound({storage,Audio=globalThis.AudioContext??globalThis.webkitAudioContext,fetchFile=globalThis.fetch,now=()=>performance.now(),visible=()=>!globalThis.document?.hidden}={}){
   let enabled=storage?.get("drifted-sfx")!=="off",ctx=null,buffer=null,loading=null,resuming=null,generation=0;
@@ -67,7 +67,7 @@ export function createSound({storage,Audio=globalThis.AudioContext??globalThis.w
     return uiBuffers.get(name);
   }
   async function play(name,{duration}={}){
-    const cue=Object.hasOwn(CUES,name)?CUES[name]:null,ui=Object.hasOwn(UI_CUES,name)?UI_CUES[name]:null;
+    const cue=Object.prototype.hasOwnProperty.call(CUES,name)?CUES[name]:null,ui=Object.prototype.hasOwnProperty.call(UI_CUES,name)?UI_CUES[name]:null;
     if(!enabled||!visible()||(!cue&&!ui)||!Audio||!ctx)return false;
     stop(name);
     const version=requests.get(name),epoch=generation,called=now();

@@ -176,12 +176,16 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(set(paths),{"/health",*[PREFIX+p for p in (
             "/session","/daily","/tiers","/daily/start","/daily/answer","/daily/pass",
             "/daily/next","/daily/report","/daily/scorecard","/history","/history/explore","/streak","/practice/themes","/practice/prompts","/practice/check","/practice/report",
-            "/archive","/archive/start","/archive/check","/archive/report")]})
+            "/archive","/archive/start","/archive/check","/archive/report","/rooms","/rooms/{code}")]})
         self.assertIn("security",paths[PREFIX+"/daily/answer"]["post"])
         self.assertIn("security",paths[PREFIX+"/history"]["get"])
         self.assertIn("security",paths[PREFIX+"/history/explore"]["get"])
         self.assertIn("security",paths[PREFIX+"/archive"]["get"])
         self.assertIn("security",paths[PREFIX+"/practice/themes"]["get"])
+        self.assertIn("security",paths[PREFIX+"/rooms"]["post"])
+        self.assertIn("security",paths[PREFIX+"/rooms/{code}"]["get"])
+        self.assertEqual(self.client.get(PREFIX+"/rooms/ABCDEF").status_code,401)
+        self.assertEqual(self.client.post(PREFIX+"/rooms",json={"action":"host","name":"Guest","pool":"global"}).status_code,401)
         for route in ("/archive/start","/archive/check","/archive/report"):
             self.assertIn("security",paths[PREFIX+route]["post"])
         for path in ("/catalog","/admin","/rarity-stats","/reviews","/daily/publish","/answers"):

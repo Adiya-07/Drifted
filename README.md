@@ -4,7 +4,15 @@ Drifted is a rarity trivia game with a shared Daily Dive and regional or global 
 
 ## Explore beta
 
-Run `python -m tools.explore_beta` for the [combined 451-question local playtest](docs/explore-beta.md) with two-player pass-and-play. Daily Dive and Archive use the base catalog.
+Run `python -m tools.explore_beta` for the [combined local playtest](docs/explore-beta.md) with two-player pass-and-play. Daily Dive and Archive use the base catalog.
+
+Phase 10 adds [provisional Explore rarity and optional private calibration](docs/explore-beta.md#phase-10-rarity). The expanded answers score immediately without a network request or playtest data.
+
+Phase 11 adds 19 constrained challenges, 60 optional scenario-style prompt presentations, regional spelling variants and faster advisory spelling lookup. See [the beta testing guide](docs/explore-beta.md#phase-11-explore-quality).
+
+Phase 13 adds [Global answer reliability, template-aware rotation, structural audits and private playtesting](docs/phase-13-answer-reliability.md). The larger review catalog includes questions outside the player menu.
+
+The [casual Explore menu](docs/global-casual.md) offers 243 Global and 377 Regional prompts, with 592 distinct prompts before Daily reservations. Phase 15 pauses 18 prompts for reliability review. Run `python -m tools.answer_reliability --diagnostic` after building the expanded beta. Recognition still needs blind human validation.
 
 ## Base game
 
@@ -550,3 +558,22 @@ is activated in production or Daily Dive.
 The [Animals & Nature bulk expansion](docs/planning/bulk-animals.md) also
 uses Mammal Diversity Database v2.5 and scoped WordNet taxonomy paths to
 expand five existing shared questions in a separate review catalog.
+
+### Global content beta
+The existing `python -m tools.explore_beta` launcher attaches the versioned
+Global expansion and adds Words & Language, Gaming, and Literature & Fiction
+without changing ranked Daily or Archive. See [Phase 12 source notes](docs/global-content.md).
+
+### Global Explore replay and answer quality
+
+Explore now rotates unseen and least-recently offered questions per guest,
+across themes and shared pools. See [the quality pass and test results](docs/global-replay-quality.md).
+To run the frozen repair cases and a distinct fresh diagnostic:
+
+```sh
+python -m tools.global_coverage
+python -m tools.global_coverage --fresh
+```
+
+The fresh editorial set still falls below the release target. Player rarity is
+not calibrated from this data.

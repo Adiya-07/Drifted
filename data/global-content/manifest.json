@@ -1,0 +1,142 @@
+{
+  "schema": "global-content-v1",
+  "sources": {
+    "phase12-wordnet": {
+      "url": "https://wordnet.princeton.edu/download/current-version",
+      "licence": "Princeton WordNet License",
+      "attribution": "WordNet 3.0, Princeton University. See docs/licenses/princeton-wordnet-3.0.txt.",
+      "sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59"
+    },
+    "phase12-geonames": {
+      "url": "https://download.geonames.org/export/dump/cities15000.zip",
+      "licence": "CC-BY-4.0",
+      "attribution": "GeoNames, https://www.geonames.org/; filtered and normalized by Drifted.",
+      "sha256": "b1afd897490897f813f328a701772686878715f52b5d14705942e0b48d83f034"
+    },
+    "phase12-gutenberg": {
+      "url": "https://www.gutenberg.org/ebooks/offline_catalogs.html",
+      "licence": "Public-domain contributed metadata / factual bibliographic fields only",
+      "attribution": "Project Gutenberg offline CSV catalog. No ebook content, illustrations or excerpts included.",
+      "sha256": "585d9527f0e569be358c8941a811431c62794e22773bbb8088c1c464073c2841"
+    },
+    "phase12-wikidata": {
+      "url": "https://query.wikidata.org/sparql",
+      "licence": "CC0-1.0",
+      "attribution": "Wikidata contributors. Direct property assertions; query and entity IDs retained."
+    }
+  },
+  "packs": {
+    "cinema": {
+      "parts": [
+        "cinema-01.gzpart",
+        "cinema-02.gzpart",
+        "cinema-03.gzpart"
+      ],
+      "sha256": "eaa2f0c4a54709a3f8db5e4ba0414967736612cc4567f21f9a5ba5ba2713f227",
+      "questions": 50,
+      "answers": 37948
+    },
+    "culture": {
+      "parts": [
+        "culture-01.gzpart"
+      ],
+      "sha256": "1e659790849d2a0163cfd4f52e5d4fc6871dde8575df66b4c73b507dcab2613b",
+      "questions": 20,
+      "answers": 7694
+    },
+    "food": {
+      "parts": [
+        "food-01.gzpart"
+      ],
+      "sha256": "82c8426222449d32be850398d56d2314212378a4a4eda090d4a0ff2dc0532907",
+      "questions": 37,
+      "answers": 1254
+    },
+    "gaming": {
+      "parts": [
+        "gaming-01.gzpart",
+        "gaming-02.gzpart",
+        "gaming-03.gzpart"
+      ],
+      "sha256": "438b74d95bb831719bc415f84383520e2d00e67852f3f8ed38633315d0f95a60",
+      "questions": 50,
+      "answers": 42592
+    },
+    "geography": {
+      "parts": [
+        "geography-01.gzpart"
+      ],
+      "sha256": "18b5734d0a7d4e9322697a406e95c30cc41e1da911a5cf5059bc5ccff222aadf",
+      "questions": 14,
+      "answers": 10282
+    },
+    "language": {
+      "parts": [
+        "language-01.gzpart",
+        "language-02.gzpart",
+        "language-03.gzpart",
+        "language-04.gzpart"
+      ],
+      "sha256": "75abe42d99b9dcb51f6de5b99192e553d9ed5bc8b13c4b1659105f6ec4b56fa2",
+      "questions": 53,
+      "answers": 116266
+    },
+    "lifestyle": {
+      "parts": [
+        "lifestyle-01.gzpart"
+      ],
+      "sha256": "bc802d622e4b1f1ab7c6d9afe97dcd11cbaa35cbbc7b03aef754d5f1bc0555f8",
+      "questions": 27,
+      "answers": 1330
+    },
+    "literature": {
+      "parts": [
+        "literature-01.gzpart",
+        "literature-02.gzpart",
+        "literature-03.gzpart",
+        "literature-04.gzpart",
+        "literature-05.gzpart",
+        "literature-06.gzpart",
+        "literature-07.gzpart",
+        "literature-08.gzpart"
+      ],
+      "sha256": "6da3a284a539c5819584737f22517c65d040df87ca663fec05f12e9b19675b9b",
+      "questions": 62,
+      "answers": 100139
+    },
+    "music": {
+      "parts": [
+        "music-01.gzpart",
+        "music-02.gzpart"
+      ],
+      "sha256": "0ac5514a3b023f8a1444e5ff2056805c222d0c6591f816f262293b7c00c5e643",
+      "questions": 55,
+      "answers": 30091
+    },
+    "nature": {
+      "parts": [
+        "nature-01.gzpart"
+      ],
+      "sha256": "38bb118b0d971b40cf8b262a14c58a1393c6094e7e767e770630c5ce1d25d80c",
+      "questions": 43,
+      "answers": 3260
+    },
+    "science": {
+      "parts": [
+        "science-01.gzpart"
+      ],
+      "sha256": "746681dcd53aee0bc38f8e1bc660c1465e295780c783617fb515cddb90963eec",
+      "questions": 49,
+      "answers": 5645
+    },
+    "sports": {
+      "parts": [
+        "sports-01.gzpart",
+        "sports-02.gzpart"
+      ],
+      "sha256": "8c6e62c6daf5afb1edbe7da489ae4623373b46db7a2b3774158afa242014d3bf",
+      "questions": 39,
+      "answers": 26686
+    }
+  }
+}

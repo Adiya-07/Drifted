@@ -41,8 +41,8 @@ function renderList(){
 }
 function renderAttempts(){
   const log=attempts.get(selected)||[],counts={};for(const a of log)counts[a.status]=(counts[a.status]||0)+1;
-  $("lab-session").textContent=log.length?log.length+" attempts · "+Object.entries(counts).map(([k,v])=>k.replaceAll("_"," ")+": "+v).join(" · "):"No attempts for this prompt yet.";
-  $("lab-attempts").replaceChildren(...log.slice().reverse().map(a=>item("div",a.raw+" → "+a.status.replaceAll("_"," ")+(a.name?" · "+a.name:""),"lab-attempt")));
+  $("lab-session").textContent=log.length?log.length+" attempts · "+Object.entries(counts).map(([k,v])=>k.replace(/_/g," ")+": "+v).join(" · "):"No attempts for this prompt yet.";
+  $("lab-attempts").replaceChildren(...log.slice().reverse().map(a=>item("div",a.raw+" → "+a.status.replace(/_/g," ")+(a.name?" · "+a.name:""),"lab-attempt")));
 }
 function choose(id,{clear=true}={}){
   if(busy&&clear)return;
@@ -70,7 +70,7 @@ $("lab-test").addEventListener("submit",e=>{e.preventDefault();void work(async()
   const name=match.answer?.name??(match.candidates||[]).map(x=>x.name).join(", ");
   const log=attempts.get(selected)||[];log.push({raw,status:match.status,name});attempts.set(selected,log);
   $("lab-result").setAttribute("data-status",match.status);
-  $("lab-result").textContent=match.status.replaceAll("_"," ").toUpperCase()+(name?" · "+name:"")+(match.message?" — "+match.message:"");
+  $("lab-result").textContent=match.status.replace(/_/g," ").toUpperCase()+(name?" · "+name:"")+(match.message?" — "+match.message:"");
   if(["not_found","confirm","ambiguous"].includes(match.status)){
     last={question_id:selected,answer:raw};$("lab-report").hidden=false;$("lab-source").value="";$("lab-note").value="";
   }

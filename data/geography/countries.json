@@ -1,0 +1,3573 @@
+{
+  "AD": {
+    "aliases": [],
+    "area": 468,
+    "borders": [
+      "ES",
+      "FR"
+    ],
+    "capitals": [
+      "Andorra la Vella"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Andorra",
+    "population": 81938,
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  "AE": {
+    "aliases": [
+      "UAE"
+    ],
+    "area": 83600,
+    "borders": [
+      "OM",
+      "SA"
+    ],
+    "capitals": [
+      "Abu Dhabi"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "United Arab Emirates",
+    "population": 10986400,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "AF": {
+    "aliases": [],
+    "area": 652230,
+    "borders": [
+      "CN",
+      "IR",
+      "PK",
+      "TJ",
+      "TM",
+      "UZ"
+    ],
+    "capitals": [
+      "Kabul"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Afghanistan",
+    "population": 42647492,
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  "AG": {
+    "aliases": [],
+    "area": 442,
+    "borders": [],
+    "capitals": [
+      "Saint John's"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Antigua and Barbuda",
+    "population": 93772,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "AL": {
+    "aliases": [],
+    "area": 28748,
+    "borders": [
+      "GR",
+      "ME",
+      "MK"
+    ],
+    "capitals": [
+      "Tirana"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Albania",
+    "population": 2377128,
+    "region": "Europe",
+    "subregion": "Southeast Europe"
+  },
+  "AM": {
+    "aliases": [],
+    "area": 29743,
+    "borders": [
+      "AZ",
+      "GE",
+      "IR",
+      "TR"
+    ],
+    "capitals": [
+      "Yerevan"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Armenia",
+    "population": 3033700,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "AO": {
+    "aliases": [],
+    "area": 1246700,
+    "borders": [
+      "CD",
+      "CG",
+      "NA",
+      "ZM"
+    ],
+    "capitals": [
+      "Luanda"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Angola",
+    "population": 37885849,
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  "AR": {
+    "aliases": [],
+    "area": 2780400,
+    "borders": [
+      "BO",
+      "BR",
+      "CL",
+      "PY",
+      "UY"
+    ],
+    "capitals": [
+      "Buenos Aires"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Argentina",
+    "population": 45696159,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "AT": {
+    "aliases": [],
+    "area": 83871,
+    "borders": [
+      "CH",
+      "CZ",
+      "DE",
+      "HU",
+      "IT",
+      "LI",
+      "SI",
+      "SK"
+    ],
+    "capitals": [
+      "Vienna"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Austria",
+    "population": 9177982,
+    "region": "Europe",
+    "subregion": "Central Europe"
+  },
+  "AU": {
+    "aliases": [],
+    "area": 7692024,
+    "borders": [],
+    "capitals": [
+      "Canberra"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Australia",
+    "population": 27194286,
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand"
+  },
+  "AZ": {
+    "aliases": [],
+    "area": 86600,
+    "borders": [
+      "AM",
+      "GE",
+      "IR",
+      "RU",
+      "TR"
+    ],
+    "capitals": [
+      "Baku"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Azerbaijan",
+    "population": 10202830,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "BA": {
+    "aliases": [],
+    "area": 51209,
+    "borders": [
+      "HR",
+      "ME",
+      "RS"
+    ],
+    "capitals": [
+      "Sarajevo"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Bosnia and Herzegovina",
+    "population": 3164253,
+    "region": "Europe",
+    "subregion": "Southeast Europe"
+  },
+  "BB": {
+    "aliases": [],
+    "area": 430,
+    "borders": [],
+    "capitals": [
+      "Bridgetown"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Barbados",
+    "population": 282467,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "BD": {
+    "aliases": [],
+    "area": 147570,
+    "borders": [
+      "IN",
+      "MM"
+    ],
+    "capitals": [
+      "Dhaka"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Bangladesh",
+    "population": 173562364,
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  "BE": {
+    "aliases": [],
+    "area": 30528,
+    "borders": [
+      "DE",
+      "FR",
+      "LU",
+      "NL"
+    ],
+    "capitals": [
+      "Brussels"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Belgium",
+    "population": 11850296,
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  "BF": {
+    "aliases": [],
+    "area": 272967,
+    "borders": [
+      "BJ",
+      "CI",
+      "GH",
+      "ML",
+      "NE",
+      "TG"
+    ],
+    "capitals": [
+      "Ouagadougou"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Burkina Faso",
+    "population": 23548781,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "BG": {
+    "aliases": [],
+    "area": 110879,
+    "borders": [
+      "GR",
+      "MK",
+      "RO",
+      "RS",
+      "TR"
+    ],
+    "capitals": [
+      "Sofia"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Bulgaria",
+    "population": 6441421,
+    "region": "Europe",
+    "subregion": "Southeast Europe"
+  },
+  "BH": {
+    "aliases": [],
+    "area": 765,
+    "borders": [],
+    "capitals": [
+      "Manama"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Bahrain",
+    "population": 1588670,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "BI": {
+    "aliases": [],
+    "area": 27834,
+    "borders": [
+      "CD",
+      "RW",
+      "TZ"
+    ],
+    "capitals": [
+      "Gitega"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Burundi",
+    "population": 14047786,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "BJ": {
+    "aliases": [],
+    "area": 112622,
+    "borders": [
+      "BF",
+      "NE",
+      "NG",
+      "TG"
+    ],
+    "capitals": [
+      "Porto-Novo"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Benin",
+    "population": 14462724,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "BN": {
+    "aliases": [
+      "Brunei Darussalam"
+    ],
+    "area": 5765,
+    "borders": [
+      "MY"
+    ],
+    "capitals": [
+      "Bandar Seri Begawan"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Brunei",
+    "population": 462721,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "BO": {
+    "aliases": [],
+    "area": 1098581,
+    "borders": [
+      "AR",
+      "BR",
+      "CL",
+      "PE",
+      "PY"
+    ],
+    "capitals": [
+      "Sucre",
+      "La Paz"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Bolivia",
+    "population": 12413315,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "BR": {
+    "aliases": [],
+    "area": 8515767,
+    "borders": [
+      "AR",
+      "BO",
+      "CO",
+      "GY",
+      "PE",
+      "PY",
+      "SR",
+      "UY",
+      "VE"
+    ],
+    "capitals": [
+      "Brasília"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Brazil",
+    "population": 211998573,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "BS": {
+    "aliases": [
+      "The Bahamas"
+    ],
+    "area": 13943,
+    "borders": [],
+    "capitals": [
+      "Nassau"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Bahamas",
+    "population": 401283,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "BT": {
+    "aliases": [],
+    "area": 38394,
+    "borders": [
+      "CN",
+      "IN"
+    ],
+    "capitals": [
+      "Thimphu"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Bhutan",
+    "population": 791524,
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  "BW": {
+    "aliases": [],
+    "area": 582000,
+    "borders": [
+      "NA",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "capitals": [
+      "Gaborone"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Botswana",
+    "population": 2521139,
+    "region": "Africa",
+    "subregion": "Southern Africa"
+  },
+  "BY": {
+    "aliases": [],
+    "area": 207600,
+    "borders": [
+      "LT",
+      "LV",
+      "PL",
+      "RU",
+      "UA"
+    ],
+    "capitals": [
+      "Minsk"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Belarus",
+    "population": 9132629,
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  "BZ": {
+    "aliases": [],
+    "area": 22966,
+    "borders": [
+      "GT",
+      "MX"
+    ],
+    "capitals": [
+      "Belmopan"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Belize",
+    "population": 417072,
+    "region": "North America",
+    "subregion": "Central America"
+  },
+  "CA": {
+    "aliases": [],
+    "area": 9984670,
+    "borders": [
+      "US"
+    ],
+    "capitals": [
+      "Ottawa"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Canada",
+    "population": 41262329,
+    "region": "North America",
+    "subregion": "North America"
+  },
+  "CD": {
+    "aliases": [
+      "Congo-Kinshasa",
+      "DR Congo",
+      "DRC"
+    ],
+    "area": 2344858,
+    "borders": [
+      "AO",
+      "BI",
+      "CF",
+      "CG",
+      "RW",
+      "SS",
+      "TZ",
+      "UG",
+      "ZM"
+    ],
+    "capitals": [
+      "Kinshasa"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Democratic Republic of the Congo",
+    "population": 109276265,
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  "CF": {
+    "aliases": [],
+    "area": 622984,
+    "borders": [
+      "CD",
+      "CG",
+      "CM",
+      "SD",
+      "SS",
+      "TD"
+    ],
+    "capitals": [
+      "Bangui"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Central African Republic",
+    "population": 5330690,
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  "CG": {
+    "aliases": [
+      "Congo",
+      "Congo-Brazzaville"
+    ],
+    "area": 342000,
+    "borders": [
+      "AO",
+      "CD",
+      "CF",
+      "CM",
+      "GA"
+    ],
+    "capitals": [
+      "Brazzaville"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Republic of the Congo",
+    "population": 6332961,
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  "CH": {
+    "aliases": [],
+    "area": 41284,
+    "borders": [
+      "AT",
+      "DE",
+      "FR",
+      "IT",
+      "LI"
+    ],
+    "capitals": [
+      "Bern"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Switzerland",
+    "population": 9006644,
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  "CI": {
+    "aliases": [
+      "Cote d'Ivoire",
+      "Côte d’Ivoire"
+    ],
+    "area": 322463,
+    "borders": [
+      "BF",
+      "GH",
+      "GN",
+      "LR",
+      "ML"
+    ],
+    "capitals": [
+      "Yamoussoukro"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Ivory Coast",
+    "population": 31934230,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "CL": {
+    "aliases": [],
+    "area": 756102,
+    "borders": [
+      "AR",
+      "BO",
+      "PE"
+    ],
+    "capitals": [
+      "Santiago"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Chile",
+    "population": 19764771,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "CM": {
+    "aliases": [],
+    "area": 475442,
+    "borders": [
+      "CF",
+      "CG",
+      "GA",
+      "GQ",
+      "NG",
+      "TD"
+    ],
+    "capitals": [
+      "Yaoundé"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Cameroon",
+    "population": 29123744,
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  "CN": {
+    "aliases": [],
+    "area": 9706961,
+    "borders": [
+      "AF",
+      "BT",
+      "IN",
+      "KG",
+      "KP",
+      "KZ",
+      "LA",
+      "MM",
+      "MN",
+      "NP",
+      "PK",
+      "RU",
+      "TJ",
+      "VN"
+    ],
+    "capitals": [
+      "Beijing"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "China",
+    "population": 1408975000,
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  "CO": {
+    "aliases": [],
+    "area": 1141748,
+    "borders": [
+      "BR",
+      "EC",
+      "PA",
+      "PE",
+      "VE"
+    ],
+    "capitals": [
+      "Bogotá"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Colombia",
+    "population": 52886363,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "CR": {
+    "aliases": [],
+    "area": 51100,
+    "borders": [
+      "NI",
+      "PA"
+    ],
+    "capitals": [
+      "San José"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Costa Rica",
+    "population": 5129910,
+    "region": "North America",
+    "subregion": "Central America"
+  },
+  "CU": {
+    "aliases": [],
+    "area": 109884,
+    "borders": [],
+    "capitals": [
+      "Havana"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Cuba",
+    "population": 10979783,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "CV": {
+    "aliases": [
+      "Cape Verde"
+    ],
+    "area": 4033,
+    "borders": [],
+    "capitals": [
+      "Praia"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Cabo Verde",
+    "population": 524877,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "CY": {
+    "aliases": [],
+    "area": 9251,
+    "borders": [],
+    "capitals": [
+      "Nicosia"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Cyprus",
+    "population": 1358282,
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  "CZ": {
+    "aliases": [
+      "Czech Republic"
+    ],
+    "area": 78865,
+    "borders": [
+      "AT",
+      "DE",
+      "PL",
+      "SK"
+    ],
+    "capitals": [
+      "Prague"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Czechia",
+    "population": 10905028,
+    "region": "Europe",
+    "subregion": "Central Europe"
+  },
+  "DE": {
+    "aliases": [],
+    "area": 357114,
+    "borders": [
+      "AT",
+      "BE",
+      "CH",
+      "CZ",
+      "DK",
+      "FR",
+      "LU",
+      "NL",
+      "PL"
+    ],
+    "capitals": [
+      "Berlin"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Germany",
+    "population": 83516593,
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  "DJ": {
+    "aliases": [],
+    "area": 23200,
+    "borders": [
+      "ER",
+      "ET",
+      "SO"
+    ],
+    "capitals": [
+      "Djibouti"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Djibouti",
+    "population": 1168722,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "DK": {
+    "aliases": [],
+    "area": 43094,
+    "borders": [
+      "DE"
+    ],
+    "capitals": [
+      "Copenhagen"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Denmark",
+    "population": 5976992,
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  "DM": {
+    "aliases": [],
+    "area": 751,
+    "borders": [],
+    "capitals": [
+      "Roseau"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Dominica",
+    "population": 66205,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "DO": {
+    "aliases": [],
+    "area": 48671,
+    "borders": [
+      "HT"
+    ],
+    "capitals": [
+      "Santo Domingo"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Dominican Republic",
+    "population": 11427557,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "DZ": {
+    "aliases": [],
+    "area": 2381741,
+    "borders": [
+      "LY",
+      "MA",
+      "ML",
+      "MR",
+      "NE",
+      "TN"
+    ],
+    "capitals": [
+      "Algiers"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Algeria",
+    "population": 46814308,
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  "EC": {
+    "aliases": [],
+    "area": 276841,
+    "borders": [
+      "CO",
+      "PE"
+    ],
+    "capitals": [
+      "Quito"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Ecuador",
+    "population": 18135478,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "EE": {
+    "aliases": [],
+    "area": 45227,
+    "borders": [
+      "LV",
+      "RU"
+    ],
+    "capitals": [
+      "Tallinn"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Estonia",
+    "population": 1372341,
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  "EG": {
+    "aliases": [],
+    "area": 1002450,
+    "borders": [
+      "IL",
+      "LY",
+      "PS",
+      "SD"
+    ],
+    "capitals": [
+      "Cairo"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Egypt",
+    "population": 116538258,
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  "ER": {
+    "aliases": [],
+    "area": 117600,
+    "borders": [
+      "DJ",
+      "ET",
+      "SD"
+    ],
+    "capitals": [
+      "Asmara"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Eritrea",
+    "population": 3535603,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "ES": {
+    "aliases": [],
+    "area": 505992,
+    "borders": [
+      "AD",
+      "FR",
+      "MA",
+      "PT"
+    ],
+    "capitals": [
+      "Madrid"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Spain",
+    "population": 48873996,
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  "ET": {
+    "aliases": [],
+    "area": 1104300,
+    "borders": [
+      "DJ",
+      "ER",
+      "KE",
+      "SD",
+      "SO",
+      "SS"
+    ],
+    "capitals": [
+      "Addis Ababa"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Ethiopia",
+    "population": 132059767,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "FI": {
+    "aliases": [],
+    "area": 338424,
+    "borders": [
+      "NO",
+      "RU",
+      "SE"
+    ],
+    "capitals": [
+      "Helsinki"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Finland",
+    "population": 5619911,
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  "FJ": {
+    "aliases": [],
+    "area": 18272,
+    "borders": [],
+    "capitals": [
+      "Suva"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Fiji",
+    "population": 928784,
+    "region": "Oceania",
+    "subregion": "Melanesia"
+  },
+  "FM": {
+    "aliases": [
+      "Federated States of Micronesia"
+    ],
+    "area": 702,
+    "borders": [],
+    "capitals": [
+      "Palikir"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Micronesia",
+    "population": 113160,
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  "FR": {
+    "aliases": [],
+    "area": 551695,
+    "borders": [
+      "AD",
+      "BE",
+      "CH",
+      "DE",
+      "ES",
+      "IT",
+      "LU",
+      "MC"
+    ],
+    "capitals": [
+      "Paris"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "France",
+    "population": 68775952,
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  "GA": {
+    "aliases": [],
+    "area": 267668,
+    "borders": [
+      "CG",
+      "CM",
+      "GQ"
+    ],
+    "capitals": [
+      "Libreville"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Gabon",
+    "population": 2538952,
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  "GB": {
+    "aliases": [
+      "UK"
+    ],
+    "area": 242900,
+    "borders": [
+      "IE"
+    ],
+    "capitals": [
+      "London"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "United Kingdom",
+    "population": 69281000,
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  "GD": {
+    "aliases": [],
+    "area": 344,
+    "borders": [],
+    "capitals": [
+      "St. George's"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Grenada",
+    "population": 117207,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "GE": {
+    "aliases": [],
+    "area": 69700,
+    "borders": [
+      "AM",
+      "AZ",
+      "RU",
+      "TR"
+    ],
+    "capitals": [
+      "Tbilisi"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Georgia",
+    "population": 3912672,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "GH": {
+    "aliases": [],
+    "area": 238533,
+    "borders": [
+      "BF",
+      "CI",
+      "TG"
+    ],
+    "capitals": [
+      "Accra"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Ghana",
+    "population": 34427414,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "GM": {
+    "aliases": [
+      "The Gambia"
+    ],
+    "area": 10689,
+    "borders": [
+      "SN"
+    ],
+    "capitals": [
+      "Banjul"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Gambia",
+    "population": 2759988,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "GN": {
+    "aliases": [],
+    "area": 245857,
+    "borders": [
+      "CI",
+      "GW",
+      "LR",
+      "ML",
+      "SL",
+      "SN"
+    ],
+    "capitals": [
+      "Conakry"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Guinea",
+    "population": 14754785,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "GQ": {
+    "aliases": [],
+    "area": 28051,
+    "borders": [
+      "CM",
+      "GA"
+    ],
+    "capitals": [
+      "Ciudad de la Paz"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Equatorial Guinea",
+    "population": 1892516,
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  "GR": {
+    "aliases": [],
+    "area": 131990,
+    "borders": [
+      "AL",
+      "BG",
+      "MK",
+      "TR"
+    ],
+    "capitals": [
+      "Athens"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Greece",
+    "population": 10374050,
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  "GT": {
+    "aliases": [],
+    "area": 108889,
+    "borders": [
+      "BZ",
+      "HN",
+      "MX",
+      "SV"
+    ],
+    "capitals": [
+      "Guatemala City"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Guatemala",
+    "population": 18406359,
+    "region": "North America",
+    "subregion": "Central America"
+  },
+  "GW": {
+    "aliases": [],
+    "area": 36125,
+    "borders": [
+      "GN",
+      "SN"
+    ],
+    "capitals": [
+      "Bissau"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Guinea-Bissau",
+    "population": 2201352,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "GY": {
+    "aliases": [],
+    "area": 214969,
+    "borders": [
+      "BR",
+      "SR",
+      "VE"
+    ],
+    "capitals": [
+      "Georgetown"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Guyana",
+    "population": 831087,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "HN": {
+    "aliases": [],
+    "area": 112492,
+    "borders": [
+      "GT",
+      "NI",
+      "SV"
+    ],
+    "capitals": [
+      "Tegucigalpa"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Honduras",
+    "population": 10825703,
+    "region": "North America",
+    "subregion": "Central America"
+  },
+  "HR": {
+    "aliases": [],
+    "area": 56594,
+    "borders": [
+      "BA",
+      "HU",
+      "ME",
+      "RS",
+      "SI"
+    ],
+    "capitals": [
+      "Zagreb"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Croatia",
+    "population": 3866233,
+    "region": "Europe",
+    "subregion": "Southeast Europe"
+  },
+  "HT": {
+    "aliases": [],
+    "area": 27750,
+    "borders": [
+      "DO"
+    ],
+    "capitals": [
+      "Port-au-Prince"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Haiti",
+    "population": 11772557,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "HU": {
+    "aliases": [],
+    "area": 93028,
+    "borders": [
+      "AT",
+      "HR",
+      "RO",
+      "RS",
+      "SI",
+      "SK",
+      "UA"
+    ],
+    "capitals": [
+      "Budapest"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Hungary",
+    "population": 9562065,
+    "region": "Europe",
+    "subregion": "Central Europe"
+  },
+  "ID": {
+    "aliases": [],
+    "area": 1904569,
+    "borders": [
+      "MY",
+      "PG",
+      "TL"
+    ],
+    "capitals": [
+      "Jakarta"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Indonesia",
+    "population": 283487931,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "IE": {
+    "aliases": [],
+    "area": 70273,
+    "borders": [
+      "GB"
+    ],
+    "capitals": [
+      "Dublin"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Ireland",
+    "population": 5395980,
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  "IL": {
+    "aliases": [],
+    "area": 20770,
+    "borders": [
+      "EG",
+      "JO",
+      "LB",
+      "PS",
+      "SY"
+    ],
+    "capitals": [
+      "Jerusalem"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Israel",
+    "population": 10002200,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "IN": {
+    "aliases": [],
+    "area": 3287590,
+    "borders": [
+      "BD",
+      "BT",
+      "CN",
+      "MM",
+      "NP",
+      "PK"
+    ],
+    "capitals": [
+      "New Delhi"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "India",
+    "population": 1450935791,
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  "IQ": {
+    "aliases": [],
+    "area": 438317,
+    "borders": [
+      "IR",
+      "JO",
+      "KW",
+      "SA",
+      "SY",
+      "TR"
+    ],
+    "capitals": [
+      "Baghdad"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Iraq",
+    "population": 46042015,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "IR": {
+    "aliases": [],
+    "area": 1648195,
+    "borders": [
+      "AF",
+      "AM",
+      "AZ",
+      "IQ",
+      "PK",
+      "TM",
+      "TR"
+    ],
+    "capitals": [
+      "Tehran"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Iran",
+    "population": 91567738,
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  "IS": {
+    "aliases": [],
+    "area": 103000,
+    "borders": [],
+    "capitals": [
+      "Reykjavik"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Iceland",
+    "population": 386506,
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  "IT": {
+    "aliases": [],
+    "area": 301336,
+    "borders": [
+      "AT",
+      "CH",
+      "FR",
+      "SI",
+      "SM",
+      "VA"
+    ],
+    "capitals": [
+      "Rome"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Italy",
+    "population": 58957347,
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  "JM": {
+    "aliases": [],
+    "area": 10991,
+    "borders": [],
+    "capitals": [
+      "Kingston"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Jamaica",
+    "population": 2839175,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "JO": {
+    "aliases": [],
+    "area": 89342,
+    "borders": [
+      "IL",
+      "IQ",
+      "PS",
+      "SA",
+      "SY"
+    ],
+    "capitals": [
+      "Amman"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Jordan",
+    "population": 11552876,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "JP": {
+    "aliases": [],
+    "area": 377930,
+    "borders": [],
+    "capitals": [
+      "Tokyo"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Japan",
+    "population": 123975371,
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  "KE": {
+    "aliases": [],
+    "area": 580367,
+    "borders": [
+      "ET",
+      "SO",
+      "SS",
+      "TZ",
+      "UG"
+    ],
+    "capitals": [
+      "Nairobi"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Kenya",
+    "population": 56432944,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "KG": {
+    "aliases": [],
+    "area": 199951,
+    "borders": [
+      "CN",
+      "KZ",
+      "TJ",
+      "UZ"
+    ],
+    "capitals": [
+      "Bishkek"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Kyrgyzstan",
+    "population": 7221868,
+    "region": "Asia",
+    "subregion": "Central Asia"
+  },
+  "KH": {
+    "aliases": [],
+    "area": 181035,
+    "borders": [
+      "LA",
+      "TH",
+      "VN"
+    ],
+    "capitals": [
+      "Phnom Penh"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Cambodia",
+    "population": 17638801,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "KI": {
+    "aliases": [],
+    "area": 811,
+    "borders": [],
+    "capitals": [
+      "South Tarawa"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Kiribati",
+    "population": 134518,
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  "KM": {
+    "aliases": [],
+    "area": 1862,
+    "borders": [],
+    "capitals": [
+      "Moroni"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Comoros",
+    "population": 866628,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "KN": {
+    "aliases": [],
+    "area": 261,
+    "borders": [],
+    "capitals": [
+      "Basseterre"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Saint Kitts and Nevis",
+    "population": 46843,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "KP": {
+    "aliases": [
+      "DPRK"
+    ],
+    "area": 120538,
+    "borders": [
+      "CN",
+      "KR",
+      "RU"
+    ],
+    "capitals": [
+      "Pyongyang"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "North Korea",
+    "population": 26498823,
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  "KR": {
+    "aliases": [
+      "Republic of Korea"
+    ],
+    "area": 100210,
+    "borders": [
+      "KP"
+    ],
+    "capitals": [
+      "Seoul"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "South Korea",
+    "population": 51751065,
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  "KW": {
+    "aliases": [],
+    "area": 17818,
+    "borders": [
+      "IQ",
+      "SA"
+    ],
+    "capitals": [
+      "Kuwait City"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Kuwait",
+    "population": 4897263,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "KZ": {
+    "aliases": [],
+    "area": 2724900,
+    "borders": [
+      "CN",
+      "KG",
+      "RU",
+      "TM",
+      "UZ"
+    ],
+    "capitals": [
+      "Astana"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Kazakhstan",
+    "population": 20592571,
+    "region": "Asia",
+    "subregion": "Central Asia"
+  },
+  "LA": {
+    "aliases": [
+      "Lao PDR"
+    ],
+    "area": 236800,
+    "borders": [
+      "CN",
+      "KH",
+      "MM",
+      "TH",
+      "VN"
+    ],
+    "capitals": [
+      "Vientiane"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Laos",
+    "population": 7769819,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "LB": {
+    "aliases": [],
+    "area": 10452,
+    "borders": [
+      "IL",
+      "SY"
+    ],
+    "capitals": [
+      "Beirut"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Lebanon",
+    "population": 5805962,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "LC": {
+    "aliases": [],
+    "area": 616,
+    "borders": [],
+    "capitals": [
+      "Castries"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Saint Lucia",
+    "population": 179744,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "LI": {
+    "aliases": [],
+    "area": 160,
+    "borders": [
+      "AT",
+      "CH"
+    ],
+    "capitals": [
+      "Vaduz"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Liechtenstein",
+    "population": 40451,
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  "LK": {
+    "aliases": [],
+    "area": 65610,
+    "borders": [],
+    "capitals": [
+      "Colombo",
+      "Sri Jayawardenepura Kotte"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Sri Lanka",
+    "population": 21916000,
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  "LR": {
+    "aliases": [],
+    "area": 111369,
+    "borders": [
+      "CI",
+      "GN",
+      "SL"
+    ],
+    "capitals": [
+      "Monrovia"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Liberia",
+    "population": 5612817,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "LS": {
+    "aliases": [],
+    "area": 30355,
+    "borders": [
+      "ZA"
+    ],
+    "capitals": [
+      "Maseru"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Lesotho",
+    "population": 2337423,
+    "region": "Africa",
+    "subregion": "Southern Africa"
+  },
+  "LT": {
+    "aliases": [],
+    "area": 65300,
+    "borders": [
+      "BY",
+      "LV",
+      "PL",
+      "RU"
+    ],
+    "capitals": [
+      "Vilnius"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Lithuania",
+    "population": 2888278,
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  "LU": {
+    "aliases": [],
+    "area": 2586,
+    "borders": [
+      "BE",
+      "DE",
+      "FR"
+    ],
+    "capitals": [
+      "Luxembourg"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Luxembourg",
+    "population": 677012,
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  "LV": {
+    "aliases": [],
+    "area": 64559,
+    "borders": [
+      "BY",
+      "EE",
+      "LT",
+      "RU"
+    ],
+    "capitals": [
+      "Riga"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Latvia",
+    "population": 1869570,
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  "LY": {
+    "aliases": [],
+    "area": 1759540,
+    "borders": [
+      "DZ",
+      "EG",
+      "NE",
+      "SD",
+      "TD",
+      "TN"
+    ],
+    "capitals": [
+      "Tripoli"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Libya",
+    "population": 7381023,
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  "MA": {
+    "aliases": [],
+    "area": 446550,
+    "borders": [
+      "DZ",
+      "ES"
+    ],
+    "capitals": [
+      "Rabat"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Morocco",
+    "population": 38081173,
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  "MC": {
+    "aliases": [],
+    "area": 2.02,
+    "borders": [
+      "FR"
+    ],
+    "capitals": [
+      "Monaco"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Monaco",
+    "population": 38631,
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  "MD": {
+    "aliases": [],
+    "area": 33846,
+    "borders": [
+      "RO",
+      "UA"
+    ],
+    "capitals": [
+      "Chișinău"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Moldova",
+    "population": 2402060,
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  "ME": {
+    "aliases": [],
+    "area": 13812,
+    "borders": [
+      "AL",
+      "BA",
+      "HR",
+      "RS"
+    ],
+    "capitals": [
+      "Podgorica"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Montenegro",
+    "population": 623525,
+    "region": "Europe",
+    "subregion": "Southeast Europe"
+  },
+  "MG": {
+    "aliases": [],
+    "area": 587041,
+    "borders": [],
+    "capitals": [
+      "Antananarivo"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Madagascar",
+    "population": 31964956,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "MH": {
+    "aliases": [],
+    "area": 181,
+    "borders": [],
+    "capitals": [
+      "Majuro"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Marshall Islands",
+    "population": 37548,
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  "MK": {
+    "aliases": [],
+    "area": 25713,
+    "borders": [
+      "AL",
+      "BG",
+      "GR",
+      "RS"
+    ],
+    "capitals": [
+      "Skopje"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "North Macedonia",
+    "population": 1824359,
+    "region": "Europe",
+    "subregion": "Southeast Europe"
+  },
+  "ML": {
+    "aliases": [],
+    "area": 1240192,
+    "borders": [
+      "BF",
+      "CI",
+      "DZ",
+      "GN",
+      "MR",
+      "NE",
+      "SN"
+    ],
+    "capitals": [
+      "Bamako"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Mali",
+    "population": 24478595,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "MM": {
+    "aliases": [
+      "Burma"
+    ],
+    "area": 676578,
+    "borders": [
+      "BD",
+      "CN",
+      "IN",
+      "LA",
+      "TH"
+    ],
+    "capitals": [
+      "Naypyidaw"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Myanmar",
+    "population": 54500091,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "MN": {
+    "aliases": [],
+    "area": 1564110,
+    "borders": [
+      "CN",
+      "RU"
+    ],
+    "capitals": [
+      "Ulan Bator"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Mongolia",
+    "population": 3534503,
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  "MR": {
+    "aliases": [],
+    "area": 1030700,
+    "borders": [
+      "DZ",
+      "ML",
+      "SN"
+    ],
+    "capitals": [
+      "Nouakchott"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Mauritania",
+    "population": 5169395,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "MT": {
+    "aliases": [],
+    "area": 316,
+    "borders": [],
+    "capitals": [
+      "Valletta"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Malta",
+    "population": 568847,
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  "MU": {
+    "aliases": [],
+    "area": 2040,
+    "borders": [],
+    "capitals": [
+      "Port Louis"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Mauritius",
+    "population": 1245779,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "MV": {
+    "aliases": [],
+    "area": 300,
+    "borders": [],
+    "capitals": [
+      "Malé"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Maldives",
+    "population": 527799,
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  "MW": {
+    "aliases": [],
+    "area": 118484,
+    "borders": [
+      "MZ",
+      "TZ",
+      "ZM"
+    ],
+    "capitals": [
+      "Lilongwe"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Malawi",
+    "population": 21655286,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "MX": {
+    "aliases": [],
+    "area": 1964375,
+    "borders": [
+      "BZ",
+      "GT",
+      "US"
+    ],
+    "capitals": [
+      "Mexico City"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Mexico",
+    "population": 130861007,
+    "region": "North America",
+    "subregion": "North America"
+  },
+  "MY": {
+    "aliases": [],
+    "area": 330803,
+    "borders": [
+      "BN",
+      "ID",
+      "TH"
+    ],
+    "capitals": [
+      "Kuala Lumpur",
+      "Putrajaya"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Malaysia",
+    "population": 35557673,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "MZ": {
+    "aliases": [],
+    "area": 801590,
+    "borders": [
+      "MW",
+      "SZ",
+      "TZ",
+      "ZA",
+      "ZM",
+      "ZW"
+    ],
+    "capitals": [
+      "Maputo"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Mozambique",
+    "population": 34631766,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "NA": {
+    "aliases": [],
+    "area": 825615,
+    "borders": [
+      "AO",
+      "BW",
+      "ZA",
+      "ZM"
+    ],
+    "capitals": [
+      "Windhoek"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Namibia",
+    "population": 3030131,
+    "region": "Africa",
+    "subregion": "Southern Africa"
+  },
+  "NE": {
+    "aliases": [],
+    "area": 1267000,
+    "borders": [
+      "BF",
+      "BJ",
+      "DZ",
+      "LY",
+      "ML",
+      "NG",
+      "TD"
+    ],
+    "capitals": [
+      "Niamey"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Niger",
+    "population": 27032412,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "NG": {
+    "aliases": [],
+    "area": 923768,
+    "borders": [
+      "BJ",
+      "CM",
+      "NE",
+      "TD"
+    ],
+    "capitals": [
+      "Abuja"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Nigeria",
+    "population": 232679478,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "NI": {
+    "aliases": [],
+    "area": 130373,
+    "borders": [
+      "CR",
+      "HN"
+    ],
+    "capitals": [
+      "Managua"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Nicaragua",
+    "population": 6916140,
+    "region": "North America",
+    "subregion": "Central America"
+  },
+  "NL": {
+    "aliases": [
+      "The Netherlands"
+    ],
+    "area": 41850,
+    "borders": [
+      "BE",
+      "DE"
+    ],
+    "capitals": [
+      "Amsterdam"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Netherlands",
+    "population": 17993485,
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  "NO": {
+    "aliases": [],
+    "area": 323802,
+    "borders": [
+      "FI",
+      "RU",
+      "SE"
+    ],
+    "capitals": [
+      "Oslo"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Norway",
+    "population": 5572272,
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  "NP": {
+    "aliases": [],
+    "area": 147181,
+    "borders": [
+      "CN",
+      "IN"
+    ],
+    "capitals": [
+      "Kathmandu"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Nepal",
+    "population": 29651054,
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  "NR": {
+    "aliases": [],
+    "area": 21,
+    "borders": [],
+    "capitals": [
+      "Yaren"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Nauru",
+    "population": 11947,
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  "NZ": {
+    "aliases": [],
+    "area": 270467,
+    "borders": [],
+    "capitals": [
+      "Wellington"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "New Zealand",
+    "population": 5290000,
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand"
+  },
+  "OM": {
+    "aliases": [],
+    "area": 309500,
+    "borders": [
+      "AE",
+      "SA",
+      "YE"
+    ],
+    "capitals": [
+      "Muscat"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Oman",
+    "population": 5281538,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "PA": {
+    "aliases": [],
+    "area": 75417,
+    "borders": [
+      "CO",
+      "CR"
+    ],
+    "capitals": [
+      "Panama City"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Panama",
+    "population": 4515577,
+    "region": "North America",
+    "subregion": "Central America"
+  },
+  "PE": {
+    "aliases": [],
+    "area": 1285216,
+    "borders": [
+      "BO",
+      "BR",
+      "CL",
+      "CO",
+      "EC"
+    ],
+    "capitals": [
+      "Lima"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Peru",
+    "population": 34217848,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "PG": {
+    "aliases": [],
+    "area": 462840,
+    "borders": [
+      "ID"
+    ],
+    "capitals": [
+      "Port Moresby"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Papua New Guinea",
+    "population": 10576502,
+    "region": "Oceania",
+    "subregion": "Melanesia"
+  },
+  "PH": {
+    "aliases": [],
+    "area": 342353,
+    "borders": [],
+    "capitals": [
+      "Manila"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Philippines",
+    "population": 115843670,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "PK": {
+    "aliases": [],
+    "area": 881912,
+    "borders": [
+      "AF",
+      "CN",
+      "IN",
+      "IR"
+    ],
+    "capitals": [
+      "Islamabad"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Pakistan",
+    "population": 251269164,
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  "PL": {
+    "aliases": [],
+    "area": 312679,
+    "borders": [
+      "BY",
+      "CZ",
+      "DE",
+      "LT",
+      "RU",
+      "SK",
+      "UA"
+    ],
+    "capitals": [
+      "Warsaw"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Poland",
+    "population": 36559233,
+    "region": "Europe",
+    "subregion": "Central Europe"
+  },
+  "PS": {
+    "aliases": [
+      "State of Palestine"
+    ],
+    "area": 6220,
+    "borders": [
+      "EG",
+      "IL",
+      "JO"
+    ],
+    "capitals": [
+      "Ramallah",
+      "East Jerusalem"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Palestine",
+    "population": 5289152,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "PT": {
+    "aliases": [],
+    "area": 92090,
+    "borders": [
+      "ES"
+    ],
+    "capitals": [
+      "Lisbon"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Portugal",
+    "population": 11295785,
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  "PW": {
+    "aliases": [],
+    "area": 459,
+    "borders": [],
+    "capitals": [
+      "Ngerulmud"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Palau",
+    "population": 17695,
+    "region": "Oceania",
+    "subregion": "Micronesia"
+  },
+  "PY": {
+    "aliases": [],
+    "area": 406752,
+    "borders": [
+      "AR",
+      "BO",
+      "BR"
+    ],
+    "capitals": [
+      "Asunción"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Paraguay",
+    "population": 6929153,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "QA": {
+    "aliases": [],
+    "area": 11586,
+    "borders": [
+      "SA"
+    ],
+    "capitals": [
+      "Doha"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Qatar",
+    "population": 3143491,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "RO": {
+    "aliases": [],
+    "area": 238391,
+    "borders": [
+      "BG",
+      "HU",
+      "MD",
+      "RS",
+      "UA"
+    ],
+    "capitals": [
+      "Bucharest"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Romania",
+    "population": 19055364,
+    "region": "Europe",
+    "subregion": "Southeast Europe"
+  },
+  "RS": {
+    "aliases": [],
+    "area": 88361,
+    "borders": [
+      "BA",
+      "BG",
+      "HR",
+      "HU",
+      "ME",
+      "MK",
+      "RO"
+    ],
+    "capitals": [
+      "Belgrade"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Serbia",
+    "population": 6586476,
+    "region": "Europe",
+    "subregion": "Southeast Europe"
+  },
+  "RU": {
+    "aliases": [
+      "Russian Federation"
+    ],
+    "area": 17098242,
+    "borders": [
+      "AZ",
+      "BY",
+      "CN",
+      "EE",
+      "FI",
+      "GE",
+      "KP",
+      "KZ",
+      "LT",
+      "LV",
+      "MN",
+      "NO",
+      "PL",
+      "UA"
+    ],
+    "capitals": [
+      "Moscow"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Russia",
+    "population": 143669648,
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  "RW": {
+    "aliases": [],
+    "area": 26338,
+    "borders": [
+      "BI",
+      "CD",
+      "TZ",
+      "UG"
+    ],
+    "capitals": [
+      "Kigali"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Rwanda",
+    "population": 14256567,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "SA": {
+    "aliases": [],
+    "area": 2149690,
+    "borders": [
+      "AE",
+      "IQ",
+      "JO",
+      "KW",
+      "OM",
+      "QA",
+      "YE"
+    ],
+    "capitals": [
+      "Riyadh"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Saudi Arabia",
+    "population": 35300280,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "SB": {
+    "aliases": [],
+    "area": 28896,
+    "borders": [],
+    "capitals": [
+      "Honiara"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Solomon Islands",
+    "population": 819198,
+    "region": "Oceania",
+    "subregion": "Melanesia"
+  },
+  "SC": {
+    "aliases": [],
+    "area": 452,
+    "borders": [],
+    "capitals": [
+      "Victoria"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Seychelles",
+    "population": 121354,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "SD": {
+    "aliases": [],
+    "area": 1886068,
+    "borders": [
+      "CF",
+      "EG",
+      "ER",
+      "ET",
+      "LY",
+      "SS",
+      "TD"
+    ],
+    "capitals": [
+      "Khartoum"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Sudan",
+    "population": 50448963,
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  "SE": {
+    "aliases": [],
+    "area": 450295,
+    "borders": [
+      "FI",
+      "NO"
+    ],
+    "capitals": [
+      "Stockholm"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Sweden",
+    "population": 10569709,
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  "SG": {
+    "aliases": [],
+    "area": 710,
+    "borders": [],
+    "capitals": [
+      "Singapore"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Singapore",
+    "population": 6036860,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "SI": {
+    "aliases": [],
+    "area": 20273,
+    "borders": [
+      "AT",
+      "HR",
+      "HU",
+      "IT"
+    ],
+    "capitals": [
+      "Ljubljana"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Slovenia",
+    "population": 2127400,
+    "region": "Europe",
+    "subregion": "Central Europe"
+  },
+  "SK": {
+    "aliases": [],
+    "area": 49037,
+    "borders": [
+      "AT",
+      "CZ",
+      "HU",
+      "PL",
+      "UA"
+    ],
+    "capitals": [
+      "Bratislava"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Slovakia",
+    "population": 5422069,
+    "region": "Europe",
+    "subregion": "Central Europe"
+  },
+  "SL": {
+    "aliases": [],
+    "area": 71740,
+    "borders": [
+      "GN",
+      "LR"
+    ],
+    "capitals": [
+      "Freetown"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Sierra Leone",
+    "population": 8642022,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "SM": {
+    "aliases": [],
+    "area": 61,
+    "borders": [
+      "IT"
+    ],
+    "capitals": [
+      "City of San Marino"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "San Marino",
+    "population": 33977,
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  "SN": {
+    "aliases": [],
+    "area": 196722,
+    "borders": [
+      "GM",
+      "GN",
+      "GW",
+      "ML",
+      "MR"
+    ],
+    "capitals": [
+      "Dakar"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Senegal",
+    "population": 18501984,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "SO": {
+    "aliases": [],
+    "area": 637657,
+    "borders": [
+      "DJ",
+      "ET",
+      "KE"
+    ],
+    "capitals": [
+      "Mogadishu"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Somalia",
+    "population": 19009151,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "SR": {
+    "aliases": [],
+    "area": 163820,
+    "borders": [
+      "BR",
+      "GY"
+    ],
+    "capitals": [
+      "Paramaribo"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Suriname",
+    "population": 634431,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "SS": {
+    "aliases": [],
+    "area": 619745,
+    "borders": [
+      "CD",
+      "CF",
+      "ET",
+      "KE",
+      "SD",
+      "UG"
+    ],
+    "capitals": [
+      "Juba"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "South Sudan",
+    "population": 11943408,
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  "ST": {
+    "aliases": [
+      "São Tomé and Príncipe"
+    ],
+    "area": 964,
+    "borders": [],
+    "capitals": [
+      "São Tomé"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Sao Tome and Principe",
+    "population": 235536,
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  "SV": {
+    "aliases": [],
+    "area": 21041,
+    "borders": [
+      "GT",
+      "HN"
+    ],
+    "capitals": [
+      "San Salvador"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "El Salvador",
+    "population": 6338193,
+    "region": "North America",
+    "subregion": "Central America"
+  },
+  "SY": {
+    "aliases": [],
+    "area": 185180,
+    "borders": [
+      "IL",
+      "IQ",
+      "JO",
+      "LB",
+      "TR"
+    ],
+    "capitals": [
+      "Damascus"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Syria",
+    "population": 24637063,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "SZ": {
+    "aliases": [
+      "Swaziland"
+    ],
+    "area": 17364,
+    "borders": [
+      "MZ",
+      "ZA"
+    ],
+    "capitals": [
+      "Lobamba",
+      "Mbabane"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Eswatini",
+    "population": 1242822,
+    "region": "Africa",
+    "subregion": "Southern Africa"
+  },
+  "TD": {
+    "aliases": [],
+    "area": 1284000,
+    "borders": [
+      "CF",
+      "CM",
+      "LY",
+      "NE",
+      "NG",
+      "SD"
+    ],
+    "capitals": [
+      "N'Djamena"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Chad",
+    "population": 20299123,
+    "region": "Africa",
+    "subregion": "Middle Africa"
+  },
+  "TG": {
+    "aliases": [],
+    "area": 56785,
+    "borders": [
+      "BF",
+      "BJ",
+      "GH"
+    ],
+    "capitals": [
+      "Lomé"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Togo",
+    "population": 8406558,
+    "region": "Africa",
+    "subregion": "Western Africa"
+  },
+  "TH": {
+    "aliases": [],
+    "area": 513120,
+    "borders": [
+      "KH",
+      "LA",
+      "MM",
+      "MY"
+    ],
+    "capitals": [
+      "Bangkok"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Thailand",
+    "population": 71668011,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "TJ": {
+    "aliases": [],
+    "area": 143100,
+    "borders": [
+      "AF",
+      "CN",
+      "KG",
+      "UZ"
+    ],
+    "capitals": [
+      "Dushanbe"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Tajikistan",
+    "population": 10590927,
+    "region": "Asia",
+    "subregion": "Central Asia"
+  },
+  "TL": {
+    "aliases": [
+      "East Timor"
+    ],
+    "area": 14874,
+    "borders": [
+      "ID"
+    ],
+    "capitals": [
+      "Dili"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Timor-Leste",
+    "population": 1400638,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "TM": {
+    "aliases": [],
+    "area": 488100,
+    "borders": [
+      "AF",
+      "IR",
+      "KZ",
+      "UZ"
+    ],
+    "capitals": [
+      "Ashgabat"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Turkmenistan",
+    "population": 7494498,
+    "region": "Asia",
+    "subregion": "Central Asia"
+  },
+  "TN": {
+    "aliases": [],
+    "area": 163610,
+    "borders": [
+      "DZ",
+      "LY"
+    ],
+    "capitals": [
+      "Tunis"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Tunisia",
+    "population": 12277109,
+    "region": "Africa",
+    "subregion": "Northern Africa"
+  },
+  "TO": {
+    "aliases": [],
+    "area": 747,
+    "borders": [],
+    "capitals": [
+      "Nuku'alofa"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Tonga",
+    "population": 104175,
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  "TR": {
+    "aliases": [
+      "Türkiye"
+    ],
+    "area": 783562,
+    "borders": [
+      "AM",
+      "AZ",
+      "BG",
+      "GE",
+      "GR",
+      "IQ",
+      "IR",
+      "SY"
+    ],
+    "capitals": [
+      "Ankara"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Turkey",
+    "population": 85518661,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "TT": {
+    "aliases": [],
+    "area": 5130,
+    "borders": [],
+    "capitals": [
+      "Port of Spain"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Trinidad and Tobago",
+    "population": 1368333,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "TV": {
+    "aliases": [],
+    "area": 26,
+    "borders": [],
+    "capitals": [
+      "Funafuti"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Tuvalu",
+    "population": 9646,
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  "TZ": {
+    "aliases": [],
+    "area": 945087,
+    "borders": [
+      "BI",
+      "CD",
+      "KE",
+      "MW",
+      "MZ",
+      "RW",
+      "UG",
+      "ZM"
+    ],
+    "capitals": [
+      "Dodoma"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Tanzania",
+    "population": 68560157,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "UA": {
+    "aliases": [],
+    "area": 603500,
+    "borders": [
+      "BY",
+      "HU",
+      "MD",
+      "PL",
+      "RO",
+      "RU",
+      "SK"
+    ],
+    "capitals": [
+      "Kyiv"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Ukraine",
+    "population": 37860221,
+    "region": "Europe",
+    "subregion": "Eastern Europe"
+  },
+  "UG": {
+    "aliases": [],
+    "area": 241550,
+    "borders": [
+      "CD",
+      "KE",
+      "RW",
+      "SS",
+      "TZ"
+    ],
+    "capitals": [
+      "Kampala"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Uganda",
+    "population": 50015092,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "US": {
+    "aliases": [
+      "US",
+      "USA",
+      "United States of America"
+    ],
+    "area": 9372610,
+    "borders": [
+      "CA",
+      "MX"
+    ],
+    "capitals": [
+      "Washington D.C."
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "United States",
+    "population": 340003797,
+    "region": "North America",
+    "subregion": "North America"
+  },
+  "UY": {
+    "aliases": [],
+    "area": 181034,
+    "borders": [
+      "AR",
+      "BR"
+    ],
+    "capitals": [
+      "Montevideo"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Uruguay",
+    "population": 3386588,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "UZ": {
+    "aliases": [],
+    "area": 447400,
+    "borders": [
+      "AF",
+      "KG",
+      "KZ",
+      "TJ",
+      "TM"
+    ],
+    "capitals": [
+      "Tashkent"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Uzbekistan",
+    "population": 36361859,
+    "region": "Asia",
+    "subregion": "Central Asia"
+  },
+  "VA": {
+    "aliases": [
+      "Holy See"
+    ],
+    "area": 0.44,
+    "borders": [
+      "IT"
+    ],
+    "capitals": [
+      "Vatican City"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Vatican City",
+    "population": 882,
+    "region": "Europe",
+    "subregion": "Southern Europe"
+  },
+  "VC": {
+    "aliases": [],
+    "area": 389,
+    "borders": [],
+    "capitals": [
+      "Kingstown"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Saint Vincent and the Grenadines",
+    "population": 100616,
+    "region": "North America",
+    "subregion": "Caribbean"
+  },
+  "VE": {
+    "aliases": [],
+    "area": 916445,
+    "borders": [
+      "BR",
+      "CO",
+      "GY"
+    ],
+    "capitals": [
+      "Caracas"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Venezuela",
+    "population": 28405543,
+    "region": "South America",
+    "subregion": "South America"
+  },
+  "VN": {
+    "aliases": [
+      "Viet Nam"
+    ],
+    "area": 331212,
+    "borders": [
+      "CN",
+      "KH",
+      "LA"
+    ],
+    "capitals": [
+      "Hanoi"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Vietnam",
+    "population": 100987686,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia"
+  },
+  "VU": {
+    "aliases": [],
+    "area": 12189,
+    "borders": [],
+    "capitals": [
+      "Port Vila"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Vanuatu",
+    "population": 327777,
+    "region": "Oceania",
+    "subregion": "Melanesia"
+  },
+  "WS": {
+    "aliases": [],
+    "area": 2842,
+    "borders": [],
+    "capitals": [
+      "Apia"
+    ],
+    "coastal": true,
+    "island": true,
+    "name": "Samoa",
+    "population": 218019,
+    "region": "Oceania",
+    "subregion": "Polynesia"
+  },
+  "YE": {
+    "aliases": [],
+    "area": 527968,
+    "borders": [
+      "OM",
+      "SA"
+    ],
+    "capitals": [
+      "Sana'a"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "Yemen",
+    "population": 40583164,
+    "region": "Asia",
+    "subregion": "Western Asia"
+  },
+  "ZA": {
+    "aliases": [],
+    "area": 1221037,
+    "borders": [
+      "BW",
+      "LS",
+      "MZ",
+      "NA",
+      "SZ",
+      "ZW"
+    ],
+    "capitals": [
+      "Pretoria",
+      "Bloemfontein",
+      "Cape Town"
+    ],
+    "coastal": true,
+    "island": false,
+    "name": "South Africa",
+    "population": 64007187,
+    "region": "Africa",
+    "subregion": "Southern Africa"
+  },
+  "ZM": {
+    "aliases": [],
+    "area": 752612,
+    "borders": [
+      "AO",
+      "BW",
+      "CD",
+      "MW",
+      "MZ",
+      "NA",
+      "TZ",
+      "ZW"
+    ],
+    "capitals": [
+      "Lusaka"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Zambia",
+    "population": 21314956,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  },
+  "ZW": {
+    "aliases": [],
+    "area": 390757,
+    "borders": [
+      "BW",
+      "MZ",
+      "ZA",
+      "ZM"
+    ],
+    "capitals": [
+      "Harare"
+    ],
+    "coastal": false,
+    "island": false,
+    "name": "Zimbabwe",
+    "population": 16634373,
+    "region": "Africa",
+    "subregion": "Eastern Africa"
+  }
+}

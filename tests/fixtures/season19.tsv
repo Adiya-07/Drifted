@@ -1,0 +1,201 @@
+question	kind	guess
+casual-clothing	valid	raincoat
+casual-clothing	valid	hoodie
+casual-clothing	valid	salwar kameez
+casual-clothing	invalid	fabric softener
+casual-drinks	valid	lime soda
+casual-drinks	valid	rose milk
+casual-drinks	valid	filter kaapi
+casual-drinks	invalid	whiskey
+casual-film-crew	valid	cinematographer
+casual-film-crew	valid	stunt double
+casual-film-crew	valid	sound designer
+casual-film-crew	invalid	box office revenue
+casual-film-genres	valid	romcom
+casual-film-genres	valid	psychological thriller
+casual-film-genres	valid	biopic
+casual-film-genres	invalid	movie theatre
+casual-flowers	valid	marigold
+casual-flowers	valid	bougainvillea
+casual-flowers	valid	chrysanthemum
+casual-flowers	invalid	flower vase
+casual-footwear-types	valid	flip flops
+casual-footwear-types	valid	gumboots
+casual-footwear-types	valid	loafers
+casual-footwear-types	invalid	footprint
+casual-fruits	valid	custard apple
+casual-fruits	valid	dragonfruit
+casual-fruits	valid	sweet lime
+casual-fruits	invalid	apple pie
+casual-instruments	valid	mouth organ
+casual-instruments	valid	bass guitar
+casual-instruments	valid	ukulele
+casual-instruments	invalid	instrument case
+casual-kitchen	valid	pressure cooker
+casual-kitchen	valid	mixie
+casual-kitchen	valid	dosa tawa
+casual-kitchen	invalid	kitchen wall
+casual-pets	valid	budgie
+casual-pets	valid	guinea pig
+casual-pets	valid	love birds
+casual-pets	invalid	pet shampoo
+casual-sports	valid	table tennis
+casual-sports	valid	kho kho
+casual-sports	valid	pole vault
+casual-stationery-items	valid	sharpener
+casual-stationery-items	valid	sketch pen
+casual-stationery-items	valid	correction tape
+casual-stationery-items	invalid	bus shelter
+casual-vegetables	valid	cauliflower
+casual-vegetables	valid	drumstick
+casual-vegetables	valid	ridge gourd
+casual-vegetables	invalid	potato chips
+casual-vehicles	valid	auto rickshaw
+casual-vehicles	valid	school bus
+casual-vehicles	valid	tipper truck
+casual-vehicles	invalid	traffic signal
+p4-bags	valid	sling bag
+p4-bags	valid	tote bag
+p4-bags	valid	duffle bag
+p4-bags	invalid	bag of tricks
+p4-birds	valid	sparrow
+p4-birds	valid	kingfisher
+p4-birds	valid	myna
+p4-birds	invalid	flying squirrel
+p4-board-games	valid	carrom
+p4-board-games	valid	snakes and ladders
+p4-board-games	valid	checkers
+p4-breads	valid	pita bread
+p4-breads	valid	baguette
+p4-breads	valid	sourdough
+p4-breads	invalid	bread knife
+p4-cleaning	valid	broomstick
+p4-cleaning	valid	vacuum cleaner
+p4-cleaning	valid	scrubbing brush
+p4-cleaning	invalid	dust storm
+p4-dairy	valid	curd
+p4-dairy	valid	buttermilk
+p4-dairy	valid	ghee
+p4-dairy	invalid	oat milk
+p4-dog-breeds	valid	indian spitz
+p4-dog-breeds	valid	shih tzu
+p4-dog-breeds	valid	dachshund
+p4-egg-dishes	valid	egg bhurji
+p4-egg-dishes	valid	poached egg
+p4-egg-dishes	valid	egg curry
+p4-egg-dishes	invalid	egg carton
+p4-furniture	valid	bookshelf
+p4-furniture	valid	bedside table
+p4-furniture	valid	rocking chair
+p4-furniture	invalid	floor paint
+p4-game-genres	valid	first person shooter
+p4-game-genres	valid	battle royale
+p4-game-genres	valid	role playing game
+p4-game-genres	invalid	gaming keyboard
+p4-grooming	valid	hairbrush
+p4-grooming	valid	beard trimmer
+p4-grooming	valid	nail cutter
+p4-grooming	invalid	traffic cone
+p4-hand-tools	valid	spanner
+p4-hand-tools	valid	allen key
+p4-hand-tools	valid	pliers
+p4-hand-tools	invalid	repair manual
+p4-headwear	valid	helmet
+p4-headwear	valid	turban
+p4-headwear	valid	beanie
+p4-headwear	invalid	headache
+p4-ice-cream	valid	butterscotch
+p4-ice-cream	valid	tender coconut
+p4-ice-cream	valid	cookies and cream
+p4-ice-cream	invalid	ice cream scoop
+p4-insects	valid	dragonfly
+p4-insects	valid	grasshopper
+p4-insects	valid	cockroach
+p4-jewellery	valid	anklet
+p4-jewellery	valid	nose ring
+p4-jewellery	valid	bangle
+p4-jewellery	invalid	jewellery shop
+p4-marine-animals	valid	starfish
+p4-marine-animals	valid	sea turtle
+p4-marine-animals	invalid	desert camel
+p4-music-genres	valid	heavy metal
+p4-music-genres	valid	classical music
+p4-music-genres	valid	k pop
+p4-music-genres	invalid	music stand
+p4-nuts-seeds	valid	pistachio
+p4-nuts-seeds	valid	sunflower seeds
+p4-nuts-seeds	valid	chia seeds
+p4-nuts-seeds	invalid	seed packet
+p4-reptiles	valid	monitor lizard
+p4-reptiles	valid	chameleon
+p4-reptiles	valid	alligator
+p4-reptiles	invalid	salamander
+p4-rice-dishes	valid	pulao
+p4-rice-dishes	valid	risotto
+p4-rice-dishes	invalid	rice cooker
+p4-sauces	valid	soy sauce
+p4-sauces	valid	tomato sauce
+p4-sauces	valid	chilli sauce
+p4-sauces	invalid	sauce pan
+p4-trees	valid	mango tree
+p4-trees	valid	neem
+p4-trees	valid	coconut tree
+p4-trees	invalid	family tree
+p4-wild-mammals	valid	elephant
+p4-wild-mammals	valid	leopard
+p4-wild-mammals	valid	giraffe
+p4-wild-mammals	invalid	komodo dragon
+p6-jobs	valid	software engineer
+p6-jobs	valid	plumber
+p6-jobs	valid	chartered accountant
+p6-jobs	invalid	monthly salary
+casual-clothing	valid	denim jacket
+casual-drinks	valid	badam milk
+casual-film-crew	valid	gaffer
+casual-film-genres	valid	slasher
+casual-flowers	valid	lotus
+casual-footwear-types	valid	crocs
+casual-fruits	valid	pomegranate
+casual-kitchen	valid	garlic press
+casual-asia	valid	vietnam
+casual-europe	valid	belgium
+p4-africa	valid	morocco
+p4-card-games	valid	rummy
+p4-fish	valid	mackerel
+p4-gemstones	valid	emerald
+p4-north-america	valid	cuba
+p4-pulses	valid	chickpeas
+p4-tv-genres	valid	reality show
+p5-elements	valid	silver
+p5-trousers-shorts	valid	bell bottoms
+p6-cheeses	valid	parmesan
+p6-containers	valid	mason jar
+p6-household-appliances	valid	electric kettle
+p6-human-bones	valid	collarbone
+p6-pasta-shapes	valid	macaroni
+p6-sports-equipment	valid	cricket bat
+p6-toys	valid	toy truck
+p7-cakes	valid	red velvet
+p7-fabrics	valid	denim
+p7-paper	valid	tracing paper
+p7-rooms	valid	study room
+casual-asia	invalid	lisbon
+casual-spices-herbs	valid	dried oregano
+p4-north-america	invalid	colombia
+p4-tv-genres	invalid	remote control
+p5-trousers-shorts	invalid	baseball hat
+p6-containers	invalid	shipping fee
+p6-human-bones	invalid	bicep
+p6-sports-equipment	invalid	offside rule
+p7-cakes	invalid	cake stand
+casual-asia	valid	philippines
+casual-europe	valid	portugal
+p4-africa	valid	zimbabwe
+p4-card-games	valid	blackjack
+p4-fish	valid	sardine
+p4-gemstones	valid	sapphire
+p4-north-america	valid	haiti
+p4-pulses	valid	black eyed peas
+p4-tv-genres	valid	news bulletin
+p5-elements	valid	potassium
+p5-trousers-shorts	valid	joggers

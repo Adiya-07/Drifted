@@ -1,0 +1,593 @@
+{
+  "culture-mosques": {
+    "Kabuli Bagh Mosque Panipat": "kodi"
+  },
+  "global-geo-us-states": {
+    "Alaska": "familiar",
+    "Arkansas": "deep_cut",
+    "California": "common",
+    "Delaware": "deep_cut",
+    "Florida": "common",
+    "Georgia": "familiar",
+    "Hawaii": "familiar",
+    "Idaho": "deep_cut",
+    "Illinois": "familiar",
+    "Iowa": "deep_cut",
+    "Kansas": "deep_cut",
+    "Maine": "deep_cut",
+    "Massachusetts": "familiar",
+    "Montana": "deep_cut",
+    "Nevada": "familiar",
+    "New Hampshire": "kodi",
+    "New Jersey": "familiar",
+    "New York": "common",
+    "North Dakota": "deep_cut",
+    "Ohio": "familiar",
+    "Pennsylvania": "familiar",
+    "Rhode Island": "kodi",
+    "South Dakota": "deep_cut",
+    "Texas": "common",
+    "Vermont": "kodi",
+    "Washington": "familiar",
+    "Wyoming": "kodi"
+  },
+  "india-airports": {
+    "Chennai International Airport": "common",
+    "Coimbatore International Airport": "familiar",
+    "Guwahati Airport": "familiar",
+    "Indira Gandhi International Airport": "common",
+    "Jorhat Airport": "deep_cut",
+    "Madurai Airport": "familiar",
+    "Silchar Airport": "deep_cut",
+    "Srinagar International Airport": "familiar",
+    "Vellore Airport": "kodi"
+  },
+  "india-assam-food": {
+    "Khaar": "common",
+    "Lai xaak gahori": "kodi",
+    "Masor tenga": "common",
+    "Momos": "familiar",
+    "Ou khatta": "deep_cut",
+    "Paror mangxo": "deep_cut",
+    "Pitha": "familiar"
+  },
+  "india-bays-gulfs": {
+    "Aguada Bay": "familiar",
+    "Anderson Bay": "deep_cut",
+    "Back Bay": "familiar",
+    "Bay of Bengal": "common",
+    "Talang Mu": "kodi"
+  },
+  "india-bengal-food": {
+    "Chhana motorshutir chop": "kodi",
+    "Jolbhora": "deep_cut",
+    "Kolkata biryani": "familiar",
+    "Luchi": "familiar",
+    "Mihidana": "deep_cut",
+    "Mishti doi": "familiar",
+    "Rasgulla": "common",
+    "Sandesh": "common"
+  },
+  "india-bihar-food": {
+    "Belgrami": "kodi",
+    "Khaja": "familiar",
+    "Khubi ka lai": "deep_cut",
+    "Litti chokha": "common",
+    "Thekua": "familiar"
+  },
+  "india-bridges": {
+    "Ajog Tad Rope Bridge": "kodi",
+    "Atal Setu": "common",
+    "Bogibeel Bridge": "familiar",
+    "Digha-Sonpur Bridge": "deep_cut",
+    "Howrah Bridge": "common"
+  },
+  "india-canals": {
+    "Adagurukatte Canal": "kodi",
+    "Indira Gandhi Canal": "common",
+    "Upper Ganga Canal": "common",
+    "Vedaranniyam Canal": "deep_cut",
+    "Western Yamuna Canal": "familiar"
+  },
+  "india-caves": {
+    "Ajanta Caves": "common",
+    "Amarnath Cave": "familiar",
+    "Aurangabad Caves": "familiar",
+    "Ellora Caves": "common",
+    "Sonbhandar Cave": "deep_cut",
+    "Tilaksendur Caves": "kodi"
+  },
+  "india-chicken-dishes": {
+    "Butter chicken": "common",
+    "Chicken 65": "familiar",
+    "Chicken biryani": "common",
+    "Chicken xacuti": "deep_cut",
+    "Kundapura koli saaru": "kodi",
+    "Tandoori chicken": "familiar"
+  },
+  "india-coastal-points": {
+    "Badchidhar Point": "kodi",
+    "Bandra Point": "familiar",
+    "Point Calimere": "common",
+    "Waltair Point": "deep_cut",
+    "Worli Point": "familiar"
+  },
+  "india-coconut-dishes": {
+    "Appam": "familiar",
+    "Avial": "familiar",
+    "Coconut rice": "common",
+    "Enduri Pitha": "kodi",
+    "Olan": "deep_cut"
+  },
+  "india-dams": {
+    "Bhavanisagar Dam": "familiar",
+    "Karjan Dam": "deep_cut",
+    "Mettur Dam": "common",
+    "Sardar Sarovar Dam": "common",
+    "Srisailam Dam": "familiar",
+    "Viyyam Dam": "kodi"
+  },
+  "india-districts": {
+    "Aizawl": "familiar",
+    "Ajmer": "familiar",
+    "Almora": "deep_cut",
+    "Chennai": "common",
+    "Coimbatore": "common",
+    "Madurai": "common",
+    "Salem": "familiar",
+    "Yadadri Bhuvanagiri": "kodi",
+    "Yadgir": "deep_cut"
+  },
+  "india-films-documentary": {
+    "The Elephant Whisperers": "common",
+    "Waterschool": "kodi"
+  },
+  "india-films-marathi": {
+    "Lata Bhagwan Kare": "kodi",
+    "Ved": "common"
+  },
+  "india-films-tamil": {
+    "Enthiran": "common",
+    "Jailer": "common",
+    "Leo": "common",
+    "Vikram": "common"
+  },
+  "india-fish-dishes": {
+    "Fish biryani": "common",
+    "Fish moilee": "familiar",
+    "Kullu trout": "deep_cut",
+    "Tungtap": "kodi"
+  },
+  "india-glaciers": {
+    "Bathral Glacier": "kodi",
+    "Gangotri Glacier": "common",
+    "Pindari Glacier": "familiar",
+    "Siachen Glacier": "common",
+    "Zemu Glacier": "deep_cut"
+  },
+  "india-goa-food": {
+    "Alsandyanche tonakh": "kodi",
+    "Bebinca": "familiar",
+    "Khatkatem": "deep_cut",
+    "Kismur": "deep_cut",
+    "Pork vindaloo": "common",
+    "Xacuti": "familiar"
+  },
+  "india-gujarat-food": {
+    "Dhokla": "common",
+    "Fafda": "familiar",
+    "Khaman": "familiar",
+    "Khandvi": "familiar",
+    "Khichu": "deep_cut",
+    "Lashkari tomato bhajiya": "kodi",
+    "Ponk": "deep_cut",
+    "Thepla": "familiar"
+  },
+  "india-himachal-food": {
+    "Chha gosht": "deep_cut",
+    "Madra": "familiar",
+    "Momos": "familiar",
+    "Siddu": "common",
+    "Teliya mah": "kodi",
+    "Thukpa": "familiar"
+  },
+  "india-islands": {
+    "Agatti Island": "familiar",
+    "Kalijai Island": "deep_cut",
+    "Kavaratti Island": "common",
+    "Van Tivu": "kodi",
+    "Viper Island": "familiar"
+  },
+  "india-jaggery-sweets": {
+    "Athirasam": "common",
+    "Godachi sanna": "kodi",
+    "Poornalu": "familiar",
+    "Til pitha": "deep_cut"
+  },
+  "india-karnataka-food": {
+    "Bisi bele bath": "common",
+    "Goli baje": "deep_cut",
+    "Kalees ankiti": "kodi",
+    "Mysore masala dosa": "familiar",
+    "Mysore pak": "common",
+    "Neer dosa": "familiar",
+    "Patrode": "deep_cut",
+    "Ragi mudde": "familiar"
+  },
+  "india-kashmir-food": {
+    "Daeni phoul": "kodi",
+    "Dum aloo": "familiar",
+    "Kashmiri pulao": "familiar",
+    "Modur pulao": "deep_cut",
+    "Rogan josh": "common"
+  },
+  "india-kerala-food": {
+    "Appam": "common",
+    "Avial": "familiar",
+    "Banana chips": "familiar",
+    "Idiyappam": "familiar",
+    "Inji curry": "deep_cut",
+    "Malabar parotta": "familiar",
+    "Olan": "deep_cut",
+    "Puttu": "common",
+    "Sharkara upperi": "kodi"
+  },
+  "india-lakes": {
+    "Chilika Lake": "common",
+    "Dal Lake": "common",
+    "Loktak Lake": "familiar",
+    "Manasbal Lake": "deep_cut",
+    "Udai Kalan Sagar": "kodi",
+    "Wular Lake": "familiar"
+  },
+  "india-lentil-dishes": {
+    "Arisi paruppu sadam": "deep_cut",
+    "Dal makhani": "common",
+    "Dosa": "familiar",
+    "Idli": "familiar",
+    "Rajma": "familiar",
+    "Sambar": "common",
+    "Thavala adai": "kodi"
+  },
+  "india-lifestyle-ecommerce": {
+    "Ecoyaan": "kodi",
+    "Myntra": "common",
+    "Nykaa": "common",
+    "Snapdeal": "common"
+  },
+  "india-lifestyle-engineering-college": {
+    "Anna University": "common",
+    "L B S Institute of Technology for Women": "kodi",
+    "Vellore Institute of Technology": "common"
+  },
+  "india-lifestyle-food-industry": {
+    "Britannia Industries": "common",
+    "Haldiram's": "common",
+    "MRK Foods": "kodi"
+  },
+  "india-lifestyle-hospital": {
+    "Minto Eye Hospital": "kodi"
+  },
+  "india-lifestyle-law-school": {
+    "Central University of Orissa School of Laws": "kodi"
+  },
+  "india-lifestyle-mall": {
+    "Alsa Mall": "rare"
+  },
+  "india-lifestyle-movie-theater": {
+    "Mekala Talkies": "kodi"
+  },
+  "india-lifestyle-online-marketplace": {
+    "Adwitiya.store": "kodi",
+    "Amazon.in": "common",
+    "Banjara Bazaar": "rare",
+    "Pepperfry.com": "familiar"
+  },
+  "india-lifestyle-pharmaceutical": {
+    "Bliss GVS Pharma": "kodi",
+    "Cipla": "common",
+    "Sun Pharmaceutical": "common"
+  },
+  "india-lifestyle-public-library": {
+    "Anna Centenary Library": "common",
+    "Kameshy Rural Library": "kodi"
+  },
+  "india-lifestyle-publisher": {
+    "Amar Chitra Katha": "common",
+    "Pragjyotish Granthasala": "kodi"
+  },
+  "india-lifestyle-radio-network": {
+    "Radio Current": "kodi",
+    "Radio Mirchi": "common"
+  },
+  "india-lifestyle-radio-station": {
+    "All India Radio": "common",
+    "Radio Kashmir": "kodi"
+  },
+  "india-lifestyle-restaurant-hq": {
+    "1.5 Degree": "kodi",
+    "Saravanaa Bhavan": "common"
+  },
+  "india-lifestyle-software": {
+    "Dhruva Interactive": "rare",
+    "Infosys": "common",
+    "LogicBoxes": "kodi",
+    "Tata Consultancy Services": "common",
+    "Wipro": "common"
+  },
+  "india-lifestyle-textile": {
+    "Raymond Ltd": "common",
+    "XSTOK": "kodi"
+  },
+  "india-lighthouses": {
+    "Aguada Lighthouse": "familiar",
+    "Alleppey Lighthouse": "familiar",
+    "Chennai Lighthouse": "common",
+    "Coringa Lighthouse": "deep_cut",
+    "Wagapur Lighthouse": "kodi"
+  },
+  "india-maharashtra-food": {
+    "Matka roti": "kodi",
+    "Misal pav": "familiar",
+    "Modak": "familiar",
+    "Patodi": "deep_cut",
+    "Pav bhaji": "familiar",
+    "Vada pav": "common"
+  },
+  "india-milk-sweets": {
+    "Barfi": "familiar",
+    "Ghari": "deep_cut",
+    "Gulab jamun": "common",
+    "Kheer": "common",
+    "Khiramohana": "kodi",
+    "Kulfi": "familiar",
+    "Ras malai": "familiar"
+  },
+  "india-mountain-passes": {
+    "Aujhi Ghati": "kodi",
+    "Bumla Pass": "familiar",
+    "Pin-Parvati Pass": "deep_cut",
+    "Rohtang La": "common"
+  },
+  "india-mountain-ranges": {
+    "Aravalli Range": "familiar",
+    "Eastern Ghats": "familiar",
+    "Himalayas": "common",
+    "Pir Panjal Range": "deep_cut",
+    "Satpura Range": "familiar",
+    "Someshwar Range": "kodi",
+    "Vindhya Range": "familiar",
+    "Western Ghats": "common"
+  },
+  "india-mountains": {
+    "Agastya Malai": "deep_cut",
+    "Alakjhari Pahar": "kodi",
+    "Anai Mudi": "familiar",
+    "Chembra Peak": "deep_cut",
+    "Guru Shikhar": "familiar",
+    "Kanchenjunga": "common",
+    "Nanda Devi": "common"
+  },
+  "india-music-composer-hindi": {
+    "A. R. Rahman": "common",
+    "Arijit Singh": "common",
+    "Ilaiyaraaja": "common"
+  },
+  "india-music-composer-kannada": {
+    "A. R. Rahman": "common",
+    "Ilaiyaraaja": "common",
+    "S. P. Balasubrahmanyam": "common"
+  },
+  "india-music-composer-malayalam": {
+    "A. R. Rahman": "common",
+    "Ilaiyaraaja": "common"
+  },
+  "india-music-composer-marathi": {
+    "Ilaiyaraaja": "common"
+  },
+  "india-music-composer-punjabi": {
+    "A. R. Rahman": "common"
+  },
+  "india-music-composer-tamil": {
+    "A. R. Rahman": "common",
+    "Anirudh Ravichander": "common",
+    "Ilaiyaraaja": "common",
+    "S. P. Balasubrahmanyam": "common"
+  },
+  "india-music-composer-telugu": {
+    "Anirudh Ravichander": "common",
+    "Ilaiyaraaja": "common",
+    "S. P. Balasubrahmanyam": "common"
+  },
+  "india-music-genre-carnatic": {
+    "A. R. Rahman": "common",
+    "Anirudh Ravichander": "common",
+    "S. P. Balasubrahmanyam": "common",
+    "Shreya Ghoshal": "common"
+  },
+  "india-music-genre-hindustani-classical": {
+    "Lata Mangeshkar": "common",
+    "S. P. Balasubrahmanyam": "common",
+    "Shreya Ghoshal": "common"
+  },
+  "india-music-genre-hip-hop": {
+    "ELFA": "kodi",
+    "Hanumankind": "common",
+    "Paal Dabba": "deep_cut",
+    "Yo Yo Honey Singh": "common"
+  },
+  "india-music-genre-indian-pop": {
+    "Arijit Singh": "common"
+  },
+  "india-music-occupation-composer": {
+    "A. R. Rahman": "common",
+    "Ilaiyaraaja": "common",
+    "S. P. Balasubrahmanyam": "common",
+    "Shreya Ghoshal": "common"
+  },
+  "india-music-occupation-playback-singer": {
+    "Anirudh Ravichander": "common",
+    "Arijit Singh": "common",
+    "Lata Mangeshkar": "common",
+    "S. P. Balasubrahmanyam": "common"
+  },
+  "india-music-occupation-rapper": {
+    "Paal Dabba": "deep_cut"
+  },
+  "india-music-player-flute": {
+    "A. R. Rahman": "common"
+  },
+  "india-music-player-guitar": {
+    "A. R. Rahman": "common"
+  },
+  "india-music-player-piano": {
+    "A. R. Rahman": "common"
+  },
+  "india-music-player-sitar": {
+    "A. R. Rahman": "common"
+  },
+  "india-music-record-label": {
+    "T-Series": "common",
+    "Zed X Studio": "kodi"
+  },
+  "india-music-singer": {
+    "A. R. Rahman": "common",
+    "Arijit Singh": "common",
+    "Ilaiyaraaja": "common",
+    "Lata Mangeshkar": "common",
+    "S. P. Balasubrahmanyam": "common",
+    "Shreya Ghoshal": "common"
+  },
+  "india-music-song-malayalam": {
+    "Kaate Nalla Kaate": "familiar",
+    "Pennale Pennale": "common",
+    "Priyamezhumhen": "kodi",
+    "Vaidooryakhanikal": "deep_cut"
+  },
+  "india-odisha-food": {
+    "Chhena poda": "common",
+    "Dalma": "familiar",
+    "Enduri pitha": "deep_cut",
+    "Pakhala bhata": "familiar",
+    "Sijha manda": "kodi"
+  },
+  "india-plateaus": {
+    "Bhelki Dadar": "kodi",
+    "Chota Nagpur Plateau": "familiar",
+    "Deccan": "common",
+    "Toranmal Plateau": "deep_cut"
+  },
+  "india-ports": {
+    "Chennai Port": "common",
+    "Cochin Port": "common",
+    "Deendayal Port": "familiar",
+    "Jawaharlal Nehru Port": "familiar",
+    "Salaya Harbour": "kodi",
+    "Sewri Port": "deep_cut"
+  },
+  "india-potato-dishes": {
+    "Aloo gobi": "common",
+    "Aloo paratha": "common",
+    "Alu phing sha": "kodi",
+    "Alu tikki": "familiar",
+    "Dahibara Aludam": "deep_cut"
+  },
+  "india-punjab-food": {
+    "Butter chicken": "common",
+    "Chole bhature": "common",
+    "Dal makhani": "familiar",
+    "Makki di roti": "familiar",
+    "Mutton chaap": "kodi",
+    "Pinni": "deep_cut",
+    "Sarson da saag": "familiar"
+  },
+  "india-railway-stations": {
+    "Ajni railway station": "deep_cut",
+    "Allur Road Railway Station": "kodi",
+    "Chhatrapati Shivaji Maharaj Terminus": "common",
+    "Mangalore Junction Railway Station": "familiar",
+    "Mumbai Central Railway Station": "common"
+  },
+  "india-rajasthan-food": {
+    "Dal baati churma": "common",
+    "Gatte ki khichdi": "kodi",
+    "Ghevar": "familiar",
+    "Laal maas": "familiar",
+    "Safed maas": "deep_cut"
+  },
+  "india-reservoirs": {
+    "Ana Sagar": "deep_cut",
+    "Badanallah Reservoir": "kodi",
+    "Govind Sagar": "familiar",
+    "Stanley Reservoir": "familiar",
+    "Tehri Reservoir": "common"
+  },
+  "india-rice-flour-dishes": {
+    "Anarsa": "deep_cut",
+    "Appam": "familiar",
+    "Idiyappam": "common",
+    "Ottupathal": "kodi",
+    "Puttu": "familiar"
+  },
+  "india-street-food": {
+    "Bhel puri": "familiar",
+    "Bun parotta": "deep_cut",
+    "Dabeli": "deep_cut",
+    "Dosa": "familiar",
+    "Kaalan": "deep_cut",
+    "Khopra patties": "kodi",
+    "Momos": "familiar",
+    "Pani puri": "common",
+    "Pav bhaji": "familiar",
+    "Samosa": "common",
+    "Vada pav": "familiar",
+    "Varhadi aloo bonda": "kodi"
+  },
+  "india-tamil-food": {
+    "Akkaravadisal": "kodi",
+    "Arisi paruppu sadam": "deep_cut",
+    "Dosa": "common",
+    "Idli": "common",
+    "Maasi thuvayal": "kodi",
+    "Parotta": "familiar",
+    "Rasam": "familiar",
+    "Thayir sadam": "familiar",
+    "Vazhaipoo vada": "deep_cut",
+    "Ven pongal": "familiar"
+  },
+  "india-telangana-food": {
+    "Haleem": "familiar",
+    "Hyderabadi biryani": "common",
+    "Osmania biscuits": "familiar",
+    "Sakinalu": "deep_cut",
+    "Sarva pindi": "kodi"
+  },
+  "india-traditional-drinks": {
+    "Filter coffee": "familiar",
+    "Jigarthanda": "deep_cut",
+    "Lassi": "common",
+    "Masala chai": "common",
+    "Nimbu pani": "familiar",
+    "Panakam": "deep_cut",
+    "Paruthi paal": "kodi"
+  },
+  "india-valleys": {
+    "Assam Valley": "familiar",
+    "Bod Bangas": "kodi",
+    "Kullu Valley": "common",
+    "Nubra Valley": "familiar",
+    "Pin Valley": "deep_cut"
+  },
+  "india-waterfalls": {
+    "Chitrakote Falls": "familiar",
+    "Dudhsagar Falls": "common",
+    "Jog Falls": "common",
+    "Nohkalikai Falls": "familiar",
+    "Tambdi Surla Falls": "deep_cut",
+    "Tre Chho Falls": "kodi"
+  },
+  "p41-south-singers": {
+    "Asal Kolaar": "deep_cut",
+    "Paal Dabba": "deep_cut"
+  }
+}

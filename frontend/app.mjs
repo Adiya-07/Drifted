@@ -1,8 +1,9 @@
+import "./compat.mjs";
 import {fmt,zoneOf,metres,summary,receiptView,shareText,profileMarkup,remainingMilliseconds,promptProgress,driftWordPose,TIERS,diveHighlights} from "./result.mjs";
 import {createOcean,depthDuration} from "./ocean.mjs";
 import {createSound,rewardCue} from "./sound.mjs";
 import {paintEmblem} from "./emblems.mjs";
-import {createJournal,SPECIMENS,GROUPS} from "./journal.mjs";
+import {createJournal,nextGoal,SPECIMENS,GROUPS} from "./journal.mjs";
 import {paintSpecimen} from "./specimens.mjs";
 
 const $=id=>document.getElementById(id);
@@ -47,11 +48,20 @@ async function api(path,{method="GET",body,auth=true}={}){
 }
 async function guest(){if(!S.token){const r=await api("/session",{method:"POST",body:{},auth:false});storeToken(r.token)}}
 function closeMenu(focus=false){$("menu-panel").hidden=true;$("menu-toggle").setAttribute("aria-expanded","false");$("menu-toggle").setAttribute("aria-label","Open navigation");if(focus)$("menu-toggle").focus()}
-function show(screen){closeMenu();$("surface-menu").hidden=!["intro","end"].includes(screen);if(screen!=="reveal"){$("stage").setAttribute("data-pressure","none");$("stage").setAttribute("data-trench-gather","none")}if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history","archive","explore","pass"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history","archive","explore","pass"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
+const activeDive=screen=>["play","reveal","pass"].includes(screen);
+function show(screen){closeMenu();if(!activeDive(screen)&&$("exit-dialog").open)$("exit-dialog").close();$("leave-dive").hidden=!activeDive(screen);$("surface-menu").hidden=!["intro","end"].includes(screen);if(screen!=="reveal"){$("stage").setAttribute("data-pressure","none");$("stage").setAttribute("data-trench-gather","none")}if(S.screen!==screen){S.screen=screen;window.scrollTo(0,0)}$("stage").setAttribute("data-screen",screen);$("top").hidden=["intro","journal","history","archive","explore","pass"].includes(screen);$("progress-hud").hidden=!(screen==="play"||screen==="reveal");for(const id of ["intro","play","reveal","end","journal","history","archive","explore","pass"])$("s-"+id).hidden=id!==screen;ocean.setScreen(screen)}
 function notice(text="",retry=null){S.retry=retry;$("notice").hidden=!text;$("notice-text").textContent=text;$("retry").hidden=!retry}
 function hint(text="",err=false){
   $("hint").textContent=text;$("hint").classList.toggle("err",err);
   $("correction-panel").hidden=!text;
+  $("correction-panel").scrollTop=0;
+  if(text&&$("stage").getAttribute("data-keyboard")==="open"){
+    // Wait until candidate buttons and the report link have been inserted.
+    queueMicrotask(()=>{
+      const stage=$("stage");
+      if(S.screen==="play"&&!$("correction-panel").hidden)stage.scrollTop=stage.scrollHeight;
+    });
+  }
 }
 function clearAnswer(clear=true){$("sub").textContent="Drop it";S.report=null;$("report").hidden=true;$("suggestions").replaceChildren();$("correction-from").hidden=true;$("correction-from").textContent="";hint();if(clear)$("ans").value=""}
 function remaining(){
@@ -63,7 +73,7 @@ function controls(){
   for(const id of ["ans","sub","skip","report"])$(id).disabled=!active;
   for(const btn of $("suggestions").children)btn.disabled=!active;
   $("go").disabled=S.busy||!S.daily;$("practice").disabled=S.busy||!S.daily;
-  $("again").disabled=S.busy;$("home").disabled=["play","reveal"].includes(S.screen)||S.busy;$("back").disabled=S.busy;$("next").disabled=S.busy||!S.pending?.ready;
+  $("again").disabled=S.busy;$("home").disabled=S.busy;$("leave-dive").disabled=S.busy;$("leave-pass").disabled=S.busy;$("exit-confirm").disabled=S.busy;$("back").disabled=S.busy;$("next").disabled=S.busy||!S.pending?.ready;
   for(const id of ["journal-open","journal-from-end","journal-back","history-open","history-from-end","history-back","history-more","archive-open","archive-from-end","archive-back","archive-more","archive-date","archive-play-date"])$(id).disabled=S.busy;
   for(const button of $("archive-list").children)button.disabled=S.busy;
   $("archive-play-date").disabled=S.busy||!S.archiveBounds?.latest_date;
@@ -81,7 +91,7 @@ async function run(task,retry=null){
     else if(err.status===409&&S.mode==="daily"){notice(err.message+" Refresh to continue.",()=>refresh())}
     else if(err.code==="practice_unavailable"){const theme=S.practice?.theme??null,pool=S.practice?.pool??null;S.practice=null;renderIntro();notice(err.message,()=>startPractice(theme,pool))}
     else notice(err.message||"Connection lost. Try again.",retry||(()=>refresh()));
-  }finally{S.busy=false;controls();if(S.screen==="play"&&remaining()!==0&&!$("ans").disabled)$("ans").focus({preventScroll:true})}
+  }finally{S.busy=false;controls();if(S.screen==="play"&&!$("exit-dialog").open&&remaining()!==0&&!$("ans").disabled)$("ans").focus({preventScroll:true})}
 }
 function updateDay(daily){
   S.daily=daily;
@@ -91,7 +101,9 @@ function renderIntro(){
   sound.stopAll();
   S.diveDiscoveries.clear();S.mode="daily";S.practice=null;S.clock=null;S.expiry=false;S.pending=null;show("intro");ocean.setSeed("surface");ocean.reset();clearAnswer();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;
   const done=S.card?.status==="completed"&&S.card.date===S.daily?.date;
-  $("go-label").textContent=done?"Today’s results":"Daily Dive";
+  const resumable=S.card?.status==="in_progress"&&S.card.date===S.daily?.date;
+  $("go-label").textContent=done?"Today’s results":resumable?"Continue Daily Dive":"Daily Dive";
+  $("go-action").textContent=done?"View results ↑":resumable?"Resume dive ↓":"Cast off ↓";
   updateJournalCount();controls();
 }
 function renderTrack(target,count,results,current=null){
@@ -119,16 +131,20 @@ function finishReveal(){
   if(S.screen!=="reveal"||!S.pending||S.pending.ready||!ocean.isSettled())return;
   S.pending.ready=true;
   // The visual payoff lands with the score reveal, not before it.
-  const last=S.pending.card.results.at(-1),view=receiptView(last);
+  const last=S.pending.card.results[S.pending.card.results.length-1],view=receiptView(last);
   sound.stop("descent");
   ocean.releasePressure();
   $("stage").setAttribute("data-pressure","none");
   $("stage").setAttribute("data-trench-gather","none");
   if(reactToReceipt(last,view)){const cue=rewardCue(view,last.outcome);if(cue)void sound.play(cue);}
+  const gem=last.gem;
+  $("round-gem").hidden=!gem;
+  $("gem-answer").textContent=gem?(view.answer===gem.name?"✦ You found the gem · ":"✦ Dive gem · ")+gem.name:"";
+  $("gem-note").textContent=gem?.note||"";
   const fresh=logDiscoveries(S.pending.card,S.pending.practice);
   $("encounter-notice").hidden=!fresh.length;
   if(fresh.length){
-    const featured=fresh.at(-1);
+    const featured=fresh[fresh.length-1];
     $("encounter-art").hidden=!paintSpecimen($("encounter-art"),featured.id,featured.color);
     $("encounter-text").textContent="Discovered: "+featured.name+(fresh.length>1?" + "+(fresh.length-1)+" more":"");
   }else $("encounter-text").textContent="";
@@ -140,10 +156,10 @@ function finishReveal(){
   renderTrack($("prompt-track"),S.pending.card.question_count,S.pending.card.results);
   $("dive-progress").hidden=true;$("reveal").hidden=false;$("next").hidden=false;
   $("reveal").classList.toggle("fresh",false);void $("reveal").offsetWidth;$("reveal").classList.toggle("fresh",true);
-  controls();$("next").focus({preventScroll:true});
+  controls();if(!$("exit-dialog").open)$("next").focus({preventScroll:true});
 }
 function showReveal(card,{practice=false}={}){
-  const r=card.results.at(-1);
+  const r=card.results[card.results.length-1];
   if(!r){renderEnd(card,{practice});return}
   const view=receiptView(r),key=receiptKey(r);
   if(S.screen==="reveal"&&S.pending?.key===key){S.pending.card=card;finishReveal();return}
@@ -166,6 +182,8 @@ function showReveal(card,{practice=false}={}){
   $("pcount").textContent="Prompt "+r.position+" of "+card.question_count;
   renderTrack($("prompt-track"),card.question_count,card.results.slice(0,-1),r.position);
   S.trackKey=null;
+  $("answer-lock").hidden=r.outcome!=="accepted";
+  $("round-gem").hidden=true;
   $("dive-word").textContent=view.answer||view.name;
   $("dive-progress").style.setProperty("--answer-ink",view.color);
   positionWord(0);
@@ -201,7 +219,10 @@ function question(q,n,ranked,receipt){
   $("pprac").hidden=S.mode==="daily";$("pprac").textContent=S.mode==="archive"?"Archive · "+historyDate(S.practice.date)+(S.practice.source==="reconstructed"?" · Reconstructed":""):S.practice?.pool?"Explore · "+poolLabel(S.practice.pool)+(S.practice.theme?" · "+S.practice.theme.name:""):"Practice";
   const qel=$("q"),key=[S.mode,S.mode==="archive"?S.practice?.challenge_id:S.card?.challenge_id,q.position,q.question_id].join(":");
   qel.textContent=q.prompt;qel.classList.toggle("long",q.prompt.length>85);$("scope").textContent=q.accepted_scope||"";$("scope-details").hidden=!q.accepted_scope;$("scope-details").open=false;
-  if(key!==S.lastPromptKey){S.clockWarned=false;S.lastPromptKey=key;qel.classList.toggle("fresh",false);void qel.offsetWidth;qel.classList.toggle("fresh",true)}
+  if(key!==S.lastPromptKey){
+    $("stage").scrollTop=0;
+    qel.parentElement.scrollTop=0;
+    S.clockWarned=false;S.lastPromptKey=key;qel.classList.toggle("fresh",false);void qel.offsetWidth;qel.classList.toggle("fresh",true)}
   const results=S.mode!=="daily"?S.practice.results:S.card.results;
   const trackKey=key+":"+results.map(r=>r.outcome+":"+(r.game_rarity??r.estimated_rarity??r.rarity)?.tier_id).join(",");
   if(trackKey!==S.trackKey){S.trackKey=trackKey;renderTrack($("prompt-track"),n,results,q.position)}
@@ -219,9 +240,9 @@ function applyCard(card,serverTime,{clear=false,revealFinal=false}={}){
   if(clear||changed)clearAnswer();
   if(card.status==="in_progress"){
     if(card.reveal_mode&&card.phase==="reveal"){showReveal(card);return}
-    logDiscoveries(card,false);updateDepth(card);question(card.current_question,card.question_count,card.current_question.ranked,card.results.at(-1));
+    logDiscoveries(card,false);updateDepth(card);question(card.current_question,card.question_count,card.current_question.ranked,card.results[card.results.length-1]);
   }else if(card.status==="completed"){
-    if(card.reveal_mode&&(revealFinal||S.screen==="reveal"&&S.pending?.key===receiptKey(card.results.at(-1))))showReveal(card);
+    if(card.reveal_mode&&(revealFinal||S.screen==="reveal"&&S.pending?.key===receiptKey(card.results[card.results.length-1])))showReveal(card);
     else renderEnd(card);
   }
   else renderIntro();
@@ -232,7 +253,8 @@ async function refresh(){
     if(!S.token){S.card=null;renderIntro();return}
     const old=S.card?.status==="in_progress"&&S.card.date!==daily.date?S.card.date:null;
     const card=await api("/daily/scorecard?locale=en"+(old?"&date="+encodeURIComponent(old):""));
-    if(card.status==="in_progress")applyCard(card,card.server_time,{clear:false});
+    if(card.status==="in_progress"&&S.screen==="intro"&&storage.get("drifted-daily-left")===card.challenge_id){S.card=card;renderIntro()}
+    else if(card.status==="in_progress")applyCard(card,card.server_time,{clear:false});
     else if(["play","reveal"].includes(S.screen)&&card.status==="completed")applyCard(card,card.server_time,{clear:true,revealFinal:true});
     else {S.card=card;renderIntro()}
   },()=>refresh());
@@ -241,7 +263,7 @@ async function startDaily(){
   void sound.prepare();void sound.play("launch");
   await run(async()=>{
     S.mode="daily";await guest();const card=await api("/daily/start",{method:"POST",body:{locale:"en"}});
-    S.diveDiscoveries.clear();ocean.reset();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;applyCard(card,card.server_time,{clear:true});
+    storage.set("drifted-daily-left",null);S.diveDiscoveries.clear();ocean.reset();S.lastReceiptKey=null;S.lastPromptKey=null;S.trackKey=null;applyCard(card,card.server_time,{clear:true});
   },()=>refresh());
 }
 function unresolved(match,raw,body){
@@ -291,7 +313,7 @@ function unresolved(match,raw,body){
 }
 
 async function submit(skip=false){
-  if(S.busy||S.screen!=="play"||remaining()===0)return;
+  if(S.busy||$("exit-dialog").open||S.screen!=="play"||remaining()===0)return;
   const raw=$("ans").value.trim();if(!skip&&!raw)return;
   if(S.mode!=="daily")return practiceSubmit(skip,raw);
   if(S.card?.status!=="in_progress")return;
@@ -527,7 +549,7 @@ async function startArchive(date){
   },()=>startArchive(date));
 }
 function historySlot(slot){
-  const tier=Object.hasOwn(TIERS,slot.tier)?TIERS[slot.tier]:null;
+  const tier=Object.prototype.hasOwnProperty.call(TIERS,slot.tier)?TIERS[slot.tier]:null;
   let name,color,state,symbol;
   if(slot.outcome!=="accepted"){
     state=slot.outcome;name=slot.outcome==="timed_out"?"Time’s up":"Skipped";symbol=slot.outcome==="timed_out"?"×":"–";color="var(--muted)";
@@ -640,6 +662,19 @@ function renderDiveDiscoveries(card,practice){
   const list=$("dive-discovery-list");list.replaceChildren();
   $("discovery-summary").textContent=fresh.length?fresh.length+" new species discovered.":
     Object.keys(entries).length===SPECIMENS.length?"Collection complete.":"No new species this dive. Find your next encounter in the journal.";
+  const goal=nextGoal(entries,card),panel=$("next-goal");
+  panel.hidden=!goal;
+  panel.replaceChildren();
+  if(goal){
+    const {species,current,limit,feasible}=goal;
+    const progress=node("progress","");
+    progress.max=limit;progress.value=current;
+    progress.setAttribute("aria-label",species.name+" progress this dive");
+    const unit=species.metric==="depth"?" m":"";
+    panel.append(node("strong","","Next discovery · "+species.name),node("span","",species.goal+"."));
+    if(feasible)panel.append(progress,node("small","","This dive · "+fmt(current)+" / "+fmt(limit)+unit+" · Progress resets each dive."));
+    else panel.append(node("small","","Try a full seven-prompt scored dive for this goal."));
+  }
   for(const s of fresh){
     const item=node("div","dive-specimen");item.append(specimenArt(s),node("span","",s.name));list.append(item);
   }
@@ -653,7 +688,7 @@ function renderEnd(card,{practice=false}={}){
     const winner=a===b?"Draw":a>b?"Player 1 wins":"Player 2 wins";
     $("duel-result").textContent=winner+" · Player 1  "+a+" pts  /  Player 2  "+b+" pts";
   }
-  const latest=card.results.at(-1);if(latest)reactToReceipt(latest,receiptView(latest));
+  const latest=card.results[card.results.length-1];if(latest)reactToReceipt(latest,receiptView(latest));
   renderTrack($("result-track"),s.count,card.results);renderDiveDiscoveries(card,practice);
   $("again").textContent=archived?"Replay archive":S.mode==="practice"&&S.practice?.pool?"Dive again":"Explore";
   $("e-kick").textContent=archived?"Archive · "+historyDate(card.date)+" · "+(card.archive_source==="published"?"Original daily":"Reconstructed"):practice?(card.theme?card.theme+" · Explore dive":"Practice dive")+" · not counted":"Drifted Nº "+diveNumber(card.date)+" · descent complete";
@@ -680,7 +715,17 @@ function renderEnd(card,{practice=false}={}){
     chip.style.color=v.color;details.append(node("small","",r.prompt||"Prompt "+r.position),node("span","",r.outcome==="accepted"?v.answer:"No answer logged"));
     if(v.frequency)details.append(node("small","",v.frequency));row.append(node("span","n",String(r.position).padStart(2,"0")),details,chip,node("span","p","+"+v.points));rows.append(row);
   }
-  $("sharetxt").textContent=shareText(card,{practice});$("again").textContent=archived?"Replay this date":card.theme?"Dive again":"Practice dive";$("copymsg").textContent="";$("nextt").hidden=practice;
+  const toggle=$("short-share");
+  toggle.hidden=duel;
+  toggle.setAttribute("aria-pressed","false");
+  $("sharetxt").textContent=shareText(card,{practice});
+  toggle.onclick=()=>{
+    const compact=toggle.getAttribute("aria-pressed")!=="true";
+    toggle.setAttribute("aria-pressed",String(compact));
+    $("sharetxt").textContent=shareText(card,{practice,compact});
+    $("copymsg").textContent="";
+  };
+  $("again").textContent=archived?"Replay this date":card.theme?"Dive again":"Practice dive";$("copymsg").textContent="";$("nextt").hidden=practice;
   if(duel){
     $("e-kick").textContent="Player 2 · "+card.theme;
     $("sharetxt").textContent="Drifted · "+card.theme+" · "+$("duel-result").textContent;
@@ -697,9 +742,59 @@ async function share(){
 async function copy(){
   const text=$("sharetxt").textContent;
   try{await navigator.clipboard.writeText(text);$("copymsg").textContent="Copied."}
-  catch{const range=document.createRange();range.selectNodeContents($("sharetxt"));const sel=getSelection();sel.removeAllRanges();sel.addRange(range);$("copymsg").textContent="Selected. Copy it with your keyboard."}
+  catch{
+    $("copymsg").textContent="Press and hold the result or select the text to copy.";
+    try{
+      const range=document.createRange(),sel=window.getSelection();
+      range.selectNodeContents($("sharetxt"));
+      sel.removeAllRanges();sel.addRange(range);
+      $("copymsg").textContent="Result selected. Choose Copy or press Ctrl/Cmd+C.";
+    }catch{/* Manual selection still works without the Selection API. */}
+  }
 }
-function surface(){if(S.busy||["play","reveal"].includes(S.screen))return;renderIntro();if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh()}
+// Older mobile browsers may render <dialog> as an unknown element.
+const exit=$("exit-dialog");
+if(typeof exit.showModal!=="function"||typeof exit.close!=="function"){
+  exit.setAttribute("role","dialog");
+  exit.setAttribute("aria-modal","true");
+  let previous;
+  exit.showModal=()=>{
+    previous=document.activeElement;
+    exit.open=true;exit.setAttribute("open","");
+    exit.setAttribute("data-fallback","true");
+    $("exit-cancel").focus();
+    $("stage").setAttribute("aria-hidden","true");
+  };
+  exit.close=()=>{
+    exit.open=false;exit.removeAttribute("open");
+    $("stage").removeAttribute("aria-hidden");
+    previous?.focus?.();
+  };
+  document.addEventListener("keydown",event=>{
+    if(!exit.open)return;
+    if(event.key==="Escape"){event.preventDefault();exit.close()}
+    if(event.key==="Tab"){
+      event.preventDefault();
+      (document.activeElement===$("exit-cancel")&&!$("exit-confirm").disabled?$("exit-confirm"):$("exit-cancel")).focus();
+    }
+  });
+}
+function surface(){
+  if(S.busy)return;
+  if(activeDive(S.screen)){
+    $("exit-message").textContent=S.mode==="daily"
+      ?"Your submitted answers are saved. If a question is active, its timer keeps running while you’re away."
+      :"This dive will be discarded. You can start a fresh dive anytime.";
+    if(!$("exit-dialog").open)$("exit-dialog").showModal();
+    return;
+  }
+  returnToSurface();
+}
+function returnToSurface(){
+  if(S.mode==="daily"&&S.card?.status==="in_progress"&&activeDive(S.screen))storage.set("drifted-daily-left",S.card.challenge_id);
+  renderIntro();notice();$("go").focus({preventScroll:true});
+  if(S.daily&&remainingMilliseconds(S.dayClock.deadline,S.dayClock.server,S.dayClock.received,performance.now())===0)void refresh();
+}
 soundLabel();
 for(const id of ["sound-intro","sound-top"])$(id).addEventListener("click",soundToggle);
 document.addEventListener("pointerdown",()=>{void sound.prepare()},{passive:true});
@@ -726,7 +821,9 @@ $("archive-open").addEventListener("click",openArchive);$("archive-from-end").ad
 $("archive-more").addEventListener("click",()=>S.archiveCursor&&loadArchive(S.archiveCursor));
 $("archive-date-form").addEventListener("submit",e=>{e.preventDefault();void startArchive($("archive-date").value)});
 $("history-open").addEventListener("click",openHistory);$("history-from-end").addEventListener("click",openHistory);$("history-back").addEventListener("click",closeHistory);$("history-more").addEventListener("click",()=>S.historyCursor&&loadHistory(S.historyCursor));
-$("home").addEventListener("click",surface);$("back").addEventListener("click",surface);
+for(const id of ["home","back","leave-dive","leave-pass"])$(id).addEventListener("click",surface);
+$("exit-cancel").addEventListener("click",()=>$("exit-dialog").close());
+$("exit-confirm").addEventListener("click",()=>{if(!S.busy&&$("exit-dialog").open)returnToSurface()});
 $("ans").addEventListener("input",()=>clearAnswer(false));
 $("f").addEventListener("submit",e=>{e.preventDefault();void submit()});$("skip").addEventListener("click",()=>submit(true));$("report").addEventListener("click",report);
 $("next").addEventListener("click",nextPrompt);$("retry").addEventListener("click",()=>S.retry?.());$("copy").addEventListener("click",copy);$("share-native").addEventListener("click",share);

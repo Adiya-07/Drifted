@@ -63,7 +63,7 @@ export function trenchEnvelope(worldDepth){
     const [a,x]=TRENCH_STOPS[i-1],[b,y]=TRENCH_STOPS[i];
     if(d<=b)return x+(y-x)*smooth((d-a)/(b-a));
   }
-  return TRENCH_STOPS.at(-1)[1];
+  return TRENCH_STOPS[TRENCH_STOPS.length-1][1];
 }
 function rockNoise(d,step,seed){
   const cell=Math.floor(d/step),t=(d/step)-cell;

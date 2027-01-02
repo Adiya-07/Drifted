@@ -29,6 +29,12 @@ CREATE TABLE IF NOT EXISTS api_limits (
     PRIMARY KEY(scope,subject,window_start)
 );
 CREATE INDEX IF NOT EXISTS api_limits_expiry ON api_limits(expires_at);
+CREATE TABLE IF NOT EXISTS api_practice_seen (
+    participant TEXT NOT NULL,
+    question_id TEXT NOT NULL,
+    last_dive INTEGER NOT NULL,
+    PRIMARY KEY(participant, question_id)
+);
 """
 DEFAULT_LIMITS = {
     "create_ip": (20,3600),
@@ -113,6 +119,32 @@ class GuestStore:
             if scope=="report":
                 self._take(connection,"write",participant,now)
 
+    def rotate_practice(self, participant, choose):
+        """Atomically reserve offered prompts, with no answer or rarity telemetry.
+
+        Keep one row per question rather than an unbounded play history. A dive
+        number (not wall clock time) orders consecutive and concurrent requests.
+        """
+        with self._connect() as connection:
+            connection.execute("BEGIN IMMEDIATE")
+            if not connection.execute("SELECT 1 FROM api_sessions WHERE participant=?",
+                                      (participant,)).fetchone():
+                raise ValueError("Guest session expired")
+            seen = dict(connection.execute(
+                "SELECT question_id,last_dive FROM api_practice_seen WHERE participant=?",
+                (participant,)))
+            ids = choose(seen)
+            if ids:
+                dive = max(seen.values(), default=0) + 1
+                connection.executemany("""INSERT INTO api_practice_seen
+                    (participant,question_id,last_dive) VALUES(?,?,?)
+                    ON CONFLICT(participant,question_id) DO UPDATE SET last_dive=excluded.last_dive""",
+                    [(participant, qid, dive) for qid in ids])
+            return ids
+
     def revoke(self,token):
         with self._connect() as connection:
+            connection.execute("BEGIN IMMEDIATE")
+            connection.execute("""DELETE FROM api_practice_seen WHERE participant IN
+                (SELECT participant FROM api_sessions WHERE token_digest=?)""", (self._digest(token),))
             connection.execute("DELETE FROM api_sessions WHERE token_digest=?",(self._digest(token),))

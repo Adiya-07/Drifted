@@ -1,4 +1,5 @@
 import {test} from "node:test";
+import {safeStore, readJSON} from "../frontend/compat.mjs";
 import {EMBLEMS,paintEmblem} from "../frontend/emblems.mjs";
 import assert from "node:assert/strict";
 import {summary,metres,receiptView,shareText,profileMarkup,remainingMilliseconds,zoneOf,TIERS,promptProgress,driftWordPose,diveHighlights} from "../frontend/result.mjs";
@@ -80,6 +81,7 @@ test("word sinks monotonically while swaying, settling without a tilt",()=>{
 test("new provisional trench is playable without claiming measured rarity; old receipts still render",()=>{
   const est={...accepted("unranked",null),game_points:100,points_basis:"estimate",estimated_rarity:{tier_id:"kodi",points:1000,policy_id:"editorial-recognition-v2"}};
   const view=receiptView(est);assert.equal(view.name,"Trench");assert.equal(view.color,"var(--t5)");assert.equal(view.frequency,"Estimated rarity");assert.equal(view.ranked,false);
+  assert.deepEqual(receiptView({...est,estimated_rarity:{...est.estimated_rarity,policy_id:"explore-familiarity-v1"}}),view);
   assert.throws(()=>receiptView({...est,estimated_rarity:{...est.estimated_rarity,policy_id:"unknown"}}),TypeError);
 });
 
@@ -121,4 +123,31 @@ test("compact depth graph keeps its own readable coordinate system and shares no
   assert.match(compact,/viewBox="0 0 360 250"/);assert.match(compact,/200 m/);assert.doesNotMatch(compact,/SECRET/);
   const highlights=diveHighlights(card);assert.equal(highlights.best.name,"Rare");
   assert.equal(highlights.groups[0].count,1);assert.deepEqual(diveHighlights({results:[]}),{best:null,groups:[]});
+});
+
+
+test("legacy requests cover stalled bodies and unavailable abort controllers", async()=>{
+  const {fetch,AbortController}=globalThis;
+  try {
+    globalThis.AbortController=undefined;
+    globalThis.fetch=async()=>({json:async()=>({code:"ABC"})});
+    assert.deepEqual((await readJSON("/stub",{})).data,{code:"ABC"});
+    globalThis.fetch=async()=>({json:()=>new Promise(()=>{})});
+    await assert.rejects(readJSON("/stub",{},5),/timed out/);
+    globalThis.AbortController=AbortController;
+    let signal;
+    globalThis.fetch=async(_,opts)=>{signal=opts.signal;return new Promise(()=>{})};
+    await assert.rejects(readJSON("/stub",{},5),/timed out/);
+    assert.ok(signal.aborted);
+  } finally { Object.assign(globalThis,{fetch,AbortController}) }
+});
+
+test("storage getter may throw before the first lobby request",()=>{
+  Object.defineProperty(globalThis,"denied",{configurable:true,get(){throw Error("denied")}});
+  try {
+    const store=safeStore("denied");
+    assert.equal(store.getItem("key"),null);
+    store.setItem("key","abc");
+    store.removeItem("key");
+  } finally { delete globalThis.denied }
 });

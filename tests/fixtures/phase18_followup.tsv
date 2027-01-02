@@ -1,0 +1,47 @@
+question	kind	guess	expected
+everyday-seat	obvious	a plastic garden chair	Chair
+everyday-seat	valid	a padded dining chair	Dining chair
+everyday-seat	valid	a tree stump	Stump
+everyday-seat	invalid	a chairperson	""
+everyday-school-bag	obvious	my maths textbook	Textbook
+everyday-school-bag	valid	a spare gel pen	Pen
+everyday-school-bag	valid	a pack of colour pencils	Coloured pencils
+everyday-school-bag	invalid	a school of fish	""
+everyday-lost	obvious	my old metro card	Bus card
+everyday-lost	valid	a bunch of house keys	Key
+everyday-lost	valid	my bluetooth headphones	Headphones
+everyday-lost	invalid	an encryption key length	""
+everyday-pocket	obvious	two concert tickets	Ticket
+everyday-pocket	valid	a folded ten rupee note	Money
+everyday-pocket	valid	my silver key ring	Keychain
+everyday-pocket	invalid	two keys to happiness	""
+everyday-hotel	obvious	three fresh bath towels	Towel
+everyday-hotel	valid	a stack of clean sheets	Sheet
+everyday-hotel	valid	a bedside lamp	Lamp
+everyday-hotel	invalid	a hotel review website	""
+everyday-decoration	obvious	a string of colourful fairy lights	Fairy lights
+everyday-decoration	valid	some pink satin ribbons	Ribbon
+everyday-decoration	valid	a handmade paper banner	Banner
+everyday-decoration	invalid	a ribbon of highway	""
+everyday-under-bed	obvious	a pile of dusty clothes	Clothes
+everyday-under-bed	valid	a pair of wet sneakers	Shoe
+everyday-under-bed	valid	three old notebooks	Notebook
+everyday-under-bed	invalid	a shoelace theory	""
+everyday-gift	obvious	a bouquet of red flowers	Flower
+everyday-gift	valid	a gold wristwatch	Watch
+everyday-gift	valid	my old android phone	Phone
+everyday-gift	invalid	an ear infection	""
+casual-fruits	obvious	nellikai	Indian gooseberry
+casual-fruits	valid	seethapazham	Custard apple
+casual-fruits	valid	kela	Banana
+casual-fruits	invalid	a bottle of mango juice	""
+casual-vegetables	obvious	chinna vengayam	Shallot
+casual-vegetables	valid	kovaikkai	Ivy gourd
+casual-vegetables	invalid	carrot halwa	""
+casual-spices-herbs	obvious	sombu	Fennel
+casual-spices-herbs	valid	lavangam	Clove
+casual-spices-herbs	valid	perungayam	Asafoetida
+casual-spices-herbs	invalid	ginger biscuit	""
+global12-gaming-gaming-racing	obvious	NFS Rivals	Need for Speed Rivals
+global12-gaming-gaming-racing	valid	Dirt Rally 2.0	DiRT Rally 2.0
+global12-gaming-gaming-racing	invalid	Forza Horizon 900	""

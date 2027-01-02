@@ -7,6 +7,7 @@
 <meta name="description" content="Drifted is a daily rarity trivia game with free Regional and Global exploration. Seven prompts, 25 seconds each.">
 <meta name="theme-color" content="#0d2031">
 <link rel="stylesheet" href="frontend/style.css">
+<link rel="stylesheet" href="frontend/together.css">
 <script type="module" src="frontend/app.mjs"></script>
 </head>
 <body>
@@ -14,7 +15,7 @@
 <div class="stage" id="stage" data-screen="intro">
 <noscript><p>Drifted needs JavaScript to run.</p></noscript>
 <header class="top" id="top" hidden>
-  <div class="brand-tools"><button type="button" id="home" class="brand-home" disabled>drifted.</button><button type="button" id="sound-top" class="sound-switch" aria-pressed="true">Sound on</button></div>
+  <div class="brand-tools"><button type="button" id="home" class="brand-home" disabled aria-label="Back to surface">drifted.</button><button type="button" id="sound-top" class="sound-switch" aria-pressed="true">Sound on</button><button type="button" id="leave-dive" class="leave-dive" hidden>↑ Leave dive</button></div>
   <div class="progress-hud" id="progress-hud" hidden>
     <span id="pcount"></span>
     <ol class="prompt-track" id="prompt-track" aria-label="Prompt progress"></ol>
@@ -39,9 +40,19 @@
   <h1>drifted<span>.</span></h1>
   <p class="tagline">The rarer the answer, the deeper you sink.</p>
   <div class="cta">
-    <button class="home-dive daily-entry" id="go" type="button" disabled><strong id="go-label">Daily Dive</strong><small>7 prompts · One shared challenge</small><span class="entry-action">Cast off <span aria-hidden="true">↓</span></span></button>
+    <button class="home-dive daily-entry" id="go" type="button" disabled><strong id="go-label">Daily Dive</strong><small>7 prompts · One shared challenge</small><span class="entry-action" id="go-action">Cast off ↓</span></button>
     <button class="home-dive explore-entry" id="practice" type="button" disabled><strong>Explore</strong><small>Regional · India / Global · World</small><span class="entry-action">Choose your dive <span aria-hidden="true">↓</span></span></button>
   </div>
+  <details class="guide">
+    <summary>How to play</summary>
+    <ol>
+      <li>Pick Daily Dive for today's shared prompts or Explore to practise a theme.</li>
+      <li>Type one answer before the timer runs out. For “Something in a school bag”, try “pencil case”.</li>
+      <li>Check any suggested spelling before submitting again. Skip if you're stuck.</li>
+      <li>Rarer answers take you deeper. Open the Discovery journal in Menu to see what you can find.</li>
+    </ol>
+  </details>
+  <a class="crew-link" href="/frontend/together.html">Multiplayer <span>↗</span></a>
 </section>
 <section id="s-play" class="play" hidden>
   <div class="prompt-box">
@@ -73,6 +84,7 @@
 </section>
 <section id="s-reveal" class="reveal-screen" hidden>
   <div id="dive-progress" class="dive-progress" role="status">
+    <span id="answer-lock" hidden>Answer locked</span>
     <span id="dive-word" class="dive-word"></span>
   </div>
   <div class="reveal-result" id="reveal" role="status" aria-live="polite" hidden>
@@ -81,6 +93,10 @@
     <p class="ans" id="rans"></p>
     <p class="pts" id="rpts"></p>
     <p class="deep" id="rdeep"></p>
+    <div id="round-gem" hidden>
+      <strong id="gem-answer"></strong>
+      <span id="gem-note"></span>
+    </div>
     <div class="encounter-notice" id="encounter-notice" role="status" hidden><canvas id="encounter-art" class="encounter-art" aria-hidden="true"></canvas><span id="encounter-text"></span></div>
   </div>
   <button class="btn next-dive" id="next" type="button" hidden>Next prompt</button>
@@ -90,6 +106,7 @@
   <h2 id="pass-title">Pass to Player 2</h2>
   <p class="sub">Same prompts, fresh timer. Player 1, look away!</p>
   <button type="button" class="btn" id="pass-start">Start my dive</button>
+  <button type="button" class="btn ghost" id="leave-pass">Leave dive</button>
 </section>
 <section id="s-end" class="end" hidden>
   <p class="kick" id="e-kick">Descent complete</p>
@@ -103,12 +120,14 @@
     <p class="sub" id="e-sub"></p>
   </div>
   <div class="panel share">
-    <h3>Share your dive</h3><pre id="sharetxt"></pre>
+    <div class="share-heading"><h3>Share your dive</h3><button type="button" class="textlink" id="short-share" aria-pressed="false" aria-controls="sharetxt">Short version</button></div>
+    <pre id="sharetxt" tabindex="0"></pre>
     <div class="acts"><button class="btn" id="share-native" type="button" hidden>Share</button><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><small id="copymsg" role="status"></small></div>
   </div>
   <section class="dive-discoveries" aria-labelledby="discoveries-heading">
     <div class="discovery-head"><h3 id="discoveries-heading">Discovery journal</h3><span id="end-journal-count"></span></div>
     <p id="discovery-summary"></p>
+    <div id="next-goal" class="next-goal" hidden></div>
     <div id="dive-discovery-list" class="dive-discovery-list"></div>
     <button class="btn ghost" id="journal-from-end" type="button">Open journal</button>
   </section>
@@ -149,7 +168,7 @@
     </div>
     <button class="btn ghost explore-random" id="explore-random" type="button">Random dive</button>
   </div>
-  <label class="duel-choice"><input type="checkbox" id="duel"> Two players · pass this device after the first dive</label>
+  <a class="crew-link" href="/frontend/together.html">Multiplayer · Host or join ↗</a><label hidden class="duel-choice"><input type="checkbox" id="duel"> Two players · pass this device after the first dive</label>
   <div class="explore-pools" role="group" aria-label="Question region">
     <button type="button" id="pool-regional" aria-pressed="true"><strong>Regional</strong><small>India · local culture and knowledge</small></button>
     <button type="button" id="pool-global" aria-pressed="false"><strong>Global</strong><small>World · general knowledge</small></button>
@@ -177,5 +196,13 @@
 </section>
 <div id="notice" class="notice panel" role="status" hidden><span id="notice-text"></span><button class="textlink" id="retry" type="button" hidden>Retry</button></div>
 </div>
+<dialog class="exit-dialog" id="exit-dialog" aria-labelledby="exit-title" aria-describedby="exit-message">
+  <h2 id="exit-title">Return to the surface?</h2>
+  <p id="exit-message"></p>
+  <div class="exit-actions">
+    <button type="button" class="btn ghost" id="exit-confirm">Leave dive</button>
+    <button type="button" class="btn" id="exit-cancel" autofocus>Keep playing</button>
+  </div>
+</dialog>
 </body>
 </html>

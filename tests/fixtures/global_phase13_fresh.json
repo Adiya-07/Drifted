@@ -1,0 +1,361 @@
+{
+  "description": "Post-repair editorial test: distinct active prompts across 12 themes, composed without inspecting their answer banks. Not a random sample or independent human validation. Keep results untouched for the next repair pass.",
+  "groups": [
+    [
+      "cinema-cinema-country-italy",
+      [
+        "Bicycle Thieves",
+        "Cinema Paradiso",
+        "Life Is Beautiful"
+      ],
+      [
+        "Parasite",
+        "Casablanca",
+        "Toy Story"
+      ]
+    ],
+    [
+      "cinema-cinema-language-spanish",
+      [
+        "Pan's Labyrinth",
+        "Roma",
+        "The Secret in Their Eyes"
+      ],
+      [
+        "Seven Samurai",
+        "The Matrix",
+        "Amelie"
+      ]
+    ],
+    [
+      "culture-culture-country-australia",
+      [
+        "Australian Museum",
+        "National Museum of Australia",
+        "Melbourne Museum"
+      ],
+      [
+        "Louvre",
+        "British Museum",
+        "Uffizi Gallery"
+      ]
+    ],
+    [
+      "culture-culture-country-canada",
+      [
+        "Royal Ontario Museum",
+        "Canadian Museum of History",
+        "Vancouver Art Gallery"
+      ],
+      [
+        "Egyptian Museum",
+        "Prado Museum",
+        "Tate Modern"
+      ]
+    ],
+    [
+      "food-breakfast",
+      [
+        [
+          "omelette",
+          [
+            "omelette",
+            "omelet"
+          ]
+        ],
+        [
+          "pancakes",
+          [
+            "pancakes",
+            "pancake",
+            "hotcake",
+            "griddlecake"
+          ]
+        ],
+        "porridge"
+      ],
+      [
+        "motor oil",
+        "glass",
+        "soap"
+      ]
+    ],
+    [
+      "food-pie",
+      [
+        "apple pie",
+        "pumpkin pie",
+        "pecan pie"
+      ],
+      [
+        "ice cream",
+        "lettuce",
+        "grilled cheese"
+      ]
+    ],
+    [
+      "gaming-gaming-developer-blizzard",
+      [
+        "World of Warcraft",
+        "Diablo II",
+        "Overwatch"
+      ],
+      [
+        "Portal 2",
+        "Minecraft",
+        "Tekken 3"
+      ]
+    ],
+    [
+      "gaming-gaming-platform-label-wii",
+      [
+        "Wii Sports",
+        "Super Mario Galaxy",
+        "Mario Kart Wii"
+      ],
+      [
+        "Halo 3",
+        "God of War Ragnarok",
+        "The Last of Us Part II"
+      ]
+    ],
+    [
+      "geography-cities-ar",
+      [
+        "Buenos Aires",
+        [
+          "Cordoba",
+          [
+            "Córdoba",
+            "Cordoba"
+          ]
+        ],
+        "Rosario"
+      ],
+      [
+        "Lima",
+        "Lisbon",
+        "Santiago de Compostela"
+      ]
+    ],
+    [
+      "geography-cities-cn",
+      [
+        "Beijing",
+        "Shanghai",
+        "Chengdu"
+      ],
+      [
+        "Bangkok",
+        "Seoul",
+        "Manila"
+      ]
+    ],
+    [
+      "language-double-ll",
+      [
+        "balloon",
+        "yellow",
+        "parallel"
+      ],
+      [
+        "bamboo",
+        "melon",
+        "yellowishnesss"
+      ]
+    ],
+    [
+      "language-letter-q",
+      [
+        "queen",
+        "quartz",
+        "quagmire"
+      ],
+      [
+        "apple",
+        "quartziteee",
+        "swan"
+      ]
+    ],
+    [
+      "lifestyle-boat",
+      [
+        "canoe",
+        "kayak",
+        "sailboat"
+      ],
+      [
+        "airplane",
+        "locomotive",
+        "bicycle"
+      ]
+    ],
+    [
+      "lifestyle-bed",
+      [
+        "bunk bed",
+        "waterbed",
+        "four-poster bed"
+      ],
+      [
+        "dining table",
+        "stool",
+        "refrigerator"
+      ]
+    ],
+    [
+      "literature-shelf-british-literature",
+      [
+        "Pride and Prejudice",
+        "Wuthering Heights",
+        [
+          "Jane Eyre",
+          [
+            "Jane Eyre",
+            "Jane Eyre: An Autobiography"
+          ]
+        ]
+      ],
+      [
+        "The Republic",
+        "The Art of War",
+        "The Odyssey"
+      ]
+    ],
+    [
+      "literature-shelf-russian-literature",
+      [
+        "War and Peace",
+        "Crime and Punishment",
+        "Anna Karenina"
+      ],
+      [
+        "Hamlet",
+        "The Great Gatsby",
+        "A Christmas Carol"
+      ]
+    ],
+    [
+      "music-music-album-jazz",
+      [
+        "Kind of Blue",
+        "A Love Supreme",
+        "Time Out"
+      ],
+      [
+        "car engine",
+        "skateboard",
+        "The Pythagorean theorem"
+      ]
+    ],
+    [
+      "music-music-cellist",
+      [
+        "Yo-Yo Ma",
+        "Jacqueline du Pré",
+        "Pablo Casals"
+      ],
+      [
+        "Michael Phelps",
+        "Isaac Newton",
+        "Jane Austen"
+      ]
+    ],
+    [
+      "nature-dolphin",
+      [
+        "bottlenose dolphin",
+        "spinner dolphin",
+        "Risso's dolphin"
+      ],
+      [
+        "great white shark",
+        "octopus",
+        "sea turtle"
+      ]
+    ],
+    [
+      "nature-feline",
+      [
+        "lion",
+        "tiger",
+        "caracal"
+      ],
+      [
+        "wolf",
+        "hyena",
+        "fox"
+      ]
+    ],
+    [
+      "science-igneous",
+      [
+        "granite",
+        "basalt",
+        "obsidian"
+      ],
+      [
+        "limestone",
+        "chalk",
+        "sandstone"
+      ]
+    ],
+    [
+      "science-hormone",
+      [
+        "insulin",
+        [
+          "adrenaline",
+          [
+            "adrenaline",
+            "epinephrine"
+          ]
+        ],
+        "melatonin"
+      ],
+      [
+        "sodium chloride",
+        "oxygen",
+        "water"
+      ]
+    ],
+    [
+      "sports-sports-cycling",
+      [
+        "Eddy Merckx",
+        "Chris Froome",
+        "Tadej Pogačar"
+      ],
+      [
+        "Tiger Woods",
+        "Lionel Messi",
+        "Serena Williams"
+      ]
+    ],
+    [
+      "sports-sports-gymnastics",
+      [
+        "Simone Biles",
+        [
+          "Nadia Comaneci",
+          [
+            "Nadia Comaneci",
+            "Nadia Comăneci"
+          ]
+        ],
+        [
+          "Kohei Uchimura",
+          [
+            "Kohei Uchimura",
+            "Kōhei Uchimura"
+          ]
+        ]
+      ],
+      [
+        "Usain Bolt",
+        "Roger Federer",
+        "Michael Phelps"
+      ]
+    ]
+  ]
+}

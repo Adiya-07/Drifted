@@ -3,14 +3,18 @@ import {test} from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 class Element {
-  constructor(){this.hidden=false;this.disabled=false;this.value="";this.textContent="";this.children=[];this.listeners={};this.style={setProperty(k,v){this[k]=v}};this.attributes={};this.parentElement={hidden:false};this.classList={toggle(){}}}
+  constructor(){this.open=false;this.hidden=false;this.disabled=false;this.value="";this.textContent="";this.children=[];this.listeners={};this.style={setProperty(k,v){this[k]=v}};this.attributes={};this.parentElement={hidden:false};this.classList={toggle(){}}}
   replaceChildren(...items){this.children=items}
   append(...items){this.children.push(...items)}
   addEventListener(name,fn){this.listeners[name]=fn}
   querySelectorAll(){return this.children}
   get lastElementChild(){return this.children.at(-1)}
+  getAttribute(k){return this.attributes[k]}
+  removeAttribute(k){delete this.attributes[k]}
   setAttribute(k,v){this.attributes[k]=v}
   focus(){}
+  showModal(){this.open=true}
+  close(){this.open=false}
 }
 const tick=()=>new Promise(resolve=>setImmediate(resolve));
 const date="2026-12-24",challenge_id="a".repeat(64),server_time=date+"T12:00:00Z";
@@ -20,9 +24,10 @@ const second={...base,server_time:date+"T12:00:05Z",deadline_at:date+"T12:00:30Z
 const done={...second,status:"completed",current_question:null,deadline_at:null,resolved:2,results:[receipt,{position:2,prompt:second.current_question.prompt,outcome:"passed",points:0}]};
 
 
-async function withApp(testName,respond,fn,{animated=false,audio=false,nativeShare=false,mobile=false}={}){
+async function withApp(testName,respond,fn,{animated=false,audio=false,nativeShare=false,mobile=false,savedStorage=new Map()}={}){
   const ids=[...readFileSync(new URL("../index.html",import.meta.url),"utf8").matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   const elements=new Map(ids.map(id=>[id,new Element()]));const $=id=>elements.get(id);
+  if(testName==="legacy-exit")$("exit-dialog").showModal=$("exit-dialog").close=undefined;
   const old={document:globalThis.document,window:globalThis.window,localStorage:globalThis.localStorage,fetch:globalThis.fetch,setInterval:globalThis.setInterval};
   const timeDesc=Object.getOwnPropertyDescriptor(globalThis,"performance"),navDesc=Object.getOwnPropertyDescriptor(globalThis,"navigator"),audioDesc=Object.getOwnPropertyDescriptor(globalThis,"AudioContext");
   let now=0,clockTick,shared="",nativeShared=null,frame;
@@ -36,7 +41,7 @@ async function withApp(testName,respond,fn,{animated=false,audio=false,nativeSha
   globalThis.document={getElementById:$,createElement:()=>new Element(),addEventListener(){}};
   const viewportListeners={};
   const visualViewport={height:844,scale:1,addEventListener:(event,fn)=>{viewportListeners[event]=fn}};
-  globalThis.window={scrollTo(){},...(mobile?{innerWidth:390,innerHeight:844,visualViewport}:{})};globalThis.localStorage={getItem:()=>null,setItem(){},removeItem(){}};
+  globalThis.window={scrollTo(){},...(mobile?{innerWidth:390,innerHeight:844,visualViewport}:{})};globalThis.localStorage={getItem:k=>savedStorage.get(k)??null,setItem:(k,v)=>savedStorage.set(k,String(v)),removeItem:k=>savedStorage.delete(k)};
   globalThis.setInterval=cb=>{clockTick=cb;return 1};
   Object.defineProperty(globalThis,"performance",{configurable:true,value:{now:()=>now}});
   Object.defineProperty(globalThis,"navigator",{configurable:true,value:{clipboard:{writeText:async s=>{shared=s}},...(nativeShare?{share:async payload=>{nativeShared=payload}}:{})}});
@@ -154,7 +159,7 @@ test("practice uses verified rewards and shows reveal before the next prompt",as
 });
 test("new daily reveal holds the next question until Continue and matches score with depth",async()=>{
   const initial={...base,reveal_mode:true,phase:"question",ranked_questions:0,total_points:null,game_score:0,starter_answers:0,current_question:{...base.current_question,ranked:false}};
-  const answer={...receipt,rarity:{tier_id:"unranked",points:null},game_points:10,points_basis:"starter"};
+  const answer={...receipt,gem:{name:"Nilgiris",note:"A mountain district."},rarity:{tier_id:"unranked",points:null},game_points:10,points_basis:"starter"};
   const after={...initial,phase:"reveal",next_position:2,deadline_at:null,current_question:null,accepted:1,resolved:1,game_score:10,starter_answers:1,results:[answer]};
   const active={...after,phase:"question",current_question:{...second.current_question,ranked:false},server_time:date+"T12:02:00Z",deadline_at:date+"T12:02:25Z"};
   const complete={...after,status:"completed",phase:"complete",results:[answer,{...done.results[1],game_points:0,points_basis:"none"}]};
@@ -171,10 +176,15 @@ test("new daily reveal holds the next question until Continue and matches score 
     $("ans").value="Coimbatore";$("f").listeners.submit({preventDefault(){}});await tick();
     assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"100 m");assert.equal($("score").textContent,"10");
     assert.equal($("s-play").hidden,true);assert.equal($("stamp").textContent,"Starter");assert.match($("rdeep").textContent,/unmeasured/);
+    assert.equal($("round-gem").hidden,false);
+    assert.match($("gem-answer").textContent,/Nilgiris/);
+    assert.equal($("gem-note").textContent,"A mountain district.");
     clock(120000);assert.ok(!calls.some(c=>c.path==="/daily/next"));
     await $("next").listeners.click();assert.equal($("pcount").textContent,"Prompt 2 of 2");assert.equal($("secs").textContent,"25s");
     await $("skip").listeners.click();assert.equal($("s-reveal").hidden,false);assert.equal($("depth").textContent,"100 m");
     await $("next").listeners.click();await $("copy").listeners.click();assert.match(shared(),/100 m · 10\/200 points/);assert.match(shared(),/starter answers/);
+    assert.equal($("round-gem").hidden,true);
+    assert.doesNotMatch(shared(),/Nilgiris|mountain district/);
   });
 });
 
@@ -555,6 +565,19 @@ test("results hero displays actual points and best rarity; native share contains
     assert.doesNotMatch(nativeShared().text,/Wood apple|Name a fruit/);
     assert.match(nativeShared().text,/Explore · Regional/);
     await $("copy").listeners.click();assert.equal(shared(),nativeShared().text);
+    const full=shared();
+    $("short-share").onclick();
+    await $("share-native").listeners.click();
+    assert.equal(nativeShared().text,$("sharetxt").textContent);
+    assert.match(nativeShared().text,/1\/1 correct/);
+    assert.doesNotMatch(nativeShared().text,/Wood apple|Name a fruit|Trench ×1/);
+    assert.match(nativeShared().text,/100\/100 points/);
+    assert.ok(nativeShared().text.length<full.length);
+    $("short-share").onclick();
+    assert.equal($("sharetxt").textContent,full);
+    navigator.clipboard=undefined;
+    await $("copy").listeners.click();
+    assert.match($("copymsg").textContent,/Press and hold/);
   },{nativeShare:true});
 });
 
@@ -597,7 +620,11 @@ test("keyboard viewport changes keep correction visible and never reset the time
   },async({$,viewportResize,clock})=>{
     await $("practice").listeners.click();await $("explore-random").listeners.click();clock(5000);
     viewportResize(365);assert.equal($("stage").attributes["data-keyboard"],"open");assert.equal($("stage").style["--keyboard-height"],"365px");
+    $("stage").scrollHeight=460;
+    $("correction-panel").scrollTop=75;
     $("ans").value="aple";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("stage").scrollTop,460);
+    assert.equal($("correction-panel").scrollTop,0);
     assert.equal($("correction-panel").hidden,false);assert.equal($("ans").value,"Apple");assert.equal($("secs").textContent,"20s");
     viewportResize(344,2);assert.equal($("stage").attributes["data-keyboard"],"closed");
     viewportResize(844);clock(6000);assert.equal($("secs").textContent,"19s");
@@ -720,5 +747,105 @@ test("local duel waits for handoff and reuses prompts without sharing answers",a
     assert.match($("duel-result").textContent,/Player 1 wins/);
     assert.doesNotMatch($("sharetxt").textContent,/Mango/);
     assert.equal(calls.filter(c=>c.path.startsWith("/practice/prompts")).length,1);
+  });
+});
+
+test("Daily exit can be cancelled, then resumes the saved score and original deadline",async()=>{
+  let starts=0;
+  const savedStorage=new Map(),resumed={...second,server_time:date+"T12:00:15Z"};
+  await withApp("exit-daily",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/daily/start")return ++starts===1?second:resumed;
+    throw Error(path);
+  },async({$,calls,clock})=>{
+    await $("go").listeners.click();
+    assert.equal($("leave-dive").hidden,false);
+    assert.equal($("pcount").textContent,"Prompt 2 of 2");
+    $("leave-dive").listeners.click();
+    assert.equal($("exit-dialog").open,true);
+    assert.match($("exit-message").textContent,/timer keeps running/);
+    $("ans").value="Kollam";
+    clock(2000);assert.equal($("secs").textContent,"23s");
+    $("exit-cancel").listeners.click();
+    assert.equal($("exit-dialog").open,false);
+    assert.equal($("ans").value,"Kollam");
+    $("home").listeners.click();$("exit-confirm").listeners.click();
+    assert.equal($("s-intro").hidden,false);
+    assert.equal($("exit-dialog").open,false);
+    assert.equal($("go-label").textContent,"Continue Daily Dive");
+    assert.equal(savedStorage.get("drifted-daily-left"),challenge_id);
+    clock(10000);assert.equal($("s-intro").hidden,false);
+    await $("go").listeners.click();
+    assert.equal($("s-play").hidden,false);
+    assert.equal($("pcount").textContent,"Prompt 2 of 2");
+    assert.equal($("score").textContent,"75");
+    assert.equal($("secs").textContent,"15s");
+    assert.equal(savedStorage.has("drifted-daily-left"),false);
+    assert.ok(!calls.some(c=>c.path==="/daily/pass"||c.path==="/daily/answer"));
+  },{savedStorage});
+});
+
+test("Reload after leaving Daily stays at the surface until explicit resume",async()=>{
+  const savedStorage=new Map([["drifted-guest","guest"],["drifted-daily-left",challenge_id]]);
+  const expired={...second,reveal_mode:true,phase:"reveal",next_position:2,current_question:null,deadline_at:null};
+  await withApp("exit-reload",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path.startsWith("/daily/scorecard"))return expired;
+    if(path==="/daily/start")return expired;
+    throw Error(path);
+  },async({$,calls})=>{
+    assert.equal($("s-intro").hidden,false);
+    assert.equal($("go-label").textContent,"Continue Daily Dive");
+    await $("go").listeners.click();
+    assert.equal($("s-reveal").hidden,false);
+    assert.equal($("leave-dive").hidden,false);
+    $("leave-dive").listeners.click();$("exit-confirm").listeners.click();
+    assert.equal($("s-intro").hidden,false);
+    assert.ok(!calls.some(c=>c.path==="/daily/next"));
+  },{savedStorage});
+});
+
+test("Explore exit during descent discards the run and starts a fresh dive",async()=>{
+  let prompts=0;
+  await withApp("exit-explore",async(path)=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/practice/prompts?pool=regional")return {questions:[{question_id:"q"+(++prompts),prompt:"Question "+prompts}]};
+    if(path==="/practice/check")return {match:{status:"accepted",answer:{name:"Correct"}},rarity:{tier_id:"unranked",points:null},estimated_rarity:{tier_id:"deep_cut",points:750,policy_id:"editorial-recognition-v1"},game_points:75,points_basis:"estimate"};
+    throw Error(path);
+  },async({$,calls,clock})=>{
+    await $("practice").listeners.click();await $("explore-random").listeners.click();
+    $("ans").value="Correct";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("stage").attributes["data-descent"],"moving");
+    $("leave-dive").listeners.click();assert.match($("exit-message").textContent,/discarded/);
+    $("exit-confirm").listeners.click();assert.equal($("s-intro").hidden,false);
+    clock(100000);assert.equal($("s-intro").hidden,false);assert.equal($("exit-dialog").open,false);
+    await $("practice").listeners.click();await $("explore-random").listeners.click();
+    assert.equal($("q").textContent,"Question 2");assert.equal($("score").textContent,"0");
+    assert.equal($("depth").textContent,"0 m");assert.equal($("secs").textContent,"25s");
+    assert.equal(calls.filter(c=>c.path==="/practice/check").length,1);
+    assert.ok(!calls.some(c=>c.path.startsWith("/daily/answer")));
+  },{animated:true});
+});
+
+test("legacy exit fallback dismisses without discarding the answer",async()=>{
+  await withApp("legacy-exit",async path=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/daily/start")return base;
+    throw Error(path);
+  },async({$})=>{
+    await $("go").listeners.click();
+    $("ans").value="Madurai";
+    $("leave-dive").listeners.click();
+    assert.equal($("stage").attributes["aria-hidden"],"true");
+    $("exit-cancel").listeners.click();
+    assert.equal($("stage").attributes["aria-hidden"],undefined);
+    assert.equal($("ans").value,"Madurai");
+    $("leave-dive").listeners.click();
+    $("exit-confirm").listeners.click();
+    assert.equal($("exit-dialog").open,false);
+    assert.equal($("s-intro").hidden,false);
   });
 });
