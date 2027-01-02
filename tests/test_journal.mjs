@@ -1,6 +1,6 @@
 import {test} from "node:test";
 import assert from "node:assert/strict";
-import {createJournal,eligibleSpecimens,encounterStats,parseJournal,SPECIMENS,JOURNAL_KEY} from "../frontend/journal.mjs";
+import {nextGoal,createJournal,eligibleSpecimens,encounterStats,parseJournal,SPECIMENS,JOURNAL_KEY} from "../frontend/journal.mjs";
 import {TIERS} from "../frontend/result.mjs";
 import {paintSpecimen} from "../frontend/specimens.mjs";
 const date="2026-12-24";
@@ -76,4 +76,19 @@ test("all specimen art renders via the same Canvas API with locked treatment and
   }
   assert.equal(paintSpecimen(canvas,"unknown",[0,0,0]),false);
   assert.ok(calls.includes("bezierCurveTo"));assert.ok(calls.includes("ellipse"));
+});
+
+test("next discovery compares one dive against attainable locked goals",()=>{
+  const journal=createJournal(memory());
+  const c=card(["kodi","rare","pass"],{count:3,completed:true});
+  const {entries}=journal.record(c);
+  const goal=nextGoal(entries,c);
+  assert.equal(goal.species.id,"glass-sponge");
+  assert.equal(goal.current,2);
+  assert.equal(goal.limit,3);
+  const all=Object.fromEntries(SPECIMENS.map(s=>[s.id,true]));
+  assert.equal(nextGoal(all,c),null);
+  delete all.nautilus;
+  assert.equal(nextGoal(all,c).feasible,false);
+  assert.equal(nextGoal(all,card(["pass"])).current,0);
 });

@@ -21,7 +21,7 @@ const noise=i=>fract(Math.sin(i*127.1+311.7)*43758.5453);
 export function oceanPalette(depth){
   const d=clamp(Number.isFinite(depth)?depth:0,0,MAX_DEPTH);
   for(let i=1;i<STOPS.length;i++){const a=STOPS[i-1],b=STOPS[i];if(d<=b[0]){const f=(d-a[0])/(b[0]-a[0]);return {water:mix(a[1],b[1],f),light:mix(a[2],b[2],f)}}}
-  return {water:STOPS.at(-1)[1],light:STOPS.at(-1)[2]};
+  return {water:STOPS[STOPS.length-1][1],light:STOPS[STOPS.length-1][2]};
 }
 // Gradual environment changes tied to actual depth, never the player's score tier.
 export function depthAtmosphere(depth){
@@ -32,7 +32,7 @@ export function depthAtmosphere(depth){
     hadal:clamp((d-4700)/1800,0,1)};
 }
 export function celebrationFrame(kind,elapsed){
-  const intensity=Object.hasOwn(EMBLEMS,kind)?EMBLEMS[kind].intensity:0;
+  const intensity=Object.prototype.hasOwnProperty.call(EMBLEMS,kind)?EMBLEMS[kind].intensity:0;
   const duration=intensity===5?3200:intensity===4?2400:intensity===3?1450:850;
   const p=clamp(elapsed/duration,0,1);
   return {intensity,duration,progress:p,fade:(1-p)*(1-p),
@@ -88,7 +88,7 @@ export function pressureReleaseFrame(atLanding,elapsed,duration=720){
 const TIER_DIVE_MS=Object.freeze({pearl:1800,frond:2250,lantern:2800,bloom:3750,crown:4650});
 export function depthDuration(from,to,kind=null){
   if(from===to)return 0;
-  if(Object.hasOwn(TIER_DIVE_MS,kind))return TIER_DIVE_MS[kind];
+  if(Object.prototype.hasOwnProperty.call(TIER_DIVE_MS,kind))return TIER_DIVE_MS[kind];
   return clamp(2400+Math.abs(to-from)*1.65,2600,4200);
 }
 export function mantaMotion(progress,time,reduced=false){

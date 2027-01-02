@@ -4,7 +4,7 @@ import {paintManta,skins} from "./manta.mjs";
 
 const $ = id => document.getElementById(id);
 const sea = createOcean(()=>{});
-const motion = matchMedia("(prefers-reduced-motion: no-preference)");
+const motion = globalThis.matchMedia?.("(prefers-reduced-motion: no-preference)") ?? {matches:false};
 const rules={
   classic:"Seven prompts, 25 seconds each. Highest score wins.",
   pressure:"Three lives. Miss or share an answer and lose one. A unique Rare or Trench earns one shield. Survive up to seven rounds. Lives win, then points."
@@ -79,7 +79,7 @@ function tick(){
   $("countdown").hidden=n<=0;
   if(n>0 && $("countdown").textContent!==String(n)){
     $("countdown").textContent=n;
-    if(motion.matches)$("countdown").animate([{opacity:0,transform:"scale(1.6)"},{opacity:1,transform:"scale(1)",offset:.3},{opacity:.3,transform:"scale(.8)"}],900);
+    if(motion.matches)$("countdown").animate?.([{opacity:0,transform:"scale(1.6)"},{opacity:1,transform:"scale(1)",offset:.3},{opacity:.3,transform:"scale(.8)"}],900);
   }
   const left=Math.max(0,end-now);
   $("bar").style.transform="scaleX("+Math.min(1,left/((state.lives?22-(state.number-1)*2:25)*1000))+")";

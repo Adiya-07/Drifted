@@ -43,6 +43,15 @@
     <button class="home-dive daily-entry" id="go" type="button" disabled><strong id="go-label">Daily Dive</strong><small>7 prompts · One shared challenge</small><span class="entry-action" id="go-action">Cast off ↓</span></button>
     <button class="home-dive explore-entry" id="practice" type="button" disabled><strong>Explore</strong><small>Regional · India / Global · World</small><span class="entry-action">Choose your dive <span aria-hidden="true">↓</span></span></button>
   </div>
+  <details class="guide">
+    <summary>How to play</summary>
+    <ol>
+      <li>Pick Daily Dive for today's shared prompts or Explore to practise a theme.</li>
+      <li>Type one answer before the timer runs out. For “Something in a school bag”, try “pencil case”.</li>
+      <li>Check any suggested spelling before submitting again. Skip if you're stuck.</li>
+      <li>Rarer answers take you deeper. Open the Discovery journal in Menu to see what you can find.</li>
+    </ol>
+  </details>
   <a class="crew-link" href="/frontend/together.html">Multiplayer <span>↗</span></a>
 </section>
 <section id="s-play" class="play" hidden>
@@ -106,12 +115,14 @@
     <p class="sub" id="e-sub"></p>
   </div>
   <div class="panel share">
-    <h3>Share your dive</h3><pre id="sharetxt"></pre>
+    <div class="share-heading"><h3>Share your dive</h3><button type="button" class="textlink" id="short-share" aria-pressed="false" aria-controls="sharetxt">Short version</button></div>
+    <pre id="sharetxt" tabindex="0"></pre>
     <div class="acts"><button class="btn" id="share-native" type="button" hidden>Share</button><button class="btn" id="copy" type="button">Copy result</button><button class="btn ghost" id="again" type="button">Practice dive</button><small id="copymsg" role="status"></small></div>
   </div>
   <section class="dive-discoveries" aria-labelledby="discoveries-heading">
     <div class="discovery-head"><h3 id="discoveries-heading">Discovery journal</h3><span id="end-journal-count"></span></div>
     <p id="discovery-summary"></p>
+    <div id="next-goal" class="next-goal" hidden></div>
     <div id="dive-discovery-list" class="dive-discovery-list"></div>
     <button class="btn ghost" id="journal-from-end" type="button">Open journal</button>
   </section>

@@ -26,7 +26,7 @@ export function paintManta(c,x,y,size,time,slot=0,glide=0,bank=0,deep=0){
   for(const side of [-1,1]){
     c.save();c.scale(side,1);
     const ribs=Array.from({length:17},(_,i)=>fin(i/16,phase,glide,side));
-    const tip=ribs.at(-1);
+    const tip=ribs[ribs.length-1];
     const satin=c.createLinearGradient(.18,-.44,tip.x,tip.top+.4);
     satin.addColorStop(0,"#152842");satin.addColorStop(.32,ink);
     satin.addColorStop(.66+.12*Math.sin(phase),ink);satin.addColorStop(1,"#153351");

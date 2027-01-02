@@ -9,6 +9,8 @@ class Element {
   addEventListener(name,fn){this.listeners[name]=fn}
   querySelectorAll(){return this.children}
   get lastElementChild(){return this.children.at(-1)}
+  getAttribute(k){return this.attributes[k]}
+  removeAttribute(k){delete this.attributes[k]}
   setAttribute(k,v){this.attributes[k]=v}
   focus(){}
   showModal(){this.open=true}
@@ -25,6 +27,7 @@ const done={...second,status:"completed",current_question:null,deadline_at:null,
 async function withApp(testName,respond,fn,{animated=false,audio=false,nativeShare=false,mobile=false,savedStorage=new Map()}={}){
   const ids=[...readFileSync(new URL("../index.html",import.meta.url),"utf8").matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   const elements=new Map(ids.map(id=>[id,new Element()]));const $=id=>elements.get(id);
+  if(testName==="legacy-exit")$("exit-dialog").showModal=$("exit-dialog").close=undefined;
   const old={document:globalThis.document,window:globalThis.window,localStorage:globalThis.localStorage,fetch:globalThis.fetch,setInterval:globalThis.setInterval};
   const timeDesc=Object.getOwnPropertyDescriptor(globalThis,"performance"),navDesc=Object.getOwnPropertyDescriptor(globalThis,"navigator"),audioDesc=Object.getOwnPropertyDescriptor(globalThis,"AudioContext");
   let now=0,clockTick,shared="",nativeShared=null,frame;
@@ -557,6 +560,18 @@ test("results hero displays actual points and best rarity; native share contains
     assert.doesNotMatch(nativeShared().text,/Wood apple|Name a fruit/);
     assert.match(nativeShared().text,/Explore · Regional/);
     await $("copy").listeners.click();assert.equal(shared(),nativeShared().text);
+    const full=shared();
+    $("short-share").onclick();
+    await $("share-native").listeners.click();
+    assert.equal(nativeShared().text,$("sharetxt").textContent);
+    assert.match(nativeShared().text,/1\/1 correct/);
+    assert.doesNotMatch(nativeShared().text,/Wood apple|Name a fruit|Trench ×1/);
+    assert.ok(nativeShared().text.length<full.length);
+    $("short-share").onclick();
+    assert.equal($("sharetxt").textContent,full);
+    navigator.clipboard=undefined;
+    await $("copy").listeners.click();
+    assert.match($("copymsg").textContent,/Press and hold/);
   },{nativeShare:true});
 });
 
@@ -599,7 +614,11 @@ test("keyboard viewport changes keep correction visible and never reset the time
   },async({$,viewportResize,clock})=>{
     await $("practice").listeners.click();await $("explore-random").listeners.click();clock(5000);
     viewportResize(365);assert.equal($("stage").attributes["data-keyboard"],"open");assert.equal($("stage").style["--keyboard-height"],"365px");
+    $("stage").scrollHeight=460;
+    $("correction-panel").scrollTop=75;
     $("ans").value="aple";$("f").listeners.submit({preventDefault(){}});await tick();
+    assert.equal($("stage").scrollTop,460);
+    assert.equal($("correction-panel").scrollTop,0);
     assert.equal($("correction-panel").hidden,false);assert.equal($("ans").value,"Apple");assert.equal($("secs").textContent,"20s");
     viewportResize(344,2);assert.equal($("stage").attributes["data-keyboard"],"closed");
     viewportResize(844);clock(6000);assert.equal($("secs").textContent,"19s");
@@ -802,4 +821,25 @@ test("Explore exit during descent discards the run and starts a fresh dive",asyn
     assert.equal(calls.filter(c=>c.path==="/practice/check").length,1);
     assert.ok(!calls.some(c=>c.path.startsWith("/daily/answer")));
   },{animated:true});
+});
+
+test("legacy exit fallback dismisses without discarding the answer",async()=>{
+  await withApp("legacy-exit",async path=>{
+    if(path==="/daily")return {...base,status:"published"};
+    if(path==="/session")return {token:"guest"};
+    if(path==="/daily/start")return base;
+    throw Error(path);
+  },async({$})=>{
+    await $("go").listeners.click();
+    $("ans").value="Madurai";
+    $("leave-dive").listeners.click();
+    assert.equal($("stage").attributes["aria-hidden"],"true");
+    $("exit-cancel").listeners.click();
+    assert.equal($("stage").attributes["aria-hidden"],undefined);
+    assert.equal($("ans").value,"Madurai");
+    $("leave-dive").listeners.click();
+    $("exit-confirm").listeners.click();
+    assert.equal($("exit-dialog").open,false);
+    assert.equal($("s-intro").hidden,false);
+  });
 });
