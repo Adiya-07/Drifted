@@ -29,6 +29,59 @@ catalog, a technical subcategory or more than one simultaneous constraint.
 Keep the question as specific as its answers require. Review a whole
 seven-question round. Each theme now has at least two full rounds when all prompts are available. Daily reservations can shorten a rotation.
 
+## Phase 15B shared answers and blind recall
+
+Inventory remains at 592 active IDs. Keep all 18 paused IDs out of rotation
+until independent evaluation. The 95/100/99 targets apply to valid first
+matches, obvious first matches and invalid rejection respectively.
+
+- `data/global-content/title-series.tsv` defines game groups, animated movies
+  and reviewed title variants. A #number marker permits the digit form of a
+  specific Roman sequel. Other numbers cannot be inferred. A reviewed movie
+  with "Film" before its subtitle also accepts "Movie" in that position.
+- `engine/explore_titles.py` carries game titles from eight narrower banks
+  into the general game bank, and editorial animated titles into the general
+  film bank. It skips conflicts, keeps existing IDs and rewards, and uses
+  the neutral 50-point tier for new parent memberships. There is no reverse
+  transfer. A series with several matching titles needs explicit selection.
+- `engine/everyday_modifiers.py` compiles allowed quantities against each
+  question's labels, so a pair of blue socks can resolve to Socks while a
+  picture of blue socks cannot. The compiled rules affect study fingerprints.
+
+Run `python -m tools.answer_reliability --transfer` to reproduce the separate
+editorial sample. It includes 49 positives across eight questions, including
+the paused animation bank, after removing one repeated case. The developer
+chose the guesses after implementation and familiar examples can overlap the
+review data. Direct matches improved from 15 to 25. The older diagnostic now
+has 112 of 117 direct canonical matches after targeted repairs and is a
+regression set. Four accepted labels differ from the expected canonical text.
+No independent player accuracy claim follows from either set.
+
+### Offline volunteer test
+
+Run these from the project root after the expanded beta is built.
+
+```sh
+python -m tools.blind_recall Drifted-First-Guesses.html
+python -m tools.global_playtest summarize
+python -m tools.global_player_review prepare
+python -m tools.global_player_review evaluate
+```
+
+The first command generates a questionnaire that works without a server.
+Open the exported file in a browser. Invite each consenting volunteer to play
+once. It randomizes 14 active prompts, reveals no answers and makes no upload.
+Participants may close the page or discard their responses. If they choose
+to return their downloaded JSONL files, place them in the ignored directory
+`local-playtests/global/` before the summary and preparation steps. Never
+commit receipts. Keep developer examples and owner pilots outside that folder.
+
+Have an independent reviewer complete the private packet before evaluation.
+The reviewer must have permission to see the guesses. Receipts are bound to
+the exact catalog. Re-export after data edits. A session ID does not prove a
+distinct participant. Twenty complete sessions yield 280 nonblank guesses
+only if nobody skips. This focused study alone cannot validate the entire menu.
+
 ## Phase 15 answer reliability
 
 The expanded Explore beta applies `data/global-content/review-15.tsv` after the
@@ -119,11 +172,11 @@ a different set of questions forever.
 - `data/global-content/everyday-prompts.tsv` lists each reviewed question,
   its theme and its rotation family. The key identifies a relation such as
   material (wood), location (library), activity (listen) or situation (lost).
-- `data/global-content/everyday-facts.tsv` stores 1,539 canonical entities.
+- `data/global-content/everyday-facts.tsv` stores 1,552 canonical entities.
   Each row links one answer to one or more prompts. For example,
   `wood:common` and `beat:familiar` score Chair differently. Of the entities,
-  452 appear in multiple prompts. These links compile into 2,496 memberships
-  and 3,595 additional spellings across the new banks.
+  466 appear in multiple prompts. These links compile into 2,531 memberships
+  and 3,696 additional spellings across the new banks.
 - Separate aliases with a vertical bar. A plain alias works on every linked
   prompt. Prefix a local variant with its prompt key and an equals sign, as
   in `wake=phone ringing`. Keep descriptive groups limited to appropriate

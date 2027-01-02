@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Drifted · First guesses</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f3fafc;background:radial-gradient(ellipse at top left,#124960,transparent 70%),#04182a;font:17px/1.5 system-ui,sans-serif;min-height:100svh;display:grid;place-items:center}
+main{width:min(100%,35rem);padding:clamp(20px,6vw,40px)}header{display:flex;justify-content:space-between;align-items:center;font-weight:700;letter-spacing:.14em;font-size:14px;color:#76f1d2}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.12;letter-spacing:-.04em;margin:32px 0 20px}p,small{color:#bcd2dd}button,input,a{font:inherit;padding:15px 18px;border-radius:12px;border:0}button,a{cursor:pointer;font-weight:700;background:#83f4d6;color:#05243a;display:block;width:100%;text-decoration:none;text-align:center;margin-top:16px}
+input{color:white;background:#081f32;width:100%;border:1px solid #598399}input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #ffd569;outline-offset:4px}
+progress{display:block;width:100%;height:6px;margin:18px 0;accent-color:#84f7dd}small{display:block;margin:18px 0}#quit{background:transparent;color:#b6d2df;font-size:15px}form{margin-top:30px}footer{margin:30px 0 0;font-size:14px;color:#9bbed0}
+</style>
+<main>
+<header><span>DRIFTED</span><span id="count">OFFLINE</span></header>
+<section id="intro"><h1>What comes to mind?</h1>
+<p>Give one first guess for each of 14 questions. Use the words you normally use. You can skip any question. Please play once, without looking things up.</p>
+<p>Taking part is optional. Leave out personal details. Your answers stay in this tab until you download them. Nothing is sent automatically.</p>
+<small>If you choose to return the file, the Drifted team can review your guesses privately to improve answer recognition. The file contains your guesses, question references and a random session ID.</small>
+<button id="start">I agree and want to start</button></section>
+<section id="quiz" hidden><progress id="bar" max="14" value="0"></progress>
+<h1 aria-live="polite" id="prompt"></h1>
+<form id="response" autocomplete="off"><input id="guess" aria-label="First guess" placeholder="Your first guess" maxlength="120" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off">
+<button id="advance">Skip</button></form>
+</section>
+<section id="finish" hidden><h1>Thanks for playing.</h1><p>Download your responses and return the file privately to the person who invited you if you want them reviewed. Please do not post it publicly.</p>
+<a id="save">Download my responses</a></section>
+<button id="quit" hidden>Discard responses and exit</button>
+<footer>No account · No score · No tracking</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const questions=/*PROMPTS*/[];
+const rows=[], input=el('guess');
+let participant;
+function show(){
+  const i=rows.length;
+  el('count').textContent=(i+1)+' / '+questions.length;
+  el('bar').value=i;
+  el('prompt').textContent=questions[i].prompt;
+  input.value='';
+  el('advance').textContent='Skip';
+  input.focus();
+}
+el('start').onclick=()=>{
+  if(!questions.length) {el('intro').textContent='Please open the exported questionnaire.';return}
+  participant=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');
+  for(let i=questions.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [questions[i],questions[j]]=[questions[j],questions[i]];
+  }
+  el('intro').hidden=true;
+  el('quiz').hidden=el('quit').hidden=false;
+  show();
+};
+input.oninput=()=>{el('advance').textContent=input.value.trim()?'Next':'Skip'};
+el('response').onsubmit=event=>{
+  event.preventDefault();
+  if(!participant||rows.length>=questions.length)return;
+  const {question_id,fingerprint}=questions[rows.length];
+  rows.push(JSON.stringify({participant,question_id,fingerprint,raw:input.value.trim()}));
+  if(rows.length<questions.length){show();return}
+  input.value='';
+  el('quiz').hidden=true;
+  el('count').textContent='DONE';
+  el('finish').hidden=false;
+  const file=new Blob([rows.join('\n')+'\n'],{type:'application/octet-stream'});
+  el('save').download='drifted-'+participant+'.jsonl';
+  el('save').href=URL.createObjectURL(file);
+  el('save').focus();
+};
+el('quit').onclick=()=>{
+  if(el('save').href)URL.revokeObjectURL(el('save').href);
+  input.value='';rows.length=0;participant=null;
+  document.querySelector('main').textContent='Responses cleared from this tab. Any file already downloaded remains on your device.';
+};
+</script>
+</html>

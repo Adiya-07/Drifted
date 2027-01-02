@@ -3,7 +3,7 @@ import csv
 from hashlib import sha256
 from pathlib import Path
 
-from . import estimates
+from . import estimates, explore_titles
 from .catalog import normalize
 
 ROOT = Path(__file__).resolve().parents[1] / "data/global-content"
@@ -30,7 +30,7 @@ def active(questions):
             and PAUSED.isdisjoint(q.get("parent_questions", ()))]
 
 
-def supplement(q, rows):
+def supplement(q, rows, source=SOURCE):
     """Reuse a stable ID when present. Reject ambiguous or conflicting aliases."""
     owners = {}
     reviewed = set()
@@ -52,7 +52,7 @@ def supplement(q, rows):
             answer = next(iter(known.values()))
         else:
             aid = q["id"] + "-review-" + sha256(token.encode()).hexdigest()[:24]
-            answer = dict(name=name, id=aid, aliases=[], source_ids=[SOURCE])
+            answer = dict(name=name, id=aid, aliases=[], source_ids=[source])
             answers.append(answer)
             tiers[aid] = tier
             owners[token] = {aid: answer}
@@ -71,7 +71,7 @@ def supplement(q, rows):
                 answer["aliases"].append(dict(text=label, basis="reviewed"))
                 owners[key] = {answer["id"]: answer}
     q.update(answers=answers, expected_answers=len(answers), expanded_beta=True,
-             explore_tiers=tiers, source_ids=sorted(set(q["source_ids"]) | {SOURCE}))
+             explore_tiers=tiers, source_ids=sorted(set(q["source_ids"]) | {source}))
 
 
 def apply(catalog):
@@ -83,14 +83,22 @@ def apply(catalog):
             aliases = row["aliases"].split("|") if row["aliases"] else []
             for key in row["questions"].split():
                 groups.setdefault(key, []).append((row["name"], aliases, row["tier"]))
+    titles = explore_titles.title_rows()
     changes = {}
     for q in catalog["questions"]:
-        if q["id"] in groups:
+        if q["id"] in groups or q["id"] in titles:
             # Some challenge answers share nested data with their parents.
             updated = dict(q, answers=[dict(a, aliases=list(a["aliases"])) for a in q["answers"]])
-            supplement(updated, groups[q["id"]])
+            if q["id"] in groups:
+                supplement(updated, groups[q["id"]])
+            if q["id"] in titles:
+                supplement(updated, titles[q["id"]], explore_titles.SOURCE)
             changes[q["id"]] = updated
     catalog["sources"][SOURCE] = dict(
         url="https://github.com/Adiya-07/Drifted/blob/feature/manta-pressure/data/global-content/review-15.tsv",
         licence="Original editorial content", attribution="Drifted, reviewed Explore answers")
+    catalog["sources"][explore_titles.SOURCE] = dict(
+        url="https://github.com/Adiya-07/Drifted/blob/feature/manta-pressure/data/global-content/title-series.tsv",
+        licence="Original editorial content", attribution="Drifted, title relationships")
     catalog["questions"] = [changes.get(q["id"], q) for q in catalog["questions"]]
+    explore_titles.apply(catalog)

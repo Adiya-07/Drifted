@@ -1,6 +1,8 @@
 """Reviewed adjective groups for specific everyday answers in Global Explore."""
 
 GROUPS = {
+    "craft": "handmade homemade personalised personalized",
+    "misplaced": "missing lost stray",
     "audio": "wireless wired bluetooth",
     "eyewear": "reading prescription",
     "multicolour": "colourful colorful multicoloured multicolored",
@@ -28,10 +30,10 @@ GROUPS = {
 
 # Each target is a canonical name. Its listed aliases share the same rules.
 RULES = {
-    "decoration": [("floral multicolour", "Flower"), ("multicolour", "Garland")],
+    "decoration": [("floral multicolour", "Flower"), ("multicolour", "Garland"), ("floral", "Rose"), ("craft", "Banner|Garland|Ribbon")],
     "souvenir": [("floral", "Flower")],
     "lost": [("pack", "Earbuds")],
-    "under-bed": [("pack", "Earbuds")],
+    "under-bed": [("pack", "Earbuds"), ("misplaced", "Shoe|Socks|Slipper|Sandal")],
     "pocket": [("pack", "Earbuds")],
     "seat": [
         ("colour age size frame comfort", "Chair|Bench|Stool|Seat|Armchair|Office chair|Dining chair|Rocking chair|Folding chair|Bar stool|Deck chair"),
@@ -93,3 +95,28 @@ def compile_modifiers(key, answers, shared):
                     if allowed.setdefault(word, group) != group:
                         raise ValueError(f"Ambiguous modifier in {key}: {word} {name}")
     return policy
+
+
+# A quantity must agree with a known plural, including any preceding
+# reviewed modifiers. Do not interpret an arbitrary "X of Y" as Y.
+COLLECTIONS = {
+    "pair": ("shoes", "sneakers", "boots", "socks", "earbuds", "glasses", "spectacles",
+             "slippers", "sandals", "earphones", "headphones", "earrings", "gloves",
+             "scissors", "trousers", "jeans", "sunglasses", "flip flops"),
+    "bunch": ("keys", "flowers", "roses", "balloons", "grapes"),
+    "bouquet": ("flowers", "roses"),
+    "stack": ("books", "magazines", "newspapers", "papers", "plates", "cards", "coins"),
+    "pile": ("books", "magazines", "papers", "clothes", "shoes", "leaves", "coins"),
+    "pack": ("cards", "stickers", "pencils", "pens", "tissues", "crayons"),
+    "set": ("keys", "pens", "pencils", "markers", "cards", "tools"),
+    "roll": ("paper", "wrapping paper", "tape", "ribbon", "toilet paper"),
+    "sheet": ("paper", "wrapping paper", "cardboard", "glass"),
+}
+
+
+def compile_collections(answers):
+    from .catalog import normalize
+    labels = {normalize(text) for a in answers
+              for text in [a["name"], *(alias["text"] for alias in a["aliases"])]}
+    return {word: sorted(matches) for word, options in COLLECTIONS.items()
+            if (matches := labels.intersection(map(normalize, options)))}

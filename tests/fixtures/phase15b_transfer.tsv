@@ -1,0 +1,50 @@
+question	kind	guess	expected
+global12-gaming-all-video-games	valid	Dead Space 2	Dead Space 2
+global12-gaming-all-video-games	valid	Cities Skylines	Cities Skylines
+global12-gaming-all-video-games	valid	Hitman 3	Hitman 3
+global12-gaming-all-video-games	valid	GTA Liberty City Stories	Grand Theft Auto: Liberty City Stories
+global12-gaming-all-video-games	valid	Resident Evil 7 Biohazard	Resident Evil 7 Biohazard
+global12-gaming-all-video-games	valid	Rainbow Six Extraction	Rainbow Six Extraction
+global12-gaming-all-video-games	valid	Alan Wake 2	Alan Wake 2
+global12-gaming-all-video-games	valid	A Way Out	A Way Out
+global12-gaming-all-video-games	valid	Super Mario Galaxy 2	Super Mario Galaxy 2
+global12-gaming-all-video-games	valid	Prince of Persia The Sands of Time	Prince of Persia The Sands of Time
+global12-gaming-gaming-racing	valid	Burnout Revenge	Burnout Revenge
+global12-gaming-gaming-racing	valid	Need for Speed The Run	Need for Speed The Run
+global12-gaming-gaming-racing	valid	Mario Kart Super Circuit	Mario Kart Super Circuit
+global12-gaming-gaming-racing	valid	Midnight Club 3 Dub Edition	Midnight Club 3 Dub Edition
+global12-gaming-gaming-racing	valid	Sonic and All Stars Racing Transformed	Sonic & All-Stars Racing Transformed
+global12-gaming-gaming-platform-android	valid	Candy Crush Jelly Saga	Candy Crush Jelly Saga
+global12-gaming-gaming-platform-android	valid	Plants vs Zombies 2	Plants vs Zombies 2
+global12-gaming-gaming-platform-android	valid	Stack	Stack
+global12-gaming-gaming-platform-android	valid	Alto's Odyssey	Alto's Odyssey
+global12-gaming-gaming-platform-android	valid	Hill Climb Racing 2	Hill Climb Racing 2
+global12-cinema-cinema-animation	valid	The Ant Bully	The Ant Bully
+global12-cinema-cinema-animation	valid	Brother Bear 2	Brother Bear 2
+global12-cinema-cinema-animation	valid	The Adventures of Ichabod and Mr Toad	The Adventures of Ichabod and Mr Toad
+global12-cinema-cinema-animation	valid	My Life as a Zucchini	My Life as a Zucchini
+global12-cinema-cinema-animation	valid	Arthur and the Invisibles	Arthur and the Invisibles
+global12-cinema-cinema-animation	valid	Ron's Gone Wrong	Ron's Gone Wrong
+global12-cinema-cinema-animation	valid	Rock Dog	Rock Dog
+global12-cinema-cinema-animation	valid	The Cat Returns	The Cat Returns
+global12-cinema-cinema-animation	valid	The Princess and the Goblin	The Princess and the Goblin
+everyday-lost	valid	a pair of wired earphones	Earphones
+everyday-lost	valid	my spare bike key	Key
+everyday-lost	valid	a bus card	Bus card
+everyday-lost	valid	an old brown wallet	Wallet
+everyday-lost	valid	my house keys	Key
+everyday-under-bed	valid	a stack of old books	Book
+everyday-under-bed	valid	a pile of dirty laundry	Laundry
+everyday-under-bed	valid	a green toy train	Toy train
+everyday-under-bed	valid	a pair of black socks	Socks
+everyday-under-bed	valid	an empty water bottle	Water bottle
+everyday-decoration	valid	a bunch of pink roses	Rose
+everyday-decoration	valid	a balloon arch	Balloon arch
+everyday-decoration	valid	a string of fairy lights	Fairy lights
+everyday-decoration	valid	a homemade ribbon	Ribbon
+everyday-decoration	valid	a bunch of red balloons	Balloon
+everyday-pocket	valid	a pack of tissues	Tissue
+everyday-pocket	valid	a pair of earbuds	Earbuds
+everyday-pocket	valid	a movie ticket	Ticket
+everyday-pocket	valid	a set of car keys	Key
+everyday-pocket	valid	an old boarding pass	Boarding pass

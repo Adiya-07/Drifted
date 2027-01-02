@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .catalog import normalize, require_id
 from .rarity import TIER_IDS
-from .everyday_modifiers import compile_modifiers
+from .everyday_modifiers import compile_collections, compile_modifiers
 from . import everyday_knowledge
 
 PATH = Path(__file__).resolve().parents[1] / "data/global-content/everyday.json"
@@ -51,6 +51,9 @@ def compile_question(key, row, snapshot_date):
     modifiers = compile_modifiers(key, answers, row.get("modifiers", {}))
     if modifiers:
         question["everyday_modifiers"] = modifiers
+    collections = compile_collections(answers)
+    if collections:
+        question["everyday_collections"] = collections
     return question
 
 

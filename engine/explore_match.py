@@ -52,7 +52,7 @@ _GAME = re.compile(r"^(?:(?:a|the)\s+)?game of\s+", re.I)
 _DETERMINER = re.compile(r"^(?:a|an|the|some|my|your|our|their|his|her)\s+", re.I)
 
 
-def everyday_label(question_id, raw, index, modifiers):
+def everyday_label(question_id, raw, index, modifiers, collections=None):
     """Prefer the most specific full label. Only return known, whole phrases."""
     if not isinstance(raw, str) or not 0 < len(raw) <= 120 or normalize(raw) in index:
         return raw
@@ -68,6 +68,16 @@ def everyday_label(question_id, raw, index, modifiers):
     short = _DETERMINER.sub("", phrase, count=1)
     if normalize(short) in index:
         return short
+    allowed_endings = None
+    if collections:
+        match = re.fullmatch(r"([a-z]+)\s+of\s+([a-z ]+)", short, re.I)
+        if match:
+            allowed_endings = collections.get(match[1].lower())
+            if not allowed_endings:
+                return raw
+            short = match[2]
+            if normalize(short) in index:
+                return short if normalize(short) in allowed_endings else raw
     # Try the longest listed ending first. Never remove unknown words, sentence
     # fragments, negations, or repeated adjectives of the same kind.
     if modifiers and re.fullmatch(r"[a-zA-Z ]+", short):
@@ -77,6 +87,8 @@ def everyday_label(question_id, raw, index, modifiers):
             matches = index.get(normalize(label))
             if not matches:
                 continue
+            if allowed_endings is not None and normalize(label) not in allowed_endings:
+                return raw
             if len(matches) != 1:
                 return raw
             name = next(iter(matches.values()))["name"]
@@ -146,7 +158,8 @@ class ExploreMatcher(AnswerMatcher):
                     and normalize(raw) not in self.index[question_id]):
                 return {"status": "not_found", "message": "Enter one answer without a negation."}
             raw = everyday_label(question_id, raw, self.index[question_id],
-                                 self.questions[question_id].get("everyday_modifiers"))
+                                 self.questions[question_id].get("everyday_modifiers"),
+                                 self.questions[question_id].get("everyday_collections"))
         # Exact resolution still wins. Prefer an exact accent-only spelling
         # over general fuzzy alternatives, but require explicit confirmation.
         if isinstance(raw, str) and 0 < len(raw) <= 120:
@@ -159,6 +172,13 @@ class ExploreMatcher(AnswerMatcher):
                     return {"status": "confirm", "candidates": [
                         {**{k:v for k,v in a.items() if k != "match_basis"}, "similarity": 1.0}
                         for a in names[:3]], "message": "Confirm the suggested spelling or edit your answer."}
+        if isinstance(raw, str) and 0 < len(raw) <= 120:
+            from .explore_titles import series_choices
+            if key not in self.index[question_id]:
+                choices = series_choices(question_id, key, self.index[question_id])
+                if choices:
+                    return {"status": "ambiguous", "candidates": choices,
+                            "message": "Which title in the series did you mean?"}
         result = super().validate(question_id, raw)
         if result["status"] != "not_found":
             return result

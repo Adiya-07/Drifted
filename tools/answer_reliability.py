@@ -97,6 +97,8 @@ def main():
     source = parser.add_mutually_exclusive_group()
     source.add_argument("--diagnostic", action="store_true",
                         help="Run the separate targeted comparison, including paused prompts")
+    source.add_argument("--transfer", action="store_true",
+                        help="Run Phase 15B probes on current and paused prompts")
     source.add_argument("--cases", type=Path, help="Separately authored TSV, covering all active prompts")
     parser.add_argument("--prompts", type=Path, help="Export only prompts to a new TSV and exit")
     parser.add_argument("--out", type=Path)
@@ -111,12 +113,14 @@ def main():
                 writer.writerow([key, q.get("practice_prompt") or SCENARIOS.get(key, q["prompt"])])
         return
     paused = {q["id"]: q for q in catalog["questions"] if q["id"] in explore_review.PAUSED}
-    if args.diagnostic:
+    if args.diagnostic or args.transfer:
         scope = active | paused
-        groups = read_cases(DEFAULT.with_name("phase15_diagnostic.tsv"), scope)
+        name = "phase15b_transfer.tsv" if args.transfer else "phase15_diagnostic.tsv"
+        groups = read_cases(DEFAULT.with_name(name), scope)
         result = evaluate({k: scope[k] for k in groups}, groups)
         # A targeted sample cannot certify the full menu.
         result.pop("numeric_targets_met")
+        result.pop("incomplete")
         report = {"source": "developer diagnostic, no release gate", "sample": result}
     else:
         groups = read_cases(args.cases or DEFAULT, active if args.cases else active | paused)
@@ -127,7 +131,7 @@ def main():
     if args.out:
         args.out.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf8")
     print(json.dumps(report, indent=2, ensure_ascii=False))
-    if not args.diagnostic and not report["active"]["numeric_targets_met"]:
+    if not (args.diagnostic or args.transfer) and not report["active"]["numeric_targets_met"]:
         raise SystemExit(1)
 
 
