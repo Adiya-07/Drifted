@@ -1,0 +1,88 @@
+question	kind	guess	expected
+everyday-school-bag	obvious	my blue ballpoint pen	Pen
+everyday-school-bag	valid	some coloured pencils	Coloured pencils
+everyday-school-bag	valid	a packet of crayons	Crayon
+everyday-school-bag	valid	a fountain pen	Pen
+everyday-school-bag	invalid	a pen drive manual	""
+everyday-school-bag	invalid	a pencil shaped cloud	""
+everyday-hotel	obvious	a clean bath towel	Towel
+everyday-hotel	valid	a fresh white bedsheet	Sheet
+everyday-hotel	valid	two fluffy pillows	Pillow
+everyday-hotel	valid	a spare room key	Key
+everyday-hotel	invalid	a towel factory	""
+everyday-hotel	invalid	a hotel on Mars	""
+everyday-seat	obvious	a comfy office chair	Office chair
+everyday-seat	valid	a small wooden stool	Stool
+everyday-seat	valid	an old park bench	Bench
+everyday-seat	valid	a leather couch	Sofa
+everyday-seat	invalid	a chair emoji	""
+everyday-seat	invalid	a toy sofa	""
+everyday-collect	obvious	old postage stamps	Stamp
+everyday-collect	valid	some rare coins	Coin
+everyday-collect	valid	a pile of old comics	Comic book
+everyday-collect	valid	a box of marbles	Marble
+everyday-collect	invalid	a stamp of approval	""
+everyday-collect	invalid	the idea of collecting	""
+everyday-garden	obvious	a red rose	Rose
+everyday-garden	valid	a tiny green caterpillar	Caterpillar
+everyday-garden	valid	some fallen leaves	Leaf
+everyday-garden	valid	a clay flowerpot	Pot
+everyday-garden	invalid	a tree diagram	""
+everyday-garden	invalid	a computer worm	""
+everyday-bookmark	obvious	a train ticket	Train ticket
+everyday-bookmark	valid	a dried maple leaf	Leaf
+everyday-bookmark	valid	a strip of paper	Paper
+everyday-bookmark	valid	an old bus ticket	Ticket
+everyday-bookmark	invalid	a paper mill	""
+everyday-bookmark	invalid	a plane ticket price	""
+everyday-gift	obvious	a bunch of fresh roses	Rose
+everyday-gift	valid	a pair of silver earrings	Earring
+everyday-gift	valid	a new smartphone	Phone
+everyday-gift	valid	a small stuffed teddy bear	Teddy bear
+everyday-gift	invalid	a ring road	""
+everyday-gift	invalid	a flower disease	""
+everyday-pocket	obvious	my front door key	Key
+everyday-pocket	valid	some loose change	Coin
+everyday-pocket	valid	a pair of bluetooth earbuds	Earbuds
+everyday-pocket	valid	a train ticket	Ticket
+everyday-pocket	invalid	a set of piano keys	""
+everyday-pocket	invalid	a pocket universe	""
+everyday-under-bed	obvious	a pair of old sandals	Sandal
+everyday-under-bed	valid	some dirty socks	Socks
+everyday-under-bed	valid	a pile of old magazines	Magazine
+everyday-under-bed	valid	a half empty water bottle	Water bottle
+everyday-under-bed	invalid	a bed of stars	""
+everyday-under-bed	invalid	a pair of galaxies	""
+everyday-decoration	obvious	a strand of fairy lights	Fairy lights
+everyday-decoration	valid	colourful paper ribbons	Ribbon
+everyday-decoration	valid	a bouquet of white roses	Rose
+everyday-decoration	valid	some helium balloons	Balloon
+everyday-decoration	invalid	a balloon mortgage	""
+everyday-decoration	invalid	a ribbon cable driver	""
+casual-fruits	obvious	maampazham	Mango
+casual-fruits	valid	vaazha pazham	Banana
+casual-fruits	valid	sapota	Sapodilla
+casual-fruits	valid	tharboosani	Watermelon
+casual-fruits	invalid	mango chutney	""
+casual-fruits	invalid	banana chips	""
+casual-vegetables	obvious	vendaikkai	Okra
+casual-vegetables	valid	urulai kizhangu	Potato
+casual-vegetables	valid	kathirikkai	Brinjal
+casual-vegetables	valid	vazhuthananga	Brinjal
+casual-vegetables	invalid	potato wedges	""
+casual-vegetables	invalid	okra curry	""
+casual-spices-herbs	obvious	milagu	Black pepper
+casual-spices-herbs	valid	jeeragam	Cumin
+casual-spices-herbs	valid	manjal	Turmeric
+casual-spices-herbs	valid	pudhina	Mint
+casual-spices-herbs	invalid	mint chocolate	""
+casual-spices-herbs	invalid	pepper spray	""
+global12-gaming-gaming-racing	valid	NFS Underground 2	Need for Speed Underground 2
+global12-gaming-gaming-racing	valid	Mario Kart 7	Mario Kart 7
+global12-gaming-gaming-racing	invalid	Forza Horizon 43	""
+global12-gaming-gaming-racing	invalid	Mario Kart 70	""
+global12-gaming-all-video-games	obvious	Grand Theft Auto IV	Grand Theft Auto IV
+global12-gaming-all-video-games	valid	Half Life Two	Half Life 2
+global12-gaming-all-video-games	valid	Portal II	Portal 2
+global12-gaming-all-video-games	invalid	Portal 222	""
+global12-gaming-all-video-games	invalid	Grand Theft Auto 81	""

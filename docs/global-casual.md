@@ -325,3 +325,48 @@ invalid or uniform estimates in playable banks. It also lists prompts where
 at least 90% of answers share one tier for review. This metric counts answer
 entries, not guesses. The HTTP smoke test checks exact rewards, aliases,
 estimate provenance and zero observations on a fresh database.
+
+### Phase 18 recognition and replay audit
+
+Explore resolves exact local labels first. A reviewed subtype can inherit a
+broader answer's ID and tier in selected contexts. A train ticket in a pocket
+can count as Ticket, while the bookmark bank retains Train ticket. Quantity
+matching uses explicit plural forms and checks noun identity before removing
+reviewed modifiers. Regional names are reviewed aliases per question. Avoid
+unrestricted transliteration, adjective stripping and sequel conversion.
+
+Run these from the repository root with the expanded beta data available.
+
+| Command | Purpose |
+| --- | --- |
+| `python -m tools.answer_reliability --stress` | 87 authored cases across 15 prompts |
+| `python -m tools.answer_reliability --followup` | 46 additional cases across 12 prompts |
+| `python -m tools.answer_reliability --transfer` | Prior 49 valid cases, including paused animation |
+| `python -m tools.phase18_audit` | Prompt duplication, bank overlap, size and simulated rotation |
+
+The stress sample was prepared before the matcher edits. Direct recognition
+went from 37/57 to 54/57 and then 57/57 after specific repairs. The previous
+transfer fixture went from 25/49 to 47/49 strict matches. Its two other
+accepted labels differ from the expected text. Both suites are regression
+checks. The follow-up was written after implementation by the same author and
+excluded from repairs. It moved from 13/34 to 21/34 direct matches, including
+5/12 to 9/12 obvious. One additional correct suggestion needs confirmation.
+“my maths textbook” returned Maths book instead of Textbook and counts as a
+strict miss. All 30 stress and 12 follow-up negatives were rejected without
+suggestions. These small samples cannot certify the release thresholds.
+The fixture checks enforce disjoint normalized question/guess pairs against
+the Phase 15 TSVs. Independent editorial and player review remain pending.
+
+The audit simulates 100 seven-question dives per theme with separate histories
+and a fixed seed before Daily reservations. It finds no adjacent ID repeats
+in either menu. Of 8,400 Global slots, 2,432 repeated a family within a dive.
+The available family counts force at least 1,800 of those repeats. The
+remaining 632 also depend on how often individual families can supply fresh
+questions. Family tags vary across menus, so compare the results within each
+theme. Review 3 Global and 13 Regional pairs with at least 50 percent Jaccard
+overlap of normalized canonical names. Overlap alone does not prove duplication.
+
+Study receipts are snapshot-specific. Keep the previous offline form with
+commit ad9a3500 for analysis of that version. For a new study generate a
+separate form with `python -m tools.blind_recall Drifted-Phase18.html`.
+Keep participant files private and separate by version. Rarity remains provisional.

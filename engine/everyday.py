@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .catalog import normalize, require_id
 from .rarity import TIER_IDS
-from .everyday_modifiers import compile_collections, compile_modifiers
+from .everyday_modifiers import add_subtypes, compile_collections, compile_modifiers
 from . import everyday_knowledge
 
 PATH = Path(__file__).resolve().parents[1] / "data/global-content/everyday.json"
@@ -48,6 +48,7 @@ def compile_question(key, row, snapshot_date):
                 version=row.get("version", 1), as_of=snapshot_date, expected_answers=len(answers), answers=answers,
                 source_ids=[source], review_only=True, expanded_beta=True, explore_tiers=tiers,
                 everyday=True)
+    add_subtypes(key, answers)
     modifiers = compile_modifiers(key, answers, row.get("modifiers", {}))
     if modifiers:
         question["everyday_modifiers"] = modifiers

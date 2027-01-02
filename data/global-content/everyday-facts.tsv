@@ -28,7 +28,7 @@ Anxiety	anxious		emotion:rare
 Apple	apples		magic:familiar paint:rare
 Aquarium	fish tank|fish bowl|aquariums		glass:rare
 Arcade	arcades		fair:deep_cut
-Arch	arches		decoration:deep_cut
+Arch	arches|balloon arch|balloon arches|flower arch|floral arch		decoration:deep_cut
 Archer	archers		castle:deep_cut
 Archive	archives		library:deep_cut
 Argue			family:rare
@@ -110,7 +110,7 @@ Block	blocks		wood:deep_cut
 Blood	blood stain|bloodstains|blood spatter|blood splatter|blood drops		clue:common write:rare
 Board	boards		write:rare
 Board game	board games		paper:deep_cut under-bed:deep_cut
-Boarding pass	boarding passes		souvenir:kodi
+Boarding pass	boarding passes	age	souvenir:kodi pocket:rare lost:rare
 Boat	boats	colour age size	wood:familiar sing:deep_cut video:deep_cut paint:rare
 Body	bodies		clue:familiar write:deep_cut
 Bone	bones|museum=animal bones		treasure:deep_cut museum:familiar
@@ -455,7 +455,7 @@ Face	faces|paint=human face|someone's face|a person's face|person's face|woman's
 Face paint			fair:rare
 Factory			hideout:rare
 Fairy	fairies		castle:rare
-Fairy lights	string lights|christmas lights|string of lights|strings of lights		decoration:familiar light-up:familiar
+Fairy lights	string lights|christmas lights|string of lights|strings of lights	colour multicolour	decoration:familiar light-up:familiar
 Fake cobweb	fake cobwebs|fake spider web|artificial cobwebs		decoration:rare
 Fake spider	fake spiders|plastic spider|plastic spiders	colour size	decoration:rare
 Falling object			wake:deep_cut
@@ -740,7 +740,7 @@ Laugh			family:rare
 Laughing			wake:deep_cut
 Laughter	laughing|people laughing		street-sound:rare soothing:rare
 Laundromat			sing:kodi
-Laundry			under-bed:rare
+Laundry		cleanliness	under-bed:rare
 Leaf	leaves		souvenir:deep_cut blow:rare wrap:deep_cut
 Leaves	soothing=rustling leaves|soothing=leaves rustling		soothing:rare
 LED	LEDs		decoration:rare light-up:rare
@@ -1507,7 +1507,7 @@ Watch TV	tv|watching tv|television		family:familiar
 Watch videos			listen:deep_cut
 Watchtower			hideout:deep_cut
 Water			write:deep_cut wake:deep_cut beat:deep_cut street-sound:deep_cut fair:rare soothing:common
-Water bottle	bottle of water|water bottles	colour age size	glass:rare lost:familiar under-bed:rare beat:rare blow:deep_cut
+Water bottle	bottle of water|water bottles|under-bed=half empty water bottle|under-bed=half full water bottle|lost=half empty water bottle|lost=half full water bottle	colour age size	glass:rare lost:familiar under-bed:rare beat:rare blow:deep_cut
 Water control			power:familiar
 Water dispenser	water dispensers		library:deep_cut
 Waterfall	waterfalls		paint:rare soothing:familiar
@@ -1551,3 +1551,4 @@ Yearning			emotion:kodi
 Yo-yo	yo-yos		wood:kodi
 Yoga			listen:rare
 Zipper	zippers		beat:kodi
+Bus card	bus cards|transit card|metro card|metro cards|travel card	age	pocket:rare lost:rare

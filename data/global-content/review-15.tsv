@@ -24,7 +24,7 @@ global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Far 
 global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Far Cry 5		familiar
 global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Far Cry 6		familiar
 global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Team Fortress 2	TF2	familiar
-global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Half-Life 2	HL2	familiar
+global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Half-Life 2	HL2|Half Life Two|Half Life II	familiar
 global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Left 4 Dead 2	L4D2	familiar
 global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Halo: Combat Evolved	Halo CE	familiar
 global12-gaming-all-video-games global12-gaming-gaming-first-person-shooter	Halo Infinite		familiar
@@ -117,7 +117,7 @@ global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-ga
 global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	Monument Valley 2		familiar
 global12-gaming-all-video-games global12-gaming-gaming-puzzle global12-gaming-gaming-platform-android	Where's My Water?		familiar
 global12-gaming-all-video-games global12-gaming-gaming-puzzle	Portal		familiar
-global12-gaming-all-video-games global12-gaming-gaming-puzzle	Portal 2		familiar
+global12-gaming-all-video-games global12-gaming-gaming-puzzle	Portal 2	Portal II|Portal Two	familiar
 global12-gaming-all-video-games global12-gaming-gaming-puzzle	The Witness		familiar
 global12-gaming-all-video-games global12-gaming-gaming-puzzle	Baba Is You		familiar
 global12-gaming-all-video-games global12-gaming-gaming-racing	Need for Speed	NFS	familiar
@@ -890,3 +890,24 @@ food-south-breakfast	Medu vada	medu vadai|ulundu vadai	familiar
 casual-fruits	Papaya	papita|papali|pappali|pappaya|papaya pazham|பப்பாளி|पपीता	familiar
 casual-vegetables	Radish	mullangi|moolangi|mooli|മുല്ലങ്കി|முள்ளங்கி|ముల్లంగి	familiar
 casual-vegetables	Brinjal	kathirikka|kathrikka|kathrika|vankai	familiar
+global12-gaming-all-video-games	Cities: Skylines		familiar
+casual-spices-herbs	Black pepper	milagu|milaku|kurumulaku|kari menasu|kali mirch|miriyalu|மிளகு|കുരുമുളക്|మిరియాలు|काली मिर्च	familiar
+casual-spices-herbs	Cumin	jeera|jeeragam|seeragam|jeerakam|jeelakarra|jeerige|சீரகம்|ജീരകം|జీలకర్ర|ಜೀರಿಗೆ|जीरा	familiar
+casual-spices-herbs	Turmeric	manjal|manjhal|pasupu|haldi|arishina|மஞ்சள்|മഞ്ഞൾ|పసుపు|ಅರಿಶಿನ|हल्दी	familiar
+casual-spices-herbs	Mint	pudina|pudhina|pudeena|puthina|புதினா|പുതിന|పుదీనా|ಪುದೀನ|पुदीना	familiar
+casual-spices-herbs	Cardamom	elakkai|yelakkai|elakka|elaichi|elakulu|elakki|ஏலக்காய்|ഏലക്ക|इलायची	familiar
+casual-spices-herbs	Fenugreek	vendhayam|venthayam|uluva|menthulu|methi seeds|வெந்தயம்|ഉലുവ	familiar
+casual-spices-herbs	Curry leaves	karuveppilai|kariveppilai|kariveppila|karivepaku|kadi patta|கறிவேப்பிலை|కరివేపాకు	familiar
+casual-spices-herbs casual-vegetables	Ginger	inji|inchi|allam|shunti|adrak|இஞ்சி|ഇഞ്ചി|అల్లం|अदरक	familiar
+casual-spices-herbs casual-vegetables	Garlic	poondu|poondhu|vellulli|veluthulli|lahsun|lehsun|பூண்டு|വെളുത്തുള്ളി|వెల్లుల్లి|लहसुन	familiar
+casual-fruits	Sapodilla	chikoo|chiku|sapota|sapotta|sappotta|சப்போட்டா|चीकू	familiar
+casual-fruits	Watermelon	tharboosani|tarboosani|thannimathan|puchakaya|kallangadi|തണ്ണിമത്തൻ|పుచ్చకాయ	familiar
+casual-fruits	Mango	maampazham|maapazham|mambazham|mamidipandu|മാമ്പഴം|మామిడి|आम	familiar
+casual-fruits	Banana	vaazhapazham|vaazhapalam|vazhapalam|വാഴപ്പഴം|అరటిపండు|ಬಾಳೆಹಣ್ಣು|केला	familiar
+casual-fruits	Pomegranate	madhulai|mathulai|mathalam|anar|danimmakaya|மாதுளை|अनार	familiar
+casual-vegetables	Okra	vendaikkai|vendekai|vendakkay|bendekayi|വെണ്ടയ്ക്ക|బెండకాయ|ಬೆಂಡೆಕಾಯಿ|भिंडी	familiar
+casual-vegetables	Brinjal	katharikkai|kathirikkay|kathirikkai|വഴുതനങ്ങ|వంకాయ|ಬದನೆಕಾಯಿ|बैंगन	familiar
+casual-vegetables	Potato	urulaikizhangu|urulakilangu|aaloo|alugadde|ഉരുളക്കിഴങ്ങ്|బంగాళాదుంప|ಆಲೂಗಡ್ಡೆ|आलू	familiar
+casual-vegetables	Bitter gourd	pavakkai|paavakkai|pagarkai|karela|kaakarakaya|பாகற்காய்|പാവയ്ക്ക|करेला	familiar
+casual-vegetables	Bottle gourd	sorakkai|suraikkai|churakka|lauki|sorakaya|சுரைக்காய்|लौकी	familiar
+casual-vegetables	Cucumber	vellarikkai|vellarikka|kheera|soutekayi|வெள்ளரிக்காய்|വെള്ളരിക്ക|खीरा	familiar

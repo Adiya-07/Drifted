@@ -69,15 +69,20 @@ def everyday_label(question_id, raw, index, modifiers, collections=None):
     if normalize(short) in index:
         return short
     allowed_endings = None
+    whole = None
     if collections:
         match = re.fullmatch(r"([a-z]+)\s+of\s+([a-z ]+)", short, re.I)
-        if match:
-            allowed_endings = collections.get(match[1].lower())
+        quantity = re.fullmatch(r"(?:two|three|four|five|[2-5]|several|a few)\s+([a-z ]+)", phrase, re.I)
+        if quantity or match:
+            group, short = ("#count", quantity[1]) if quantity else (match[1].lower(), match[2])
+            allowed_endings = collections.get(group)
             if not allowed_endings:
                 return raw
-            short = match[2]
-            if normalize(short) in index:
-                return short if normalize(short) in allowed_endings else raw
+            whole = index.get(normalize(short))
+            if whole and normalize(short) in allowed_endings:
+                return short
+            # A listed phrase such as "clean towels" may itself end in an
+            # approved plural. Only decompose it if the owner stays identical.
     # Try the longest listed ending first. Never remove unknown words, sentence
     # fragments, negations, or repeated adjectives of the same kind.
     if modifiers and re.fullmatch(r"[a-zA-Z ]+", short):
@@ -89,7 +94,7 @@ def everyday_label(question_id, raw, index, modifiers, collections=None):
                 continue
             if allowed_endings is not None and normalize(label) not in allowed_endings:
                 return raw
-            if len(matches) != 1:
+            if len(matches) != 1 or (whole and whole.keys() != matches.keys()):
                 return raw
             name = next(iter(matches.values()))["name"]
             allowed = modifiers.get(name, {})

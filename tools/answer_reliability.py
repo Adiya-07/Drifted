@@ -97,6 +97,8 @@ def main():
     source = parser.add_mutually_exclusive_group()
     source.add_argument("--diagnostic", action="store_true",
                         help="Run the separate targeted comparison, including paused prompts")
+    source.add_argument("--followup", action="store_true", help="Phase 18 follow-up, excluded from repairs")
+    source.add_argument("--stress", action="store_true", help="Frozen Phase 18 editorial stress sample")
     source.add_argument("--transfer", action="store_true",
                         help="Run Phase 15B probes on current and paused prompts")
     source.add_argument("--cases", type=Path, help="Separately authored TSV, covering all active prompts")
@@ -113,15 +115,17 @@ def main():
                 writer.writerow([key, q.get("practice_prompt") or SCENARIOS.get(key, q["prompt"])])
         return
     paused = {q["id"]: q for q in catalog["questions"] if q["id"] in explore_review.PAUSED}
-    if args.diagnostic or args.transfer:
+    sample = next((name for enabled, name in (
+        (args.diagnostic, "phase15_diagnostic.tsv"), (args.transfer, "phase15b_transfer.tsv"),
+        (args.stress, "phase18.tsv"), (args.followup, "phase18_followup.tsv")) if enabled), None)
+    if sample:
         scope = active | paused
-        name = "phase15b_transfer.tsv" if args.transfer else "phase15_diagnostic.tsv"
-        groups = read_cases(DEFAULT.with_name(name), scope)
+        groups = read_cases(DEFAULT.with_name(sample), scope)
         result = evaluate({k: scope[k] for k in groups}, groups)
         # A targeted sample cannot certify the full menu.
         result.pop("numeric_targets_met")
         result.pop("incomplete")
-        report = {"source": "developer diagnostic, no release gate", "sample": result}
+        report = {"source": "developer diagnostic, no release gate", "fixture": sample, "sample": result}
     else:
         groups = read_cases(args.cases or DEFAULT, active if args.cases else active | paused)
         report = {"source": "external, independence unverified" if args.cases else "developer regression",
@@ -131,7 +135,7 @@ def main():
     if args.out:
         args.out.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf8")
     print(json.dumps(report, indent=2, ensure_ascii=False))
-    if not (args.diagnostic or args.transfer) and not report["active"]["numeric_targets_met"]:
+    if not sample and not report["active"]["numeric_targets_met"]:
         raise SystemExit(1)
 
 
